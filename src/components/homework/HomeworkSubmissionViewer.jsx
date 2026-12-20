@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react';
 import HomeworkMarkingPanel from './HomeworkMarkingPanel';
 import { createPortal } from 'react-dom';
 import { X, ChevronLeft, ChevronRight, CheckCircle2, ZoomIn, ZoomOut, Loader2 } from 'lucide-react';
-import { fetchSubmission, fetchSubmissionPages, markHomeworkChecked } from '../../services/homeworkService';
+import { fetchSubmission, fetchSubmissionPages, markHomeworkChecked, reopenHomework } from '../../services/homeworkService';
 import { loadHomeworkLocal } from '../../utils/homeworkLocalStore';
 import { isSafeImageDataUrl } from '../../utils/homework';
 import { groupMarksByTopic } from '../../utils/homeworkMarking';
-import { wrongQuestions } from '../../utils/homeworkRedo';
+import { wrongQuestions, redoStoreUid, redoRemaining } from '../../utils/homeworkRedo';
 
 const SPIN = { animation: 'spin 0.8s linear infinite' };
 const ICON_BTN = { border: 0, background: 'transparent', color: '#fff', padding: 6, cursor: 'pointer' };
@@ -18,8 +18,19 @@ const MARK_CHIP = {
 
 // What the student sees once the teacher has checked: the score, the comment, and the ✓/✗/½
 // for every question the teacher marked in the topic being viewed. The answer key stays teacher-only.
-const StudentMarks = ({ info, topicId, onRedo }) => {
-  const wrongCount = wrongQuestions(info?.marks, info?.topics).length;
+const StudentMarks = ({ info, topicId, uid, onRedo }) => {
+  const wrong = wrongQuestions(info?.marks, info?.topics);
+  const [left, setLeft] = useState(null);   // "Got it" answers live on this device only
+  useEffect(() => {
+    let cancelled = false;
+    if (!uid || !info?.sessionId) return undefined;
+    loadHomeworkLocal(redoStoreUid(uid), info.sessionId)
+      .then((record) => { if (!cancelled) setLeft(redoRemaining(wrong, record?.redoStatus || {})); })
+      .catch(() => {});
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [uid, info?.sessionId, info?.marks]);
+  const wrongCount = left ?? wrong.length;
   const sections = topicId ? (groupMarksByTopic(info?.marks)[topicId] || []) : [];
   if (!info?.mark && !info?.comment && sections.length === 0) return null;
   return (
@@ -30,6 +41,11 @@ const StudentMarks = ({ info, topicId, onRedo }) => {
           {info.mark && <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#94a3b8', letterSpacing: '0.06em', textTransform: 'uppercase' }}>all topics</span>}
           {info.comment && <span style={{ fontSize: '0.85rem', fontWeight: 600, color: '#4f46e5' }}>“{info.comment}”</span>}
         </div>
+      )}
+      {onRedo && wrong.length > 0 && wrongCount === 0 && (
+        <button type="button" onClick={onRedo} style={{ margin: '0 0 10px', padding: '9px 14px', borderRadius: 12, border: 0, background: '#10b981', color: '#fff', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}>
+          Redo done ✓
+        </button>
       )}
       {onRedo && wrongCount > 0 && (
         <button type="button" onClick={onRedo} style={{ margin: '0 0 10px', padding: '9px 14px', borderRadius: 12, border: 0, background: '#7c3aed', color: '#fff', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}>
@@ -57,7 +73,7 @@ const StudentMarks = ({ info, topicId, onRedo }) => {
 // only when this device has no copy is the submission doc read once for its
 // thumbnails. `info` ({ date, topics, status }) comes from the in-memory
 // session so the header doesn't need that doc either.
-const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onChecked, onRedo }) => {
+const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onChecked, onReopened, onRedo }) => {
   const [submission, setSubmission] = useState(null);
   const [pages, setPages] = useState([]);
   const [isThumbnailOnly, setIsThumbnailOnly] = useState(false);
@@ -82,7 +98,7 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
           if (records.length === 0) sub = await fetchSubmission(sessionId);
         } else {
           sub = await fetchSubmission(sessionId);
-          if (sub && !sub.originalsDeletedAt) records = await fetchSubmissionPages(sessionId);
+          if (sub && !sub.originalsDeletedAt) records = await fetchSubmissionPages(sessionId, sub.pageCount);
           records = records.filter((record) => isSafeImageDataUrl(record?.image));
         }
         if (cancelled) return;
@@ -138,6 +154,20 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
     }
   };
 
+  const handleReopen = async () => {
+    if (!window.confirm('Let the student submit this homework again? It will no longer count as checked.')) return;
+    setChecking(true);
+    setError('');
+    try {
+      await reopenHomework(sessionId, { hasSubmission: Boolean(submission) });
+      onReopened?.(sessionId);
+      onClose();
+    } catch {
+      setError('Could not reopen. Try again.');
+      setChecking(false);
+    }
+  };
+
   const homeworkTopics = submission?.topics || info?.topics || [];
   const topicSummary = homeworkTopics.map((t) => t.label).join(', ');
   const subtitle = [submission?.sessionDate || info?.date, topicSummary].filter(Boolean).join(' · ');
@@ -171,11 +201,17 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
             </div>
           )}
         </div>
+        <span style={{ fontSize: '0.75rem', fontWeight: 800, opacity: 0.8, minWidth: 38, textAlign: 'right' }}>{Math.round(zoom * 100)}%</span>
         <button type="button" aria-label="Zoom out" onClick={() => setZoom((z) => Math.max(1, z - 0.5))} style={ICON_BTN}><ZoomOut size={20} /></button>
-        <button type="button" aria-label="Zoom in" onClick={() => setZoom((z) => Math.min(3, z + 0.5))} style={ICON_BTN}><ZoomIn size={20} /></button>
+        <button type="button" aria-label="Zoom in" onClick={() => setZoom((z) => Math.min(5, z + 0.5))} style={ICON_BTN}><ZoomIn size={20} /></button>
         {mode === 'teacher' && submission?.status === 'submitted' && !(submission?.topics || []).length && (
           <button type="button" disabled={checking} onClick={() => handleCheck()} style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '8px 14px', borderRadius: 12, border: 0, background: '#10b981', color: '#fff', fontWeight: 800, cursor: checking ? 'default' : 'pointer' }}>
             {checking ? <Loader2 size={16} style={SPIN} /> : <CheckCircle2 size={16} />} Mark as checked
+          </button>
+        )}
+        {mode === 'teacher' && status === 'checked' && (
+          <button type="button" disabled={checking} onClick={handleReopen} style={{ padding: '8px 14px', borderRadius: 12, border: '1px solid rgba(255,255,255,0.35)', background: 'transparent', color: '#fff', fontWeight: 800, cursor: checking ? 'default' : 'pointer' }}>
+            Allow resubmit
           </button>
         )}
         {status === 'checked' && (
@@ -202,7 +238,7 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
       )}
 
       {mode === 'student' && status === 'checked' && (
-        <StudentMarks info={info} topicId={selectedGroup?.id} onRedo={onRedo} />
+        <StudentMarks info={info} topicId={selectedGroup?.id} uid={uid} onRedo={onRedo} />
       )}
 
       {marking && !isWide && (
@@ -243,6 +279,7 @@ const HomeworkSubmissionViewer = ({ sessionId, mode, uid, info, onClose, onCheck
               <img
                 src={visiblePages[activePage].image}
                 alt={`${selectedGroup?.label || 'Homework'} page ${activePage + 1}`}
+                onDoubleClick={() => setZoom((z) => (z >= 2.5 ? 1 : z + 1.5))}
                 style={{ margin: 'auto', flexShrink: 0, background: '#fff', borderRadius: 12, width: `${zoom * 100}%`, maxWidth: zoom === 1 ? 900 : 'none', height: 'auto' }}
               />
             )}

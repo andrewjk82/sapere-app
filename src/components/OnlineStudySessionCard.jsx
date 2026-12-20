@@ -3,6 +3,8 @@ import { Video } from 'lucide-react';
 import { doc, onSnapshot } from 'firebase/firestore';
 import { db } from '../firebase/config';
 import FilmingGuidelinesModal from './FilmingGuidelinesModal';
+import { useAuth } from '../context/AuthContext';
+import { markActivity } from '../utils/bingoActivity';
 
 const START_MIN = 19 * 60 + 30; // 7:30 PM
 const END_MIN = 22 * 60 + 30;   // 10:30 PM
@@ -21,16 +23,20 @@ function sydneyTotalMinutes() {
 // OR any time an admin has flipped the manual "Open Study Session Now"
 // override in Settings — that lets the teacher open the room on demand
 // instead of waiting for the fixed schedule. See Settings.jsx.
-const OnlineStudySessionCard = () => {
+const OnlineStudySessionCard = ({ onConfig }) => {
+  const { user } = useAuth();
   const [config, setConfig] = useState(null);
   const [nowMin, setNowMin] = useState(sydneyTotalMinutes);
-  const [showGuidelines, setShowGuidelines] = useState(false);
+  const [showGuidelines, setShowGuidelines] = useState(null);   // the link to open after the guidelines
 
   useEffect(() => {
     const unsub = onSnapshot(doc(db, 'system_config', 'onlineStudySession'), (snap) => {
-      setConfig(snap.exists() ? snap.data() : null);
+      const next = snap.exists() ? snap.data() : null;
+      setConfig(next);
+      onConfig?.(next);
     });
     return unsub;
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- onConfig is a setter from the dashboard
   }, []);
 
   useEffect(() => {
@@ -41,48 +47,53 @@ const OnlineStudySessionCard = () => {
   const inWindow = nowMin >= START_MIN && nowMin < END_MIN;
   const isOpen = config?.manualOpen || (config?.enabled && inWindow);
   if (!isOpen || !config?.zoomLink) return null;
+  // The second (Zoom) room only runs until 10:30 PM, even when the main room is opened manually.
+  const zoomRoomOpen = Boolean(config?.zoomLink2) && nowMin < END_MIN && nowMin >= 6 * 60;
+
+  // Same size and look as the "Today's plan" tiles (rendered inside that grid, see Dashboard).
+  const tileBase = {
+    position: 'relative', textAlign: 'left', cursor: 'pointer', minHeight: 150, boxSizing: 'border-box',
+    padding: '16px 18px', borderRadius: '24px', display: 'flex', flexDirection: 'column', gap: 4,
+    background: '#ffffff', boxShadow: '0 10px 24px rgba(0,0,0,0.06)', color: '#0f172a',
+  };
+  const mainSub = config?.manualOpen && !inWindow ? 'Join the study room' : 'Open until 10:30 PM';
 
   return (
     <>
     <button
       type="button"
-      onClick={() => setShowGuidelines(true)}
-      style={{
-        display: 'flex', alignItems: 'center', gap: '16px', width: '100%',
-        margin: '0 0 24px', maxWidth: '100%',
-        padding: '20px 24px', borderRadius: '28px',
-        background: 'linear-gradient(110deg, #ffffff, #f6f3ff)',
-        color: '#1e1b4b', textDecoration: 'none', cursor: 'pointer', border: '1px solid #e7e0f7', textAlign: 'left',
-        boxShadow: '0 8px 24px rgba(79,70,229,0.09)',
-        position: 'relative', overflow: 'hidden',
-        transition: 'transform 0.15s, box-shadow 0.15s',
-      }}
-      onMouseDown={(e) => { e.currentTarget.style.transform = 'scale(0.99)'; }}
-      onMouseUp={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
-      onMouseLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
+      onClick={() => setShowGuidelines(config.zoomLink)}
+      style={{ ...tileBase, border: '2px solid #d9d0ff' }}
     >
-      <div style={{ position: 'absolute', top: '-32px', right: '-14px', width: '130px', height: '130px', borderRadius: '50%', background: 'rgba(124,58,237,0.045)' }} />
-      <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: '#eee9ff', color: '#6d5efc', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
-        <Video size={22} />
-      </div>
-      <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#8278a7', marginBottom: '3px' }}>
-          Online Study Session · Live now
-        </div>
-        <div style={{ fontSize: '0.97rem', fontWeight: 700, color: '#27224e' }}>
-          {config?.manualOpen && !inWindow
-            ? 'Tap to join the Online Study Room'
-            : 'Tap to join the Online Study Room · open until 10:30 PM'}
-        </div>
-      </div>
+      <span style={{ position: 'absolute', top: 12, right: 14, fontSize: '0.68rem', fontWeight: 800, color: '#fff', background: '#ef4444', borderRadius: 999, padding: '2px 10px' }}>Live</span>
+      <span style={{ width: 44, height: 44, borderRadius: 14, background: '#eee9ff', color: '#6d5efc', display: 'grid', placeItems: 'center', marginBottom: 6 }}><Video size={22} /></span>
+      <span style={{ fontWeight: 800, fontSize: '1.05rem', color: '#0f172a' }}>Online Study Room</span>
+      <span style={{ fontSize: '0.82rem', color: '#475569' }}>{mainSub}</span>
+      <span style={{ marginTop: 'auto', paddingTop: 8, fontSize: '0.88rem', fontWeight: 800, color: '#6d5efc' }}>Join</span>
     </button>
 
+    {zoomRoomOpen && (
+    <button
+      type="button"
+      onClick={() => setShowGuidelines(config.zoomLink2)}
+      style={{ ...tileBase, border: '2px solid #bcd4fa' }}
+    >
+      <span style={{ position: 'absolute', top: 12, right: 14, fontSize: '0.68rem', fontWeight: 800, color: '#fff', background: '#ef4444', borderRadius: 999, padding: '2px 10px' }}>Live</span>
+      <span style={{ width: 44, height: 44, borderRadius: 14, background: '#e0edff', color: '#2563eb', display: 'grid', placeItems: 'center', marginBottom: 6 }}><Video size={22} /></span>
+      <span style={{ fontWeight: 800, fontSize: '1.05rem', color: '#0f172a' }}>Zoom Study Room</span>
+      <span style={{ fontSize: '0.82rem', color: '#475569' }}>Open until 10:30 PM only</span>
+      <span style={{ marginTop: 'auto', paddingTop: 8, fontSize: '0.88rem', fontWeight: 800, color: '#2563eb' }}>Join</span>
+    </button>
+    )}
+
     <FilmingGuidelinesModal
-      open={showGuidelines}
-      onCancel={() => setShowGuidelines(false)}
+      open={Boolean(showGuidelines)}
+      onCancel={() => setShowGuidelines(null)}
       onProceed={() => {
-        setShowGuidelines(false);
-        window.open(config.zoomLink, '_blank', 'noopener,noreferrer');
+        const link = showGuidelines;
+        setShowGuidelines(null);
+        markActivity(user?.uid, 'studyRoom');
+        window.open(link, '_blank', 'noopener,noreferrer');
       }}
     />
     </>

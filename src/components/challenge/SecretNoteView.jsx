@@ -1,3 +1,4 @@
+import { packReport } from '../../utils/packReport';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { playAnswerResult } from '../../utils/answerSound';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -11,7 +12,8 @@ import NumberLine from '../NumberLine';
 import { parseNumberLineFromText } from '../../utils/numberLineParser';
 import ChallengeSketchBoard from './ChallengeSketchBoard';
 import { db } from '../../firebase/config';
-import { collection, addDoc, serverTimestamp, doc, setDoc, increment } from 'firebase/firestore';
+import { collection, serverTimestamp, doc, setDoc, increment } from 'firebase/firestore';
+import { writeWithMedia } from '../../utils/submissionMedia';
 import { fetchQuestionsByIds } from '../../services/dailyAssignmentService';
 import { applyLiveContent, liveLookupIds, REVIEW_LIVE_FIELDS } from '../../utils/liveQuestionContent';
 
@@ -45,17 +47,18 @@ import {
   getNoteCount,
   getNextDueAt,
   nextReviewPhrase,
-  generateTwin,
   recordResult,
   recordTwinResult,
   setMistakeTag,
   markSecretNoteCaughtUp,
   pruneUngradable,
+  canGrade,
   canTwin,
   slimQuestion,
   getRawNote,
   replaceNote,
 } from '../../utils/secretNote';
+import { generateTwin } from '../../utils/secretNoteTwin';
 import { syncSecretNoteBlocklist } from '../../utils/secretNoteBlocklist';
 import { parseHintSteps } from '../../utils/hintSteps';
 import { tryAwardSecretNoteClearBonus } from '../../services/secretNoteBonusService';
@@ -64,7 +67,9 @@ import { pullRemoteNoteIfNewer, pushLocalNote } from '../../services/secretNoteS
 // Build a preview-only queue straight from teacher-supplied questions — same
 // item shape as addMistakes() (secretNote.js) so rendering/grading paths
 // never notice the difference, but nothing here touches localStorage.
-const buildPreviewQueue = (questions) => (questions || []).map((q, i) => ({
+// Same gate as addMistakes: a teacher-marked question never reaches a student's notebook, so the
+// teacher preview must not show it as a typed-answer card either.
+const buildPreviewQueue = (questions) => (questions || []).filter(canGrade).map((q, i) => ({
   question: { ...slimQuestion(q), id: q.id || q.question || q.text || `preview-${i}` },
   addedAt: Date.now(),
   sourceDate: new Date().toLocaleDateString('en-CA'),
@@ -696,7 +701,7 @@ const SecretNoteView = ({ kind, uid, user, studentProfile, studentName, onClose,
       try {
         canvasImage = await canvasRef.current?.exportImage?.({ force: true });
       } catch { /* canvas optional */ }
-      await addDoc(collection(db, 'reports'), {
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: uid,
         studentName: studentName || user?.displayName || user?.email || 'Student',
         source: 'secret_note',
@@ -723,7 +728,7 @@ const SecretNoteView = ({ kind, uid, user, studentProfile, studentName, onClose,
         message: reviewMsg.trim() || 'Secret Note review request',
         status: 'open',
         createdAt: serverTimestamp(),
-      });
+      }));
       setReviewSentIds((ids) => [...ids, question.id]);
       setReviewOpen(false);
       setReviewMsg('');
@@ -746,6 +751,23 @@ const SecretNoteView = ({ kind, uid, user, studentProfile, studentName, onClose,
   };
 
   // Empty notebook — either nothing saved, or only future-scheduled reviews.
+  if (phase === 'empty' && isPreview) {
+    return (
+      <NoteShell {...shellProps} subtitle="Preview">
+        <div className="sn__card sn__center">
+          <div className="sn__big-emoji">📝</div>
+          <h2 className="sn__h2">Not in Secret Note</h2>
+          <p className="sn__muted">
+            Your teacher marks this question, so it is never saved to Secret Note. Students submit their working for teacher review instead.
+          </p>
+          <button className="sn__btn sn__btn--primary" style={{ background: headerGradient }} onClick={onClose}>
+            Back <ArrowRight size={16} />
+          </button>
+        </div>
+      </NoteShell>
+    );
+  }
+
   if (phase === 'empty') {
     const scheduledOnly = savedTotal > 0;
     const whenBack = nextReviewPhrase(getNextDueAt(kind, uid));

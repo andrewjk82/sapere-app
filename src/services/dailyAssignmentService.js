@@ -6,7 +6,7 @@ import {
   serverTimestamp,
   setDoc,
   deleteDoc,
-} from "../firebase/firestoreWrapper";
+} from "firebase/firestore";
 import { readChapterIndex } from "./questionIndexService";
 import { getQuestionsByIds as cdnByIds } from "./contentLoader";
 import { db } from "../firebase/config";
@@ -18,6 +18,8 @@ import {
 } from "./questionGenerator";
 import { localCache } from "./localCacheService";
 import { pickPrepAssignment } from "../utils/prepAssignment";
+import { canGrade } from "../utils/secretNote";
+import { retryOnTimeout, shareInFlight } from "../utils/withTimeout";
 import {
   getYearNumber,
   normalizeYearLabel,
@@ -34,6 +36,60 @@ const DEFAULT_BLUEPRINT = getQuestionBlueprint(DEFAULT_YEAR, DEFAULT_CHAPTER_ID)
 const ASSIGNMENT_CACHE_VERSION = 1;
 
 const getDateKey = (date = new Date()) => date.toLocaleDateString("en-CA");
+
+// sync_meta/questions changes at most once a day (the off-peak cron bumps membershipVersion when the published
+// question set changes), yet every Daily Practice start and every next-day prep re-read it. Keep the last answer
+// for a while, on this device, and never wait long for it: a stale counter only delays a pool rebuild, while a
+// read that hangs on bad Wi-Fi used to hold the "Loading…" screen until the 45s timeout.
+const SYNC_META_CACHE_KEY = "sync-meta-questions:v1";
+const SYNC_META_TTL_MS = 15 * 60 * 1000;
+const SYNC_META_READ_TIMEOUT_MS = 6000;
+let syncMetaMemo = null; // { data, at }
+
+const readCachedSyncMeta = () => {
+  if (syncMetaMemo) return syncMetaMemo;
+  const stored = localCache.get(SYNC_META_CACHE_KEY);
+  if (stored && typeof stored === "object" && stored.data) syncMetaMemo = stored;
+  return syncMetaMemo;
+};
+
+export const readQuestionsSyncMeta = async ({ maxAgeMs = SYNC_META_TTL_MS } = {}) => {
+  const cached = readCachedSyncMeta();
+  if (cached && Date.now() - Number(cached.at || 0) < maxAgeMs) return cached.data;
+  try {
+    const snap = await Promise.race([
+      getDoc(doc(db, "sync_meta", "questions")),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), SYNC_META_READ_TIMEOUT_MS)),
+    ]);
+    const data = snap?.exists() ? snap.data() : {};
+    // Only the version counters are needed — don't park anything else in localStorage.
+    const slim = { version: data.version ?? null, membershipVersion: data.membershipVersion ?? null };
+    syncMetaMemo = { data: slim, at: Date.now() };
+    localCache.set(SYNC_META_CACHE_KEY, syncMetaMemo);
+    return slim;
+  } catch {
+    return cached?.data || {};
+  }
+};
+
+// Daily assignments are cached per date and were never cleaned up, so a device used for months kept every past
+// day's full question set in localStorage. Once that fills the quota, Firestore's multi-tab manager (also
+// localStorage-backed) throws an internal assertion and Daily Challenge / Secret Note spin forever.
+export const pruneStaleDailyAssignmentCache = (uid, keepDateKeys = [getDateKey()]) => {
+  if (typeof window === "undefined" || !uid) return;
+  try {
+    const keep = new Set(keepDateKeys.map((d) => `sapere-cache:${getDailyAssignmentCacheKey(uid, d)}`));
+    Object.keys(window.localStorage)
+      .filter((k) => k.startsWith("sapere-cache:daily-assignment:") && !keep.has(k))
+      .forEach((k) => window.localStorage.removeItem(k));
+  } catch { /* cache only */ }
+};
+
+// A Firestore write promise only settles on server acknowledgement — on a stalled connection it never does. The
+// persistent cache queues the write and sends it when the connection recovers, so the screen must not wait for it.
+const writeInBackground = (promise, label) => {
+  Promise.resolve(promise).catch((e) => console.warn(`[dailyAssignment] ${label} write failed (non-fatal):`, e?.code || e));
+};
 
 // Recursively strips `undefined` values — Firestore's setDoc/updateDoc reject
 // them ("Unsupported field value: undefined"). Generated questions sometimes
@@ -532,7 +588,7 @@ const fetchRecentlySeenQuestionIds = async (uid) => {
   const seen = new Set();
   if (!uid) return seen;
   try {
-    const snap = await getDoc(seenQuestionsRef(uid));
+    const snap = await retryOnTimeout(() => getDoc(seenQuestionsRef(uid)));
     if (!snap.exists()) return seen;
     (snap.data().questionIds || []).forEach((id) => seen.add(String(id)));
   } catch {
@@ -605,7 +661,7 @@ const HSC_PAST_PAPER_POOL_REF = doc(db, "sync_meta", "hsc_past_paper_pool");
 // main draw so a student doesn't keep re-seeing the same trial-paper question.
 const fetchHscPastPaperQuestions = async (uid, count, excludeIds = new Set()) => {
   try {
-    const poolSnap = await getDoc(HSC_PAST_PAPER_POOL_REF);
+    const poolSnap = await retryOnTimeout(() => getDoc(HSC_PAST_PAPER_POOL_REF));
     if (!poolSnap.exists()) return [];
     const allIds = poolSnap.data().ids || [];
     if (allIds.length === 0) return [];
@@ -628,6 +684,37 @@ const fetchHscPastPaperQuestions = async (uid, count, excludeIds = new Set()) =>
     console.warn("fetchHscPastPaperQuestions failed (non-critical):", err?.code || err);
     return [];
   }
+};
+
+// Year 1-4 banks are thin on multiple choice, so what the pool cannot supply is made procedurally. Year 5+ stay
+// bank-only. Adds to `questions` and `usedIds`; returns how many it made.
+const addGeneratedQuestions = (targets, questions, usedIds, questionCount) => {
+  const generationYears = targets.assignedYears.filter((y) => getYearNumber(y) < 5);
+  if (generationYears.length === 0 || questions.length >= questionCount) return 0;
+  const need = questionCount - questions.length;
+  const difficulties = ["easy", "medium", "hard"];
+  const maxAttempts = need * 6 + 6;
+  let generatedCount = 0;
+  for (let attempt = 0; attempt < maxAttempts && generatedCount < need; attempt += 1) {
+    let generated;
+    try {
+      generated = generateQuestion({
+        year: generationYears,
+        course: targets.assignedCourses,
+        assignedChapters: targets.assignedChapters,
+        assignedTopics: targets.assignedTopics,
+      }, difficulties[generatedCount % difficulties.length]);
+    } catch (err) {
+      console.warn("Daily question generation failed:", err?.message || err);
+      break;
+    }
+    const withId = correctQuestionAnswer({ ...generated, id: hashGeneratedQuestion(generated) });
+    if (usedIds.has(String(withId.id))) continue;
+    usedIds.add(String(withId.id));
+    questions.push(withId);
+    generatedCount += 1;
+  }
+  return generatedCount;
 };
 
 const buildQuestionsForStudent = async (studentProfile, questionCount, uid, membershipVersion) => {
@@ -729,32 +816,7 @@ const buildQuestionsForStudent = async (studentProfile, questionCount, uid, memb
   // Top up any remaining shortfall with procedural generation for Year 1–4 only.
   // Year 5+ stay seed-only (pool top-up above is their fill path).
   // Primary (Y1–4) bank is thin on MCQs — without this, students get 0 questions.
-  const generationYears = targets.assignedYears.filter((y) => getYearNumber(y) < 5);
-  let generatedCount = 0;
-  if (generationYears.length > 0 && questions.length < questionCount) {
-    const need = questionCount - questions.length;
-    const difficulties = ["easy", "medium", "hard"];
-    const maxAttempts = need * 6 + 6;
-    for (let attempt = 0; attempt < maxAttempts && generatedCount < need; attempt += 1) {
-      let generated;
-      try {
-        generated = generateQuestion({
-          year: generationYears,
-          course: targets.assignedCourses,
-          assignedChapters: targets.assignedChapters,
-          assignedTopics: targets.assignedTopics,
-        }, difficulties[generatedCount % difficulties.length]);
-      } catch (err) {
-        console.warn("Daily question generation failed:", err?.message || err);
-        break;
-      }
-      const withId = correctQuestionAnswer({ ...generated, id: hashGeneratedQuestion(generated) });
-      if (usedIds.has(String(withId.id))) continue;
-      usedIds.add(String(withId.id));
-      questions.push(withId);
-      generatedCount += 1;
-    }
-  }
+  const generatedCount = addGeneratedQuestions(targets, questions, usedIds, questionCount);
 
   // ── HSC past-paper add-on (teacher-controlled, additive to questionCount) ──
   // These questions live under exam:* chapters, which aren't part of any
@@ -809,11 +871,7 @@ export const createDailyAssignment = async ({
   // assignment to detect future content edits; `membershipVersion` (add/delete)
   // feeds the practice_pool signature so the pool rebuilds ONLY when the set of
   // question IDs changed — not on every content edit.
-  let syncData = presetSyncData;
-  if (!syncData) {
-    const syncMetaSnap = await getDoc(doc(db, "sync_meta", "questions")).catch(() => null);
-    syncData = syncMetaSnap?.exists() ? syncMetaSnap.data() : {};
-  }
+  const syncData = presetSyncData || await readQuestionsSyncMeta();
   const questionsVersion = syncData.version || 0;
   const membershipVersion = syncData.membershipVersion ?? questionsVersion;
 
@@ -843,10 +901,69 @@ export const createDailyAssignment = async ({
     updatedAt: serverTimestamp(),
   };
 
-  await setDoc(doc(db, "users", uid, "daily_assignments", dateKey), stripUndefined(assignment), { merge: false });
   const cacheValue = { ...assignment, updatedAt: null, savedAt: Date.now() };
   localCache.set(getDailyAssignmentCacheKey(uid, dateKey), cacheValue);
+  writeInBackground(setDoc(doc(db, "users", uid, "daily_assignments", dateKey), stripUndefined(assignment), { merge: false }), "assignment");
   return cacheValue;
+};
+
+// ── Extra rounds ─────────────────────────────────────────────────────────────
+// A round is built with no Firestore reads beyond the pool document (see pickExtraRoundPoolIds); the questions come
+// from the published content files. Only machine-marked questions: extra rounds never add to the teacher's marking.
+const extraRoundSeenKey = (uid) => `extra-round-seen:${uid}`;
+const extraRoundSeenToday = (uid, dateKey) => {
+  const seen = localCache.get(extraRoundSeenKey(uid));
+  return seen?.date === dateKey ? seen.ids || [] : [];
+};
+
+// Today's questions, tomorrow's prepared set when this device has it, and everything already shown in extra rounds today.
+const extraRoundExcludeIds = (uid, dateKey) => [
+  ...(localCache.get(getDailyAssignmentCacheKey(uid, dateKey))?.questionIds || []),
+  ...(localCache.get(`next-daily-assignment:${uid}`)?.questionIds || []),
+  ...extraRoundSeenToday(uid, dateKey),
+].map(String);
+
+// `used` collects every id looked at; `accept` can refuse more questions than the usual checks do.
+const drawFromPool = async ({ uid, studentProfile, questionCount, used, accept = () => true }) => {
+  const { pickExtraRoundPoolIds } = await import("./practicePoolService");
+  const targets = buildDailyTargets(studentProfile);
+  const years = new Set(targets.assignedYears.map(getYearNumber));
+  const isPrimary = targets.assignedYears.some((y) => getYearNumber(y) < 5);
+  const usable = (d) => Boolean(d) && d.isActive !== false && Boolean(d.year) && years.has(getYearNumber(d.year))
+    && canGrade(d) && (!isPrimary || (Array.isArray(d.options) && d.options.length >= 2));
+
+  const questions = [];
+  for (let round = 0; round < 4 && questions.length < questionCount; round += 1) {
+    const ids = await pickExtraRoundPoolIds(uid, { excludeIds: [...used], count: questionCount - questions.length + 5 });
+    if (ids.length === 0) break;
+    ids.forEach((id) => used.add(String(id)));
+    const docs = await fetchQuestionsByIds(ids);
+    docs.filter(usable).map((d) => correctQuestionAnswer(slimQuestion(d))).filter(accept)
+      .slice(0, questionCount - questions.length).forEach((q) => questions.push(q));
+  }
+  addGeneratedQuestions(targets, questions, used, questionCount);
+  return questions;
+};
+
+// One Daily Practice set to keep on the device for offline mode (offlineSetsService).
+export const buildOfflineSet = async ({ uid, studentProfile, questionCount, excludeIds = [], accept }) => {
+  const { ensurePracticePool } = await import("./practicePoolService");
+  const sync = await readQuestionsSyncMeta();
+  await ensurePracticePool(uid, studentProfile, sync.membershipVersion ?? (sync.version || 0));
+  const used = new Set([...extraRoundExcludeIds(uid, getDateKey()), ...excludeIds.map(String)]);
+  return shuffle((await drawFromPool({ uid, studentProfile, questionCount, used, accept })).filter(accept));
+};
+
+export const buildExtraRound = async ({ uid, studentProfile, questionCount = 10, sessionIds = [] }) => {
+  const dateKey = getDateKey();
+  const used = new Set([...extraRoundExcludeIds(uid, dateKey), ...sessionIds.map(String)]);
+  const questions = await drawFromPool({ uid, studentProfile, questionCount, used });
+
+  localCache.set(extraRoundSeenKey(uid), {
+    date: dateKey,
+    ids: [...extraRoundSeenToday(uid, dateKey), ...questions.map((q) => String(q.id))],
+  });
+  return shuffle(questions);
 };
 
 export const prepareNextDailyAssignment = async ({
@@ -856,8 +973,7 @@ export const prepareNextDailyAssignment = async ({
 }) => {
   if (!uid) throw new Error("Daily assignment prep requires a user id.");
   const resolvedQuestionCount = Math.max(1, Math.min(50, Number(questionCount || studentProfile?.dailyQuestionCount || 10)));
-  const syncMetaSnap = await getDoc(doc(db, "sync_meta", "questions")).catch(() => null);
-  const syncData = syncMetaSnap?.exists() ? syncMetaSnap.data() : {};
+  const syncData = await readQuestionsSyncMeta();
   const questionsVersion = syncData.version || 0;
   const membershipVersion = syncData.membershipVersion ?? questionsVersion;
   const { questions, source } = await buildQuestionsForStudent(studentProfile, resolvedQuestionCount, uid, membershipVersion);
@@ -897,27 +1013,61 @@ export const prepareNextDailyAssignment = async ({
   return cacheValue;
 };
 
-export const fetchOrCreateDailyAssignment = async ({
+// Starts under way, by student + day + scope. When the 45s start guard gives up, the work behind it is still
+// running; a second tap used to start the whole thing again beside it (same reads, two transactions fighting over
+// the pool document). It now joins the run already going, so a slow first load carries on instead of starting over.
+const assignmentsInFlight = new Map();
+
+export const fetchOrCreateDailyAssignment = (args = {}) => {
+  const { uid, studentProfile, dateKey = getDateKey(), questionCount } = args;
+  if (!uid) return Promise.reject(new Error("Daily assignment requires a user id."));
+  const count = Math.max(1, Math.min(50, Number(questionCount || studentProfile?.dailyQuestionCount || 10)));
+  const key = `${uid}|${dateKey}|${count}|${getCurriculumSignature(studentProfile)}`;
+  return shareInFlight(assignmentsInFlight, key, () => loadDailyAssignment(args));
+};
+
+const loadDailyAssignment = async ({
   uid,
   studentProfile,
   dateKey = getDateKey(),
   questionCount,
 }) => {
-  if (!uid) throw new Error("Daily assignment requires a user id.");
   const expectedQuestionCount = Math.max(1, Math.min(50, Number(questionCount || studentProfile?.dailyQuestionCount || 10)));
   const expectedSignature = getCurriculumSignature(studentProfile);
   const cacheKey = getDailyAssignmentCacheKey(uid, dateKey);
   const cached = localCache.get(cacheKey);
+  pruneStaleDailyAssignmentCache(uid, [dateKey]);
+
+  // Cache-first: today's assignment was already built (or started) on this device for exactly this curriculum
+  // and question count → use it, with zero Firestore reads and no network wait. A teacher config change alters
+  // the curriculum signature (and StudentDetail drops this cache key), so it still falls through to regenerate.
+  if (
+    cached
+    && cached.date === dateKey
+    && Array.isArray(cached.questions)
+    && cached.questions.length > 0
+    && (
+      cached.status === "started"
+      || cached.status === "completed"
+      || (
+        cached.status === "open"
+        && Number(cached.requestedQuestionCount || cached.questionCount || 0) === expectedQuestionCount
+        && cached.curriculumSignature === expectedSignature
+      )
+    )
+  ) {
+    return cached;
+  }
 
   // Fetch the latest question-bank versions so we can detect structural changes.
   // membershipVersion bumps only on question add/delete (pool must rebuild).
   // contentVersion bumps on content edits (solutionSteps, LaTeX etc.) — does NOT
   // trigger assignment regeneration, so editing questions doesn't cost every student a re-gen.
-  const [assignmentSnap, syncMetaSnap] = await Promise.all([
-    getDoc(doc(db, "users", uid, "daily_assignments", dateKey)),
-    getDoc(doc(db, "sync_meta", "questions")),
+  const [assignmentSnap, syncData] = await Promise.all([
+    // Asked again if there is no answer in 8s — a stalled read never recovers by waiting on it.
+    retryOnTimeout(() => getDoc(doc(db, "users", uid, "daily_assignments", dateKey))),
+    readQuestionsSyncMeta(),
   ]);
-  const syncData = syncMetaSnap.exists() ? syncMetaSnap.data() : {};
   // membershipVersion tracks add/delete only. Prefer it over content `version`
   // so pure text/option edits do not force every open assignment to regenerate
   // (and every practice_pool to rebuild). Fall back to version only for legacy
@@ -993,8 +1143,8 @@ export const fetchOrCreateDailyAssignment = async ({
   const yesterday = new Date(`${dateKey}T12:00:00`);
   yesterday.setDate(yesterday.getDate() - 1);
   const [prepRead, prevRead] = await Promise.all([
-    getDoc(doc(db, "users", uid, "daily_assignments", "next_prep")).then((s) => ({ s }), () => ({ failed: true })),
-    getDoc(doc(db, "users", uid, "daily_assignments", getDateKey(yesterday))).then((s) => s, () => null),
+    retryOnTimeout(() => getDoc(doc(db, "users", uid, "daily_assignments", "next_prep"))).then((s) => ({ s }), () => ({ failed: true })),
+    retryOnTimeout(() => getDoc(doc(db, "users", uid, "daily_assignments", getDateKey(yesterday)))).then((s) => s, () => null),
   ]);
   const picked = pickPrepAssignment({
     serverPrep: prepRead.s?.exists() ? { id: prepRead.s.id, ...prepRead.s.data() } : null,
@@ -1023,17 +1173,14 @@ export const fetchOrCreateDailyAssignment = async ({
       updatedAt: serverTimestamp(),
     };
     
-    // Save to today's dateKey
-    await setDoc(doc(db, "users", uid, "daily_assignments", dateKey), stripUndefined(stampedAssignment), { merge: false });
-    
-    // Cleanup the prep data
-    await deleteDoc(doc(db, "users", uid, "daily_assignments", "next_prep")).catch(() => {});
-    localCache.remove(prepCacheKey);
-    
-    // Cache the active assignment
+    // Cache the active assignment, then save it to today's dateKey and drop the prep doc. The writes are
+    // queued in order by the Firestore client; the student doesn't wait for the server to acknowledge them.
     const cacheValue = { ...stampedAssignment, updatedAt: null, savedAt: Date.now() };
     localCache.set(cacheKey, cacheValue);
-    
+    localCache.remove(prepCacheKey);
+    writeInBackground(setDoc(doc(db, "users", uid, "daily_assignments", dateKey), stripUndefined(stampedAssignment), { merge: false }), "stamped prep");
+    writeInBackground(deleteDoc(doc(db, "users", uid, "daily_assignments", "next_prep")), "prep cleanup");
+
     return cacheValue;
   }
 
@@ -1051,26 +1198,28 @@ export const fetchOrCreateDailyAssignment = async ({
 
 export const markDailyAssignmentStarted = async (uid, dateKey = getDateKey()) => {
   if (!uid) return;
+  // Local cache first: if the server write stalls, this device still knows the assignment is started.
+  const cacheKey = getDailyAssignmentCacheKey(uid, dateKey);
+  const cached = localCache.get(cacheKey);
+  if (cached) localCache.set(cacheKey, { ...cached, status: "started", startedAt: new Date().toISOString() });
   await setDoc(doc(db, "users", uid, "daily_assignments", dateKey), {
     status: "started",
     startedAt: new Date().toISOString(),
     updatedAt: serverTimestamp(),
   }, { merge: true });
-  const cacheKey = getDailyAssignmentCacheKey(uid, dateKey);
-  const cached = localCache.get(cacheKey);
-  if (cached) localCache.set(cacheKey, { ...cached, status: "started", startedAt: new Date().toISOString() });
 };
 
-export const markDailyAssignmentCompleted = async (uid, dateKey = getDateKey()) => {
+export const queueDailyAssignmentCompleted = (batch, uid, dateKey = getDateKey()) => {
   if (!uid) return;
-  await setDoc(doc(db, "users", uid, "daily_assignments", dateKey), {
+  // Local cache first: if the server write stalls, this device still knows the assignment is completed.
+  const cacheKey = getDailyAssignmentCacheKey(uid, dateKey);
+  const cached = localCache.get(cacheKey);
+  if (cached) localCache.set(cacheKey, { ...cached, status: "completed", completedAt: new Date().toISOString() });
+  batch.set(doc(db, "users", uid, "daily_assignments", dateKey), {
     status: "completed",
     completedAt: new Date().toISOString(),
     updatedAt: serverTimestamp(),
   }, { merge: true });
-  const cacheKey = getDailyAssignmentCacheKey(uid, dateKey);
-  const cached = localCache.get(cacheKey);
-  if (cached) localCache.set(cacheKey, { ...cached, status: "completed", completedAt: new Date().toISOString() });
 };
 
 export const getDefaultDailyBlueprint = () => DEFAULT_BLUEPRINT;

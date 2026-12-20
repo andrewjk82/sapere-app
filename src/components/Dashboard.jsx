@@ -1,6 +1,8 @@
+import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Check, Trophy, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, FileText } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle, Video } from 'lucide-react';
+import { meetLinkOf } from '../utils/meetLink';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -8,11 +10,13 @@ import { useToast } from '../context/ToastContext';
 import { useAdminFeed } from '../context/AdminFeedContext';
 import { useProfile } from '../context/ProfileContext';
 import { db } from '../firebase/config';
-import { doc, onSnapshot, setDoc, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
+import { subscribeStudentSessions } from '../services/studentSessionsService';
+import { hasRecentPractice, recentPracticeDay } from '../utils/recentPractice';
+import { doc, onSnapshot, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
+import { useWithMedia } from '../utils/submissionMedia';
 import { gradeSubmission } from '../services/gradingService';
 import { localCache } from '../services/localCacheService';
 
-import AvatarPickerModal from './AvatarPickerModal';
 import AnnotationModal from './AnnotationModal';
 import AdminDashboard from './AdminDashboard';
 import ScheduleLessonModal from './ScheduleLessonModal';
@@ -23,13 +27,18 @@ import { upcomingExams, formatExamDate, formatExamTime } from '../utils/examCoun
 import { seedLeaderboardFromExistingData } from '../services/leaderboardService';
 import JourneyMapSnapshot from './JourneyMapSnapshot';
 import MedalShelf from './MedalShelf';
-import SprintDashboardCard from './sprint/SprintDashboardCard';
 import OnlineStudySessionCard from './OnlineStudySessionCard';
-import { getHomeworkItems, curriculumDocIdsForProfile } from '../utils/homework';
+import { getHomeworkItems, getHomeworkHistory, curriculumDocIdsForProfile } from '../utils/homework';
+import { loadHomeworkLocal } from '../utils/homeworkLocalStore';
+import { wrongQuestions, redoStoreUid, redoRemaining, OPEN_REDO_FLAG } from '../utils/homeworkRedo';
 import { findTopicAfter } from '../utils/lessonTopics';
 import { loadTopicWriting, mergeNoteDates, pickLastLessonTopics } from '../utils/lessonWriting';
 import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
-import { loadLastStudy, continueCaption, requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
+import { requestContinueStudy, requestOpenTopic, loadLastStudy, continueCaption, openedSinceLesson } from '../utils/lastStudy';
+import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
+import { requestPlanStart } from '../utils/planStart';
+import DailyBingoCard from './DailyBingoCard';
+import TodayChecklist from './TodayChecklist';
 
 // 카드에 마우스를 올리면 살짝 떠오르는 hover 효과 (Journey Map 카드와 동일한 느낌).
 const liftHover = {
@@ -37,55 +46,25 @@ const liftHover = {
   onMouseLeave: (e) => { e.currentTarget.style.transform = ''; },
 };
 
-// Student "Today's plan" checklist — sits where the big dream-image hero used to.
-const TodayPlanCard = ({ items }) => {
-  const tracked = items.filter((i) => i.done !== null);
-  const doneCount = tracked.filter((i) => i.done).length;
-  const pct = tracked.length ? Math.round((doneCount / tracked.length) * 100) : 0;
-  return (
-    <div style={{ height: '100%', boxSizing: 'border-box', background: '#fff', borderRadius: '28px', padding: '28px', border: '1px solid #f1f5f9', boxShadow: '0 15px 35px rgba(0,0,0,0.06)', display: 'flex', flexDirection: 'column' }}>
-      <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap', marginBottom: '20px' }}>
-        <h2 style={{ margin: 0, fontFamily: "'Poppins', sans-serif", fontSize: '1.6rem', fontWeight: 800, color: '#0f172a' }}>Today&apos;s plan</h2>
-        <span style={{ fontSize: '0.95rem', fontWeight: 700, color: '#475569' }}>{doneCount} of {tracked.length} done</span>
-      </div>
-      <div style={{ height: 8, borderRadius: 999, background: '#eef2ff', marginBottom: '22px', overflow: 'hidden' }}>
-        <div style={{ width: `${pct}%`, height: '100%', background: '#4f46e5', borderRadius: 999, transition: 'width 0.35s ease' }} />
-      </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', flex: 1 }}>
-        {items.map(({ key, icon: Icon, title, sub, cta, done, onClick }) => (
-          <button
-            key={key}
-            type="button"
-            onClick={onClick}
-            {...liftHover}
-            style={{ flex: 1, display: 'flex', alignItems: 'center', gap: '18px', width: '100%', minHeight: '76px', padding: '14px 20px', borderRadius: '18px', border: '1px solid #e2e8f0', background: done ? '#f8fafc' : '#fff', cursor: 'pointer', textAlign: 'left', transition: 'transform 0.15s' }}
-          >
-            {done ? (
-              <span style={{ width: 32, height: 32, borderRadius: 999, background: '#4f46e5', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
-                <Check size={16} color="#fff" strokeWidth={3} />
-              </span>
-            ) : (
-              <span style={{ width: 32, height: 32, borderRadius: 999, border: '2px solid #cbd5e1', boxSizing: 'border-box', display: 'grid', placeItems: 'center', flexShrink: 0, color: '#64748b' }}>
-                {done === null && <Icon size={15} strokeWidth={2.4} />}
-              </span>
-            )}
-            <span style={{ flex: 1, minWidth: 0 }}>
-              <span style={{ display: 'block', fontWeight: 800, fontSize: '1.05rem', color: '#0f172a' }}>{title}</span>
-              <span style={{ display: 'block', fontSize: '0.85rem', color: '#475569', marginTop: 3, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{sub}</span>
-            </span>
-            <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#4338ca', flexShrink: 0 }}>{cta}</span>
-          </button>
-        ))}
-      </div>
-    </div>
-  );
+// Mon→Sun of the current week: [{ day, dateStr, isToday }].
+const buildPracticeWeekDays = (now = new Date()) => {
+  const DAY_LABELS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+  const dow = now.getDay(); // 0 = Sun
+  const mondayOffset = dow === 0 ? -6 : 1 - dow;
+  const todayStr = now.toLocaleDateString('en-CA');
+  return DAY_LABELS.map((day, i) => {
+    const d = new Date(now);
+    d.setDate(now.getDate() + mondayOffset + i);
+    const dateStr = d.toLocaleDateString('en-CA');
+    return { day, dateStr, isToday: dateStr === todayStr };
+  });
 };
 
-const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent, setActiveTab, onShowLeaderboard, onOpenJourneyMap, onNavigateToTraffic }) => {
+const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent, setActiveTab, onShowLeaderboard, onOpenJourneyMap }) => {
   const { user, isAdmin } = useAuth();
   const { showToast } = useToast();
   const { profile } = useProfile();
-  const [avatarOpen, setAvatarOpen] = useState(false);
+  const [studyRoomOn, setStudyRoomOn] = useState(false);
   const [showScheduleModal, setShowScheduleModal] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
@@ -94,59 +73,33 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const [selectedViewSession, setSelectedViewSession] = useState(null);
   const [lastSync, setLastSync] = useState(null);
   const [isSyncing, setIsSyncing] = useState(false);
-  const [dailyStats, setDailyStats] = useState([]);
   // Mon→Sun daily practice results for the dashboard bar chart.
   // [{ day, dateStr, score, total, completed, isToday }]
-  const [weekPractice, setWeekPractice] = useState([]);
+  const [legacyWeekPractice, setWeekPractice] = useState([]);
+  // Students whose users/{uid} already carries the recentPractice summary get the chart from the live profile —
+  // zero reads. Everyone else (until their first quiz after this shipped) keeps the 7 point reads below.
+  const summaryWeekPractice = useMemo(() => {
+    if (isAdmin || !hasRecentPractice(profile)) return null;
+    return buildPracticeWeekDays().map((w) => {
+      const e = recentPracticeDay(profile, 'daily', w.dateStr);
+      return e
+        ? { ...w, score: Number(e.score) || 0, total: Number(e.total) || 0, completed: e.completed === true }
+        : { ...w, score: 0, total: 0, completed: false };
+    });
+  }, [isAdmin, profile]);
+  const weekPractice = summaryWeekPractice || legacyWeekPractice;
   // Bumped when Daily Practice finishes so we re-fetch even within the same day.
   const [weekPracticeEpoch, setWeekPracticeEpoch] = useState(0);
   const { pendingGrading: feedPendingGrading } = useAdminFeed();
   const pendingGrading = useMemo(() => feedPendingGrading.slice(0, 5), [feedPendingGrading]);
-  const [selectedGradingItem, setSelectedGradingItem] = useState(null);
+  const [selectedGradingItemNoMedia, setSelectedGradingItem] = useState(null);
+  const selectedGradingItem = useWithMedia('grading_queue', selectedGradingItemNoMedia);
   const [gradeComment, setGradeComment] = useState('');
   const [annotatingItem, setAnnotatingItem] = useState(null);
   const [isImporting, setIsImporting] = useState(false);
   const [importDone, setImportDone] = useState(false);
   const [isSeedingLeaderboard, setIsSeedingLeaderboard] = useState(false);
   const [isRefreshing, setIsRefreshing] = useState(false);
-
-  // Fetch student daily stats for insights. Stat docs are heavy (full question
-  // arrays) and insights only change when a new challenge is submitted, so
-  // read once per day per device (date-keyed cache) instead of subscribing.
-  useEffect(() => {
-    if (!user?.uid || isAdmin) return undefined;
-    const today = new Date().toLocaleDateString('en-CA');
-    const cacheKey = `dashboard-insights-${user.uid}`;
-    const cached = localCache.get(cacheKey);
-    if (cached?.date === today && Array.isArray(cached.stats)) {
-      setDailyStats(cached.stats);
-      return undefined;
-    }
-    let cancelled = false;
-    const statsQuery = query(
-      collection(db, 'users', user.uid, 'daily_stats'),
-      orderBy('timestamp', 'desc'),
-      limit(7)
-    );
-    getDocs(statsQuery).then((snap) => {
-      if (cancelled) return;
-      // Keep only the fields learningInsights reads — full stat docs carry
-      // question arrays/sketches too large for the localStorage cache.
-      const stats = snap.docs.map((d) => {
-        const data = d.data();
-        return {
-          id: d.id,
-          userAnswers: data.userAnswers,
-          questions: Array.isArray(data.questions)
-            ? data.questions.map((q) => ({ type: q?.type, answer: q?.answer }))
-            : data.questions,
-        };
-      });
-      setDailyStats(stats);
-      localCache.set(cacheKey, { date: today, stats });
-    }).catch((err) => console.warn('insights stats fetch failed:', err?.code || err));
-    return () => { cancelled = true; };
-  }, [user?.uid, isAdmin]);
 
   // Live-refresh: when Daily Practice finishes, patch today's bar immediately
   // and bump epoch so we re-read from Firestore (truth) in the background.
@@ -177,23 +130,12 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   // 7 point-reads by doc id — no collection scan.
   // Cached for the calendar day, but invalidated when practice finishes
   // (see finishQuiz + weekPracticeEpoch).
+  const useWeekSummary = Boolean(summaryWeekPractice);
   useEffect(() => {
-    if (!user?.uid || isAdmin) return undefined;
+    if (!user?.uid || isAdmin || useWeekSummary) return undefined;
 
-    const DAY_LABELS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
     const now = new Date();
-    const dow = now.getDay(); // 0 = Sun
-    const mondayOffset = dow === 0 ? -6 : 1 - dow;
-    const weekDays = DAY_LABELS.map((day, i) => {
-      const d = new Date(now);
-      d.setDate(now.getDate() + mondayOffset + i);
-      const dateStr = d.toLocaleDateString('en-CA');
-      return {
-        day,
-        dateStr,
-        isToday: dateStr === now.toLocaleDateString('en-CA'),
-      };
-    });
+    const weekDays = buildPracticeWeekDays(now);
     const weekStart = weekDays[0].dateStr;
     const today = now.toLocaleDateString('en-CA');
     const cacheKey = `dashboard-week-practice-v1-${user.uid}`;
@@ -232,35 +174,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       }
     })();
     return () => { cancelled = true; };
-  }, [user?.uid, isAdmin, weekPracticeEpoch]);
-
-  const learningInsights = useMemo(() => {
-    if (dailyStats.length === 0) return [];
-    
-    const topicMistakes = {};
-    const topicTotals = {};
-    
-    dailyStats.forEach(stat => {
-      if (!stat.questions || !stat.userAnswers) return;
-      stat.questions.forEach((q, idx) => {
-        const type = q.type ? q.type.split('_').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ') : 'General';
-        topicTotals[type] = (topicTotals[type] || 0) + 1;
-        if (q.answer !== stat.userAnswers[idx]) {
-          topicMistakes[type] = (topicMistakes[type] || 0) + 1;
-        }
-      });
-    });
-    
-    const topics = Object.keys(topicTotals).map(type => ({
-      type,
-      mistakes: topicMistakes[type] || 0,
-      total: topicTotals[type],
-      errorRate: ((topicMistakes[type] || 0) / topicTotals[type]) * 100
-    }));
-    
-    topics.sort((a, b) => b.errorRate - a.errorRate);
-    return topics.filter(t => t.total >= 3 && t.errorRate > 0).slice(0, 3);
-  }, [dailyStats]);
+  }, [user?.uid, isAdmin, weekPracticeEpoch, useWeekSummary]);
 
   // ── Fetch Last Sync Info ──
   useEffect(() => {
@@ -316,28 +230,24 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
 
   useEffect(() => {
     if (!user?.uid || isAdmin) return undefined;
-    const qId = query(collection(db, 'sessions'), where('studentId', '==', user.uid));
-    const unsubId = onSnapshot(qId, (snap) => {
-      const docs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+    // Shared, date-windowed listener (services/studentSessionsService) — not the whole lesson history.
+    return subscribeStudentSessions(user.uid, (docs) => {
       setStudentSessions(docs);
       setSessionsLoading(false);
     }, (error) => {
-      console.warn("Dashboard session fetch error:", error.message);
+      console.warn("Dashboard session fetch error:", error?.message || error);
       setSessionsLoading(false);
     });
-    return () => unsubId();
   }, [user?.uid, isAdmin]);
 
   // Small "Continue" chip on the Next Lesson card: straight back to what was last studied (this browser only).
-  const continueLabel = useMemo(() => continueCaption(loadLastStudy(user?.uid)), [user?.uid]);
   const goContinueStudying = (e) => {
     e.stopPropagation();
     requestContinueStudy();
     setActiveTab?.('Curriculum');
   };
 
-  const nextLesson = useMemo(() => {
-    const now = new Date();
+  const lessons = useMemo(() => {
     const getTime = (s) => {
       try {
         if (!s.date || !s.startTime) return 0;
@@ -353,9 +263,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         return new Date(y, m - 1, d, hours, minutes).getTime();
       } catch (e) { return 0; }
     };
-    const sorted = [...studentSessions].sort((a, b) => getTime(a) - getTime(b));
-    return sorted.find(s => getTime(s) > now.getTime());
+    return studentSessions.map((s) => ({ s, at: getTime(s) })).sort((a, b) => a.at - b.at);
   }, [studentSessions]);
+  const nextLesson = useMemo(() => lessons.find((l) => l.at > Date.now())?.s, [lessons]);
+  // Join button: only for a lesson the teacher marked online. It stays up for 3 hours after the start time,
+  // because by then `nextLesson` has already moved on to the following lesson.
+  const joinLink = (() => {
+    const now = Date.now();
+    const live = lessons.find((l) => l.s.online === true && l.s.attendance !== 'cancelled' && l.at <= now && now - l.at < 3 * 60 * 60 * 1000);
+    const lesson = live?.s || (nextLesson?.online === true && nextLesson.attendance !== 'cancelled' ? nextLesson : null);
+    return meetLinkOf(lesson?.meetLink);
+  })();
 
   // Consecutive Daily Practice streak ending today (or yesterday if today
   // is still open). Computed from the Mon→Sun week bars we already load.
@@ -423,12 +341,21 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   // once completed (an open calc can still finish while the app is open).
   const calcEnabled = !isAdmin && profile?.calculationEnabled !== false;
   const calcCacheKey = `dashboard-calc-today-v1-${user?.uid}`;
-  const [calcToday, setCalcToday] = useState(() => {
+  const [legacyCalcToday, setCalcToday] = useState(() => {
     const cached = localCache.get(calcCacheKey);
     return cached?.date === new Date().toLocaleDateString('en-CA') && cached.completed ? cached : null;
   });
+  // From the live profile's recentPractice summary when present — no read at all.
+  const summaryCalcToday = useMemo(() => {
+    if (!calcEnabled || !hasRecentPractice(profile)) return null;
+    const today = new Date().toLocaleDateString('en-CA');
+    const e = recentPracticeDay(profile, 'calc', today);
+    return { date: today, completed: e?.completed === true, score: Number(e?.score) || 0, total: Number(e?.total) || 0 };
+  }, [calcEnabled, profile]);
+  const calcToday = summaryCalcToday || legacyCalcToday;
+  const useCalcSummary = Boolean(summaryCalcToday);
   useEffect(() => {
-    if (!user?.uid || !calcEnabled) return undefined;
+    if (!user?.uid || !calcEnabled || useCalcSummary) return undefined;
     const today = new Date().toLocaleDateString('en-CA');
     if (calcToday?.date === today && calcToday.completed) return undefined;
     let cancelled = false;
@@ -441,9 +368,40 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     }).catch((err) => console.warn('calc today fetch failed:', err?.code || err));
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- calcToday is only the cache short-circuit
-  }, [user?.uid, calcEnabled]);
+  }, [user?.uid, calcEnabled, useCalcSummary]);
 
-  // Today's plan rows: Daily Challenge, Daily Calculation, Homework, Exam Prep.
+  // A finished OC / Selective / Scholarship daily set ticks its row (the set's history is on this device).
+  const [specialTick, setSpecialTick] = useState(0);
+  useEffect(() => {
+    const refresh = () => setSpecialTick((n) => n + 1);
+    window.addEventListener('sapere:progress-updated', refresh);
+    return () => window.removeEventListener('sapere:progress-updated', refresh);
+  }, []);
+
+  // Checked homework with wrong questions the student has not redone yet ("Got it" answers are kept on this device).
+  const [redoLeft, setRedoLeft] = useState({ count: 0, sessionId: '' });
+  useEffect(() => {
+    if (isAdmin || !user?.uid) return undefined;
+    let cancelled = false;
+    const run = async () => {
+      const withWrong = getHomeworkHistory(studentSessions).filter((i) => i.status === 'checked' && i.wrongCount > 0);
+      let count = 0; let sessionId = '';
+      for (const i of withWrong) {
+        try {
+          const record = await loadHomeworkLocal(redoStoreUid(user.uid), i.sessionId);
+          const n = redoRemaining(wrongQuestions(i.marks, i.topics), record?.redoStatus || {});
+          if (n > 0) { count += n; if (!sessionId) sessionId = i.sessionId; }
+        } catch { /* unreadable local record: skip this homework */ }
+      }
+      if (!cancelled) setRedoLeft({ count, sessionId });
+    };
+    run();
+    window.addEventListener('focus', run);
+    return () => { cancelled = true; window.removeEventListener('focus', run); };
+  }, [isAdmin, user?.uid, studentSessions]);
+
+  // Today's plan rows: Daily Challenge, Daily Calculation, one daily set per OC / Selective / Scholarship the teacher
+  // switched on, Homework, Exam Prep.
   // `done: null` = not a once-a-day task (Exam Prep) → not counted in progress.
   const todayPlan = useMemo(() => {
     if (isAdmin) return [];
@@ -452,34 +410,54 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     const dailyDone = dailyToday?.completed === true;
     const rows = [{
       key: 'daily',
+      kind: 'must',
       icon: Zap,
       title: 'Daily Challenge',
       sub: dailyDone ? scoreText(dailyToday) : "Today's questions are ready",
       cta: dailyDone ? 'Done' : 'Start',
       done: dailyDone,
-      onClick: () => setActiveTab?.('Challenge'),
+      // Not done yet → straight into today's questions; done → the Daily Study page (history, review).
+      onClick: () => { if (!dailyDone) requestPlanStart('daily'); setActiveTab?.('Challenge'); },
     }];
     if (calcEnabled) {
       const calcDone = calcToday?.completed === true;
       rows.push({
         key: 'calc',
+        kind: 'must',
         icon: Calculator,
         title: 'Daily Calculation',
         sub: calcDone ? scoreText(calcToday) : 'A quick timed calculation round',
         cta: calcDone ? 'Done' : 'Start',
         done: calcDone,
-        onClick: () => setActiveTab?.('Challenge'),
+        onClick: () => { if (!calcDone) requestPlanStart('calc'); setActiveTab?.('Challenge'); },
       });
     }
+    dailySetExamsFor(profile).forEach((examId) => {
+      const setDone = user?.uid ? dailySetDoneToday(user.uid, examId) : false;
+      rows.push({
+        key: `special-${examId}`,
+        // The teacher switched this exam on for the student, so its daily set is one of today's tasks.
+        kind: 'must',
+        icon: examId === 'sch-acer' ? Award : Target,
+        title: `${dailySetFor(examId, profile).label} daily`,
+        sub: setDone ? 'Completed today' : "Today's set is ready",
+        cta: setDone ? 'Done' : 'Start',
+        done: setDone,
+        onClick: () => {
+          if (!setDone) requestPlanStart(`special:${examId}`);
+          try { sessionStorage.setItem(OPEN_DAILY_SET_KEY, examId); } catch { /* storage blocked: the set can be opened from the card */ }
+          setActiveTab?.('Challenge');
+        },
+      });
+    });
     const hwItems = getHomeworkItems(studentSessions);
     const pending = hwItems.filter(i => i.status === 'todo');
-    rows.push({
+    if (hwItems.length > 0) rows.push({
       key: 'homework',
+      kind: 'must',
       icon: PenLine,
-      title: pending.length > 0 ? `Homework — ${pending.length} to do` : 'Homework',
-      sub: pending.length > 0
-        ? pending.map(p => p.topics.map(t => t.label).join(', ')).join(' · ')
-        : (hwItems.length > 0 ? 'All handed in' : 'No homework right now'),
+      title: 'Homework',
+      sub: pending.length > 0 ? `${pending.length} to do` : 'All handed in',
       cta: pending.length > 0 ? 'Start' : 'Open',
       done: pending.length === 0,
       onClick: () => {
@@ -487,9 +465,23 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         setActiveTab?.('Challenge');
       },
     });
+    if (redoLeft.count > 0) rows.push({
+      key: 'homework-redo',
+      kind: 'must',
+      icon: PenLine,
+      title: 'Redo wrong homework',
+      sub: `${redoLeft.count} question${redoLeft.count === 1 ? '' : 's'} to redo`,
+      cta: 'Redo',
+      done: false,
+      onClick: () => {
+        try { sessionStorage.setItem(OPEN_REDO_FLAG, redoLeft.sessionId); } catch { /* storage blocked */ }
+        setActiveTab?.('Challenge');
+      },
+    });
     if (profile?.examPrepEnabled === true) {
       rows.push({
         key: 'exam-prep',
+        kind: 'extra',
         icon: Target,
         title: 'Exam Prep',
         sub: nextTermExam
@@ -497,11 +489,12 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
           : 'Practise exam-style questions',
         cta: 'Practise',
         done: null,
-        onClick: () => setActiveTab?.('ExamPrep'),
+        onClick: () => { requestPlanStart('exam-prep'); setActiveTab?.('ExamPrep'); },
       });
     }
     return rows;
-  }, [isAdmin, weekPractice, calcEnabled, calcToday, studentSessions, profile?.examPrepEnabled, nextTermExam, setActiveTab]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- specialTick only re-reads the daily sets' local history
+  }, [isAdmin, weekPractice, calcEnabled, calcToday, studentSessions, profile, user?.uid, specialTick, nextTermExam, setActiveTab, redoLeft]);
 
   // Next Lesson card buttons, from what the student wrote on this device: "Last lesson" = the topics
   // they wrote notes on during their most recent lesson day (e.g. 3A + 3B); the earliest one's worksheet
@@ -517,36 +510,48 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     listTopicNoteDates().then((dates) => { if (!cancelled) setNoteDates(dates); });
     return () => { cancelled = true; };
   }, [isAdmin, user?.uid]);
-  const lastLessonTopicIds = useMemo(() => {
-    if (isAdmin || !user?.uid) return [];
+  const lastLesson = useMemo(() => {
+    if (isAdmin || !user?.uid) return { topicIds: [], date: '' };
+    // The teacher's "Today covered" on the latest past lesson wins; the topics the student happened to write notes on
+    // (any year, any day) are only the fallback. Otherwise notes on an older-year topic send "This lesson" backwards.
+    const today = new Date().toLocaleDateString('en-CA');
+    const covered = studentSessions
+      .filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id && Array.isArray(s.learnedTopics) && s.learnedTopics.length > 0)
+      .sort((a, b) => b.date.localeCompare(a.date))[0];
+    const coveredIds = (covered?.learnedTopics || []).map((t) => t?.id).filter(Boolean);
+    if (coveredIds.length) return { topicIds: coveredIds, date: covered.date };
     const picked = pickLastLessonTopics(mergeNoteDates(loadTopicWriting(user.uid), noteDates), lessonDates);
-    return picked ? picked.topicIds : [];
-  }, [isAdmin, user?.uid, noteDates, lessonDates]);
+    return picked ? { topicIds: picked.topicIds, date: picked.date } : { topicIds: [], date: '' };
+  }, [isAdmin, user?.uid, noteDates, lessonDates, studentSessions, nextLesson?.id]);
+  const lastLessonTopicIds = lastLesson.topicIds;
+  // A topic the student opened themselves after that lesson day beats "the next topic" (e.g. revision
+  // homework recorded 5A–5F while the class is really up to 7G).
+  const openedTopic = useMemo(() => {
+    const record = isAdmin ? null : loadLastStudy(user?.uid);
+    return openedSinceLesson(record, lastLesson.date) ? record : null;
+  }, [isAdmin, user?.uid, lastLesson.date]);
   // Captions only — from the curriculum Curriculum already saved on this device (no reads).
   const cachedChapters = useMemo(() => curriculumDocIdsForProfile(profile || {})
     .map((docId) => localCache.get(`curriculum-doc:v1:${docId}`)?.chapters)
     .filter(Array.isArray), [profile]);
-  const lastLessonCaption = useMemo(() => {
-    if (lastLessonTopicIds.length === 0) return '';
-    const codes = new Map(cachedChapters.flat().flatMap((c) => c?.topics || []).map((t) => [t.id, t.code || t.title]));
-    const known = lastLessonTopicIds.map((id) => codes.get(id)).filter(Boolean);
-    return known.length === lastLessonTopicIds.length
-      ? known.join(', ')
-      : `${lastLessonTopicIds.length} topic${lastLessonTopicIds.length === 1 ? '' : 's'}`;
-  }, [lastLessonTopicIds, cachedChapters]);
   const thisLessonCaption = useMemo(() => {
+    if (openedTopic) return continueCaption(openedTopic);
     if (lastLessonTopicIds.length === 0) return '';
     for (const chapters of cachedChapters) {
       const hit = findTopicAfter(chapters, lastLessonTopicIds);
       if (hit) return hit.topic.code || hit.topic.title || '';
     }
     return 'Next topic';
-  }, [lastLessonTopicIds, cachedChapters]);
+  }, [openedTopic, lastLessonTopicIds, cachedChapters]);
   const openLessonTopic = (mode) => (e) => {
     e.stopPropagation();
     requestOpenTopic(lastLessonTopicIds, mode);
     setActiveTab?.('Curriculum');
   };
+
+  // The whole Next Lesson card opens "this lesson": the topic opened since the last lesson, else the one after the last covered.
+  const studentLessonLink = !isAdmin && Boolean(setActiveTab);
+  const goThisLesson = (e) => (!openedTopic && lastLessonTopicIds.length ? openLessonTopic('next')(e) : goContinueStudying(e));
 
   const getGreeting = () => {
     const hour = new Date().getHours();
@@ -564,26 +569,47 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         className="app-page"
       >
         {!isAdmin && (
-          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '16px' : '24px', margin: isMobile ? '0 0 16px' : '0 0 24px' }}>
-            <img
-              src={profile?.dreamImageUrl || 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format\u0026fit=crop\u0026q=80\u0026w=600'}
-              alt="My dream"
-              style={{ width: isMobile ? 88 : 128, height: isMobile ? 88 : 128, objectFit: 'cover', objectPosition: 'center top', borderRadius: isMobile ? '22px' : '28px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)' }}
-            />
+          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '16px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
+            <span aria-hidden="true" style={{ width: isMobile ? 46 : 68, height: isMobile ? 46 : 68, overflow: 'hidden', borderRadius: isMobile ? '14px' : '18px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
+              <Face hero={profile?.avatar} />
+            </span>
             <div style={{ minWidth: 0 }}>
-              <div style={{ fontSize: isMobile ? '0.75rem' : '0.85rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#475569' }}>{getGreeting()}</div>
-              <h1 style={{ fontFamily: "'Poppins', sans-serif", fontSize: isMobile ? '1.9rem' : '2.6rem', fontWeight: 900, margin: '2px 0 0', lineHeight: 1.1, color: '#0f172a', letterSpacing: '-0.02em', overflowWrap: 'anywhere' }}>
+              <div style={{ fontSize: isMobile ? '0.65rem' : '0.85rem', fontWeight: 700, letterSpacing: isMobile ? '0.08em' : '0.14em', textTransform: 'uppercase', color: '#475569', whiteSpace: 'nowrap' }}>{getGreeting()}</div>
+              <h1 style={{ fontFamily: "'Poppins', sans-serif", fontSize: isMobile ? '1.5rem' : '2.6rem', fontWeight: 900, margin: '2px 0 0', lineHeight: 1.1, color: '#0f172a', letterSpacing: '-0.02em', overflowWrap: 'anywhere' }}>
                 {userName}
               </h1>
+            </div>
+            <div style={{ marginLeft: 'auto', display: 'flex', gap: isMobile ? 6 : 14, flexDirection: 'row', flexWrap: 'nowrap', justifyContent: 'flex-end' }}>
+              <div title="Consecutive days of Daily Practice" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: isMobile ? '6px 10px' : '12px 22px', borderRadius: 999, background: '#fff7ed', border: '2px solid #fdba74' }}>
+                <span style={{ fontSize: isMobile ? '1.3rem' : '1.7rem', lineHeight: 1 }} aria-hidden="true">🔥</span>
+                <div>
+                  <div style={{ fontWeight: 900, fontSize: isMobile ? '0.9rem' : '1.5rem', lineHeight: 1, color: '#c2410c' }}>
+                    {isMobile ? practiceStreak : (practiceStreak > 0 ? `${practiceStreak} day${practiceStreak === 1 ? '' : 's'}` : 'Start today')}
+                  </div>
+                  <div style={{ display: isMobile ? 'none' : 'block', fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.1em', color: '#c2410c' }}>STREAK</div>
+                </div>
+              </div>
+              <div title="Total XP" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: isMobile ? '6px 10px' : '12px 22px', borderRadius: 999, background: '#fffbeb', border: '2px solid #fcd34d' }}>
+                <span style={{ fontSize: isMobile ? '1.3rem' : '1.7rem', lineHeight: 1 }} aria-hidden="true">⭐</span>
+                <div>
+                  <div style={{ fontWeight: 900, fontSize: isMobile ? '0.9rem' : '1.5rem', lineHeight: 1, color: '#92400e' }}>{(Number(profile?.totalXP) || 0).toLocaleString()}</div>
+                  <div style={{ display: isMobile ? 'none' : 'block', fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.1em', color: '#92400e' }}>XP</div>
+                </div>
+              </div>
             </div>
           </header>
         )}
         {!isAdmin && (
-          <div className="student-hero-container" style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(12, 1fr)', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'stretch' }}>
-            <div style={{ gridColumn: isMobile ? 'span 1' : 'span 7' }}>
-              <TodayPlanCard items={todayPlan} />
+          <div className="student-hero-container dash-split has-todo" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
+            {/* Must-do checklist on the left, Bingo in the centre, everything else on the right (one screen). */}
+            <TodayChecklist uid={user?.uid} planItems={todayPlan} />
+            <div className="dash-split__main">
+              <DailyBingoCard uid={user?.uid} profile={profile} planItems={todayPlan} studyRoomOn={studyRoomOn} setActiveTab={setActiveTab} showToast={showToast} compact={isMobile} />
             </div>
-            <div style={{ gridColumn: isMobile ? 'span 1' : 'span 5', display: 'flex', flexDirection: 'column', gap: isMobile ? '16px' : '20px', padding: 0 }}>
+            <div className="dash-split__side" style={{ display: 'grid', gap: isMobile ? '16px' : '18px', alignItems: 'start', padding: 0 }}>
+              <div id="sapere-study-room" className="dash-split__room">
+                <OnlineStudySessionCard onConfig={(c) => setStudyRoomOn(Boolean(c?.enabled && c?.zoomLink))} />
+              </div>
               {/* Journey Map snapshot */}
               <JourneyMapSnapshot
                 profile={profile}
@@ -593,14 +619,19 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
               {/* Journey Map / Next Lesson / Daily Practice share SIDE_CARD_H (156px) */}
               <div
-                data-press
-                {...liftHover}
-                onClick={() => nextLesson && setSelectedViewSession(nextLesson)}
+                // With a Join button inside, the card must not move on hover/press: taps on the link were lost.
+                data-press={joinLink ? undefined : true}
+                {...(joinLink ? {} : liftHover)}
+                onClick={studentLessonLink ? goThisLesson : () => nextLesson && setSelectedViewSession(nextLesson)}
+                role={studentLessonLink && !joinLink ? 'button' : undefined}
+                tabIndex={studentLessonLink ? 0 : undefined}
+                aria-label={studentLessonLink ? (thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum') : undefined}
+                onKeyDown={studentLessonLink ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goThisLesson(e); } } : undefined}
                 style={{
                   flex: '0 0 auto',
-                  height: 156,
+                  height: joinLink ? 'auto' : 156,
                   minHeight: 156,
-                  maxHeight: 156,
+                  maxHeight: joinLink ? 'none' : 156,
                   boxSizing: 'border-box',
                   background: 'linear-gradient(135deg, #6366f1, #8b5cf6)',
                   borderRadius: '28px',
@@ -609,7 +640,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   boxShadow: '0 15px 35px rgba(99,102,241,0.25)',
                   position: 'relative',
                   overflow: 'hidden',
-                  cursor: nextLesson ? 'pointer' : 'default',
+                  cursor: nextLesson || studentLessonLink ? 'pointer' : 'default',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'center',
@@ -624,34 +655,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}><Clock size={16} />{nextLesson.date} @ {nextLesson.startTime}</div>
                   </div>
                 ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
-                {!isAdmin && setActiveTab && (
-                  <div style={{ position: 'relative', display: 'flex', gap: 8, marginTop: 12 }}>
-                    <button
-                      type="button"
-                      disabled={lastLessonTopicIds.length === 0}
-                      onClick={openLessonTopic('first')}
-                      aria-label="Last lesson notes and PDF"
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 8, minHeight: 44, padding: '6px 12px', borderRadius: 14, background: 'rgba(255,255,255,0.16)', border: '1px solid rgba(255,255,255,0.3)', color: '#fff', cursor: lastLessonTopicIds.length ? 'pointer' : 'default', opacity: lastLessonTopicIds.length ? 1 : 0.6, textAlign: 'left' }}
-                    >
-                      <FileText size={18} style={{ flexShrink: 0 }} />
-                      <span style={{ minWidth: 0 }}>
-                        <span style={{ display: 'block', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>Last lesson notes</span>
-                        <span style={{ display: 'block', fontSize: '0.66rem', fontWeight: 600, color: 'rgba(255,255,255,0.8)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{lastLessonTopicIds.length ? `${lastLessonCaption} · Notes + PDF` : 'No lesson yet'}</span>
-                      </span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={lastLessonTopicIds.length ? openLessonTopic('next') : goContinueStudying}
-                      aria-label={thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum'}
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 8, minHeight: 44, padding: '6px 12px', borderRadius: 14, border: 0, background: 'rgba(255,255,255,0.95)', color: '#4f46e5', cursor: 'pointer', boxShadow: '0 2px 8px rgba(30,27,75,0.2)', textAlign: 'left' }}
-                    >
-                      <BookOpen size={18} style={{ flexShrink: 0 }} />
-                      <span style={{ minWidth: 0 }}>
-                        <span style={{ display: 'block', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>This lesson</span>
-                        <span style={{ display: 'block', fontSize: '0.66rem', fontWeight: 600, color: '#6366f1', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{lastLessonTopicIds.length ? thisLessonCaption : (continueLabel || 'Curriculum')}</span>
-                      </span>
-                    </button>
-                  </div>
+                {joinLink && (
+                  <a
+                    href={joinLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    onKeyDown={(e) => e.stopPropagation()}
+                    style={{ position: 'relative', zIndex: 1, marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, borderRadius: 16, background: '#059669', color: 'white', fontSize: '1rem', fontWeight: 900, textDecoration: 'none' }}
+                  >
+                    <Video size={18} /> Join lesson
+                  </a>
                 )}
               </div>
               {/* Daily Practice week bar chart */}
@@ -682,53 +696,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   <label style={{ display: 'block', fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: '#94a3b8', margin: 0 }}>
                     Daily Practice
                   </label>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
-                    {/* Shared pill metrics — same height/padding so XP + streak feel like a pair */}
-                    {(() => {
-                      const pillBase = {
-                        boxSizing: 'border-box',
-                        height: '28px',
-                        minHeight: '28px',
-                        padding: '0 12px',
-                        borderRadius: '999px',
-                        fontSize: '0.72rem',
-                        fontWeight: 800,
-                        lineHeight: 1,
-                        whiteSpace: 'nowrap',
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '5px',
-                      };
-                      return (
-                        <>
-                          <span
-                            style={{
-                              ...pillBase,
-                              color: '#4f46e5',
-                              background: 'linear-gradient(135deg, #eef2ff, #e0e7ff)',
-                            }}
-                            title="Total XP"
-                          >
-                            <Trophy size={12} strokeWidth={2.5} style={{ flexShrink: 0 }} />
-                            {(Number(profile?.totalXP) || 0).toLocaleString()} XP
-                          </span>
-                          <span
-                            style={{
-                              ...pillBase,
-                              color: practiceStreak > 0 ? '#ea580c' : '#6366f1',
-                              background: practiceStreak > 0 ? '#fff7ed' : '#eef2ff',
-                            }}
-                            title="Consecutive days of Daily Practice"
-                          >
-                            {practiceStreak > 0
-                              ? `${practiceStreak} day${practiceStreak === 1 ? '' : 's'} streak`
-                              : 'No streak yet'}
-                          </span>
-                        </>
-                      );
-                    })()}
-                  </div>
                 </div>
 
                 <div style={{ flex: 1, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '5px', minHeight: 0, paddingTop: '2px' }}>
@@ -788,16 +755,21 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   })}
                 </div>
               </div>
-              {/* Weekly Times Table Sprint — leader's time + reset countdown */}
-              <SprintDashboardCard
-                uid={user?.uid}
-                onClick={() => setActiveTab?.('TimesTableSprint')}
-              />
+              {/* Teacher Feedback: only when there is something unread; same size as the cards above. */}
+              {Number(profile?.unreadFeedbackCount) > 0 && (
+                <button type="button" onClick={() => setActiveTab?.('Feedback')} style={{ flex: '0 0 auto', width: '100%', height: 156, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start', padding: '16px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
+                  <span style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.15, display: 'block' }}><MessageCircle size={120} /></span>
+                  <span style={{ fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.75)', marginBottom: '4px' }}>Teacher Feedback</span>
+                  <span style={{ position: 'relative', fontSize: '1.1rem', fontWeight: 800, lineHeight: 1.4 }}>
+                    {Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''} from your teacher
+                  </span>
+                  <ArrowRight size={18} style={{ marginTop: 8 }} />
+                </button>
+              )}
             </div>
           </div>
         )}
 
-        {!isAdmin && <OnlineStudySessionCard />}
 
         {!isAdmin && (() => {
           // Collect every upcoming exam (term D-Day + per-subject study exams)
@@ -875,22 +847,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
           );
         })()}
 
-        {!isAdmin && Number(profile?.unreadFeedbackCount) > 0 && (
-          <button type="button" onClick={() => setActiveTab('Feedback')} style={{ display: 'flex', alignItems: 'center', gap: '16px', width: '100%', margin: isMobile ? '0 0 16px' : '0 0 24px', maxWidth: '100%', padding: '20px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
-            <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '100px', height: '100px', borderRadius: '50%', background: 'rgba(255,255,255,0.08)' }} />
-            <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: 'rgba(255,255,255,0.2)', display: 'grid', placeItems: 'center', fontSize: '1.4rem', flexShrink: 0 }}>💬</div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: '3px' }}>Teacher Feedback</div>
-              <div style={{ fontSize: '0.97rem', fontWeight: 700, lineHeight: 1.4, color: '#fff' }}>
-                You have <strong style={{ fontWeight: 900 }}>{Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''}</strong> from your teacher.
-              </div>
-            </div>
-            <div style={{ width: '36px', height: '36px', borderRadius: '12px', background: 'rgba(255,255,255,0.2)', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
-              <ArrowRight size={18} />
-            </div>
-          </button>
-        )}
-
         {isAdmin && (
           <AdminDashboard
             students={students}
@@ -903,7 +859,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
             onReviewAll={() => setActiveTab('Reports')}
             onSendReminders={handleManualSync}
             setActiveTab={setActiveTab}
-            onNavigateToTraffic={onNavigateToTraffic}
           />
         )}
       </motion.div>
@@ -1041,14 +996,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         />
       )}
 
-      <AvatarPickerModal open={avatarOpen} onClose={() => setAvatarOpen(false)} onApply={async ({ avatarStyle, avatarSeed, avatarUrl: nextUrl }) => {
-        if (!user?.uid) return;
-        await setDoc(doc(db, 'users', user.uid), { avatarStyle, avatarSeed, avatarUrl: nextUrl, updatedAt: new Date().toISOString() }, { merge: true });
-        // Sync avatar to leaderboard so the race view updates immediately
-        setDoc(doc(db, 'leaderboard', user.uid), { avatarUrl: nextUrl }, { merge: true })
-          .catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-        setAvatarOpen(false);
-      }} />
 
       {showScheduleModal && <ScheduleLessonModal isOpen={showScheduleModal} onClose={() => setShowScheduleModal(false)} students={students} />}
     </>

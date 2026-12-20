@@ -14,11 +14,15 @@
  */
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Loader2, AlertTriangle, ZoomIn, ZoomOut, Highlighter, PenLine, Eraser, Undo2, Redo2, Trash2, Hand } from 'lucide-react';
-import * as pdfjsLib from 'pdfjs-dist';
+// The LEGACY build, not the default one: pdf.js 4.x's default build calls
+// Promise.withResolvers (and other ES2024 APIs) unpolyfilled, which throws on
+// Safari < 17.4 — every school iPad still on iPadOS 16 / early 17 got
+// "worksheet never opens" (2026-11). The legacy build ships those polyfills.
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
 import {
   HIGHLIGHT_COLORS, HIGHLIGHT_WIDTH, HIGHLIGHT_OPACITY, ERASE_RADIUS, PEN_COLORS, PEN_WIDTH, PEN_MIN_GAP, isPenStroke,
   penWidthFor, penPointsInPx,
-  toPagePoint, appendPoint, pointsToPath, eraseAt, addStroke, removeStrokes, countHighlights, penScribbleTargets,
+  toPagePoint, appendPoint, pointsToPath, eraseAt, addStroke, setPageStrokes, countHighlights, penScribbleErase,
   emptyHistory, recordEdit, stepHistory,
 } from '../utils/pdfHighlights';
 import { loadHighlights, saveHighlights } from '../utils/pdfHighlightStore';
@@ -27,10 +31,14 @@ import { classifyMultiTap } from '../utils/padView';
 import { drawPenSegments, drawTip } from '../utils/inkRender';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
-  'pdfjs-dist/build/pdf.worker.min.mjs',
+  'pdfjs-dist/legacy/build/pdf.worker.min.mjs',
   import.meta.url,
 ).toString();
 
+// A document that hasn't opened by then (worker failed to load, a stalled
+// blob read on a low-memory iPad) falls back to the Drive viewer instead of
+// leaving a blank pane forever.
+const OPEN_TIMEOUT_MS = 20000;
 const PAGE_GAP = 12;
 const MAX_PAGE_WIDTH = 1000;
 const MAX_RENDER_WIDTH = 3200;
@@ -39,6 +47,63 @@ const MAX_ZOOM = 2.5;
 const ZOOM_STEP = 0.1;
 const MIN_PINCH_DISTANCE = 1;
 const PINCH_RESPONSE = 0.6;
+// One page bitmap never exceeds this many pixels. At 250% zoom a page used to be ~14 MP (58 MB) and pdf.js
+// drew each into a second buffer first, so a few visible pages pushed an iPad past its memory limit and iOS
+// reloaded the whole app (2026-11).
+// Lower again on iPad / iPhone (2026-12: the app still reloaded mid-lesson).
+const IS_IOS = typeof navigator !== 'undefined'
+  && (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+const MAX_CANVAS_PIXELS = IS_IOS ? 5_000_000 : 7_000_000;
+const NEAR_MARGIN = IS_IOS ? '500px 0px' : '900px 0px';
+// Where the reader was (page + how far down it), so a reload mid-lesson opens at the same place.
+const POSITION_MS = 3 * 60 * 60 * 1000;
+const positionKey = (storageKey) => `sapere:pdf-pos:${storageKey}`;
+
+// The page the pen last wrote on is the only one that keeps a full-size live-stroke canvas; the others give theirs back.
+// Every nearby page used to hold one (up to 20 MB each) all the time, and once an iPad ran out of canvas memory Safari
+// quietly stopped drawing: the pen did nothing until the app was reloaded (2026-12).
+let livePen = null;   // { page, release }
+
+let renderQueue = Promise.resolve();   // page rasterisation, one at a time (see PdfPage)
+
+// Device-pixel ratio for a page drawn `cssWidth` wide with height/width = `ratio`, within the pixel budget.
+const safeDpr = (cssWidth, ratio) => {
+  const wanted = Math.min(window.devicePixelRatio || 1, 2, MAX_RENDER_WIDTH / Math.max(1, cssWidth));
+  const budget = Math.sqrt(MAX_CANVAS_PIXELS / Math.max(1, cssWidth * cssWidth * (ratio || 1.414)));
+  return Math.max(0.5, Math.min(wanted, budget));
+};
+
+// The page under a screen point, as fractions of that page's own box, so the same spot can be put back under
+// the finger after the pages are re-laid out at a new size (page gaps do not scale with zoom, so a
+// "document x zoom" formula drifts further the lower down the document you are).
+const captureAnchor = (stack, root, clientX, clientY) => {
+  if (!stack || !root || stack.children.length === 0) return null;
+  let best = 0;
+  let bestDist = Infinity;
+  for (let i = 0; i < stack.children.length; i += 1) {
+    const r = stack.children[i].getBoundingClientRect();
+    const d = clientY < r.top ? r.top - clientY : clientY > r.bottom ? clientY - r.bottom : 0;
+    if (d < bestDist) { best = i; bestDist = d; if (d === 0) break; }
+  }
+  const r = stack.children[best].getBoundingClientRect();
+  const rr = root.getBoundingClientRect();
+  return {
+    index: best,
+    fx: r.width ? (clientX - r.left) / r.width : 0.5,
+    fy: r.height ? (clientY - r.top) / r.height : 0,
+    localX: clientX - rr.left,
+    localY: clientY - rr.top,
+  };
+};
+
+const applyAnchor = (stack, root, anchor) => {
+  const kid = stack?.children[anchor.index];
+  if (!kid || !root) return;
+  const r = kid.getBoundingClientRect();
+  const rr = root.getBoundingClientRect();
+  root.scrollLeft += r.left + anchor.fx * r.width - (rr.left + anchor.localX);
+  root.scrollTop += r.top + anchor.fy * r.height - (rr.top + anchor.localY);
+};
 
 const distanceBetween = ([first, second]) => Math.hypot(
   second.x - first.x,
@@ -144,7 +209,7 @@ const HighlightGroup = ({ hl, setHl, canUndo, canRedo, onUndo, onRedo, hasAny, o
 const PdfToolbar = ({ zoom, onZoomChange, highlight, visible = true, onInteract }) => (
   <div
     onPointerDownCapture={onInteract}
-    style={{ position: 'absolute', top: 8, left: 8, right: 8, zIndex: 5, display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start', gap: 8, pointerEvents: 'none', opacity: visible ? 1 : 0, transform: visible ? 'none' : 'translateY(-6px)', transition: 'opacity 0.18s ease, transform 0.18s ease', visibility: visible ? 'visible' : 'hidden' }}
+    style={{ position: 'absolute', top: 8, left: 8, right: 8, zIndex: 5, display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start', gap: 8, pointerEvents: 'none', opacity: visible ? 1 : 0, transform: visible ? 'none' : 'translateY(-6px)', transition: 'opacity 0.18s ease, transform 0.18s ease', visibility: visible ? 'inherit' : 'hidden' }}
   >
     <div style={{ pointerEvents: visible ? 'auto' : 'none' }}><ZoomGroup zoom={zoom} onZoomChange={onZoomChange} /></div>
     {highlight && <div style={{ pointerEvents: visible ? 'auto' : 'none' }}><HighlightGroup {...highlight} /></div>}
@@ -220,7 +285,7 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
   const liveRef = useRef(null);                // pen stroke in progress
   const inkDrawnRef = useRef({ size: '', ids: new Set() });
   const penStrokes = useMemo(() => (strokes || []).filter(isPenStroke), [strokes]);
-  const inkDpr = Math.min(window.devicePixelRatio || 1, 2, MAX_RENDER_WIDTH / Math.max(1, width));
+  const inkDpr = safeDpr(width, ratio);
   const inkW = Math.max(1, Math.round(width * inkDpr));
   const inkH = Math.max(1, Math.round(width * ratio * inkDpr));
   const drawPenStroke = (ctx, stroke) => drawPenSegments(ctx, penPointsInPx(stroke, width), 1, stroke.color, inkDpr, true);
@@ -234,10 +299,26 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     const size = `${inkW}x${inkH}`;
     const ids = new Set(penStrokes.map((st) => st.id));
     const removed = [...drawn.ids].some((id) => !ids.has(id));
-    const ctx = ink.getContext('2d');
+    // Full-resolution canvases only where they are needed. Every page of the PDF used to hold two of them
+    // (up to 28 MB each) for good, on or off screen, written on or not — the memory that made iPads stutter and
+    // reload. The ink canvas now exists for nearby pages that have writing, the live one for nearby pages while
+    // the pen is on; both are given back when the page scrolls away and redrawn (same resolution) when it returns.
+    const wantLive = near && hl.on && hl.mode === 'pen' && livePen?.page === pageNumber;
+    if (live) {
+      if (wantLive) { if (live.width !== inkW || live.height !== inkH) { live.width = inkW; live.height = inkH; } }
+      else if (live.width > 1 && !gestureRef.current) { live.width = 1; live.height = 1; }
+    }
+    if (!near || penStrokes.length === 0) {
+      if (ink.width > 1) { ink.width = 1; ink.height = 1; }
+      drawn.ids = new Set();
+      drawn.size = '';
+      return;
+    }
+    let ctx = null;
+    try { ctx = ink.getContext('2d'); } catch { /* out of canvas memory: drawn again at the next render */ }
+    if (!ctx) { drawn.size = ''; drawn.ids = new Set(); return; }
     if (drawn.size !== size || removed) {
       if (ink.width !== inkW || ink.height !== inkH) { ink.width = inkW; ink.height = inkH; } else ctx.clearRect(0, 0, inkW, inkH);
-      if (live && (live.width !== inkW || live.height !== inkH)) { live.width = inkW; live.height = inkH; }
       drawn.ids = new Set();
       drawn.size = size;
     }
@@ -248,17 +329,39 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     });
   });
 
+  // The live canvas, at full size, for the page being written on. If the browser has let go of it (out of canvas memory)
+  // it is made again; null when that did not work either.
+  const liveContext = () => {
+    const live = liveRef.current;
+    if (!live) return null;
+    const open = () => {
+      if (live.width !== inkW || live.height !== inkH) { live.width = inkW; live.height = inkH; }
+      try { return live.getContext('2d'); } catch { return null; }
+    };
+    let ctx = open();
+    if (!ctx) { live.width = 1; live.height = 1; ctx = open(); }
+    return ctx;
+  };
+
   const paintLive = () => {
     const live = liveRef.current;
     const g = gestureRef.current;
     if (!live) return;
-    const ctx = live.getContext('2d');
-    ctx.clearRect(0, 0, live.width, live.height);
-    if (!g || g.kind !== 'draw' || !g.pen) return;
-    const pts = penPointsInPx({ pts: g.points }, width);
-    const predicted = (g.predicted || []).map(([x, y]) => [x * width, y * width]);
-    drawPenSegments(ctx, pts, 1, g.color, inkDpr, false);
-    drawTip(ctx, { points: pts, color: g.color }, inkDpr, predicted);
+    try {
+      if (!g || g.kind !== 'draw' || !g.pen) {
+        if (live.width > 1) live.getContext('2d')?.clearRect(0, 0, live.width, live.height);
+        return;
+      }
+      const ctx = liveContext();
+      if (!ctx) return;            // the stroke is still saved when the pen lifts; drawing must never stop the pen
+      ctx.clearRect(0, 0, live.width, live.height);
+      const pts = penPointsInPx({ pts: g.points }, width);
+      const predicted = (g.predicted || []).map(([x, y]) => [x * width, y * width]);
+      drawPenSegments(ctx, pts, 1, g.color, inkDpr, false);
+      drawTip(ctx, { points: pts, color: g.color }, inkDpr, predicted);
+    } catch (err) {
+      console.warn('Live pen stroke not drawn:', err?.message || err);
+    }
   };
 
   // Paint the stroke in progress now (null = clear it): the pen on the live canvas, the highlighter on its path.
@@ -286,8 +389,8 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     // Pencil strokes are never dropped this way — a resting palm adds touches too.
     const multiTouch = g.touch && multiTouchAtRef.current >= g.at;
     if (!g.points?.length || multiTouch) return;
-    const scratched = g.pen && isScribbleEraseOn() ? penScribbleTargets(g.points, strokes) : [];
-    if (scratched.length > 0) { onScribbleErase(pageNumber, scratched); return; }
+    const scratchedOut = g.pen && isScribbleEraseOn() ? penScribbleErase(g.points, strokes) : null;
+    if (scratchedOut) { onScribbleErase(pageNumber, scratchedOut); return; }
     const stroke = {
       id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`,
       ...(g.pen ? { kind: 'pen', color: g.color, w: PEN_WIDTH } : { color: g.color, w: HIGHLIGHT_WIDTH }),
@@ -295,8 +398,10 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     };
     if (g.pen && inkRef.current) {
       // Onto the ink canvas right away, so there is no blank frame between the live stroke and the saved one.
-      drawPenStroke(inkRef.current.getContext('2d'), stroke);
-      inkDrawnRef.current.ids.add(stroke.id);
+      try {
+        drawPenStroke(inkRef.current.getContext('2d'), stroke);
+        inkDrawnRef.current.ids.add(stroke.id);
+      } catch { /* the saved stroke is drawn again by the next render */ }
     }
     onAddStroke(pageNumber, stroke);
   };
@@ -324,6 +429,14 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     }
     if (!isPencil && pinchingRef.current) return;
     try { event.currentTarget.setPointerCapture(event.pointerId); } catch { /* may already be captured */ }
+    if (hl.mode === 'pen' && hl.tool !== 'erase' && !(isTouch && !hl.finger)) {
+      if (livePen && livePen.page !== pageNumber) livePen.release();
+      livePen = {
+        page: pageNumber,
+        release: () => { const l = liveRef.current; if (l && l.width > 1 && !gestureRef.current) { l.width = 1; l.height = 1; } },
+      };
+      liveContext();
+    }
     if (isTouch && !hl.finger) {
       // Pen-only mode: a finger scrolls. Touch-action is none here (so the pen is not hijacked), so pan by hand.
       gestureRef.current = { id: event.pointerId, kind: 'pan', x: event.clientX, y: event.clientY };
@@ -386,27 +499,44 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     paintDraft(null);
   };
 
+  // Pages that scroll far away give their bitmap back; they are drawn again when they come near.
   useEffect(() => {
-    if (near || !holderRef.current || !scrollRoot) return undefined;
+    if (!holderRef.current || !scrollRoot) return undefined;
     const io = new IntersectionObserver(
-      (entries) => { if (entries.some((e) => e.isIntersecting)) setNear(true); },
-      { root: scrollRoot, rootMargin: '1200px 0px' },
+      (entries) => { const last = entries[entries.length - 1]; if (last) setNear(last.isIntersecting || pageNumber === 1); },
+      { root: scrollRoot, rootMargin: NEAR_MARGIN },
     );
     io.observe(holderRef.current);
     return () => io.disconnect();
-  }, [near, scrollRoot]);
+  }, [scrollRoot, pageNumber]);
+
+  useEffect(() => {
+    if (near) return;
+    const canvas = canvasRef.current;
+    if (canvas && canvas.width > 1) { canvas.width = 1; canvas.height = 1; }
+    // pdf.js also keeps the page's decoded images (large for scanned worksheets) until told to drop them.
+    pdf.getPage(pageNumber).then((page) => page.cleanup()).catch(() => {});
+  }, [near, pdf, pageNumber]);
 
   useEffect(() => {
     if (!near || !renderWidth) return undefined;
     let cancelled = false;
     let task = null;
     (async () => {
+      // One page is rasterised at a time: several at once each held a second full-size buffer (memory spike)
+      // and fought over the main thread. Same pages, same resolution, just in turn.
+      const myTurn = renderQueue;
+      let release;
+      renderQueue = new Promise((resolve) => { release = resolve; });
+      const safety = window.setTimeout(release, 15000);   // a render that never settles must not block the rest
       try {
+        await myTurn;
+        if (cancelled) return;
         const page = await pdf.getPage(pageNumber);
         if (cancelled) return;
         const base = page.getViewport({ scale: 1 });
         setRatio(base.height / base.width);
-        const dpr = Math.min(window.devicePixelRatio || 1, 2, MAX_RENDER_WIDTH / renderWidth);
+        const dpr = safeDpr(renderWidth, base.height / base.width);
         const viewport = page.getViewport({ scale: (renderWidth / base.width) * dpr });
         const canvas = canvasRef.current;
         if (!canvas) return;
@@ -425,6 +555,9 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
         buffer.height = 0;
       } catch (err) {
         if (err?.name !== 'RenderingCancelledException') console.warn('[PdfViewer] page render failed:', err);
+      } finally {
+        window.clearTimeout(safety);
+        release();
       }
     })();
     return () => { cancelled = true; task?.cancel(); };
@@ -472,7 +605,7 @@ const centered = (style, children) => (
   </div>
 );
 
-const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
+const PdfViewer = ({ src, loading, fallback, style, storageKey, rememberPosition = false }) => {
   const [scrollEl, setScrollEl] = useState(null);
   const scrollRef = useRef(null);
   const handleScrollRef = useCallback((node) => {
@@ -568,8 +701,8 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
     editHighlights(addStroke(highlightsRef.current, page, stroke));
   }, [editHighlights]);
 
-  const scribbleErase = useCallback((page, ids) => {
-    editHighlights(removeStrokes(highlightsRef.current, page, ids));
+  const scribbleErase = useCallback((page, list) => {
+    editHighlights(setPageStrokes(highlightsRef.current, page, list));
   }, [editHighlights]);
 
   // One eraser drag = one undo step: the snapshot taken at touch-down is recorded with the first real erase.
@@ -639,12 +772,9 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
     const root = scrollRef.current;
     if (!anchor || !root) return;
     pendingZoomAnchorRef.current = null;
-    // Page content begins after the fixed outer padding. Keep the same PDF
-    // point under the gesture (or viewport centre for the toolbar) as its
-    // rendered width changes, instead of leaving it pinned to the left edge.
-    const origin = PAGE_GAP;
-    root.scrollLeft = Math.max(0, anchor.docX * renderZoom - anchor.localX);
-    root.scrollTop = Math.max(0, origin + anchor.docY * renderZoom - anchor.localY);
+    // Keep the same PDF point under the gesture (or viewport centre for the
+    // toolbar) as the pages change size.
+    applyAnchor(stack, root, anchor);
   }, [renderZoom, width]);
 
   // The pane got narrower / wider: the pages changed height with it, so put the remembered spot back at the top.
@@ -665,18 +795,38 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
   useEffect(() => {
     if (!src) return undefined;
     let cancelled = false;
-    const task = pdfjsLib.getDocument(src);
+    let settled = false;
+    const fail = (err) => {
+      if (settled || cancelled) return;
+      settled = true;
+      console.warn('[PdfViewer] open failed:', err);
+      setOpened({ src, failed: true });
+    };
+    let task = null;
+    try {
+      // getDocument throws synchronously when the browser lacks an API it needs — that used to escape the effect
+      // and take the whole screen down instead of falling back to the Drive viewer.
+      task = pdfjsLib.getDocument({ url: src, isEvalSupported: false });
+    } catch (err) {
+      fail(err);
+      return () => { cancelled = true; };
+    }
+    const timer = window.setTimeout(() => fail(new Error('open timed out')), OPEN_TIMEOUT_MS);
     task.promise
       .then(async (pdf) => {
         const first = await pdf.getPage(1);
         const base = first.getViewport({ scale: 1 });
-        if (!cancelled) setOpened({ src, pdf, numPages: pdf.numPages, ratio: base.height / base.width });
+        if (cancelled || settled) return;
+        settled = true;
+        setOpened({ src, pdf, numPages: pdf.numPages, ratio: base.height / base.width });
       })
-      .catch((err) => {
-        console.warn('[PdfViewer] open failed:', err);
-        if (!cancelled) setOpened({ src, failed: true });
-      });
-    return () => { cancelled = true; task.destroy(); };
+      .catch(fail)
+      .finally(() => window.clearTimeout(timer));
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+      try { task.destroy(); } catch { /* already torn down */ }
+    };
   }, [src]);
 
   useEffect(() => {
@@ -706,19 +856,45 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
     return () => ro.disconnect();
   }, [scrollEl]);
 
+  // Remember / restore the reading position (lesson screen only). Nothing is saved before the restore has run,
+  // so the freshly opened top of the document never overwrites the saved spot.
+  const laidOut = Boolean(doc && width);
+  useEffect(() => {
+    const root = scrollRef.current;
+    const stack = pageStackRef.current;
+    if (!rememberPosition || !storageKey || !laidOut || !root || !stack) return undefined;
+    try {
+      const saved = JSON.parse(localStorage.getItem(positionKey(storageKey)) || 'null');
+      const child = saved && Date.now() - saved.at < POSITION_MS ? stack.children[saved.index] : null;
+      if (child) {
+        const rect = child.getBoundingClientRect();
+        root.scrollTop += rect.top + saved.frac * rect.height - root.getBoundingClientRect().top;
+      }
+    } catch { /* ignore */ }
+    let timer = 0;
+    const save = () => {
+      timer = 0;
+      const top = root.getBoundingClientRect().top;
+      const pages = Array.from(stack.children);
+      const index = pages.findIndex((el) => el.getBoundingClientRect().bottom > top + 1);
+      if (index < 0) return;
+      const rect = pages[index].getBoundingClientRect();
+      if (!rect.height) return;   // hidden pane
+      try { localStorage.setItem(positionKey(storageKey), JSON.stringify({ index, frac: (top - rect.top) / rect.height, at: Date.now() })); } catch { /* ignore */ }
+    };
+    const onScroll = () => { if (!timer) timer = window.setTimeout(save, 400); };
+    root.addEventListener('scroll', onScroll, { passive: true });
+    return () => { window.clearTimeout(timer); root.removeEventListener('scroll', onScroll); };
+  }, [rememberPosition, storageKey, laidOut, scrollEl]);
+
   const changeZoom = (nextValue) => {
     const current = zoomRef.current;
     const next = typeof nextValue === 'function' ? nextValue(current) : nextValue;
     const root = scrollRef.current;
+    if (pinchRef.current) return;   // a pinch is still settling; it commits the zoom itself
     if (root && width && next !== current) {
-      const localX = root.clientWidth / 2;
-      const localY = root.clientHeight / 2;
-      pendingZoomAnchorRef.current = {
-        docX: (root.scrollLeft + localX) / current,
-        docY: (root.scrollTop + localY - PAGE_GAP) / current,
-        localX,
-        localY,
-      };
+      const rr = root.getBoundingClientRect();
+      pendingZoomAnchorRef.current = captureAnchor(pageStackRef.current, root, rr.left + root.clientWidth / 2, rr.top + root.clientHeight / 2);
     }
     zoomRef.current = next;
     setZoom(next);
@@ -735,9 +911,10 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
       const root = scrollRef.current;
       if (!pinch || !stack || !spacer || !root) return;
 
-      const delta = pinch.targetZoom - pinch.visualZoom;
-      const settled = Math.abs(delta) < 0.001;
-      pinch.visualZoom = settled ? pinch.targetZoom : pinch.visualZoom + delta * 0.28;
+      // Follow the fingers 1:1. The old 0.28 easing kept sliding after the fingers stopped, so the page drifted and
+      // wobbled under them, and kept moving on its own after the fingers lifted.
+      const settled = true;
+      pinch.visualZoom = pinch.targetZoom;
       const scale = pinch.visualZoom / pinch.startZoom;
       const baseWidth = stack.offsetWidth;
       const baseHeight = stack.offsetHeight;
@@ -752,16 +929,20 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
       root.scrollTop = Math.max(0, PAGE_GAP + pinch.docY * pinch.visualZoom - localY);
 
       if (settled && pinch.finishRequested) {
-        pendingZoomAnchorRef.current = {
-          docX: pinch.docX,
-          docY: pinch.docY,
-          localX,
-          localY,
-        };
+        pinchRef.current = null;
+        if (pinch.targetZoom === pinch.startZoom) {
+          // Nothing to re-render: put the pages back exactly as they were.
+          stack.style.transform = 'none';
+          spacer.style.width = `${Math.max(root.clientWidth, Math.round(widthRef.current * pinch.startZoom) + PAGE_GAP * 2)}px`;
+          spacer.style.height = 'auto';
+          setZoom(pinch.startZoom);
+          return;
+        }
+        // Remember the spot from the pages as they look right now, and put it back once they are laid out at the new size.
+        pendingZoomAnchorRef.current = captureAnchor(stack, root, pinch.center.x, pinch.center.y);
         zoomRef.current = pinch.targetZoom;
         setZoom(pinch.targetZoom);
         setRenderZoom(pinch.targetZoom);
-        pinchRef.current = null;
         return;
       }
       if (!settled || pinch.finishRequested) schedulePinchFrameRef.current?.();
@@ -777,6 +958,8 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
   useEffect(() => {
     if (!scrollEl) return undefined;
     const pointsOf = (touches) => [touches[0], touches[1]].map((t) => ({ x: t.clientX, y: t.clientY }));
+
+    let postPinchLock = false;
 
     // Finger taps (see classifyMultiTap): one record per touch sequence, lifts caught on window.
     let tap = null;
@@ -813,6 +996,8 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
       if (hlOnRef.current && event.cancelable && event.target?.closest?.('[data-pdf-marks]')
         && Array.from(event.changedTouches).some((t) => t.touchType === 'stylus')) event.preventDefault();
       if (event.touches.length !== 2) return;
+      // The last pinch is still easing into place: starting another now would reset its transform mid-way.
+      if (pinchRef.current?.finishRequested) { if (event.cancelable) event.preventDefault(); return; }
       const points = pointsOf(event.touches);
       const center = midpoint(points);
       const rect = scrollEl.getBoundingClientRect();
@@ -838,11 +1023,15 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
         spacer.style.height = `${stack.offsetHeight}px`;
       }
       lastPinchRenderAtRef.current = 0;
+      postPinchLock = true;
       if (event.cancelable) event.preventDefault();
     };
 
     const move = (event) => {
       tapMoved(event.changedTouches);
+      // After a pinch, the finger still down must not scroll natively: it fought the pinch's own scroll
+      // position and the re-render anchor, so the page shook. It is locked until every finger has lifted.
+      if (postPinchLock && event.touches.length < 2) { if (event.cancelable) event.preventDefault(); return; }
       const pinch = pinchRef.current;
       if (!pinch || pinch.finishRequested || event.touches.length < 2) return;
       if (event.cancelable) event.preventDefault();
@@ -852,7 +1041,7 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
       pinch.center = midpoint(points);
       pinch.targetZoom = nextZoom;
       const now = performance.now();
-      if (now - lastPinchRenderAtRef.current >= 42) {
+      if (now - lastPinchRenderAtRef.current >= 150) {   // only the % label; re-rendering the viewer mid-pinch janks it
         lastPinchRenderAtRef.current = now;
         setZoom(nextZoom);
       }
@@ -860,6 +1049,7 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
     };
 
     const end = (event) => {
+      if (event.touches.length === 0) postPinchLock = false;
       const pinch = pinchRef.current;
       if (!pinch || pinch.finishRequested || event.touches.length >= 2) return;
       pinch.finishRequested = true;

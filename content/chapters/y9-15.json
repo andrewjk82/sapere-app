@@ -238,6 +238,245 @@
             "marks": 2,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "nsbhs2018-y9-q10ai",
+          "difficulty": "medium",
+          "stem": "Factorise \\(a^4+a^2b^2+b^4\\).",
+          "hint": "Recognise a difference of squares: (a²+b²)²−(ab)².",
+          "steps": [
+            {
+              "explain": "Rewrite the expression by adding and subtracting a²b².",
+              "work": "\\(a^4+a^2b^2+b^4=(a^2+b^2)^2-a^2b^2\\)"
+            },
+            {
+              "explain": "Apply U²−V²=(U−V)(U+V), with U=a²+b² and V=ab.",
+              "work": "\\(((a^2+b^2)-ab)((a^2+b^2)+ab)\\)"
+            },
+            {
+              "explain": "Reorder terms in the factors.",
+              "work": "\\((a^2-ab+b^2)(a^2+ab+b^2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Factorise \\(a^4+a^2b^2+b^4\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\((a^2+b^2)^2\\)",
+            "\\((a^2+ab)(a^2-ab)\\)",
+            "\\((a^2+2b^2)(a^2-b^2)\\)",
+            "\\((a^2+ab+b^2)(a^2-ab+b^2)\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "nsbhs2018-y9-q10aii",
+          "difficulty": "medium",
+          "stem": "Factorise \\(a^4+4b^4\\).",
+          "hint": "Use Sophie Germain’s identity x⁴+4y⁴=(x²−2xy+2y²)(x²+2xy+2y²).",
+          "steps": [
+            {
+              "explain": "Match the expression with Sophie Germain’s identity using x=a and y=b.",
+              "work": "\\(a^4+4b^4=a^4+4(b)^4\\)"
+            },
+            {
+              "explain": "Substitute a and b into both factors.",
+              "work": "\\((a^2-2ab+2b^2)(a^2+2ab+2b^2)\\)"
+            },
+            {
+              "explain": "The product expands to a⁴+4b⁴, so the factorisation is complete.",
+              "work": "\\(a^4+4b^4=(a^2-2ab+2b^2)(a^2+2ab+2b^2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Factorise \\(a^4+4b^4\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\((a^2-2ab+2b^2)(a^2+2ab+2b^2)\\)",
+            "\\((a^2-2b^2)(a^2+2b^2)\\)",
+            "\\((a^2+2ab+2b^2)^2\\)",
+            "\\((a^2-2ab)(a^2+2ab)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3f",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Factorise \\(8y^3 - a^3\\).",
+          "options": [
+            "\\((2y - a)(4y^2 + 2ay + a^2)\\)",
+            "\\((2y - a)(4y^2 - 2ay + a^2)\\)",
+            "\\((2y - a)^3\\)",
+            "\\((2y + a)(4y^2 - 2ay + a^2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite as a difference of two cubes \\((2y)^3 - a^3\\) and apply \\(A^3 - B^3 = (A - B)(A^2 + AB + B^2)\\)!",
+          "keyPoints": [
+            {
+              "text": "8y^3 - a^3",
+              "note": "(2y)³ − a³ = (2y − a)(4y² + 2ay + a²)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(8y^3 - a^3\\) as a difference of two cubes: \\((2y)^3 - a^3\\).",
+              "work": "\\((2y)^3 - a^3\\)"
+            },
+            {
+              "explain": "Apply the difference of cubes formula \\(A^3 - B^3 = (A - B)(A^2 + AB + B^2)\\) with \\(A = 2y, B = a\\).",
+              "work": "\\((2y - a)((2y)^2 + (2y)(a) + a^2)\\)"
+            },
+            {
+              "explain": "Simplify the quadratic factor: \\(4y^2 + 2ay + a^2\\).",
+              "work": "\\((2y - a)(4y^2 + 2ay + a^2)\\)"
+            },
+            {
+              "explain": "Therefore, \\(8y^3 - a^3 = (2y - a)(4y^2 + 2ay + a^2)\\).",
+              "work": "\\(\\text{Answer: } (2y - a)(4y^2 + 2ay + a^2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2d",
+          "type": "mc",
+          "stem": "Factorise fully: \\(a^3 + 64\\).",
+          "options": [
+            "\\((a + 4)(a^2 + 4a + 16)\\)",
+            "\\((a - 4)(a^2 + 4a + 16)\\)",
+            "\\((a + 4)^3\\)",
+            "\\((a + 4)(a^2 - 4a + 16)\\)"
+          ],
+          "answer": 3,
+          "hint": "Recognise \\(64 = 4^3\\) and apply the sum of two cubes identity: \\(x^3 + y^3 = (x + y)(x^2 - xy + y^2)\\).",
+          "keyPoints": [
+            {
+              "text": "a^3 + 64",
+              "note": "Recognise \\(64 = 4^3\\) and apply the sum of two cubes identity: \\(x^3 + y^3 = (x + y)(x^2 - xy + y^2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write as a sum of two cubes",
+              "work": "\\(a^3 + 64 = a^3 + 4^3\\)."
+            },
+            {
+              "explain": "Recall the sum of cubes identity",
+              "work": "\\(x^3 + y^3 = (x + y)(x^2 - xy + y^2)\\)."
+            },
+            {
+              "explain": "Substitute \\(x = a\\) and \\(y = 4\\)",
+              "work": "\\((a + 4)(a^2 - a(4) + 4^2)\\)."
+            },
+            {
+              "explain": "Simplify the quadratic factor",
+              "work": "\\((a + 4)(a^2 - 4a + 16)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3biv",
+          "type": "mc",
+          "stem": "Factorise fully: \\(8p^3 + 27q^6\\).",
+          "options": [
+            "\\((2p - 3q^2)(4p^2 + 6pq^2 + 9q^4)\\)",
+            "\\((2p + 3q^2)^3\\)",
+            "\\((2p + 3q^2)(4p^2 - 6pq^2 + 9q^4)\\)",
+            "\\((2p + 3q^2)(4p^2 + 6pq^2 + 9q^4)\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite as a sum of two cubes \\((2p)^3 + (3q^2)^3\\) and apply \\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\).",
+          "keyPoints": [
+            {
+              "text": "8p^3 + 27q^6",
+              "note": "Rewrite as a sum of two cubes \\((2p)^3 + (3q^2)^3\\) and apply \\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express each term as a cube",
+              "work": "\\(8p^3 = (2p)^3\\) and \\(27q^6 = (3q^2)^3\\)."
+            },
+            {
+              "explain": "Recall the sum of cubes formula",
+              "work": "\\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\)."
+            },
+            {
+              "explain": "Substitute \\(a = 2p\\) and \\(b = 3q^2\\)",
+              "work": "\\((2p + 3q^2)((2p)^2 - (2p)(3q^2) + (3q^2)^2)\\)."
+            },
+            {
+              "explain": "Simplify the second bracket",
+              "work": "\\((2p + 3q^2)(4p^2 - 6pq^2 + 9q^4)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q1iii",
+          "type": "mc",
+          "stem": "Fully factorise \\(m^3 + 125\\).",
+          "options": [
+            "\\((m + 5)(m^2 - 5m + 25)\\)",
+            "\\((m + 5)(m^2 + 5m + 25)\\)",
+            "\\((m - 5)(m^2 + 5m + 25)\\)",
+            "\\((m + 5)^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(m^3 + 5^3\\) as a sum of two cubes: \\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\).",
+          "keyPoints": [
+            {
+              "text": "m^3 + 125",
+              "note": "125 = 5^3; apply the sum of two cubes formula."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(125\\) as \\(5^3\\) to see the sum of two cubes.",
+              "work": "\\(m^3 + 125 = m^3 + 5^3\\)"
+            },
+            {
+              "explain": "Recall the sum of two cubes identity.",
+              "work": "\\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\)"
+            },
+            {
+              "explain": "Substitute \\(a = m\\) and \\(b = 5\\).",
+              "work": "\\((m + 5)(m^2 - 5m + 5^2)\\)"
+            },
+            {
+              "explain": "Simplify \\(5^2 = 25\\).",
+              "work": "\\((m + 5)(m^2 - 5m + 25)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -501,6 +740,253 @@
             "marks": 2,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "nsbhs2018-y9-q2bii",
+          "difficulty": "medium",
+          "stem": "Factorise \\(2xy-6xz-y^2+3yz\\).",
+          "hint": "Group the first two terms and the last two terms; each group should reveal the same bracket.",
+          "steps": [
+            {
+              "explain": "Group terms in pairs and factor each pair.",
+              "work": "\\((2xy-6xz)+(-y^2+3yz)=2x(y-3z)-y(y-3z)\\)"
+            },
+            {
+              "explain": "Factor out the common bracket y−3z.",
+              "work": "\\((y-3z)(2x-y)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Factorise \\(2xy-6xz-y^2+3yz\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\((y-3z)(2x-y)\\)",
+            "\\((y+3z)(2x-y)\\)",
+            "\\((2x-3z)(y+1)\\)",
+            "\\((y-3z)(2x+y)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2022-y9-t4a-q15a",
+          "type": "mc",
+          "stem": "Fully factorise the following algebraic expressions. \\(12xy - 9x - 16y + 12\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\((4y - 3)(3x - 4)\\)",
+            "\\((4y - 3)(3x + 4)\\)",
+            "\\((4y + 3)(3x - 4)\\)",
+            "\\((3y - 4)(4x - 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Four terms → try GROUPING: factor the first two terms, then the last two, and look for a common bracket.",
+          "steps": [
+            {
+              "explain": "Group the terms in pairs.",
+              "work": "\\((12xy - 9x) + (-16y + 12)\\)"
+            },
+            {
+              "explain": "Factor the first pair: the HCF of \\(12xy\\) and \\(9x\\) is \\(3x\\).",
+              "work": "\\(12xy - 9x = \\textcolor{#b45309}{3x}(4y - 3)\\)"
+            },
+            {
+              "explain": "Factor the second pair so that the bracket MATCHES: take out \\(-4\\).",
+              "work": "\\(-16y + 12 = \\textcolor{#b45309}{-4}(4y - 3)\\)"
+            },
+            {
+              "explain": "Now both groups contain the common bracket \\((4y - 3)\\). Factor it out.",
+              "work": "\\(3x\\textcolor{#b45309}{(4y-3)} - 4\\textcolor{#b45309}{(4y-3)} = \\textcolor{#b45309}{(4y-3)}(3x - 4)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\((4y-3)(3x-4) = 12xy - 16y - 9x + 12\\)  ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Four terms: group in pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(7x - 14 + x^2 - 2x\\).",
+          "options": [
+            "\\((x - 2)(x + 7)\\)",
+            "\\((x + 2)(x - 7)\\)",
+            "\\((x - 2)(x - 7)\\)",
+            "\\(x(x + 5) - 14\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise in pairs! \\(7x - 14 = 7(x - 2)\\) and \\(x^2 - 2x = x(x - 2)\\) — now pull out the common bracket \\((x - 2)\\)!",
+          "keyPoints": [
+            {
+              "text": "7x - 14 + x^2 - 2x",
+              "note": "Grouping: 7(x − 2) + x(x − 2) = (x − 2)(x + 7)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the expression into two pairs: \\((7x - 14) + (x^2 - 2x)\\).",
+              "work": "\\((7x - 14) + (x^2 - 2x)\\)"
+            },
+            {
+              "explain": "Factor out the HCF from each pair: \\(7(x - 2) + x(x - 2)\\).",
+              "work": "\\(7(x - 2) + x(x - 2)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x - 2)\\): \\((x - 2)(7 + x) = (x - 2)(x + 7)\\).",
+              "work": "\\((x - 2)(x + 7)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 5x - 14 = 7x - 14 + x^2 - 2x\\). Exact!",
+              "work": "\\(\\text{Answer: } (x - 2)(x + 7)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p17",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Fully factorise \\(x^3 - x + 2x^2 - 2\\).",
+          "options": [
+            "\\((x - 1)(x + 1)(x + 2)\\)",
+            "\\((x^2 - 1)(x + 2)\\)",
+            "\\((x - 1)(x - 1)(x + 2)\\)",
+            "\\((x + 1)(x - 2)(x + 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Group in pairs: \\(x(x^2 - 1) + 2(x^2 - 1) = (x^2 - 1)(x + 2)\\), then do NOT stop there — factorise \\(x^2 - 1\\) as a difference of two squares!",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "(x² − 1)(x + 2) must be factorised further to (x − 1)(x + 1)(x + 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs and pull out each pair's HCF.",
+              "work": "\\((x^3 - x) + (2x^2 - 2) = x(x^2 - 1) + 2(x^2 - 1)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x^2 - 1)\\).",
+              "work": "\\((x^2 - 1)(x + 2)\\)"
+            },
+            {
+              "explain": "Notice \\(x^2 - 1\\) is a difference of two squares, so factorise it further: \\(x^2 - 1 = (x - 1)(x + 1)\\).",
+              "work": "\\((x - 1)(x + 1)(x + 2)\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised expression is \\((x - 1)(x + 1)(x + 2)\\).",
+              "work": "\\(\\text{Answer: } (x - 1)(x + 1)(x + 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(a^3 + a^2 + a + 1\\).",
+          "options": [
+            "\\((a^2 + 1)(a + 1)\\)",
+            "\\((a^2 - 1)(a + 1)\\)",
+            "\\((a + 1)^3\\)",
+            "\\(a^2(a + 1) + 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Group in pairs: \\(a^2(a + 1) + 1(a + 1)\\), then pull out the common bracket \\((a + 1)\\)!",
+          "keyPoints": [
+            {
+              "text": "a^3 + a^2 + a + 1",
+              "note": "a²(a + 1) + 1(a + 1) = (a² + 1)(a + 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs: \\((a^3 + a^2) + (a + 1)\\).",
+              "work": "\\((a^3 + a^2) + (a + 1)\\)"
+            },
+            {
+              "explain": "Factor out \\(a^2\\) from the first pair and \\(1\\) from the second pair.",
+              "work": "\\(a^2(a + 1) + 1(a + 1)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((a + 1)\\).",
+              "work": "\\((a^2 + 1)(a + 1)\\)"
+            },
+            {
+              "explain": "Since \\(a^2 + 1\\) cannot be factorised over the reals, \\((a^2 + 1)(a + 1)\\) is complete.",
+              "work": "\\(\\text{Answer: } (a^2 + 1)(a + 1)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q10a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Factorise fully: \\(12a - 30b + 4a^2 - 25b^2\\).",
+          "options": [
+            "\\((2a - 5b)(6 + 2a + 5b)\\)",
+            "\\((2a + 5b)(6 + 2a - 5b)\\)",
+            "\\((2a - 5b)(6 - 2a + 5b)\\)",
+            "\\(6(2a - 5b) + (2a - 5b)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Group the first two terms (\\(6(2a - 5b)\\)) and factorise the last two terms as a difference of two squares (\\((2a - 5b)(2a + 5b)\\)), then pull out \\((2a - 5b)\\)!",
+          "keyPoints": [
+            {
+              "text": "12a - 30b + 4a^2 - 25b^2",
+              "note": "6(2a−5b) + (2a−5b)(2a+5b) = (2a−5b)(6 + 2a + 5b)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor \\(6\\) from the first pair: \\(12a - 30b = 6(2a - 5b)\\).",
+              "work": "\\(6(2a - 5b) + (4a^2 - 25b^2)\\)"
+            },
+            {
+              "explain": "Factor the second pair as a difference of two squares: \\((2a)^2 - (5b)^2 = (2a - 5b)(2a + 5b)\\).",
+              "work": "\\(6(2a - 5b) + (2a - 5b)(2a + 5b)\\)"
+            },
+            {
+              "explain": "Pull out the common binomial factor \\((2a - 5b)\\).",
+              "work": "\\((2a - 5b)(6 + 2a + 5b)\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised expression is \\((2a - 5b)(6 + 2a + 5b)\\).",
+              "work": "\\(\\text{Answer: } (2a - 5b)(6 + 2a + 5b)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -619,6 +1105,178 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "nsbhs2018-y9-q2biii",
+          "difficulty": "medium",
+          "stem": "Factorise \\(p^2-pq-6q^2\\).",
+          "hint": "Find two numbers whose product is −6 and whose sum is −1.",
+          "steps": [
+            {
+              "explain": "The coefficient of p is −1 and the constant is −6q². The factors must multiply to −6 and add to −1.",
+              "work": "\\(2\\times(-3)=-6,\\qquad2+(-3)=-1\\)"
+            },
+            {
+              "explain": "Use those numbers with q in the brackets.",
+              "work": "\\(p^2-pq-6q^2=(p+2q)(p-3q)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Factorise \\(p^2-pq-6q^2\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\((p-2q)(p+3q)\\)",
+            "\\((p+3q)(p-2q)\\)",
+            "\\((p+2q)(p-3q)\\)",
+            "\\((p-6q)(p+q)\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "killara2022-y9-t4a-q8",
+          "type": "mc",
+          "stem": "Factorise the following monic quadratic expression. \\(x^2 + 3x + 2\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\((x+1)(x+2)\\)",
+            "\\((x+3)(x+1)\\)",
+            "\\((x-1)(x-2)\\)",
+            "\\((x+3)(x+2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that MULTIPLY to the constant (+2) and ADD to the middle coefficient (+3).",
+          "steps": [
+            {
+              "explain": "The expression is \\(x^2 + bx + c\\) with \\(b = 3\\) and \\(c = 2\\).",
+              "work": "\\(x^2 + 3x + 2\\)"
+            },
+            {
+              "explain": "List the factor pairs of the constant <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">2</mark>.",
+              "work": "\\(1 \\times 2 = 2\\quad(-1)\\times(-2) = 2\\)"
+            },
+            {
+              "explain": "Which pair also ADDS to <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">3</mark>?",
+              "work": "\\(1 + 2 = 3\\) ✓     \\((-1) + (-2) = -3\\) ✗"
+            },
+            {
+              "explain": "Write the brackets using these two numbers.",
+              "work": "\\(x^2 + 3x + 2 = (x + \\textcolor{#b45309}{1})(x + \\textcolor{#b45309}{2})\\)"
+            },
+            {
+              "explain": "Check by expanding: \\((x+1)(x+2) = x^2 + 2x + x + 2 = x^2 + 3x + 2\\)  ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "monic quadratic",
+              "note": "The coefficient of x² is 1, so find two numbers that multiply to c and add to b."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q15b",
+          "type": "mc",
+          "stem": "Fully factorise the following algebraic expressions. \\(3p^2 - 3p - 36\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(3(p - 4)(p + 3)\\)",
+            "\\(3(p + 4)(p - 3)\\)",
+            "\\(3(p - 6)(p + 2)\\)",
+            "\\((p - 4)(p + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "ALWAYS take out the common factor FIRST (here 3). Then factorise the quadratic that is left.",
+          "steps": [
+            {
+              "explain": "All three terms are divisible by 3. Take out the HCF.",
+              "work": "\\(3p^2 - 3p - 36 = \\textcolor{#b45309}{3}(p^2 - p - 12)\\)"
+            },
+            {
+              "explain": "Factorise \\(p^2 - p - 12\\): find two numbers that multiply to <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-12</mark> and add to <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-1</mark>.",
+              "work": "\\(-4 \\times 3 = -12\\quad -4 + 3 = -1\\)"
+            },
+            {
+              "explain": "Write the brackets with \\(-4\\) and \\(+3\\).",
+              "work": "\\(p^2 - p - 12 = (p - 4)(p + 3)\\)"
+            },
+            {
+              "explain": "Put the common factor 3 back in front — 'fully factorised' needs it.",
+              "work": "\\(3(p - 4)(p + 3)\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Common factor first, then the quadratic."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2b",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2 - 15x - 100\\).",
+          "options": [
+            "\\((x - 10)(x + 10)\\)",
+            "\\((x - 20)(x + 5)\\)",
+            "\\((x + 20)(x - 5)\\)",
+            "\\((x - 25)(x + 4)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers whose product is \\(-100\\) and whose sum is \\(-15\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 15x - 100",
+              "note": "Find two integers whose product is \\(-100\\) and whose sum is \\(-15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify required product and sum",
+              "work": "Need two numbers with product \\(-100\\) and sum \\(-15\\)."
+            },
+            {
+              "explain": "Test factor pairs of \\(-100\\)",
+              "work": "\\(-20 \\times 5 = -100\\) and \\(-20 + 5 = -15\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\((x - 20)(x + 5)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(x^2 + 5x - 20x - 100 = x^2 - 15x - 100\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -890,6 +1548,344 @@
             "marks": 2,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "nsbhs2018-y9-q2biv",
+          "difficulty": "medium",
+          "stem": "Factorise \\(6x^2+11x-10\\).",
+          "hint": "For the general quadratic, find factors of 6×(−10) that add to 11.",
+          "steps": [
+            {
+              "explain": "Multiply the leading and constant coefficients. Find a pair with product −60 and sum 11.",
+              "work": "\\(15\\times(-4)=-60,\\qquad15-4=11\\)"
+            },
+            {
+              "explain": "Split the middle term and factor by grouping.",
+              "work": "\\(6x^2+15x-4x-10=3x(2x+5)-2(2x+5)\\)"
+            },
+            {
+              "explain": "Factor out the common bracket.",
+              "work": "\\((2x+5)(3x-2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Factorise \\(6x^2+11x-10\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\((2x-5)(3x+2)\\)",
+            "\\((2x+5)(3x-2)\\)",
+            "\\((6x-5)(x+2)\\)",
+            "\\((3x+5)(2x-2)\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "killara2022-y9-t4a-q15c",
+          "type": "mc",
+          "stem": "Fully factorise the following algebraic expressions. \\(2x^2 - 7x - 15\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\((x - 5)(2x + 3)\\)",
+            "\\((x + 5)(2x - 3)\\)",
+            "\\((2x - 5)(x + 3)\\)",
+            "\\((x - 3)(2x + 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Non-monic: multiply \\(a \\times c\\) = \\(2 \\times (-15)\\) and find two numbers with that product that add to \\(-7\\). Then split the middle term and group.",
+          "steps": [
+            {
+              "explain": "Compute \\(a \\times c\\).",
+              "work": "\\(2 \\times (-15) = \\textcolor{#b45309}{-30}\\)"
+            },
+            {
+              "explain": "Find two numbers with product <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-30</mark> and sum <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-7</mark>.",
+              "work": "\\(-10 \\times 3 = -30\\quad -10 + 3 = -7\\)"
+            },
+            {
+              "explain": "Split the middle term \\(-7x\\) into \\(-10x + 3x\\).",
+              "work": "\\(2x^2 \\textcolor{#b45309}{- 10x} \\textcolor{#2563eb}{+ 3x} - 15\\)"
+            },
+            {
+              "explain": "Group and factor each pair.",
+              "work": "\\(2x(x - 5) + 3(x - 5)\\)"
+            },
+            {
+              "explain": "Factor out the common bracket \\((x - 5)\\).",
+              "work": "\\((x - 5)(2x + 3)\\)"
+            },
+            {
+              "explain": "Check: \\((x-5)(2x+3) = 2x^2 + 3x - 10x - 15 = 2x^2 - 7x - 15\\)  ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "ac-method for non-monic quadratics."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form3hy2022-q3diii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(3x^2-15x+12\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(3(x-1)(x-4)\\)",
+            "\\((3x-3)(x-4)\\)",
+            "\\(3(x+1)(x+4)\\)",
+            "\\(3(x-2)(x-2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the common factor 3 first, then factorise the quadratic inside.",
+          "steps": [
+            {
+              "explain": "Common factor 3.",
+              "work": "\\(3(x^2-5x+4)\\)"
+            },
+            {
+              "explain": "Find two numbers that multiply to 4 and add to \\(-5\\): \\(-1\\) and \\(-4\\).",
+              "work": ""
+            },
+            {
+              "explain": "Factorise the quadratic.",
+              "work": "\\(3(x-1)(x-4)\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Mistake: \\((3x-3)(x-4)\\) is not FULLY factorised.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the common factor first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p14d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Factorise \\(3x^2 - 11x - 4\\).",
+          "options": [
+            "\\((3x + 1)(x - 4)\\)",
+            "\\((3x - 1)(x + 4)\\)",
+            "\\((3x - 4)(x + 1)\\)",
+            "\\((3x + 4)(x - 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the PSF (ac) method: \\(a \\times c = 3 \\times (-4) = -12\\). Find two numbers multiplying to \\(-12\\) and adding to \\(-11\\) (\\(-12\\) and \\(+1\\)), then split \\(-11x\\)!",
+          "keyPoints": [
+            {
+              "text": "3x^2 - 11x - 4",
+              "note": "Split −11x = −12x + x → 3x(x − 4) + 1(x − 4) = (3x + 1)(x − 4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compute \\(a \\times c = 3 \\times (-4) = -12\\). Find two numbers with product \\(-12\\) and sum \\(-11\\): \\(-12\\) and \\(+1\\).",
+              "work": "\\(-12 \\times 1 = -12, \\quad -12 + 1 = -11\\)"
+            },
+            {
+              "explain": "Split the middle term \\(-11x\\) into \\(-12x + x\\).",
+              "work": "\\(3x^2 - 12x + x - 4\\)"
+            },
+            {
+              "explain": "Factorise in pairs: \\(3x(x - 4) + 1(x - 4) = (3x + 1)(x - 4)\\).",
+              "work": "\\(3x(x - 4) + 1(x - 4) = (3x + 1)(x - 4)\\)"
+            },
+            {
+              "explain": "Check by FOIL: \\(3x^2 - 12x + x - 4 = 3x^2 - 11x - 4\\). Exact!",
+              "work": "\\(\\text{Answer: } (3x + 1)(x - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(2x^2 - 11x + 12\\).",
+          "options": [
+            "\\((2x - 3)(x - 4)\\)",
+            "\\((2x - 4)(x - 3)\\)",
+            "\\((2x + 3)(x - 4)\\)",
+            "\\((2x - 6)(x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the PSF method: \\(a \\times c = 2 \\times 12 = 24\\), sum \\(= -11\\) → split \\(-11x = -8x - 3x\\)!",
+          "keyPoints": [
+            {
+              "text": "2x^2 - 11x + 12",
+              "note": "2x² − 8x − 3x + 12 = (2x − 3)(x − 4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers multiplying to \\(2 \\times 12 = 24\\) and adding to \\(-11\\): \\(-8\\) and \\(-3\\).",
+              "work": "\\((-8)(-3) = 24, \\quad -8 + (-3) = -11\\)"
+            },
+            {
+              "explain": "Split the middle term \\(-11x\\) into \\(-8x - 3x\\).",
+              "work": "\\(2x^2 - 8x - 3x + 12\\)"
+            },
+            {
+              "explain": "Factorise in pairs: \\(2x(x - 4) - 3(x - 4) = (2x - 3)(x - 4)\\).",
+              "work": "\\((2x - 3)(x - 4)\\)"
+            },
+            {
+              "explain": "Check by FOIL: \\(2x^2 - 8x - 3x + 12 = 2x^2 - 11x + 12\\). Exact!",
+              "work": "\\(\\text{Answer: } (2x - 3)(x - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2c",
+          "type": "mc",
+          "stem": "Factorise fully: \\(3x^2 - 11x - 4\\).",
+          "options": [
+            "\\((3x - 4)(x + 1)\\)",
+            "\\((3x + 4)(x - 1)\\)",
+            "\\((3x + 1)(x - 4)\\)",
+            "\\((3x - 1)(x + 4)\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the PSF (ac) method: find two numbers multiplying to \\(3 \\times (-4) = -12\\) and adding to \\(-11\\) (which are \\(-12\\) and \\(+1\\)), split the middle term, and factor by grouping.",
+          "keyPoints": [
+            {
+              "text": "3x^2 - 11x - 4",
+              "note": "Use the PSF (ac) method: find two numbers multiplying to \\(3 \\times (-4) = -12\\) and adding to \\(-11\\) (which are \\(-12\\) and \\(+1\\)), split the middle term, and factor by grouping."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers with product \\(ac = -12\\) and sum \\(b = -11\\)",
+              "work": "\\(-12 \\times 1 = -12\\) and \\(-12 + 1 = -11\\)."
+            },
+            {
+              "explain": "Split the middle term",
+              "work": "\\(3x^2 - 12x + x - 4\\)."
+            },
+            {
+              "explain": "Factorise by grouping in pairs",
+              "work": "\\(3x(x - 4) + 1(x - 4)\\)."
+            },
+            {
+              "explain": "Extract the common bracket \\((x - 4)\\)",
+              "work": "\\((3x + 1)(x - 4)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3c",
+          "type": "mc",
+          "stem": "Fully factorise \\(6x^2 - 5x - 4\\).",
+          "options": [
+            "\\((2x + 1)(3x - 4)\\)",
+            "\\((2x - 1)(3x + 4)\\)",
+            "\\((6x + 1)(x - 4)\\)",
+            "\\((3x + 2)(2x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two integers multiplying to \\(6 \\times (-4) = -24\\) and adding to \\(-5\\) (namely \\(-8\\) and \\(+3\\)), split \\(-5x = 3x - 8x\\), and factorise by grouping.",
+          "keyPoints": [
+            {
+              "text": "6x^2 - 5x - 4",
+              "note": "Non-monic quadratic: \\(ac = -24\\), \\(b = -5 \\implies 3\\) and \\(-8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers whose product is \\(6 \\times (-4) = -24\\) and whose sum is \\(-5\\).",
+              "work": "\\(3 \\times (-8) = -24\\) and \\(3 + (-8) = -5\\)."
+            },
+            {
+              "explain": "Split the middle term \\(-5x\\) into \\(+3x - 8x\\).",
+              "work": "\\(6x^2 + 3x - 8x - 4\\)"
+            },
+            {
+              "explain": "Factorise in pairs by grouping.",
+              "work": "\\(3x(2x + 1) - 4(2x + 1)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((2x + 1)\\).",
+              "work": "\\((2x + 1)(3x - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q1i",
+          "type": "mc",
+          "stem": "Fully factorise \\(2x^2 + 3x - 2\\).",
+          "options": [
+            "\\((2x - 1)(x + 2)\\)",
+            "\\((2x + 1)(x - 2)\\)",
+            "\\((2x - 2)(x + 1)\\)",
+            "\\((x + 4)(2x - 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(2 \\times (-2) = -4\\) and add to \\(+3\\), namely \\(+4\\) and \\(-1\\), then split the middle term.",
+          "keyPoints": [
+            {
+              "text": "2x^2 + 3x - 2",
+              "note": "ac = -4, b = 3 -> split 3x into +4x - x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers whose product is \\(2 \\times (-2) = -4\\) and whose sum is \\(3\\).",
+              "work": "\\(4 \\times (-1) = -4 \\quad \\text{and} \\quad 4 + (-1) = 3\\)"
+            },
+            {
+              "explain": "Split the middle term \\(3x\\) into \\(4x - x\\).",
+              "work": "\\(2x^2 + 4x - x - 2\\)"
+            },
+            {
+              "explain": "Factor by grouping in pairs.",
+              "work": "\\(2x(x + 2) - 1(x + 2)\\)"
+            },
+            {
+              "explain": "Factor out the common bracket \\((x + 2)\\).",
+              "work": "\\((2x - 1)(x + 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1427,6 +2423,722 @@
             "marks": 2,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "nsbhs2018-y9-q2c",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\frac{a^2-a}{a}\\div\\frac{3a-3}{3a-2}\\).",
+          "hint": "Factor the numerators, cancel only common factors, then multiply by the reciprocal.",
+          "steps": [
+            {
+              "explain": "Factor both numerators before dividing.",
+              "work": "\\(\\frac{a(a-1)}a\\div\\frac{3(a-1)}{3a-2}\\)"
+            },
+            {
+              "explain": "Cancel a in the first fraction, then change division to multiplication by the reciprocal.",
+              "work": "\\((a-1)\\times\\frac{3a-2}{3(a-1)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor a−1, noting the original expression excludes values that make a denominator zero.",
+              "work": "\\(\\frac{3a-2}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Simplify \\(\\frac{a^2-a}{a}\\div\\frac{3a-3}{3a-2}\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\(\\frac{3a}{3a-2}\\)",
+            "\\(\\frac{a-1}{3a-2}\\)",
+            "\\(3a-2\\)",
+            "\\(\\frac{3a-2}{3}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "killara2022-y9-t4a-q9",
+          "type": "mc",
+          "stem": "Simplify the following fraction. \\(\\dfrac{3x}{4} \\times \\dfrac{2x}{9}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{x^2}{6}\\)",
+            "\\(\\dfrac{x}{6}\\)",
+            "\\(\\dfrac{x^2}{3}\\)",
+            "\\(\\dfrac{x^2}{18}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply tops together and bottoms together — but CANCEL common factors first to keep the numbers small.",
+          "steps": [
+            {
+              "explain": "Multiply the numerators together and the denominators together.",
+              "work": "\\(\\dfrac{3x \\times 2x}{4 \\times 9} = \\dfrac{6x^2}{36}\\)"
+            },
+            {
+              "explain": "Find the common factor of the numbers: 6 divides both 6 and 36.",
+              "work": "\\(\\dfrac{6x^2}{36} = \\dfrac{\\textcolor{#b45309}{6}x^2}{\\textcolor{#b45309}{6} \\times 6}\\)"
+            },
+            {
+              "explain": "Cancel the 6s. The \\(x^2\\) stays on top.",
+              "work": "\\(\\dfrac{x^2}{6}\\)"
+            },
+            {
+              "explain": "Quick check by cancelling first: 3 and 9 → 1 and 3; 2 and 4 → 1 and 2, giving \\(\\dfrac{1 \\cdot x \\cdot 1 \\cdot x}{2 \\cdot 3} = \\dfrac{x^2}{6}\\) ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify the following fraction",
+              "note": "Cancel common factors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q21a",
+          "type": "mc",
+          "stem": "Simplifying the following algebraic fractions. \\(\\dfrac{a^2 + a - 2}{a + 2} \\div \\dfrac{a^2 - 4a + 3}{a^2 - 3a}\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(a\\)",
+            "\\(\\dfrac{1}{a}\\)",
+            "\\(\\dfrac{(a-1)^2}{a}\\)",
+            "\\(a - 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise EVERY numerator and denominator first. Change ÷ into × by flipping the second fraction. Then cancel common factors.",
+          "steps": [
+            {
+              "explain": "Factorise the quadratic \\(a^2 + a - 2\\): numbers with product <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-2</mark> and sum <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">+1</mark> are \\(+2\\) and \\(-1\\).",
+              "work": "\\(a^2 + a - 2 = (a + 2)(a - 1)\\)"
+            },
+            {
+              "explain": "Factorise \\(a^2 - 4a + 3\\) (product 3, sum -4 → -1 and -3) and \\(a^2 - 3a\\) (common factor \\(a\\)).",
+              "work": "\\(a^2 - 4a + 3 = (a - 1)(a - 3)\\qquad a^2 - 3a = a(a - 3)\\)"
+            },
+            {
+              "explain": "Rewrite the division as a multiplication by the RECIPROCAL (flip the second fraction).",
+              "work": "\\(\\dfrac{(a+2)(a-1)}{a+2} \\times \\dfrac{a(a-3)}{(a-1)(a-3)}\\)"
+            },
+            {
+              "explain": "Cancel the common factors: \\((a+2)\\), \\((a-1)\\) and \\((a-3)\\).",
+              "work": "\\(\\dfrac{\\textcolor{#b45309}{(a+2)}\\textcolor{#2563eb}{(a-1)}}{\\textcolor{#b45309}{(a+2)}} \\times \\dfrac{a\\textcolor{#15803d}{(a-3)}}{\\textcolor{#2563eb}{(a-1)}\\textcolor{#15803d}{(a-3)}}\\)"
+            },
+            {
+              "explain": "Only \\(a\\) is left.",
+              "work": "\\(a\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "algebraic fractions",
+              "note": "Factorise, flip the second fraction, cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q21b",
+          "type": "mc",
+          "stem": "Simplifying the following algebraic fractions. \\(\\dfrac{v^2 - u^2}{u - v}\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(-v - u\\)",
+            "\\(v + u\\)",
+            "\\(v - u\\)",
+            "\\(u - v\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the top as a difference of two squares. The bottom is the OPPOSITE of one factor: \\(u - v = -(v - u)\\).",
+          "steps": [
+            {
+              "explain": "Factorise the numerator: \\(v^2 - u^2\\) is a difference of two squares.",
+              "work": "\\(v^2 - u^2 = (v - u)(v + u)\\)"
+            },
+            {
+              "explain": "Rewrite the denominator so it matches \\((v - u)\\): \\(u - v\\) is \\(-1\\) times \\((v - u)\\).",
+              "work": "\\(u - v = -(v - u)\\)"
+            },
+            {
+              "explain": "Substitute and cancel the common factor \\((v - u)\\).",
+              "work": "\\(\\dfrac{\\textcolor{#b45309}{(v-u)}(v+u)}{-\\textcolor{#b45309}{(v-u)}} = \\dfrac{v + u}{-1}\\)"
+            },
+            {
+              "explain": "Dividing by \\(-1\\) changes the sign.",
+              "work": "\\(-(v + u) = -v - u\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "algebraic fractions",
+              "note": "Remember u − v is the opposite of v − u; watch the sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q28",
+          "type": "review",
+          "stem": "Using algebra techniques, show that the following is true. \\(\\dfrac{a - b}{a + b} \\times \\sqrt{\\dfrac{a + b}{a - b}} = \\dfrac{\\sqrt{a^2 - b^2}}{a + b}\\)",
+          "difficulty": "hard",
+          "answer": "LHS = \\(\\dfrac{a-b}{a+b}\\times\\sqrt{\\dfrac{a+b}{a-b}} = \\sqrt{\\dfrac{(a-b)^2}{(a+b)^2}\\times\\dfrac{a+b}{a-b}} = \\sqrt{\\dfrac{(a-b)(a+b)}{(a+b)^2}} = \\dfrac{\\sqrt{a^2-b^2}}{a+b} = \\text{RHS}\\)",
+          "manual": true,
+          "hint": "Put the left fraction INSIDE the square root by squaring it: \\(X = \\sqrt{X^2}\\). Then combine, cancel common factors, and use \\((a-b)(a+b) = a^2 - b^2\\).",
+          "steps": [
+            {
+              "explain": "Start with the left-hand side (LHS) and aim to reach the right-hand side. Write the fraction as a square root by squaring it inside the root (valid for positive values).",
+              "work": "\\(\\dfrac{a-b}{a+b} = \\sqrt{\\left(\\dfrac{a-b}{a+b}\\right)^2} = \\sqrt{\\dfrac{(a-b)^2}{(a+b)^2}}\\)"
+            },
+            {
+              "explain": "Multiply the two square roots: \\(\\sqrt{A}\\times\\sqrt{B} = \\sqrt{AB}\\).",
+              "work": "\\(\\text{LHS} = \\sqrt{\\dfrac{(a-b)^2}{(a+b)^2} \\times \\dfrac{a+b}{a-b}}\\)"
+            },
+            {
+              "explain": "Write the squared brackets in full so you can see what cancels.",
+              "work": "\\(= \\sqrt{\\dfrac{(a-b)(a-b)(a+b)}{(a+b)(a+b)(a-b)}}\\)"
+            },
+            {
+              "explain": "Cancel one \\((a-b)\\) and one \\((a+b)\\) from the top and bottom.",
+              "work": "\\(= \\sqrt{\\dfrac{\\textcolor{#b45309}{(a-b)}(a-b)(a+b)}{(a+b)(a+b)\\textcolor{#b45309}{(a-b)}}} \\;\\to\\; \\sqrt{\\dfrac{(a-b)(a+b)}{(a+b)^2}}\\)"
+            },
+            {
+              "explain": "Use the difference of two squares on the top, and take the square root of the bottom: \\(\\sqrt{(a+b)^2} = a + b\\).",
+              "work": "\\(= \\dfrac{\\sqrt{(a-b)(a+b)}}{\\sqrt{(a+b)^2}} = \\dfrac{\\sqrt{a^2 - b^2}}{a + b}\\)"
+            },
+            {
+              "explain": "This is exactly the right-hand side, so the statement is true.",
+              "work": "\\(\\text{LHS} = \\text{RHS}\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that the following is true",
+              "note": "Work from one side only (LHS) until it matches the other side."
+            },
+            {
+              "text": "Using algebra techniques",
+              "note": "Combine roots, cancel, use difference of squares."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form3hy2022-q3c",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{2p^3}{9}\\times\\dfrac{6}{p^2}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{4p}{3}\\)",
+            "\\(\\dfrac{4p^5}{3}\\)",
+            "\\(\\dfrac{12p}{9}\\)",
+            "\\(\\dfrac{4}{3p}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply tops and bottoms, then cancel common factors (numbers and powers of \\(p\\)).",
+          "steps": [
+            {
+              "explain": "Multiply across.",
+              "work": "\\(\\dfrac{2p^3\\times6}{9\\times p^2}=\\dfrac{12p^3}{9p^2}\\)"
+            },
+            {
+              "explain": "Divide numbers by their HCF 3 and subtract the powers.",
+              "work": "\\(\\dfrac{12}{9}=\\dfrac{4}{3},\\qquad p^3\\div p^2=p\\)"
+            },
+            {
+              "explain": "Answer.",
+              "work": "\\(\\dfrac{4p}{3}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Mistake: \\(\\dfrac{12p}{9}\\) is not fully simplified.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Cancel common factors and subtract the powers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\dfrac{x^2}{y} \\times \\dfrac{y^2}{x}\\).",
+          "options": [
+            "\\(xy\\)",
+            "\\(2xy\\)",
+            "\\(\\dfrac{x}{y}\\)",
+            "\\(\\dfrac{y}{x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerators and denominators (\\(\\dfrac{x^2 y^2}{xy}\\)), then cancel one \\(x\\) and one \\(y\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{x^2}{y} \\times \\dfrac{y^2}{x}",
+              "note": "x²y² / (xy) = xy."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerators together and the denominators together.",
+              "work": "\\(\\dfrac{x^2}{y} \\times \\dfrac{y^2}{x} = \\dfrac{x^2 y^2}{xy}\\)"
+            },
+            {
+              "explain": "Cancel common factors using index subtraction: \\(\\dfrac{x^2}{x} = x\\) and \\(\\dfrac{y^2}{y} = y\\).",
+              "work": "\\(x^{2 - 1} y^{2 - 1} = x^1 y^1\\)"
+            },
+            {
+              "explain": "Write simply as \\(xy\\).",
+              "work": "\\(xy\\)"
+            },
+            {
+              "explain": "Therefore, the simplified result is \\(xy\\).",
+              "work": "\\(\\text{Answer: } xy\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\dfrac{18ab}{24a}\\).",
+          "options": [
+            "\\(\\dfrac{3b}{4}\\)",
+            "\\(\\dfrac{3ab}{4}\\)",
+            "\\(\\dfrac{4b}{3}\\)",
+            "\\(\\dfrac{9b}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(18\\) and \\(24\\) by their HCF (\\(6\\)), and cancel the common factor \\(a\\) from top and bottom!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{18ab}{24a}",
+              "note": "Divide by 6a: 18ab ÷ 6a = 3b and 24a ÷ 6a = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of numerator and denominator: \\(\\text{HCF}(18ab, 24a) = 6a\\).",
+              "work": "\\(\\text{HCF} = 6a\\)"
+            },
+            {
+              "explain": "Cancel \\(6\\) from the numbers (\\(18 \\div 6 = 3\\), \\(24 \\div 6 = 4\\)) and cancel \\(a\\).",
+              "work": "\\(\\dfrac{18ab \\div 6a}{24a \\div 6a} = \\dfrac{3b}{4}\\)"
+            },
+            {
+              "explain": "Check: \\(3\\) and \\(4\\) share no common factor.",
+              "work": "\\(\\dfrac{3b}{4}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified fraction is \\(\\dfrac{3b}{4}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{3b}{4}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{12x^2}{y} \\div \\dfrac{9x}{4y}\\).",
+          "options": [
+            "\\(\\dfrac{16x}{3}\\)",
+            "\\(\\dfrac{3x}{16}\\)",
+            "\\(\\dfrac{27x^3}{4y^2}\\)",
+            "\\(\\dfrac{16x}{3y}\\)"
+          ],
+          "answer": 0,
+          "hint": "Keep-Change-Flip! Turn division into multiplying by the reciprocal \\(\\dfrac{4y}{9x}\\), then cancel \\(y\\), \\(x\\), and \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "\\div \\dfrac{9x}{4y}",
+              "note": "(12x²/y) × (4y/9x) = 48x²y / (9xy) = 16x/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by taking the reciprocal of the second fraction.",
+              "work": "\\(\\dfrac{12x^2}{y} \\times \\dfrac{4y}{9x}\\)"
+            },
+            {
+              "explain": "Multiply numerators and denominators: \\(\\dfrac{48x^2 y}{9xy}\\).",
+              "work": "\\(\\dfrac{48x^2 y}{9xy}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(3xy\\): \\(48 \\div 3 = 16\\), \\(9 \\div 3 = 3\\), \\(x^2 \\div x = x\\), and \\(y \\div y = 1\\).",
+              "work": "\\(\\dfrac{16x}{3}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified result is \\(\\dfrac{16x}{3}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{16x}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{x^2 - 2x - 8}{x^2 - 4}\\).",
+          "options": [
+            "\\(\\dfrac{x - 4}{x - 2}\\)",
+            "\\(\\dfrac{x + 4}{x + 2}\\)",
+            "\\(\\dfrac{x - 4}{x + 2}\\)",
+            "\\(x + 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise BOTH top (\\((x - 4)(x + 2)\\)) and bottom (difference of squares \\((x - 2)(x + 2)\\)), then cancel the common factor \\((x + 2)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{x^2 - 2x - 8}{x^2 - 4}",
+              "note": "(x − 4)(x + 2) / [(x − 2)(x + 2)] = (x − 4)/(x − 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator quadratic: product \\(-8\\), sum \\(-2\\) → \\(-4\\) and \\(+2\\).",
+              "work": "\\(x^2 - 2x - 8 = (x - 4)(x + 2)\\)"
+            },
+            {
+              "explain": "Factorise the denominator as a difference of two squares.",
+              "work": "\\(x^2 - 4 = (x - 2)(x + 2)\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\) from numerator and denominator.",
+              "work": "\\(\\dfrac{(x - 4)(x + 2)}{(x - 2)(x + 2)} = \\dfrac{x - 4}{x - 2}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified fraction is \\(\\dfrac{x - 4}{x - 2}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{x - 4}{x - 2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3g",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Simplify \\(\\dfrac{x^2 + x - 12}{x + 3} \\div \\dfrac{2x^2 - 7x + 3}{x^2 + 3x}\\).",
+          "options": [
+            "\\(\\dfrac{x(x + 4)}{2x - 1}\\)",
+            "\\(\\dfrac{x + 4}{2x - 1}\\)",
+            "\\(\\dfrac{x(x - 4)}{2x - 1}\\)",
+            "\\(\\dfrac{x(x + 4)}{2x + 1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Flip the second fraction to multiply, factorise ALL four parts (\\((x+4)(x-3)\\), \\(x(x+3)\\), \\((2x-1)(x-3)\\)), and cancel \\((x + 3)\\) and \\((x - 3)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\div \\dfrac{2x^2 - 7x + 3}{x^2 + 3x}",
+              "note": "Cancel (x+3) and (x−3) → x(x+4)/(2x−1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by taking the reciprocal of the second fraction.",
+              "work": "\\(\\dfrac{x^2 + x - 12}{x + 3} \\times \\dfrac{x^2 + 3x}{2x^2 - 7x + 3}\\)"
+            },
+            {
+              "explain": "Factorise every polynomial: \\(x^2 + x - 12 = (x + 4)(x - 3)\\), \\(x^2 + 3x = x(x + 3)\\), and \\(2x^2 - 7x + 3 = (2x - 1)(x - 3)\\).",
+              "work": "\\(\\dfrac{(x + 4)(x - 3)}{x + 3} \\times \\dfrac{x(x + 3)}{(2x - 1)(x - 3)}\\)"
+            },
+            {
+              "explain": "Cancel the common factors \\((x + 3)\\) and \\((x - 3)\\).",
+              "work": "\\(\\dfrac{x(x + 4)}{2x - 1}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified expression is \\(\\dfrac{x(x + 4)}{2x - 1}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{x(x + 4)}{2x - 1}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q3b",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{x + 2}{x^2 - x - 2} \\div \\frac{x^2 - 4}{3x + 3}\\).",
+          "options": [
+            "\\(\\frac{1}{3(x - 2)^2}\\)",
+            "\\(\\frac{3}{(x - 2)^2}\\)",
+            "\\(\\frac{3}{x - 2}\\)",
+            "\\(\\frac{3(x + 1)}{(x - 2)^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Invert the second fraction to multiply, factorise \\(x^2 - x - 2 = (x - 2)(x + 1)\\), \\(3x + 3 = 3(x + 1)\\), and \\(x^2 - 4 = (x - 2)(x + 2)\\), then cancel common factors.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 2}{x^2 - x - 2} \\div \\frac{x^2 - 4}{3x + 3}",
+              "note": "Invert the second fraction to multiply, factorise \\(x^2 - x - 2 = (x - 2)(x + 1)\\), \\(3x + 3 = 3(x + 1)\\), and \\(x^2 - 4 = (x - 2)(x + 2)\\), then cancel common factors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Flip the second fraction to change division to multiplication",
+              "work": "\\(\\frac{x + 2}{x^2 - x - 2} \\times \\frac{3x + 3}{x^2 - 4}\\)."
+            },
+            {
+              "explain": "Factorise every polynomial",
+              "work": "\\(x^2 - x - 2 = (x - 2)(x + 1)\\), \\(3x + 3 = 3(x + 1)\\), and \\(x^2 - 4 = (x - 2)(x + 2)\\)."
+            },
+            {
+              "explain": "Substitute the factored forms",
+              "work": "\\(\\frac{x + 2}{(x - 2)(x + 1)} \\times \\frac{3(x + 1)}{(x - 2)(x + 2)}\\)."
+            },
+            {
+              "explain": "Cancel \\((x + 2)\\) and \\((x + 1)\\)",
+              "work": "Cancelling leaves \\(\\frac{3}{(x - 2)(x - 2)} = \\frac{3}{(x - 2)^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3cii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 + 10x + 25}{4x} \\div \\frac{x^2 - 25}{2x^2 - 10x}\\).",
+          "options": [
+            "\\(\\frac{x + 5}{2}\\)",
+            "\\(\\frac{x - 5}{2}\\)",
+            "\\(\\frac{x + 5}{2x}\\)",
+            "\\(2(x + 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Flip the second fraction, factorise \\(x^2 + 10x + 25 = (x + 5)^2\\), \\(2x^2 - 10x = 2x(x - 5)\\), and \\(x^2 - 25 = (x - 5)(x + 5)\\), then cancel.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x^2 + 10x + 25}{4x} \\div \\frac{x^2 - 25}{2x^2 - 10x}",
+              "note": "Flip the second fraction, factorise \\(x^2 + 10x + 25 = (x + 5)^2\\), \\(2x^2 - 10x = 2x(x - 5)\\), and \\(x^2 - 25 = (x - 5)(x + 5)\\), then cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the second fraction to multiply",
+              "work": "\\(\\frac{x^2 + 10x + 25}{4x} \\times \\frac{2x^2 - 10x}{x^2 - 25}\\)."
+            },
+            {
+              "explain": "Factorise every expression",
+              "work": "\\(\\frac{(x + 5)^2}{4x} \\times \\frac{2x(x - 5)}{(x - 5)(x + 5)}\\)."
+            },
+            {
+              "explain": "Cancel common factors \\((x - 5)\\), \\((x + 5)\\), and \\(2x\\)",
+              "work": "\\(\\frac{2x}{4x} = \\frac{1}{2}\\), leaving \\(\\frac{x + 5}{2}\\)."
+            },
+            {
+              "explain": "State the final simplified fraction",
+              "work": "\\(\\frac{x + 5}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d3",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{3x - 6}{4} \\times \\frac{8x}{x^2 - 2x}\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(6x\\)",
+            "\\(\\frac{6}{x}\\)",
+            "\\(3\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise \\(3x - 6 = 3(x - 2)\\) and \\(x^2 - 2x = x(x - 2)\\), then cancel common factors \\((x - 2)\\), \\(x\\), and \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3x - 6}{4} \\times \\frac{8x}{x^2 - 2x}",
+              "note": "Factorise every binomial before cancelling."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(3x - 6\\) and the denominator \\(x^2 - 2x\\).",
+              "work": "\\(\\frac{3(x - 2)}{4} \\times \\frac{8x}{x(x - 2)}\\)"
+            },
+            {
+              "explain": "Cancel the common binomial factor \\((x - 2)\\).",
+              "work": "\\(\\frac{3}{4} \\times \\frac{8x}{x}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(x\\) and simplify \\(\\frac{8}{4} = 2\\).",
+              "work": "\\(3 \\times 2\\)"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "\\(6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d4",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x^2 - y^2}{x^2 + x} \\div \\frac{x - y}{x + 1}\\).",
+          "options": [
+            "\\(\\frac{x - y}{x}\\)",
+            "\\(\\frac{x + y}{x}\\)",
+            "\\(\\frac{x + y}{x + 1}\\)",
+            "\\(x + y\\)"
+          ],
+          "answer": 1,
+          "hint": "Flip the second fraction to multiply, factorise \\(x^2 - y^2 = (x - y)(x + y)\\) and \\(x^2 + x = x(x + 1)\\), then cancel \\((x - y)\\) and \\((x + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{x - y}{x + 1}",
+              "note": "Invert and multiply by \\(\\frac{x + 1}{x - y}\\), then factorise and cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by the reciprocal of the second fraction.",
+              "work": "\\(\\frac{x^2 - y^2}{x^2 + x} \\times \\frac{x + 1}{x - y}\\)"
+            },
+            {
+              "explain": "Factorise \\(x^2 - y^2 = (x - y)(x + y)\\) and \\(x^2 + x = x(x + 1)\\).",
+              "work": "\\(\\frac{(x - y)(x + y)}{x(x + 1)} \\times \\frac{x + 1}{x - y}\\)"
+            },
+            {
+              "explain": "Cancel the common factors \\((x - y)\\) and \\((x + 1)\\).",
+              "work": "\\(\\frac{x + y}{x}\\)"
+            },
+            {
+              "explain": "Confirm no further cancellation is possible (do not cancel \\(x\\) across the \\(+\\) sign).",
+              "work": "Final answer: \\(\\frac{x + y}{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d3",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{ab - abc}{2ac - 2ac^2}\\).",
+          "options": [
+            "\\(\\frac{b}{2c}\\)",
+            "\\(\\frac{b - c}{2c}\\)",
+            "\\(\\frac{b}{2}\\)",
+            "\\(\\frac{ab}{2ac}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(ab\\) from the numerator and \\(2ac\\) from the denominator so the common bracket \\((1 - c)\\) cancels!",
+          "keyPoints": [
+            {
+              "text": "\\frac{ab - abc}{2ac - 2ac^2}",
+              "note": "Factorise top as \\(ab(1 - c)\\) and bottom as \\(2ac(1 - c)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the HCF \\(ab\\) from the numerator.",
+              "work": "\\(ab - abc = ab(1 - c)\\)"
+            },
+            {
+              "explain": "Factor out the HCF \\(2ac\\) from the denominator.",
+              "work": "\\(2ac - 2ac^2 = 2ac(1 - c)\\)"
+            },
+            {
+              "explain": "Rewrite the fraction and cancel the common factors \\((1 - c)\\) and \\(a\\).",
+              "work": "\\(\\frac{ab(1 - c)}{2ac(1 - c)} = \\frac{ab}{2ac}\\)"
+            },
+            {
+              "explain": "Cancel \\(a\\) to leave the simplest form.",
+              "work": "\\(\\frac{b}{2c}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\dfrac{7ab}{4} - \\dfrac{5ab}{4}\\).",
+          "options": [
+            "\\(\\dfrac{ab}{2}\\)",
+            "\\(\\dfrac{2ab}{4}\\)",
+            "\\(2ab\\)",
+            "\\(\\dfrac{3ab}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The fractions already have a common denominator of \\(4\\): subtract the numerators, then simplify \\(\\frac{2ab}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{7ab}{4} - \\dfrac{5ab}{4}",
+              "note": "Subtract numerators over 4, then cancel 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions over their common denominator \\(4\\).",
+              "work": "\\(\\frac{7ab - 5ab}{4}\\)"
+            },
+            {
+              "explain": "Subtract the like terms in the numerator.",
+              "work": "\\(\\frac{2ab}{4}\\)"
+            },
+            {
+              "explain": "Divide both numerator and denominator by \\(2\\).",
+              "work": "\\(\\frac{ab}{2}\\)"
+            },
+            {
+              "explain": "Confirm the fraction is in simplest form.",
+              "work": "\\(\\frac{ab}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1796,6 +3508,725 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs2018-y9-q2d",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\frac{x}{a^2+ab}-\\frac{x}{a^2-ab}\\).",
+          "hint": "Factor each denominator as a(a+b) and a(a−b), then use the common denominator.",
+          "steps": [
+            {
+              "explain": "Factor the denominators using a common factor a.",
+              "work": "\\(\\frac{x}{a(a+b)}-\\frac{x}{a(a-b)}\\)"
+            },
+            {
+              "explain": "The common denominator is a(a+b)(a−b). Combine numerators.",
+              "work": "\\(\\frac{x(a-b)-x(a+b)}{a(a+b)(a-b)}\\)"
+            },
+            {
+              "explain": "Expand the numerator and simplify the difference of squares in the denominator.",
+              "work": "\\(\\frac{xa-xb-xa-xb}{a(a^2-b^2)}=-\\frac{2bx}{a(a^2-b^2)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Simplify \\(\\frac{x}{a^2+ab}-\\frac{x}{a^2-ab}\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\(-\\frac{2bx}{a(a^2-b^2)}\\)",
+            "\\(\\frac{2bx}{a(a^2-b^2)}\\)",
+            "\\(-\\frac{2x}{a^2-b^2}\\)",
+            "\\(-\\frac{2bx}{a^2+b^2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2022-y9-t4a-q6",
+          "type": "mc",
+          "stem": "Express the following as a single fraction. \\(\\dfrac{a}{2} + \\dfrac{a}{5}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{7a}{10}\\)",
+            "\\(\\dfrac{2a}{7}\\)",
+            "\\(\\dfrac{a}{10}\\)",
+            "\\(\\dfrac{7a}{20}\\)"
+          ],
+          "answer": 0,
+          "hint": "To add fractions you need a COMMON denominator. What is the lowest common multiple of 2 and 5?",
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCD) of 2 and 5.",
+              "work": "LCD = \\(10\\)"
+            },
+            {
+              "explain": "Rewrite each fraction with denominator 10: multiply top and bottom of \\(\\dfrac{a}{2}\\) by 5, and of \\(\\dfrac{a}{5}\\) by 2.",
+              "work": "\\(\\dfrac{a \\times \\textcolor{#b45309}{5}}{2 \\times \\textcolor{#b45309}{5}} + \\dfrac{a \\times \\textcolor{#2563eb}{2}}{5 \\times \\textcolor{#2563eb}{2}}\\)"
+            },
+            {
+              "explain": "Now the denominators are equal, so add the numerators and keep the denominator.",
+              "work": "\\(\\dfrac{5a}{10} + \\dfrac{2a}{10} = \\dfrac{5a + 2a}{10}\\)"
+            },
+            {
+              "explain": "Collect the like terms \\(5a + 2a = 7a\\).",
+              "work": "\\(\\dfrac{7a}{10}\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single fraction",
+              "note": "Use a common denominator, then add the numerators."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q16a",
+          "type": "mc",
+          "stem": "Simplifying the following algebraic fraction by expressing it as a single fraction. \\(\\dfrac{3x - 1}{3} - \\dfrac{7 - 2x}{4}\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{18x - 25}{12}\\)",
+            "\\(\\dfrac{6x - 25}{12}\\)",
+            "\\(\\dfrac{18x - 17}{12}\\)",
+            "\\(\\dfrac{5x - 8}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "LCD of 3 and 4 is 12. Multiply each NUMERATOR by the number its denominator was multiplied by — and put brackets around the second numerator before subtracting.",
+          "steps": [
+            {
+              "explain": "The lowest common denominator of 3 and 4 is <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">12</mark>. Multiply the first fraction by 4 and the second by 3 (top and bottom).",
+              "work": "\\(\\dfrac{\\textcolor{#b45309}{4}(3x - 1)}{12} - \\dfrac{\\textcolor{#2563eb}{3}(7 - 2x)}{12}\\)"
+            },
+            {
+              "explain": "Expand the brackets in the numerators.",
+              "work": "\\(\\dfrac{12x - 4}{12} - \\dfrac{21 - 6x}{12}\\)"
+            },
+            {
+              "explain": "Write over one denominator. The minus sign applies to the WHOLE second numerator, so change both signs.",
+              "work": "\\(\\dfrac{12x - 4 \\textcolor{#b45309}{- 21 + 6x}}{12}\\)"
+            },
+            {
+              "explain": "Collect like terms: \\(12x + 6x = 18x\\) and \\(-4 - 21 = -25\\).",
+              "work": "\\(\\dfrac{18x - 25}{12}\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single fraction",
+              "note": "Common denominator, expand, then subtract the whole numerator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q16b",
+          "type": "mc",
+          "stem": "Simplifying the following algebraic fraction by expressing it as a single fraction. \\(\\dfrac{5}{4x} - \\dfrac{2}{x^2}\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{5x - 8}{4x^2}\\)",
+            "\\(\\dfrac{5x - 2}{4x^2}\\)",
+            "\\(\\dfrac{3}{4x - x^2}\\)",
+            "\\(\\dfrac{5x - 8}{4x}\\)"
+          ],
+          "answer": 0,
+          "hint": "The LCD must contain EVERY factor of both denominators: \\(4x\\) and \\(x^2\\) → \\(4x^2\\).",
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(4x\\) and \\(x^2\\).",
+              "work": "LCD = \\(4x^2\\)"
+            },
+            {
+              "explain": "Make the denominators equal: multiply the first fraction by \\(\\dfrac{x}{x}\\) and the second by \\(\\dfrac{4}{4}\\).",
+              "work": "\\(\\dfrac{5 \\times \\textcolor{#b45309}{x}}{4x \\times \\textcolor{#b45309}{x}} - \\dfrac{2 \\times \\textcolor{#2563eb}{4}}{x^2 \\times \\textcolor{#2563eb}{4}}\\)"
+            },
+            {
+              "explain": "Simplify the numerators.",
+              "work": "\\(\\dfrac{5x}{4x^2} - \\dfrac{8}{4x^2}\\)"
+            },
+            {
+              "explain": "Subtract the numerators over the common denominator.",
+              "work": "\\(\\dfrac{5x - 8}{4x^2}\\)  ✓ (no common factor, so it is simplest)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single fraction",
+              "note": "LCD includes every factor: 4x²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-t4a-q27",
+          "type": "mc",
+          "stem": "Simplify the following algebraic expression. \\(2 + \\dfrac{t^2}{t + 1} - \\left(1 + \\dfrac{1}{t + 1}\\right)\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(t\\)",
+            "\\(t + 1\\)",
+            "\\(\\dfrac{t^2 + t + 2}{t + 1}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Put every term over the common denominator \\(t+1\\). Be careful with the minus in front of the bracket: it changes the sign of BOTH terms inside.",
+          "steps": [
+            {
+              "explain": "Write the whole numbers 2 and 1 as fractions with denominator \\(t+1\\).",
+              "work": "\\(2 = \\dfrac{2(t+1)}{t+1} = \\dfrac{2t+2}{t+1}\\qquad 1 = \\dfrac{t+1}{t+1}\\)"
+            },
+            {
+              "explain": "Add the two terms inside the bracket (same denominator).",
+              "work": "\\(1 + \\dfrac{1}{t+1} = \\dfrac{t + 1 + 1}{t+1} = \\dfrac{t + 2}{t + 1}\\)"
+            },
+            {
+              "explain": "Rewrite the whole expression over \\(t+1\\).",
+              "work": "\\(\\dfrac{2t + 2}{t+1} + \\dfrac{t^2}{t+1} - \\dfrac{t + 2}{t+1}\\)"
+            },
+            {
+              "explain": "Combine the numerators. The minus applies to the WHOLE \\((t+2)\\).",
+              "work": "\\(\\dfrac{2t + 2 + t^2 \\textcolor{#b45309}{- t - 2}}{t + 1}\\)"
+            },
+            {
+              "explain": "Collect like terms: \\(t^2\\); \\(2t - t = t\\); \\(2 - 2 = 0\\).",
+              "work": "\\(\\dfrac{t^2 + t}{t + 1}\\)"
+            },
+            {
+              "explain": "Factorise the top (common factor \\(t\\)) and cancel \\((t+1)\\).",
+              "work": "\\(\\dfrac{t\\textcolor{#b45309}{(t+1)}}{\\textcolor{#b45309}{(t+1)}} = t\\)  ✓"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify the following algebraic expression",
+              "note": "Common denominator t + 1; expand the bracket's minus sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Task 4A 2022",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form3hy2022-q8d",
+          "type": "mc",
+          "stem": "Express \\(\\left(\\dfrac{c^2+b^2-a^2}{2bc}-1\\right)\\div\\left(\\dfrac{c^2-b^2-a^2}{2ab}-1\\right)\\) as a single fraction in simplest form.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{a(a-b+c)}{c(a+b+c)}\\)",
+            "\\(\\dfrac{a(a+b+c)}{c(a-b+c)}\\)",
+            "\\(\\dfrac{a}{c}\\)",
+            "\\(\\dfrac{a(a-b+c)}{c(a+b-c)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine each bracket into a single fraction first, then factorise the numerators as a difference of two squares.",
+          "steps": [
+            {
+              "explain": "First bracket: common denominator.",
+              "work": "\\(\\dfrac{c^2+b^2-a^2-2bc}{2bc}=\\dfrac{(c-b)^2-a^2}{2bc}=\\dfrac{(c-b-a)(c-b+a)}{2bc}\\)"
+            },
+            {
+              "explain": "Second bracket.",
+              "work": "\\(\\dfrac{c^2-b^2-a^2-2ab}{2ab}=\\dfrac{c^2-(a+b)^2}{2ab}=\\dfrac{(c-a-b)(c+a+b)}{2ab}\\)"
+            },
+            {
+              "explain": "Divide = multiply by the reciprocal.",
+              "work": "\\(\\dfrac{(c-b-a)(c-b+a)}{2bc}\\times\\dfrac{2ab}{(c-a-b)(c+a+b)}\\)"
+            },
+            {
+              "explain": "Cancel \\(2b\\) and the common factor \\((c-a-b)\\) (the same as \\(c-b-a\\)).",
+              "work": "\\(\\dfrac{a(a-b+c)}{c(a+b+c)}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single fraction in simplest form",
+              "note": "Factorise each numerator, then cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p10a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\dfrac{7p}{9} - \\dfrac{5p}{9}\\).",
+          "options": [
+            "\\(\\dfrac{2p}{9}\\)",
+            "\\(\\dfrac{2}{9}\\)",
+            "\\(\\dfrac{12p}{9}\\)",
+            "\\(2p\\)"
+          ],
+          "answer": 0,
+          "hint": "Both fractions already share the same denominator \\(9\\) — just subtract the numerators (\\(7p - 5p\\)) over \\(9\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{7p}{9} - \\dfrac{5p}{9}",
+              "note": "Same denominator 9: (7p − 5p)/9 = 2p/9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the denominators: both fractions already have the common denominator \\(9\\).",
+              "work": "\\(\\dfrac{7p - 5p}{9}\\)"
+            },
+            {
+              "explain": "Subtract the like terms in the numerator: \\(7p - 5p = 2p\\).",
+              "work": "\\(\\dfrac{2p}{9}\\)"
+            },
+            {
+              "explain": "Check if \\(2\\) and \\(9\\) share a common factor: \\(\\text{HCF}(2, 9) = 1\\), so it is fully simplified.",
+              "work": "\\(\\dfrac{2p}{9}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified fraction is \\(\\dfrac{2p}{9}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{2p}{9}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p10b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{5x}{6} + \\dfrac{x}{3}\\).",
+          "options": [
+            "\\(\\dfrac{7x}{6}\\)",
+            "\\(\\dfrac{6x}{9}\\)",
+            "\\(\\dfrac{2x}{3}\\)",
+            "\\(\\dfrac{6x}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(\\dfrac{x}{3}\\) to sixths by multiplying top and bottom by \\(2\\) (\\(\\dfrac{2x}{6}\\)), then add the numerators!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{5x}{6} + \\dfrac{x}{3}",
+              "note": "Common denominator 6: 5x/6 + 2x/6 = 7x/6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(6\\) and \\(3\\), which is \\(6\\).",
+              "work": "\\(\\text{LCD}(6, 3) = 6\\)"
+            },
+            {
+              "explain": "Rewrite \\(\\dfrac{x}{3}\\) with denominator \\(6\\) by multiplying top and bottom by \\(2\\): \\(\\dfrac{2x}{6}\\).",
+              "work": "\\(\\dfrac{5x}{6} + \\dfrac{2x}{6}\\)"
+            },
+            {
+              "explain": "Add the numerators over the common denominator: \\(5x + 2x = 7x\\).",
+              "work": "\\(\\dfrac{5x + 2x}{6} = \\dfrac{7x}{6}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified expression is \\(\\dfrac{7x}{6}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{7x}{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3h",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Simplify \\(\\dfrac{3(x + 2)}{x^2 - 1} - \\dfrac{4}{x^2 - 4x - 5}\\).",
+          "options": [
+            "\\(\\dfrac{3x^2 - 13x - 26}{(x - 1)(x + 1)(x - 5)}\\)",
+            "\\(\\dfrac{3x^2 - 13x - 34}{(x - 1)(x + 1)(x - 5)}\\)",
+            "\\(\\dfrac{3x^2 - 5x - 26}{(x - 1)(x + 1)(x - 5)}\\)",
+            "\\(\\dfrac{3x^2 - 13x - 26}{(x - 1)(x - 5)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both denominators first: \\((x - 1)(x + 1)\\) and \\((x - 5)(x + 1)\\), so the LCD is \\((x - 1)(x + 1)(x - 5)\\)! Watch \\(-4(x - 1) = -4x + 4\\)!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 4x - 5",
+              "note": "LCD = (x−1)(x+1)(x−5); numerator = 3(x+2)(x−5) − 4(x−1) = 3x² − 13x − 26."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both denominators: \\(x^2 - 1 = (x - 1)(x + 1)\\) and \\(x^2 - 4x - 5 = (x - 5)(x + 1)\\).",
+              "work": "\\(\\text{LCD} = (x - 1)(x + 1)(x - 5)\\)"
+            },
+            {
+              "explain": "Put both fractions over the LCD: multiply the first numerator by \\((x - 5)\\) and the second by \\((x - 1)\\).",
+              "work": "\\(\\dfrac{3(x + 2)(x - 5) - 4(x - 1)}{(x - 1)(x + 1)(x - 5)}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\(3(x^2 - 3x - 10) - 4x + 4 = 3x^2 - 9x - 30 - 4x + 4\\).",
+              "work": "\\(3x^2 - 13x - 26\\)"
+            },
+            {
+              "explain": "Write the final simplified fraction over the LCD.",
+              "work": "\\(\\dfrac{3x^2 - 13x - 26}{(x - 1)(x + 1)(x - 5)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q3a",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{x - 1}{2} - \\frac{x + 3}{3}\\).",
+          "options": [
+            "\\(\\frac{x - 9}{6}\\)",
+            "\\(\\frac{x + 3}{6}\\)",
+            "\\(\\frac{x - 3}{6}\\)",
+            "\\(\\frac{5x - 9}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the common denominator \\(6\\) and keep brackets around \\((x + 3)\\) so the minus sign distributes to BOTH \\(x\\) and \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x - 1}{2} - \\frac{x + 3}{3}",
+              "note": "Use the common denominator \\(6\\) and keep brackets around \\((x + 3)\\) so the minus sign distributes to BOTH \\(x\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both fractions over the LCD \\(6\\)",
+              "work": "\\(\\frac{3(x - 1) - 2(x + 3)}{6}\\)."
+            },
+            {
+              "explain": "Expand both brackets in the numerator",
+              "work": "\\(\\frac{3x - 3 - 2x - 6}{6}\\)."
+            },
+            {
+              "explain": "Collect like terms in the numerator",
+              "work": "\\((3x - 2x) + (-3 - 6) = x - 9\\)."
+            },
+            {
+              "explain": "Write the simplified fraction",
+              "work": "\\(\\frac{x - 9}{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3ci",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x}{2} - \\frac{y}{7}\\).",
+          "options": [
+            "\\(\\frac{x - y}{5}\\)",
+            "\\(\\frac{2x - 7y}{14}\\)",
+            "\\(\\frac{7x - 2y}{9}\\)",
+            "\\(\\frac{7x - 2y}{14}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the lowest common denominator \\(2 \\times 7 = 14\\) and combine the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x}{2} - \\frac{y}{7}",
+              "note": "Use the lowest common denominator \\(2 \\times 7 = 14\\) and combine the numerators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the LCD of \\(2\\) and \\(7\\)",
+              "work": "\\(\\text{LCD} = 14\\)."
+            },
+            {
+              "explain": "Convert both fractions to denominator \\(14\\)",
+              "work": "\\(\\frac{7x}{14} - \\frac{2y}{14}\\)."
+            },
+            {
+              "explain": "Combine numerators over \\(14\\)",
+              "work": "\\(\\frac{7x - 2y}{14}\\)."
+            },
+            {
+              "explain": "Confirm simplest form",
+              "work": "No common factor divides \\(7x - 2y\\) and \\(14\\), so \\(\\frac{7x - 2y}{14}\\) is fully simplified."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3ciii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3}{x + 2} - \\frac{2x + 7}{x^2 + 5x + 6}\\).",
+          "options": [
+            "\\(\\frac{5x + 16}{(x + 2)(x + 3)}\\)",
+            "\\(\\frac{1}{x + 3}\\)",
+            "\\(\\frac{1}{x + 2}\\)",
+            "\\(\\frac{x + 2}{x + 3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise \\(x^2 + 5x + 6 = (x + 2)(x + 3)\\) to find the LCD, combine the numerators carefully with brackets around \\((2x + 7)\\), and cancel \\((x + 2)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{x + 2} - \\frac{2x + 7}{x^2 + 5x + 6}",
+              "note": "Factorise \\(x^2 + 5x + 6 = (x + 2)(x + 3)\\) to find the LCD, combine the numerators carefully with brackets around \\((2x + 7)\\), and cancel \\((x + 2)\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the second denominator",
+              "work": "\\(x^2 + 5x + 6 = (x + 2)(x + 3)\\), so the LCD is \\((x + 2)(x + 3)\\)."
+            },
+            {
+              "explain": "Combine over the common denominator",
+              "work": "\\(\\frac{3(x + 3) - (2x + 7)}{(x + 2)(x + 3)}\\)."
+            },
+            {
+              "explain": "Expand and simplify the numerator",
+              "work": "\\(3x + 9 - 2x - 7 = x + 2\\)."
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\)",
+              "work": "\\(\\frac{x + 2}{(x + 2)(x + 3)} = \\frac{1}{x + 3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d1",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{2x + 5}{6} + \\frac{x - 4}{3}\\).",
+          "options": [
+            "\\(\\frac{4x - 3}{6}\\)",
+            "\\(\\frac{3x + 1}{9}\\)",
+            "\\(\\frac{4x + 1}{6}\\)",
+            "\\(\\frac{4x - 13}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the common denominator \\(6\\): multiply the top and bottom of the second fraction by \\(2\\), giving \\(\\frac{2x + 5 + 2(x - 4)}{6}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x + 5}{6} + \\frac{x - 4}{3}",
+              "note": "Common denominator is \\(6\\); multiply BOTH \\(x\\) and \\(-4\\) by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(6\\) and \\(3\\), which is \\(6\\).",
+              "work": "\\(\\frac{2x + 5}{6} + \\frac{2(x - 4)}{6}\\)"
+            },
+            {
+              "explain": "Combine over the single denominator \\(6\\).",
+              "work": "\\(\\frac{2x + 5 + 2(x - 4)}{6}\\)"
+            },
+            {
+              "explain": "Expand \\(2(x - 4) = 2x - 8\\).",
+              "work": "\\(\\frac{2x + 5 + 2x - 8}{6}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{4x - 3}{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d2",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x}{3} - \\frac{x + 1}{5}\\).",
+          "options": [
+            "\\(\\frac{2x + 3}{15}\\)",
+            "\\(\\frac{2x - 3}{15}\\)",
+            "\\(\\frac{2x - 1}{15}\\)",
+            "\\(\\frac{-1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\(15\\) and keep brackets around \\((x + 1)\\) so the minus sign distributes to BOTH \\(x\\) and \\(1\\): \\(5x - 3(x + 1) = 5x - 3x - 3\\).",
+          "keyPoints": [
+            {
+              "text": "- \\frac{x + 1}{5}",
+              "note": "Watch the minus sign: \\(-3(x + 1) = -3x - 3\\), NOT \\(-3x + 3\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both fractions to the common denominator \\(\\text{LCM}(3, 5) = 15\\).",
+              "work": "\\(\\frac{5x}{15} - \\frac{3(x + 1)}{15}\\)"
+            },
+            {
+              "explain": "Combine over \\(15\\), keeping brackets around \\((x + 1)\\).",
+              "work": "\\(\\frac{5x - 3(x + 1)}{15}\\)"
+            },
+            {
+              "explain": "Expand \\(-3(x + 1) = -3x - 3\\).",
+              "work": "\\(\\frac{5x - 3x - 3}{15}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{2x - 3}{15}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d4",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x - 3}{5} - \\frac{x - 4}{6}\\).",
+          "options": [
+            "\\(\\frac{x + 2}{30}\\)",
+            "\\(\\frac{x - 38}{30}\\)",
+            "\\(\\frac{x - 2}{30}\\)",
+            "\\(\\frac{11x - 38}{30}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use common denominator \\(30\\) and watch the double negative when expanding \\(-5(x - 4) = -5x + 20\\)!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{x - 4}{6}",
+              "note": "\\(-5(x - 4) = -5x + 20\\), NOT \\(-5x - 20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine both fractions over the common denominator \\(\\text{LCM}(5, 6) = 30\\).",
+              "work": "\\(\\frac{6(x - 3) - 5(x - 4)}{30}\\)"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting \\(-5(-4) = +20\\).",
+              "work": "\\(\\frac{6x - 18 - 5x + 20}{30}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(6x - 5x = x\\) and \\(-18 + 20 = +2\\).",
+              "work": "\\(\\frac{x + 2}{30}\\)"
+            },
+            {
+              "explain": "Confirm the fraction cannot be simplified further.",
+              "work": "\\(\\frac{x + 2}{30}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q3",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{1}{x^2 + x} - \\dfrac{1}{x^2 - 1}\\) and express in simplest fraction form.",
+          "options": [
+            "\\(\\dfrac{-1}{x(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{1}{x(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{2x - 1}{x(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{-1}{x(x - 1)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both denominators first: \\(x^2 + x = x(x + 1)\\) and \\(x^2 - 1 = (x + 1)(x - 1)\\), then use the lowest common denominator \\(x(x + 1)(x - 1)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + x",
+              "note": "Factorises to x(x + 1)."
+            },
+            {
+              "text": "x^2 - 1",
+              "note": "Difference of squares: (x + 1)(x - 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both denominators.",
+              "work": "\\(\\frac{1}{x(x + 1)} - \\frac{1}{(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Identify the lowest common denominator: \\(x(x + 1)(x - 1)\\).",
+              "work": "\\(\\text{LCD} = x(x + 1)(x - 1)\\)"
+            },
+            {
+              "explain": "Rewrite both fractions over the common denominator and subtract numerators.",
+              "work": "\\(\\frac{x - 1}{x(x + 1)(x - 1)} - \\frac{x}{x(x + 1)(x - 1)} = \\frac{(x - 1) - x}{x(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Simplify the numerator: \\(x - 1 - x = -1\\).",
+              "work": "\\(\\frac{-1}{x(x + 1)(x - 1)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q6-e",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\dfrac{1}{x^2 - x - 6} + \\dfrac{4}{x^2 + 8x + 12}\\).",
+          "options": [
+            "\\(\\dfrac{5x - 6}{(x - 3)(x + 2)(x + 6)}\\)",
+            "\\(\\dfrac{5x + 6}{(x - 3)(x + 2)(x + 6)}\\)",
+            "\\(\\dfrac{5x - 18}{(x - 3)(x + 2)(x + 6)}\\)",
+            "\\(\\dfrac{5}{(x - 3)(x + 6)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both denominators first: \\(x^2 - x - 6 = (x - 3)(x + 2)\\) and \\(x^2 + 8x + 12 = (x + 6)(x + 2)\\), then combine over their LCD.",
+          "keyPoints": [
+            {
+              "text": "x^2 - x - 6",
+              "note": "(x - 3)(x + 2)."
+            },
+            {
+              "text": "x^2 + 8x + 12",
+              "note": "(x + 6)(x + 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both quadratic denominators.",
+              "work": "\\(\\frac{1}{(x - 3)(x + 2)} + \\frac{4}{(x + 6)(x + 2)}\\)"
+            },
+            {
+              "explain": "Identify the lowest common denominator: \\((x - 3)(x + 2)(x + 6)\\).",
+              "work": "\\(\\frac{x + 6}{(x - 3)(x + 2)(x + 6)} + \\frac{4(x - 3)}{(x - 3)(x + 2)(x + 6)}\\)"
+            },
+            {
+              "explain": "Combine the numerators and expand \\(4(x - 3) = 4x - 12\\).",
+              "work": "\\(\\frac{x + 6 + 4x - 12}{(x - 3)(x + 2)(x + 6)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{5x - 6}{(x - 3)(x + 2)(x + 6)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1842,6 +4273,52 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "form3hy2022-q7b",
+          "type": "mc",
+          "stem": "Express \\(x^2+\\dfrac{4}{3}x+\\dfrac{4}{9}\\) in the form \\((x+a)^2\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\left(x+\\dfrac{2}{3}\\right)^2\\)",
+            "\\(\\left(x+\\dfrac{4}{3}\\right)^2\\)",
+            "\\(\\left(x+\\dfrac{2}{9}\\right)^2\\)",
+            "\\(\\left(x+\\dfrac{4}{9}\\right)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "In a perfect square \\((x+a)^2=x^2+2ax+a^2\\), the middle coefficient is \\(2a\\).",
+          "steps": [
+            {
+              "explain": "Compare the middle terms.",
+              "work": "\\(2a=\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Solve for \\(a\\).",
+              "work": "\\(a=\\dfrac{4}{3}\\div2=\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Check the last term.",
+              "work": "\\(a^2=\\left(\\dfrac{2}{3}\\right)^2=\\dfrac{4}{9}\\) ✓"
+            },
+            {
+              "explain": "Answer.",
+              "work": "\\(\\left(x+\\dfrac{2}{3}\\right)^2\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the form",
+              "note": "Half the middle coefficient gives a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
         }
       ]
     }

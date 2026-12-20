@@ -706,6 +706,1149 @@
             }
           ],
           "xp": 2
+        },
+        {
+          "id": "khs10-y8-t4-nc2",
+          "type": "mc",
+          "stem": "What is \\(18 - 3 \\times 4\\)?",
+          "options": [
+            "\\(60\\)",
+            "\\(6\\)",
+            "\\(12\\)",
+            "\\(11\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow order of operations (BIDMAS): multiply \\(3 \\times 4\\) BEFORE subtracting from \\(18\\).",
+          "keyPoints": [
+            {
+              "text": "18 - 3 \\times 4",
+              "note": "Multiplication must be performed before subtraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall BIDMAS: multiplication takes priority over subtraction.",
+              "work": "18 - (3 \\times 4)"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 4 = 12\\).",
+              "work": "3 \\times 4 = 12"
+            },
+            {
+              "explain": "Subtract \\(12\\) from \\(18\\).",
+              "work": "18 - 12 = 6"
+            },
+            {
+              "explain": "Confirm the result is \\(6\\) (not \\(15 \\times 4 = 60\\)).",
+              "work": "6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs09-y8-t4-nc-l",
+          "type": "mc",
+          "stem": "Evaluate \\(60 - (35 - [2 + 19])\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(42\\)",
+            "\\(74\\)",
+            "\\(46\\)"
+          ],
+          "answer": 3,
+          "hint": "Work from the INNERMOST brackets outwards: first \\([2 + 19]\\), then \\(35 - 21\\), and finally \\(60 - 14\\).",
+          "keyPoints": [
+            {
+              "text": "[2 + 19]",
+              "note": "Always evaluate the innermost grouping symbols first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the innermost square brackets first: \\(2 + 19 = 21\\).",
+              "work": "60 - (35 - 21)"
+            },
+            {
+              "explain": "Evaluate inside the round brackets: \\(35 - 21 = 14\\).",
+              "work": "60 - 14"
+            },
+            {
+              "explain": "Subtract \\(14\\) from \\(60\\).",
+              "work": "60 - 14 = 46"
+            },
+            {
+              "explain": "Confirm the final answer is \\(46\\).",
+              "work": "46"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs05-y8-t4-s1-q1",
+          "type": "mc",
+          "stem": "Evaluate \\(3 + 4 \\times 5\\).",
+          "options": [
+            "\\(23\\)",
+            "\\(35\\)",
+            "\\(19\\)",
+            "\\(27\\)"
+          ],
+          "answer": 0,
+          "hint": "Follow order of operations (BODMAS): multiply \\(4 \\times 5\\) first, then add \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3 + 4 \\times 5",
+              "note": "Multiplication is performed before addition."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two operations: addition and multiplication.",
+              "work": "3 + 4 \\times 5"
+            },
+            {
+              "explain": "Perform the multiplication first according to BODMAS.",
+              "work": "4 \\times 5 = 20"
+            },
+            {
+              "explain": "Substitute \\(20\\) back into the expression.",
+              "work": "3 + 20"
+            },
+            {
+              "explain": "Add the remaining terms to get the final answer.",
+              "work": "23"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q1",
+          "type": "mc",
+          "stem": "Add \\(747\\) to \\(353\\).",
+          "options": [
+            "\\(1100\\)",
+            "\\(1000\\)",
+            "\\(1090\\)",
+            "\\(1110\\)"
+          ],
+          "answer": 0,
+          "hint": "Pair the units (\\(7 + 3 = 10\\)) and tens (\\(40 + 50 = 90\\)), which combine to \\(100\\), then add \\(700 + 300 = 1000\\).",
+          "keyPoints": [
+            {
+              "text": "747\\) to \\(353",
+              "note": "47 + 53 = 100, and 700 + 300 = 1000, so total is 1100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the units digits: \\(7 + 3 = 10\\).",
+              "work": "7 + 3 = 10"
+            },
+            {
+              "explain": "Add the tens digits: \\(40 + 50 = 90\\), plus \\(10\\) carried gives \\(100\\).",
+              "work": "47 + 53 = 100"
+            },
+            {
+              "explain": "Add the hundreds digits: \\(700 + 300 = 1000\\).",
+              "work": "700 + 300 = 1000"
+            },
+            {
+              "explain": "Combine \\(1000 + 100\\) for the final sum.",
+              "work": "1000 + 100 = 1100"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q2",
+          "type": "mc",
+          "stem": "Evaluate \\(31 + 99 + 69\\).",
+          "options": [
+            "\\(189\\)",
+            "\\(199\\)",
+            "\\(200\\)",
+            "\\(209\\)"
+          ],
+          "answer": 1,
+          "hint": "Group \\(31 + 69 = 100\\) first, then add \\(99\\)!",
+          "keyPoints": [
+            {
+              "text": "31 + 99 + 69",
+              "note": "31 + 69 = 100; then 100 + 99 = 199."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reorder the addition to pair friendly numbers \\(31\\) and \\(69\\).",
+              "work": "(31 + 69) + 99"
+            },
+            {
+              "explain": "Add \\(31 + 69 = 100\\).",
+              "work": "100 + 99"
+            },
+            {
+              "explain": "Add \\(100\\) and \\(99\\).",
+              "work": "199"
+            },
+            {
+              "explain": "Verify: \\(31 + 99 = 130\\), and \\(130 + 69 = 199\\).",
+              "work": "199"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q3",
+          "type": "mc",
+          "stem": "Evaluate \\(6 \\times 3 + 4 \\times 3\\).",
+          "options": [
+            "\\(66\\)",
+            "\\(24\\)",
+            "\\(30\\)",
+            "\\(36\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply first (\\(18 + 12\\)) or factor out \\(3\\): \\((6 + 4) \\times 3 = 10 \\times 3\\).",
+          "keyPoints": [
+            {
+              "text": "6 \\times 3 + 4 \\times 3",
+              "note": "Factor out 3: (6 + 4) × 3 = 10 × 3 = 30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law in reverse by factoring out the common \\(3\\).",
+              "work": "(6 + 4) \\times 3"
+            },
+            {
+              "explain": "Add inside the brackets: \\(6 + 4 = 10\\).",
+              "work": "10 \\times 3"
+            },
+            {
+              "explain": "Multiply \\(10 \\times 3 = 30\\).",
+              "work": "30"
+            },
+            {
+              "explain": "Check directly: \\(18 + 12 = 30\\).",
+              "work": "30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q4",
+          "type": "mc",
+          "stem": "Evaluate \\(1760 \\times 0\\).",
+          "options": [
+            "\\(1760\\)",
+            "\\(1\\)",
+            "\\(176\\)",
+            "\\(0\\)"
+          ],
+          "answer": 3,
+          "hint": "Any number multiplied by zero is always equal to zero.",
+          "keyPoints": [
+            {
+              "text": "1760 \\times 0",
+              "note": "Zero property of multiplication: a × 0 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the zero property of multiplication.",
+              "work": "a \\times 0 = 0"
+            },
+            {
+              "explain": "Apply it with \\(a = 1760\\).",
+              "work": "1760 \\times 0 = 0"
+            },
+            {
+              "explain": "Note that multiplying by \\(0\\) gives \\(0\\) regardless of how large the number is.",
+              "work": "0"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "0"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q5",
+          "type": "mc",
+          "stem": "Evaluate \\(33 \\times 12 - 33 \\times 2\\).",
+          "options": [
+            "\\(330\\)",
+            "\\(396\\)",
+            "\\(332\\)",
+            "\\(660\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(33\\): \\(33 \\times (12 - 2) = 33 \\times 10\\)!",
+          "keyPoints": [
+            {
+              "text": "33 \\times 12 - 33 \\times 2",
+              "note": "Factor out 33: 33 × (12 − 2) = 33 × 10 = 330."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice both products share the factor \\(33\\), so factor it out.",
+              "work": "33 \\times (12 - 2)"
+            },
+            {
+              "explain": "Subtract inside the brackets: \\(12 - 2 = 10\\).",
+              "work": "33 \\times 10"
+            },
+            {
+              "explain": "Multiply \\(33\\) by \\(10\\).",
+              "work": "330"
+            },
+            {
+              "explain": "Check directly: \\(396 - 66 = 330\\).",
+              "work": "330"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q6",
+          "type": "mc",
+          "stem": "Evaluate \\(460 + 0 + 40\\).",
+          "options": [
+            "\\(464\\)",
+            "\\(500\\)",
+            "\\(420\\)",
+            "\\(0\\)"
+          ],
+          "answer": 1,
+          "hint": "Adding \\(0\\) leaves a number unchanged, so simply add \\(460 + 40\\).",
+          "keyPoints": [
+            {
+              "text": "460 + 0 + 40",
+              "note": "Adding 0 does not change the sum: 460 + 40 = 500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the additive identity: adding \\(0\\) does not change the value.",
+              "work": "460 + 0 = 460"
+            },
+            {
+              "explain": "Add \\(40\\) to \\(460\\).",
+              "work": "460 + 40"
+            },
+            {
+              "explain": "Notice \\(60 + 40 = 100\\), so \\(400 + 100 = 500\\).",
+              "work": "500"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q8",
+          "type": "mc",
+          "stem": "Evaluate \\(-15 + 15\\).",
+          "options": [
+            "\\(-30\\)",
+            "\\(30\\)",
+            "\\(-1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(-15\\) and \\(+15\\) are additive inverses (opposites), so their sum is \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "-15 + 15",
+              "note": "Adding a number and its opposite always gives 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start at \\(-15\\) on the number line.",
+              "work": "-15"
+            },
+            {
+              "explain": "Move \\(15\\) units to the right.",
+              "work": "-15 + 15"
+            },
+            {
+              "explain": "Landing at the origin gives \\(0\\).",
+              "work": "0"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "0"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q10",
+          "type": "mc",
+          "stem": "Evaluate \\(6109 \\times 4\\).",
+          "options": [
+            "\\(24\\,406\\)",
+            "\\(24\\,436\\)",
+            "\\(24\\,360\\)",
+            "\\(24\\,036\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply by place value: \\(6000 \\times 4 = 24\\,000\\), \\(100 \\times 4 = 400\\), and \\(9 \\times 4 = 36\\).",
+          "keyPoints": [
+            {
+              "text": "6109 \\times 4",
+              "note": "24 000 + 400 + 36 = 24 436."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(6109\\) into place values: \\(6000 + 100 + 9\\).",
+              "work": "(6000 + 100 + 9) \\times 4"
+            },
+            {
+              "explain": "Multiply each part by \\(4\\).",
+              "work": "24\\,000 + 400 + 36"
+            },
+            {
+              "explain": "Add the partial products together.",
+              "work": "24\\,436"
+            },
+            {
+              "explain": "Check the units digit: \\(9 \\times 4 = 36\\) ends in \\(6\\).",
+              "work": "24\\,436"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s1-q31",
+          "type": "mc",
+          "stem": "How many degrees difference are there between a minimum of \\(-3^\\circ\\text{C}\\) and a maximum of \\(15^\\circ\\text{C}\\)?",
+          "options": [
+            "\\(12^\\circ\\text{C}\\)",
+            "\\(-18^\\circ\\text{C}\\)",
+            "\\(18^\\circ\\text{C}\\)",
+            "\\(15^\\circ\\text{C}\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract the minimum from the maximum: \\(15 - (-3) = 15 + 3 = 18\\).",
+          "keyPoints": [
+            {
+              "text": "-3^\\circ\\text{C}\\) and a maximum of \\(15^\\circ\\text{C}",
+              "note": "15 − (−3) = 15 + 3 = 18°C."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Difference is calculated as maximum minus minimum.",
+              "work": "15 - (-3)"
+            },
+            {
+              "explain": "Subtracting a negative is the same as adding a positive.",
+              "work": "15 + 3"
+            },
+            {
+              "explain": "Add \\(15 + 3 = 18\\).",
+              "work": "18"
+            },
+            {
+              "explain": "State the temperature difference with units.",
+              "work": "18^\\circ\\text{C}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs03-y8-t4-s2-paq1",
+          "type": "mc",
+          "stem": "Simplify \\(6 \\times 56 + 4 \\times 56\\).",
+          "options": [
+            "\\(500\\)",
+            "\\(560\\)",
+            "\\(1120\\)",
+            "\\(336\\)"
+          ],
+          "answer": 1,
+          "hint": "Factor out \\(56\\): \\((6 + 4) \\times 56 = 10 \\times 56\\).",
+          "keyPoints": [
+            {
+              "text": "6 \\times 56 + 4 \\times 56",
+              "note": "(6 + 4) × 56 = 10 × 56 = 560."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common factor \\(56\\).",
+              "work": "(6 + 4) \\times 56"
+            },
+            {
+              "explain": "Add inside the brackets: \\(6 + 4 = 10\\).",
+              "work": "10 \\times 56"
+            },
+            {
+              "explain": "Multiply \\(10 \\times 56\\).",
+              "work": "560"
+            },
+            {
+              "explain": "Check directly: \\(336 + 224 = 560\\).",
+              "work": "560"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q17",
+          "type": "mc",
+          "stem": "Evaluate \\(22 \\times 64 + 22 \\times 36\\).",
+          "options": [
+            "\\(484 \\times 100\\)",
+            "\\(220\\)",
+            "\\(2200\\)",
+            "\\(4400\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out \\(22\\): \\(22 \\times (64 + 36) = 22 \\times 100\\)!",
+          "keyPoints": [
+            {
+              "text": "22 \\times 64 + 22 \\times 36",
+              "note": "22 × (64 + 36) = 22 × 100 = 2200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common number \\(22\\).",
+              "work": "22 \\times (64 + 36)"
+            },
+            {
+              "explain": "Add inside the brackets: \\(64 + 36 = 100\\).",
+              "work": "22 \\times 100"
+            },
+            {
+              "explain": "Multiply by \\(100\\) by appending two zeros.",
+              "work": "2200"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "2200"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pa-q23",
+          "type": "mc",
+          "stem": "Evaluate \\(4 \\times 65 \\times 25\\).",
+          "options": [
+            "\\(6500\\)",
+            "\\(240 \\times 25\\)",
+            "\\(4625\\)",
+            "\\(26\\,500\\)"
+          ],
+          "answer": 0,
+          "hint": "Group \\(4 \\times 25 = 100\\) first, then multiply \\(100 \\times 65\\)!",
+          "keyPoints": [
+            {
+              "text": "4 \\times 65 \\times 25",
+              "note": "4 × 25 = 100, so 100 × 65 = 6500."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Reorder the multiplication to pair \\(4\\) and \\(25\\).",
+              "work": "(4 \\times 25) \\times 65"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 25 = 100\\).",
+              "work": "100 \\times 65"
+            },
+            {
+              "explain": "Multiply \\(65\\) by \\(100\\).",
+              "work": "6500"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "6500"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1a",
+          "type": "mc",
+          "stem": "Evaluate \\(63 \\times 12\\).",
+          "options": [
+            "\\(746\\)",
+            "\\(656\\)",
+            "\\(766\\)",
+            "\\(756\\)"
+          ],
+          "answer": 3,
+          "hint": "Split \\(12 = 10 + 2\\): \\(63 \\times 10 = 630\\) and \\(63 \\times 2 = 126\\), then add.",
+          "keyPoints": [
+            {
+              "text": "63 \\times 12",
+              "note": "630 + 126 = 756."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(12\\) into \\(10 + 2\\).",
+              "work": "63 \\times (10 + 2)"
+            },
+            {
+              "explain": "Multiply \\(63 \\times 10 = 630\\).",
+              "work": "630"
+            },
+            {
+              "explain": "Multiply \\(63 \\times 2 = 126\\).",
+              "work": "126"
+            },
+            {
+              "explain": "Add the two partial products.",
+              "work": "630 + 126 = 756"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1b",
+          "type": "mc",
+          "stem": "Evaluate \\(2 \\times 13 + 4 \\times 53\\).",
+          "options": [
+            "\\(238\\)",
+            "\\(1590\\)",
+            "\\(228\\)",
+            "\\(248\\)"
+          ],
+          "answer": 0,
+          "hint": "Do both multiplications first (\\(26\\) and \\(212\\)), then add them.",
+          "keyPoints": [
+            {
+              "text": "2 \\times 13 + 4 \\times 53",
+              "note": "Multiply before adding: 26 + 212 = 238."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the first multiplication.",
+              "work": "2 \\times 13 = 26"
+            },
+            {
+              "explain": "Evaluate the second multiplication.",
+              "work": "4 \\times 53 = 212"
+            },
+            {
+              "explain": "Add the two products.",
+              "work": "26 + 212"
+            },
+            {
+              "explain": "State the final sum.",
+              "work": "238"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1f",
+          "type": "mc",
+          "stem": "Evaluate \\(64 \\times 20\\).",
+          "options": [
+            "\\(1280\\)",
+            "\\(128\\)",
+            "\\(1240\\)",
+            "\\(1480\\)"
+          ],
+          "answer": 0,
+          "hint": "Double \\(64\\) to get \\(128\\), then multiply by \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "64 \\times 20",
+              "note": "64 × 2 = 128, then × 10 = 1280."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(20\\) as \\(2 \\times 10\\).",
+              "work": "64 \\times 2 \\times 10"
+            },
+            {
+              "explain": "Double \\(64\\) by multiplying \\(64 \\times 2\\).",
+              "work": "64 \\times 2 = 128"
+            },
+            {
+              "explain": "Multiply by \\(10\\).",
+              "work": "128 \\times 10 = 1280"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "1280"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1g",
+          "type": "mc",
+          "stem": "Evaluate \\(375 \\div 25\\).",
+          "options": [
+            "\\(13\\)",
+            "\\(15\\)",
+            "\\(17\\)",
+            "\\(25\\)"
+          ],
+          "answer": 1,
+          "hint": "Every \\(100\\) contains four \\(25\\)s, so \\(300\\) has \\(12\\) and \\(75\\) has \\(3\\), giving \\(12 + 3 = 15\\).",
+          "keyPoints": [
+            {
+              "text": "375 \\div 25",
+              "note": "300 ÷ 25 = 12 and 75 ÷ 25 = 3 → 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(375\\) into \\(300 + 75\\).",
+              "work": "(300 + 75) \\div 25"
+            },
+            {
+              "explain": "Divide \\(300 \\div 25 = 12\\).",
+              "work": "12"
+            },
+            {
+              "explain": "Divide \\(75 \\div 25 = 3\\).",
+              "work": "3"
+            },
+            {
+              "explain": "Add the two quotients.",
+              "work": "12 + 3 = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs02-y8-t4-pb-q1j",
+          "type": "mc",
+          "stem": "Evaluate \\(16 \\times 88 - 12 \\times 88\\).",
+          "options": [
+            "\\(352\\)",
+            "\\(2464\\)",
+            "\\(342\\)",
+            "\\(440\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(88\\): \\((16 - 12) \\times 88 = 4 \\times 88\\).",
+          "keyPoints": [
+            {
+              "text": "16 \\times 88 - 12 \\times 88",
+              "note": "(16 − 12) × 88 = 4 × 88 = 352."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common factor \\(88\\).",
+              "work": "(16 - 12) \\times 88"
+            },
+            {
+              "explain": "Subtract inside the brackets: \\(16 - 12 = 4\\).",
+              "work": "4 \\times 88"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 80 = 320\\) and \\(4 \\times 8 = 32\\).",
+              "work": "320 + 32 = 352"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "352"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q6",
+          "type": "mc",
+          "stem": "A business earns \\(\\$9471\\) in a year before expenses of \\(\\$4182\\). The remainder is shared equally between three partners. How much does each partner receive?",
+          "options": [
+            "\\(\\$1763\\)",
+            "\\(\\$3157\\)",
+            "\\(\\$1394\\)",
+            "\\(\\$4551\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract expenses first (\\(9471 - 4182 = 5289\\)), then divide \\(5289\\) by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "remainder is shared equally between three partners",
+              "note": "(9471 − 4182) ÷ 3 = 5289 ÷ 3 = 1763."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the expenses from the yearly earnings to find the profit.",
+              "work": "9471 - 4182 = 5289"
+            },
+            {
+              "explain": "Divide the remainder equally among the \\(3\\) partners.",
+              "work": "5289 \\div 3"
+            },
+            {
+              "explain": "Evaluate \\(5289 \\div 3 = 1763\\).",
+              "work": "1763"
+            },
+            {
+              "explain": "Check: \\(1763 \\times 3 + 4182 = 5289 + 4182 = 9471\\).",
+              "work": "1763"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pb-q13",
+          "type": "mc",
+          "stem": "A flat is to be paid off by \\(100\\) monthly instalments of \\(\\$1200\\). How much will still have to be paid after \\(4\\text{ years}\\)?",
+          "options": [
+            "\\(\\$57\\,600\\)",
+            "\\(\\$177\\,600\\)",
+            "\\(\\$120\\,000\\)",
+            "\\(\\$62\\,400\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(4\\text{ years} = 4 \\times 12 = 48\\text{ months}\\), leaving \\(100 - 48 = 52\\) monthly instalments still to pay. Multiply \\(52 \\times \\$1200\\).",
+          "keyPoints": [
+            {
+              "text": "still have to be paid after \\(4\\text{ years}\\)",
+              "note": "4 years = 48 months paid; 52 months left × 1200 = 62 400."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(4\\text{ years}\\) into months.",
+              "work": "4 \\times 12 = 48\\text{ months paid}"
+            },
+            {
+              "explain": "Subtract \\(48\\) from \\(100\\) to find the remaining instalments.",
+              "work": "100 - 48 = 52\\text{ instalments left}"
+            },
+            {
+              "explain": "Multiply \\(52\\) remaining instalments by \\(1200\\) each.",
+              "work": "52 \\times 1200 = 62\\,400"
+            },
+            {
+              "explain": "State the remaining amount owed.",
+              "work": "62\\,400"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs98-y8-t4-pb-q10",
+          "type": "mc",
+          "stem": "Evaluate \\(5 + 4 \\times 8\\).",
+          "options": [
+            "\\(37\\)",
+            "\\(72\\)",
+            "\\(45\\)",
+            "\\(32\\)"
+          ],
+          "answer": 0,
+          "hint": "Follow BODMAS: multiply \\(4 \\times 8 = 32\\) first, then add \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5 + 4 \\times 8",
+              "note": "Multiply before adding: 5 + 32 = 37."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform the multiplication first according to BODMAS.",
+              "work": "4 \\times 8 = 32"
+            },
+            {
+              "explain": "Substitute \\(32\\) back into the expression.",
+              "work": "5 + 32"
+            },
+            {
+              "explain": "Add \\(5 + 32 = 37\\).",
+              "work": "37"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "37"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(11 - (-7)\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(18\\)",
+            "\\(-18\\)",
+            "\\(-4\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtracting a negative number is the same as adding its positive opposite.",
+          "keyPoints": [
+            {
+              "text": "\\(11 - (-7)\\)",
+              "note": "Two adjacent minus signs combine into a plus sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write down the original integer subtraction expression.",
+              "work": "11 - (-7)"
+            },
+            {
+              "explain": "Replace subtracting negative 7 with adding positive 7.",
+              "work": "11 + 7"
+            },
+            {
+              "explain": "Add the two positive integers together.",
+              "work": "11 + 7 = 18"
+            },
+            {
+              "explain": "Confirm the final answer is positive 18.",
+              "work": "18"
+            }
+          ]
+        },
+        {
+          "id": "khs97-y8-t4-pa-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(8 + (3 \\times 4)\\).",
+          "options": [
+            "\\(44\\)",
+            "\\(15\\)",
+            "\\(20\\)",
+            "\\(36\\)"
+          ],
+          "answer": 2,
+          "hint": "Follow the order of operations (BODMAS) by evaluating the brackets first.",
+          "keyPoints": [
+            {
+              "text": "\\(8 + (3 \\times 4)\\)",
+              "note": "Calculate the product inside the brackets before adding 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation inside the brackets using BODMAS.",
+              "work": "8 + (3 \\times 4)"
+            },
+            {
+              "explain": "Multiply 3 by 4 inside the brackets.",
+              "work": "3 \\times 4 = 12"
+            },
+            {
+              "explain": "Add 8 to the result from the brackets.",
+              "work": "8 + 12 = 20"
+            },
+            {
+              "explain": "State the final evaluated value.",
+              "work": "20"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Michael delivers sand using a truck that holds a load of \\(4\\text{ tonnes}\\). Sand is taken from a \\(200\\text{ tonne}\\) stockpile. How much sand remains after removing \\(16\\) loads?",
+          "options": [
+            "\\(46\\text{ tonnes}\\)",
+            "\\(64\\text{ tonnes}\\)",
+            "\\(184\\text{ tonnes}\\)",
+            "\\(136\\text{ tonnes}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply 16 loads by 4 tonnes per load to find how much sand was removed, then subtract from 200 tonnes.",
+          "keyPoints": [
+            {
+              "text": "after removing \\(16\\) loads",
+              "note": "Total removed = 16 × 4 = 64 tonnes; subtract from 200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total mass of sand removed in 16 loads.",
+              "work": "16 \\times 4 = 64\\text{ tonnes}"
+            },
+            {
+              "explain": "Subtract the removed sand from the original 200-tonne stockpile.",
+              "work": "200 - 64"
+            },
+            {
+              "explain": "Perform the subtraction carefully.",
+              "work": "200 - 64 = 136"
+            },
+            {
+              "explain": "State the remaining mass with units.",
+              "work": "136\\text{ tonnes}"
+            }
+          ]
+        },
+        {
+          "id": "khs94-y8-t4-pa-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "This signpost is on the Princes Highway. How far is it from Morwell to Orbost along the Princes Highway?",
+          "options": [
+            "\\(227\\text{ km}\\)",
+            "\\(101\\text{ km}\\)",
+            "\\(312\\text{ km}\\)",
+            "\\(438\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice the arrows point in opposite directions: Morwell is 63 km left and Orbost is 164 km right, so add the two distances.",
+          "keyPoints": [
+            {
+              "text": "Morwell to Orbost",
+              "note": "Morwell and Orbost are in opposite directions from the signpost, so add 63 + 164."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the distance to Morwell (left arrow, highlighted in blue).",
+              "work": "\\text{Signpost to Morwell} = 63\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"135\" y=\"25\" width=\"10\" height=\"115\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Left sign: MELBOURNE 211 km -->\n    <polygon points=\"135,34 45,34 25,50 45,66 135,66\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"86\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MELBOURNE</text>\n    <text x=\"86\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">211 km</text>\n    <!-- Left sign: MORWELL 63 km -->\n    <polygon points=\"135,76 45,76 25,92 45,108 135,108\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"90\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MORWELL</text>\n    <text x=\"86\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#2563eb\">63 km</text>\n    <!-- Right sign: ORBOST 164 km -->\n    <polygon points=\"145,34 235,34 255,50 235,66 145,66\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"194\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">ORBOST</text>\n    <text x=\"194\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"11\" fill=\"#dc2626\">164 km</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the distance to Orbost (right arrow, highlighted in red).",
+              "work": "\\text{Signpost to Orbost} = 164\\text{ km}"
+            },
+            {
+              "explain": "Since they lie in opposite directions, add the two distances.",
+              "work": "63 + 164 = 227"
+            },
+            {
+              "explain": "State the total distance in kilometres.",
+              "work": "227\\text{ km}"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\">\n    <rect x=\"135\" y=\"25\" width=\"10\" height=\"115\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Left sign: MELBOURNE 211 km -->\n    <polygon points=\"135,34 45,34 25,50 45,66 135,66\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"86\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MELBOURNE</text>\n    <text x=\"86\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">211 km</text>\n    <!-- Left sign: MORWELL 63 km -->\n    <polygon points=\"135,76 45,76 25,92 45,108 135,108\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"90\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">MORWELL</text>\n    <text x=\"86\" y=\"103\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">63 km</text>\n    <!-- Right sign: ORBOST 164 km -->\n    <polygon points=\"145,34 235,34 255,50 235,66 145,66\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n    <text x=\"194\" y=\"48\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">ORBOST</text>\n    <text x=\"194\" y=\"61\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\" font-size=\"10\">164 km</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs94-y8-t4-pa-q33",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "At Fred's Furniture, a chair costs \\(\\$159\\) and a lounge costs \\(\\$379\\). A suite of \\(1\\) lounge and \\(2\\) chairs costs \\(\\$650\\). How much would you save by buying the suite instead of buying the lounge and chairs separately?",
+          "options": [
+            "\\(\\$47\\)",
+            "\\(\\$112\\)",
+            "\\(\\$538\\)",
+            "\\(\\$697\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the separate cost of 1 lounge + 2 chairs first (379 + 2 × 159), then subtract 650.",
+          "keyPoints": [
+            {
+              "text": "How much would you save",
+              "note": "Separate cost = 379 + 2(159) = 697; subtract 650."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cost of 2 chairs at 159 dollars each.",
+              "work": "2 \\times 159 = 318"
+            },
+            {
+              "explain": "Add the cost of 1 lounge (379 dollars) to find the total separate price.",
+              "work": "379 + 318 = 697"
+            },
+            {
+              "explain": "Subtract the suite price (650 dollars) from the separate price.",
+              "work": "697 - 650 = 47"
+            },
+            {
+              "explain": "State the total savings in dollars.",
+              "work": "47\\text{ dollars}"
+            }
+          ]
+        },
+        {
+          "id": "khs20-y8-t4b-f-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(8 + 4 \\times 2\\).",
+          "options": [
+            "\\(24\\)",
+            "\\(16\\)",
+            "\\(14\\)",
+            "\\(20\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow BODMAS by performing multiplication before addition.",
+          "keyPoints": [
+            {
+              "text": "\\(8 + 4 \\times 2\\)",
+              "note": "Multiply 4 by 2 first, then add 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the order of operations (BODMAS): multiplication comes before addition.",
+              "work": "8 + (4 \\times 2)"
+            },
+            {
+              "explain": "Multiply 4 by 2.",
+              "work": "4 \\times 2 = 8"
+            },
+            {
+              "explain": "Add 8 to the product.",
+              "work": "8 + 8 = 16"
+            },
+            {
+              "explain": "State the final evaluated value.",
+              "work": "16"
+            }
+          ]
         }
       ]
     },
@@ -810,6 +1953,124 @@
             "\\(-\\frac16\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "khs10-y8-t4-nc1",
+          "type": "mc",
+          "stem": "Evaluate \\(-4 \\times 3\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(-7\\)",
+            "\\(-1\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative number multiplied by a positive number always gives a negative result.",
+          "keyPoints": [
+            {
+              "text": "-4 \\times 3",
+              "note": "Different signs in multiplication produce a negative answer."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the absolute values of the two numbers: \\(4 \\times 3 = 12\\).",
+              "work": "4 \\times 3 = 12"
+            },
+            {
+              "explain": "Determine the sign: negative \\(\\times\\) positive \\(=\\) negative.",
+              "work": "(-) \\times (+) = (-)"
+            },
+            {
+              "explain": "Attach the negative sign to \\(12\\).",
+              "work": "-12"
+            },
+            {
+              "explain": "Confirm the final answer is \\(-12\\).",
+              "work": "-12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs99-y8-t4-pa-q1",
+          "type": "mc",
+          "stem": "Evaluate \\(-0.7 \\times 4.6 \\times (-3.9)\\).",
+          "options": [
+            "\\(12.558\\)",
+            "\\(-12.558\\)",
+            "\\(12.58\\)",
+            "\\(1.2558\\)"
+          ],
+          "answer": 0,
+          "hint": "Two negative factors multiply to a POSITIVE result: \\(0.7 \\times 4.6 \\times 3.9\\).",
+          "keyPoints": [
+            {
+              "text": "-0.7 \\times 4.6 \\times (-3.9)",
+              "note": "Negative × positive × negative = positive (+12.558)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign first: two negative factors give a positive product.",
+              "work": "(-) \\times (+) \\times (-) = (+)"
+            },
+            {
+              "explain": "Multiply the first two magnitudes: \\(0.7 \\times 4.6 = 3.22\\).",
+              "work": "0.7 \\times 4.6 = 3.22"
+            },
+            {
+              "explain": "Multiply \\(3.22 \\times 3.9\\).",
+              "work": "3.22 \\times 3.9 = 12.558"
+            },
+            {
+              "explain": "Confirm the sign is positive.",
+              "work": "12.558"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs97-y8-t4-pa-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(-4 \\times 3\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(-1\\)",
+            "\\(-7\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the absolute values first, then apply the sign rule for a negative times a positive.",
+          "keyPoints": [
+            {
+              "text": "\\(-4 \\times 3\\)",
+              "note": "A negative number multiplied by a positive number gives a negative result."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the signs of both factors in the product.",
+              "work": "-4 \\text{ (negative)}, \\quad 3 \\text{ (positive)}"
+            },
+            {
+              "explain": "Multiply the magnitudes of the two numbers.",
+              "work": "4 \\times 3 = 12"
+            },
+            {
+              "explain": "Apply the sign rule: negative times positive equals negative.",
+              "work": "-4 \\times 3 = -12"
+            },
+            {
+              "explain": "State the final evaluated result clearly.",
+              "work": "-12"
+            }
+          ]
         }
       ]
     },

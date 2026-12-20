@@ -2603,6 +2603,399 @@
               "note": "No dead heats means every runner has a different finishing position."
             }
           ]
+        },
+        {
+          "id": "sgs18-y8-q1g",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(A = \\{0, 1, 2, 3, 4, 5\\}\\) and \\(B = \\{2, 4, 6, 8\\}\\). Find \\(A \\cup B\\).",
+          "options": [
+            "\\(\\{2, 4\\}\\)",
+            "\\(\\{0, 1, 2, 3, 4, 5, 6, 8\\}\\)",
+            "\\(\\{0, 1, 3, 5, 6, 8\\}\\)",
+            "\\(\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}\\)"
+          ],
+          "answer": 1,
+          "hint": "The union A ∪ B contains EVERY element that is in A, or in B, or in both (list each element once!).",
+          "keyPoints": [
+            {
+              "text": "Let \\(A",
+              "note": "Apply the core arithmetic/algebra rule carefully step by step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the rule or operation required and write out the first step.",
+              "work": "\\(A \\cup B = \\{0,1,2,3,4,5\\} \\cup \\{2,4,6,8\\}\\)"
+            },
+            {
+              "explain": "Complete the calculation or simplification.",
+              "work": "\\(\\{0, 1, 2, 3, 4, 5, 6, 8\\}\\)"
+            },
+            {
+              "explain": "Double-check your result against the original question.",
+              "work": "\\(\\text{Verified: } \\{0, 1, 2, 3, 4, 5, 6, 8\\}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(\\{0, 1, 2, 3, 4, 5, 6, 8\\}\\).",
+              "work": "\\(\\text{Answer: } \\{0, 1, 2, 3, 4, 5, 6, 8\\}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q7a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The universal set is \\(E = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\\), with \\(A = \\{1, 2, 4, 6, 7, 9\\}\\) and \\(B = \\{\\text{positive prime numbers less than 10}\\}\\). In a Venn diagram representing this situation, which elements lie in \\(A \\cap B\\) and which lie outside both \\(A\\) and \\(B\\)?",
+          "options": [
+            "A ∩ B = {2, 7} and outside both = {8, 10}",
+            "A ∩ B = {1, 2, 7} and outside both = {8, 10}",
+            "A ∩ B = {2, 7} and outside both = {1, 8, 10}",
+            "A ∩ B = {2, 3, 5, 7} and outside both = {8, 10}"
+          ],
+          "answer": 0,
+          "hint": "Remember 1 is NOT prime! So B = {2, 3, 5, 7}. Find the numbers in BOTH A and B, and the numbers in E that appear in NEITHER A nor B.",
+          "keyPoints": [
+            {
+              "text": "positive prime numbers less than 10",
+              "note": "Primes < 10 are 2, 3, 5, 7 (1 is NOT prime!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the elements of \\(B\\) (positive prime numbers less than \\(10\\)): \\(B = \\{2, 3, 5, 7\\}\\) (remember \\(1\\) is NOT prime).",
+              "work": "\\(B = \\{2, 3, 5, 7\\}\\)"
+            },
+            {
+              "explain": "Find the intersection \\(A \\cap B\\) (elements in BOTH \\(A\\) and \\(B\\)): \\(\\{2, 7\\}\\).",
+              "work": "\\(A \\cap B = \\{2, 7\\}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 185\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"185\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"16\" width=\"224\" height=\"128\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"80\" r=\"48\" fill=\"#eff6ff\" fill-opacity=\"0.5\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"178\" cy=\"80\" r=\"48\" fill=\"#fef3c7\" fill-opacity=\"0.5\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"20\" y=\"140\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">E</text><text x=\"72\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"228\" y=\"138\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text><text x=\"98\" y=\"76\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">1, 4</text><text x=\"98\" y=\"94\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">6, 9</text><text x=\"150\" y=\"84\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">2, 7</text><text x=\"200\" y=\"84\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">3, 5</text><text x=\"58\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\">8, 10</text><text x=\"150\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">A ∩ B = {2, 7} (red); outside both A and B = {8, 10}</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the union \\(A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 9\\}\\), leaving \\(\\{8, 10\\}\\) outside both circles.",
+              "work": "\\(\\text{Outside} = \\{8, 10\\}\\)"
+            },
+            {
+              "explain": "Therefore, \\(A \\cap B = \\{2, 7\\}\\) and the elements outside both sets are \\(\\{8, 10\\}\\).",
+              "work": "\\(\\text{Answer: } \\{2, 7\\} \\text{ and } \\{8, 10\\}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-h-i",
+          "type": "mc",
+          "stem": "A bag contains \\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls. One ball is chosen randomly from the bag. What is the probability that the ball chosen is white?",
+          "options": [
+            "\\(\\frac{1}{5}\\)",
+            "\\(\\frac{5}{11}\\)",
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "First add all balls together to find the total outcomes (\\(6 + 4 + 5 = 15\\)), then put white balls over the total and simplify!",
+          "keyPoints": [
+            {
+              "text": "\\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls",
+              "note": "Total number of balls \\(= 6 + 4 + 5 = 15\\)."
+            },
+            {
+              "text": "white",
+              "note": "There are \\(5\\) white balls out of \\(15\\) total balls."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of balls in the bag.",
+              "work": "6 + 4 + 5 = 15"
+            },
+            {
+              "explain": "Write the probability of choosing a white ball as favourable outcomes over total outcomes.",
+              "work": "\\frac{5}{15}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by their HCF of \\(5\\).",
+              "work": "\\frac{5 \\div 5}{15 \\div 5}"
+            },
+            {
+              "explain": "Write the probability in simplest form.",
+              "work": "\\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-h-ii",
+          "type": "mc",
+          "stem": "A bag contains \\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls. One ball is chosen randomly from the bag. What is the probability that the ball chosen is red or black?",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{3}\\)",
+            "\\(\\frac{10}{11}\\)",
+            "\\(\\frac{2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the red and black balls together (\\(6 + 4 = 10\\)), divide by the total \\(15\\), and simplify (or use \\(1 - P(\\text{white})\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(6\\) red balls, \\(4\\) black balls and \\(5\\) white balls",
+              "note": "Total outcomes \\(= 15\\); red or black outcomes \\(= 6 + 4 = 10\\)."
+            },
+            {
+              "text": "red or black",
+              "note": "Compute \\(\\frac{10}{15}\\) and simplify by dividing by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of balls in the bag.",
+              "work": "6 + 4 + 5 = 15"
+            },
+            {
+              "explain": "Count the favourable outcomes (red or black): \\(6 + 4 = 10\\).",
+              "work": "6 + 4 = 10"
+            },
+            {
+              "explain": "Form the probability fraction and divide numerator and denominator by \\(5\\).",
+              "work": "\\frac{10}{15} = \\frac{10 \\div 5}{15 \\div 5}"
+            },
+            {
+              "explain": "Write the simplified probability.",
+              "work": "\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p3-a-i",
+          "type": "mc",
+          "stem": "Using the Venn diagram shown, which description correctly describes the shaded region defined by \\(A \\cup \\overline{B}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+          },
+          "options": [
+            "Only the region inside \\(A\\) and outside \\(B\\)",
+            "Everything except the region inside \\(B\\) only",
+            "Only the overlapping intersection of \\(A\\) and \\(B\\)",
+            "Everything inside \\(A\\) and \\(B\\), excluding the outside region"
+          ],
+          "answer": 1,
+          "hint": "Break \\(A \\cup \\overline{B}\\) into two parts: shade ALL of circle \\(A\\), AND shade ALL of \\(\\overline{B}\\) (everything outside circle \\(B\\)). Notice the union (\\(\\cup\\)) includes anything shaded at least once!",
+          "keyPoints": [
+            {
+              "text": "\\(A \\cup \\overline{B}\\)",
+              "note": "\\(\\cup\\) means union (either in \\(A\\), or NOT in \\(B\\), or both)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First shade all elements belonging to set \\(A\\) (both the \\(A\\)-only part and the overlap \\(A \\cap B\\)).",
+              "work": "A",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.28)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Next identify \\(\\overline{B}\\) (the complement of \\(B\\)): everything outside circle \\(B\\), which covers \\(A\\)-only and the outer box region.",
+              "work": "\\overline{B}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"rgba(22,163,74,0.22)\" mask=\"url(#outsideB)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the union \\(A \\cup \\overline{B}\\): combine both shaded regions. Every part of the Venn diagram is shaded EXCEPT the crescent inside \\(B\\) outside \\(A\\).",
+              "work": "A \\cup \\overline{B}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"rgba(37,99,235,0.24)\" mask=\"url(#outsideB)\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.24)\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"rgba(220,38,38,0.12)\" clip-path=\"url(#circB)\" mask=\"url(#Bonly)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify: an element is unshaded only if it is NOT in \\(A\\) AND IS in \\(B\\) (\\(\\overline{A} \\cap B\\)), confirming \"everything except the region inside \\(B\\) only\".",
+              "work": "\\overline{A \\cup \\overline{B}} = \\overline{A} \\cap B",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"vennBox\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\"/></clipPath>\n    <clipPath id=\"circA\"><circle cx=\"104\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"circB\"><circle cx=\"156\" cy=\"78\" r=\"46\"/></clipPath>\n    <mask id=\"outsideB\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n    <mask id=\"Bonly\"><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"white\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"black\"/></mask>\n  </defs><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"rgba(37,99,235,0.24)\" mask=\"url(#outsideB)\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.24)\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"rgba(220,38,38,0.12)\" clip-path=\"url(#circB)\" mask=\"url(#Bonly)\"/><rect x=\"18\" y=\"12\" width=\"224\" height=\"126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"72\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"180\" y=\"28\" font-family=\"KaTeX_Main, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">B</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-a-12",
+          "type": "mc",
+          "stem": "Using the three-circle Venn diagram shown, which description correctly matches the shaded region defined by \\(A \\cup (B \\cap C)\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"v3B\"><circle cx=\"154\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"v3C\"><circle cx=\"130\" cy=\"124\" r=\"46\"/></clipPath>\n  </defs><rect x=\"20\" y=\"10\" width=\"220\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"190\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"126\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">C</text></svg>"
+          },
+          "options": [
+            "All of circles \\(A, B,\\) and \\(C\\) combined",
+            "Only the central region where all three circles \\(A, B,\\) and \\(C\\) overlap",
+            "Only the overlap of \\(B\\) and \\(C\\) that lies outside \\(A\\)",
+            "All of circle \\(A\\), together with the overlap of \\(B\\) and \\(C\\)"
+          ],
+          "answer": 3,
+          "hint": "Work inside the brackets first: \\(B \\cap C\\) is the lens where \\(B\\) and \\(C\\) overlap. Then take the union (\\(\\cup\\)) with ALL of circle \\(A\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(A \\cup (B \\cap C)\\)",
+              "note": "\\(B \\cap C\\) is the intersection of \\(B\\) and \\(C\\); \\(\\cup\\) combines it with all of \\(A\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First shade the bracketed intersection \\(B \\cap C\\) (green): the lens-shaped region inside BOTH \\(B\\) and \\(C\\).",
+              "work": "B \\cap C",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"v3B\"><circle cx=\"154\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"v3C\"><circle cx=\"130\" cy=\"124\" r=\"46\"/></clipPath>\n  </defs><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"rgba(22,163,74,0.32)\" clip-path=\"url(#v3B)\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"190\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"126\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Next identify set \\(A\\) (blue): the entire circle \\(A\\).",
+              "work": "A",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"v3B\"><circle cx=\"154\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"v3C\"><circle cx=\"130\" cy=\"124\" r=\"46\"/></clipPath>\n  </defs><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.26)\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"190\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"126\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the union \\(A \\cup (B \\cap C)\\): shade everything that is in \\(A\\) OR in \\(B \\cap C\\) (or both).",
+              "work": "A \\cup (B \\cap C)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"v3B\"><circle cx=\"154\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"v3C\"><circle cx=\"130\" cy=\"124\" r=\"46\"/></clipPath>\n  </defs><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.28)\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"rgba(37,99,235,0.28)\" clip-path=\"url(#v3B)\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"190\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"126\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Confirm this matches \"All of circle \\(A\\), together with the overlap of \\(B\\) and \\(C\\)\".",
+              "work": "A \\cup (B \\cap C)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" fill=\"#ffffff\"/><defs>\n    <clipPath id=\"v3B\"><circle cx=\"154\" cy=\"78\" r=\"46\"/></clipPath>\n    <clipPath id=\"v3C\"><circle cx=\"130\" cy=\"124\" r=\"46\"/></clipPath>\n  </defs><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"rgba(37,99,235,0.28)\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"rgba(37,99,235,0.28)\" clip-path=\"url(#v3B)\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"106\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"78\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"124\" r=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">A</text><text x=\"190\" y=\"34\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">B</text><text x=\"126\" y=\"186\" font-family=\"KaTeX_Main, serif\" font-size=\"13.5\" font-style=\"italic\" fill=\"#1e293b\">C</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-c-4a",
+          "type": "mc",
+          "stem": "The two-way table displays the results of a Year 8 travel survey. If a student is chosen at random, find the probability that the student is female and will travel overseas in the next holidays.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">12</text></svg>"
+          },
+          "options": [
+            "\\(\\frac{35}{87}\\)",
+            "\\(\\frac{35}{56}\\)",
+            "\\(\\frac{7}{24}\\)",
+            "\\(\\frac{5}{12}\\)"
+          ],
+          "answer": 2,
+          "hint": "First add all four cells to find the grand total of students (\\(35 + 21 + 52 + 12 = 120\\)). Then put the \"Female & Yes\" cell (\\(35\\)) over \\(120\\) and simplify!",
+          "keyPoints": [
+            {
+              "text": "chosen at random",
+              "note": "Denominator is the total number of students surveyed (\\(120\\))."
+            },
+            {
+              "text": "female and will travel overseas",
+              "note": "Numerator is the Female + Yes cell (\\(35\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all four counts in the table to find the total number of surveyed students.",
+              "work": "35 + 21 + 52 + 12 = 120",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"178\" y=\"84\" width=\"62\" height=\"24\" fill=\"#dbeafe\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1d4ed8\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">12</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the highlighted cell for students who are BOTH Female and Yes (travel overseas): \\(35\\).",
+              "work": "n(F \\cap Y) = 35",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"178\" y=\"84\" width=\"62\" height=\"24\" fill=\"#dbeafe\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1d4ed8\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">12</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the probability fraction over the total \\(120\\).",
+              "work": "\\frac{35}{120}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"178\" y=\"84\" width=\"62\" height=\"24\" fill=\"#dbeafe\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1d4ed8\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">12</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by their HCF of \\(5\\).",
+              "work": "\\frac{35 \\div 5}{120 \\div 5} = \\frac{7}{24}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"178\" y=\"84\" width=\"62\" height=\"24\" fill=\"#dbeafe\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1d4ed8\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">12</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsghs-y8-t4-p2-c-4b",
+          "type": "mc",
+          "stem": "The two-way table displays the results of a Year 8 travel survey. If a student is chosen at random, find the probability that the student will not travel overseas in the next holidays, given that the student is male.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">12</text></svg>"
+          },
+          "options": [
+            "\\(\\frac{13}{16}\\)",
+            "\\(\\frac{1}{10}\\)",
+            "\\(\\frac{12}{33}\\)",
+            "\\(\\frac{3}{16}\\)"
+          ],
+          "answer": 3,
+          "hint": "Notice the condition \"given that the student is male\"! Restrict your denominator to ONLY the Male row (\\(52 + 12 = 64\\)), not all \\(120\\) students!",
+          "keyPoints": [
+            {
+              "text": "will not travel overseas",
+              "note": "Count the Male + No cell (\\(12\\))."
+            },
+            {
+              "text": "given that the student is male",
+              "note": "Denominator is total males only: \\(52 + 12 = 64\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because we are given the student is male, restrict attention to the Male row (highlighted in green) and find its total.",
+              "work": "52 + 12 = 64",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"100\" y=\"108\" width=\"202\" height=\"24\" fill=\"#dcfce7\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#15803d\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#dc2626\">12</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the count of males who answered \"No\" (highlighted in red): \\(12\\).",
+              "work": "n(M \\cap N) = 12",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"100\" y=\"108\" width=\"202\" height=\"24\" fill=\"#dcfce7\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#15803d\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#dc2626\">12</text></svg>"
+              }
+            },
+            {
+              "explain": "Form the conditional probability fraction with \\(64\\) in the denominator.",
+              "work": "\\frac{12}{64}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"100\" y=\"108\" width=\"202\" height=\"24\" fill=\"#dcfce7\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#15803d\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#dc2626\">12</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by their HCF of \\(4\\).",
+              "work": "\\frac{12 \\div 4}{64 \\div 4} = \\frac{3}{16}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 135\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"135\" fill=\"#ffffff\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"54\" fill=\"#d1d5db\"/><rect x=\"18\" y=\"84\" width=\"160\" height=\"48\" fill=\"#d1d5db\"/><rect x=\"100\" y=\"108\" width=\"202\" height=\"24\" fill=\"#dcfce7\"/><rect x=\"178\" y=\"8\" width=\"124\" height=\"124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"18\" y=\"84\" width=\"284\" height=\"48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"84\" x2=\"100\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"240\" y1=\"62\" x2=\"240\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"62\" x2=\"302\" y2=\"62\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"18\" y1=\"108\" x2=\"302\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"240\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Will travel</text><text x=\"240\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">overseas in the</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">next holidays</text><text x=\"209\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Yes</text><text x=\"271\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">No</text><text x=\"59\" y=\"112\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#111827\">Gender</text><text x=\"139\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Female</text><text x=\"139\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" fill=\"#111827\">Male</text><text x=\"209\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#111827\">35</text><text x=\"271\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#111827\">21</text><text x=\"209\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" fill=\"#15803d\">52</text><text x=\"271\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#dc2626\">12</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3366,6 +3759,241 @@
             }
           ],
           "xp": 2
+        },
+        {
+          "id": "form2an2020-q2d",
+          "type": "mc",
+          "stem": "If \\(A=\\{1,2,3,4\\}\\) and \\(B=\\{2,4,6\\}\\), list the members of \\(A\\cap B\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\{2,4\\}\\)",
+            "\\(\\{1,2,3,4,6\\}\\)",
+            "\\(\\{1,3\\}\\)",
+            "\\(\\{6\\}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\cap\\) means INTERSECTION: the members in BOTH sets.",
+          "steps": [
+            {
+              "explain": "Write out both sets.",
+              "work": "\\(A=\\{1,2,3,4\\},\\qquad B=\\{2,4,6\\}\\)"
+            },
+            {
+              "explain": "Check each member of \\(A\\): is it also in \\(B\\)? 1 no, 2 yes, 3 no, 4 yes.",
+              "work": ""
+            },
+            {
+              "explain": "Collect the common members.",
+              "work": "\\(A\\cap B=\\{2,4\\}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Mistake: \\(\\{1,2,3,4,6\\}\\) is the UNION \\(A\\cup B\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "list the members",
+              "note": "The intersection contains only members in both sets."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Annual Examination 2020",
+            "school": "Form II Annual",
+            "grade": "8",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form2an2020-q6d",
+          "type": "mc",
+          "stem": "Use a Venn diagram, or otherwise, to help find \\(|A\\cup B|\\) given that \\(|A|=16\\), \\(|B|=10\\) and \\(|A\\cap B|=4\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(22\\)",
+            "\\(26\\)",
+            "\\(30\\)",
+            "\\(14\\)"
+          ],
+          "answer": 0,
+          "hint": "Don't count the overlap twice: \\(|A\\cup B|=|A|+|B|-|A\\cap B|\\).",
+          "steps": [
+            {
+              "explain": "Draw the Venn diagram. The overlap holds 4, so \\(A\\) only has \\(16-4=12\\) and \\(B\\) only has \\(10-4=6\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><rect x=\"8\" y=\"8\" width=\"284\" height=\"154\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"120.0\" cy=\"85.0\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"85.0\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"91.4\" y=\"31\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">A</text><text x=\"208.6\" y=\"31\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">B</text><text x=\"282\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">E</text><text x=\"94\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\">(12)</text><text x=\"150\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\">(4)</text><text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\">(6)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add all the regions.",
+              "work": "\\(12+4+6=22\\)"
+            },
+            {
+              "explain": "Or by formula.",
+              "work": "\\(16+10-4=22\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Mistake: \\(26\\) counts the overlap twice.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Venn diagram",
+              "note": "Subtract the overlap so it is counted once."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Annual Examination 2020",
+            "school": "Form II Annual",
+            "grade": "8",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form2an2020-q8bi",
+          "type": "review",
+          "stem": "Each of the children in a class of 33 children likes either Linguistics or Coding, and 3 of them like both. The total number of children who like Linguistics is half as many as the total number who like Coding. Let \\(x\\) be the number of children who like Linguistics but do not like Coding, and draw a Venn diagram to represent the situation.",
+          "difficulty": "medium",
+          "answer": "Two overlapping circles L (Linguistics) and C (Coding) inside a rectangle: L only = x, both = 3, C only = 30 − x (33 − 3 − x), outside = 0.",
+          "manual": true,
+          "hint": "Put 3 in the overlap first. Then the two 'only' regions must share the remaining 30 children.",
+          "steps": [
+            {
+              "explain": "Draw a rectangle for the class, with two overlapping circles \\(L\\) and \\(C\\).",
+              "work": ""
+            },
+            {
+              "explain": "Put 3 in the overlap (they like both).",
+              "work": ""
+            },
+            {
+              "explain": "Linguistics only is \\(x\\) (given). Everyone likes at least one, so nothing goes outside the circles.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><rect x=\"8\" y=\"8\" width=\"284\" height=\"154\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"120.0\" cy=\"85.0\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"85.0\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"91.4\" y=\"31\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">L</text><text x=\"208.6\" y=\"31\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">C</text><text x=\"282\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">E</text><text x=\"94\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\">(x)</text><text x=\"150\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\">(3)</text><text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\">(30−x)</text></svg>"
+              }
+            },
+            {
+              "explain": "Coding only is the rest of the 33: \\(33-3-x=30-x\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "draw a Venn diagram",
+              "note": "Overlap 3; Linguistics only x; Coding only 30 − x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Annual Examination 2020",
+            "school": "Form II Annual",
+            "grade": "8",
+            "origin": "teacher",
+            "note": "Open response: teacher review."
+          }
+        },
+        {
+          "id": "form2an2020-q8bii",
+          "type": "mc",
+          "stem": "Each of the children in a class of 33 children likes either Linguistics or Coding, and 3 of them like both. The total number of children who like Linguistics is half as many as the total number who like Coding. Using your Venn diagram, or otherwise, state how many children like Coding.",
+          "difficulty": "hard",
+          "options": [
+            "\\(24\\)",
+            "\\(21\\)",
+            "\\(12\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Total for each subject = 'only' + both. Linguistics total = \\(x+3\\) and Coding total = \\(30-x+3=33-x\\).",
+          "steps": [
+            {
+              "explain": "Totals from the Venn diagram.",
+              "work": "\\(\\text{Linguistics}=x+3,\\qquad\\text{Coding}=(30-x)+3=33-x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><rect x=\"8\" y=\"8\" width=\"284\" height=\"154\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"120.0\" cy=\"85.0\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"85.0\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"91.4\" y=\"31\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">L</text><text x=\"208.6\" y=\"31\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">C</text><text x=\"282\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\">E</text><text x=\"94\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\">(x)</text><text x=\"150\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\">(3)</text><text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\">(30−x)</text></svg>"
+              }
+            },
+            {
+              "explain": "Linguistics is half of Coding, so Coding is twice Linguistics.",
+              "work": "\\(33-x=2(x+3)=2x+6\\ \\Rightarrow\\ 27=3x\\ \\Rightarrow\\ x=9\\)"
+            },
+            {
+              "explain": "Coding total.",
+              "work": "\\(33-9=24\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check: Linguistics \\(9+3=12\\), half of 24 ✓. Mistakes: 21 is 'Coding only'; 12 is Linguistics.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how many children like Coding",
+              "note": "Coding total = Coding only + both."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Annual Examination 2020",
+            "school": "Form II Annual",
+            "grade": "8",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs18-y8-q8b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "On the Venn diagram with sets \\(A\\) and \\(B\\) inside universal set \\(E\\), which region is shaded for \\(\\overline{A} \\cup B\\)?",
+          "options": [
+            "Every region EXCEPT the part inside A only (i.e. all of outside A, plus all of B including A ∩ B).",
+            "Only the overlapping intersection region A ∩ B.",
+            "Only the region outside both circles A and B.",
+            "Only the region inside B that does not overlap A."
+          ],
+          "answer": 0,
+          "hint": "Ā means everything OUTSIDE circle A, and ∪ B means \"OR inside B\". Combine both: the ONLY unshaded region left is \"A only\"!",
+          "keyPoints": [
+            {
+              "text": "\\overline{A} \\cup B",
+              "note": "Union (∪) includes everything in Ā together with everything in B."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(\\overline{A}\\): everything outside circle \\(A\\) (the exterior of both circles plus the \\(B\\)-only crescent).",
+              "work": "\\(\\overline{A} = \\text{outside } A\\)"
+            },
+            {
+              "explain": "Take the union with \\(B\\) (\\(\\cup B\\)): add in the rest of circle \\(B\\), which is the intersection \\(A \\cap B\\).",
+              "work": "\\(\\overline{A} \\cup B = \\text{all of } E \\text{ except } (A \\text{ only})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 185\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"185\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"16\" width=\"224\" height=\"128\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"80\" r=\"48\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"178\" cy=\"80\" r=\"48\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"80\" r=\"48\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"20\" y=\"140\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">E</text><text x=\"72\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"228\" y=\"138\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text><text x=\"150\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Shaded Ā ∪ B (amber): everything EXCEPT the A-only crescent</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify: only elements that are inside \\(A\\) AND outside \\(B\\) are left unshaded.",
+              "work": "\\(\\text{Unshaded} = A \\text{ only}\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\overline{A} \\cup B\\) shades every region except the part inside \\(A\\) only.",
+              "work": "\\(\\text{Answer: Everything except A only}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 158\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"158\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"16\" width=\"224\" height=\"128\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"80\" r=\"48\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"178\" cy=\"80\" r=\"48\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"20\" y=\"140\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">E</text><text x=\"72\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"228\" y=\"138\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text></svg>"
+          }
         }
       ]
     }

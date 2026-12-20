@@ -844,3 +844,29 @@
   .tts-start .tts-card { padding: 18px; border-radius: 22px; }
   .tts-start .tts-hero-title { font-size: 1.08rem; }
 }
+
+/* ── Gate: sprints stay closed until today's must-do rounds are done ─────── */
+.tts-gate {
+  max-width: 440px;
+  margin: 12px auto 0;
+  padding: 28px 24px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ebe6f6;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(57, 48, 100, 0.08);
+}
+.tts-gate__icon { font-size: 2rem; }
+.tts-gate h3 { margin: 8px 0 4px; font-size: 1.25rem; font-weight: 900; color: #1e1b4b; }
+.tts-gate p { margin: 0 0 14px; color: #6d6a85; font-weight: 600; }
+.tts-gate__list { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; }
+.tts-gate__list li {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 10px 14px; border-radius: 12px; background: #f2effb; color: #393064; font-weight: 800;
+}
+.tts-gate__go {
+  min-height: 44px; padding: 0 22px; border: 0; border-radius: 14px; cursor: pointer;
+  background: #6d4ff5; color: #fff; font-weight: 800; font-size: 1rem;
+}
+.tts-gate__go:hover { background: #5b3fe0; }
+.tts-gate__go:focus-visible { outline: 3px solid #b9a9ff; outline-offset: 2px; }

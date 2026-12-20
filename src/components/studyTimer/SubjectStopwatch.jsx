@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, Pause, Square, Plus, X, Minimize2 } from 'lucide-react';
+import { Play, Pause, Square, Plus, X, Minimize2, NotebookPen } from 'lucide-react';
+import SubjectBinder from './SubjectBinder';
+import './subject-binder.css';
 import { normalizeSubjectLabel } from '../../utils/subjectLabels';
 import StudyingNowStrip from './StudyingNowStrip';
 import { nowMs } from '../../utils/timeUtils';
@@ -25,7 +27,14 @@ const RING_C = 2 * Math.PI * RING_R;
  * does homework or curriculum work (shown there by StudyTimerPill). This component owns only the page UI:
  * the ring, subject chips, and the plan → focus clock → review checklist screens.
  */
-const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSubject, onRemoveSubject, onNotesSaved }) => {
+const chipColumns = (count) => {
+  const w = typeof window !== 'undefined' ? window.innerWidth : 1200;
+  const max = w < 640 ? 3 : w < 1024 ? 6 : 8;
+  const rows = Math.ceil(count / max);
+  return Math.ceil(count / rows);
+};
+
+const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSubject, onRemoveSubject, onNotesSaved, examDates, onSetExamDate, onOpenStudyLog }) => {
   const timer = useStudyTimer();
   const displayElapsedSec = useStudyTimerClock();
   const { subject, phase, subjects: subjectOptions } = timer;
@@ -38,6 +47,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
   const [sessionStage, setSessionStage] = useState('plan'); // 'plan' | 'focus' (black clock) | 'review'
   const [notesItems, setNotesItems] = useState(() => emptyItems());
   const [finishing, setFinishing] = useState(false);
+  const [notebookFor, setNotebookFor] = useState(null); // subject whose notebook is open
 
   // In-progress checklist lives in localStorage only (survives reloads);
   // Firestore gets one write at Finish — see studyNotesService.js.
@@ -126,6 +136,18 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
 
   return (
     <>
+    {notebookFor && (
+      <SubjectBinder
+        uid={uid || 'guest'}
+        subject={notebookFor}
+        color={colorFor(notebookFor)}
+        subjectColors={subjectColors}
+        examDates={examDates}
+        onSetExamDate={onSetExamDate}
+        onOpenStudyLog={onOpenStudyLog ? () => { const s = notebookFor; setNotebookFor(null); onOpenStudyLog(s); } : undefined}
+        onClose={() => setNotebookFor(null)}
+      />
+    )}
     <div style={{
       borderRadius: 32, padding: '32px 28px', background: '#fff',
       border: '1px solid #eceaf6', boxShadow: '0 12px 30px rgba(99,102,241,0.08)', position: 'relative', overflow: 'visible',
@@ -184,7 +206,9 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
       </div>
     </div>
 
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: 12 }}>
+    {/* One even row across the timer card's width: every chip (and the + tile) gets the same share, so adding or
+        removing a subject re-spreads them. Past a per-row cap (3 phone / 6 tablet / 8 desktop) they wrap into evenly filled rows. */}
+    <div style={{ display: 'grid', gridTemplateColumns: `repeat(${chipColumns(subjectOptions.length + 1)}, minmax(0, 1fr))`, gap: '22px 12px', paddingBottom: 8 }}>
       {subjectOptions.map((s) => {
         const c = colorFor(s);
         const selected = s === subject;
@@ -210,6 +234,20 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
             >
               {normalizeSubjectLabel(s)}
             </button>
+
+            {hoveredSubject === s && (
+              <button
+                type="button"
+                className="sw-nb-pill"
+                onClick={(e) => { e.stopPropagation(); setNotebookFor(s); }}
+                title="Click to go to notebook"
+                aria-label={`Open the ${normalizeSubjectLabel(s)} notebook`}
+                style={{ '--c': c }}
+              >
+                <NotebookPen size={12} strokeWidth={2.6} />
+                <span>Click to go to notebook</span>
+              </button>
+            )}
 
             {hoveredSubject === s && (
               <span

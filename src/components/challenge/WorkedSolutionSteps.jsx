@@ -209,6 +209,7 @@ const WorkedSolutionSteps = ({ question, graphData, compact = false }) => {
                   {step.explanation && (
                     <div style={{ width: '100%', minWidth: 0 }}>
                       <MathView
+                        glossary
                         content={step.explanation}
                         graphData={
                           hasDrawableGraph(step.graphData)

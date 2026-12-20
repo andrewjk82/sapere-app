@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Clock, Lightbulb, CheckCircle2, XCircle, Check, ArrowRight, PenLine } from 'lucide-react';
+import { Clock, Lightbulb, CheckCircle2, XCircle, Check, ArrowRight, PenLine, Flag } from 'lucide-react';
 import MathView from '../MathView';
+import { useProfile } from '../../context/ProfileContext';
 import MathInput from '../MathInput';
 import NumberLine from '../NumberLine';
 import { parseNumberLineFromText } from '../../utils/numberLineParser';
@@ -18,6 +19,8 @@ import InteractiveFractionGrid from './InteractiveFractionGrid';
 import { answersMatch } from '../../utils/answerMatching';
 import { isDisplayedOptionCorrect } from '../../utils/mcOptionShuffle';
 import { parseHintSteps } from '../../utils/hintSteps';
+import AttemptCoach from './AttemptCoach';
+import { FIRST_TRY, HINT_TRY, PRACTICE } from '../../utils/answerAttempts';
 
 // A sub-question the teacher must check by hand — no machine-checkable
 // answer exists, so there is nothing to type and nothing to auto-grade.
@@ -126,7 +129,7 @@ const StepwiseHint = ({ hint, questionKey }) => {
                 fontSize: '0.7rem', fontWeight: 900,
               }}>{i + 1}</div>
             )}
-            <MathView content={step} style={{ fontSize: '0.9rem', color: '#92400e', fontWeight: 600, lineHeight: 1.6, flex: 1 }} />
+            <MathView glossary content={step} style={{ fontSize: '0.9rem', color: '#92400e', fontWeight: 600, lineHeight: 1.6, flex: 1 }} />
           </motion.div>
         ))}
       </AnimatePresence>
@@ -164,6 +167,11 @@ const ChallengeQuizView = ({
   currentIdx,
   TOTAL_QUESTIONS,
   timeLeft,
+  timed = false,
+  sessionLabel = 'Daily Study',
+  attempt = FIRST_TRY,
+  showFirstTryHint = true,
+  lockedParts = {},
   countdown,
   selectedOption,
   setSelectedOption,
@@ -191,11 +199,16 @@ const ChallengeQuizView = ({
   // Tapping one shows its tip in a bubble. Omitted → no highlights (normal quiz).
   keyPoints = null,
   partKeyPoints = null,
+  // Report a problem with the question on screen. Omitted (teacher preview) → no button.
+  onReport = null,
 }) => {
+  const { profile } = useProfile();
   const currentQuestion = questions[currentIdx] || {};
   // Use pre-shuffled options if provided, else fall back to question's own options
   const displayOptions = shuffledOptions && shuffledOptions.length > 0 ? shuffledOptions : getOptions(currentQuestion);
   const isFeedback = step === 'feedback';
+  // Highlights from a wrong answer on, or whatever the teacher preview passes in.
+  const stemKeyPoints = keyPoints || (attempt > FIRST_TRY && currentQuestion?.keyPoints?.length ? currentQuestion.keyPoints : null);
   const [kpBubble, setKpBubble] = useState(null); // { note, top, left }
   const openKpBubble = (list) => (idx, mark) => {
     const note = list?.[idx]?.note;
@@ -284,6 +297,11 @@ const ChallengeQuizView = ({
     return () => window.clearTimeout(timer);
   }, [isFeedback, currentIdx, showSideCanvas]);
 
+  // Draw-your-answer questions render their own pad beside the Submit button on narrow screens.
+  const isDrawQuestion = currentQuestion?.type === 'graph_sketch' || currentQuestion?.type === 'teacher_review' || (currentQuestion?.requiresManualGrading && /(draw|sketch|construct)/i.test(currentQuestion?.question || ''));
+  // The pad below the answer: tablet widths, and phones whenever there is a pad to show (Daily Calculation).
+  const padBelow = !showSideCanvas && (isTabletCanvasLayout || (showSplitScreen && !isDrawQuestion));
+
   // Subtle full-screen pastel flash right after grading: green = correct,
   // red = wrong, amber = pending review. Animates 0.45 → 0 over ~650ms.
   const flashColor =
@@ -367,9 +385,16 @@ const ChallengeQuizView = ({
           {/* Top Progress & Header */}
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
             <div style={{ textAlign: 'left' }}>
-              <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Daily Study</span>
+              <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>{sessionLabel}</span>
               <div style={{ fontSize: '1.1rem', fontWeight: 900, color: '#1e1b4b' }}>Question {currentIdx + 1} of {TOTAL_QUESTIONS}</div>
             </div>
+            {onReport && (
+              <button type="button" onClick={onReport} title="Report a problem with this question"
+                style={{ marginLeft: 'auto', marginRight: timed ? 8 : 0, minHeight: 40, padding: '0 14px', border: 'none', borderRadius: 12, background: '#fff', color: '#ef4444', display: 'flex', alignItems: 'center', gap: 6, fontSize: '0.8rem', fontWeight: 800, cursor: 'pointer', boxShadow: '0 4px 12px rgba(0,0,0,0.06)' }}>
+                <Flag size={14} /> Report
+              </button>
+            )}
+            {timed && (
             <div style={{ textAlign: 'right', display: 'flex', flexWrap: 'nowrap', alignItems: 'center', gap: '8px' }}>
                <div style={{
                  fontSize: '0.9rem', fontWeight: 800,
@@ -383,10 +408,11 @@ const ChallengeQuizView = ({
                  <Clock size={16} /> {timeLeft}s
                </div>
             </div>
+            )}
           </div>
 
           {/* Time Progress Bar */}
-          {(() => {
+          {timed && (() => {
             const pct = (timeLeft / (currentQuestion?.timeLimit || 30)) * 100;
             const barColor = timeLeft <= 5 ? '#f43f5e' : timeLeft <= 10 ? '#f97316' : '#6366f1';
             const glowColor = timeLeft <= 5 ? 'rgba(244,63,94,0.35)' : timeLeft <= 10 ? 'rgba(249,115,22,0.25)' : 'transparent';
@@ -422,14 +448,16 @@ const ChallengeQuizView = ({
                 submitting — do not lump them in with graph_sketch. */}
             <MathView
               content={currentQuestion?.question}
-              keyPoints={keyPoints || undefined}
-              onKeyPointClick={keyPoints ? openKpBubble(keyPoints) : undefined}
+              glossary={!timed}
+              glossaryYear={profile?.year || ''}
+              keyPoints={stemKeyPoints || undefined}
+              onKeyPointClick={stemKeyPoints ? openKpBubble(stemKeyPoints) : undefined}
               graphData={currentQuestion?.type === 'graph_sketch' ? (isFeedback ? currentQuestion?.graphData : null) : currentQuestion?.graphData}
               style={{ fontSize: '0.98rem', fontWeight: 500, color: '#1e1b4b', lineHeight: 1.7, margin: 0 }}
             />
 
             {/* Step-by-step hint — shown only while solving (hidden after feedback) */}
-            {!isFeedback && (
+            {!isFeedback && attempt === FIRST_TRY && showFirstTryHint && (
               <StepwiseHint hint={currentQuestion?.hint} questionKey={`${currentIdx}-${currentQuestion?.id}`} />
             )}
 
@@ -438,17 +466,29 @@ const ChallengeQuizView = ({
             )}
           </div>
 
+          {attempt > FIRST_TRY && (attempt === PRACTICE || !isFeedback) && (
+            <AttemptCoach
+              attempt={attempt}
+              question={currentQuestion}
+              lockedParts={lockedParts}
+              isLast={currentIdx === TOTAL_QUESTIONS - 1}
+              onNext={isFeedback ? null : nextQuestion}
+            />
+          )}
+
           {currentQuestion?.subQuestions?.length > 0 ? (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
               {currentQuestion.subQuestions.map((sq, sIdx) => {
                 const sqTeacher = subNeedsTeacher(sq);
+                const partDone = isFeedback || lockedParts[sq.id || sIdx] !== undefined;
+                const partKp = attempt > FIRST_TRY && lockedParts[sq.id || sIdx] === undefined && sq.keyPoints?.length ? sq.keyPoints : partKeyPoints?.[sIdx];
                 return (
                 <div key={sq.id || sIdx} style={{ padding: '24px', borderRadius: '24px', background: 'white', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.02)' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
                     <div style={{ width: '28px', height: '28px', borderRadius: '8px', background: '#6366f1', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.85rem', fontWeight: 900, flexShrink: 0 }}>
                       {String.fromCharCode(97 + sIdx)}
                     </div>
-                    <MathView content={sq.question} keyPoints={partKeyPoints?.[sIdx] || undefined} onKeyPointClick={partKeyPoints?.[sIdx] ? openKpBubble(partKeyPoints[sIdx]) : undefined} graphData={sq.type === 'graph_sketch' ? (isFeedback ? sq.graphData : null) : sq.graphData} style={{ fontWeight: 700, color: '#1e293b', fontSize: '1rem' }} />
+                    <MathView glossary={!timed} content={sq.question} keyPoints={partKp || undefined} onKeyPointClick={partKp ? openKpBubble(partKp) : undefined} graphData={sq.type === 'graph_sketch' ? (isFeedback ? sq.graphData : null) : sq.graphData} style={{ fontWeight: 700, color: '#1e293b', fontSize: '1rem' }} />
                   </div>
 
                   {sqTeacher ? (
@@ -466,15 +506,15 @@ const ChallengeQuizView = ({
                         // Sub-question options are not shuffled today, so the raw
                         // index still resolves — but let the shared helper decide
                         // so this stays correct if they ever are.
-                        const isCorrectAnswer = step === 'feedback'
+                        const isCorrectAnswer = partDone
                           && isDisplayedOptionCorrect(sq, sq.options || [], oIdx);
-                        const isWrong = step === 'feedback' && isSelected && !isCorrectAnswer;
+                        const isWrong = partDone && isSelected && !isCorrectAnswer;
 
                         return (
                           <button
                             key={oIdx}
-                            onClick={() => step !== 'feedback' && setSubAnswers(prev => ({ ...prev, [sq.id || sIdx]: (typeof opt === 'string' ? opt : opt.text) }))}
-                            aria-disabled={isFeedback}
+                            onClick={() => !partDone && setSubAnswers(prev => ({ ...prev, [sq.id || sIdx]: (typeof opt === 'string' ? opt : opt.text) }))}
+                            aria-disabled={partDone}
                             style={{
                               padding: '14px 22px',
                               borderRadius: '100px',
@@ -483,7 +523,7 @@ const ChallengeQuizView = ({
                               display: 'flex',
                               alignItems: 'center',
                               gap: '14px',
-                              cursor: step === 'feedback' ? 'default' : 'pointer',
+                              cursor: partDone ? 'default' : 'pointer',
                               boxShadow: '0 4px 12px rgba(0,0,0,0.03)',
                               textAlign: 'left',
                               transition: 'all 0.2s',
@@ -493,7 +533,7 @@ const ChallengeQuizView = ({
                             <div style={{ width: '32px', height: '32px', borderRadius: '50%', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: '0.85rem', background: isCorrectAnswer ? '#10b981' : isWrong ? '#ef4444' : isSelected ? '#6366f1' : '#f1f5f9', color: isCorrectAnswer || isWrong || isSelected ? '#fff' : '#64748b' }}>
                               {String.fromCharCode(65 + oIdx)}
                             </div>
-                            <MathView align="left" content={typeof opt === 'string' ? opt : opt.text} style={{ flex: 1, fontSize: '1rem', color: isCorrectAnswer ? '#166534' : isWrong ? '#991b1b' : isSelected ? '#4f46e5' : '#1e1b4b', fontWeight: 500 }} />
+                            <MathView glossary={!timed} align="left" content={typeof opt === 'string' ? opt : opt.text} style={{ flex: 1, fontSize: '1rem', color: isCorrectAnswer ? '#166534' : isWrong ? '#991b1b' : isSelected ? '#4f46e5' : '#1e1b4b', fontWeight: 500 }} />
                             {isCorrectAnswer && <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#10b981', textTransform: 'uppercase', letterSpacing: '0.08em', flexShrink: 0 }}>Correct</span>}
                             {isWrong && <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#ef4444', textTransform: 'uppercase', letterSpacing: '0.08em', flexShrink: 0 }}>Wrong</span>}
                           </button>
@@ -509,15 +549,15 @@ const ChallengeQuizView = ({
                         autoCorrect="off"
                         autoCapitalize="off"
                         spellCheck={false}
-                        readOnly={isFeedback}
+                        readOnly={partDone}
                         value={subAnswers[sq.id || sIdx] || ''}
-                        onChange={(e) => step !== 'feedback' && setSubAnswers(prev => ({ ...prev, [sq.id || sIdx]: e.target.value }))}
-                        placeholder="Type answer..."
+                        onChange={(e) => !partDone && setSubAnswers(prev => ({ ...prev, [sq.id || sIdx]: e.target.value }))}
+                        placeholder="Type your answer here"
                         style={{ 
                           width: '100%',
                           padding: '12px 16px', 
                           borderRadius: '12px', 
-                          border: `2px solid ${step === 'feedback' ? (String(subAnswers[sq.id || sIdx]).replace(/\s+/g, '').toLowerCase() === String(sq.answer).replace(/\s+/g, '').toLowerCase() ? '#10b981' : '#ef4444') : '#f1f5f9'}`, 
+                          border: `2px solid ${!isFeedback && partDone ? '#10b981' : !isFeedback && !String(subAnswers[sq.id || sIdx] || '').trim() ? '#a5b4fc' : step === 'feedback' ? (String(subAnswers[sq.id || sIdx]).replace(/\s+/g, '').toLowerCase() === String(sq.answer).replace(/\s+/g, '').toLowerCase() ? '#10b981' : '#ef4444') : '#f1f5f9'}`, 
                           background: 'white',
                           fontWeight: 700,
                           fontSize: '0.95rem'
@@ -534,16 +574,33 @@ const ChallengeQuizView = ({
                 );
               })}
 
-              {step !== 'feedback' && (
-                <button
-                  onClick={() => handleAnswer(subAnswers)}
-                  disabled={currentQuestion.subQuestions.some((sq, sIdx) => !subNeedsTeacher(sq) && subAnswers[sq.id || sIdx] === undefined)}
-                  className="app-button app-button--primary"
-                  style={{ padding: '20px', borderRadius: '24px', fontSize: '1.1rem', marginTop: '12px' }}
-                >
-                  Submit All Parts
-                </button>
-              )}
+              {step !== 'feedback' && (() => {
+                // Say which parts still block the button — written parts go on the sketch board, so a
+                // student can otherwise think everything is answered (2026-11-28, Y10 8E Q3).
+                const missing = currentQuestion.subQuestions.flatMap((sq, sIdx) => {
+                  if (subNeedsTeacher(sq)) return [];
+                  const v = subAnswers[sq.id || sIdx];
+                  const blank = v === undefined || (sq.type !== 'multiple_choice' && !String(v).trim());
+                  return blank ? [`(${String.fromCharCode(97 + sIdx)})`] : [];
+                });
+                return (
+                  <>
+                    <button
+                      onClick={() => handleAnswer(subAnswers)}
+                      disabled={missing.length > 0}
+                      className="app-button app-button--primary"
+                      style={{ padding: '20px', borderRadius: '24px', fontSize: '1.1rem', marginTop: '12px' }}
+                    >
+                      Submit All Parts
+                    </button>
+                    {missing.length > 0 && (
+                      <p role="status" style={{ margin: 0, textAlign: 'center', color: '#b45309', fontWeight: 800, fontSize: '0.9rem' }}>
+                        To submit, answer part {missing.join(', ')} in the box above — not on the sketch board.
+                      </p>
+                    )}
+                  </>
+                );
+              })()}
             </div>
           ) : currentQuestion?.type === 'fill_blank' ? (() => {
             const blanks = Array.isArray(currentQuestion.blanks) ? currentQuestion.blanks : [];
@@ -551,7 +608,7 @@ const ChallengeQuizView = ({
               if (Array.isArray(val)) return [...val, ...Array(Math.max(0, blanks.length - val.length)).fill('')].slice(0, blanks.length);
               return Array(blanks.length).fill('');
             };
-            const answersArr = isFeedback ? ensureArr(userAnswers[currentIdx]) : ensureArr(selectedOption);
+            const answersArr = isFeedback && attempt === FIRST_TRY ? ensureArr(userAnswers[currentIdx]) : ensureArr(selectedOption);
             const perBlank = currentQuestion.lastBlankResults || [];
             const updateBlank = (idx, val) => {
               if (isFeedback) return;
@@ -668,7 +725,7 @@ const ChallengeQuizView = ({
               )}
               <MathInput
                 ref={mathInputRef}
-                value={step === 'feedback' ? (userAnswers[currentIdx] || '') : (selectedOption || '')}
+                value={step === 'feedback' && attempt === FIRST_TRY ? (userAnswers[currentIdx] || '') : (selectedOption || '')}
                 onChange={(latex) => { if (step !== 'feedback') setSelectedOption(latex); }}
                 onEnter={() => { if (selectedOption) handleAnswer(selectedOption); }}
                 readOnly={isFeedback}
@@ -687,7 +744,7 @@ const ChallengeQuizView = ({
                 </button>
               )}
             </div>
-          ) : (currentQuestion?.type === 'graph_sketch' || currentQuestion?.type === 'teacher_review' || (currentQuestion?.requiresManualGrading && /(draw|sketch|construct)/i.test(currentQuestion?.question || ''))) ? (
+          ) : isDrawQuestion ? (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               {/* Inline canvas for mobile / non-split-screen layouts so the
                   student always has somewhere to draw AND the export captures ink */}
@@ -797,7 +854,7 @@ const ChallengeQuizView = ({
                             // Only show the number line graph, no text
                             return <NumberLine {...nlData} />;
                           }
-                          return <MathView align="left" content={optText} graphData={optGraphData} style={{ fontWeight: 500, fontSize: '0.98rem', color: '#1e1b4b' }} />;
+                          return <MathView glossary={!timed} align="left" content={optText} graphData={optGraphData} style={{ fontWeight: 500, fontSize: '0.98rem', color: '#1e1b4b' }} />;
                         })()}
                         {!!optImage && (
                           <img
@@ -826,6 +883,8 @@ const ChallengeQuizView = ({
               : isCorrect
                 ? { accent: '#10b981', text: '#065f46', iconBg: '#d1fae5', barBg: '#ecfdf5', shadow: 'rgba(16,185,129,0.20)', label: 'Correct', icon: <CheckCircle2 size={32} color="#10b981" /> }
                 : { accent: '#ef4444', text: '#7f1d1d', iconBg: '#fee2e2', barBg: '#fef2f2', shadow: 'rgba(239,68,68,0.18)', label: 'Not quite', icon: <XCircle size={32} color="#ef4444" /> };
+            if (!isPendingReview && isCorrect && attempt === HINT_TRY) palette.label = currentQuestion?.subQuestions?.length > 0 ? 'Correct: half points for retried parts' : 'Correct: half points';
+            if (!isPendingReview && isCorrect && attempt === PRACTICE) palette.label = 'Correct: well practised';
             const isLast = currentIdx === TOTAL_QUESTIONS - 1;
             return (
               <motion.div
@@ -875,8 +934,8 @@ const ChallengeQuizView = ({
                   {palette.label}
                 </div>
 
-                {/* Thin animated countdown bar */}
-                <div style={{ width: '180px', height: '3px', background: palette.barBg, borderRadius: '999px', overflow: 'hidden' }}>
+                {/* Thin animated countdown bar (practice has no countdown: the student moves on when ready) */}
+                {attempt !== PRACTICE && <div style={{ width: '180px', height: '3px', background: palette.barBg, borderRadius: '999px', overflow: 'hidden' }}>
                   <motion.div
                     key={`countdown-bar-${currentIdx}`}
                     initial={{ width: '100%' }}
@@ -884,14 +943,14 @@ const ChallengeQuizView = ({
                     transition={{ duration: 3, ease: 'linear' }}
                     style={{ height: '100%', background: palette.accent }}
                   />
-                </div>
+                </div>}
 
                 {/* Small countdown label */}
-                <div style={{ fontSize: '0.68rem', fontWeight: 800, color: palette.text, opacity: 0.55, textTransform: 'uppercase', letterSpacing: '0.12em' }}>
+                {attempt !== PRACTICE && <div style={{ fontSize: '0.68rem', fontWeight: 800, color: palette.text, opacity: 0.55, textTransform: 'uppercase', letterSpacing: '0.12em' }}>
                   {isLast
                     ? (countdown > 0 ? `Finishing in ${countdown}` : 'Finishing')
                     : (countdown > 0 ? `Next in ${countdown}` : 'Next')}
-                </div>
+                </div>}
 
                 {/* Purple gradient pill Next button */}
                 <button
@@ -930,8 +989,8 @@ const ChallengeQuizView = ({
             );
           })()}
 
-          {/* Sketch pad — portrait layout: below the answer input */}
-          {isTabletCanvasLayout && (
+          {/* Sketch pad — portrait / phone layout: below the answer input */}
+          {padBelow && (
             <ChallengeSketchBoard
               placement="tablet"
               questionId={currentQuestion?.id || currentIdx}

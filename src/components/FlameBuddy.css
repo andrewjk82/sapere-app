@@ -362,10 +362,13 @@
   top: 0;
   left: 0;
   overflow: visible;
-  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.25));
   width: 62px;
   height: 80px;
+  will-change: transform;
 }
+/* The flame is four stacked layers (see FlameSvg); only the body casts the shadow. */
+.fb-flame-wrap svg.fb-outer { filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.25)); }
+.fb-glow { opacity: 0.55; }
 
 .fb-outer { animation: fb-flickerOuter 1.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; transform-origin: 50% 100%; }
 .fb-inner { animation: fb-flickerInner 0.95s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; transform-origin: 50% 100%; }
@@ -747,3 +750,9 @@
   }
   .fb-caret { display: none; }
 }
+
+/* The pixel hero stands where the flame did: the flame's own look and mood animations are switched off. */
+.fb-flame--hero { width: auto; height: auto; animation: none; }
+/* Taller than the flame was (a whole character): give the stage the room. */
+.fb-stage:has(> .fb-flame--hero) { height: 98px; }
+@media (max-width: 600px) { .fb-stage:has(> .fb-flame--hero) { height: 78px; } }

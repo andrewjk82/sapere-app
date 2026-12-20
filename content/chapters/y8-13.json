@@ -5326,6 +5326,1027 @@
             "All angles in a parallelogram are equal."
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs18-y8-q3e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In parallelogram \\(ABCD\\), side \\(AB\\) is extended to \\(E\\) and \\(\\angle ADC = 110^\\circ\\). Find the value of \\(x\\).",
+          "options": [
+            "\\(70\\)",
+            "\\(110\\)",
+            "\\(80\\)",
+            "\\(55\\)"
+          ],
+          "answer": 0,
+          "hint": "Opposite angles in a parallelogram are equal, so ∠ABC = 110°. Since ABE is a straight line, x° and 110° are supplementary (sum to 180°)!",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Opposite angles of a parallelogram are equal, and angles on a straight line sum to 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In parallelogram \\(ABCD\\), opposite angles are equal, so \\(\\angle ABC = \\angle ADC = 110^\\circ\\).",
+              "work": "\\(\\angle ABC = 110^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 175\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"175\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"62,118 194,118 224,42 92,42\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"194\" y1=\"118\" x2=\"262\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"148,37 156,42 148,47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"154,37 162,42 154,47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"118,113 126,118 118,123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"124,113 132,118 124,123\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"72,84 78,76 82,86\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"204,84 210,76 214,86\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M 84 62 A 22 22 0 0 0 114 42\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"114\" y=\"68\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\">110°</text><path d=\"M 202 98 A 22 22 0 0 1 216 118\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"234\" y=\"106\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"800\" fill=\"#dc2626\">x = 70°</text><text x=\"174\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">110°</text><text x=\"50\" y=\"132\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"190\" y=\"136\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text><text x=\"270\" y=\"124\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">E</text><text x=\"230\" y=\"38\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">C</text><text x=\"80\" y=\"38\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">D</text><text x=\"160\" y=\"165\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Opposite angle ∠ABC = 110° (blue); straight line ABE -> x = 180° - 110° = 70°</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(ABE\\) is a straight line, \\(\\angle ABC\\) and \\(x^\\circ\\) are supplementary (sum to \\(180^\\circ\\)).",
+              "work": "\\(x + 110 = 180\\)"
+            },
+            {
+              "explain": "Subtract \\(110\\) from \\(180\\): \\(x = 70\\).",
+              "work": "\\(x = 180 - 110 = 70\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = 70\\).",
+              "work": "\\(\\text{Answer: } x = 70\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 148\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"148\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"62,118 194,118 224,42 92,42\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"194\" y1=\"118\" x2=\"262\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"148,37 156,42 148,47\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"154,37 162,42 154,47\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"118,113 126,118 118,123\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"124,113 132,118 124,123\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"72,84 78,76 82,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"204,84 210,76 214,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 84 62 A 22 22 0 0 0 114 42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"114\" y=\"68\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">110°</text><path d=\"M 202 98 A 22 22 0 0 1 216 118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"234\" y=\"106\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0f172a\">x°</text><text x=\"50\" y=\"132\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"190\" y=\"136\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text><text x=\"270\" y=\"124\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">E</text><text x=\"230\" y=\"38\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">C</text><text x=\"80\" y=\"38\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">D</text></svg>"
+          }
+        },
+        {
+          "id": "sgs18-y8-q5di",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows parallelogram \\(ABCD\\) with diagonal \\(AC\\), \\(\\angle DAC = 30^\\circ\\), and \\(\\angle BAC = 50^\\circ\\). State the values of \\(x\\) and \\(y\\).",
+          "options": [
+            "\\(x = 30, \\; y = 50\\)",
+            "\\(x = 50, \\; y = 30\\)",
+            "\\(x = 30, \\; y = 30\\)",
+            "\\(x = 50, \\; y = 50\\)"
+          ],
+          "answer": 0,
+          "hint": "Use alternate angles (Z-angles) on the two pairs of parallel sides! AD || BC pairs 30° with x°, and AB || DC pairs 50° with y°.",
+          "keyPoints": [
+            {
+              "text": "parallelogram \\(ABCD\\)",
+              "note": "Alternate angles on parallel lines are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(AD \\parallel BC\\) (blue), \\(\\angle ACB = \\angle DAC\\) (alternate angles on parallel lines), so \\(x = 30\\).",
+              "work": "\\(x = 30 \\text{ (alternate angles, } AD \\parallel BC\\text{)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 205\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"205\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"64,34 212,34 242,146 94,146\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"64\" y1=\"34\" x2=\"242\" y2=\"146\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polyline points=\"130,29 138,34 130,39\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"136,29 144,34 136,39\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"160,141 168,146 160,151\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"166,141 174,146 166,151\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"73,94 78,86 84,94\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><polyline points=\"221,94 226,86 232,94\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"116\" y=\"52\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">30°</text><text x=\"98\" y=\"84\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#15803d\">50°</text><text x=\"192\" y=\"138\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">x = 30°</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">y = 50°</text><text x=\"50\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"218\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">D</text><text x=\"248\" y=\"156\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">C</text><text x=\"80\" y=\"158\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text><text x=\"155\" y=\"197\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Alternate angles: x = 30° (blue, AD || BC) and y = 50° (green, AB || DC)</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(AB \\parallel DC\\), \\(\\angle ACD = \\angle BAC\\) (alternate angles on parallel lines), so \\(y = 50\\).",
+              "work": "\\(y = 50 \\text{ (alternate angles, } AB \\parallel DC\\text{)}\\)"
+            },
+            {
+              "explain": "Check: both triangles \\(\\triangle ABC\\) and \\(\\triangle CDA\\) have angles \\(30^\\circ, 50^\\circ,\\) and \\(100^\\circ\\).",
+              "work": "\\(30^\\circ + 50^\\circ + 100^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = 30\\) and \\(y = 50\\).",
+              "work": "\\(\\text{Answer: } x = 30, \\; y = 50\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 178\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"178\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"64,34 212,34 242,146 94,146\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"64\" y1=\"34\" x2=\"242\" y2=\"146\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"130,29 138,34 130,39\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"136,29 144,34 136,39\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"160,141 168,146 160,151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"166,141 174,146 166,151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"73,94 78,86 84,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"221,94 226,86 232,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"116\" y=\"52\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">30°</text><text x=\"98\" y=\"84\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">50°</text><text x=\"192\" y=\"138\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"800\" fill=\"#0f172a\">x°</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"800\" fill=\"#0f172a\">y°</text><text x=\"50\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"218\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">D</text><text x=\"248\" y=\"156\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">C</text><text x=\"80\" y=\"158\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y8-t4a-q18",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the value of the pronumeral \\(x\\) in the parallelogram shown (with adjacent angle \\(33^\\circ\\)).",
+          "options": [
+            "\\(33^\\circ\\)",
+            "\\(57^\\circ\\)",
+            "\\(147^\\circ\\)",
+            "\\(157^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Adjacent (co-interior) angles in a parallelogram lie between parallel sides, so they add to 180°: x + 33° = 180°!",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Co-interior angles on parallel lines sum to 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since opposite sides of a parallelogram are parallel, \\(x\\) and \\(33^\\circ\\) are co-interior angles and sum to \\(180^\\circ\\).",
+              "work": "\\(x + 33^\\circ = 180^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"155\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"42,102 164,102 248,34 126,34\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"86\" y=\"92\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">33°</text><text x=\"136\" y=\"58\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\">x = 147°</text><text x=\"145\" y=\"147\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Co-interior angles in parallelogram: x = 180° - 33° = 147°</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(33^\\circ\\) from \\(180^\\circ\\).",
+              "work": "\\(x = 180^\\circ - 33^\\circ = 147^\\circ\\)"
+            },
+            {
+              "explain": "Check: \\(147^\\circ + 33^\\circ = 180^\\circ\\).",
+              "work": "\\(147^\\circ + 33^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = 147^\\circ\\).",
+              "work": "\\(\\text{Answer: } 147^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 128\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"128\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"42,102 164,102 248,34 126,34\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"86\" y=\"92\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">33°</text><text x=\"136\" y=\"58\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">x</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y8-t4a-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What type of quadrilateral has all sides equal in length?",
+          "options": [
+            "A kite",
+            "A rhombus",
+            "A rectangle",
+            "A trapezium"
+          ],
+          "answer": 1,
+          "hint": "A rhombus (and a square) has all \\(4\\) sides equal in length!",
+          "keyPoints": [
+            {
+              "text": "all sides equal",
+              "note": "A rhombus has 4 equal sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Review side properties: a kite has \\(2\\) pairs of equal adjacent sides; a rectangle has opposite sides equal; a trapezium only needs \\(1\\) pair of parallel sides.",
+              "work": "\\(\\text{Rhombus: all 4 sides equal}\\)"
+            },
+            {
+              "explain": "A rhombus is defined as a quadrilateral with all four sides equal in length.",
+              "work": "\\(AB = BC = CD = DA\\)"
+            },
+            {
+              "explain": "Select \"A rhombus\".",
+              "work": "\\(\\text{A rhombus}\\)"
+            },
+            {
+              "explain": "Therefore, the correct answer is A rhombus.",
+              "work": "\\(\\text{Answer: A rhombus}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4a-q22a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(RICE\\) is a rhombus whose diagonals \\(CR\\) and \\(EI\\) meet at \\(O\\), with \\(CO = 12\\text{ cm}\\) and \\(OI = 5\\text{ cm}\\). What is the value of \\(y\\), the length of \\(OR\\)?",
+          "options": [
+            "\\(y = 5\\text{ cm}\\)",
+            "\\(y = 12\\text{ cm}\\)",
+            "\\(y = 13\\text{ cm}\\)",
+            "\\(y = 24\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "The diagonals of a rhombus BISECT each other at \\(O\\), so \\(OR\\) equals \\(CO\\)!",
+          "keyPoints": [
+            {
+              "text": "length of \\(OR\\)",
+              "note": "Diagonals of a rhombus bisect each other: OR = CO = 12 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since a rhombus is a parallelogram, its diagonals bisect each other at their intersection point \\(O\\).",
+              "work": "\\(OR = CO\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 206\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"206\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,90 156,90 110,156\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"110,24 156,90 110,156 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><rect x=\"110\" y=\"90\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text><text x=\"166\" y=\"94\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">I</text><text x=\"110\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">R</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">E</text><text x=\"103\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\">O</text><text x=\"118\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">12</text><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">5</text><text x=\"118\" y=\"126\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">y=12</text><text x=\"144\" y=\"132\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">z=13</text><text x=\"110\" y=\"199\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Diagonals bisect at 90°: y = 12 cm, z = √(12² + 5²) = 13 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute the given length \\(CO = 12\\text{ cm}\\).",
+              "work": "\\(y = 12\\text{ cm}\\)"
+            },
+            {
+              "explain": "Confirm: diagonal \\(CR\\) has total length \\(24\\text{ cm}\\), split into \\(12\\text{ cm}\\) and \\(12\\text{ cm}\\).",
+              "work": "\\(CO = OR = 12\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, \\(y = 12\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } y = 12\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,24 156,90 110,156 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text><text x=\"166\" y=\"94\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">I</text><text x=\"110\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">R</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">E</text><text x=\"103\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\">O</text><text x=\"118\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">12</text><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">5</text><text x=\"118\" y=\"126\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">y</text><text x=\"144\" y=\"132\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">z</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y8-t4a-q22b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In rhombus \\(RICE\\) where diagonals \\(CR\\) and \\(EI\\) intersect at \\(O\\), why is \\(\\triangle ROI\\) a right-angled triangle?",
+          "options": [
+            "Because the diagonals of a rhombus are perpendicular (meet at \\(90^\\circ\\)).",
+            "Because all interior angles of a rhombus are \\(90^\\circ\\).",
+            "Because the diagonals of a rhombus are equal in length.",
+            "Because \\(OI = OR\\)."
+          ],
+          "answer": 0,
+          "hint": "Think about the angle at which the two diagonals \\(CR\\) and \\(EI\\) cross inside a rhombus!",
+          "keyPoints": [
+            {
+              "text": "right-angled triangle",
+              "note": "Diagonals of a rhombus are perpendicular → ∠ROI = 90°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the diagonal property of a rhombus: the two diagonals bisect each other at right angles (\\(90^\\circ\\)).",
+              "work": "\\(CR \\perp EI \\implies \\angle ROI = 90^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 206\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"206\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,90 156,90 110,156\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"110,24 156,90 110,156 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><rect x=\"110\" y=\"90\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text><text x=\"166\" y=\"94\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">I</text><text x=\"110\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">R</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">E</text><text x=\"103\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\">O</text><text x=\"118\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">12</text><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">5</text><text x=\"118\" y=\"126\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">y=12</text><text x=\"144\" y=\"132\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">z=13</text><text x=\"110\" y=\"199\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Diagonals CR and EI meet at 90° → ΔROI is right-angled at O</text></svg>"
+              }
+            },
+            {
+              "explain": "Therefore, \\(\\angle ROI = 90^\\circ\\) (red right-angle square at \\(O\\)).",
+              "work": "\\(\\angle ROI = 90^\\circ\\)"
+            },
+            {
+              "explain": "A triangle with a \\(90^\\circ\\) angle is a right-angled triangle.",
+              "work": "\\(\\triangle ROI \\text{ is right-angled at } O\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\triangle ROI\\) is right-angled because the diagonals of a rhombus are perpendicular.",
+              "work": "\\(\\text{Answer: Diagonals are perpendicular}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,24 156,90 110,156 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text><text x=\"166\" y=\"94\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">I</text><text x=\"110\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">R</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">E</text><text x=\"103\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\">O</text><text x=\"118\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">12</text><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">5</text><text x=\"118\" y=\"126\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">y</text><text x=\"144\" y=\"132\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">z</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2d1",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a parallelogram with \\(AD\\) extended to \\(E\\) and \\(\\angle EDC = 112^\\circ\\). Find \\(\\angle DAB\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    \n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(68^\\circ\\) (co-interior angles)",
+            "\\(112^\\circ\\) (corresponding angles, \\(AB \\parallel DC\\))",
+            "\\(112^\\circ\\) (vertically opposite angles)",
+            "\\(78^\\circ\\) (angles on a straight line)"
+          ],
+          "answer": 1,
+          "hint": "Follow the parallel lines \\(AB \\parallel DC\\) (double arrows) cut by the transversal \\(EA\\). Angles \\(\\angle EDC\\) and \\(\\angle DAB\\) sit in matching positions.",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Opposite sides are parallel: \\(AB \\parallel DC\\) and \\(AD \\parallel BC\\)."
+            },
+            {
+              "text": "\\angle EDC = 112^\\circ",
+              "note": "Look for an F-shape (corresponding angles) along transversal \\(EA\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the parallel sides \\(AB \\parallel DC\\) in blue and the transversal line \\(EDA\\) in red.",
+              "work": "\\(AB \\parallel DC\\) (opposite sides of parallelogram \\(ABCD\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"278\" y2=\"72\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"60\" y1=\"104\" x2=\"206\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"18\" y1=\"146\" x2=\"132\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 60.0 104.0 L 83.1 110.3 A 24 24 0 0 1 43.0 121.0 Z\" fill=\"#fde047\" fill-opacity=\"0.75\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 132.0 32.0 L 155.1 38.3 A 24 24 0 0 1 115.0 49.0 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Compare the positions of the yellow angle \\(\\angle EDC = 112^\\circ\\) and the green angle \\(\\angle DAB\\) relative to the blue parallel lines and red transversal.",
+              "work": "Both angles lie on the same side of transversal \\(EA\\) and below their respective parallel lines — they are corresponding angles."
+            },
+            {
+              "explain": "Apply the corresponding angles theorem on parallel lines.",
+              "work": "\\(\\angle DAB = \\angle EDC = 112^\\circ\\) (corresponding angles on parallel lines \\(AB \\parallel DC\\) are equal)."
+            },
+            {
+              "explain": "Check by an alternative route: \\(\\angle ADC = 180^\\circ - 112^\\circ = 68^\\circ\\) (straight line), then \\(\\angle DAB = 180^\\circ - 68^\\circ = 112^\\circ\\) (co-interior angles).",
+              "work": "\\(\\angle DAB = 112^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2d2",
+          "type": "mc",
+          "stem": "In the parallelogram \\(ABCD\\) shown, \\(AD\\) is extended to \\(E\\) and \\(\\angle EDC = 112^\\circ\\). Find \\(\\angle BCD\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    \n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(68^\\circ\\) (co-interior angles, \\(AD \\parallel BC\\))",
+            "\\(56^\\circ\\) (diagonals bisect angles)",
+            "\\(112^\\circ\\) (alternate angles, \\(AD \\parallel BC\\))",
+            "\\(122^\\circ\\) (exterior angle rule)"
+          ],
+          "answer": 2,
+          "hint": "Follow the parallel lines \\(EA \\parallel CB\\) (single arrows) cut by the transversal \\(DC\\) — this forms a Z-shape of alternate angles.",
+          "keyPoints": [
+            {
+              "text": "parallelogram \\(ABCD\\)",
+              "note": "Opposite sides \\(AD \\parallel BC\\) give alternate angles with transversal \\(DC\\)."
+            },
+            {
+              "text": "\\angle BCD",
+              "note": "Also equals opposite angle \\(\\angle DAB = 112^\\circ\\) in a parallelogram."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the parallel lines \\(EA \\parallel BC\\) in blue and the transversal segment \\(DC\\) in red.",
+              "work": "\\(AD \\parallel BC\\), so the extended line \\(EA\\) is parallel to \\(BC\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"18\" y1=\"146\" x2=\"132\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"206\" y1=\"144\" x2=\"278\" y2=\"72\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"60\" y1=\"104\" x2=\"206\" y2=\"144\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 60.0 104.0 L 83.1 110.3 A 24 24 0 0 1 43.0 121.0 Z\" fill=\"#fde047\" fill-opacity=\"0.75\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 206.0 144.0 L 182.9 137.7 A 24 24 0 0 1 223.0 127.0 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Observe the yellow angle \\(\\angle EDC = 112^\\circ\\) and the green angle \\(\\angle BCD\\): they sit on opposite sides of transversal \\(DC\\) between the parallel lines (a Z-shape).",
+              "work": "\\(\\angle BCD\\) and \\(\\angle EDC\\) are alternate angles."
+            },
+            {
+              "explain": "Apply the alternate angles theorem on parallel lines.",
+              "work": "\\(\\angle BCD = \\angle EDC = 112^\\circ\\) (alternate angles on parallel lines \\(AD \\parallel BC\\) are equal)."
+            },
+            {
+              "explain": "Confirm using parallelogram properties: opposite angles of a parallelogram are equal, and \\(\\angle DAB = 112^\\circ\\), so \\(\\angle BCD = 112^\\circ\\).",
+              "work": "\\(\\angle BCD = 112^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2d3",
+          "type": "mc",
+          "stem": "In the parallelogram \\(ABCD\\) shown, the diagonals \\(AC\\) and \\(BD\\) intersect at \\(X\\). If \\(AX = 5\\text{ cm}\\) and \\(BX = 6\\text{ cm}\\), find \\(XC\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    \n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(XC = 6\\text{ cm}\\) (opposite diagonals are equal)",
+            "\\(XC = 5\\text{ cm}\\) (diagonals of a parallelogram bisect each other)",
+            "\\(XC = 10\\text{ cm}\\) (diagonals double at the centre)",
+            "\\(XC = 5.5\\text{ cm}\\) (midpoint average of \\(AX\\) and \\(BX\\))"
+          ],
+          "answer": 1,
+          "hint": "In any parallelogram, the diagonals bisect each other — meaning \\(X\\) is the midpoint of \\(AC\\) (and also of \\(BD\\)).",
+          "keyPoints": [
+            {
+              "text": "diagonals \\(AC\\) and \\(BD\\) intersect at \\(X\\)",
+              "note": "The intersection point \\(X\\) cuts each diagonal into two equal halves: \\(AX = XC\\) and \\(BX = XD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify which diagonal contains both the known segment \\(AX\\) and the unknown segment \\(XC\\).",
+              "work": "Points \\(A, X, C\\) all lie on diagonal \\(AC\\) (highlighted in blue and green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"169\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"169\" y1=\"88\" x2=\"206\" y2=\"144\" stroke=\"#059669\" stroke-width=\"3.5\"/><circle cx=\"169\" cy=\"88\" r=\"3.5\" fill=\"#dc2626\"/><rect x=\"119.0\" y=\"54.0\" width=\"34\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"136.0\" y=\"66.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1d4ed8\">5 cm</text><rect x=\"192.0\" y=\"110.0\" width=\"24\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"204.0\" y=\"122.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#059669\">XC</text>\n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recall the diagonal property of a parallelogram.",
+              "work": "The diagonals of a parallelogram bisect each other, so \\(X\\) is the midpoint of \\(AC\\)."
+            },
+            {
+              "explain": "Set \\(XC\\) equal to \\(AX\\) (note that \\(BX = 6\\text{ cm}\\) is on the other diagonal \\(BD\\) and is not needed for \\(XC\\)).",
+              "work": "\\(XC = AX = 5\\text{ cm}\\)"
+            },
+            {
+              "explain": "State the answer together with its geometric reason.",
+              "work": "\\(XC = 5\\text{ cm}\\) (diagonals of a parallelogram bisect each other)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-se-q2",
+          "type": "mc",
+          "stem": "What type of quadrilateral is \\(ABCD\\) if \\(AC\\) and \\(BD\\) are its diagonals as shown in the diagram, and why?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><line x1=\"52.8\" y1=\"141.5\" x2=\"277.2\" y2=\"68.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"148.9\" y1=\"55.5\" x2=\"181.1\" y2=\"154.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 176.4 101.3 L 180.1 112.7 L 168.7 116.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"82.1\" x2=\"162.7\" y2=\"78.4\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"178.7\" y1=\"127.9\" x2=\"167.3\" y2=\"131.6\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"113.6\" y1=\"128.0\" x2=\"109.9\" y2=\"116.6\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"107.9\" y1=\"129.9\" x2=\"104.2\" y2=\"118.5\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"216.4\" y1=\"82.0\" x2=\"220.1\" y2=\"93.4\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"222.1\" y1=\"80.1\" x2=\"225.8\" y2=\"91.5\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"140.9\" y=\"47.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"289.2\" y=\"73.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"191.1\" y=\"170.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"38.8\" y=\"146.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "Rhombus, because its diagonals bisect each other at right angles (and are unequal in length).",
+            "Rectangle, because its diagonals bisect each other.",
+            "Square, because its diagonals intersect at right angles.",
+            "Kite, because only one diagonal is bisected at right angles."
+          ],
+          "answer": 0,
+          "hint": "Check the tick marks and the right-angle symbol: both diagonals are bisected, they meet at \\(90^\\circ\\), and the two diagonals have different lengths.",
+          "keyPoints": [
+            {
+              "text": "diagonals",
+              "note": "Single and double ticks show both diagonals are bisected, with unequal lengths."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the tick marks on both diagonals: \\(OA = OC\\) (single ticks, red) and \\(OB = OD\\) (double ticks, blue), so the diagonals bisect each other.",
+              "work": "\\(OA = OC \\text{ and } OB = OD \\implies \\text{parallelogram}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><line x1=\"52.8\" y1=\"141.5\" x2=\"277.2\" y2=\"68.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"148.9\" y1=\"55.5\" x2=\"181.1\" y2=\"154.5\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 176.4 101.3 L 180.1 112.7 L 168.7 116.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"82.1\" x2=\"162.7\" y2=\"78.4\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"178.7\" y1=\"127.9\" x2=\"167.3\" y2=\"131.6\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"113.6\" y1=\"128.0\" x2=\"109.9\" y2=\"116.6\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"107.9\" y1=\"129.9\" x2=\"104.2\" y2=\"118.5\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"216.4\" y1=\"82.0\" x2=\"220.1\" y2=\"93.4\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"222.1\" y1=\"80.1\" x2=\"225.8\" y2=\"91.5\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"140.9\" y=\"47.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"289.2\" y=\"73.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"191.1\" y=\"170.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"38.8\" y=\"146.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Note the right-angle symbol at the intersection: the diagonals intersect perpendicularly (\\(90^\\circ\\)).",
+              "work": "\\(AC \\perp BD\\)"
+            },
+            {
+              "explain": "Note that the single ticks and double ticks show the two diagonals are not equal in length, so it is not necessarily a square.",
+              "work": "\\(AC \\ne BD\\)"
+            },
+            {
+              "explain": "A quadrilateral whose diagonals bisect each other at right angles (with unequal lengths) is a rhombus (outlined in green).",
+              "work": "\\(ABCD \\text{ is a rhombus.}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><polygon points=\"148.9,55.5 277.2,68.5 181.1,154.5 52.8,141.5\" fill=\"#dcfce7\" fill-opacity=\"0.65\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-dasharray=\"6,4\"/><line x1=\"52.8\" y1=\"141.5\" x2=\"277.2\" y2=\"68.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"148.9\" y1=\"55.5\" x2=\"181.1\" y2=\"154.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 176.4 101.3 L 180.1 112.7 L 168.7 116.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"82.1\" x2=\"162.7\" y2=\"78.4\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"178.7\" y1=\"127.9\" x2=\"167.3\" y2=\"131.6\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"113.6\" y1=\"128.0\" x2=\"109.9\" y2=\"116.6\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"107.9\" y1=\"129.9\" x2=\"104.2\" y2=\"118.5\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"216.4\" y1=\"82.0\" x2=\"220.1\" y2=\"93.4\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"222.1\" y1=\"80.1\" x2=\"225.8\" y2=\"91.5\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"140.9\" y=\"47.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"289.2\" y=\"73.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"191.1\" y=\"170.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"38.8\" y=\"146.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">D</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-bi",
+          "type": "mc",
+          "stem": "What is the minimum number of axes of symmetry of a parallelogram?",
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "A general (non-rectangular, non-rhombus) parallelogram has rotational symmetry of order \\(2\\), but cannot be folded onto itself along any straight line.",
+          "keyPoints": [
+            {
+              "text": "minimum number of axes of symmetry",
+              "note": "A general parallelogram has 0 axes of symmetry."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider a general parallelogram whose adjacent sides are unequal and whose angles are not \\(90^\\circ\\).",
+              "work": "\\(\\text{Slanted sides, unequal lengths}\\)"
+            },
+            {
+              "explain": "Folding along a diagonal sends the acute corners onto the obtuse corners (no match).",
+              "work": "\\(\\text{Diagonals are not axes of symmetry}\\)"
+            },
+            {
+              "explain": "Folding along midlines of opposite sides also fails because the sides are slanted.",
+              "work": "\\(\\text{Midlines are not axes of symmetry}\\)"
+            },
+            {
+              "explain": "Therefore a general parallelogram has \\(0\\) axes of symmetry.",
+              "work": "\\(0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-bii",
+          "type": "mc",
+          "stem": "Among the special quadrilaterals (kite, rectangle, parallelogram, trapezium), if a quadrilateral has perpendicular diagonals with one bisecting the other, which special quadrilateral family must it belong to?",
+          "options": [
+            "Kite",
+            "Rectangle",
+            "Parallelogram",
+            "Trapezium"
+          ],
+          "answer": 0,
+          "hint": "Every rhombus and square is also a kite — the broadest special quadrilateral family characterised by perpendicular diagonals (with symmetry across one) is the kite.",
+          "keyPoints": [
+            {
+              "text": "perpendicular diagonals",
+              "note": "Kites (including rhombuses and squares) have perpendicular diagonals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check which special quadrilaterals always have perpendicular diagonals.",
+              "work": "\\(\\text{Kite, Rhombus, Square}\\)"
+            },
+            {
+              "explain": "Notice that rectangles, general parallelograms, and trapeziums do NOT generally have perpendicular diagonals.",
+              "work": "\\(\\text{Eliminate rectangle, parallelogram, trapezium}\\)"
+            },
+            {
+              "explain": "A rhombus and a square are special cases of a kite (two pairs of adjacent equal sides).",
+              "work": "\\(\\text{Broadest family} = \\text{Kite}\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(\\text{Kite}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-biii",
+          "type": "mc",
+          "stem": "Which group lists \\(3\\) quadrilaterals whose diagonals must always have equal lengths?",
+          "options": [
+            "Square, rectangle, and isosceles trapezium",
+            "Square, rectangle, and rhombus",
+            "Square, parallelogram, and kite",
+            "Rectangle, rhombus, and parallelogram"
+          ],
+          "answer": 0,
+          "hint": "A rhombus and a general parallelogram have one long diagonal and one short diagonal; think of the symmetrical trapezium instead!",
+          "keyPoints": [
+            {
+              "text": "diagonals must always have equal lengths",
+              "note": "Square, rectangle, and isosceles trapezium."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In a rectangle and a square, all angles are \\(90^\\circ\\), so by Pythagoras's theorem both diagonals have equal length.",
+              "work": "\\(\\text{Rectangle, Square} \\implies d_1 = d_2\\)"
+            },
+            {
+              "explain": "Check a rhombus and general parallelogram: one diagonal joins two acute corners (longer) and the other joins two obtuse corners (shorter).",
+              "work": "\\(\\text{Rhombus, Parallelogram} \\implies d_1 \\ne d_2\\)"
+            },
+            {
+              "explain": "Check an isosceles trapezium: by mirror symmetry across the vertical midline, both diagonals have identical length.",
+              "work": "\\(\\text{Isosceles trapezium} \\implies d_1 = d_2\\)"
+            },
+            {
+              "explain": "List all three quadrilaterals.",
+              "work": "\\(\\text{Square, rectangle, and isosceles trapezium}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-biv",
+          "type": "mc",
+          "stem": "Complete the statement: \"The \\(\\underline{\\qquad}\\) sides of a kite are equal in length.\"",
+          "options": [
+            "adjacent",
+            "opposite",
+            "parallel",
+            "perpendicular"
+          ],
+          "answer": 0,
+          "hint": "A kite has two pairs of equal sides that meet at the top and bottom vertices — sides that share a vertex are called adjacent.",
+          "keyPoints": [
+            {
+              "text": "kite",
+              "note": "Defined by two pairs of equal adjacent sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition of a kite.",
+              "work": "\\(\\text{Two pairs of equal sides meeting at vertices}\\)"
+            },
+            {
+              "explain": "Sides that share a vertex (next to each other) are called adjacent sides.",
+              "work": "\\(\\text{Adjacent sides are equal}\\)"
+            },
+            {
+              "explain": "Opposite sides of a kite are generally NOT equal (unlike a parallelogram).",
+              "work": "\\(\\text{Not opposite or parallel}\\)"
+            },
+            {
+              "explain": "Complete the sentence with \"adjacent\".",
+              "work": "\\(\\text{adjacent}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-bv",
+          "type": "mc",
+          "stem": "Complete the statement: \"A rhombus is made up of two \\(\\underline{\\qquad}\\) triangles (when cut along a diagonal).\"",
+          "options": [
+            "congruent isosceles",
+            "right-angled",
+            "equilateral",
+            "scalene"
+          ],
+          "answer": 0,
+          "hint": "All four sides of a rhombus are equal, so any diagonal splits it into two identical triangles each having two equal sides.",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "All 4 sides equal -> diagonal creates two congruent isosceles triangles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "All four sides of a rhombus are equal in length.",
+              "work": "\\(AB = BC = CD = DA\\)"
+            },
+            {
+              "explain": "Draw either diagonal (say \\(AC\\)): it forms \\(\\triangle ABC\\) (with \\(AB = BC\\)) and \\(\\triangle ADC\\) (with \\(AD = DC\\)).",
+              "work": "\\(\\text{Each triangle has 2 equal sides} \\implies \\text{isosceles}\\)"
+            },
+            {
+              "explain": "By SSS (\\(AB = AD\\), \\(BC = DC\\), \\(AC\\) common), the two triangles are congruent.",
+              "work": "\\(\\triangle ABC \\equiv \\triangle ADC\\)"
+            },
+            {
+              "explain": "Therefore a rhombus is made up of two congruent isosceles triangles.",
+              "work": "\\(\\text{congruent isosceles}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sc-q5a",
+          "type": "mc",
+          "stem": "For the quadrilateral shown, all four sides are \\(10\\text{ cm}\\) long, and its half-diagonals are \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\). Name the type of quadrilateral.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"arrC5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#2563eb\"/></marker></defs><rect width=\"260\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"130,22 230,75 130,128 30,75\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"73\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><line x1=\"132\" y1=\"75\" x2=\"228\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><rect x=\"95.7\" y=\"41.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"112\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">6 cm</text><rect x=\"161.7\" y=\"81.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text></svg>"
+          },
+          "options": [
+            "Kite",
+            "Trapezium",
+            "Rhombus",
+            "Square"
+          ],
+          "answer": 2,
+          "hint": "A quadrilateral with all four sides equal in length (10 cm) and unequal diagonals (12 cm and 16 cm, so angles are not 90°) is a rhombus.",
+          "keyPoints": [
+            {
+              "text": "all four sides are \\(10\\text{ cm}\\) long",
+              "note": "Four equal sides with unequal diagonals defines a rhombus."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "All four outer sides have equal length \\(10\\text{ cm}\\) (highlighted in blue).",
+              "work": "\\text{All 4 sides} = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"arrC5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#2563eb\"/></marker></defs><rect width=\"260\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"130,22 230,75 130,128 30,75\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"73\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><line x1=\"132\" y1=\"75\" x2=\"228\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><rect x=\"95.7\" y=\"41.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"112\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">6 cm</text><rect x=\"161.7\" y=\"81.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text><rect x=\"52.6\" y=\"31.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"72\" y=\"42\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">10 cm</text><rect x=\"168.6\" y=\"31.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"188\" y=\"42\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the diagonals: the vertical diagonal is \\(2 \\times 6 = 12\\text{ cm}\\) and the horizontal diagonal is \\(2 \\times 8 = 16\\text{ cm}\\).",
+              "work": "12\\text{ cm} \\neq 16\\text{ cm}"
+            },
+            {
+              "explain": "Because the diagonals are unequal, the corner angles are not \\(90^\\circ\\) (so it is not a square).",
+              "work": "\\text{Not a square}"
+            },
+            {
+              "explain": "A quadrilateral with four equal sides is a rhombus.",
+              "work": "\\text{Rhombus}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs13-y8-y-b-q1b",
+          "type": "mc",
+          "stem": "\\(PQRS\\) is a parallelogram with diagonals \\(PR\\) and \\(QS\\). Which pair of conditions will each make \\(PQRS\\) a rectangle?",
+          "options": [
+            "The diagonals intersect at \\(90^\\circ\\), OR all four sides are equal.",
+            "Opposite sides are equal, OR opposite angles are equal.",
+            "The diagonals bisect each other, OR adjacent angles are supplementary.",
+            "One interior angle is \\(90^\\circ\\) (e.g., \\(\\angle P = 90^\\circ\\)), OR the diagonals are equal in length (\\(PR = QS\\))."
+          ],
+          "answer": 3,
+          "hint": "A parallelogram already has equal opposite sides, equal opposite angles, and bisecting diagonals. Ask what EXTRA property turns a parallelogram into a rectangle (rather than a rhombus).",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Opposite sides/angles equal and bisecting diagonals are already true for every parallelogram."
+            },
+            {
+              "text": "rectangle",
+              "note": "A rectangle is a parallelogram with 90° angles and equal-length diagonals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List properties already guaranteed because \\(PQRS\\) is a parallelogram: opposite sides are equal/parallel, opposite angles are equal, and diagonals bisect each other.",
+              "work": "PQ = SR, \\quad PS = QR"
+            },
+            {
+              "explain": "Condition 1: If one interior angle is \\(90^\\circ\\), co-interior and opposite angle properties force all four angles to be \\(90^\\circ\\), making \\(PQRS\\) a rectangle.",
+              "work": "\\angle P = \\angle Q = \\angle R = \\angle S = 90^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"88,30 232,30 184,126 40,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"88\" y1=\"30\" x2=\"184\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <line x1=\"232\" y1=\"30\" x2=\"40\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <text x=\"76\" y=\"30\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"238\" y=\"32\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"188\" y=\"138\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n    <text x=\"26\" y=\"138\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    <text x=\"140\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Rectangle: 90° angle &amp; equal diagonals (PR = QS)</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Condition 2: If the diagonals are equal in length (\\(PR = QS\\)), the parallelogram cannot be skewed and must have four right angles, making it a rectangle.",
+              "work": "PR = QS"
+            },
+            {
+              "explain": "Note that perpendicular diagonals or four equal sides produce a rhombus, not necessarily a rectangle.",
+              "work": "PR = QS"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 280 155\" width=\"280\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"88,30 232,30 184,126 40,126\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"88\" y1=\"30\" x2=\"184\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <line x1=\"232\" y1=\"30\" x2=\"40\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <text x=\"76\" y=\"30\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">P</text>\n    <text x=\"238\" y=\"32\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Q</text>\n    <text x=\"188\" y=\"138\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">R</text>\n    <text x=\"26\" y=\"138\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">S</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs13-y8-y-b-q1d-iii",
+          "type": "mc",
+          "stem": "\\(KLMN\\) is a rhombus with diagonals \\(KM\\) and \\(LN\\). Find the values of the pronumerals \\(e\\) and \\(g\\).",
+          "options": [
+            "\\(e = 47, \\; g = 27\\)",
+            "\\(e = 43, \\; g = 27\\)",
+            "\\(e = 43, \\; g = 43\\)",
+            "\\(e = 43, \\; g = 23\\)"
+          ],
+          "answer": 3,
+          "hint": "In a rhombus, the diagonals intersect at \\(90^\\circ\\) (so find \\(e\\) from the right triangle containing \\(47^\\circ\\)), and \\(\\triangle LNM\\) is isosceles with \\(LM = NM\\), so \\(\\angle NLM = e^\\circ = 20^\\circ + g^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "Diagonals of a rhombus meet at 90° and all four sides are equal."
+            },
+            {
+              "text": "e\\) and \\(g",
+              "note": "Find e first using the 90° diagonal intersection, then use ∠NLM = e° = 20° + g°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In rhombus \\(KLMN\\), the diagonals \\(KM\\) and \\(LN\\) bisect each other at \\(90^\\circ\\). Look at the blue shaded right triangle formed with side \\(NM\\).",
+              "work": "e + 47 + 90 = 180",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 305 188\" width=\"305\" height=\"188\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"141,94 194,158 54,158\" fill=\"rgba(59,130,246,0.16)\" stroke=\"none\"/>\n    \n    <!-- Rhombus outline -->\n    <polygon points=\"88,30 228,30 194,158 54,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Diagonals KM and LN -->\n    <line x1=\"88\" y1=\"30\" x2=\"194\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <line x1=\"228\" y1=\"30\" x2=\"54\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <!-- Extra line from L to NM -->\n    <line x1=\"228\" y1=\"30\" x2=\"112\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Right angle at O when highlighting e -->\n    <rect x=\"134\" y=\"88\" width=\"10\" height=\"10\" transform=\"rotate(40 141 94)\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n    <!-- Single tick marks on all 4 sides -->\n    <line x1=\"158\" y1=\"24\" x2=\"158\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"130\" y1=\"152\" x2=\"130\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"65\" y1=\"92\" x2=\"77\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"205\" y1=\"92\" x2=\"217\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Vertex labels -->\n    <text x=\"74\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">K</text>\n    <text x=\"234\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">L</text>\n    <text x=\"198\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"38\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Angles -->\n    <text x=\"74\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#2563eb\">e = 43°</text>\n    <text x=\"158\" y=\"152\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">47°</text>\n    <text x=\"198\" y=\"74\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">g°</text>\n    <!-- Curved pointer to 20° -->\n    <path d=\"M 262 56 Q 238 56 208 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <polygon points=\"204,48 212,45 211,53\" fill=\"#1e293b\"/>\n    <text x=\"266\" y=\"60\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(e\\) by subtracting \\(90 + 47 = 137\\) from \\(180\\).",
+              "work": "e = 180 - 137 = 43"
+            },
+            {
+              "explain": "In \\(\\triangle LNM\\) (highlighted in red), \\(LM = NM\\) (all sides of a rhombus are equal), so it is isosceles and \\(\\angle NLM = \\angle LNM = e^\\circ = 43^\\circ\\).",
+              "work": "\\angle NLM = 43^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 305 188\" width=\"305\" height=\"188\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    <polygon points=\"228,30 194,158 54,158\" fill=\"rgba(220,38,38,0.12)\" stroke=\"none\"/>\n    <!-- Rhombus outline -->\n    <polygon points=\"88,30 228,30 194,158 54,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Diagonals KM and LN -->\n    <line x1=\"88\" y1=\"30\" x2=\"194\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"228\" y1=\"30\" x2=\"54\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n    <!-- Extra line from L to NM -->\n    <line x1=\"228\" y1=\"30\" x2=\"112\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <!-- Right angle at O when highlighting e -->\n    \n    <!-- Single tick marks on all 4 sides -->\n    <line x1=\"158\" y1=\"24\" x2=\"158\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"130\" y1=\"152\" x2=\"130\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"65\" y1=\"92\" x2=\"77\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"205\" y1=\"92\" x2=\"217\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Vertex labels -->\n    <text x=\"74\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">K</text>\n    <text x=\"234\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">L</text>\n    <text x=\"198\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"38\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Angles -->\n    <text x=\"74\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">e°</text>\n    <text x=\"158\" y=\"152\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">47°</text>\n    <text x=\"198\" y=\"74\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">g = 23°</text>\n    <!-- Curved pointer to 20° -->\n    <path d=\"M 262 56 Q 238 56 208 49\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n    <polygon points=\"204,48 212,45 211,53\" fill=\"#dc2626\"/>\n    <text x=\"266\" y=\"60\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">20°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Since \\(\\angle NLM\\) is split into \\(20^\\circ\\) and \\(g^\\circ\\), subtract \\(20^\\circ\\) from \\(43^\\circ\\) to find \\(g\\).",
+              "work": "g = 43 - 20 = 23"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 305 188\" width=\"305\" height=\"188\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    \n    \n    <!-- Rhombus outline -->\n    <polygon points=\"88,30 228,30 194,158 54,158\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Diagonals KM and LN -->\n    <line x1=\"88\" y1=\"30\" x2=\"194\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"228\" y1=\"30\" x2=\"54\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Extra line from L to NM -->\n    <line x1=\"228\" y1=\"30\" x2=\"112\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Right angle at O when highlighting e -->\n    \n    <!-- Single tick marks on all 4 sides -->\n    <line x1=\"158\" y1=\"24\" x2=\"158\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"130\" y1=\"152\" x2=\"130\" y2=\"164\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"65\" y1=\"92\" x2=\"77\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"205\" y1=\"92\" x2=\"217\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <!-- Vertex labels -->\n    <text x=\"74\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">K</text>\n    <text x=\"234\" y=\"28\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">L</text>\n    <text x=\"198\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">M</text>\n    <text x=\"38\" y=\"172\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">N</text>\n    <!-- Angles -->\n    <text x=\"74\" y=\"152\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">e°</text>\n    <text x=\"158\" y=\"152\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\">47°</text>\n    <text x=\"198\" y=\"74\" font-size=\"13\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">g°</text>\n    <!-- Curved pointer to 20° -->\n    <path d=\"M 262 56 Q 238 56 208 49\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n    <polygon points=\"204,48 212,45 211,53\" fill=\"#1e293b\"/>\n    <text x=\"266\" y=\"60\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">20°</text>\n  </svg>"
+          }
+        },
+        {
+          "id": "khs09-y8-t4-s1-q3a",
+          "type": "mc",
+          "stem": "Which set of four statements lists four properties that are ALWAYS true for every parallelogram?",
+          "options": [
+            "All four sides are equal; all four angles are \\(90^\\circ\\); diagonals are equal; diagonals meet at \\(90^\\circ\\).",
+            "Opposite sides are parallel; diagonals are equal; diagonals bisect the vertex angles; all sides are equal.",
+            "Opposite sides are equal; opposite sides are parallel; opposite angles are equal; diagonals bisect each other.",
+            "Only one pair of sides is parallel; opposite angles are supplementary; diagonals are equal; all angles are acute."
+          ],
+          "answer": 2,
+          "hint": "Make sure none of the four properties apply ONLY to special parallelograms like rectangles (\\(90^\\circ\\) angles, equal diagonals) or rhombuses (all sides equal, perpendicular diagonals).",
+          "keyPoints": [
+            {
+              "text": "every parallelogram",
+              "note": "Exclude properties that only hold for rectangles or rhombuses."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the side properties of any parallelogram: opposite sides are both parallel and equal in length.",
+              "work": "AB \\parallel DC, \\; AB = DC"
+            },
+            {
+              "explain": "Check the angle property: opposite interior angles are equal (and co-interior angles sum to \\(180^\\circ\\)).",
+              "work": "\\angle A = \\angle C, \\; \\angle B = \\angle D"
+            },
+            {
+              "explain": "Check the diagonal property: the diagonals always bisect each other (though they are not generally equal or perpendicular).",
+              "work": "AO = OC, \\; BO = OD"
+            },
+            {
+              "explain": "Confirm the first option lists all four universal parallelogram properties.",
+              "work": "4\\text{ properties}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q1a",
+          "type": "mc",
+          "stem": "\\(ABCD\\) is a parallelogram with \\(\\angle BCD = 112^\\circ\\), and \\(\\triangle ADE\\) is an isosceles triangle with \\(AD = AE\\). Find \\(\\angle ADE\\) and \\(\\angle DAE\\).",
+          "options": [
+            "\\(\\angle ADE = 68^\\circ, \\; \\angle DAE = 44^\\circ\\)",
+            "\\(\\angle ADE = 112^\\circ, \\; \\angle DAE = 34^\\circ\\)",
+            "\\(\\angle ADE = 68^\\circ, \\; \\angle DAE = 68^\\circ\\)",
+            "\\(\\angle ADE = 56^\\circ, \\; \\angle DAE = 68^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "In parallelogram \\(ABCD\\), co-interior angles \\(\\angle ADE\\) and \\(\\angle BCD\\) sum to \\(180^\\circ\\). Then use isosceles \\(\\triangle ADE\\) (\\(AD = AE\\)) to find \\(\\angle DAE\\).",
+          "keyPoints": [
+            {
+              "text": "\\angle BCD = 112^\\circ",
+              "note": "Co-interior angles in a parallelogram sum to 180°, so ∠ADE = 180° − 112° = 68°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(AD \\parallel BC\\), \\(\\angle ADE\\) and \\(\\angle BCD\\) are co-interior angles summing to \\(180^\\circ\\).",
+              "work": "\\angle ADE = 180^\\circ - 112^\\circ = 68^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">112°</text>\n    <text x=\"48\" y=\"106\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">68°</text><text x=\"82\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">44°</text><text x=\"182\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">68°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In isosceles \\(\\triangle ADE\\) (\\(AD = AE\\)), both base angles equal \\(68^\\circ\\): \\(\\angle AED = \\angle ADE = 68^\\circ\\).",
+              "work": "\\angle AED = 68^\\circ"
+            },
+            {
+              "explain": "Use the angle sum of \\(\\triangle ADE\\) to find \\(\\angle DAE\\).",
+              "work": "\\angle DAE = 180^\\circ - (68^\\circ + 68^\\circ) = 44^\\circ"
+            },
+            {
+              "explain": "Therefore, \\(\\angle ADE = 68^\\circ\\) and \\(\\angle DAE = 44^\\circ\\).",
+              "work": "68^\\circ, \\; 44^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">112°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q1b",
+          "type": "mc",
+          "stem": "In the same parallelogram \\(ABCD\\) (\\(\\angle BCD = 112^\\circ\\), isosceles \\(\\triangle ADE\\) with \\(\\angle ADE = 68^\\circ\\) and \\(\\angle DAE = 44^\\circ\\)), find \\(\\angle AEC\\), \\(\\angle BAE\\), and \\(\\angle ABC\\).",
+          "options": [
+            "\\(\\angle AEC = 68^\\circ, \\; \\angle BAE = 44^\\circ, \\; \\angle ABC = 112^\\circ\\)",
+            "\\(\\angle AEC = 112^\\circ, \\; \\angle BAE = 68^\\circ, \\; \\angle ABC = 68^\\circ\\)",
+            "\\(\\angle AEC = 112^\\circ, \\; \\angle BAE = 44^\\circ, \\; \\angle ABC = 68^\\circ\\)",
+            "\\(\\angle AEC = 112^\\circ, \\; \\angle BAE = 68^\\circ, \\; \\angle ABC = 112^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use straight line \\(DEC\\) for \\(\\angle AEC\\), opposite angles of parallelogram \\(ABCD\\) for \\(\\angle DAB = 112^\\circ\\) (subtract \\(44^\\circ\\) to get \\(\\angle BAE\\)), and opposite angles for \\(\\angle ABC = \\angle ADE\\).",
+          "keyPoints": [
+            {
+              "text": "parallelogram \\(ABCD\\)",
+              "note": "Opposite angles are equal: ∠DAB = ∠BCD = 112° and ∠ABC = ∠ADE = 68°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(DEC\\) is a straight line and \\(\\angle AED = 68^\\circ\\), find \\(\\angle AEC\\).",
+              "work": "\\angle AEC = 180^\\circ - 68^\\circ = 112^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">112°</text>\n    <text x=\"48\" y=\"106\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">68°</text><text x=\"82\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">44°</text><text x=\"182\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">68°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Opposite angles of a parallelogram are equal, so \\(\\angle DAB = \\angle BCD = 112^\\circ\\). Subtract \\(\\angle DAE = 44^\\circ\\) to get \\(\\angle BAE\\).",
+              "work": "\\angle BAE = 112^\\circ - 44^\\circ = 68^\\circ"
+            },
+            {
+              "explain": "Again by opposite angles of a parallelogram, \\(\\angle ABC = \\angle ADE = 68^\\circ\\).",
+              "work": "\\angle ABC = 68^\\circ"
+            },
+            {
+              "explain": "Verify \\(ABCE\\) is a parallelogram (angles \\(68^\\circ, 68^\\circ, 112^\\circ, 112^\\circ\\) — wait, isosceles trapezium with \\(68+68+112+112 = 360^\\circ\\)!).",
+              "work": "112^\\circ, \\; 68^\\circ, \\; 68^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 260 145\" width=\"260\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"82,30 212,30 166,112 36,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"30\" x2=\"128\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n    <!-- Equal ticks on AD and AE -->\n    <line x1=\"54\" y1=\"68\" x2=\"64\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"100\" y1=\"74\" x2=\"110\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"76\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n    <text x=\"216\" y=\"28\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n    <text x=\"170\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n    <text x=\"26\" y=\"126\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n    <text x=\"126\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n    <text x=\"148\" y=\"104\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">112°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q3a",
+          "type": "mc",
+          "stem": "Complete the properties of a rhombus: \"The diagonals \\(\\underline{\\quad(1)\\quad}\\) each other at \\(\\underline{\\quad(2)\\quad}^\\circ\\), and \\(\\underline{\\quad(3)\\quad}\\) the angles at the vertices.\"",
+          "options": [
+            "(1) equal, (2) \\(90\\), (3) bisect",
+            "(1) bisect, (2) \\(180\\), (3) double",
+            "(1) bisect, (2) \\(60\\), (3) bisect",
+            "(1) bisect, (2) \\(90\\), (3) bisect"
+          ],
+          "answer": 3,
+          "hint": "In every rhombus, the diagonals cut each other in half (bisect) at right angles (\\(90^\\circ\\)), and they also cut each vertex angle in half (bisect).",
+          "keyPoints": [
+            {
+              "text": "properties of a rhombus",
+              "note": "Diagonals bisect each other at 90° and bisect the vertex angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Like every parallelogram, a rhombus's diagonals bisect each other.",
+              "work": "(1): \\text{bisect}",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">α=50°</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=280°</text>\n    <text x=\"158\" y=\"106\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Because all four sides are equal, the diagonals intersect perpendicularly at \\(90^\\circ\\).",
+              "work": "(2): 90^\\circ"
+            },
+            {
+              "explain": "By symmetry, each diagonal also bisects the interior angles at the vertices it joins.",
+              "work": "(3): \\text{bisect}"
+            },
+            {
+              "explain": "Therefore, the three blanks are: bisect, \\(90\\), bisect.",
+              "work": "\\text{bisect, } 90, \\text{ bisect}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">α</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
+        },
+        {
+          "id": "khs06-y8-t4-s2-p4q3b",
+          "type": "mc",
+          "stem": "In the rhombus shown below (with a \\(50^\\circ\\) half-angle at the bottom-left vertex), find the values of \\(\\alpha\\) and the reflex exterior angle \\(x^\\circ\\).",
+          "options": [
+            "\\(\\alpha = 50^\\circ, \\; x = 280\\)",
+            "\\(\\alpha = 40^\\circ, \\; x = 280\\)",
+            "\\(\\alpha = 50^\\circ, \\; x = 260\\)",
+            "\\(\\alpha = 50^\\circ, \\; x = 80\\)"
+          ],
+          "answer": 0,
+          "hint": "Since the diagonal bisects the bottom-left vertex, \\(\\alpha = 50^\\circ\\). In the bottom right-angled triangle, the half-angle at the bottom-right vertex is \\(90^\\circ - 50^\\circ = 40^\\circ\\), so the whole interior angle is \\(80^\\circ\\), and \\(x = 360 - 80\\).",
+          "keyPoints": [
+            {
+              "text": "reflex exterior angle \\(x^\\circ\\)",
+              "note": "Interior bottom-right angle = 2 × 40° = 80°, so reflex x = 360 − 80 = 280."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the diagonal bisects the bottom-left vertex angle, \\(\\alpha = 50^\\circ\\) (red).",
+              "work": "\\alpha = 50^\\circ",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">α=50°</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#dc2626\">x=280°</text>\n    <text x=\"158\" y=\"106\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">40°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Because the diagonals meet at \\(90^\\circ\\), the bottom triangle has angles \\(90^\\circ\\), \\(50^\\circ\\), and \\(180^\\circ - 90^\\circ - 50^\\circ = 40^\\circ\\) (blue).",
+              "work": "180^\\circ - 90^\\circ - 50^\\circ = 40^\\circ"
+            },
+            {
+              "explain": "Since the diagonal bisects the bottom-right vertex, the full interior angle there is \\(2 \\times 40^\\circ = 80^\\circ\\).",
+              "work": "2 \\times 40^\\circ = 80^\\circ"
+            },
+            {
+              "explain": "Subtract from a full revolution (\\(360^\\circ\\)) to find the reflex angle \\(x\\).",
+              "work": "x = 360 - 80 = 280"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 245 145\" width=\"245\" height=\"145\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui, -apple-system, sans-serif\">\n    <polygon points=\"46,24 148,24 186,112 84,112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"46\" y1=\"24\" x2=\"186\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <line x1=\"148\" y1=\"24\" x2=\"84\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    <text x=\"98\" y=\"106\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">50°</text>\n    <text x=\"76\" y=\"88\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">α</text>\n    <path d=\"M 166 112 A 20 20 0 1 0 180 94\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"196\" y=\"116\" font-size=\"12\" font-style=\"italic\" font-weight=\"700\" fill=\"#1e293b\">x°</text>\n    \n  </svg>"
+          }
         }
       ]
     },
@@ -11252,7 +12273,7 @@
           ],
           "answer": 3,
           "hint": "The ratio of the concentric square side lengths is \\(1 : 2 : 3\\).",
-          "solution": "The concentric squares are divided along their diagonals by equal ticks. This means the ratio of side lengths of the squares is \\(1 : 2 : 3\\). Since the inner square side length is 3, the outer square side length \\(z = 3 \\\times 3 = 9\\).",
+          "solution": "The concentric squares are divided along their diagonals by equal ticks. This means the ratio of side lengths of the squares is \\(1 : 2 : 3\\). Since the inner square side length is 3, the outer square side length \\(z = 3 \\\\times 3 = 9\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -12277,7 +13298,7 @@
           ],
           "answer": 2,
           "hint": "The perimeter of a parallelogram is \\(2(a + b)\\).",
-          "solution": "A parallelogram has opposite sides equal in length. The side lengths are 6 cm and 4 cm. The perimeter is: \\(P = 2 \\\times (6 + 4) = 20\\\text{ cm}\\).",
+          "solution": "A parallelogram has opposite sides equal in length. The side lengths are 6 cm and 4 cm. The perimeter is: \\(P = 2 \\\\times (6 + 4) = 20\\\\text{ cm}\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -12440,8 +13461,8 @@
             "\\(33\\)"
           ],
           "answer": 2,
-          "hint": "The perimeter of a square is \\(4 \\\times \\\text{side}\\).",
-          "solution": "The diagonals of this quadrilateral bisect each other at right angles and are equal in length, which makes the shape a square. Since all four sides are equal to 8 km, the perimeter is: \\(P = 4 \\\times 8 = 32\\\text{ km}\\).",
+          "hint": "The perimeter of a square is \\(4 \\\\times \\\\text{side}\\).",
+          "solution": "The diagonals of this quadrilateral bisect each other at right angles and are equal in length, which makes the shape a square. Since all four sides are equal to 8 km, the perimeter is: \\(P = 4 \\\\times 8 = 32\\\\text{ km}\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -12607,7 +13628,7 @@
           ],
           "answer": 2,
           "hint": "Sum all four sides, where opposite sides are equal.",
-          "solution": "Opposite sides are equal in length (indicated by ticks). The side lengths are 7 m and 10 m. The perimeter is: \\(P = 2 \\\times (7 + 10) = 34\\\text{ m}\\).",
+          "solution": "Opposite sides are equal in length (indicated by ticks). The side lengths are 7 m and 10 m. The perimeter is: \\(P = 2 \\\\times (7 + 10) = 34\\\\text{ m}\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -12763,7 +13784,7 @@
           ],
           "answer": 2,
           "hint": "The perimeter of a parallelogram is \\(2(a + b)\\).",
-          "solution": "Opposite sides of a parallelogram are equal. The side lengths are 8 m and 4 m. The perimeter is: \\(P = 2 \\\times (8 + 4) = 24\\\text{ m}\\).",
+          "solution": "Opposite sides of a parallelogram are equal. The side lengths are 8 m and 4 m. The perimeter is: \\(P = 2 \\\\times (8 + 4) = 24\\\\text{ m}\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -12916,8 +13937,8 @@
             "\\(99\\)"
           ],
           "answer": 1,
-          "hint": "The area of a square is \\(\\\text{side}^2\\).",
-          "solution": "Since all sides are equal and it contains a right angle, the shape is a square of side 10 mm. The area is: \\(A = 10 \\\times 10 = 100\\\text{ mm}^2\\).",
+          "hint": "The area of a square is \\(\\\\text{side}^2\\).",
+          "solution": "Since all sides are equal and it contains a right angle, the shape is a square of side 10 mm. The area is: \\(A = 10 \\\\times 10 = 100\\\\text{ mm}^2\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -13084,8 +14105,8 @@
             "\\(121\\)"
           ],
           "answer": 2,
-          "hint": "The area of a rhombus/parallelogram is \\(\\\text{base} \\\times \\\text{height}\\).",
-          "solution": "The base of the rhombus is 15 mm and its vertical height is 8 mm. The area is: \\(A = \\\text{base} \\\times \\\text{height} = 15 \\\times 8 = 120\\\text{ mm}^2\\).",
+          "hint": "The area of a rhombus/parallelogram is \\(\\\\text{base} \\\\times \\\\text{height}\\).",
+          "solution": "The base of the rhombus is 15 mm and its vertical height is 8 mm. The area is: \\(A = \\\\text{base} \\\\times \\\\text{height} = 15 \\\\times 8 = 120\\\\text{ mm}^2\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -13256,7 +14277,7 @@
           ],
           "answer": 2,
           "hint": "Make sure to multiply the correct base and its perpendicular height.",
-          "solution": "The base (left side) is 14 mm and the height perpendicular to this base is 9 mm. The area is: \\(A = \\\text{base} \\\times \\\text{height} = 14 \\\times 9 = 126\\\text{ mm}^2\\).",
+          "solution": "The base (left side) is 14 mm and the height perpendicular to this base is 9 mm. The area is: \\(A = \\\\text{base} \\\\times \\\\text{height} = 14 \\\\times 9 = 126\\\\text{ mm}^2\\).",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -13441,7 +14462,7 @@
           ],
           "answer": 2,
           "hint": "Use Pythagoras first to calculate the perpendicular height of the parallelogram.",
-          "solution": "1. First, find the vertical height \\(h\\) using Pythagoras on the right-angled triangle formed on the right side: \n   \\(h = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8\\\text{ mm}\\)\n2. The base of the parallelogram is 10 mm. The area is: \n   \\(A = \\\text{base} \\\times \\\text{height} = 10 \\\times 8 = 80\\\text{ mm}^2\\)",
+          "solution": "1. First, find the vertical height \\(h\\) using Pythagoras on the right-angled triangle formed on the right side: \n   \\(h = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8\\\\text{ mm}\\)\n2. The base of the parallelogram is 10 mm. The area is: \n   \\(A = \\\\text{base} \\\\times \\\\text{height} = 10 \\\\times 8 = 80\\\\text{ mm}^2\\)",
           "steps": [
             {
               "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Review: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
@@ -13552,6 +14573,171 @@
             "exam:year8ch13d"
           ],
           "xp": 2
+        },
+        {
+          "id": "khs23-y8-t4a-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What type of quadrilateral has diagonals that are ALWAYS perpendicular to each other?",
+          "options": [
+            "Kite",
+            "Rectangle",
+            "Parallelogram",
+            "Trapezium"
+          ],
+          "answer": 0,
+          "hint": "A kite (and rhombus/square) always has diagonals intersecting at 90°; a general rectangle, parallelogram, or trapezium does not.",
+          "keyPoints": [
+            {
+              "text": "What type",
+              "note": "Apply the core concept carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the rule or first step.",
+              "work": "\\(\\text{Diagonals meet at } 90^\\circ\\)"
+            },
+            {
+              "explain": "Compute the exact result.",
+              "work": "\\(\\text{Kite}\\)"
+            },
+            {
+              "explain": "Verify your answer.",
+              "work": "\\(\\text{Verified: } \\text{Kite}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is Kite.",
+              "work": "\\(\\text{Kite}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4a-q15c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Since quadrilateral \\(BCDE\\) has exactly one pair of parallel sides (\\(BE \\parallel CD\\)), what is the name of this quadrilateral?",
+          "options": [
+            "Trapezium",
+            "Parallelogram",
+            "Rhombus",
+            "Kite"
+          ],
+          "answer": 0,
+          "hint": "A quadrilateral with ONE pair of parallel sides is called a trapezium!",
+          "keyPoints": [
+            {
+              "text": "one pair of parallel sides",
+              "note": "Trapezium has one pair of parallel sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall quadrilateral definitions: a parallelogram has \\(2\\) pairs of parallel sides, while a trapezium has \\(1\\) pair of parallel sides.",
+              "work": "\\(BE \\parallel CD, \\quad BC \\nparallel ED\\)"
+            },
+            {
+              "explain": "Since \\(BCDE\\) has only \\(BE \\parallel CD\\), it is a trapezium.",
+              "work": "\\(\\text{Trapezium}\\)"
+            },
+            {
+              "explain": "Eliminate parallelogram, rhombus (both need \\(2\\) parallel pairs), and kite.",
+              "work": "\\(\\text{Trapezium}\\)"
+            },
+            {
+              "explain": "Therefore, quadrilateral \\(BCDE\\) is a trapezium.",
+              "work": "\\(\\text{Answer: Trapezium}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4a-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Determine whether each statement is True (T) or False (F), in order: (1) The diagonals of a rectangle are always perpendicular; (2) The diagonals of a rectangle are always equal in length; (3) The diagonals of a kite are always perpendicular; (4) The diagonals of a rhombus are always equal in length.",
+          "options": [
+            "F, T, T, F",
+            "T, T, T, F",
+            "F, T, F, F",
+            "F, T, T, T"
+          ],
+          "answer": 0,
+          "hint": "Test a long thin rectangle (diagonals equal but NOT \\(90^\\circ\\)) and a skinny rhombus (diagonals \\(90^\\circ\\) but NOT equal)!",
+          "keyPoints": [
+            {
+              "text": "True (T) or False (F)",
+              "note": "(1) F, (2) T, (3) T, (4) F."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Statement (1): A non-square rectangle's diagonals do NOT meet at \\(90^\\circ\\) → False (F).",
+              "work": "\\((1) \\text{ False (only squares have } \\perp \\text{ rectangle diagonals)}\\)"
+            },
+            {
+              "explain": "Statement (2): Every rectangle's diagonals are equal in length (by Pythagoras on matching sides) → True (T).",
+              "work": "\\((2) \\text{ True}\\)"
+            },
+            {
+              "explain": "Statement (3): A kite's diagonals ALWAYS intersect at \\(90^\\circ\\) → True (T).",
+              "work": "\\((3) \\text{ True}\\)"
+            },
+            {
+              "explain": "Statement (4): A non-square rhombus has one longer and one shorter diagonal → False (F). Order: F, T, T, F.",
+              "work": "\\(\\text{Answer: F, T, T, F}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8dvi",
+          "type": "mc",
+          "stem": "In square \\(ABCD\\) below, we have shown that \\(HE = EF = FG = GH\\) and \\(\\angle EHG = 90^\\circ\\). What type of quadrilateral is \\(EFGH\\), and what is the complete reason?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "A kite, because two pairs of adjacent sides are equal",
+            "A square, because all four sides are equal and it has a right angle",
+            "A rhombus, because all four sides are equal (no right angle is needed)",
+            "A rectangle, because only opposite sides are equal"
+          ],
+          "answer": 1,
+          "hint": "Four equal sides alone only guarantee a rhombus; adding a \\(90^\\circ\\) interior angle turns a rhombus into a square.",
+          "keyPoints": [
+            {
+              "text": "type of quadrilateral is \\(EFGH\\)",
+              "note": "Four equal sides alone only guarantee a rhombus; adding a \\(90^\\circ\\) interior angle turns a rhombus into a square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the side lengths of \\(EFGH\\)",
+              "work": "From part (iii), all four sides of \\(EFGH\\) (shaded red) are equal: \\(HE = EF = FG = GH = c\\), so \\(EFGH\\) is at least a rhombus.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"rgba(220,38,38,0.14)\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the interior angle",
+              "work": "From part (v), \\(\\angle EHG = 90^\\circ\\) (and similarly every corner of \\(EFGH\\) is \\(90^\\circ\\))."
+            },
+            {
+              "explain": "Combine both properties",
+              "work": "A quadrilateral with four equal sides and a right angle is a square."
+            },
+            {
+              "explain": "State the complete conclusion",
+              "work": "\\(EFGH\\) is a square because all four sides are equal and it has a right angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

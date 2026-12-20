@@ -80,6 +80,352 @@
             }
           ],
           "timeLimit": 60
+        },
+        {
+          "id": "abbots2023y10-b3",
+          "type": "mc",
+          "stem": "The length and width of a square were measured as 4 cm to the nearest cm. Calculate the upper limits of the true perimeter.",
+          "difficulty": "medium",
+          "options": [
+            "\\(16\\) cm",
+            "\\(14\\) cm",
+            "\\(18\\) cm",
+            "\\(4.5\\) cm"
+          ],
+          "answer": 2,
+          "hint": "A measurement 'to the nearest cm' can be up to HALF a unit (\\(0.5\\) cm) bigger or smaller than the stated value. The UPPER limit of one side is the measurement \\(+0.5\\). Then find the perimeter of the square using the upper limit of the side.",
+          "steps": [
+            {
+              "explain": "Nearest cm means the error is at most half of 1 cm \\(=0.5\\) cm.",
+              "work": "\\(\\text{error}=\\dfrac{1}{2}\\times1=0.5\\ \\text{cm}\\)"
+            },
+            {
+              "explain": "Upper limit of a side: measured value plus 0.5.",
+              "work": "\\(4+0.5=4.5\\ \\text{cm}\\)"
+            },
+            {
+              "explain": "A square has four equal sides, so the largest possible perimeter uses \\(4.5\\) for each side.",
+              "work": "\\(P=4\\times4.5\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(P_{\\text{upper}}=18\\ \\text{cm}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(16\\) is the measured perimeter (\\(4\\times4\\)); \\(14=4\\times3.5\\) is the LOWER limit; \\(4.5\\) is the upper limit of ONE side, not of the perimeter.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate the upper limits of the true perimeter.",
+              "note": "Upper limit \\(=\\) measurement \\(+0.5\\); then \\(\\times4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Year 10 Mathematics Stage 5.3 Ext Assessment Task 4",
+            "school": "Abbotsleigh",
+            "grade": "10",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jr2004-y10-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "What is the time \\(8\\) hours and \\(43\\) minutes after \\(10\\text{:}28\\text{ am}\\)?",
+          "options": [
+            "\\(7\\text{:}11\\text{ pm}\\)",
+            "\\(8\\text{:}11\\text{ pm}\\)",
+            "\\(6\\text{:}11\\text{ pm}\\)",
+            "\\(7\\text{:}15\\text{ pm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(8\\) hours to \\(10\\text{:}28\\text{ am}\\) first (reaching \\(6\\text{:}28\\text{ pm}\\)), then add \\(43\\) minutes.",
+          "keyPoints": [
+            {
+              "text": "\\(8\\) hours and \\(43\\) minutes",
+              "note": "Remember \\(28 + 43 = 71\\text{ minutes} = 1\\text{ hour } 11\\text{ minutes}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(8\\) hours to \\(10\\text{:}28\\text{ am}\\).",
+              "work": "\\(10\\text{:}28\\text{ am} + 8\\text{ h} = 6\\text{:}28\\text{ pm}\\)"
+            },
+            {
+              "explain": "Add \\(43\\) minutes to \\(28\\) minutes: \\(28 + 43 = 71\\text{ min} = 1\\text{ h } 11\\text{ min}\\).",
+              "work": "\\(6\\text{:}28\\text{ pm} + 43\\text{ min} = 7\\text{:}11\\text{ pm}\\)"
+            },
+            {
+              "explain": "State the final time.",
+              "work": "\\(7\\text{:}11\\text{ pm}\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "In the numeral \\(9.731\\) the digit \"9\" has:",
+          "options": [
+            "\\(30\\) times the value of the \"3\"",
+            "\\(9\\) times the value of the \"1\"",
+            "\\(3\\) times the value of the \"3\"",
+            "\\(300\\) times the value of the \"3\""
+          ],
+          "answer": 3,
+          "hint": "Write the place value of \"9\" (\\(9\\)) and \"3\" (\\(0.03\\)), then divide \\(9 \\div 0.03\\).",
+          "keyPoints": [
+            {
+              "text": "\\(9.731\\)",
+              "note": "The digit \"9\" has value \\(9\\) and the digit \"3\" has value \\(0.03 = \\dfrac{3}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the place value of each digit: \"9\" is \\(9\\) units and \"3\" is \\(3\\) hundredths (\\(0.03\\)).",
+              "work": "\\(\\text{Value of } 9 = 9, \\quad \\text{Value of } 3 = 0.03\\)"
+            },
+            {
+              "explain": "Divide \\(9\\) by \\(0.03\\) to find the ratio.",
+              "work": "\\(\\dfrac{9}{0.03} = \\dfrac{900}{3} = 300\\)"
+            },
+            {
+              "explain": "Conclude that the \"9\" has \\(300\\) times the value of the \"3\".",
+              "work": "\\(300\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If \\(a\\) and \\(b\\) are both even, which of the following expressions can give an odd result?",
+          "options": [
+            "\\((a + b) \\div 2\\)",
+            "\\(ab\\)",
+            "\\(a + b\\)",
+            "\\((ab) \\div 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Test a simple pair of even integers such as \\(a = 2\\) and \\(b = 4\\) in each expression.",
+          "keyPoints": [
+            {
+              "text": "\\(a\\) and \\(b\\) are both even",
+              "note": "Write \\(a = 2m, b = 2n\\): \\(ab = 4mn\\), \\(ab \\div 2 = 2mn\\), \\(a + b = 2(m+n)\\) are always even, while \\((a+b)\\div 2 = m+n\\) can be odd."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(a = 2m\\) and \\(b = 2n\\) for integers \\(m, n\\). Check \\(ab = 4mn\\), \\(a + b = 2(m + n)\\), and \\((ab) \\div 2 = 2mn\\): all three have a factor of \\(2\\), so they are ALWAYS even.",
+              "work": "\\(ab = 4mn, \\quad a + b = 2(m + n), \\quad \\dfrac{ab}{2} = 2mn\\)"
+            },
+            {
+              "explain": "Check \\((a + b) \\div 2 = m + n\\): if \\(a = 2\\) (\\(m = 1\\)) and \\(b = 4\\) (\\(n = 2\\)), then \\((2 + 4) \\div 2 = 3\\), which is odd.",
+              "work": "\\(\\dfrac{2 + 4}{2} = 3 \\quad (\\text{odd})\\)"
+            },
+            {
+              "explain": "Therefore \\((a + b) \\div 2\\) is the only expression that can give an odd result.",
+              "work": "\\((a + b) \\div 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2004-y10-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Express \\(27\\,225\\) as a product of its prime factors.",
+          "options": [
+            "\\(3^2 \\times 5 \\times 11^2\\)",
+            "\\(3^3 \\times 5^2 \\times 11^2\\)",
+            "\\(3^2 \\times 5^2 \\times 11\\)",
+            "\\(3^2 \\times 5^2 \\times 11^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide \\(27\\,225\\) by \\(25 = 5^2\\) first (since it ends in \\(25\\)), then factor the remaining quotient.",
+          "keyPoints": [
+            {
+              "text": "prime factors",
+              "note": "Divide repeatedly by small primes: \\(27\\,225 \\div 25 = 1089\\), and \\(1089 = 9 \\times 121\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(27\\,225\\) ends in \\(25\\), divide by \\(25 = 5^2\\).",
+              "work": "\\(27\\,225 = 25 \\times 1089 = 5^2 \\times 1089\\)"
+            },
+            {
+              "explain": "Divide \\(1089\\) by \\(9 = 3^2\\) (sum of digits \\(1 + 0 + 8 + 9 = 18\\) is divisible by \\(9\\)).",
+              "work": "\\(1089 = 9 \\times 121 = 3^2 \\times 11^2\\)"
+            },
+            {
+              "explain": "Combine all prime factors in ascending order.",
+              "work": "\\(27\\,225 = 3^2 \\times 5^2 \\times 11^2\\)"
+            }
+          ]
+        },
+        {
+          "id": "nbcs2019-y10-q1",
+          "type": "mc",
+          "stem": "What is the value of \\(\\dfrac{2.4 + 3.6}{11.5 + 2.1}\\)? Answer correct to two decimal places.",
+          "options": [
+            "\\(0.44\\)",
+            "\\(2.62\\)",
+            "\\(2.66\\)",
+            "\\(4.81\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Evaluate the numerator and denominator separately first, because the fraction bar acts like grouping brackets around both.",
+              "work": "\\(\\text{Numerator} = 2.4 + 3.6 = 6\\)\n\n\\(\\text{Denominator} = 11.5 + 2.1 = 13.6\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\(\\dfrac{6}{13.6} = 0.441176\\ldots\\)"
+            },
+            {
+              "explain": "Round to two decimal places. Since the third decimal digit is \\(1\\) (less than \\(5\\)), round down.",
+              "work": "\\(0.441176\\ldots \\approx 0.44\\)"
+            }
+          ],
+          "hint": "Compute the sum in the numerator and the sum in the denominator separately before dividing, then round to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(\\dfrac{2.4 + 3.6}{11.5 + 2.1}\\)",
+              "note": "Treat the numerator and denominator as if each is in brackets: evaluate \\(6\\) and \\(13.6\\) before dividing."
+            },
+            {
+              "text": "two decimal places",
+              "note": "Check the third decimal digit (\\(1 < 5\\)), so keep the second decimal digit unchanged."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "nbcs2019-y10-q4",
+          "type": "mc",
+          "stem": "Which one of the following fractions lies between \\(\\dfrac{1}{4}\\) and \\(\\dfrac{3}{4}\\)?",
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{8}{9}\\)",
+            "\\(\\dfrac{9}{8}\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Convert the boundary fractions \\(\\dfrac{1}{4}\\) and \\(\\dfrac{3}{4}\\) to decimals so all fractions can be compared easily.",
+              "work": "\\(\\dfrac{1}{4} = 0.25 \\quad \\text{and} \\quad \\dfrac{3}{4} = 0.75\\)"
+            },
+            {
+              "explain": "Convert each option to a decimal.",
+              "work": "\\(\\dfrac{3}{5} = 0.6\\)\n\n\\(\\dfrac{5}{6} = 0.833\\ldots\\)\n\n\\(\\dfrac{8}{9} = 0.888\\ldots\\)\n\n\\(\\dfrac{9}{8} = 1.125\\)"
+            },
+            {
+              "explain": "Identify which decimal lies strictly between \\(0.25\\) and \\(0.75\\). Only \\(0.6\\) satisfies \\(0.25 < 0.6 < 0.75\\).",
+              "work": "\\(\\dfrac{1}{4} < \\dfrac{3}{5} < \\dfrac{3}{4}\\)"
+            }
+          ],
+          "hint": "Convert \\(\\dfrac{1}{4}\\), \\(\\dfrac{3}{4}\\), and each option into decimals to compare their sizes.",
+          "keyPoints": [
+            {
+              "text": "between \\(\\dfrac{1}{4}\\) and \\(\\dfrac{3}{4}\\)",
+              "note": "Convert to decimals (\\(0.25\\) and \\(0.75\\)) to test which option lies strictly in between."
+            }
+          ],
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "meta": {
+            "source": "NBCS 2019 Year 10 5.3 Mathematics Yearly",
+            "school": "Northern Beaches Christian School",
+            "year": 10
+          }
+        },
+        {
+          "id": "ebhs2007-y10-s1q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is \\(\\dfrac{6.2}{\\sqrt{7.29} + 5.1}\\) correct to 1 decimal place equal to?",
+          "options": [
+            "\\(0.5\\)",
+            "\\(0.8\\)",
+            "\\(6.0\\)",
+            "\\(7.4\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate the entire denominator \\(\\sqrt{7.29} + 5.1\\) first before dividing \\(6.2\\) by it.",
+          "keyPoints": [
+            {
+              "text": "correct to 1 decimal place",
+              "note": "Calculate \\(\\sqrt{7.29} = 2.7\\), add \\(5.1\\), then divide and round to 1 d.p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the square root in the denominator.",
+              "work": "\\(\\sqrt{7.29} = 2.7\\)"
+            },
+            {
+              "explain": "Add the two terms in the denominator.",
+              "work": "\\(2.7 + 5.1 = 7.8\\)"
+            },
+            {
+              "explain": "Divide \\(6.2\\) by \\(7.8\\) and round to 1 decimal place.",
+              "work": "\\(\\dfrac{6.2}{7.8} = 0.79487\\ldots \\approx 0.8\\)"
+            }
+          ]
+        },
+        {
+          "id": "jr2005-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Evaluate \\(3.1 - 0.1 \\times 10\\).",
+          "options": [
+            "\\(0.21\\)",
+            "\\(2.1\\)",
+            "\\(21\\)",
+            "\\(30\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow order of operations (BODMAS): multiply \\(0.1 \\times 10\\) BEFORE subtracting.",
+          "keyPoints": [
+            {
+              "text": "\\(3.1 - 0.1 \\times 10\\)",
+              "note": "Multiply first: \\(0.1 \\times 10 = 1\\), then subtract from \\(3.1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply first, then subtract.",
+              "work": "\\(3.1 - (0.1 \\times 10) = 3.1 - 1 = 2.1\\)"
+            }
+          ]
         }
       ]
     },
@@ -283,6 +629,270 @@
             "school": "Abbotsleigh",
             "sourceFile": "/Users/andrewkim/Desktop/Paperdone/ Done/Y9/MG_Task4_yr10Maths_Band1.pdf"
           }
+        },
+        {
+          "id": "jr2004-y10-q32b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "If a car travels one kilometre at \\(30\\) km/hour and then another kilometre at \\(40\\) km/hour, what is its average speed for the \\(2\\) kilometres?",
+          "options": [
+            "\\(35\\) km/hour",
+            "\\(34\\dfrac{2}{7}\\) km/hour",
+            "\\(34\\dfrac{1}{2}\\) km/hour",
+            "\\(33\\dfrac{1}{3}\\) km/hour"
+          ],
+          "answer": 1,
+          "hint": "Average speed is ALWAYS \\(\\dfrac{\\text{Total Distance}}{\\text{Total Time}}\\), NOT the average of \\(30\\) and \\(40\\)!",
+          "keyPoints": [
+            {
+              "text": "average speed",
+              "note": "Find each leg's time \\(T_1 = \\dfrac{1}{30}\\text{ h}\\) and \\(T_2 = \\dfrac{1}{40}\\text{ h}\\), then divide \\(2\\text{ km}\\) by \\(T_1 + T_2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the time taken for each \\(1\\text{ km}\\) leg using \\(T = \\dfrac{D}{S}\\).",
+              "work": "\\(T_1 = \\dfrac{1}{30}\\text{ h}, \\quad T_2 = \\dfrac{1}{40}\\text{ h}\\)"
+            },
+            {
+              "explain": "Add the two times over a common denominator of \\(120\\).",
+              "work": "\\(T_{\\text{total}} = \\dfrac{1}{30} + \\dfrac{1}{40} = \\dfrac{4 + 3}{120} = \\dfrac{7}{120}\\text{ h}\\)"
+            },
+            {
+              "explain": "Divide the total distance (\\(2\\text{ km}\\)) by the total time.",
+              "work": "\\(\\text{Average speed} = 2 \\div \\dfrac{7}{120} = \\dfrac{240}{7} = 34\\dfrac{2}{7}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q29a",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Prove that for every integer \\(n\\), \\(n^3 - n\\) is divisible by \\(6\\).",
+          "answer": "Factorise \\(n^3 - n = n(n^2 - 1) = (n - 1)n(n + 1)\\), which is the product of three consecutive integers. Among any three consecutive integers, at least one is even (divisible by \\(2\\)) and exactly one is a multiple of \\(3\\). Since \\(\\gcd(2, 3) = 1\\), their product is divisible by \\(2 \\times 3 = 6\\).",
+          "hint": "Factorise \\(n^3 - n\\) completely into three linear factors and think about divisibility by \\(2\\) and \\(3\\) among consecutive integers.",
+          "keyPoints": [
+            {
+              "text": "divisible by \\(6\\)",
+              "note": "Factorise \\(n^3 - n = (n - 1)n(n + 1)\\) — three consecutive integers!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(n\\), then factorise the difference of two squares \\(n^2 - 1\\).",
+              "work": "\\(n^3 - n = n(n^2 - 1) = (n - 1)n(n + 1)\\)"
+            },
+            {
+              "explain": "Observe that \\((n - 1), n, (n + 1)\\) are three consecutive integers. At least one must be divisible by \\(2\\).",
+              "work": "\\(2 \\mid (n - 1)n(n + 1)\\)"
+            },
+            {
+              "explain": "Exactly one of any three consecutive integers is divisible by \\(3\\).",
+              "work": "\\(3 \\mid (n - 1)n(n + 1)\\)"
+            },
+            {
+              "explain": "Since \\(2\\) and \\(3\\) are coprime, the product is divisible by \\(2 \\times 3 = 6\\) for every integer \\(n\\).",
+              "work": "\\(6 \\mid (n^3 - n)\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q29b",
+          "type": "review",
+          "manual": true,
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Let \\(x, y, z\\) be real numbers such that \\(x + y + z = 0\\). Prove that \\(x^3 + y^3 + z^3 = 3xyz\\).",
+          "answer": "Since \\(x + y + z = 0\\), we have \\(z = -(x + y)\\). Substituting gives \\(x^3 + y^3 + z^3 = x^3 + y^3 - (x + y)^3 = x^3 + y^3 - (x^3 + 3x^2 y + 3xy^2 + y^3) = -3x^2 y - 3xy^2 = -3xy(x + y) = -3xy(-z) = 3xyz\\).",
+          "hint": "Substitute \\(z = -(x + y)\\) into \\(x^3 + y^3 + z^3\\), expand \\((x + y)^3\\), and factor the remaining terms.",
+          "keyPoints": [
+            {
+              "text": "\\(x + y + z = 0\\)",
+              "note": "Write \\(z = -(x + y)\\), expand \\(-(x + y)^3\\), then substitute \\(x + y = -z\\) back in."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(x + y + z = 0\\) to express \\(z\\) in terms of \\(x\\) and \\(y\\).",
+              "work": "\\(z = -(x + y)\\)"
+            },
+            {
+              "explain": "Substitute \\(z = -(x + y)\\) into the left-hand side and expand \\((x + y)^3\\).",
+              "work": "\\(x^3 + y^3 + z^3 = x^3 + y^3 - (x + y)^3 = x^3 + y^3 - (x^3 + 3x^2 y + 3xy^2 + y^3)\\)"
+            },
+            {
+              "explain": "Cancel \\(x^3\\) and \\(y^3\\), then factor out \\(-3xy\\).",
+              "work": "\\(= -3x^2 y - 3xy^2 = -3xy(x + y)\\)"
+            },
+            {
+              "explain": "Replace \\((x + y)\\) with \\(-z\\) to reach the right-hand side.",
+              "work": "\\(= -3xy(-z) = 3xyz\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q30",
+          "type": "review",
+          "manual": true,
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 2,
+          "stem": "Let \\(a\\) and \\(b\\) be positive integers such that \\(ab + 1\\) divides \\(a^2 + b^2\\). Prove that \\(\\dfrac{a^2 + b^2}{ab + 1}\\) must be a perfect square.",
+          "answer": "Suppose for contradiction that \\(k = \\dfrac{a^2 + b^2}{ab + 1}\\) is a positive integer that is NOT a perfect square. Among all positive integer pairs \\((a, b)\\) giving this value \\(k\\), choose one minimising \\(a + b\\), with \\(a \\ge b\\) by symmetry. Rewrite as a quadratic in \\(x\\): \\(x^2 - (kb)x + (b^2 - k) = 0\\), which has root \\(x_1 = a\\). By Vieta's formulas, the second root is \\(x_2 = kb - a = \\dfrac{b^2 - k}{a}\\), which is an integer. Since \\(k\\) is not a perfect square, \\(x_2 \\ne 0\\) (otherwise \\(b^2 = k\\)). If \\(x_2 < 0\\), then \\(x_2^2 - kbx_2 + b^2 = k \\implies k \\ge 1 + kb + b^2 > k\\), a contradiction. Thus \\(x_2 > 0\\), so \\((x_2, b)\\) is another positive integer solution. Moreover, \\(x_2 = \\dfrac{b^2 - k}{a} < \\dfrac{b^2}{a} \\le b \\le a\\), so \\(x_2 + b < a + b\\), contradicting the minimality of \\(a + b\\). Therefore \\(k\\) must be a perfect square.",
+          "hint": "Use Vieta Jumping (proof by contradiction + minimal positive solution): fix \\(k = \\dfrac{a^2 + b^2}{ab + 1}\\), choose the solution \\((a, b)\\) with smallest \\(a + b\\), and examine the other root of \\(x^2 - (kb)x + (b^2 - k) = 0\\).",
+          "keyPoints": [
+            {
+              "text": "perfect square",
+              "note": "Vieta Jumping: treat \\(x^2 - (kb)x + (b^2 - k) = 0\\) as a quadratic in \\(x\\) and show its second root \\(a'\\) yields a strictly smaller positive solution."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(k = \\dfrac{a^2 + b^2}{ab + 1} \\in \\mathbb{Z}^+\\) and suppose for contradiction that \\(k\\) is NOT a perfect square. Choose a positive integer solution \\((a, b)\\) minimising \\(a + b\\), with \\(a \\ge b\\).",
+              "work": "\\(a^2 - kba + (b^2 - k) = 0\\)"
+            },
+            {
+              "explain": "Consider the quadratic \\(x^2 - (kb)x + (b^2 - k) = 0\\) with one root \\(x_1 = a\\). By Vieta's formulas, the second root \\(x_2\\) satisfies both equations below, so \\(x_2\\) is an integer.",
+              "work": "\\(x_2 = kb - a = \\dfrac{b^2 - k}{a} \\in \\mathbb{Z}\\)"
+            },
+            {
+              "explain": "Rule out \\(x_2 \\le 0\\): if \\(x_2 = 0\\) then \\(k = b^2\\) (a square, contradiction); if \\(x_2 \\le -1\\) then \\(x_2^2 - kbx_2 + b^2 = k \\ge 1 + kb + b^2 > k\\) (contradiction). Hence \\(x_2 > 0\\).",
+              "work": "\\(x_2 \\in \\mathbb{Z}^+\\)"
+            },
+            {
+              "explain": "Bound \\(x_2\\) using \\(k > 0\\) and \\(a \\ge b\\): \\(x_2 = \\dfrac{b^2 - k}{a} < \\dfrac{b^2}{a} \\le b \\le a\\), so \\(x_2 + b < a + b\\), contradicting minimality. Hence \\(k\\) must be a perfect square.",
+              "work": "\\(x_2 + b < a + b \\implies \\text{contradiction} \\implies k \\text{ is a square}\\)"
+            }
+          ]
+        },
+        {
+          "id": "ebhs2007-y10-s1q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Michelle’s car has a fuel economy of 8.5 L/100 km. Michelle’s fuel tank has a capacity of 55 L. The maximum distance that Michelle can travel on a full tank of fuel is:",
+          "options": [
+            "\\(467.5\\text{ km}\\)",
+            "\\(647\\text{ km}\\)",
+            "\\(15.45\\text{ km}\\)",
+            "\\(850\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find how many 8.5 L blocks fit into 55 L (that is \\(55 \\div 8.5\\)), then multiply by 100 km.",
+          "keyPoints": [
+            {
+              "text": "fuel economy of 8.5 L/100 km",
+              "note": "Every \\(8.5\\text{ L}\\) gives \\(100\\text{ km}\\), so \\(\\text{Distance} = \\dfrac{55}{8.5} \\times 100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many groups of \\(8.5\\text{ L}\\) are in a \\(55\\text{ L}\\) tank.",
+              "work": "\\(\\dfrac{55}{8.5} = 6.47058\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\text{ km}\\) and round to the nearest kilometre.",
+              "work": "\\(6.47058\\ldots \\times 100 = 647.058\\ldots \\approx 647\\text{ km}\\)"
+            }
+          ]
+        },
+        {
+          "id": "fortst2021-y10-t2-c6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Luis starts his journey 5 km from his home and travels to Bella’s place. Bella’s place is 10 km from Luis’ home. Luis then returns to his home. Which graph best represents Luis’ journey?",
+          "options": [
+            "Graph (A)",
+            "Graph (B)",
+            "Graph (C)",
+            "Graph (D)"
+          ],
+          "answer": 0,
+          "hint": "Check three points on the Distance-from-home vs Time graph: starts at 5, goes up to 10 (stays briefly), then returns all the way down to 0 while time keeps increasing.",
+          "keyPoints": [
+            {
+              "text": "returns to his home",
+              "note": "Distance must start at \\(5\\), rise to \\(10\\), and finish at \\(0\\) as time moves forward."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Eliminate (B) because time cannot go backwards, (C) because it stops at 5 km instead of returning home (0 km), and (D) because it goes to 0 km first.",
+              "work": "\\(\\text{Starts at } 5 \\to \\text{rises to } 10 \\to \\text{returns to } 0 \\implies \\text{Graph (A)}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:390px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><text x=\"18\" y=\"20\" font-size=\"11.5\" font-weight=\"700\">(A)</text><line x1=\"46\" y1=\"92\" x2=\"171\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"46\" y1=\"92\" x2=\"46\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"40\" y=\"30\" text-anchor=\"end\" font-size=\"10\">10</text><text x=\"40\" y=\"62\" text-anchor=\"end\" font-size=\"10\">5</text><text x=\"40\" y=\"94\" text-anchor=\"end\" font-size=\"10\">0</text><text x=\"108\" y=\"106\" text-anchor=\"middle\" font-size=\"10\">Time</text><polyline points=\"46,58 80,26 92,26 152,92\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"208\" y=\"20\" font-size=\"11.5\" font-weight=\"700\">(B)</text><line x1=\"236\" y1=\"92\" x2=\"361\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"236\" y1=\"92\" x2=\"236\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"230\" y=\"30\" text-anchor=\"end\" font-size=\"10\">10</text><text x=\"230\" y=\"62\" text-anchor=\"end\" font-size=\"10\">5</text><text x=\"230\" y=\"94\" text-anchor=\"end\" font-size=\"10\">0</text><text x=\"298\" y=\"106\" text-anchor=\"middle\" font-size=\"10\">Time</text><polyline points=\"236,58 282,26 294,26 236,92\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"18\" y=\"136\" font-size=\"11.5\" font-weight=\"700\">(C)</text><line x1=\"46\" y1=\"208\" x2=\"171\" y2=\"208\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"46\" y1=\"208\" x2=\"46\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"40\" y=\"146\" text-anchor=\"end\" font-size=\"10\">10</text><text x=\"40\" y=\"178\" text-anchor=\"end\" font-size=\"10\">5</text><text x=\"40\" y=\"210\" text-anchor=\"end\" font-size=\"10\">0</text><text x=\"108\" y=\"222\" text-anchor=\"middle\" font-size=\"10\">Time</text><polyline points=\"46,174 94,142 106,142 154,174\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"208\" y=\"136\" font-size=\"11.5\" font-weight=\"700\">(D)</text><line x1=\"236\" y1=\"208\" x2=\"361\" y2=\"208\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><line x1=\"236\" y1=\"208\" x2=\"236\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-end=\"url(#arr)\"/><text x=\"230\" y=\"146\" text-anchor=\"end\" font-size=\"10\">10</text><text x=\"230\" y=\"178\" text-anchor=\"end\" font-size=\"10\">5</text><text x=\"230\" y=\"210\" text-anchor=\"end\" font-size=\"10\">0</text><text x=\"298\" y=\"222\" text-anchor=\"middle\" font-size=\"10\">Time</text><polyline points=\"236,174 270,208 282,208 340,142\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>"
+          }
+        },
+        {
+          "id": "fortst2021-y10-t2-c7",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Water is poured, at a constant rate, into the container shown below. Sketch the relationship between the water level and time as the container fills. Make sure to label the axes appropriately.",
+          "answer": "Axes: Time (horizontal) vs Water level (vertical). The curve starts at \\((0, 0)\\) rising slowly then faster (concave up) as the base narrows, becomes a steep straight line through the uniform narrow neck, then bends concave down (rising more slowly) as the top bowl widens.",
+          "hint": "Where the container is WIDE, the water level rises slowly (flat gradient); where it is NARROW, the water level rises rapidly (steep gradient); where width is CONSTANT, the graph is a straight line.",
+          "keyPoints": [
+            {
+              "text": "water level and time",
+              "note": "Narrowing base = concave up; uniform narrow neck = steep straight line; widening top = concave down."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the gradient of water level vs time to the inverse of the container’s cross-sectional width.",
+              "work": "\\(\\text{Wide base (slow)} \\to \\text{narrowing (concave up)} \\to \\text{cylindrical neck (steep linear)} \\to \\text{widening top (concave down)}\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 320 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs>\n  <line x1=\"64\" y1=\"156\" x2=\"295\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/>\n  <line x1=\"64\" y1=\"156\" x2=\"64\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/>\n  <text x=\"180\" y=\"176\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">Time</text>\n  <text x=\"54\" y=\"88\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">Water</text>\n  <text x=\"54\" y=\"102\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\">level</text>\n  <path d=\"M 64 156 Q 130 152 150 118 L 192 58 Q 214 32 275 24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"136\" y=\"144\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">speeds up</text>\n  <text x=\"180\" y=\"92\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">steep linear</text>\n  <text x=\"236\" y=\"48\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">slows down</text>\n</svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg viewBox=\"0 0 220 160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:210px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <ellipse cx=\"110\" cy=\"28\" rx=\"44\" ry=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <path d=\"M 66 28 Q 66 56 96 64 L 96 106 Q 66 114 66 140\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <path d=\"M 154 28 Q 154 56 124 64 L 124 106 Q 154 114 154 140\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"110\" cy=\"140\" rx=\"44\" ry=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n</svg>"
+          }
+        },
+        {
+          "id": "jr2005-y10-q30",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "The length of the side of the smallest square which will enclose three non-overlapping discs, each of radius 1 unit, is:",
+          "options": [
+            "\\(4\\)",
+            "\\(2 + \\sqrt{3}\\)",
+            "\\(\\dfrac{4 + \\sqrt{2} + \\sqrt{6}}{2}\\)",
+            "\\(3 + \\sqrt{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Place the three centres in an equilateral triangle of side 2 rotated by \\(15^\\circ\\) relative to the square’s sides: the side length is \\(2 + 2\\cos 15^\\circ = 2 + \\dfrac{\\sqrt{6} + \\sqrt{2}}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "smallest square which will enclose three non-overlapping discs",
+              "note": "Tilted equilateral triangle of centres gives side \\(s = 2 + 2\\cos 15^\\circ = \\dfrac{4 + \\sqrt{2} + \\sqrt{6}}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "By symmetry, the three unit-disc centres form an equilateral triangle of side 2 whose sides make \\(15^\\circ\\) with the square’s edges. The horizontal span of the centres is \\(2\\cos 15^\\circ\\).",
+              "work": "\\(s = 1 + 2\\cos 15^\\circ + 1 = 2 + 2\\cos 15^\\circ\\)"
+            },
+            {
+              "explain": "Substitute exact \\(\\cos 15^\\circ = \\dfrac{\\sqrt{6} + \\sqrt{2}}{4}\\) and combine into a single fraction.",
+              "work": "\\(s = 2 + \\dfrac{\\sqrt{6} + \\sqrt{2}}{2} = \\dfrac{4 + \\sqrt{2} + \\sqrt{6}}{2}\\)"
+            }
+          ]
         }
       ]
     }

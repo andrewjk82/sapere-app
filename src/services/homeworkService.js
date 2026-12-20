@@ -1,13 +1,14 @@
 import { buildCheckedNotification } from '../utils/homeworkMarking';
 import { withTimeout, TIMEOUT_MESSAGE } from '../utils/withTimeout';
+import { clearHomeworkTopicHistoryCache } from './homeworkTopicHistoryService';
 import {
-  collection, doc, getDoc, getDocs, query, where, writeBatch, serverTimestamp,
+  collection, doc, getDoc, getDocs, query, updateDoc, where, writeBatch, serverTimestamp, deleteField,
 } from 'firebase/firestore';
 import { db, ADMIN_UID, ADMIN_EMAIL } from '../firebase/config';
 import { resizeDataUrlImage } from '../utils/imageResize';
 import { createAnswerKeyCache, idbAnswerKeyAdapter } from '../utils/answerKeyCache';
 import {
-  MAX_HOMEWORK_PAGES, dataUrlBytes, purgeAfterDate, curriculumDocIdsForProfile, buildTopicPdfMap, planUploadBatches,
+  MAX_HOMEWORK_PAGES, dataUrlBytes, purgeAfterDate, curriculumDocIdsForHomework, buildTopicPdfMap, HOMEWORK_ACTIVE_WINDOW_DAYS, planUploadBatches,
 } from '../utils/homework';
 
 const SUBMISSIONS = 'homework_submissions';
@@ -34,18 +35,16 @@ export const studentDisplayName = (profile, user) => {
   return full || profile?.displayName || user?.displayName || user?.email || 'A student';
 };
 
-const notifyTeacherHomeworkSubmitted = async ({ uid, studentName, topics, pageCount }) => {
+const notifyTeacherHomeworkSubmitted = async ({ uid, studentName, pageCount }) => {
   if (!ADMIN_UID || uid === ADMIN_UID) return;
-  const pages = `${pageCount} page${pageCount === 1 ? '' : 's'}`;
-  const topicLine = topics.map((t) => t.label).join(', ');
   const response = await fetch('/api/send-notif', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       studentId: ADMIN_UID,
       email: ADMIN_EMAIL,
-      subject: `Homework: ${studentName} submitted`,
-      text: `${studentName} submitted homework (${pages}).\n${topicLine}`,
+      subject: 'Homework submitted',
+      text: `${studentName} submitted homework.`,
       metadata: { type: 'homework_submitted', studentId: uid, studentName, pageCount },
     }),
   });
@@ -76,9 +75,18 @@ export async function submitHomework({ uid, studentName, session, pageRecords, p
   const subRef = doc(db, SUBMISSIONS, session.id);
   // Firestore never answering (offline, blocked network, stuck local cache) must not leave the student on a spinner:
   // give up with 'network' — the work stays saved on the device and the student can simply submit again.
-  const prevSnap = await withTimeout(getDoc(subRef), 20000).catch((err) => { throw err?.message === TIMEOUT_MESSAGE ? new Error('network') : err; });
-  if (prevSnap.exists() && prevSnap.data().status === 'checked') throw new Error('already-checked');
-  const prevCount = prevSnap.exists() ? Number(prevSnap.data().pageCount) || 0 : 0;
+  // The read only tells us (a) the homework was already checked and (b) how many old pages to delete. Neither is
+  // worth failing the submit for: on iPads / blocked Wi-Fi this read is what hung ("Couldn't reach the server")
+  // while writes still went through. Without it the rules still refuse a checked submission (→ 'already-checked'),
+  // and old pages past the new pageCount are simply ignored by the viewer (fetchSubmissionPages).
+  let prevSnap = null;
+  try {
+    prevSnap = await withTimeout(getDoc(subRef), 6000);
+  } catch (err) {
+    if (err?.message !== TIMEOUT_MESSAGE && err?.code !== 'unavailable') throw err;
+  }
+  if (prevSnap?.exists() && prevSnap.data().status === 'checked') throw new Error('already-checked');
+  const prevCount = prevSnap?.exists() ? Number(prevSnap.data().pageCount) || 0 : 0;
 
   const topics = (session.learnedTopics || [])
     .map((t) => ({ id: t?.id || '', label: t?.label || t?.title || t?.id || '' }))
@@ -134,7 +142,9 @@ export async function submitHomework({ uid, studentName, session, pageRecords, p
     try {
       await withTimeout(batch.commit(), 90000);
     } catch (err) {
-      throw err?.message === TIMEOUT_MESSAGE ? new Error('network') : err;
+      if (err?.message === TIMEOUT_MESSAGE) throw new Error('network', { cause: err });
+      if (err?.code === 'permission-denied' && !prevSnap) throw new Error('already-checked', { cause: err });
+      throw err;
     }
   };
 
@@ -154,7 +164,7 @@ export async function submitHomework({ uid, studentName, session, pageRecords, p
   }
   onProgress?.({ done: plan.length, total: plan.length });
 
-  notifyTeacherHomeworkSubmitted({ uid, studentName, topics, pageCount: originals.length })
+  notifyTeacherHomeworkSubmitted({ uid, studentName, pageCount: originals.length })
     .catch((err) => console.warn('[homework] notify failed (non-fatal):', err?.message || err));
 
   return {
@@ -169,10 +179,12 @@ export async function fetchSubmission(sessionId) {
   return snap.exists() ? { id: snap.id, ...snap.data() } : null;
 }
 
-export async function fetchSubmissionPages(sessionId) {
+export async function fetchSubmissionPages(sessionId, pageCount) {
   const snap = await getDocs(collection(db, SUBMISSIONS, sessionId, 'pages'));
+  const limit = Number(pageCount) > 0 ? Number(pageCount) : Infinity;   // leftovers from a longer earlier submit
   return snap.docs
     .map((d) => d.data())
+    .filter((p) => (p.index ?? 0) < limit)
     .sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
     .filter((p) => p.image)
     .map((p) => ({
@@ -183,12 +195,24 @@ export async function fetchSubmissionPages(sessionId) {
     }));
 }
 
+// Submitted, not yet checked: read from the lesson sessions, not from homework_submissions — those docs carry page
+// thumbnails (~170 KB each) and the list only needs names and topics. The session is flagged 'submitted' in the same
+// commit that completes the upload, so half-uploaded work never shows. No date window: old unchecked work stays listed.
 export async function fetchPendingSubmissions() {
-  const snap = await getDocs(query(collection(db, SUBMISSIONS), where('status', '==', 'submitted')));
+  const snap = await getDocs(query(collection(db, 'sessions'), where('homeworkStatus', '==', 'submitted')));
   return snap.docs
     .map((d) => ({ id: d.id, ...d.data() }))
-    .filter((item) => !item.uploading) // a long upload still in progress
-    .sort((a, b) => (a.submittedAt?.toMillis?.() || 0) - (b.submittedAt?.toMillis?.() || 0));
+    .filter((a) => a.isHomeworkCompleted !== true)
+    .map((a) => ({
+      id: a.id,
+      studentName: a.studentName || '',
+      sessionDate: a.date || '',
+      topics: (a.learnedTopics || [])
+        .map((t) => ({ id: t?.id || '', label: t?.label || t?.title || t?.id || '' }))
+        .filter((t) => t.id),
+      submittedAt: a.homeworkSubmittedAt || null,
+    }))
+    .sort((x, y) => (x.submittedAt?.toMillis?.() || 0) - (y.submittedAt?.toMillis?.() || 0));
 }
 
 // Assigned sessions still awaiting completion. Homework can be represented by
@@ -196,9 +220,10 @@ export async function fetchPendingSubmissions() {
 // Only the last ASSIGNMENT_WINDOW_DAYS of sessions are read (a range query on
 // `date`), and the result is reused for ASSIGNMENT_CACHE_MS, so reopening the
 // dashboard does not re-read it. The old version read every session ever.
-const ASSIGNMENT_WINDOW_DAYS = 56;
+const ASSIGNMENT_WINDOW_DAYS = HOMEWORK_ACTIVE_WINDOW_DAYS;
 const ASSIGNMENT_CACHE_MS = 10 * 60 * 1000;
 let assignmentsCache = null; // { at, list }
+let assignmentsInFlight = null; // the inbox asks for the list twice at once; read the sessions once
 
 const dateKeyDaysAgo = (days) => {
   const d = new Date(Date.now() - days * 86400000);
@@ -210,6 +235,12 @@ export async function fetchHomeworkAssignments({ force = false } = {}) {
   if (!force && assignmentsCache && Date.now() - assignmentsCache.at < ASSIGNMENT_CACHE_MS) {
     return assignmentsCache.list;
   }
+  if (!force && assignmentsInFlight) return assignmentsInFlight;
+  assignmentsInFlight = loadHomeworkAssignments().finally(() => { assignmentsInFlight = null; });
+  return assignmentsInFlight;
+}
+
+async function loadHomeworkAssignments() {
   const snap = await getDocs(query(collection(db, 'sessions'), where('date', '>=', dateKeyDaysAgo(ASSIGNMENT_WINDOW_DAYS))));
   const sessions = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
   const assignments = sessions.filter((session) => (
@@ -221,6 +252,8 @@ export async function fetchHomeworkAssignments({ force = false } = {}) {
     .filter((assignment) => (
       assignment.homeworkStatus !== 'checked'
       && assignment.isHomeworkCompleted !== true
+      && assignment.homeworkStatus !== 'excused'
+      && assignment.homeworkStatus !== 'deleted'
     ))
     .map((assignment) => {
       const next = sessions
@@ -236,6 +269,19 @@ export async function fetchHomeworkAssignments({ force = false } = {}) {
   assignmentsCache = { at: Date.now(), list };
   return list;
 }
+
+// One write each, no reads: the cached list just drops the card, so the dashboard does not re-read every session.
+const closeAssignment = async (sessionId, fields) => {
+  await withTimeout(updateDoc(doc(db, 'sessions', sessionId), fields), 15000);
+  clearHomeworkTopicHistoryCache();
+  if (assignmentsCache) assignmentsCache = { ...assignmentsCache, list: assignmentsCache.list.filter((a) => a.id !== sessionId) };
+};
+
+// The student no longer has to do it; it stays in their history as "Excused".
+export const excuseHomework = (sessionId) => closeAssignment(sessionId, { homeworkStatus: 'excused' });
+
+// As if it was never assigned. learnedTopics stay: they are also the record of what the lesson covered.
+export const deleteHomework = (sessionId) => closeAssignment(sessionId, { homeworkStatus: 'deleted', homework: '', homeworkDueDate: '' });
 
 // `grade` (optional, from the marking panel): { score, total, marks, comment }.
 // Stored on the session so the weekly report's Homework Mark and the
@@ -262,11 +308,29 @@ export async function markHomeworkChecked(sessionId, grade = null, notify = null
   });
   await batch.commit();
   assignmentsCache = null;
+  clearHomeworkTopicHistoryCache();
   // Tell the student it is back. Push + in-app only (no email), and never blocks or fails the check.
   if (notify?.studentId) {
     notifyStudentHomeworkChecked({ studentId: notify.studentId, sessionId, topics: notify.topics || [], grade })
       .catch((err) => console.warn('[homework] student notify failed (non-fatal):', err?.message || err));
   }
+}
+
+// The teacher hands checked homework back (the student sent it unfinished): it is open again and can be resubmitted.
+// The earlier marks stay on the session until the next check overwrites them.
+export async function reopenHomework(sessionId, { hasSubmission }) {
+  const batch = writeBatch(db);
+  if (hasSubmission) {
+    batch.update(doc(db, SUBMISSIONS, sessionId), { status: 'submitted', checkedAt: null, purgeAfter: deleteField() });
+  }
+  batch.update(doc(db, 'sessions', sessionId), {
+    isHomeworkCompleted: false,
+    homeworkCompletedAt: null,
+    homeworkStatus: deleteField(),
+  });
+  await batch.commit();
+  assignmentsCache = null;
+  clearHomeworkTopicHistoryCache();
 }
 
 const notifyStudentHomeworkChecked = async ({ studentId, sessionId, topics, grade }) => {
@@ -312,10 +376,34 @@ export async function fetchAnswerKeys(topicIds = []) {
   ]));
 }
 
-// 1–2 reads per homework open. Fetched fresh (not from LearningPath's cache)
-// so a PDF the teacher just added shows up immediately.
-export async function loadTopicPdfMap(profile) {
-  const ids = curriculumDocIdsForProfile(profile);
-  const snaps = await Promise.all(ids.map((id) => getDoc(doc(db, 'curriculum', id)).catch(() => null)));
-  return buildTopicPdfMap(snaps.filter((s) => s?.exists()).map((s) => s.data()));
+const PDF_MAP_TIMEOUT_MS = 10000;
+const PDF_MAP_STORE_KEY = 'sapere:hwPdfMap';
+const readSavedPdfMap = () => {
+  try { return JSON.parse(localStorage.getItem(PDF_MAP_STORE_KEY) || '{}') || {}; } catch { return {}; }
+};
+const savePdfMap = (map) => {
+  try { localStorage.setItem(PDF_MAP_STORE_KEY, JSON.stringify({ ...readSavedPdfMap(), ...map })); } catch { /* storage full / blocked */ }
+};
+
+// 1–3 reads per homework open. Fetched fresh (not from LearningPath's cache)
+// so a PDF the teacher just added shows up immediately. The docs come from the
+// homework's own topic ids as well as the profile. A read that fails or gets no
+// answer used to be swallowed, so a blocked connection looked like "No worksheet
+// for this topic" (2026-11-03, Noah): now the last list this device loaded fills
+// in, and if a topic is still missing the error is thrown for the screen to show.
+export async function loadTopicPdfMap(profile, topicIds = []) {
+  const ids = curriculumDocIdsForHomework(profile, topicIds);
+  const results = await Promise.all(ids.map((id) => withTimeout(getDoc(doc(db, 'curriculum', id)), PDF_MAP_TIMEOUT_MS)
+    .then((snap) => ({ snap }), (error) => ({ id, error }))));
+  const map = buildTopicPdfMap(results.filter((r) => r.snap?.exists()).map((r) => r.snap.data()));
+  const failed = results.filter((r) => r.error);
+  if (failed.length === 0) {
+    savePdfMap(map);
+    return map;
+  }
+  failed.forEach((r) => console.warn('[homework] worksheet list load failed:', r.id, r.error?.code || r.error?.message || r.error));
+  const merged = { ...readSavedPdfMap(), ...map };
+  if (topicIds.every((id) => merged[id])) return merged;
+  const err = failed[0].error;
+  throw Object.assign(new Error(err?.message || 'worksheet list load failed'), { code: err?.code || err?.message || 'unknown' });
 }

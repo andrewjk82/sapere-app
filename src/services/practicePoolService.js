@@ -30,12 +30,25 @@ import {
   doc,
   getDoc,
   runTransaction,
+  FieldPath,
+  arrayUnion,
+  arrayRemove,
+  updateDoc,
+  increment,
   serverTimestamp,
-} from '../firebase/firestoreWrapper';
+} from 'firebase/firestore';
 import { db } from '../firebase/config';
 import { readChapterIndex } from './questionIndexService';
 import { buildDailyTargets, getCurriculumSignature } from './dailyAssignmentService';
-import { allocateQuotas, easyAllowanceFor } from '../utils/poolAllocation';
+import { allocateQuotas, easyAllowanceFor, pickExtraRoundIds } from '../utils/poolAllocation';
+import { withTimeout, retryOnTimeout } from '../utils/withTimeout';
+
+// A read or transaction that gets no answer (weak Wi-Fi) used to hold Daily Practice on "Loading…" until the 45s
+// start guard gave up, and every retry waited on the same silence. Reads are asked again after 8s; a transaction
+// that has not committed in 20s fails the start so the student can retry (a late commit is harmless — it writes
+// the same pool state).
+const readPool = (uid) => retryOnTimeout(() => getDoc(poolRef(uid)));
+const POOL_TX_TIMEOUT_MS = 20000;
 
 // ─── helpers ────────────────────────────────────────────────────────────────
 
@@ -130,7 +143,7 @@ export const ensurePracticePool = async (uid, studentProfile, membershipVersion)
     return cached;
   }
 
-  const snap = await getDoc(poolRef(uid));
+  const snap = await readPool(uid);
   const existing = snap.exists() ? snap.data() : null;
 
   let targets;
@@ -189,16 +202,15 @@ export const ensurePracticePool = async (uid, studentProfile, membershipVersion)
       _membershipChanged.set(uid, false);
       const merged = { ...existing, membershipVersion: mv };
       setCached(uid, newSignature, merged);
-      try {
-        await runTransaction(db, async (transaction) => {
-          const liveSnap = await transaction.get(poolRef(uid));
-          if (!liveSnap.exists()) return;
-          transaction.set(poolRef(uid), { membershipVersion: mv }, { merge: true });
-        });
-      } catch (err) {
+      // Not awaited: the stamp only saves the next session a re-check, so the student does not wait a round trip for it.
+      runTransaction(db, async (transaction) => {
+        const liveSnap = await transaction.get(poolRef(uid));
+        if (!liveSnap.exists()) return;
+        transaction.set(poolRef(uid), { membershipVersion: mv }, { merge: true });
+      }).catch((err) => {
         // 기록 실패는 치명적이지 않다 — 다음 세션에 다시 확인할 뿐이다.
         console.warn('practice pool membership stamp failed (non-critical):', err?.code || err);
-      }
+      });
       return merged;
     }
 
@@ -228,7 +240,7 @@ const rebuildPool = async ({ uid, newSignature, mv, indexResults }) => {
   // 겹치면 방금 done 처리된 문제가 다시 undone으로 보여 며칠 뒤 재출제됐다
   // (2026-07-25, y9-4/y9-7 등 소진되지 않은 챕터에서 실제 확인).
   const ref = poolRef(uid);
-  const newPool = await runTransaction(db, async (transaction) => {
+  const newPool = await withTimeout(runTransaction(db, async (transaction) => {
     const liveSnap = await transaction.get(ref);
     const live = liveSnap.exists() ? liveSnap.data() : null;
 
@@ -262,7 +274,7 @@ const rebuildPool = async ({ uid, newSignature, mv, indexResults }) => {
     };
     transaction.set(ref, next);
     return next;
-  });
+  }), POOL_TX_TIMEOUT_MS);
 
   setCached(uid, newSignature, newPool);
   return newPool;
@@ -299,7 +311,7 @@ export const selectDailyQuestions = async (uid, questionCount) => {
   const cachedEntry = _poolCache.get(uid);
   let seed = cachedEntry?.data || null;
   if (!seed) {
-    const snap = await getDoc(poolRef(uid));
+    const snap = await readPool(uid);
     if (!snap.exists()) throw new Error('Practice pool not initialized. Call ensurePracticePool first.');
     seed = snap.data();
   }
@@ -313,7 +325,7 @@ export const selectDailyQuestions = async (uid, questionCount) => {
   // 포함해서). 2026-07 Riel 학생 리포트 — 소진되지 않은 챕터(y6-frac, y6-ar)의
   // 개별 문제가 며칠 간격으로 재출제된 사고의 원인 중 하나.
   const ref = poolRef(uid);
-  const resolved = await runTransaction(db, async (transaction) => {
+  const resolved = await withTimeout(runTransaction(db, async (transaction) => {
     const snap = await transaction.get(ref);
     const live = snap.exists() ? snap.data() : seed;
     let chapter_pools = live.chapter_pools || {};
@@ -352,7 +364,7 @@ export const selectDailyQuestions = async (uid, questionCount) => {
     const next = { ...live, chapter_pools, cycle, updatedAt: serverTimestamp() };
     transaction.set(ref, next);
     return next;
-  });
+  }), POOL_TX_TIMEOUT_MS);
 
   const chapter_pools = resolved.chapter_pools || {};
   const chapter_accuracy = resolved.chapter_accuracy || {};
@@ -476,7 +488,7 @@ export const pickExtraPoolIds = async (uid, { excludeIds = [], count = 10 } = {}
   const cachedEntry = _poolCache.get(uid);
   let data = cachedEntry?.data || null;
   if (!data) {
-    const snap = await getDoc(poolRef(uid));
+    const snap = await readPool(uid);
     if (!snap.exists()) return [];
     data = snap.data();
   }
@@ -501,6 +513,84 @@ export const pickExtraPoolIds = async (uid, { excludeIds = [], count = 10 } = {}
     pick.push(...shuffle(recycled).filter((id) => !pick.includes(id)));
   }
   return pick.slice(0, count);
+};
+
+// ─── extra rounds ────────────────────────────────────────────────────────────
+
+// Ids for an extra round: at most one read, once per page load; later rounds reuse the document already in memory.
+export const pickExtraRoundPoolIds = async (uid, options) => {
+  if (!uid) return [];
+  let data = _poolCache.get(uid)?.data || null;
+  if (!data) {
+    const snap = await readPool(uid);
+    if (!snap.exists()) return [];
+    data = snap.data();
+    setCached(uid, data.curriculumSignature, data);
+  }
+  return pickExtraRoundIds(data, options);
+};
+
+// Adds "these were shown" to a batch without reading the document: one write however many rounds it covers, instead of
+// updatePoolAfterQuiz's transaction per round. Keeps the copy in memory up to date when there is one (after a reload
+// there is none; the ids came from the pool, and a chapter the pool no longer has is ignored when questions are drawn).
+export const queueExtraRoundDone = (batch, uid, results) => {
+  const data = _poolCache.get(uid)?.data || null;
+  const pools = data?.chapter_pools || null;
+  const byChapter = {};
+  results.forEach(({ id, chapterId, correct }) => {
+    // Generated questions (primary years) are never in the pool, so there is nothing to mark.
+    if (!id || !chapterId || String(id).startsWith('gen-') || (pools && !pools[chapterId])) return;
+    if (!byChapter[chapterId]) byChapter[chapterId] = { ids: [], correct: 0 };
+    byChapter[chapterId].ids.push(String(id));
+    if (correct) byChapter[chapterId].correct += 1;
+  });
+  const fields = [];
+  Object.entries(byChapter).forEach(([cid, { ids, correct }]) => {
+    fields.push(new FieldPath('chapter_pools', cid, 'done'), arrayUnion(...ids));
+    fields.push(new FieldPath('chapter_accuracy', cid, 'correct'), increment(correct));
+    fields.push(new FieldPath('chapter_accuracy', cid, 'total'), increment(ids.length));
+    if (!data) return;
+    pools[cid] = { ...pools[cid], done: [...new Set([...(pools[cid].done || []), ...ids])] };
+    const previous = data.chapter_accuracy?.[cid] || { correct: 0, total: 0 };
+    data.chapter_accuracy = {
+      ...(data.chapter_accuracy || {}),
+      [cid]: { correct: previous.correct + correct, total: previous.total + ids.length },
+    };
+  });
+  if (fields.length > 0) batch.update(poolRef(uid), ...fields);
+};
+
+// ─── offline sets ────────────────────────────────────────────────────────────
+
+// A question kept on a device for offline mode is marked as shown, so Daily Practice does not give it as well. Accuracy
+// is not touched: nothing has been answered. Returns what was marked ({ id, chapterId }), to be handed back if the set
+// is thrown away unused; a question that was already marked is not in it, so it stays marked.
+export const reservePoolIds = async (uid, questions) => {
+  const data = _poolCache.get(uid)?.data;
+  const fresh = (questions || []).map((q) => ({ id: String(q.id), chapterId: q.chapterId })).filter(({ id, chapterId }) => {
+    const pool = data?.chapter_pools?.[chapterId];
+    return pool && (pool.ids || []).map(String).includes(id) && !(pool.done || []).map(String).includes(id);
+  });
+  await changeDone(uid, fresh, true);
+  return fresh;
+};
+export const releasePoolIds = (uid, reserved) => changeDone(uid, reserved, false);
+
+const changeDone = async (uid, rows, done) => {
+  const byChapter = {};
+  (rows || []).forEach(({ id, chapterId }) => { (byChapter[chapterId] ||= []).push(String(id)); });
+  const chapters = Object.entries(byChapter);
+  if (chapters.length === 0) return;
+  const change = done ? arrayUnion : arrayRemove;
+  await updateDoc(poolRef(uid), ...chapters.flatMap(([cid, ids]) => [new FieldPath('chapter_pools', cid, 'done'), change(...ids)]));
+  const pools = _poolCache.get(uid)?.data?.chapter_pools;
+  if (!pools) return;
+  chapters.forEach(([cid, ids]) => {
+    if (!pools[cid]) return;
+    const now = new Set((pools[cid].done || []).map(String));
+    ids.forEach((id) => (done ? now.add(id) : now.delete(id)));
+    pools[cid] = { ...pools[cid], done: [...now] };
+  });
 };
 
 // ─── update pool after quiz ──────────────────────────────────────────────────

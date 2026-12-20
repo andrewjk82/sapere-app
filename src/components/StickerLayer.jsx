@@ -62,17 +62,25 @@ const StickerLayer = ({ part, stickers, editingId, onUpdate, onEdit, onDone, onD
   return (
     <div ref={rootRef} style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: part === 'editor' ? 6 : undefined }}>
       {w > 0 && stickers.map((sticker) => {
-        const { left, top, side } = stickerBox(sticker, w, h);
+        const { left, top, side, height } = stickerBox(sticker, w, h);
+        const isImage = sticker.type === 'image';
+        const noun = isImage ? 'image' : 'grid';
         if (part === 'base') {
-          return <div key={sticker.id} style={{ position: 'absolute', left, top, width: side, height: side }}><GridSvg side={side} /></div>;
+          return (
+            <div key={sticker.id} style={{ position: 'absolute', left, top, width: side, height }}>
+              {isImage
+                ? <img src={sticker.src} alt="" draggable={false} style={{ display: 'block', width: '100%', height: '100%', userSelect: 'none' }} />
+                : <GridSvg side={side} />}
+            </div>
+          );
         }
         if (sticker.id !== editingId) {
           return (
             <button
               key={sticker.id}
               type="button"
-              aria-label="Edit grid"
-              title="Move or resize this grid"
+              aria-label={`Edit ${noun}`}
+              title={`Move or resize this ${noun}`}
               onClick={() => onEdit(sticker.id)}
               style={{ ...ROUND_BTN, position: 'absolute', left: left + 4, top: top + 4, width: 26, height: 26, pointerEvents: 'auto', opacity: 0.85 }}
             >
@@ -87,11 +95,11 @@ const StickerLayer = ({ part, stickers, editingId, onUpdate, onEdit, onDone, onD
             onPointerMove={drag}
             onPointerUp={end}
             onPointerCancel={end}
-            style={{ position: 'absolute', left, top, width: side, height: side, border: '2px dashed #6366f1', borderRadius: 2, boxSizing: 'border-box', pointerEvents: 'auto', cursor: 'move', touchAction: 'none' }}
+            style={{ position: 'absolute', left, top, width: side, height, border: '2px dashed #6366f1', borderRadius: 2, boxSizing: 'border-box', pointerEvents: 'auto', cursor: 'move', touchAction: 'none' }}
           >
             <div style={{ position: 'absolute', top: 6, right: 6, display: 'flex', gap: 6 }} onPointerDown={(e) => e.stopPropagation()}>
               <button type="button" aria-label="Done" title="Done" onClick={onDone} style={{ ...ROUND_BTN, background: '#4f46e5', color: '#fff', borderColor: '#4f46e5' }}><Check size={16} /></button>
-              <button type="button" aria-label="Delete grid" title="Delete grid" onClick={() => onDelete(sticker.id)} style={{ ...ROUND_BTN, color: '#e11d48', borderColor: '#fecdd3' }}><Trash2 size={15} /></button>
+              <button type="button" aria-label={`Delete ${noun}`} title={`Delete ${noun}`} onClick={() => onDelete(sticker.id)} style={{ ...ROUND_BTN, color: '#e11d48', borderColor: '#fecdd3' }}><Trash2 size={15} /></button>
             </div>
             <div
               role="presentation"

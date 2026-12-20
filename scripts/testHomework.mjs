@@ -12,6 +12,9 @@ import {
   getHomeworkItems,
   getHomeworkHistory,
   curriculumDocIdsForProfile,
+  curriculumDocIdForTopic,
+  isAssignedOverAWeekAgo,
+  curriculumDocIdsForHomework,
   buildTopicPdfMap,
   dataUrlBytes,
   purgeAfterDate,
@@ -87,9 +90,50 @@ test('getHomeworkItems keeps sessions with learnedTopics, newest first, drops st
   assert.equal(items[2].status, 'checked');
 });
 
+test('an unsubmitted homework stays a to-do for the whole 56-day window (16 days old used to vanish)', () => {
+  const today = new Date('2026-11-04T12:00:00');
+  const session = (id, date, extra = {}) => ({ id, date, learnedTopics: [{ id: 'y12a-10B', label: '10B' }], ...extra });
+  assert.deepEqual(getHomeworkItems([session('a', '2026-10-19')], { today }).map((i) => i.status), ['todo']);
+  assert.deepEqual(getHomeworkItems([session('b', '2026-09-01')], { today }), []);
+  assert.equal(getHomeworkHistory([session('b', '2026-09-01')], { today })[0].status, 'missed');
+  assert.equal(getHomeworkHistory([session('a', '2026-10-19')], { today })[0].status, 'todo');
+});
+
+test('excused leaves the to-do list but stays in history; deleted leaves both', () => {
+  const today = new Date('2026-11-04T12:00:00');
+  const session = (id, homeworkStatus) => ({ id, date: '2026-11-01', learnedTopics: [{ id: 'y7-1a', label: '1A' }], homeworkStatus });
+  const sessions = [session('e', 'excused'), session('d', 'deleted')];
+  assert.deepEqual(getHomeworkItems(sessions, { today }), []);
+  assert.deepEqual(getHomeworkHistory(sessions, { today }).map((i) => [i.sessionId, i.status]), [['e', 'excused']]);
+  assert.equal(getHomeworkStatus({ homeworkStatus: 'excused', isHomeworkCompleted: true }), 'checked');
+});
+
 test('getHomeworkItems tolerates junk input', () => {
   assert.deepEqual(getHomeworkItems(null), []);
   assert.deepEqual(getHomeworkItems([null, {}]), []);
+});
+
+test('isAssignedOverAWeekAgo: more than 7 days, across month ends; a missing date is not flagged', () => {
+  assert.equal(isAssignedOverAWeekAgo('2026-10-27', '2026-11-04'), true);
+  assert.equal(isAssignedOverAWeekAgo('2026-10-28', '2026-11-04'), false);
+  assert.equal(isAssignedOverAWeekAgo('2026-11-03', '2026-11-04'), false);
+  assert.equal(isAssignedOverAWeekAgo(undefined, '2026-11-04'), false);
+});
+
+test('curriculumDocIdForTopic names the curriculum doc a topic id lives in', () => {
+  assert.equal(curriculumDocIdForTopic('y7-1k'), 'Year_7');
+  assert.equal(curriculumDocIdForTopic('y10-12A'), 'Year_10');
+  assert.equal(curriculumDocIdForTopic('y11a-13D'), 'Year_11_Advanced');
+  assert.equal(curriculumDocIdForTopic('y11e1-2B'), 'Year_11_Extension 1');
+  assert.equal(curriculumDocIdForTopic('y12e2-1A'), 'Year_12_Extension 2');
+  assert.equal(curriculumDocIdForTopic('calc-1'), '');
+  assert.equal(curriculumDocIdForTopic(''), '');
+});
+
+test('curriculumDocIdsForHomework reads the topics\' docs even when the profile names another year', () => {
+  assert.deepEqual(curriculumDocIdsForHomework({ assignedYear: ['6'] }, ['y7-1k', 'y7-2a']), ['Year_7', 'Year_6']);
+  assert.deepEqual(curriculumDocIdsForHomework({ assignedYear: ['Year 7'] }, ['y7-1k']), ['Year_7']);
+  assert.deepEqual(curriculumDocIdsForHomework(null, []), []);
 });
 
 test('curriculumDocIdsForProfile mirrors LearningPath doc ids', () => {

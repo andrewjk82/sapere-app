@@ -30,9 +30,41 @@ export const isStorageQuotaError = (msg) =>
 // 캐시일 뿐이므로 지워도 안전 (Firestore가 진짜 소스).
 export const clearOwnLocalCache = () => {
   try {
-    Object.keys(window.localStorage)
-      .filter((k) => k.startsWith('sapere-cache:'))
-      .forEach((k) => window.localStorage.removeItem(k));
+    const ls = window.localStorage;
+    const keys = Object.keys(ls);
+    keys.filter((k) => k.startsWith('sapere-cache:')).forEach((k) => ls.removeItem(k));
+    // Other app keys (progress lists, histories, activity, question ids...) can fill the ~5 MB quota too
+    // (2026-12: two students' iPads threw "The quota has been exceeded" from Firestore's own setItem).
+    // They are all re-derivable from Firestore, so drop the large ones; never touch Firebase's keys,
+    // the saved email, or the device id.
+    const keep = /^(firebase:|firestore_|sapere_remembered_email|sapere:device|sapere:teacherDevice)/;
+    for (const k of keys) {
+      if (keep.test(k)) continue;
+      const v = ls.getItem(k);
+      if (v && v.length > 20_000) ls.removeItem(k);
+    }
+  } catch { /* ignore */ }
+};
+
+// A corrupted / over-full Firestore offline cache (IndexedDB "firestore/...") keeps throwing the same
+// INTERNAL ASSERTION FAILED on every load, so reloading alone never helps (2026-12 Noah report). It is only
+// a cache of server data — deleting it is safe; the app re-reads from Firestore. Best effort, time-boxed.
+export const clearFirestoreIndexedDb = async (timeoutMs = 3000) => {
+  try {
+    const idb = globalThis.indexedDB;
+    if (!idb) return;
+    let names = [];
+    if (typeof idb.databases === 'function') {
+      names = (await idb.databases()).map((d) => d.name).filter((n) => /^firestore\//.test(String(n || '')));
+    }
+    if (names.length === 0) return;
+    await Promise.race([
+      Promise.all(names.map((name) => new Promise((resolve) => {
+        const req = idb.deleteDatabase(name);
+        req.onsuccess = req.onerror = req.onblocked = () => resolve();
+      }))),
+      new Promise((resolve) => { setTimeout(resolve, timeoutMs); }),
+    ]);
   } catch { /* ignore */ }
 };
 
@@ -90,10 +122,15 @@ export const chunkUrlsInImporter = (importer, base) => {
 
 // Navigate to this page again with a cache-busting parameter (fresh index.html), after repairing the cache.
 export const reloadWithRepair = (message, extraUrls = []) => {
+  const quota = isStorageQuotaError(message);
   const go = () => {
     const sep = window.location.search ? '&' : '?';
     window.location.replace(window.location.href + sep + `_cb=${Date.now()}`);
   };
+  if (quota) {
+    clearOwnLocalCache();
+    return clearFirestoreIndexedDb().then(go, go);
+  }
   return repairChunkCache(message, { extraUrls }).then(go, go);
 };
 

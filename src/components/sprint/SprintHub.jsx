@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft } from 'lucide-react';
 import { SPRINT_TYPES, sprintBoardId } from '../../utils/sprintTypes';
 import { readCachedMyBest } from '../../services/timesTableSprintService';
 import { formatSprintTime, formatResetCountdown, getSprintWeekId, getMsUntilWeeklyReset } from '../../utils/sprintWeek';
@@ -10,7 +9,7 @@ import './sprint.css';
  * personal bests come from the device mirror written after each run; a
  * sprint's leaderboard listener only attaches once its card is opened.
  */
-const SprintHub = ({ uid, onPick, onBack }) => {
+const SprintHub = ({ uid, onPick }) => {
   const weekId = useMemo(() => getSprintWeekId(), []);
   const [msLeft, setMsLeft] = useState(() => getMsUntilWeeklyReset());
 
@@ -21,12 +20,12 @@ const SprintHub = ({ uid, onPick, onBack }) => {
 
   return (
     <div className="tts-hub">
-      <button type="button" className="tts-hub__back" onClick={onBack}>
-        <ArrowLeft size={18} /> Back
-      </button>
       <div className="tts-hub__head">
-        <h2>Daily Challenge</h2>
-        <p>Five weekly sprints · resets in {formatResetCountdown(msLeft)}</p>
+        <div>
+          <h2>Daily Challenge</h2>
+          <p>Five weekly sprints</p>
+        </div>
+        <span className="tts-hub__reset">Resets in {formatResetCountdown(msLeft)}</span>
       </div>
       <div className="tts-hub__grid">
         {SPRINT_TYPES.map((type) => {
@@ -44,6 +43,12 @@ const SprintHub = ({ uid, onPick, onBack }) => {
               <span className="tts-hub-card__best">
                 {best ? `Best ${formatSprintTime(Number(best.bestTimeMs))}` : 'Not played yet'}
               </span>
+              {best && Number(best.attemptsCount) > 0 && (
+                <span className="tts-hub-card__tries">
+                  {Number(best.attemptsCount)} {Number(best.attemptsCount) === 1 ? 'try' : 'tries'} this week
+                </span>
+              )}
+              <span className="tts-hub-card__play">{best ? 'Play again' : 'Play'}</span>
             </button>
           );
         })}

@@ -1,9 +1,15 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { CalendarDays, Flag, Hourglass } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import { scanTopicProgress } from '../utils/topicProgressScan';
+import useStudentSessions from '../hooks/useStudentSessions';
+import { chapterCoverage, withTaughtTracks } from '../utils/lessonCoverage';
+import { textbookFor } from '../constants/textbooks';
 import { buildStudentTracks } from '../utils/studentTracks';
 import { forecastTrack } from '../utils/pathForecast';
+import { buildHscPlan } from '../utils/hscPlan';
+import HscPlan from './HscPlan';
+import HscRoadmap from './HscRoadmap';
+import { yearRows, yearStatusOf } from '../utils/hscPlan';
 import { termPieces, todayUtc, yearStatus } from '../utils/schoolCalendar';
 
 /**
@@ -31,21 +37,19 @@ const fmt = (ts) => new Date(ts).toLocaleDateString('en-AU', { day: 'numeric', m
 const fmtLong = (ts) => new Date(ts).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const trackName = (t) => `${t.year.replace('Year ', 'Year ')}${t.course ? ` · ${t.course}` : ''}`;
 
-const LearningPathRoadmap = ({ profile }) => {
+/**
+ * `sessions` / `editable` / `onSaveDeadlines` are passed by the teacher app (student detail);
+ * the student app passes only `profile` and reads its own lessons.
+ */
+const LearningPathRoadmap = ({ profile, sessions = null, editable = false, onSaveDeadlines }) => {
   const { user } = useAuth();
-  const [progress, setProgress] = useState({});
+  const ownLessons = useStudentSessions(sessions ? null : user?.uid);
+  const lessons = sessions || ownLessons;
   const now = useMemo(() => new Date(), []);
   const year = now.getFullYear();
   const today = todayUtc(now);
 
-  useEffect(() => {
-    if (!user?.uid) return undefined;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- same localStorage sync as LearningPath
-    setProgress(scanTopicProgress(user.uid));
-    const onUpdate = () => setProgress(scanTopicProgress(user.uid));
-    window.addEventListener('sapere:progress-updated', onUpdate);
-    return () => window.removeEventListener('sapere:progress-updated', onUpdate);
-  }, [user?.uid]);
+  const todayKey = now.toLocaleDateString('en-CA');
 
   const status = useMemo(() => yearStatus(year, today), [year, today]);
   const t0 = Date.UTC(year, 0, 1);
@@ -53,35 +57,51 @@ const LearningPathRoadmap = ({ profile }) => {
   const pos = (ts) => ((ts - t0) / (yEnd - t0)) * 100;
   const todayPct = pos(today + DAY / 2);
 
-  const tracks = useMemo(() => buildStudentTracks(profile), [profile]);
+  const tracks = useMemo(() => buildStudentTracks(withTaughtTracks(profile, lessons, todayKey)), [profile, lessons, todayKey]);
 
   const lanes = useMemo(() => {
     const assigned = profile?.assignedChapters || [];
-    const completed = profile?.completedChapters || [];
-    const noAssignments = assigned.length === 0 && completed.length === 0;
     const dates = profile?.chapterDates || {};
     return tracks.map((track) => {
       const chapters = track.chapters.map((c, idx) => {
-        const topics = Array.isArray(c.topics) ? c.topics : [];
-        const map = progress[c.id] || {};
-        const teacherDone = completed.includes(c.id);
-        const allDone = topics.length > 0 && topics.every((t) => (map[t.id] || 0) === 100);
-        const isDone = teacherDone || allDone;
-        const pct = teacherDone ? 100 : topics.length ? Math.round(topics.reduce((s, t) => s + (map[t.id] || 0), 0) / topics.length) : 0;
+        const cov = chapterCoverage(c, lessons, todayKey, profile);
+        const isDone = cov.covered === cov.total;
         return {
-          id: c.id, title: c.title, idx, pct, done: isDone,
-          current: !isDone && (assigned.includes(c.id) || (noAssignments && idx === 0)),
-          completedAt: dates[c.id]?.completedAt || null,
-          assignedAt: dates[c.id]?.assignedAt || null,
+          id: c.id, title: c.title, idx, done: isDone, ...cov,
+          pct: Math.round((cov.covered / cov.total) * 100),
+          current: !isDone && (cov.covered > 0 || assigned.includes(c.id)),
+          completedAt: isDone ? (cov.last || dates[c.id]?.completedAt || null) : null,
+          assignedAt: cov.first || dates[c.id]?.assignedAt || null,
         };
       });
-      const f = forecastTrack({ chapters, today, year });
+      // Chapters already started in lessons come before the untouched ones, latest lesson first.
+      const ordered = [...chapters].sort((a, b) => (b.done ? 0 : b.last || 0) - (a.done ? 0 : a.last || 0));
+      const f = forecastTrack({ chapters: ordered, today, year });
       const doneCount = chapters.filter((c) => c.done).length;
-      return { track, chapters, forecast: f, doneCount };
+      const latest = chapters.filter((c) => c.last).sort((a, b) => b.last - a.last || b.idx - a.idx)[0] || null;
+      return { track, chapters, forecast: f, doneCount, latest };
     });
-  }, [tracks, profile, progress, today, year]);
+  }, [tracks, profile, lessons, todayKey, today, year]);
 
+  // Coverage of every chapter in the later years, for students already working ahead.
+  const coverageOf = (chapter) => chapterCoverage(chapter, lessons, todayKey, profile);
+
+  const hscPlan = useMemo(() => buildHscPlan(profile, year), [profile, year]);
   const primary = lanes[0] || null;
+
+  // Teacher's deadlines → this school year's row, its status and finish date (flag on the timeline).
+  const doneIds = useMemo(() => new Set(lanes.flatMap((l) => l.chapters.filter((c) => c.done).map((c) => c.id))), [lanes]);
+  const isDone = useMemo(() => (c) => {
+    if (doneIds.has(c.id)) return true;
+    const cov = chapterCoverage(c, lessons, todayKey, profile);
+    return cov.covered === cov.total;
+  }, [doneIds, lessons, todayKey, profile]);
+  const buildPlan = useMemo(() => (stages) => buildHscPlan({ ...profile, pathStages: stages }, year), [profile, year]);
+  const thisYearRow = useMemo(() => (hscPlan ? yearRows(hscPlan, profile?.pathDeadlines || {}, profile?.pathStarts || {})[0] : null), [hscPlan, profile?.pathDeadlines, profile?.pathStarts]);
+  const thisYearDone = thisYearRow ? thisYearRow.chapters.filter(isDone).length : 0;
+  const thisYearStatus = thisYearRow ? yearStatusOf(thisYearRow, thisYearDone, today) : null;
+  // Only a measured pace (recent completions) is used for "at your pace" estimates.
+  const paceDays = primary?.forecast.basis === 'measured' ? primary.forecast.daysPerChapter : null;
   const nextBreak = status.next;
   const inTerm = status.current?.type === 'term';
 
@@ -110,6 +130,18 @@ const LearningPathRoadmap = ({ profile }) => {
 
   return (
     <div>
+      <style>{LP_CSS}</style>
+      {thisYearRow && !editable && (thisYearStatus === 'behind' || thisYearStatus === 'ahead') && (
+        <div style={{ ...card(false), marginBottom: '18px', border: `2px solid ${thisYearStatus === 'behind' ? '#fecaca' : '#99f6e4'}` }}>
+          {label(`Year ${thisYearRow.schoolYear} · finish by ${fmt(thisYearRow.deadline)}`)}
+          <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.35rem', fontWeight: 900, marginTop: '4px' }}>
+            {thisYearRow.chapters.length - thisYearDone} chapter{thisYearRow.chapters.length - thisYearDone === 1 ? '' : 's'} to go —{' '}
+            <span style={{ color: thisYearStatus === 'behind' ? '#dc2626' : '#0d9488' }}>{thisYearStatus === 'behind' ? 'a little behind the plan' : 'ahead of the plan'}</span>
+          </div>
+          {sub(thisYearStatus === 'behind' ? 'Keep up with lessons and homework each week to catch up.' : 'Great pace — keep it going.')}
+        </div>
+      )}
+
       {/* ── Current year progress ───────────────────────────────────── */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '14px', marginBottom: '22px' }}>
         <div style={card(true)}>
@@ -152,7 +184,7 @@ const LearningPathRoadmap = ({ profile }) => {
           <div>
             <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.2rem', color: '#1e1b4b', margin: 0 }}>Your path in {year}</h3>
             <div style={{ fontSize: '0.84rem', color: '#6d6a85', fontWeight: 600, marginTop: '2px' }}>
-              Finished chapters sit where you completed them; the rest are forecast from your pace.
+              Covered chapters come from your lesson records; the rest are forecast from your pace.
             </div>
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', fontSize: '0.74rem', fontWeight: 800, color: '#64748b' }}>
@@ -222,10 +254,13 @@ const LearningPathRoadmap = ({ profile }) => {
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontFamily: '"Outfit", sans-serif', fontWeight: 900, fontSize: '0.88rem', color: hue, lineHeight: 1.15 }}>{trackName(track)}</div>
                       <div style={{ fontSize: '0.66rem', fontWeight: 700, color: '#94a3b8', marginTop: '2px' }}>{doneCount} / {chapters.length} chapters</div>
+                      {textbookFor(track.year, track.course) && (
+                        <div style={{ fontSize: '0.6rem', fontWeight: 700, color: '#64748b', marginTop: '2px', lineHeight: 1.2 }}>{textbookFor(track.year, track.course)}</div>
+                      )}
                     </div>
                   }
                   todayPct={todayPct}
-                  height={56}
+                  height={textbookFor(track.year, track.course) ? 68 : 56}
                   grid
                   monthLines={MONTHS.map((_, i) => pos(Date.UTC(year, i, 1)))}
                 >
@@ -240,8 +275,10 @@ const LearningPathRoadmap = ({ profile }) => {
                       return (
                         <div key={`${it.chapter.id}-${k}`}>
                           <div
-                            title={`Ch ${it.chapter.idx + 1} · ${it.chapter.title}\n${it.state === 'done' ? (it.approx ? 'Completed (date not recorded)' : `Completed ${fmt(it.end - DAY)}`) : `Forecast ${fmt(it.start)} – ${fmt(it.end - DAY)}`}${pctText ? `\nMastery ${pctText}` : ''}`}
+                            className="lp-bar"
+                            title={`Ch ${it.chapter.idx + 1} · ${it.chapter.title}\n${it.state === 'done' ? (it.approx ? 'Completed (date not recorded)' : `Completed ${fmt(it.end - DAY)}`) : `Forecast ${fmt(it.start)} – ${fmt(it.end - DAY)}`}${pctText ? `\nCovered ${it.chapter.covered}/${it.chapter.total} topics` : ''}`}
                             style={{
+                              '--d': `${Math.min(it.chapter.idx, 20) * 45}ms`,
                               position: 'absolute', top: '6px', height: '26px', left: `${pos(p.start)}%`, width: `${w}%`,
                               background: st.bg, color: st.fg, borderRadius: '6px', boxSizing: 'border-box',
                               borderRight: '1.5px solid #fff', overflow: 'hidden', padding: '0 6px',
@@ -281,6 +318,11 @@ const LearningPathRoadmap = ({ profile }) => {
                       {`→ ${year + 1} · ${beyond.length + (lastIn && lastIn.end > yEnd ? 1 : 0)} more`}
                     </div>
                   )}
+                  {thisYearRow && track.year === `Year ${thisYearRow.schoolYear}` && thisYearRow.deadline < yEnd && (
+                    <div title={`Plan: finish Year ${thisYearRow.schoolYear} by ${fmt(thisYearRow.deadline)}`} style={{ position: 'absolute', top: '-2px', bottom: '-2px', left: `${pos(thisYearRow.deadline + DAY)}%`, borderLeft: '2px dashed #1e1b4b', zIndex: 2 }}>
+                      <span style={{ position: 'absolute', top: '-1px', left: '3px', fontSize: '0.58rem', fontWeight: 900, color: '#1e1b4b', whiteSpace: 'nowrap', background: '#fff', borderRadius: '4px', padding: '0 3px' }}>⚑ {fmt(thisYearRow.deadline)}</span>
+                    </div>
+                  )}
                   {forecast.earlier > 0 && (
                     <div style={{ position: 'absolute', left: '4px', top: '38px', fontSize: '0.62rem', fontWeight: 800, color: '#94a3b8' }}>
                       ← {forecast.earlier} done earlier
@@ -294,9 +336,53 @@ const LearningPathRoadmap = ({ profile }) => {
           </div>
         </div>
       </div>
+
+      {lanes.some((l) => l.latest) && (
+        <div style={{ marginTop: '14px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '12px' }}>
+          {lanes.filter((l) => l.latest).map(({ track, latest }) => (
+            <div key={track.key} style={{ ...card(false), padding: '14px 18px' }}>
+              {label(`${trackName(track)} · where we are`)}
+              <div style={{ fontWeight: 900, fontSize: '0.92rem', marginTop: '4px' }}>
+                Ch {latest.idx + 1} · {latest.title.replace(/^Chapter\s*\d+\s*[:.-]\s*/i, '')}
+              </div>
+              {sub(`${latest.covered}/${latest.total} topics covered · last lesson ${fmt(latest.last)}${latest.lastCodes.length ? ` (${latest.lastCodes.join(', ')})` : ''}`)}
+              {textbookFor(track.year, track.course) && <div style={{ fontSize: '0.72rem', fontWeight: 600, color: '#94a3b8', marginTop: '2px' }}>{textbookFor(track.year, track.course)}</div>}
+            </div>
+          ))}
+        </div>
+      )}
+
+      {hscPlan && (
+        <HscRoadmap
+          plan={hscPlan}
+          buildPlan={buildPlan}
+          deadlines={profile?.pathDeadlines || {}}
+          starts={profile?.pathStarts || {}}
+          isDone={isDone}
+          today={today}
+          paceDays={paceDays}
+          editable={editable}
+          onSave={onSaveDeadlines}
+        />
+      )}
+
+      {hscPlan && hscPlan.years.length > 1 && (
+        <details style={{ marginTop: '14px' }}>
+          <summary style={{ cursor: 'pointer', fontWeight: 800, color: '#6d28d9', fontSize: '0.85rem', padding: '6px 4px' }}>Chapters in each year</summary>
+          <HscPlan plan={hscPlan} coverageOf={coverageOf} />
+        </details>
+      )}
     </div>
   );
 };
+
+// This year's chapters slide in left to right, one after another (off with reduced motion).
+const LP_CSS = `
+@media (prefers-reduced-motion:no-preference){
+  .lp-bar{animation:lpIn .55s cubic-bezier(.22,1,.36,1) var(--d,0ms) both}
+}
+@keyframes lpIn{from{opacity:0;transform:translateX(-12px) scaleX(.85);transform-origin:left}to{opacity:1;transform:none}}
+`;
 
 /** One timeline lane: sticky label column + a relatively-positioned track with the today line. */
 const Lane = ({ label, children, todayPct, height, grid = false, monthLines = [], showTag = false }) => (

@@ -1,3 +1,5 @@
+import './utils/polyfills'
+import { applyTabletViewport } from './utils/tabletViewport'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { AuthProvider } from './context/AuthContext'
@@ -9,6 +11,9 @@ import { attemptAutoReload } from './utils/crashRecovery'
 import './utils/katexGlobal'
 import './index.css'
 import App from './App.jsx'
+import OfflineNotice from './components/OfflineNotice'
+import { workerUrl } from './utils/offlineAccess'
+import ErrorBoundary from './components/ErrorBoundary'
 
 // ErrorBoundary (components/ErrorBoundary.jsx) only catches errors thrown
 // during React's render/commit phase. A known crash signature — a stale
@@ -27,19 +32,25 @@ window.addEventListener('unhandledrejection', (event) => {
   attemptAutoReload(event?.reason?.message || event?.reason);
 });
 
+applyTabletViewport()
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    {/* Last resort: a crash outside the page boundaries (sidebar, pop-ups, providers) showed a blank white screen;
+        this shows the error and a Reload button instead. */}
+    <ErrorBoundary>
     <AuthProvider>
       <ProfileProvider>
         <StudyTimerProvider>
         <ToastProvider>
           <AdminFeedProvider>
             <App />
+            <OfflineNotice />
           </AdminFeedProvider>
         </ToastProvider>
         </StudyTimerProvider>
       </ProfileProvider>
     </AuthProvider>
+    </ErrorBoundary>
   </StrictMode>,
 )
 
@@ -47,7 +58,7 @@ createRoot(document.getElementById('root')).render(
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker
-      .register('/firebase-messaging-sw.js', { updateViaCache: 'none' })
+      .register(workerUrl(), { updateViaCache: 'none' })
       .then(registration => registration.update())
       .catch(err => {
         console.log('SW registration failed: ', err);

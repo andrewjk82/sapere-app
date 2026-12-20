@@ -1,3 +1,4 @@
+import PixelHero, { MyHero } from './hero/PixelHero';
 /**
  * FlameBuddy — floating coach in the bottom-right corner.
  * Visuals ported from flame_character_prototype.html.
@@ -5,14 +6,15 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { collection, doc, getDoc, getDocs, limit, orderBy, query, where } from 'firebase/firestore';
+import { collection, doc, getDoc, getDocs, limit, orderBy, query } from 'firebase/firestore';
 import { db } from '../firebase/config';
+import { subscribeStudentSessions } from '../services/studentSessionsService';
+import { hasRecentPractice, recentPracticeDay, recentPracticeList } from '../utils/recentPractice';
 import { localCache } from '../services/localCacheService';
 import { getDueCount } from '../utils/secretNote';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
 import {
   getCachedSessions,
-  setCachedSessions,
   pickNextSession,
   SESSIONS_CACHE_EVENT,
 } from '../utils/sessionsCache';
@@ -23,6 +25,9 @@ import {
   getCachedPoolQuestions,
   EXAM_PREP_NOTE_KIND,
 } from '../services/examPrepService';
+import { buildPageSpeech, PAGE_SPEECH_TABS } from '../utils/buddyPageSpeech';
+import ConceptSearch from './ConceptSearch';
+import { useProfile } from '../context/ProfileContext';
 import './FlameBuddy.css';
 
 /**
@@ -808,8 +813,8 @@ const buildInQuizSpeech = (firstName, seedBase, session = {}) => {
   if (mode === 'hint') {
     const hintText = formatHintForBubble(session.hintText);
     const openers = [
-      `${hey} — halfway on the clock. Here's a hint:`,
-      `Mid-timer tip${n ? ` for ${n}` : ''}:`,
+      `${hey} — here's a hint:`,
+      `A quick tip${n ? ` for ${n}` : ''}:`,
       `${hey}, try this:`,
     ];
     const opener = openers[Math.abs(Number(session.questionIndex) || 0) % openers.length];
@@ -1450,7 +1455,7 @@ function useTypewriter(msg, sub, active, msPerChar = 15) {
   return { msgOut, subOut, done, fullMsgLen: fullMsg.length, fullSubLen: fullSub.length };
 }
 
-function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mood = 'idle' }) {
+function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mood = 'idle', yearLevel = '' }) {
   const { msgOut, subOut, done, fullMsgLen, fullSubLen } = useTypewriter(msg, sub, true, 14);
   const typingMsg = !done && msgOut.length < fullMsgLen;
   const typingSub = !done && !typingMsg && Boolean(stripMdBold(sub));
@@ -1488,6 +1493,11 @@ function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mo
           )}
         </div>
       )}
+      {done && (
+        <div className="fb-bubble__ask" style={{ marginTop: 10 }}>
+          <ConceptSearch yearLevel={yearLevel} />
+        </div>
+      )}
     </div>
   );
 }
@@ -1499,138 +1509,28 @@ function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mo
  * is hidden (or alone on screen) to avoid duplicate SVG id clashes.
  */
 export function FlameBuddyAvatar({ mood = 'cheer', className = '' }) {
+  const isFlame = useProfile().profile?.avatar?.species === 'flame';
   return (
     <div className={`fb-stage fb-avatar-embed ${className}`.trim()} aria-hidden>
-      <div className={`fb-flame ${mood}`}>
-        <div className="fb-flame-wrap">
-          <div className="fb-aura" />
-          <div className="fb-ember fb-ember1" />
-          <div className="fb-ember fb-ember2" />
-          <div className="fb-ember fb-ember3" />
-          <FlameSvg idPrefix="" />
-          <div className="fb-sparkle fb-sparkle1" />
-          <div className="fb-sparkle fb-sparkle2" />
-          <div className="fb-sparkle fb-sparkle3" />
-          <div className="fb-face">
-            <div className="fb-eye fb-eyeL"><div className="fb-highlight" /></div>
-            <div className="fb-eye fb-eyeR"><div className="fb-highlight" /></div>
-            <div className="fb-mouth" />
-          </div>
-        </div>
-      </div>
+      <div className={`hero-buddy is-${mood}${isFlame ? ' hero-buddy--flame' : ''}`}><MyHero mood={mood} walkPet /></div>
       <div className="fb-shadow" />
     </div>
   );
 }
 
-function FlameSvg({ idPrefix = '' } = {}) {
-  const p = idPrefix;
-  return (
-    <svg viewBox="0 0 100 130" width="62" height="80" aria-hidden>
-      <defs>
-        <filter id={`${p}fb-softGlow`} x="-60%" y="-60%" width="220%" height="220%">
-          <feGaussianBlur stdDeviation="4.5" result="blur" />
-          <feMerge>
-            <feMergeNode in="blur" />
-          </feMerge>
-        </filter>
-        <linearGradient id={`${p}fb-outerGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#6E1A08" />
-          <stop offset="30%" stopColor="#C43D12" />
-          <stop offset="60%" stopColor="#F0872A" />
-          <stop offset="85%" stopColor="#FFC93C" />
-          <stop offset="100%" stopColor="#FFE9A8" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-innerGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#C43D12" />
-          <stop offset="40%" stopColor="#F0872A" />
-          <stop offset="70%" stopColor="#FFD24C" />
-          <stop offset="100%" stopColor="#FFFBEF" />
-        </linearGradient>
-        <radialGradient id={`${p}fb-sheenGrad`} cx="35%" cy="30%" r="45%">
-          <stop offset="0%" stopColor="rgba(255,255,255,0.55)" />
-          <stop offset="100%" stopColor="rgba(255,255,255,0)" />
-        </radialGradient>
-        <linearGradient id={`${p}fb-thinkOuterGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#061F3D" />
-          <stop offset="30%" stopColor="#0C3A66" />
-          <stop offset="60%" stopColor="#2E7FCC" />
-          <stop offset="100%" stopColor="#C7E8FF" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-thinkInnerGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#0C3A66" />
-          <stop offset="45%" stopColor="#2E7FCC" />
-          <stop offset="75%" stopColor="#8FCBFF" />
-          <stop offset="100%" stopColor="#F5FBFF" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-urgentOuterGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#4A0E0E" />
-          <stop offset="30%" stopColor="#8E1F1F" />
-          <stop offset="60%" stopColor="#D63838" />
-          <stop offset="100%" stopColor="#FFC7B0" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-urgentInnerGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#8E1F1F" />
-          <stop offset="45%" stopColor="#D63838" />
-          <stop offset="75%" stopColor="#FF8A65" />
-          <stop offset="100%" stopColor="#FFF0E6" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-cheerOuterGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#1F3D08" />
-          <stop offset="30%" stopColor="#3B6D11" />
-          <stop offset="60%" stopColor="#7CBF2E" />
-          <stop offset="100%" stopColor="#EFFAC0" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-cheerInnerGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#3B6D11" />
-          <stop offset="45%" stopColor="#7CBF2E" />
-          <stop offset="75%" stopColor="#C7EE7E" />
-          <stop offset="100%" stopColor="#FBFFEF" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-hintOuterGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#C99A1E" />
-          <stop offset="30%" stopColor="#F2C13B" />
-          <stop offset="60%" stopColor="#FFDE7A" />
-          <stop offset="100%" stopColor="#FFFCE8" />
-        </linearGradient>
-        <linearGradient id={`${p}fb-hintInnerGrad`} x1="0%" y1="100%" x2="0%" y2="0%">
-          <stop offset="0%" stopColor="#F2C13B" />
-          <stop offset="45%" stopColor="#FFE38A" />
-          <stop offset="100%" stopColor="#FFFFF6" />
-        </linearGradient>
-      </defs>
-      <g className="fb-glow" filter={`url(#${p}fb-softGlow)`} opacity="0.55">
-        <path className="fb-flamePath" fill={`url(#${p}fb-outerGrad)`} d="M30,40 C15.6,61 10,76.4 10,86 C10,97.1 18.3,110 30,110 C41.7,110 50,97.1 50,86 C50,76.4 44.4,61 30,40 Z" />
-        <path className="fb-flamePath" fill={`url(#${p}fb-outerGrad)`} d="M70,28 C55.6,54.4 50,73.8 50,85.8 C50,99.8 58.3,116 70,116 C81.7,116 90,99.8 90,85.8 C90,73.8 84.4,54.4 70,28 Z" />
-        <path className="fb-flamePath" fill={`url(#${p}fb-outerGrad)`} d="M50,6 C26,42 16,68 16,85 C16,105 30,126 50,126 C70,126 84,105 84,85 C84,68 74,42 50,6 Z" />
-      </g>
-      <g className="fb-outer">
-        <path className="fb-flamePath" fill={`url(#${p}fb-outerGrad)`} d="M30,40 C15.6,61 10,76.4 10,86 C10,97.1 18.3,110 30,110 C41.7,110 50,97.1 50,86 C50,76.4 44.4,61 30,40 Z" />
-        <path className="fb-flamePath" fill={`url(#${p}fb-outerGrad)`} d="M70,28 C55.6,54.4 50,73.8 50,85.8 C50,99.8 58.3,116 70,116 C81.7,116 90,99.8 90,85.8 C90,73.8 84.4,54.4 70,28 Z" />
-        <path className="fb-flamePath" fill={`url(#${p}fb-outerGrad)`} d="M50,6 C26,42 16,68 16,85 C16,105 30,126 50,126 C70,126 84,105 84,85 C84,68 74,42 50,6 Z" />
-      </g>
-      <g className="fb-inner">
-        <path className="fb-flamePath" fill={`url(#${p}fb-innerGrad)`} d="M50,44 C31.3,67.4 24,84.6 24,95.2 C24,107.6 34.8,122 50,122 C65.2,122 76,107.6 76,95.2 C76,84.6 68.7,67.4 50,44 Z" />
-      </g>
-      <ellipse cx="38" cy="75" rx="8" ry="14" fill={`url(#${p}fb-sheenGrad)`} opacity="0.6" />
-    </svg>
-  );
-}
-
-/**
- * @param {object} props
- * @param {string} props.uid
- * @param {object} [props.profile]
- * @param {string} [props.activeTab]
- * @param {(tab: string) => void} [props.setActiveTab]
- * @param {boolean} [props.hidden]
- */
 export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidden = false }) {
+  // Closest Daily Bingo line, from the dashboard card (DailyBingoCard).
+  const [bingoHint, setBingoHint] = useState(() => (typeof window !== 'undefined' ? window.__sapereBingoHint || null : null));
+  useEffect(() => {
+    const on = (e) => setBingoHint(e.detail || null);
+    window.addEventListener('sapere:bingo-hint', on);
+    return () => window.removeEventListener('sapere:bingo-hint', on);
+  }, []);
   const hour = useLocalHour();
-  const [tasks, setTasks] = useState({ dailyDone: false, calcDone: false, loaded: false });
+  const [legacyTasks, setTasks] = useState({ dailyDone: false, calcDone: false, loaded: false });
   const [nextSession, setNextSession] = useState(null);
   // Recent daily_stats for Challenge-tab performance briefing (topicStats only).
-  const [recentPerf, setRecentPerf] = useState([]);
+  const [legacyRecentPerf, setRecentPerf] = useState([]);
   // Exam Prep local snapshot for tab-specific coaching (IDB pool + localStorage).
   const [examPrepSnap, setExamPrepSnap] = useState(null);
   const [bubbleOpen, setBubbleOpen] = useState(false);
@@ -1660,6 +1560,24 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
 
   const calcEnabled = profile?.calculationEnabled !== false;
   const today = new Date().toLocaleDateString('en-CA');
+  // Today's task status and the recent-performance briefing come from the live profile's recentPractice summary
+  // (utils/recentPractice) when it exists — no daily_stats / calc_stats reads. Older profiles keep the reads below.
+  const usePracticeSummary = hasRecentPractice(profile);
+  const summaryTasks = useMemo(() => {
+    if (!usePracticeSummary) return null;
+    return {
+      dailyDone: recentPracticeDay(profile, 'daily', today)?.completed === true,
+      calcDone: !calcEnabled || recentPracticeDay(profile, 'calc', today)?.completed === true,
+      loaded: true,
+    };
+  }, [usePracticeSummary, profile, today, calcEnabled]);
+  const tasks = summaryTasks || legacyTasks;
+  const summaryRecentPerf = useMemo(() => (usePracticeSummary
+    ? recentPracticeList(profile, 'daily').slice(0, 7).map((e) => ({
+        id: e.id, score: e.score, total: e.total, topicStats: e.topicStats || null, answerResults: null,
+      }))
+    : null), [usePracticeSummary, profile]);
+  const recentPerf = summaryRecentPerf || legacyRecentPerf;
   const firstName = useMemo(() => studentFirstName(profile), [profile]);
   const unreadFeedback = Number(profile?.unreadFeedbackCount) || 0;
 
@@ -1721,7 +1639,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
 
   // Load today's completion (same cheap point-reads as old nudge cards).
   const refreshTasks = useCallback(async () => {
-    if (!uid) return;
+    if (!uid || usePracticeSummary) return;
     const cacheKey = `flame-buddy-tasks-${uid}`;
     const cached = localCache.get(cacheKey);
     if (cached?.date === today && cached.dailyDone && (cached.calcDone || !calcEnabled)) {
@@ -1742,7 +1660,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
       console.warn('[FlameBuddy] task status failed:', e?.code || e);
       setTasks((t) => ({ ...t, loaded: true }));
     }
-  }, [uid, today, calcEnabled]);
+  }, [uid, today, calcEnabled, usePracticeSummary]);
 
   useEffect(() => {
     refreshTasks();
@@ -1770,24 +1688,22 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
     };
     window.addEventListener(SESSIONS_CACHE_EVENT, onCacheUpdated);
 
-    let cancelled = false;
+    // One-shot bootstrap when nothing is cached: take the first answer of the shared, date-windowed sessions
+    // listener (free if Dashboard / Schedule already hold it), then let go — they keep the cache fresh.
+    let stopBootstrap = () => {};
     if (!getCachedSessions(uid)) {
-      (async () => {
-        try {
-          // One-shot bootstrap only. Schedule will keep the cache fresh thereafter.
-          const snap = await getDocs(query(collection(db, 'sessions'), where('studentId', '==', uid)));
-          if (cancelled) return;
-          const docs = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
-          setCachedSessions(uid, docs);
-          setNextSession(pickNextSession(docs));
-        } catch (e) {
-          console.warn('[FlameBuddy] session bootstrap failed:', e?.code || e);
-        }
-      })();
+      let done = false;
+      stopBootstrap = subscribeStudentSessions(uid, (docs) => {
+        if (done) return;
+        done = true;
+        setNextSession(pickNextSession(docs));
+        // Unsubscribing synchronously inside the callback would race the listener set being iterated.
+        setTimeout(() => stopBootstrap(), 0);
+      }, (e) => console.warn('[FlameBuddy] session bootstrap failed:', e?.code || e));
     }
 
     return () => {
-      cancelled = true;
+      stopBootstrap();
       window.removeEventListener(SESSIONS_CACHE_EVENT, onCacheUpdated);
     };
   }, [uid]);
@@ -1830,7 +1746,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
 
   // Recent performance for Challenge-tab briefing (last 7 daily_stats, slim fields).
   useEffect(() => {
-    if (!uid) return undefined;
+    if (!uid || usePracticeSummary) return undefined;
     // Load when opening Challenge, or once in the background after arrive.
     if (activeTab !== 'Challenge' && recentPerf.length > 0) return undefined;
 
@@ -1879,7 +1795,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
       }
     })();
     return () => { cancelled = true; };
-  }, [uid, today, activeTab, recentPerf.length]);
+  }, [uid, today, activeTab, recentPerf.length, usePracticeSummary]);
 
   // Cheer when daily practice completes (task flags + legacy short cheer).
   useEffect(() => {
@@ -2153,9 +2069,35 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
       });
     }
 
+    // Other pages: one real fact for that page (coins, next lesson, feedback, where they left off).
+    const pageCtx = { name: firstName, profile, nextSession, unreadFeedback, dueNotes, uid };
+    if (PAGE_SPEECH_TABS.has(activeTab)) {
+      const page = buildPageSpeech(activeTab, pageCtx, rotateSeed);
+      if (page) return page;
+    }
+
     // Dashboard (and other tabs): time-escalating practice coaching.
     const needDaily = !tasks.dailyDone;
     const needCalc = calcEnabled && !tasks.calcDone;
+    // Daily Bingo: the closest line, said by the buddy instead of a list on the card.
+    const bingoOn = activeTab === 'Dashboard' && bingoHint?.line && bingoHint.left?.length;
+    const bingoFinishes = (id) => bingoOn && bingoHint.left.length === 1 && bingoHint.left[0].id === id;
+    const bingoTail = (id) => (bingoFinishes(id) ? ` Bonus: it finishes your ${bingoHint.line} for +20 coins!` : '');
+
+    if (!needDaily && !needCalc && bingoOn) {
+      const names = bingoHint.left.map((c) => c.title);
+      const one = names.length === 1;
+      return {
+        mood: one ? 'cheer' : 'hint',
+        eyebrow: 'Bingo',
+        msg: one
+          ? `${firstName ? `${firstName}, your` : 'Your'} ${bingoHint.line} is 1 away — just ${names[0]}!`
+          : `${bingoHint.line}: ${names.length} to go — ${names.join(' and ')}.`,
+        sub: `Every line you finish is +20 coins.${bingoHint.won ? ` ${bingoHint.won} line${bingoHint.won === 1 ? '' : 's'} done today already!` : ''}`,
+        cta: null,
+        key: `bingo-${today}-${bingoHint.line}-${names.join('|')}-${speechEpoch}`,
+      };
+    }
 
     if (!needDaily && !needCalc) {
       if (dueNotes > 0) {
@@ -2173,6 +2115,10 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
           cta: { label: 'Take a peek', tab: 'Challenge' },
           key: `note-${today}-${dueNotes}-${speechEpoch}`,
         };
+      }
+      if (activeTab === 'Dashboard') {
+        const fact = buildPageSpeech('Dashboard', pageCtx, rotateSeed);
+        if (fact) return fact;
       }
       const line = pickLine(COPY.bothDone, `${rotateSeed}-done`, firstName);
       return {
@@ -2193,7 +2139,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
         mood: pack.mood,
         eyebrow: stage >= 5 ? 'Almost midnight' : stage >= 3 ? 'Evening check-in' : 'Daily Practice',
         msg: line.msg,
-        sub: line.sub,
+        sub: `${line.sub}${bingoTail('daily')}`,
         cta: { label: 'Start practice', tab: 'Challenge' },
         key: `daily-${today}-${stage}-${slot}-${speechEpoch}`,
       };
@@ -2206,11 +2152,11 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
       mood: pack.mood,
       eyebrow: stage >= 5 ? 'Sprint — last call' : 'Daily Calculation',
       msg: line.msg,
-      sub: line.sub,
+      sub: `${line.sub}${bingoTail('calc')}`,
       cta: { label: 'Start sprint', tab: 'Challenge' },
       key: `calc-${today}-${stage}-${slot}-${speechEpoch}`,
     };
-  }, [cheerUntil, resultCoach, quizSession, tasks, calcEnabled, dueNotes, stage, today, activeTab, nextSession, uid, firstName, recentPerf, unreadFeedback, hour, speechEpoch, examPrepSnap, profile?.examPrepEnabled]);
+  }, [cheerUntil, resultCoach, quizSession, tasks, calcEnabled, dueNotes, stage, today, activeTab, nextSession, uid, firstName, recentPerf, unreadFeedback, hour, speechEpoch, examPrepSnap, profile, bingoHint]);
 
   // Auto-open bubble when situation key changes (new day / tab / urgency / complete).
   // Challenge tab is allowed — that is where the performance briefing lives.
@@ -2237,7 +2183,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
     <div
       className={`fb-root ${phaseClass}`}
       role="complementary"
-      aria-label="Flame coach"
+      aria-label="Your hero buddy"
     >
       <div className="fb-burst" aria-hidden />
       {showBubble && (
@@ -2279,6 +2225,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
             if (situation.key?.startsWith('result-')) setResultCoach(null);
           }}
           onHide={handleFlameHide}
+          yearLevel={profile?.year || ''}
         />
       )}
 
@@ -2317,7 +2264,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
         }}
       >
         <div
-          className={`fb-flame ${mood}`}
+          className="fb-flame fb-flame--hero"
           onAnimationEnd={(e) => {
             if (e.animationName === 'fb-tap-bounce') {
               e.stopPropagation();
@@ -2325,20 +2272,8 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
             }
           }}
         >
-          <div className="fb-flame-wrap">
-            <div className="fb-aura" />
-            <div className="fb-ember fb-ember1" />
-            <div className="fb-ember fb-ember2" />
-            <div className="fb-ember fb-ember3" />
-            <FlameSvg />
-            <div className="fb-sparkle fb-sparkle1" />
-            <div className="fb-sparkle fb-sparkle2" />
-            <div className="fb-sparkle fb-sparkle3" />
-            <div className="fb-face">
-              <div className="fb-eye fb-eyeL"><div className="fb-highlight" /></div>
-              <div className="fb-eye fb-eyeR"><div className="fb-highlight" /></div>
-              <div className="fb-mouth" />
-            </div>
+          <div className={`hero-buddy is-${mood}${profile?.avatar?.species === 'flame' ? ' hero-buddy--flame' : ''}`}>
+            <PixelHero config={profile?.avatar} mood={mood} blinking walkPet />
           </div>
         </div>
         <div className="fb-shadow" />

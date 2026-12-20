@@ -1,7 +1,9 @@
+import { packReport } from '../../utils/packReport';
 import { useState, useRef, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, CheckCircle2, XCircle, ArrowLeft, ArrowRight, Lightbulb, MessageCircle, Flag, PenLine, GraduationCap } from 'lucide-react';
-import { collection, addDoc, serverTimestamp, doc, getDoc } from 'firebase/firestore';
+import { collection, serverTimestamp, doc, getDoc } from 'firebase/firestore';
+import { writeWithMedia } from '../../utils/submissionMedia';
 import { db } from '../../firebase/config';
 import { useAuth } from '../../context/AuthContext';
 import MathView from '../MathView';
@@ -52,6 +54,7 @@ const ChallengeReviewView = ({
   statColName = null,
   sessionId = null,
   disableReport = false,
+  noteTitle = "Student's note",   // heading of the note under each question (a teacher's mistake review uses it for where the question came from)
 }) => {
   const [idx, setIdx] = useState(() => Math.min(Math.max(0, startIdx), Math.max(0, questions.length - 1)));
   const padRef = useRef(null);
@@ -98,7 +101,7 @@ const ChallengeReviewView = ({
       sketchDataUrl = hadPages ? null : (reportImages[0] || null);
       workingOutPages = hadPages ? reportImages : [];
 
-      await withTimeout(addDoc(collection(db, 'reports'), {
+      await withTimeout(writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user?.uid || '',
         studentName: user?.displayName || user?.email || 'Student',
         questionId: reportQ.id || '',
@@ -130,7 +133,7 @@ const ChallengeReviewView = ({
         message: reportMessage,
         status: 'open',
         createdAt: serverTimestamp(),
-      }), REPORT_SEND_TIMEOUT_MS);
+      })), REPORT_SEND_TIMEOUT_MS);
       setReportedIdxs(prev => new Set([...prev, reportingIdx]));
       setReportingIdx(null);
       setReportMessage('');
@@ -394,8 +397,10 @@ const ChallengeReviewView = ({
                 const sqKey = sq.id || sIdx;
                 const rawSqAns = typeof studentRaw === 'object' && studentRaw !== null ? studentRaw[sqKey] : '';
                 const sqAnsText = formatStudentAnswer(sq, rawSqAns);
-                const isSqCorrect = answersMatch(sqAnsText || '', sq.answer);
-                const showCorrect = !isSqCorrect && sq.answer;
+                const sqCorrectText = getCorrectAnswerText(sq);
+                // A review built from a graded test supplies per-part results; otherwise compare the answer text.
+                const isSqCorrect = Array.isArray(result?.partCorrect) ? result.partCorrect[sIdx] === true : answersMatch(sqAnsText || '', sqCorrectText || sq.answer);
+                const showCorrect = !isSqCorrect && (sqCorrectText || sq.answer);
                 
                 return (
                   <div key={sqKey} style={{ padding: '20px 22px', borderRadius: '20px', background: '#fff', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.02)' }}>
@@ -422,7 +427,7 @@ const ChallengeReviewView = ({
                       <div style={{ padding: '12px 14px', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', alignItems: 'center', gap: '8px' }}>
                         <CheckCircle2 size={16} color="#10b981" />
                         <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#065f46', textTransform: 'uppercase', marginRight: '6px' }}>Correct answer:</span>
-                        <MathView content={wrapMath(String(sq.answer))} style={{ color: '#065f46', fontWeight: 600, fontSize: '0.92rem' }} />
+                        <MathView content={wrapMath(String(sqCorrectText || sq.answer))} style={{ color: '#065f46', fontWeight: 600, fontSize: '0.92rem' }} />
                       </div>
                     )}
                   </div>
@@ -440,8 +445,13 @@ const ChallengeReviewView = ({
                       ? <CheckCircle2 size={20} color="#10b981" />
                       : <XCircle size={20} color="#ef4444" />}
                   <span style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: statusBadge.text }}>
-                    Your answer
+                    {result?.attempts ? 'Your first answer' : 'Your answer'}
                   </span>
+                  {result?.solvedOnAttempt === 2 && (
+                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#92400e', background: '#fef3c7', padding: '3px 9px', borderRadius: '999px' }}>
+                      Solved on the 2nd try: half points
+                    </span>
+                  )}
                 </div>
                 {q.type === 'interactive_grid' ? (
                   Array.isArray(studentRaw) && studentRaw.length > 0 ? (
@@ -551,7 +561,7 @@ const ChallengeReviewView = ({
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px', color: '#7c3aed' }}>
                 <MessageCircle size={18} />
                 <span style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase' }}>
-                  Student's note
+                  {noteTitle}
                 </span>
               </div>
               <p style={{ margin: 0, color: '#4c1d95', fontWeight: 600, fontSize: '0.95rem', lineHeight: 1.55, whiteSpace: 'pre-wrap' }}>
@@ -624,6 +634,8 @@ const ChallengeReviewView = ({
                     borderRadius: '999px',
                     background: i === idx
                       ? '#7c3aed'
+                      : answerResults[i]?.solvedOnAttempt === 2
+                        ? '#fcd34d'
                       : answerResults[i]?.correct === true
                         ? '#86efac'
                         : answerResults[i]?.correct === false

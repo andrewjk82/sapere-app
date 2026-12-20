@@ -102,7 +102,7 @@
           ],
           "answer": 1,
           "hint": "Substitute x = -2 and y = 5 into the equations and verify if they are true.",
-          "solution": "Substituting \\( x = -2 \\) and \\( y = 5 \\) into the equations: \n\\( -2 + 5 = 3 \neq 4 \\) (False).\nSince the first equation is not satisfied, the point is not a solution.",
+          "solution": "Substituting \\( x = -2 \\) and \\( y = 5 \\) into the equations: \n\\( -2 + 5 = 3 \\neq 4 \\) (False).\nSince the first equation is not satisfied, the point is not a solution.",
           "steps": [
             {
               "explain": "Substitute \\( x = -2 \\) and \\( y = 5 \\) into the first equation.",
@@ -4109,6 +4109,45 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "nsbhs11-y9-yr-q6-c",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(y = x - 10\\) and \\(x - 3y = 6\\).",
+          "options": [
+            "\\(x = 12, \\; y = 2\\)",
+            "\\(x = 6, \\; y = -4\\)",
+            "\\(x = 18, \\; y = 8\\)",
+            "\\(x = -12, \\; y = -22\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(y = x - 10\\) directly into \\(x - 3y = 6\\) (keeping brackets around \\(x - 10\\)).",
+          "keyPoints": [
+            {
+              "text": "y = x - 10",
+              "note": "Substitute into x - 3y = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = x - 10\\) into the second equation \\(x - 3y = 6\\).",
+              "work": "\\(x - 3(x - 10) = 6\\)"
+            },
+            {
+              "explain": "Expand the bracket (watching the negative sign) and collect like terms.",
+              "work": "\\(x - 3x + 30 = 6 \\implies -2x + 30 = 6\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\).",
+              "work": "\\(2x = 24 \\implies x = 12\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 12\\) back into \\(y = x - 10\\).",
+              "work": "\\(y = 12 - 10 = 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4250,24 +4289,24 @@
           "solution": "Add the two equations to eliminate \\( y \\):\n\\( (3x - y) + (4x + y) = 5 + 16 \\implies 7x = 21 \\implies x = 3 \\).\nSubstitute \\( x = 3 \\) into the second equation:\n\\( 4(3) + y = 16 \\implies 12 + y = 16 \\implies y = 4 \\).\nThus, \\( x = 3, \\; y = 4 \\).",
           "steps": [
             {
-              "explain": "Step 1: Label the given equations.",
+              "explain": "Label the two equations. The \\(y\\) terms are \\(-y\\) and \\(+y\\), so adding will eliminate \\(y\\).",
               "work": "Equation (1): \\(3x - y = 5\\)<br>Equation (2): \\(4x + y = 16\\)"
             },
             {
-              "explain": "Step 2: Add the equations to eliminate \\(y\\).",
-              "work": "\\((3x - y = 5) + (4x + y = 16)\\)"
+              "explain": "Add the left sides and add the right sides.",
+              "work": "\\((3x - y) + (4x + y) = 5 + 16\\)<br>\\(7x = 21\\)"
             },
             {
-              "explain": "Step 3: Solve the resulting equation for \\(x\\).",
-              "work": "\\(7x = 21 \\implies x = 3\\)"
+              "explain": "Divide both sides by 7 to find \\(x\\).",
+              "work": "\\(x = 3\\)"
             },
             {
-              "explain": "Step 4: Substitute \\(x = 3\\) into Equation (1) to solve for \\(y\\).",
-              "work": "\\(3(3) - y = 5\\) \\(\\implies y = 4\\)"
+              "explain": "Substitute \\(x = 3\\) into Equation (1) to find \\(y\\).",
+              "work": "\\(3(3) - y = 5\\)<br>\\(9 - y = 5 \\Rightarrow y = 4\\)"
             },
             {
-              "explain": "Step 5: State the final solution.",
-              "work": "\\(x = 3, \\; y = 4\\)"
+              "explain": "State the solution. Check in Equation (2): \\(4(3) + 4 = 16\\) ✓",
+              "work": "\\(x = 3,; y = 4\\)"
             }
           ],
           "timeLimit": 90,
@@ -5605,28 +5644,24 @@
           "solution": "Multiply the first equation by 2:\n\\( 2x - 4y = 2 \\).\nSubtract this from the second equation:\n\\( (3x - 4y) - (2x - 4y) = 5 - 2 \\implies x = 3 \\).\nSubstitute \\( x = 3 \\) into the first equation:\n\\( 3 - 2y = 1 \\implies 2y = 2 \\implies y = 1 \\).\nThus, \\( x = 3, \\; y = 1 \\).",
           "steps": [
             {
-              "explain": "Step 1: Label the given equations.",
+              "explain": "Label the two equations.",
               "work": "Equation (1): \\(x - 2y = 1\\)<br>Equation (2): \\(3x - 4y = 5\\)"
             },
             {
-              "explain": "Step 2: Multiply to align the coefficients.",
-              "work": "Multiply Equation (1) by 3: \\(3x - 6y = 3\\)"
+              "explain": "Multiply Equation (1) by 2 so the \\(y\\)-coefficients match (both \\(-4y\\)).",
+              "work": "\\(2x - 4y = 2\\)  (call this Equation (3))"
             },
             {
-              "explain": "Step 3: Subtract the equations to eliminate \\(x\\).",
-              "work": "\\((3x - 4y = 5) - (3x - 6y = 3)\\)"
+              "explain": "Subtract Equation (3) from Equation (2). The \\(y\\) terms cancel.",
+              "work": "\\((3x - 4y) - (2x - 4y) = 5 - 2\\)<br>\\(x = 3\\)"
             },
             {
-              "explain": "Step 4: Solve the resulting equation for \\(y\\).",
-              "work": "\\(2y = 2 \\implies y = 1\\)"
+              "explain": "Substitute \\(x = 3\\) into Equation (1) to find \\(y\\).",
+              "work": "\\(3 - 2y = 1\\)<br>\\(2y = 2 \\Rightarrow y = 1\\)"
             },
             {
-              "explain": "Step 5: Substitute \\(y = 1\\) into Equation (1) to solve for \\(x\\).",
-              "work": "\\(x - 2(1) = 1\\) \\(\\implies x = 3\\)"
-            },
-            {
-              "explain": "Step 6: State the final solution.",
-              "work": "\\(x = 3, \\; y = 1\\)"
+              "explain": "State the solution. Check in Equation (2): \\(3(3) - 4(1) = 5\\) ✓",
+              "work": "\\(x = 3,; y = 1\\)"
             }
           ],
           "timeLimit": 90,
@@ -6854,6 +6889,337 @@
             "marks": 3,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "nsbhs2018-y9-q4e",
+          "difficulty": "medium",
+          "stem": "Solve the simultaneous equations \\(2x-3y=0\\) and \\(5x+2y=1\\).",
+          "hint": "Eliminate y by making its coefficients −6 and +6, or use substitution from the first equation.",
+          "steps": [
+            {
+              "explain": "Multiply the first equation by 2 and the second by 3 so the y coefficients cancel when added.",
+              "work": "\\(4x-6y=0;\\qquad15x+6y=3\\)"
+            },
+            {
+              "explain": "Add the equations and solve for x.",
+              "work": "\\(19x=3\\Rightarrow x=\\frac3{19}\\)"
+            },
+            {
+              "explain": "Substitute x into 2x−3y=0 and solve for y.",
+              "work": "\\(\\frac6{19}-3y=0\\Rightarrow y=\\frac2{19}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Solve the simultaneous equations \\(2x-3y=0\\) and \\(5x+2y=1\\).",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\(x=\\frac3{19},\\ y=\\frac2{19}\\)",
+            "\\(x=\\frac2{19},\\ y=\\frac3{19}\\)",
+            "\\(x=\\frac3{11},\\ y=\\frac2{11}\\)",
+            "\\(x=\\frac{19}{3},\\ y=\\frac{19}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "nsbhs17-y9-yr-q1d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the simultaneous equations: \\(2x + 5y = 16\\) and \\(10x - 3y = -4\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{2}, \\; y = 3\\)",
+            "\\(x = 3, \\; y = \\dfrac{1}{2}\\)",
+            "\\(x = -\\dfrac{1}{2}, \\; y = 3\\)",
+            "\\(x = 2, \\; y = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(5\\) to get \\(10x + 25y = 80\\), then subtract the second equation to eliminate \\(x\\)!",
+          "keyPoints": [
+            {
+              "text": "simultaneous equations",
+              "note": "5×(1) − (2) gives 28y = 84 → y = 3 → x = 1/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply equation (1) by \\(5\\) so the \\(x\\)-coefficients match: \\(10x + 25y = 80\\).",
+              "work": "\\(10x + 25y = 80 \\quad (3)\\)"
+            },
+            {
+              "explain": "Subtract equation (2) (\\(10x - 3y = -4\\)) from equation (3): \\(25y - (-3y) = 80 - (-4)\\).",
+              "work": "\\(28y = 84 \\implies y = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 3\\) back into equation (1): \\(2x + 5(3) = 16 \\implies 2x = 1 \\implies x = \\dfrac{1}{2}\\).",
+              "work": "\\(2x + 15 = 16 \\implies x = \\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Check in equation (2): \\(10(\\tfrac{1}{2}) - 3(3) = 5 - 9 = -4\\). Exact!",
+              "work": "\\(x = \\dfrac{1}{2}, \\; y = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q2",
+          "type": "mc",
+          "stem": "Solve simultaneously the equations \\(2x - 3y = 5\\) and \\(5x + 2y = -16\\).",
+          "options": [
+            "\\(x = 2,\\; y = -3\\)",
+            "\\(x = -2,\\; y = 3\\)",
+            "\\(x = -3,\\; y = -2\\)",
+            "\\(x = -2,\\; y = -3\\)"
+          ],
+          "answer": 3,
+          "hint": "Eliminate \\(y\\) by multiplying the first equation by \\(2\\) and the second equation by \\(3\\) so the \\(y\\)-coefficients become \\(-6y\\) and \\(+6y\\), then add.",
+          "keyPoints": [
+            {
+              "text": "2x - 3y = 5",
+              "note": "Eliminate \\(y\\) by multiplying the first equation by \\(2\\) and the second equation by \\(3\\) so the \\(y\\)-coefficients become \\(-6y\\) and \\(+6y\\), then add."
+            },
+            {
+              "text": "5x + 2y = -16",
+              "note": "Key step: Add the two scaled equations to eliminate \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale both equations to match the \\(y\\)-coefficients",
+              "work": "\\(2 \\times (1): 4x - 6y = 10\\). \\(3 \\times (2): 15x + 6y = -48\\)."
+            },
+            {
+              "explain": "Add the two scaled equations to eliminate \\(y\\)",
+              "work": "\\((4x + 15x) + (-6y + 6y) = 10 + (-48) \\implies 19x = -38\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(x = \\frac{-38}{19} = -2\\)."
+            },
+            {
+              "explain": "Substitute \\(x = -2\\) into equation (1) to find \\(y\\)",
+              "work": "\\(2(-2) - 3y = 5 \\implies -4 - 3y = 5 \\implies -3y = 9 \\implies y = -3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7d",
+          "type": "mc",
+          "stem": "Solve the pair of simultaneous equations \\(3x + 4y = 5\\) and \\(2x + 7y = 12\\).",
+          "options": [
+            "\\(x = -1,\\; y = 2\\)",
+            "\\(x = 1,\\; y = 2\\)",
+            "\\(x = -1,\\; y = -2\\)",
+            "\\(x = 2,\\; y = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(2\\) and the second by \\(3\\) to match \\(6x\\), subtract to eliminate \\(x\\) and find \\(y\\), then substitute back to find \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "3x + 4y = 5",
+              "note": "Multiply the first equation by \\(2\\) and the second by \\(3\\) to match \\(6x\\), subtract to eliminate \\(x\\) and find \\(y\\), then substitute back to find \\(x\\)."
+            },
+            {
+              "text": "2x + 7y = 12",
+              "note": "Key step: Subtract to eliminate \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale both equations to get \\(6x\\)",
+              "work": "\\(2 \\times (1): 6x + 8y = 10\\). \\(3 \\times (2): 6x + 21y = 36\\)."
+            },
+            {
+              "explain": "Subtract to eliminate \\(x\\)",
+              "work": "\\((6x + 21y) - (6x + 8y) = 36 - 10 \\implies 13y = 26\\)."
+            },
+            {
+              "explain": "Solve for \\(y\\)",
+              "work": "\\(y = 2\\)."
+            },
+            {
+              "explain": "Substitute \\(y = 2\\) into \\(3x + 4y = 5\\)",
+              "work": "\\(3x + 8 = 5 \\implies 3x = -3 \\implies x = -1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5c",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(3x - 2y = 4\\) and \\(2x + 3y = 10\\).",
+          "options": [
+            "\\(x = \\frac{32}{13},\\ y = \\frac{22}{13}\\)",
+            "\\(x = \\frac{22}{13},\\ y = \\frac{32}{13}\\)",
+            "\\(x = 2,\\ y = 1\\)",
+            "\\(x = \\frac{32}{13},\\ y = -\\frac{22}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply equation (1) by \\(2\\) and equation (2) by \\(3\\) so both have \\(6x\\), then subtract to find \\(13y = 22\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 2y = 4",
+              "note": "Multiply by \\(2\\) to get \\(6x - 4y = 8\\)."
+            },
+            {
+              "text": "2x + 3y = 10",
+              "note": "Multiply by \\(3\\) to get \\(6x + 9y = 30\\), then subtract."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply (1) by \\(2\\) and (2) by \\(3\\) to match the \\(x\\)-coefficients at \\(6x\\).",
+              "work": "(3) \\(6x - 4y = 8\\); (4) \\(6x + 9y = 30\\)."
+            },
+            {
+              "explain": "Subtract equation (3) from equation (4) to eliminate \\(x\\).",
+              "work": "\\((6x + 9y) - (6x - 4y) = 30 - 8 \\implies 13y = 22 \\implies y = \\frac{22}{13}\\)"
+            },
+            {
+              "explain": "Substitute \\(y = \\frac{22}{13}\\) back into equation (1) to solve for \\(x\\).",
+              "work": "\\(3x - 2\\left(\\frac{22}{13}\\right) = 4 \\implies 3x = 4 + \\frac{44}{13} = \\frac{52 + 44}{13} = \\frac{96}{13}\\)"
+            },
+            {
+              "explain": "Divide by \\(3\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{96}{3 \\times 13} = \\frac{32}{13}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4d",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(x + 2y = 5\\) and \\(3x - 2y = 7\\).",
+          "options": [
+            "\\(x = 3,\\ y = 1\\)",
+            "\\(x = 1,\\ y = 3\\)",
+            "\\(x = 3,\\ y = -1\\)",
+            "\\(x = 2,\\ y = 1.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice \\(+2y\\) and \\(-2y\\) have opposite signs! Add the two equations directly to eliminate \\(y\\) immediately.",
+          "keyPoints": [
+            {
+              "text": "x + 2y = 5",
+              "note": "Adding the two equations cancels \\(+2y\\) and \\(-2y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(y\\).",
+              "work": "\\((x + 2y) + (3x - 2y) = 5 + 7 \\implies 4x = 12\\)"
+            },
+            {
+              "explain": "Divide by \\(4\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{12}{4} = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 3\\) into equation (1) to find \\(y\\).",
+              "work": "\\(3 + 2y = 5 \\implies 2y = 2 \\implies y = 1\\)"
+            },
+            {
+              "explain": "Check in equation (2): \\(3(3) - 2(1) = 9 - 2 = 7\\).",
+              "work": "\\(x = 3,\\ y = 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q3",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(x + 2y = 4\\) and \\(3x + 14y = 36\\).",
+          "options": [
+            "\\(x = -2, \\; y = 3\\)",
+            "\\(x = 2, \\; y = 1\\)",
+            "\\(x = -4, \\; y = 4\\)",
+            "\\(x = 3, \\; y = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(3\\) to get \\(3x + 6y = 12\\), then subtract it from the second equation to eliminate \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "x + 2y = 4",
+              "note": "Multiply by 3 to match the 3x in the second equation."
+            },
+            {
+              "text": "3x + 14y = 36",
+              "note": "Subtract 3x + 6y = 12 to get 8y = 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply equation (1) by \\(3\\) so the \\(x\\)-coefficients match.",
+              "work": "\\(3(x + 2y) = 3(4) \\implies 3x + 6y = 12\\)"
+            },
+            {
+              "explain": "Subtract \\(3x + 6y = 12\\) from \\(3x + 14y = 36\\) to eliminate \\(x\\).",
+              "work": "\\((3x + 14y) - (3x + 6y) = 36 - 12 \\implies 8y = 24\\)"
+            },
+            {
+              "explain": "Divide by \\(8\\) to find \\(y\\).",
+              "work": "\\(y = \\frac{24}{8} = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 3\\) into \\(x + 2y = 4\\) to find \\(x\\).",
+              "work": "\\(x + 2(3) = 4 \\implies x = 4 - 6 = -2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sj-q2",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(\\dfrac{1}{x} + \\dfrac{1}{y} = 10\\) and \\(\\dfrac{1}{x} - \\dfrac{1}{y} = -6\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{2}, \\; y = \\dfrac{1}{8}\\)",
+            "\\(x = 2, \\; y = 8\\)",
+            "\\(x = \\dfrac{1}{8}, \\; y = \\dfrac{1}{2}\\)",
+            "\\(x = -\\dfrac{1}{2}, \\; y = \\dfrac{1}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the two equations directly to eliminate \\(\\frac{1}{y}\\) and find \\(\\frac{1}{x}\\), then take reciprocals.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{x} + \\dfrac{1}{y} = 10",
+              "note": "Treat 1/x and 1/y as the two unknowns."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(\\frac{1}{y}\\).",
+              "work": "\\(\\left(\\frac{1}{x} + \\frac{1}{y}\\right) + \\left(\\frac{1}{x} - \\frac{1}{y}\\right) = 10 + (-6)\\)"
+            },
+            {
+              "explain": "Simplify and solve for \\(x\\).",
+              "work": "\\(\\frac{2}{x} = 4 \\implies x = \\frac{2}{4} = \\frac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\frac{1}{x} = 2\\) into equation (1) to find \\(\\frac{1}{y}\\).",
+              "work": "\\(2 + \\frac{1}{y} = 10 \\implies \\frac{1}{y} = 8\\)"
+            },
+            {
+              "explain": "Take the reciprocal to find \\(y\\).",
+              "work": "\\(x = \\frac{1}{2}, \\quad y = \\frac{1}{8}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8009,6 +8375,217 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5d",
+          "type": "mc",
+          "stem": "A mathematics test had \\(20\\) questions. Some questions are worth \\(2\\) marks, whilst others were worth \\(3\\) marks. The test had a total of \\(52\\) marks. How many of each type of question were in the test?",
+          "options": [
+            "\\(8\\) two-mark questions and \\(12\\) three-mark questions",
+            "\\(12\\) two-mark questions and \\(8\\) three-mark questions",
+            "\\(10\\) two-mark questions and \\(10\\) three-mark questions",
+            "\\(6\\) two-mark questions and \\(14\\) three-mark questions"
+          ],
+          "answer": 0,
+          "hint": "Let \\(x\\) be the number of \\(2\\)-mark questions and \\(y\\) be the number of \\(3\\)-mark questions: \\(x + y = 20\\) and \\(2x + 3y = 52\\).",
+          "keyPoints": [
+            {
+              "text": "20\\) questions",
+              "note": "First equation: \\(x + y = 20\\)."
+            },
+            {
+              "text": "total of \\(52\\) marks",
+              "note": "Second equation: \\(2x + 3y = 52\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define variables and write the two simultaneous equations.",
+              "work": "Let \\(x =\\) number of 2-mark questions, \\(y =\\) number of 3-mark questions. (1) \\(x + y = 20\\); (2) \\(2x + 3y = 52\\)."
+            },
+            {
+              "explain": "Multiply equation (1) by \\(2\\) to match the \\(2x\\) term.",
+              "work": "(3) \\(2x + 2y = 40\\)."
+            },
+            {
+              "explain": "Subtract equation (3) from equation (2) to find \\(y\\).",
+              "work": "\\((2x + 3y) - (2x + 2y) = 52 - 40 \\implies y = 12\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 12\\) into (1) to find \\(x\\), and verify the total marks.",
+              "work": "\\(x = 20 - 12 = 8\\). Check: \\(8(2) + 12(3) = 16 + 36 = 52\\) marks."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9b",
+          "type": "mc",
+          "stem": "The value of a certain fraction becomes \\(\\frac{1}{5}\\) when \\(1\\) is added to the numerator. If \\(1\\) is subtracted from the denominator, it becomes \\(\\frac{1}{7}\\). What is the value of this fraction?",
+          "options": [
+            "\\(\\frac{2}{15}\\)",
+            "\\(\\frac{3}{20}\\)",
+            "\\(\\frac{1}{8}\\)",
+            "\\(\\frac{2}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the fraction be \\(\\frac{x}{y}\\). Set up two equations: \\(\\frac{x + 1}{y} = \\frac{1}{5} \\implies y = 5x + 5\\) and \\(\\frac{x}{y - 1} = \\frac{1}{7} \\implies y = 7x + 1\\).",
+          "keyPoints": [
+            {
+              "text": "value of this fraction",
+              "note": "Equate the two expressions for \\(y\\): \\(5x + 5 = 7x + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the fraction be \\(\\frac{x}{y}\\) and translate both sentences into equations.",
+              "work": "(1) \\(\\frac{x + 1}{y} = \\frac{1}{5} \\implies y = 5x + 5\\); (2) \\(\\frac{x}{y - 1} = \\frac{1}{7} \\implies y - 1 = 7x \\implies y = 7x + 1\\)."
+            },
+            {
+              "explain": "Equate the two expressions for \\(y\\) and solve for \\(x\\).",
+              "work": "\\(5x + 5 = 7x + 1 \\implies 4 = 2x \\implies x = 2\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 2\\) to find \\(y\\).",
+              "work": "\\(y = 5(2) + 5 = 15\\)"
+            },
+            {
+              "explain": "Write the fraction and check both conditions.",
+              "work": "\\(\\frac{2}{15}\\). Check: \\(\\frac{2+1}{15} = \\frac{3}{15} = \\frac{1}{5}\\) and \\(\\frac{2}{15-1} = \\frac{2}{14} = \\frac{1}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q4i",
+          "type": "mc",
+          "stem": "Tickets for a castle tour cost \\(\\$15\\) for an adult and \\(\\$8\\) for a child. On a particular tour, \\(46\\) tickets were sold and the money received was \\(\\$438\\). Letting \\(x\\) be the number of adult tickets and \\(y\\) be the number of child tickets, which pair of equations represents this information?",
+          "options": [
+            "\\(x + y = 46\\) and \\(15x + 8y = 438\\)",
+            "\\(x + y = 438\\) and \\(15x + 8y = 46\\)",
+            "\\(x + y = 46\\) and \\(8x + 15y = 438\\)",
+            "\\(15x - 8y = 438\\) and \\(x + y = 46\\)"
+          ],
+          "answer": 0,
+          "hint": "Write one equation for the total number of tickets (\\(46\\)) and a second equation for the total money received (\\(\\$438\\)).",
+          "keyPoints": [
+            {
+              "text": "46\\) tickets",
+              "note": "Total tickets: x + y = 46."
+            },
+            {
+              "text": "\\$438",
+              "note": "Total cost: 15x + 8y = 438."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define the variables: \\(x =\\) number of adult tickets and \\(y =\\) number of child tickets.",
+              "work": "\\(x = \\text{adult tickets}, \\quad y = \\text{child tickets}\\)"
+            },
+            {
+              "explain": "Form the first equation from the total number of tickets sold (\\(46\\)).",
+              "work": "\\(x + y = 46\\)"
+            },
+            {
+              "explain": "Form the second equation from the ticket prices (\\(\\$15\\) per adult, \\(\\$8\\) per child) totalling \\(\\$438\\).",
+              "work": "\\(15x + 8y = 438\\)"
+            },
+            {
+              "explain": "State the pair of simultaneous equations.",
+              "work": "\\(x + y = 46 \\quad \\text{and} \\quad 15x + 8y = 438\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q4ii",
+          "type": "mc",
+          "stem": "Tickets for a castle tour cost \\(\\$15\\) for an adult and \\(\\$8\\) for a child. On a particular tour, \\(46\\) tickets were sold and the money received was \\(\\$438\\). How many adult tickets were sold for the tour?",
+          "options": [
+            "\\(10\\)",
+            "\\(36\\)",
+            "\\(12\\)",
+            "\\(14\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(y = 46 - x\\) into \\(15x + 8y = 438\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "46\\) tickets",
+              "note": "y = 46 - x."
+            },
+            {
+              "text": "\\$438",
+              "note": "15x + 8(46 - x) = 438."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(x + y = 46\\) to express \\(y\\) in terms of \\(x\\).",
+              "work": "\\(y = 46 - x\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 46 - x\\) into \\(15x + 8y = 438\\).",
+              "work": "\\(15x + 8(46 - x) = 438\\)"
+            },
+            {
+              "explain": "Expand the bracket and combine like terms.",
+              "work": "\\(15x + 368 - 8x = 438 \\implies 7x + 368 = 438\\)"
+            },
+            {
+              "explain": "Subtract \\(368\\) from both sides and divide by \\(7\\).",
+              "work": "\\(7x = 70 \\implies x = 10\\text{ adult tickets}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q8-c",
+          "type": "mc",
+          "stem": "Sammi thinks of a two-digit number. The sum of the digits is \\(8\\). If she reverses the digits, the new number is \\(36\\) greater than her original number. What was Sammi's original number?",
+          "options": [
+            "\\(26\\)",
+            "\\(62\\)",
+            "\\(35\\)",
+            "\\(17\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the original number as \\(10x + y\\) and the reversed number as \\(10y + x\\). Solve \\(x + y = 8\\) and \\((10y + x) - (10x + y) = 36\\).",
+          "keyPoints": [
+            {
+              "text": "sum of the digits is \\(8\\)",
+              "note": "x + y = 8."
+            },
+            {
+              "text": "36\\) greater",
+              "note": "(10y + x) - (10x + y) = 36 -> y - x = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the tens digit be \\(x\\) and the units digit be \\(y\\), so the original number is \\(10x + y\\) and the reversed number is \\(10y + x\\).",
+              "work": "\\(x + y = 8\\)"
+            },
+            {
+              "explain": "Translate \"the new number is \\(36\\) greater than the original number\" into a second equation.",
+              "work": "\\(10y + x = (10x + y) + 36\\)"
+            },
+            {
+              "explain": "Simplify the second equation by collecting terms and dividing by \\(9\\).",
+              "work": "\\(9y - 9x = 36 \\implies y - x = 4 \\implies y = x + 4\\)"
+            },
+            {
+              "explain": "Substitute \\(y = x + 4\\) into \\(x + y = 8\\) and solve (check: \\(62 - 26 = 36\\)).",
+              "work": "\\(x + (x + 4) = 8 \\implies 2x = 4 \\implies x = 2, \\; y = 6 \\implies 26\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8484,7 +9061,7 @@
             },
             {
               "explain": "Solve the resulting single-variable equation.",
-              "work": "\\(3 \neq -1 \\implies \\text{Lines intersect at exactly one point}\\)"
+              "work": "\\(3 \\neq -1 \\implies \\text{Lines intersect at exactly one point}\\)"
             },
             {
               "explain": "Substitute the found value back into an original equation to solve for the second variable.",
@@ -8532,7 +9109,7 @@
             },
             {
               "explain": "Solve the resulting single-variable equation.",
-              "work": "\\(-2 \neq 1 \\implies \\text{One solution}\\)"
+              "work": "\\(-2 \\neq 1 \\implies \\text{One solution}\\)"
             },
             {
               "explain": "Substitute the found value back into an original equation to solve for the second variable.",
@@ -8580,7 +9157,7 @@
             },
             {
               "explain": "Solve the resulting single-variable equation.",
-              "work": "\\(-\\frac{2}{3} \neq 2 \\implies \\text{One solution}\\)"
+              "work": "\\(-\\frac{2}{3} \\neq 2 \\implies \\text{One solution}\\)"
             },
             {
               "explain": "Substitute the found value back into an original equation to solve for the second variable.",
@@ -8628,7 +9205,7 @@
             },
             {
               "explain": "Solve the resulting single-variable equation.",
-              "work": "\\(m_1 = m_2 = 3 \\text{ but } -2 \neq 4 \\implies \\text{Parallel lines}\\)"
+              "work": "\\(m_1 = m_2 = 3 \\text{ but } -2 \\neq 4 \\implies \\text{Parallel lines}\\)"
             },
             {
               "explain": "Substitute the found value back into an original equation to solve for the second variable.",
@@ -8977,7 +9554,7 @@
             },
             {
               "explain": "Substitute this coordinate point into the third equation. If the Left Hand Side (LHS) equals the Right Hand Side (RHS), the point lies on the third line, proving they are concurrent.",
-              "work": "\\(y = 3(2) + 3 = 9 \neq 6 \\implies \\text{Not concurrent}\\)"
+              "work": "\\(y = 3(2) + 3 = 9 \\neq 6 \\implies \\text{Not concurrent}\\)"
             },
             {
               "explain": "State your final conclusion based on the substitution result. The graph visually confirms the relationship between the three lines.",
@@ -9590,6 +10167,45 @@
           "hint": "Find the intersection point (2, -2) first, then find the points where the other lines cross the boundaries.",
           "solution": "The two lines intersect where \\( x - (-x) = 4 \\implies 2x = 4 \\implies x = 2, y = -2 \\). The intersection point is \\( (2, -2) \\).",
           "timeLimit": 90
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9d2",
+          "type": "mc",
+          "stem": "Since the simultaneous equations \\(y = \\frac{3}{x}\\) and \\(x + y = 0\\) have no real solution, what geometric implication does this have?",
+          "options": [
+            "The two graphs do not intersect.",
+            "The two graphs intersect at the origin.",
+            "The two graphs are parallel straight lines.",
+            "The two graphs coincide everywhere."
+          ],
+          "answer": 0,
+          "hint": "Simultaneous solutions correspond to points of intersection of the two graphs. No real solution means no intersection points!",
+          "keyPoints": [
+            {
+              "text": "geometric implication",
+              "note": "No real solution \\(\\iff\\) the hyperbola \\(y = \\frac{3}{x}\\) (in Q1 & Q3) and line \\(y = -x\\) (in Q2 & Q4) never meet."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall what a real simultaneous solution represents graphically.",
+              "work": "Each real solution \\((x, y)\\) is a point where both graphs intersect."
+            },
+            {
+              "explain": "Note the quadrants of each graph: \\(y = \\frac{3}{x}\\) lies in Q1 and Q3, while \\(y = -x\\) lies in Q2 and Q4.",
+              "work": "They lie in completely different quadrants (and neither passes through the origin for the hyperbola)."
+            },
+            {
+              "explain": "Connect \"no real solution\" to intersection points.",
+              "work": "Zero real solutions means zero points of intersection."
+            },
+            {
+              "explain": "State the geometric implication.",
+              "work": "The two graphs do not intersect."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13153,60 +13769,6 @@
           "xp": 3
         },
         {
-          "id": "y9-14g-q27a",
-          "type": "short",
-          "difficulty": "hard",
-          "stem": "The lines \\( y = ax + 7 \\) and \\( y = \\frac{1}{2}x + 2 \\) are perpendicular. Answer the following questions:\na) Find the value of a.",
-          "answer": "1",
-          "solution": "The correct answer is \\(-2\\).",
-          "steps": [
-            {
-              "explain": "Set up the algebraic equations based on the information provided.",
-              "work": "Identify the unknown variables and construct simultaneous linear equations."
-            },
-            {
-              "explain": "Choose the appropriate method.",
-              "work": "Use either the substitution or elimination method to solve the simultaneous equations depending on their form."
-            },
-            {
-              "explain": "Solve for the variables.",
-              "work": "Carefully apply algebraic manipulations to find the value of each variable."
-            },
-            {
-              "explain": "Verify and state the final answer.",
-              "work": "Check your solution by substituting the values back into the original equations to ensure they hold true."
-            }
-          ],
-          "xp": 2
-        },
-        {
-          "id": "y9-14g-q27b",
-          "type": "short",
-          "difficulty": "hard",
-          "stem": "The lines \\( y = ax + 7 \\) and \\( y = \\frac{1}{2}x + 2 \\) are perpendicular. Answer the following questions:\nb) Find the coordinates of the point of intersection of the lines. Format: (x, y)",
-          "answer": "0",
-          "solution": "The correct answer is \\((2, 3)\\).",
-          "steps": [
-            {
-              "explain": "Set up the algebraic equations based on the information provided.",
-              "work": "Identify the unknown variables and construct simultaneous linear equations."
-            },
-            {
-              "explain": "Choose the appropriate method.",
-              "work": "Use either the substitution or elimination method to solve the simultaneous equations depending on their form."
-            },
-            {
-              "explain": "Solve for the variables.",
-              "work": "Carefully apply algebraic manipulations to find the value of each variable."
-            },
-            {
-              "explain": "Verify and state the final answer.",
-              "work": "Check your solution by substituting the values back into the original equations to ensure they hold true."
-            }
-          ],
-          "xp": 2
-        },
-        {
           "id": "y9-14g-q28a",
           "type": "short",
           "difficulty": "hard",
@@ -13757,22 +14319,35 @@
                 "\\(2\\)"
               ],
               "answer": 1,
+              "hint": "For perpendicular lines, multiply the two gradients. What must the product be? Read each gradient from the number in front of x.",
+              "keyPoints": [
+                {
+                  "text": "value of a",
+                  "note": "a is the gradient of the first line, because it is the number in front of x."
+                }
+              ],
               "steps": [
                 {
-                  "explain": "Set up the algebraic equations based on the information provided.",
-                  "work": "Identify the unknown variables and construct simultaneous linear equations."
+                  "explain": "Read the gradient of each line from its equation. In y = mx + c, the number in front of x is the gradient m. The first line has gradient a. The second line, y = ½x + 2, has gradient ½ (rise 1 for every run of 2).",
+                  "work": "\\(m_1=a\\)\n\\(m_2=\\frac{1}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"62%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"22\" y1=\"278\" x2=\"22\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"278\" x2=\"274\" y2=\"278\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"274\" y2=\"250\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"78\" y1=\"278\" x2=\"78\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"222\" x2=\"274\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"106\" y1=\"278\" x2=\"106\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"194\" x2=\"274\" y2=\"194\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"134\" y1=\"278\" x2=\"134\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"274\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"162\" y1=\"278\" x2=\"162\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"138\" x2=\"274\" y2=\"138\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"190\" y1=\"278\" x2=\"190\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"110\" x2=\"274\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"218\" y1=\"278\" x2=\"218\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"82\" x2=\"274\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"246\" y1=\"278\" x2=\"246\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"274\" y1=\"278\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"26\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"282.4\" y2=\"250\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"276.2,246.7 282.4,250 276.2,253.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"14.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"46.7,21 50,14.8 53.3,21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"286.4\" y=\"268.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">x</tspan></text><text x=\"60\" y=\"19.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">y</tspan></text><text x=\"106\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"40\" y=\"197.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"162\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"40\" y=\"141.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"218\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"40\" y=\"85.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"274\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><text x=\"40\" y=\"29.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><line x1=\"22\" y1=\"208\" x2=\"274\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"223.6\" y=\"96.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = ½x + 2</text><line x1=\"106\" y1=\"166\" x2=\"162\" y2=\"166\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"162\" y1=\"166\" x2=\"162\" y2=\"138\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"134\" y=\"185.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">run 2</text><text x=\"170\" y=\"156.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">rise 1</text><text x=\"170\" y=\"280.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">gradient = rise ÷ run = ½</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Choose the appropriate method.",
-                  "work": "Use either the substitution or elimination method to solve the simultaneous equations depending on their form."
+                  "explain": "The rule for perpendicular lines: the product of their gradients is −1. (Equivalently, one gradient is the negative reciprocal of the other: flip the fraction and change the sign.)",
+                  "work": "\\(m_1\\times m_2=-1\\)\n\\(a\\times\\frac{1}{2}=-1\\)"
                 },
                 {
-                  "explain": "Solve for the variables.",
-                  "work": "Carefully apply algebraic manipulations to find the value of each variable."
+                  "explain": "Solve for a. Dividing by ½ is the same as multiplying by 2.",
+                  "work": "\\(a=-1\\div\\frac{1}{2}=-1\\times2=-2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"62%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"22\" y1=\"278\" x2=\"22\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"278\" x2=\"274\" y2=\"278\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"274\" y2=\"250\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"78\" y1=\"278\" x2=\"78\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"222\" x2=\"274\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"106\" y1=\"278\" x2=\"106\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"194\" x2=\"274\" y2=\"194\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"134\" y1=\"278\" x2=\"134\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"274\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"162\" y1=\"278\" x2=\"162\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"138\" x2=\"274\" y2=\"138\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"190\" y1=\"278\" x2=\"190\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"110\" x2=\"274\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"218\" y1=\"278\" x2=\"218\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"82\" x2=\"274\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"246\" y1=\"278\" x2=\"246\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"274\" y1=\"278\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"26\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"282.4\" y2=\"250\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"276.2,246.7 282.4,250 276.2,253.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"14.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"46.7,21 50,14.8 53.3,21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"286.4\" y=\"268.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">x</tspan></text><text x=\"60\" y=\"19.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">y</tspan></text><text x=\"106\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"40\" y=\"197.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"162\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"40\" y=\"141.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"218\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"40\" y=\"85.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"274\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><text x=\"40\" y=\"29.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><line x1=\"22\" y1=\"208\" x2=\"274\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"223.6\" y=\"96.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = ½x + 2</text><line x1=\"50\" y1=\"54\" x2=\"148\" y2=\"250\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"63.6\" y=\"62.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\">y = ax + 7</text><polygon points=\"106,166 111.4,176.7 122.1,171.4 116.7,160.6\" fill=\"#059669\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"111.4,176.7 122.1,171.4 116.7,160.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#059669\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"280.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">perpendicular: gradients multiply to −1</text><text x=\"67.2\" y=\"94.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\">gradient −2</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Verify and state the final answer.",
-                  "work": "Check your solution by substituting the values back into the original equations to ensure they hold true."
+                  "explain": "Check: the product of the gradients must be −1. Common mistakes: 2 (flipping the fraction but forgetting the negative sign), −½ (changing only the sign) and 1.",
+                  "work": "\\(-2\\times\\frac{1}{2}=-1\\;\\checkmark\\)\n\\(\\boxed{a=-2}\\)"
                 }
               ],
               "xp": 2
@@ -13788,22 +14363,39 @@
                 "\\((4, 4)\\)"
               ],
               "answer": 1,
+              "hint": "Use a = −2 from part a. At the point where the lines cross, both lines have the same y-value, so set the two equations equal.",
+              "keyPoints": [
+                {
+                  "text": "point of intersection",
+                  "note": "The crossing point lies on BOTH lines, so it has the same x and y in both equations."
+                }
+              ],
               "steps": [
                 {
-                  "explain": "Set up the algebraic equations based on the information provided.",
-                  "work": "Identify the unknown variables and construct simultaneous linear equations."
+                  "explain": "From part a, a = −2, so the first line is y = −2x + 7. The second line is y = ½x + 2.",
+                  "work": "\\(y=-2x+7\\)\n\\(y=\\tfrac{1}{2}x+2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"62%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"22\" y1=\"278\" x2=\"22\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"278\" x2=\"274\" y2=\"278\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"274\" y2=\"250\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"78\" y1=\"278\" x2=\"78\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"222\" x2=\"274\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"106\" y1=\"278\" x2=\"106\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"194\" x2=\"274\" y2=\"194\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"134\" y1=\"278\" x2=\"134\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"274\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"162\" y1=\"278\" x2=\"162\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"138\" x2=\"274\" y2=\"138\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"190\" y1=\"278\" x2=\"190\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"110\" x2=\"274\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"218\" y1=\"278\" x2=\"218\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"82\" x2=\"274\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"246\" y1=\"278\" x2=\"246\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"274\" y1=\"278\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"26\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"282.4\" y2=\"250\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"276.2,246.7 282.4,250 276.2,253.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"14.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"46.7,21 50,14.8 53.3,21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"286.4\" y=\"268.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">x</tspan></text><text x=\"60\" y=\"19.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">y</tspan></text><text x=\"106\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"40\" y=\"197.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"162\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"40\" y=\"141.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"218\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"40\" y=\"85.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"274\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><text x=\"40\" y=\"29.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><line x1=\"22\" y1=\"208\" x2=\"274\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"223.6\" y=\"96.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = ½x + 2</text><line x1=\"50\" y1=\"54\" x2=\"148\" y2=\"250\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"63.6\" y=\"62.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\">y = −2x + 7</text><polygon points=\"106,166 111.4,176.7 122.1,171.4 116.7,160.6\" fill=\"#059669\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"111.4,176.7 122.1,171.4 116.7,160.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#059669\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"280.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">perpendicular: gradients multiply to −1</text><text x=\"67.2\" y=\"94.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\"></text></svg>"
+                  }
                 },
                 {
-                  "explain": "Choose the appropriate method.",
-                  "work": "Use either the substitution or elimination method to solve the simultaneous equations depending on their form."
+                  "explain": "At the intersection the two lines have the same y-value, so set the right-hand sides equal.",
+                  "work": "\\(-2x+7=\\frac{1}{2}x+2\\)"
                 },
                 {
-                  "explain": "Solve for the variables.",
-                  "work": "Carefully apply algebraic manipulations to find the value of each variable."
+                  "explain": "Solve for x. Multiply every term by 2 to remove the fraction, then collect the x terms on one side.",
+                  "work": "\\(-4x+14=x+4\\)\n\\(14-4=x+4x\\)\n\\(10=5x\\)\n\\(x=2\\)"
                 },
                 {
-                  "explain": "Verify and state the final answer.",
-                  "work": "Check your solution by substituting the values back into the original equations to ensure they hold true."
+                  "explain": "Substitute x = 2 into either equation to find y. Then check with the other equation.",
+                  "work": "\\(y=\\frac{1}{2}(2)+2=3\\)\n\\(\\text{check: }-2(2)+7=3\\;\\checkmark\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"62%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"22\" y1=\"278\" x2=\"22\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"278\" x2=\"274\" y2=\"278\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"274\" y2=\"250\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"78\" y1=\"278\" x2=\"78\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"222\" x2=\"274\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"106\" y1=\"278\" x2=\"106\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"194\" x2=\"274\" y2=\"194\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"134\" y1=\"278\" x2=\"134\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"274\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"162\" y1=\"278\" x2=\"162\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"138\" x2=\"274\" y2=\"138\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"190\" y1=\"278\" x2=\"190\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"110\" x2=\"274\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"218\" y1=\"278\" x2=\"218\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"82\" x2=\"274\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"246\" y1=\"278\" x2=\"246\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"54\" x2=\"274\" y2=\"54\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"274\" y1=\"278\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"26\" x2=\"274\" y2=\"26\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"22\" y1=\"250\" x2=\"282.4\" y2=\"250\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"276.2,246.7 282.4,250 276.2,253.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"278\" x2=\"50\" y2=\"14.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"46.7,21 50,14.8 53.3,21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"286.4\" y=\"268.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">x</tspan></text><text x=\"60\" y=\"19.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><tspan font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\">y</tspan></text><text x=\"106\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"40\" y=\"197.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">2</text><text x=\"162\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"40\" y=\"141.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">4</text><text x=\"218\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"40\" y=\"85.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">6</text><text x=\"274\" y=\"267.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><text x=\"40\" y=\"29.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"500\" fill=\"#94a3b8\">8</text><line x1=\"22\" y1=\"208\" x2=\"274\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"223.6\" y=\"96.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = ½x + 2</text><line x1=\"50\" y1=\"54\" x2=\"148\" y2=\"250\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"63.6\" y=\"62.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\">y = −2x + 7</text><circle cx=\"106\" cy=\"166\" r=\"6\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"#059669\" stroke-width=\"2.6\"/><line x1=\"106\" y1=\"166\" x2=\"106\" y2=\"250\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"106\" y1=\"166\" x2=\"50\" y2=\"166\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\" stroke-dasharray=\"4 4\"/><text x=\"116\" y=\"158.9\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#047857\">(2, 3)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The lines meet at x = 2, y = 3. Common mistakes: (1, 5) and (4, 4) do not satisfy both equations, and (0, 7) is only the y-intercept of the first line.",
+                  "work": "\\(\\boxed{(2,\\,3)}\\)"
                 }
               ],
               "xp": 2

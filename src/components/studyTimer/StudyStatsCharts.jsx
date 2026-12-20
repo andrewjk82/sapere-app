@@ -8,6 +8,7 @@ import { DEFAULT_SUBJECT_COLOR } from '../../utils/subjectColors';
 import { nowMs } from '../../utils/timeUtils';
 import DailyHourRing from './DailyHourRing';
 
+import { withTimeout } from '../../utils/withTimeout';
 const RANGE_DAYS = { Daily: 1, Weekly: 7, Monthly: 30 };
 const BAR_COLORS = ['#6366f1', '#8b5cf6', '#ec4899', '#f59e0b', '#22c55e', '#0ea5e9', '#ef4444'];
 // "Today" keeps changing all day as the stopwatch flushes. Same-tab flushes
@@ -38,6 +39,8 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
   const [range, setRange] = useState('Weekly');
   const [days, setDays] = useState([]); // [{ dateStr, label, totalSec, bySubject, byHour }]
   const [loading, setLoading] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (!uid) return undefined;
@@ -54,11 +57,17 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
         return;
       }
 
-      if (!cancelled) setLoading(true);
+      // Show what this device already has (even from an earlier day) while the server answers.
+      if (!cancelled) {
+        setDays(Array.isArray(cached?.days) && cached.days.length === count && cached.date === today ? cached.days : []);
+        setFailed(false);
+        setLoading(true);
+      }
       const offsets = Array.from({ length: count }, (_, i) => count - 1 - i); // oldest → newest
-      const snaps = await Promise.all(
+      // A read that never answers (stuck connection or local cache) must not leave "Loading…" up for good.
+      const snaps = await withTimeout(Promise.all(
         offsets.map((offset) => getDoc(doc(db, 'users', uid, 'daily_stats', dateStrFor(offset)))),
-      );
+      ), 12000);
       if (cancelled) return;
       const nextDays = offsets.map((offset, i) => {
         const snap = snaps[i];
@@ -74,10 +83,10 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
       setDays(nextDays);
       setLoading(false);
       localCache.set(cacheKey, { date: today, cachedAt: nowMs(), days: nextDays });
-    })().catch((e) => { console.warn('[studytime] stats fetch failed:', e?.code || e); if (!cancelled) setLoading(false); });
+    })().catch((e) => { console.warn('[studytime] stats fetch failed:', e?.code || e); if (!cancelled) { setLoading(false); setFailed(true); } });
 
     return () => { cancelled = true; };
-  }, [uid, range]);
+  }, [uid, range, attempt]);
 
   // A flush from the stopwatch already tells us exactly what changed
   // (subject, delta, hour breakdown) — patch it straight into `days`
@@ -148,7 +157,12 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
         </div>
       </div>
 
-      {loading && days.length === 0 ? (
+      {failed && days.length === 0 ? (
+        <div style={{ height: 160, display: 'grid', placeItems: 'center', alignContent: 'center', gap: 10, color: '#64748b', fontWeight: 700, fontSize: '0.85rem' }}>
+          Couldn’t load your study stats.
+          <button type="button" onClick={() => setAttempt((n) => n + 1)} style={{ padding: '8px 16px', borderRadius: 999, border: 'none', background: '#4338ca', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>Try again</button>
+        </div>
+      ) : loading && days.length === 0 ? (
         <div style={{ height: 160, display: 'grid', placeItems: 'center', color: '#94a3b8', fontWeight: 700, fontSize: '0.85rem' }}>Loading…</div>
       ) : (
         <>

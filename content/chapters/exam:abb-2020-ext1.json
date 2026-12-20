@@ -868,16 +868,10 @@
         },
         {
           "id": "abb2020e1-q13bi",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The temperature $T$ (°C) of a cup of coffee satisfies $\\dfrac{dT}{dt} = -k(T - 21)$ where $t$ is time in minutes. Initially $T = 96°$C and after $10$ minutes $T = 51°$C. Show that $T = 21 + 75e^{-kt}$ and find $k$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "T = 21 + 75e^{-kt}\\) where \\(k = \\dfrac{1}{10}\\ln\\!\\left(\\dfrac{5}{2}\\right) \\approx 0.0916\\) min\\(^{-1}"
-          ],
-          "answer": 3,
+          "answer": "T = 21 + 75e^{-kt}\\) where \\(k = \\dfrac{1}{10}\\ln\\!\\left(\\dfrac{5}{2}\\right) \\approx 0.0916\\) min\\(^{-1}",
           "hint": "Separate variables and integrate. Use the initial conditions to find the constants.",
           "solution": "The correct answer is T = 21 + 75e^{-kt}\\) where \\(k = \\dfrac{1}{10}\\ln\\!\\left(\\dfrac{5}{2}\\right) \\approx 0.0916\\) min\\(^{-1}.",
           "steps": [
@@ -1204,16 +1198,10 @@
         },
         {
           "id": "abb2020e1-q14ci",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A projectile is launched from the origin at angle $\\alpha$ to the horizontal with initial speed $V$ m/s. Show that the equation of the trajectory is $y = x\\tan\\alpha - \\dfrac{gx^2}{2V^2\\cos^2\\alpha}$. Given $g = 10$ m/s² and $V = 30$ m/s at $\\alpha = 45°$, show that $y = x - \\dfrac{4x^2}{45}$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "The trajectory equation is derived from the parametric equations of projectile motion. With \\(g=10\\), \\(V=30\\), \\(\\alpha=45°\\): \\(y = x - \\dfrac{4x^2}{45}\\)."
-          ],
-          "answer": 3,
+          "answer": "The trajectory equation is derived from the parametric equations of projectile motion. With \\(g=10\\), \\(V=30\\), \\(\\alpha=45°\\): \\(y = x - \\dfrac{4x^2}{45}\\).",
           "hint": "Write parametric equations $x = Vt\\cos\\alpha$, $y = Vt\\sin\\alpha - \\frac{1}{2}gt^2$. Eliminate $t$.",
           "solution": "The correct answer is The trajectory equation is derived from the parametric equations of projectile motion. With \\(g=10\\), \\(V=30\\), \\(\\alpha=45°\\): \\(y = x - \\dfrac{4x^2}{45}\\)..",
           "steps": [
@@ -2167,16 +2155,10 @@
         },
         {
           "id": "abb2020e1s-q13bi",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The temperature $T$ (°C) of a hot drink satisfies $\\dfrac{dT}{dt} = -k(T - 18)$. Initially $T = 88°$C and after $5$ minutes $T = 43°$C. Show that $T = 18 + 70e^{-kt}$ and find $k$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "T = 18 + 70e^{-kt}\\) where \\(k = \\dfrac{1}{5}\\ln 2 \\approx 0.1386\\) min\\(^{-1}"
-          ],
-          "answer": 3,
+          "answer": "T = 18 + 70e^{-kt}\\) where \\(k = \\dfrac{1}{5}\\ln 2 \\approx 0.1386\\) min\\(^{-1}",
           "hint": "Separate variables and use the two initial conditions.",
           "solution": "The correct answer is T = 18 + 70e^{-kt}\\) where \\(k = \\dfrac{1}{5}\\ln 2 \\approx 0.1386\\) min\\(^{-1}.",
           "steps": [
@@ -2495,16 +2477,10 @@
         },
         {
           "id": "abb2020e1s-q14ci",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A projectile is launched from the origin at $60°$ to the horizontal with initial speed $20$ m/s and $g = 10$ m/s². Show that the trajectory equation is $y = \\sqrt{3}x - \\dfrac{x^2}{20}$.",
-          "options": [
-            "-The trajectory \\(y = x\\tan 60° - \\dfrac{gx^2}{2V^2\\cos^2 60°} = \\sqrt{3}x - \\dfrac{10x^2}{2(400)(1/4)} = \\sqrt{3}x - \\dfrac{x^2}{20}\\).",
-            "The trajectory \\(y = x\\tan 60° - \\dfrac{gx^2}{2V^2\\cos^2 60°} = \\sqrt{3}x - \\dfrac{10x^2}{2(400)(1/4)} = \\sqrt{3}x - \\dfrac{x^2}{20}\\).",
-            "The trajectory \\(y = x\\tan 60° - \\frac{1}{2V^2\\cos^2 60°} = \\sqrt{3}x - \\dfrac{10x^2}{2(400)(1/4)} = \\sqrt{3}x - \\dfrac{x^2}{20}\\).",
-            "The trajectory \\(y = x\\tan 60° - \\frac{2V^2\\cos^2 60°}{gx^2} = \\sqrt{3}x - \\dfrac{10x^2}{2(400)(1/4)} = \\sqrt{3}x - \\dfrac{x^2}{20}\\)."
-          ],
-          "answer": 1,
+          "answer": "The trajectory \\(y = x\\tan 60° - \\dfrac{gx^2}{2V^2\\cos^2 60°} = \\sqrt{3}x - \\dfrac{10x^2}{2(400)(1/4)} = \\sqrt{3}x - \\dfrac{x^2}{20}\\).",
           "hint": "Use $y = x\\tan\\alpha - \\dfrac{gx^2}{2V^2\\cos^2\\alpha}$ with $\\alpha=60°$, $V=20$, $g=10$.",
           "solution": "The correct answer is The trajectory \\(y = x\\tan 60° - \\dfrac{gx^2}{2V^2\\cos^2 60°} = \\sqrt{3}x - \\dfrac{10x^2}{2(400)(1/4)} = \\sqrt{3}x - \\dfrac{x^2}{20}\\)..",
           "steps": [

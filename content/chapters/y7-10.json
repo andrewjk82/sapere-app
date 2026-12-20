@@ -4290,6 +4290,623 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 165\" width=\"76%\" style=\"max-width:380px;display:block;margin:0 auto\" role=\"img\" aria-label=\"Number line with integer ticks\"><g font-family=\"Arial, sans-serif\" fill=\"#1e293b\"><line x1=\"35\" y1=\"115\" x2=\"345\" y2=\"115\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"47\" y1=\"109\" x2=\"47\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"47\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">-4</text><line x1=\"75\" y1=\"109\" x2=\"75\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"75\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">-3</text><line x1=\"103\" y1=\"109\" x2=\"103\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"103\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">-2</text><line x1=\"131\" y1=\"109\" x2=\"131\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"131\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">-1</text><line x1=\"159\" y1=\"109\" x2=\"159\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"159\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">0</text><line x1=\"187\" y1=\"109\" x2=\"187\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"187\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">1</text><line x1=\"215\" y1=\"109\" x2=\"215\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"215\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">2</text><line x1=\"243\" y1=\"109\" x2=\"243\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"243\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">3</text><line x1=\"271\" y1=\"109\" x2=\"271\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"271\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">4</text><line x1=\"299\" y1=\"109\" x2=\"299\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"299\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">5</text><line x1=\"327\" y1=\"109\" x2=\"327\" y2=\"121\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"327\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"400\" fill=\"#1e293b\">6</text></g></svg>"
           }
+        },
+        {
+          "id": "y7-geo-q9-b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "At the snow the temperature was -2 degrees at midday and fell 5 degrees between midday and 3.00pm. What was the 3.00pm temperature?",
+          "options": [
+            "3 degrees",
+            "-7 degrees",
+            "-3 degrees",
+            "7 degrees"
+          ],
+          "answer": 1,
+          "hint": "'Fell' means the temperature goes DOWN. Count 5 steps down the thermometer from -2.",
+          "steps": [
+            {
+              "explain": "Start at the temperature at midday: -2 degrees, which is below zero.",
+              "work": "Start: <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-2°</mark>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 262\" width=\"40%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"100\" y1=\"21.2\" x2=\"100\" y2=\"254.4\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"93\" y1=\"30\" x2=\"107\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"34.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">2</text><line x1=\"93\" y1=\"52\" x2=\"107\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"56.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">1</text><line x1=\"93\" y1=\"74\" x2=\"107\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"78.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">0</text><line x1=\"93\" y1=\"96\" x2=\"107\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"100.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−1</text><line x1=\"93\" y1=\"118\" x2=\"107\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"122.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"93\" y1=\"140\" x2=\"107\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"144.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−3</text><line x1=\"93\" y1=\"162\" x2=\"107\" y2=\"162\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"166.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−4</text><line x1=\"93\" y1=\"184\" x2=\"107\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"188.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−5</text><line x1=\"93\" y1=\"206\" x2=\"107\" y2=\"206\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"210.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−6</text><line x1=\"93\" y1=\"228\" x2=\"107\" y2=\"228\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"232.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−7</text><line x1=\"93\" y1=\"250\" x2=\"107\" y2=\"250\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"254.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−8</text><line x1=\"86\" y1=\"74\" x2=\"114\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"122\" y=\"78.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0°</text><circle cx=\"100\" cy=\"118\" r=\"5\" fill=\"#2563eb\"/><text x=\"114\" y=\"120.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">−2° midday</text></svg>"
+              }
+            },
+            {
+              "explain": "'Fell 5 degrees' means the temperature goes down by 5. Count 5 steps down the scale: −3, −4, −5, −6, −7.",
+              "work": "\\(-2-5=-7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 262\" width=\"40%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"100\" y1=\"21.2\" x2=\"100\" y2=\"254.4\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"93\" y1=\"30\" x2=\"107\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"34.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">2</text><line x1=\"93\" y1=\"52\" x2=\"107\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"56.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">1</text><line x1=\"93\" y1=\"74\" x2=\"107\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"78.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">0</text><line x1=\"93\" y1=\"96\" x2=\"107\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"100.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−1</text><line x1=\"93\" y1=\"118\" x2=\"107\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"122.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"93\" y1=\"140\" x2=\"107\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"144.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−3</text><line x1=\"93\" y1=\"162\" x2=\"107\" y2=\"162\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"166.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−4</text><line x1=\"93\" y1=\"184\" x2=\"107\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"188.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−5</text><line x1=\"93\" y1=\"206\" x2=\"107\" y2=\"206\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"210.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−6</text><line x1=\"93\" y1=\"228\" x2=\"107\" y2=\"228\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"232.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−7</text><line x1=\"93\" y1=\"250\" x2=\"107\" y2=\"250\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"254.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−8</text><line x1=\"86\" y1=\"74\" x2=\"114\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"122\" y=\"78.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0°</text><circle cx=\"100\" cy=\"118\" r=\"5\" fill=\"#2563eb\"/><text x=\"114\" y=\"120.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">−2° midday</text><line x1=\"140\" y1=\"120\" x2=\"140\" y2=\"225\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"144.2,217.1 140,225 135.8,217.1\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"177.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\">fell 5</text></svg>"
+              }
+            },
+            {
+              "explain": "The temperature at 3.00pm is 7 degrees below zero.",
+              "work": "3.00pm temperature = <mark style=\"background:#fde68a;border-radius:4px;padding:0 2px\">-7°</mark>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 262\" width=\"40%\" height=\"auto\" style=\"display:block;margin:0 auto\"><line x1=\"100\" y1=\"21.2\" x2=\"100\" y2=\"254.4\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><line x1=\"93\" y1=\"30\" x2=\"107\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"34.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">2</text><line x1=\"93\" y1=\"52\" x2=\"107\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"56.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">1</text><line x1=\"93\" y1=\"74\" x2=\"107\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"78.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">0</text><line x1=\"93\" y1=\"96\" x2=\"107\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"100.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−1</text><line x1=\"93\" y1=\"118\" x2=\"107\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"122.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"93\" y1=\"140\" x2=\"107\" y2=\"140\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"144.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−3</text><line x1=\"93\" y1=\"162\" x2=\"107\" y2=\"162\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"166.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−4</text><line x1=\"93\" y1=\"184\" x2=\"107\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"188.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−5</text><line x1=\"93\" y1=\"206\" x2=\"107\" y2=\"206\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"210.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−6</text><line x1=\"93\" y1=\"228\" x2=\"107\" y2=\"228\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"232.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−7</text><line x1=\"93\" y1=\"250\" x2=\"107\" y2=\"250\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"82\" y=\"254.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">−8</text><line x1=\"86\" y1=\"74\" x2=\"114\" y2=\"74\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><text x=\"122\" y=\"78.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">0°</text><circle cx=\"100\" cy=\"118\" r=\"5\" fill=\"#2563eb\"/><text x=\"114\" y=\"120.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">−2° midday</text><line x1=\"140\" y1=\"120\" x2=\"140\" y2=\"225\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-opacity=\"1\"/><polyline points=\"144.2,217.1 140,225 135.8,217.1\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"177.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#92400e\">fell 5</text><circle cx=\"100\" cy=\"228\" r=\"5.5\" fill=\"#059669\"/><text x=\"114\" y=\"236.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">−7° at 3pm</text></svg>"
+              }
+            },
+            {
+              "explain": "Common mistakes: 3 degrees comes from adding (−2 + 5), but the temperature FELL. 7 degrees forgets the minus sign.",
+              "work": "\\(\\boxed{-7^\\circ}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "-2 degrees",
+              "note": "This is below zero."
+            },
+            {
+              "text": "fell 5 degrees",
+              "note": "Fell means go down."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Year 7 Mathematics Practice · Angles, Perimeter and Area",
+            "test": "Question 9 (5 marks)",
+            "number": "(b)",
+            "page": 1
+          }
+        },
+        {
+          "id": "form2hy2022-q1ai",
+          "type": "mc",
+          "stem": "Evaluate \\(4\\times(-6)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(-24\\)",
+            "\\(24\\)",
+            "\\(-10\\)",
+            "\\(10\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numbers first, then decide the sign: a POSITIVE times a NEGATIVE gives a NEGATIVE.",
+          "steps": [
+            {
+              "explain": "Ignore the signs and multiply the numbers.",
+              "work": "\\(4\\times6=24\\)"
+            },
+            {
+              "explain": "Decide the sign: different signs (one positive, one negative) give a NEGATIVE answer.",
+              "work": "positive × negative = negative"
+            },
+            {
+              "explain": "Put the sign on the answer.",
+              "work": "\\(4\\times(-6)=-24\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Why not 24? That would be \\(4\\times6\\) or \\((-4)\\times(-6)\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Multiply, then use the sign rule: different signs give negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate ( -4 - 2 + 5 ).",
+          "options": [
+            "\\( -1 \\)",
+            "\\( 1 \\)",
+            "\\( -11 \\)",
+            "\\( 3 \\)"
+          ],
+          "answer": 0,
+          "hint": "Work from left to right because addition and subtraction have the same priority.",
+          "steps": [
+            {
+              "explain": "First subtract 2 from negative 4.",
+              "work": "\\( -4 - 2 = -6 \\)"
+            },
+            {
+              "explain": "Then add 5 to negative 6.",
+              "work": "\\( -6 + 5 = -1 \\)"
+            },
+            {
+              "explain": "Therefore the value is negative 1.",
+              "work": "\\( -4 - 2 + 5 = -1 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate ( 2 - (-6) + 13 ).",
+          "options": [
+            "\\( 21 \\)",
+            "\\( 9 \\)",
+            "\\( -17 \\)",
+            "\\( 5 \\)"
+          ],
+          "answer": 0,
+          "hint": "Subtracting a negative number is the same as adding the positive number.",
+          "steps": [
+            {
+              "explain": "Change subtraction of negative 6 into addition of 6.",
+              "work": "\\( 2 - (-6) + 13 = 2 + 6 + 13 \\)"
+            },
+            {
+              "explain": "Add from left to right.",
+              "work": "\\( 2 + 6 = 8 \\)"
+            },
+            {
+              "explain": "Add the remaining 13.",
+              "work": "\\( 8 + 13 = 21 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q1c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate ( 16 + (-3) \\times 12 ).",
+          "options": [
+            "\\( -20 \\)",
+            "\\( 156 \\)",
+            "\\( 20 \\)",
+            "\\( -84 \\)"
+          ],
+          "answer": 0,
+          "hint": "Do multiplication before addition.",
+          "steps": [
+            {
+              "explain": "Multiplication is done before addition.",
+              "work": "\\( (-3) \\times 12 = -36 \\)"
+            },
+            {
+              "explain": "Replace the product in the original expression.",
+              "work": "\\( 16 + (-36) \\)"
+            },
+            {
+              "explain": "Adding a negative is subtraction.",
+              "work": "\\( 16 - 36 = -20 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate ( \\frac{1-16}{3} ).",
+          "options": [
+            "\\( -5 \\)",
+            "\\( 5 \\)",
+            "\\( -\\frac{13}{3} \\)",
+            "\\( 17 \\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate the numerator before dividing by the denominator.",
+          "steps": [
+            {
+              "explain": "Evaluate the numerator first.",
+              "work": "\\( 1 - 16 = -15 \\)"
+            },
+            {
+              "explain": "Now divide the numerator by 3.",
+              "work": "\\( \\frac{-15}{3} = -5 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q1e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate ( -6 + 30 \\div (-2) ).",
+          "options": [
+            "\\( -21 \\)",
+            "\\( 9 \\)",
+            "\\( 12 \\)",
+            "\\( -12 \\)"
+          ],
+          "answer": 0,
+          "hint": "Do the division before the addition.",
+          "steps": [
+            {
+              "explain": "Divide 30 by negative 2 first.",
+              "work": "\\( 30 \\div (-2) = -15 \\)"
+            },
+            {
+              "explain": "Substitute this result into the expression.",
+              "work": "\\( -6 + (-15) \\)"
+            },
+            {
+              "explain": "The sum of two negative integers is negative.",
+              "work": "\\( -6 - 15 = -21 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q2a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write down three different integers that have a sum of ( -7 \\).",
+          "options": [
+            "\\( -1, -2, -4 \\)",
+            "\\( -1, -2, -3 \\)",
+            "\\( -1, -1, -5 \\)",
+            "\\( 1, -2, -4 \\)"
+          ],
+          "answer": 0,
+          "hint": "Check that the three integers are different and add them to verify the total.",
+          "steps": [
+            {
+              "explain": "Try three different negative integers.",
+              "work": "\\( -1, -2, -4 \\)"
+            },
+            {
+              "explain": "Check their sum.",
+              "work": "\\( -1 + (-2) + (-4) = -3 - 4 = -7 \\)"
+            },
+            {
+              "explain": "They are all different, so this set satisfies both conditions.",
+              "work": "\\( -1, -2, -4 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q2b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The minimum temperature in Goulbourn was ( -5^\\circ\\text{C} \\). During the day, it rose to ( 11^\\circ\\text{C} \\). By how much did the temperature rise?",
+          "options": [
+            "\\( 16^\\circ\\text{C} \\)",
+            "\\( 6^\\circ\\text{C} \\)",
+            "\\( -16^\\circ\\text{C} \\)",
+            "\\( 5^\\circ\\text{C} \\)"
+          ],
+          "answer": 0,
+          "hint": "Find the change by subtracting the starting temperature from the final temperature.",
+          "steps": [
+            {
+              "explain": "A rise is final temperature minus starting temperature.",
+              "work": "\\( 11 - (-5) \\)"
+            },
+            {
+              "explain": "Subtracting a negative becomes addition.",
+              "work": "\\( 11 + 5 = 16 \\)"
+            },
+            {
+              "explain": "The temperature rose by 16 degrees Celsius.",
+              "work": "\\( 16^\\circ\\text{C} \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q2c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The maximum temperature in Toronto on three days in November was: ( -8^\\circ\\text{C}, 0^\\circ\\text{C} \\) and ( 5^\\circ\\text{C} \\). Find the average (mean) temperature for these three days.",
+          "options": [
+            "\\( -1^\\circ\\text{C} \\)",
+            "\\( 1^\\circ\\text{C} \\)",
+            "\\( -3^\\circ\\text{C} \\)",
+            "\\( 13^\\circ\\text{C} \\)"
+          ],
+          "answer": 0,
+          "hint": "Add all three temperatures, then divide by the number of days.",
+          "steps": [
+            {
+              "explain": "Add the three temperatures.",
+              "work": "\\( -8 + 0 + 5 = -3 \\)"
+            },
+            {
+              "explain": "There are three days, so divide the total by 3.",
+              "work": "\\( \\frac{-3}{3} = -1 \\)"
+            },
+            {
+              "explain": "The mean temperature is negative 1 degree Celsius.",
+              "work": "\\( -1^\\circ\\text{C} \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q2d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write down two integers that have a sum of ( -8 \\) and a product of ( 12 \\).",
+          "options": [
+            "\\( -6 \\text{ and } -2 \\)",
+            "\\( 6 \\text{ and } 2 \\)",
+            "\\( -12 \\text{ and } 4 \\)",
+            "\\( -3 \\text{ and } -4 \\)"
+          ],
+          "answer": 0,
+          "hint": "List factor pairs of 12, then choose the pair whose sum is negative 8.",
+          "steps": [
+            {
+              "explain": "Factor pairs of 12 include 1 and 12, 2 and 6, and 3 and 4.",
+              "work": "\\( 2 \\times 6 = 12 \\)"
+            },
+            {
+              "explain": "A positive product with a negative sum needs two negative integers.",
+              "work": "\\( (-2) \\times (-6) = 12 \\)"
+            },
+            {
+              "explain": "Check their sum.",
+              "work": "\\( -2 + (-6) = -8 \\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "khs23-y7-t1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What integer goes in the blank box on the number line?",
+          "options": [
+            "\\(-3\\)",
+            "\\(-2\\)",
+            "\\(-1\\)",
+            "\\(1\\)"
+          ],
+          "answer": 2,
+          "hint": "Count the equal intervals between \\(0\\) and \\(4\\) to find the scale (each tick is \\(1\\) unit), then move \\(1\\) tick to the left of \\(0\\)!",
+          "keyPoints": [
+            {
+              "text": "blank box",
+              "note": "Each tick is 1 unit; 1 unit left of 0 is −1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the intervals between \\(0\\) and \\(4\\): there are \\(4\\) equal intervals, so each tick mark represents \\(1\\) unit.",
+              "work": "\\(\\text{Scale} = \\dfrac{4 - 0}{4} = 1\\text{ unit per tick}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 122\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"122\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"46\" x2=\"318\" y2=\"46\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"30,41 22,46 30,51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"310,41 318,46 310,51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"39\" x2=\"42\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"74\" y1=\"41\" x2=\"74\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"41\" x2=\"106\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"138\" y1=\"41\" x2=\"138\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"170\" y1=\"39\" x2=\"170\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"202\" y1=\"41\" x2=\"202\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"234\" y1=\"41\" x2=\"234\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"266\" y1=\"41\" x2=\"266\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"298\" y1=\"39\" x2=\"298\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"42\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#0f172a\">−4</text><text x=\"170\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#0f172a\">0</text><text x=\"298\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#0f172a\">4</text><text x=\"74\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#64748b\">−3</text><text x=\"106\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#64748b\">−2</text><text x=\"202\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#64748b\">1</text><text x=\"234\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#64748b\">2</text><text x=\"266\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#64748b\">3</text><path d=\"M 170 38 Q 154 18 138 38\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><polyline points=\"143,34 138,38 143,42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"154\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">−1</text><rect x=\"125\" y=\"55\" width=\"26\" height=\"24\" rx=\"3\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"138\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\">−1</text><text x=\"170\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Each tick = 1 unit; 1 unit left of 0 is −1</text></svg>"
+              }
+            },
+            {
+              "explain": "The blank box sits \\(1\\) tick mark directly to the left of \\(0\\). Moving left means subtracting \\(1\\).",
+              "work": "\\(0 - 1 = -1\\)"
+            },
+            {
+              "explain": "Verify by counting right from \\(-4\\): \\(-4, -3, -2, -1, 0\\). The box aligns with \\(-1\\).",
+              "work": "\\(-4 < -3 < -2 < -1 < 0\\)"
+            },
+            {
+              "explain": "Therefore, the integer in the blank box is \\(-1\\).",
+              "work": "\\(\\text{Answer: } -1\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 96\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"46\" x2=\"318\" y2=\"46\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"30,41 22,46 30,51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"310,41 318,46 310,51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"39\" x2=\"42\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"74\" y1=\"41\" x2=\"74\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"106\" y1=\"41\" x2=\"106\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"138\" y1=\"41\" x2=\"138\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"170\" y1=\"39\" x2=\"170\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"202\" y1=\"41\" x2=\"202\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"234\" y1=\"41\" x2=\"234\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"266\" y1=\"41\" x2=\"266\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"298\" y1=\"39\" x2=\"298\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"42\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#0f172a\">−4</text><text x=\"170\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#0f172a\">0</text><text x=\"298\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#0f172a\">4</text><rect x=\"125\" y=\"55\" width=\"26\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Put the correct symbol (\\(<\\) or \\(>\\)) between the following integers: \\(-3 \\; \\underline{\\phantom{xx}} \\; 2\\).",
+          "options": [
+            "\\(<\\)",
+            "\\(>\\)",
+            "\\(=\\)",
+            "\\(\\ge\\)"
+          ],
+          "answer": 0,
+          "hint": "Any negative integer lies to the left of every positive integer on the number line, so \\(-3\\) is less than \\(2\\)!",
+          "keyPoints": [
+            {
+              "text": "-3",
+              "note": "Negative numbers are always less than positive numbers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(-3\\) and \\(2\\) on a number line: \\(-3\\) is \\(3\\) units to the left of \\(0\\), while \\(2\\) is \\(2\\) units to the right of \\(0\\).",
+              "work": "\\(-3 < 0 < 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 104\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"104\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"48\" x2=\"290\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"27\" y1=\"43\" x2=\"27\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"27\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">−4</text><line x1=\"59\" y1=\"43\" x2=\"59\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"59\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">−3</text><line x1=\"91\" y1=\"43\" x2=\"91\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"91\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">−2</text><line x1=\"123\" y1=\"43\" x2=\"123\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"123\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">−1</text><line x1=\"155\" y1=\"43\" x2=\"155\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"155\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"187\" y1=\"43\" x2=\"187\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"187\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">1</text><line x1=\"219\" y1=\"43\" x2=\"219\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"219\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">2</text><line x1=\"251\" y1=\"43\" x2=\"251\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"251\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">3</text><line x1=\"283\" y1=\"43\" x2=\"283\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"283\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#475569\">4</text><circle cx=\"59\" cy=\"48\" r=\"5.5\" fill=\"#2563eb\"/><circle cx=\"219\" cy=\"48\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"59\" y=\"35\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">−3 (left)</text><text x=\"219\" y=\"35\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">2 (right)</text><text x=\"155\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">−3 lies to the left of 2, so −3 &lt; 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Numbers further to the left on a number line are smaller (less than).",
+              "work": "\\(-3 \\text{ is less than } 2\\)"
+            },
+            {
+              "explain": "The symbol for \"is less than\" is \\(<\\) (the point points toward the smaller number \\(-3\\)).",
+              "work": "\\(-3 < 2\\)"
+            },
+            {
+              "explain": "Therefore, the correct symbol is \\(<\\).",
+              "work": "\\(\\text{Answer: } <\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Write the following integers in ascending order: \\(7, \\; 4, \\; -3, \\; 12, \\; 0, \\; -8, \\; -1\\).",
+          "options": [
+            "\\(-8, \\; -3, \\; -1, \\; 0, \\; 4, \\; 7, \\; 12\\)",
+            "\\(-1, \\; -3, \\; -8, \\; 0, \\; 4, \\; 7, \\; 12\\)",
+            "\\(12, \\; 7, \\; 4, \\; 0, \\; -1, \\; -3, \\; -8\\)",
+            "\\(-8, \\; -1, \\; -3, \\; 0, \\; 4, \\; 7, \\; 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Ascending means smallest to largest (left to right on a number line). Remember \\(-8\\) is further left than \\(-3\\) and \\(-1\\)!",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Smallest (most negative) to largest: −8, −3, −1, 0, 4, 7, 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the integers into negatives (\\(-8, -3, -1\\)), zero (\\(0\\)), and positives (\\(4, 7, 12\\)).",
+              "work": "\\(\\text{Negatives: } -8, -3, -1; \\quad 0; \\quad \\text{Positives: } 4, 7, 12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 112\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"112\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"18\" y1=\"52\" x2=\"342\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"43.6\" cy=\"52\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"43.6\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">−8</text><circle cx=\"111.8\" cy=\"52\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"111.8\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">−3</text><circle cx=\"139.1\" cy=\"52\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"139.1\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">−1</text><circle cx=\"152.7\" cy=\"52\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"152.7\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">0</text><circle cx=\"207.3\" cy=\"52\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"207.3\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">4</text><circle cx=\"248.2\" cy=\"52\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"248.2\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">7</text><circle cx=\"316.4\" cy=\"52\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"316.4\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">12</text><text x=\"180\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Left to right: −8, −3, −1, 0, 4, 7, 12</text></svg>"
+              }
+            },
+            {
+              "explain": "Order the negative integers from furthest left to closest to zero: \\(-8 < -3 < -1\\).",
+              "work": "\\(-8 < -3 < -1\\)"
+            },
+            {
+              "explain": "Place \\(0\\) in the middle, then order the positive integers from smallest to largest: \\(4 < 7 < 12\\).",
+              "work": "\\(0 < 4 < 7 < 12\\)"
+            },
+            {
+              "explain": "Combine the full list in ascending order: \\(-8, -3, -1, 0, 4, 7, 12\\).",
+              "work": "\\(-8, \\; -3, \\; -1, \\; 0, \\; 4, \\; 7, \\; 12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q1",
+          "type": "mc",
+          "stem": "Complete the three statements using \\(>\\) or \\(<\\): (a) \\(-5 \\;\\underline{\\quad}\\; 3\\), (b) \\(0 \\;\\underline{\\quad}\\; -2\\), and (c) \\(-55 \\;\\underline{\\quad}\\; -54\\).",
+          "options": [
+            "\\(<, \\; >, \\; <\\)",
+            "\\(<, \\; <, \\; <\\)",
+            "\\(<, \\; >, \\; >\\)",
+            "\\(>, \\; >, \\; <\\)"
+          ],
+          "answer": 0,
+          "hint": "On a number line, numbers further to the right are larger — so \\(0\\) is greater than any negative number, and \\(-55\\) lies to the left of \\(-54\\).",
+          "keyPoints": [
+            {
+              "text": "-55 \\;\\underline{\\quad}\\; -54",
+              "note": "For negative numbers, a larger magnitude means further left (smaller)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare \\(-5\\) and \\(3\\): any negative number is less than any positive number.",
+              "work": "\\(-5 < 3\\)"
+            },
+            {
+              "explain": "Compare \\(0\\) and \\(-2\\): zero lies to the right of all negative numbers on the number line.",
+              "work": "\\(0 > -2\\)"
+            },
+            {
+              "explain": "Compare \\(-55\\) and \\(-54\\): \\(-55\\) is further left on the number line than \\(-54\\).",
+              "work": "\\(-55 < -54\\)"
+            },
+            {
+              "explain": "Combine the three symbols in order.",
+              "work": "\\(<, \\; >, \\; <\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q2",
+          "type": "mc",
+          "stem": "Write the numbers \\(-2, \\; 4, \\; 0, \\; -32\\) in ascending order.",
+          "options": [
+            "\\(-32, \\; -2, \\; 0, \\; 4\\)",
+            "\\(-2, \\; -32, \\; 0, \\; 4\\)",
+            "\\(4, \\; 0, \\; -2, \\; -32\\)",
+            "\\(0, \\; -2, \\; 4, \\; -32\\)"
+          ],
+          "answer": 0,
+          "hint": "Ascending order means smallest to largest (left to right on the number line).",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Smallest (most negative) to largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the negative numbers (\\(-32, -2\\)), zero (\\(0\\)), and positive numbers (\\(4\\)).",
+              "work": "\\(\\text{Negatives: } -32, -2; \\quad \\text{Zero: } 0; \\quad \\text{Positive: } 4\\)"
+            },
+            {
+              "explain": "Order the negative numbers from smallest to largest: \\(-32\\) is further left than \\(-2\\).",
+              "work": "\\(-32 < -2\\)"
+            },
+            {
+              "explain": "Place \\(0\\) next, followed by the positive number \\(4\\).",
+              "work": "\\(-32 < -2 < 0 < 4\\)"
+            },
+            {
+              "explain": "Write the final ascending list.",
+              "work": "\\(-32, \\; -2, \\; 0, \\; 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4616,6 +5233,677 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "hghs2026-y7c10-q2a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the following, give your answer with positive indices: \\(9^5\\times9^2\\)",
+          "hint": "When multiplying powers with the same base, add the exponents.",
+          "steps": [
+            {
+              "explain": "Use the index law that matches the operation shown.",
+              "work": "\\(9^5\\times9^2=9^{5+2}=9^7\\)"
+            },
+            {
+              "explain": "The final answer has only positive indices.",
+              "work": "\\(\\boxed{9^7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "\\(9^5\\times9^2\\)",
+              "note": "When multiplying powers with the same base, add the exponents."
+            }
+          ],
+          "meta": {
+            "source": "SCN_20260924_1633.pdf",
+            "school": "Hornsby Girls High School",
+            "year": "Year 7",
+            "sourcePart": "q2a"
+          },
+          "options": [
+            "\\(9^7\\)",
+            "\\(9^{10}\\)",
+            "\\(18^7\\)",
+            "\\(9^3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hghs2026-y7c10-q2b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the following, give your answer with positive indices: \\(\\frac{10^4}{10^{13}}\\)",
+          "hint": "Subtract the denominator exponent from the numerator exponent, then rewrite any negative index.",
+          "steps": [
+            {
+              "explain": "Use the index law that matches the operation shown.",
+              "work": "\\(\\frac{10^4}{10^{13}}=10^{4-13}=10^{-9}=\\frac1{10^9}\\)"
+            },
+            {
+              "explain": "The final answer has only positive indices.",
+              "work": "\\(\\boxed{\\frac{1}{10^9}}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{10^4}{10^{13}}\\)",
+              "note": "Subtract the denominator exponent from the numerator exponent, then rewrite any negative index."
+            }
+          ],
+          "meta": {
+            "source": "SCN_20260924_1633.pdf",
+            "school": "Hornsby Girls High School",
+            "year": "Year 7",
+            "sourcePart": "q2b"
+          },
+          "options": [
+            "\\(\\frac{1}{10^7}\\)",
+            "\\(\\frac{1}{10^9}\\)",
+            "\\(10^9\\)",
+            "\\(10^{17}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "hghs2026-y7c10-q2c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the following, give your answer with positive indices: \\((8^{10})^3\\)",
+          "hint": "For a power raised to a power, multiply the exponents.",
+          "steps": [
+            {
+              "explain": "Use the index law that matches the operation shown.",
+              "work": "\\((8^{10})^3=8^{10\\times3}=8^{30}\\)"
+            },
+            {
+              "explain": "The final answer has only positive indices.",
+              "work": "\\(\\boxed{8^{30}}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "\\((8^{10})^3\\)",
+              "note": "For a power raised to a power, multiply the exponents."
+            }
+          ],
+          "meta": {
+            "source": "SCN_20260924_1633.pdf",
+            "school": "Hornsby Girls High School",
+            "year": "Year 7",
+            "sourcePart": "q2c"
+          },
+          "options": [
+            "\\(24^{10}\\)",
+            "\\(8^7\\)",
+            "\\(8^{30}\\)",
+            "\\(8^{13}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "hghs2026-y7c10-q2d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the following, give your answer with positive indices: \\((4^0\\times3^4\\div3^3)^2\\)",
+          "hint": "Evaluate 4⁰ first, then combine the powers of 3 inside the brackets.",
+          "steps": [
+            {
+              "explain": "Use the index law that matches the operation shown.",
+              "work": "\\((1\\times3^{4-3})^2=(3^1)^2=3^2\\)"
+            },
+            {
+              "explain": "The final answer has only positive indices.",
+              "work": "\\(\\boxed{3^2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "\\((4^0\\times3^4\\div3^3)^2\\)",
+              "note": "Evaluate 4⁰ first, then combine the powers of 3 inside the brackets."
+            }
+          ],
+          "meta": {
+            "source": "SCN_20260924_1633.pdf",
+            "school": "Hornsby Girls High School",
+            "year": "Year 7",
+            "sourcePart": "q2d"
+          },
+          "options": [
+            "\\(3^4\\)",
+            "\\(3^8\\)",
+            "\\(1\\)",
+            "\\(3^2\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "khs23-y7-t1-q19g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Write the answer to \\((-60) \\div 2 \\times (-5)\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(-150\\)",
+            "\\(150\\)",
+            "\\(-6\\)"
+          ],
+          "answer": 2,
+          "hint": "Division and multiplication have equal priority — ALWAYS work from LEFT to RIGHT: compute \\((-60) \\div 2 = -30\\) first, then multiply by \\(-5\\)!",
+          "keyPoints": [
+            {
+              "text": "(-60) \\div 2 \\times (-5)",
+              "note": "Work left to right: (−60 ÷ 2) × (−5) = (−30) × (−5) = 150."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Division and multiplication have equal priority in BODMAS, so evaluate from left to right.",
+              "work": "\\(((-60) \\div 2) \\times (-5)\\)"
+            },
+            {
+              "explain": "First divide \\((-60) \\div 2 = -30\\) (negative divided by positive is negative).",
+              "work": "\\((-60) \\div 2 = -30\\)"
+            },
+            {
+              "explain": "Next multiply \\((-30) \\times (-5) = 150\\) (negative times negative is positive). (Avoid the trap of doing \\(2 \\times (-5)\\) first!)",
+              "work": "\\((-30) \\times (-5) = 150\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(150\\).",
+              "work": "\\(\\text{Answer: } 150\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q23a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the order of operations to find the value of \\(5 - 9 \\times (-8) + (-3) \\times 2\\).",
+          "options": [
+            "\\(-73\\)",
+            "\\(61\\)",
+            "\\(71\\)",
+            "\\(83\\)"
+          ],
+          "answer": 2,
+          "hint": "Evaluate BOTH multiplications first: \\(9 \\times (-8) = -72\\) and \\((-3) \\times 2 = -6\\), then remember \\(5 - (-72) = 5 + 72\\)!",
+          "keyPoints": [
+            {
+              "text": "5 - 9 \\times (-8) + (-3) \\times 2",
+              "note": "Multiply first: 5 − (−72) + (−6) = 5 + 72 − 6 = 71."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform both multiplications first (BODMAS): \\(9 \\times (-8) = -72\\) and \\((-3) \\times 2 = -6\\).",
+              "work": "\\(5 - (-72) + (-6)\\)"
+            },
+            {
+              "explain": "Simplify the double signs: subtracting \\(-72\\) becomes \\(+ 72\\), and adding \\(-6\\) becomes \\(- 6\\).",
+              "work": "\\(5 + 72 - 6\\)"
+            },
+            {
+              "explain": "Work from left to right: \\(5 + 72 = 77\\), then \\(77 - 6 = 71\\).",
+              "work": "\\(77 - 6 = 71\\)"
+            },
+            {
+              "explain": "Therefore, the value is \\(71\\).",
+              "work": "\\(\\text{Answer: } 71\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q23b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the order of operations to find the value of \\(\\dfrac{16 - 2^2}{1 - 4}\\).",
+          "options": [
+            "\\(-4\\)",
+            "\\(4\\)",
+            "\\(-3\\)",
+            "\\(-6\\)"
+          ],
+          "answer": 0,
+          "hint": "Treat the fraction bar as brackets: evaluate the power \\(2^2 = 4\\) in the numerator (\\(16 - 4 = 12\\)) and the denominator (\\(1 - 4 = -3\\)), then divide!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{16 - 2^2}{1 - 4}",
+              "note": "Numerator = 16 − 4 = 12; Denominator = 1 − 4 = −3; 12 ÷ (−3) = −4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the index (power) in the numerator first: \\(2^2 = 2 \\times 2 = 4\\).",
+              "work": "\\(\\dfrac{16 - 4}{1 - 4}\\)"
+            },
+            {
+              "explain": "Simplify the numerator and denominator separately: \\(16 - 4 = 12\\) and \\(1 - 4 = -3\\).",
+              "work": "\\(\\dfrac{12}{-3}\\)"
+            },
+            {
+              "explain": "Divide \\(12\\) by \\(-3\\): positive divided by negative gives a negative quotient, \\(-4\\).",
+              "work": "\\(12 \\div (-3) = -4\\)"
+            },
+            {
+              "explain": "Therefore, the value is \\(-4\\).",
+              "work": "\\(\\text{Answer: } -4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q25a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Insert an integer into the space to make the statement true: \\(4 - 3 \\times \\underline{\\phantom{xx}} = -32\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(9\\)",
+            "\\(-9\\)"
+          ],
+          "answer": 1,
+          "hint": "To go from \\(4\\) down to \\(-32\\), you must subtract \\(36\\) (since \\(4 - 36 = -32\\)). What integer multiplied by \\(3\\) equals \\(36\\)?",
+          "keyPoints": [
+            {
+              "text": "4 - 3 \\times",
+              "note": "4 − 36 = −32, so 3 × □ = 36 → □ = 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the missing integer be \\(\\square\\). Since multiplication happens before subtraction, \\(4 - (3 \\times \\square) = -32\\).",
+              "work": "\\(4 - (3 \\times \\square) = -32\\)"
+            },
+            {
+              "explain": "Find what must be subtracted from \\(4\\) to get \\(-32\\): \\(4 - (-32) = 4 + 32 = 36\\).",
+              "work": "\\(3 \\times \\square = 36\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\): \\(\\square = 36 \\div 3 = 12\\).",
+              "work": "\\(\\square = 36 \\div 3 = 12\\)"
+            },
+            {
+              "explain": "Check: \\(4 - 3 \\times 12 = 4 - 36 = -32\\). Exact!",
+              "work": "\\(\\text{Answer: } 12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q25b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Insert an integer into the space to make the statement true: \\(10 - (15 - \\underline{\\phantom{xx}} \\times 4) = -17\\).",
+          "options": [
+            "\\(-3\\)",
+            "\\(3\\)",
+            "\\(-2\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Work from the outside in: \\(10 - 27 = -17\\), so the bracket \\((15 - \\square \\times 4)\\) must equal \\(27\\). That means \\(-\\square \\times 4 = +12\\)!",
+          "keyPoints": [
+            {
+              "text": "10 - (15 -",
+              "note": "Bracket must equal 27 → 15 − 4k = 27 → −4k = 12 → k = −3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For \\(10 - (\\text{bracket}) = -17\\), the expression inside the brackets must equal \\(10 - (-17) = 27\\).",
+              "work": "\\(15 - \\square \\times 4 = 27\\)"
+            },
+            {
+              "explain": "Subtract \\(15\\) from both sides: \\(-(\\square \\times 4) = 27 - 15 = 12\\).",
+              "work": "\\(-(\\square \\times 4) = 12\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\square \\times 4 = -12\\), so divide by \\(4\\): \\(\\square = -12 \\div 4 = -3\\).",
+              "work": "\\(\\square = -12 \\div 4 = -3\\)"
+            },
+            {
+              "explain": "Verify: \\(10 - (15 - (-3) \\times 4) = 10 - (15 - (-12)) = 10 - 27 = -17\\). Exact!",
+              "work": "\\(\\text{Answer: } -3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Place the integers \\(1, 2, 3, 4, 5, 6, 7, 8\\) and \\(9\\) in the grid below so that each row and column give the answer shown at the right and bottom. The order of operations still apply, each number can only be used once, and negative integers cannot be placed in the boxes. What is the completed top row (left to right)?",
+          "options": [
+            "\\(3, \\; 1, \\; 9\\)",
+            "\\(6, \\; 2, \\; 9\\)",
+            "\\(4, \\; 2, \\; 8\\)",
+            "\\(2, \\; 1, \\; 8\\)"
+          ],
+          "answer": 0,
+          "hint": "In Row 1 (\\(a \\div b - c = -6\\)), \\(c\\) must be large (\\(7, 8,\\) or \\(9\\)) and in Column 3 (\\(c - f \\div i = 6\\)), \\(c\\) must be at least \\(7\\)! Try \\(c = 9\\), which forces \\(a \\div b = 3\\) and \\(f \\div i = 3\\)!",
+          "keyPoints": [
+            {
+              "text": "order of operations still apply",
+              "note": "Unique solution: Row 1 = (3,1,9), Row 2 = (8,5,6), Row 3 = (4,7,2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at Row 1 (\\(a \\div b - c = -6\\)) and Column 3 (\\(c - f \\div i = 6\\)): \\(c\\) must be at least \\(7\\). Trying \\(c = 9\\) gives \\(a \\div b = 3\\) and \\(f \\div i = 3\\).",
+              "work": "\\(c = 9 \\implies a \\div b = 3 \\text{ and } f \\div i = 3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 286\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"286\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"44\" y=\"41.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1d4ed8\">3</text><rect x=\"96\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"114\" y=\"41.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1d4ed8\">1</text><rect x=\"166\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"184\" y=\"41.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1d4ed8\">9</text><rect x=\"26\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"107.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">8</text><rect x=\"96\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"114\" y=\"107.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">5</text><rect x=\"166\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"184\" y=\"107.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">6</text><rect x=\"26\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"173.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">4</text><rect x=\"96\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"114\" y=\"173.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">7</text><rect x=\"166\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"184\" y=\"173.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"219\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"236\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254\" y=\"41.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">−6</text><text x=\"219\" y=\"107\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"236\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254\" y=\"107.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">−22</text><text x=\"219\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"236\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254\" y=\"173.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">30</text><text x=\"44\" y=\"205\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"26\" y=\"214\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"237.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">5</text><text x=\"114\" y=\"205\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"96\" y=\"214\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"114\" y=\"237.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">12</text><text x=\"184\" y=\"205\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"166\" y=\"214\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"184\" y=\"237.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">6</text><text x=\"79\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">÷</text><text x=\"149\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"79\" y=\"107\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"149\" y=\"107\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">×</text><text x=\"79\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">×</text><text x=\"149\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"44\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"114\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">×</text><text x=\"184\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"44\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">÷</text><text x=\"114\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"184\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">÷</text><text x=\"155\" y=\"278\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Unique grid: Row 1 = (3, 1, 9), Row 2 = (8, 5, 6), Row 3 = (4, 7, 2)</text></svg>"
+              }
+            },
+            {
+              "explain": "Look at Row 2 (\\(d - e \\times f = -22\\)): \\(e \\times f\\) must be between \\(23\\) and \\(31\\). Using \\(f = 6, i = 2\\) (so \\(f \\div i = 3\\)) and \\(e = 5\\) gives \\(e \\times f = 30\\) and \\(d = 30 - 22 = 8\\)!",
+              "work": "\\(8 - 5 \\times 6 = 8 - 30 = -22\\)"
+            },
+            {
+              "explain": "Use Column 1 (\\(a + 8 \\div g = 5\\)) and \\(a \\div b = 3\\): set \\(a = 3, b = 1\\) and \\(g = 4\\) so \\(3 + 8 \\div 4 = 3 + 2 = 5\\). The only remaining digit is \\(h = 7\\).",
+              "work": "\\(\\text{Row 1: } 3 \\div 1 - 9 = -6; \\quad \\text{Col 1: } 3 + 8 \\div 4 = 5\\)"
+            },
+            {
+              "explain": "Check the remaining equations: Col 2 \\(1 \\times 5 + 7 = 12\\), Row 3 \\(4 \\times 7 + 2 = 30\\), Col 3 \\(9 - 6 \\div 2 = 6\\). All six match! The top row is \\(3, 1, 9\\).",
+              "work": "\\(\\text{Top row: } 3, \\; 1, \\; 9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 260\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"260\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"96\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"166\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"96\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"166\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"96\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"166\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"219\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"236\" y=\"18\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254\" y=\"41.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">−6</text><text x=\"219\" y=\"107\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"236\" y=\"84\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254\" y=\"107.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">−22</text><text x=\"219\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"236\" y=\"150\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254\" y=\"173.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">30</text><text x=\"44\" y=\"205\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"26\" y=\"214\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"237.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">5</text><text x=\"114\" y=\"205\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"96\" y=\"214\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"114\" y=\"237.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">12</text><text x=\"184\" y=\"205\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">=</text><rect x=\"166\" y=\"214\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"184\" y=\"237.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">6</text><text x=\"79\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">÷</text><text x=\"149\" y=\"41\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"79\" y=\"107\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"149\" y=\"107\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">×</text><text x=\"79\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">×</text><text x=\"149\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"44\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"114\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">×</text><text x=\"184\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"44\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">÷</text><text x=\"114\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"184\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#0f172a\">÷</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q4c",
+          "type": "mc",
+          "stem": "Simplify fully: \\(2 \\times (-3) \\div (-1)\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(-5\\)",
+            "\\(6\\)",
+            "\\(-6\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply and divide from left to right: \\(2 \\times (-3) = -6\\), and dividing a negative number by a negative number gives a positive result.",
+          "keyPoints": [
+            {
+              "text": "2 \\times (-3) \\div (-1)",
+              "note": "Multiply and divide from left to right: \\(2 \\times (-3) = -6\\), and dividing a negative number by a negative number gives a positive result."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate from left to right",
+              "work": "Multiplication and division have equal priority, so start with \\(2 \\times (-3)\\)."
+            },
+            {
+              "explain": "Multiply positive by negative",
+              "work": "\\(2 \\times (-3) = -6\\)."
+            },
+            {
+              "explain": "Divide negative by negative",
+              "work": "\\((-6) \\div (-1) = +6\\) (two negative signs give a positive)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(2 \\times (-3) \\div (-1) = 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q4d",
+          "type": "mc",
+          "stem": "Simplify fully: \\(-(-5 + (-2) \\times 7 - 4)\\).",
+          "options": [
+            "\\(-23\\)",
+            "\\(53\\)",
+            "\\(15\\)",
+            "\\(23\\)"
+          ],
+          "answer": 3,
+          "hint": "Inside the bracket, follow BODMAS and multiply \\((-2) \\times 7 = -14\\) first, then combine all terms inside before applying the outer minus sign.",
+          "keyPoints": [
+            {
+              "text": "-(-5 + (-2) \\times 7 - 4)",
+              "note": "Inside the bracket, follow BODMAS and multiply \\((-2) \\times 7 = -14\\) first, then combine all terms inside before applying the outer minus sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform multiplication inside the bracket first",
+              "work": "\\((-2) \\times 7 = -14\\), so the expression becomes \\(-(-5 + (-14) - 4)\\)."
+            },
+            {
+              "explain": "Add and subtract inside the bracket from left to right",
+              "work": "\\(-5 - 14 - 4 = -19 - 4 = -23\\)."
+            },
+            {
+              "explain": "Apply the outer negative sign",
+              "work": "\\(-(-23) = +23\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(-(-5 + (-2) \\times 7 - 4) = 23\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q3a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(67 - 5 \\times (4 - 13)\\).",
+          "options": [
+            "\\(22\\)",
+            "\\(-558\\)",
+            "\\(102\\)",
+            "\\(112\\)"
+          ],
+          "answer": 3,
+          "hint": "Follow BODMAS: evaluate \\(4 - 13 = -9\\) inside the brackets first, then multiply \\(-5 \\times (-9) = +45\\), and finally add to \\(67\\).",
+          "keyPoints": [
+            {
+              "text": "67 - 5 \\times (4 - 13)",
+              "note": "Follow BODMAS: evaluate \\(4 - 13 = -9\\) inside the brackets first, then multiply \\(-5 \\times (-9) = +45\\), and finally add to \\(67\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate inside the brackets first",
+              "work": "\\(4 - 13 = -9\\), giving \\(67 - 5 \\times (-9)\\)."
+            },
+            {
+              "explain": "Multiply before subtracting",
+              "work": "\\(-5 \\times (-9) = +45\\)."
+            },
+            {
+              "explain": "Add \\(67\\) and \\(45\\)",
+              "work": "\\(67 + 45 = 112\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(112\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q3b",
+          "type": "mc",
+          "stem": "Simplify fully: \\([(32 \\div 4 - 4) \\times 5] - (24 \\div (-2))\\).",
+          "options": [
+            "\\(32\\)",
+            "\\(8\\)",
+            "\\(28\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate each bracket separately: \\(32 \\div 4 - 4 = 8 - 4 = 4\\), multiply by \\(5\\) to get \\(20\\), and \\(24 \\div (-2) = -12\\). Subtracting \\(-12\\) adds \\(12\\)!",
+          "keyPoints": [
+            {
+              "text": "[(32 \\div 4 - 4) \\times 5] - (24 \\div (-2))",
+              "note": "Evaluate each bracket separately: \\(32 \\div 4 - 4 = 8 - 4 = 4\\), multiply by \\(5\\) to get \\(20\\), and \\(24 \\div (-2) = -12\\). Subtracting \\(-12\\) adds \\(12\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the inner bracket \\(32 \\div 4 - 4\\)",
+              "work": "Division first: \\(32 \\div 4 = 8\\), then \\(8 - 4 = 4\\)."
+            },
+            {
+              "explain": "Multiply by \\(5\\) inside the square brackets",
+              "work": "\\(4 \\times 5 = 20\\)."
+            },
+            {
+              "explain": "Evaluate the second bracket \\(24 \\div (-2)\\)",
+              "work": "\\(24 \\div (-2) = -12\\)."
+            },
+            {
+              "explain": "Subtract \\(-12\\) from \\(20\\)",
+              "work": "\\(20 - (-12) = 20 + 12 = 32\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3i",
+          "type": "mc",
+          "stem": "Evaluate \\((-2)^4\\).",
+          "options": [
+            "\\(16\\)",
+            "\\(-16\\)",
+            "\\(-8\\)",
+            "\\(8\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(-2\\) by itself \\(4\\) times. An even power of a negative number is positive!",
+          "keyPoints": [
+            {
+              "text": "(-2)^4",
+              "note": "Brackets include the minus sign, and 4 is even -> positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\((-2)^4\\) as repeated multiplication of \\(-2\\).",
+              "work": "\\((-2) \\times (-2) \\times (-2) \\times (-2)\\)"
+            },
+            {
+              "explain": "Group into two pairs: each \\((-2) \\times (-2) = +4\\).",
+              "work": "\\(4 \\times 4\\)"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 4\\).",
+              "work": "\\(16\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(16\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3k",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt[3]{-27}\\).",
+          "options": [
+            "\\(-3\\)",
+            "\\(3\\)",
+            "\\(-9\\)",
+            "\\(-27\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the number that multiplies by itself three times to give \\(-27\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt[3]{-27}",
+              "note": "(-3) × (-3) × (-3) = -27."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(\\sqrt[3]{-27}\\) asks for the number whose cube is \\(-27\\).",
+              "work": "\\(?^3 = -27\\)"
+            },
+            {
+              "explain": "Since \\(3^3 = 27\\) and an odd power keeps the negative sign, test \\(-3\\).",
+              "work": "\\((-3) \\times (-3) \\times (-3) = 9 \\times (-3) = -27\\)"
+            },
+            {
+              "explain": "Therefore the cube root of \\(-27\\) is \\(-3\\).",
+              "work": "\\(\\sqrt[3]{-27} = -3\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q4b",
+          "type": "mc",
+          "stem": "Evaluate \\(20 \\div (-4 + 2) + 1\\).",
+          "options": [
+            "\\(-9\\)",
+            "\\(-11\\)",
+            "\\(11\\)",
+            "\\(-3\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate inside the brackets first (\\(-4 + 2 = -2\\)), then divide \\(20\\) by \\(-2\\), then add \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "(-4 + 2)",
+              "note": "Brackets first: -4 + 2 = -2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the expression inside the brackets first.",
+              "work": "\\(-4 + 2 = -2\\)"
+            },
+            {
+              "explain": "Perform the division \\(20 \\div (-2)\\) before addition.",
+              "work": "\\(20 \\div (-2) = -10\\)"
+            },
+            {
+              "explain": "Add \\(1\\) to \\(-10\\).",
+              "work": "\\(-10 + 1 = -9\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4847,6 +6135,570 @@
             "sourcePaper": "Sydney Grammar School Form I Mathematics Annual Examination 2017",
             "sourceQuestion": "Q4(a)"
           }
+        },
+        {
+          "id": "khs23-y7-t1-q19a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the answer to \\(9 - 11\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(-2\\)",
+            "\\(-20\\)",
+            "\\(20\\)"
+          ],
+          "answer": 1,
+          "hint": "Start at \\(9\\) on the number line and move \\(11\\) units left: \\(9\\) units reach \\(0\\), and \\(2\\) more units reach \\(-2\\)!",
+          "keyPoints": [
+            {
+              "text": "9 - 11",
+              "note": "Subtracting a larger number gives a negative result: −(11 − 9) = −2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(11 > 9\\), subtracting \\(11\\) from \\(9\\) goes past \\(0\\) into the negative numbers.",
+              "work": "\\(9 - 11\\)"
+            },
+            {
+              "explain": "Move \\(9\\) units left from \\(9\\) to reach \\(0\\), leaving \\(11 - 9 = 2\\) more units to move left.",
+              "work": "\\(9 - 9 - 2 = 0 - 2\\)"
+            },
+            {
+              "explain": "Moving \\(2\\) units left from \\(0\\) lands on \\(-2\\).",
+              "work": "\\(0 - 2 = -2\\)"
+            },
+            {
+              "explain": "Therefore, \\(9 - 11 = -2\\).",
+              "work": "\\(\\text{Answer: } -2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q19b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the answer to \\(3 + (-7)\\).",
+          "options": [
+            "\\(10\\)",
+            "\\(4\\)",
+            "\\(-4\\)",
+            "\\(-10\\)"
+          ],
+          "answer": 2,
+          "hint": "Adding a negative number is the same as subtracting: \\(3 + (-7) = 3 - 7\\)!",
+          "keyPoints": [
+            {
+              "text": "3 + (-7)",
+              "note": "Adding (−7) means subtracting 7: 3 − 7 = −4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Adding a negative integer is equivalent to subtracting its positive value.",
+              "work": "\\(3 + (-7) = 3 - 7\\)"
+            },
+            {
+              "explain": "Move \\(3\\) units left from \\(3\\) to reach \\(0\\), with \\(7 - 3 = 4\\) units still to move left.",
+              "work": "\\(3 - 3 - 4 = 0 - 4\\)"
+            },
+            {
+              "explain": "Moving \\(4\\) units left of \\(0\\) lands at \\(-4\\).",
+              "work": "\\(0 - 4 = -4\\)"
+            },
+            {
+              "explain": "Therefore, \\(3 + (-7) = -4\\).",
+              "work": "\\(\\text{Answer: } -4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q19e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the answer to \\(-5 - (-13)\\).",
+          "options": [
+            "\\(-18\\)",
+            "\\(-8\\)",
+            "\\(8\\)",
+            "\\(18\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtracting a negative is the same as adding a positive: \\(-5 - (-13) = -5 + 13\\)!",
+          "keyPoints": [
+            {
+              "text": "-5 - (-13)",
+              "note": "Two minus signs become plus: −5 + 13 = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite subtracting a negative number as adding a positive number.",
+              "work": "\\(-5 - (-13) = -5 + 13\\)"
+            },
+            {
+              "explain": "Use the commutative property of addition: \\(-5 + 13 = 13 - 5\\).",
+              "work": "\\(-5 + 13 = 13 - 5\\)"
+            },
+            {
+              "explain": "Subtract: \\(13 - 5 = 8\\).",
+              "work": "\\(13 - 5 = 8\\)"
+            },
+            {
+              "explain": "Therefore, \\(-5 - (-13) = 8\\).",
+              "work": "\\(\\text{Answer: } 8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The temperature in the city of Ontario for a particular week is shown in the table. What is the difference between the highest and lowest temperature this week?",
+          "options": [
+            "\\(1^\\circ\\text{C}\\)",
+            "\\(6^\\circ\\text{C}\\)",
+            "\\(11^\\circ\\text{C}\\)",
+            "\\(12^\\circ\\text{C}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the highest temperature (\\(6^\\circ\\text{C}\\) on Tue) and the lowest temperature (\\(-5^\\circ\\text{C}\\) on Sat), then calculate \\(\\text{highest} - \\text{lowest} = 6 - (-5)\\)!",
+          "keyPoints": [
+            {
+              "text": "highest and lowest",
+              "note": "Highest = 6°C (Tue), lowest = −5°C (Sat); 6 − (−5) = 11°C."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan the table to identify the highest temperature: \\(6^\\circ\\text{C}\\) (Tuesday, highlighted red) and the lowest temperature: \\(-5^\\circ\\text{C}\\) (Saturday, highlighted blue).",
+              "work": "\\(\\text{Highest} = 6^\\circ\\text{C}, \\quad \\text{Lowest} = -5^\\circ\\text{C}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 124\" width=\"65%\" height=\"auto\" style=\"max-width:494px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"124\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"162\" y=\"16\" width=\"34\" height=\"64\" fill=\"#fee2e2\"/><rect x=\"298\" y=\"16\" width=\"34\" height=\"64\" fill=\"#dbeafe\"/><rect x=\"14\" y=\"16\" width=\"352\" height=\"64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"14\" y1=\"48\" x2=\"366\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"16\" x2=\"128\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"71\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Day</text><text x=\"71\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Temperature (°C)</text><text x=\"145\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Mon</text><text x=\"145\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><line x1=\"162\" y1=\"16\" x2=\"162\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"179\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b91c1c\">Tue</text><text x=\"179\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#b91c1c\">6</text><line x1=\"196\" y1=\"16\" x2=\"196\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"213\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Wed</text><text x=\"213\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">−1</text><line x1=\"230\" y1=\"16\" x2=\"230\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"247\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Thu</text><text x=\"247\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><line x1=\"264\" y1=\"16\" x2=\"264\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"281\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Fri</text><text x=\"281\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">−2</text><line x1=\"298\" y1=\"16\" x2=\"298\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"315\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">Sat</text><text x=\"315\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">−5</text><line x1=\"332\" y1=\"16\" x2=\"332\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"349\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Sun</text><text x=\"349\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"190\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Highest: 6°C (Tue, red) · Lowest: −5°C (Sat, blue)</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the difference as highest minus lowest: \\(6 - (-5)\\).",
+              "work": "\\(\\text{Difference} = 6 - (-5)\\)"
+            },
+            {
+              "explain": "Subtracting a negative is the same as adding: \\(6 + 5 = 11\\).",
+              "work": "\\(6 + 5 = 11^\\circ\\text{C}\\)"
+            },
+            {
+              "explain": "Therefore, the difference between the highest and lowest temperature is \\(11^\\circ\\text{C}\\).",
+              "work": "\\(\\text{Answer: } 11^\\circ\\text{C}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 96\" width=\"65%\" height=\"auto\" style=\"max-width:494px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"14\" y=\"16\" width=\"352\" height=\"64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"14\" y1=\"48\" x2=\"366\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"128\" y1=\"16\" x2=\"128\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"71\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Day</text><text x=\"71\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Temperature (°C)</text><text x=\"145\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Mon</text><text x=\"145\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><line x1=\"162\" y1=\"16\" x2=\"162\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"179\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Tue</text><text x=\"179\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><line x1=\"196\" y1=\"16\" x2=\"196\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"213\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Wed</text><text x=\"213\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">−1</text><line x1=\"230\" y1=\"16\" x2=\"230\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"247\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Thu</text><text x=\"247\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><line x1=\"264\" y1=\"16\" x2=\"264\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"281\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Fri</text><text x=\"281\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">−2</text><line x1=\"298\" y1=\"16\" x2=\"298\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"315\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Sat</text><text x=\"315\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">−5</text><line x1=\"332\" y1=\"16\" x2=\"332\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"349\" y=\"36\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"400\" fill=\"#0f172a\">Sun</text><text x=\"349\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"400\" fill=\"#0f172a\">0</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t1-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A submarine is situated \\(240\\text{ metres}\\) below sea level. If it rises \\(75\\text{ metres}\\), what is its new position?",
+          "options": [
+            "\\(165\\text{ m below sea level } (-165\\text{ m})\\)",
+            "\\(315\\text{ m below sea level } (-315\\text{ m})\\)",
+            "\\(175\\text{ m below sea level } (-175\\text{ m})\\)",
+            "\\(165\\text{ m above sea level } (+165\\text{ m})\\)"
+          ],
+          "answer": 0,
+          "hint": "Represent \\(240\\text{ m}\\) below sea level as \\(-240\\) and rising \\(75\\text{ m}\\) as \\(+75\\), then compute \\(-240 + 75\\)!",
+          "keyPoints": [
+            {
+              "text": "240\\text{ metres}\\) below sea level",
+              "note": "Start at −240 m and add +75 m → −165 m (165 m below sea level)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Represent sea level as \\(0\\text{ m}\\), so \\(240\\text{ m}\\) below sea level is \\(-240\\text{ m}\\).",
+              "work": "\\(\\text{Starting position} = -240\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 178\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"178\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"14\" y=\"34\" width=\"232\" height=\"122\" rx=\"4\" fill=\"#eff6ff\"/><line x1=\"14\" y1=\"34\" x2=\"246\" y2=\"34\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"24\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0369a1\">Sea level (0 m)</text><line x1=\"95\" y1=\"34\" x2=\"95\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"95\" cy=\"138\" r=\"5\" fill=\"#dc2626\"/><text x=\"85\" y=\"142\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">−240 m</text><circle cx=\"95\" cy=\"105\" r=\"5\" fill=\"#16a34a\"/><text x=\"85\" y=\"109\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">−165 m</text><line x1=\"126\" y1=\"138\" x2=\"126\" y2=\"108\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><polyline points=\"121,114 126,106 131,114\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"138\" y=\"126\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">Rises +75 m</text><text x=\"130\" y=\"171\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">−240 + 75 = −165 m (165 m below sea level)</text></svg>"
+              }
+            },
+            {
+              "explain": "Rising \\(75\\text{ m}\\) means adding \\(+75\\text{ m}\\) (moving upward toward \\(0\\text{ m}\\)).",
+              "work": "\\(\\text{New position} = -240 + 75\\)"
+            },
+            {
+              "explain": "Calculate \\(-240 + 75 = -(240 - 75) = -165\\text{ m}\\).",
+              "work": "\\(-240 + 75 = -165\\text{ m}\\)"
+            },
+            {
+              "explain": "Interpret the negative sign: the submarine is now \\(165\\text{ m below sea level}\\).",
+              "work": "\\(\\text{Answer: } 165\\text{ m below sea level } (-165\\text{ m})\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q4a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(-5 + 2 - 6\\).",
+          "options": [
+            "\\(-9\\)",
+            "\\(-13\\)",
+            "\\(3\\)",
+            "\\(-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Work from left to right: start at \\(-5\\), add \\(2\\) to reach \\(-3\\), and then subtract \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "-5 + 2 - 6",
+              "note": "Work from left to right: start at \\(-5\\), add \\(2\\) to reach \\(-3\\), and then subtract \\(6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the order of operations",
+              "work": "Addition and subtraction have equal priority, so evaluate strictly from left to right."
+            },
+            {
+              "explain": "Evaluate the first operation \\(-5 + 2\\)",
+              "work": "Moving \\(2\\) units right from \\(-5\\) gives \\(-3\\)."
+            },
+            {
+              "explain": "Subtract \\(6\\) from \\(-3\\)",
+              "work": "Moving \\(6\\) units left from \\(-3\\) gives \\(-3 - 6 = -9\\)."
+            },
+            {
+              "explain": "Verify by grouping negatives",
+              "work": "\\((-5 - 6) + 2 = -11 + 2 = -9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q4b",
+          "type": "mc",
+          "stem": "Simplify fully: \\(-3 - (-7) + (-10)\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(-6\\)",
+            "\\(-20\\)",
+            "\\(14\\)"
+          ],
+          "answer": 1,
+          "hint": "Replace double signs first: subtracting a negative (\\(-(-7)\\)) becomes \\(+7\\), and adding a negative (\\(+(-10)\\)) becomes \\(-10\\).",
+          "keyPoints": [
+            {
+              "text": "-3 - (-7) + (-10)",
+              "note": "Replace double signs first: subtracting a negative (\\(-(-7)\\)) becomes \\(+7\\), and adding a negative (\\(+(-10)\\)) becomes \\(-10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the double signs",
+              "work": "\\(-(-7) = +7\\) and \\(+(-10) = -10\\), giving \\(-3 + 7 - 10\\)."
+            },
+            {
+              "explain": "Evaluate \\(-3 + 7\\)",
+              "work": "\\(-3 + 7 = 4\\)."
+            },
+            {
+              "explain": "Subtract \\(10\\) from \\(4\\)",
+              "work": "\\(4 - 10 = -6\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(-3 - (-7) + (-10) = -6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q3",
+          "type": "mc",
+          "stem": "What numeral replaces the box to make the statement \\(-10 \\times \\square = 20\\) true?",
+          "options": [
+            "\\(2\\)",
+            "\\(-2\\)",
+            "\\(30\\)",
+            "\\(-10\\)"
+          ],
+          "answer": 1,
+          "hint": "A negative number times a NEGATIVE number gives a positive result! Divide \\(20\\) by \\(-10\\).",
+          "keyPoints": [
+            {
+              "text": "-10 \\times \\square = 20",
+              "note": "Negative \\(\\times\\) Negative \\(=\\) Positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign of the missing number: \\(-10\\) is negative and the product \\(20\\) is positive, so the missing number must be negative.",
+              "work": "\\((- ) \\times (-) = (+)\\)"
+            },
+            {
+              "explain": "Divide \\(20\\) by \\(-10\\) to find the missing factor.",
+              "work": "\\(\\square = \\frac{20}{-10}\\)"
+            },
+            {
+              "explain": "Evaluate the quotient.",
+              "work": "\\(\\square = -2\\)"
+            },
+            {
+              "explain": "Verify by multiplying back.",
+              "work": "\\(-10 \\times (-2) = 20\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3a",
+          "type": "mc",
+          "stem": "Evaluate \\(-1 + (-8)\\).",
+          "options": [
+            "\\(-9\\)",
+            "\\(7\\)",
+            "\\(-7\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Adding a negative number moves further left on the number line: \\(-1 - 8\\).",
+          "keyPoints": [
+            {
+              "text": "-1 + (-8)",
+              "note": "+(-8) simplifies to -8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace adding a negative number \\(+(-8)\\) with subtracting \\(8\\).",
+              "work": "\\(-1 + (-8) = -1 - 8\\)"
+            },
+            {
+              "explain": "Start at \\(-1\\) on the number line and move \\(8\\) units to the left.",
+              "work": "\\(-1 - 8\\)"
+            },
+            {
+              "explain": "Combine the two negative movements: \\(-(1 + 8) = -9\\).",
+              "work": "\\(-9\\)"
+            },
+            {
+              "explain": "State the result.",
+              "work": "\\(-9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3b",
+          "type": "mc",
+          "stem": "Evaluate \\(13 - 17\\).",
+          "options": [
+            "\\(-4\\)",
+            "\\(4\\)",
+            "\\(-30\\)",
+            "\\(30\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtracting a larger number from a smaller number gives a negative result: find \\(17 - 13 = 4\\) and attach a minus sign.",
+          "keyPoints": [
+            {
+              "text": "13 - 17",
+              "note": "Result is negative since 17 > 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice that \\(17 > 13\\), so the result will be negative.",
+              "work": "\\(13 - 17 < 0\\)"
+            },
+            {
+              "explain": "Find the difference between \\(17\\) and \\(13\\).",
+              "work": "\\(17 - 13 = 4\\)"
+            },
+            {
+              "explain": "Apply the negative sign.",
+              "work": "\\(13 - 17 = -4\\)"
+            },
+            {
+              "explain": "Check: \\(-4 + 17 = 13\\).",
+              "work": "\\(-4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3c",
+          "type": "mc",
+          "stem": "Evaluate \\(2 - (-7)\\).",
+          "options": [
+            "\\(9\\)",
+            "\\(-5\\)",
+            "\\(5\\)",
+            "\\(-9\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtracting a negative number is the same as adding a positive number.",
+          "keyPoints": [
+            {
+              "text": "2 - (-7)",
+              "note": "-(-7) becomes +7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the rule that subtracting a negative equals adding a positive.",
+              "work": "\\(2 - (-7) = 2 + 7\\)"
+            },
+            {
+              "explain": "Add \\(2\\) and \\(7\\).",
+              "work": "\\(2 + 7 = 9\\)"
+            },
+            {
+              "explain": "Confirm moving \\(7\\) units right from \\(2\\) lands on \\(9\\).",
+              "work": "\\(9\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3d",
+          "type": "mc",
+          "stem": "Evaluate \\(-5 - (-12)\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(-17\\)",
+            "\\(-7\\)",
+            "\\(17\\)"
+          ],
+          "answer": 0,
+          "hint": "Change \\(-(-12)\\) into \\(+12\\), then compute \\(-5 + 12\\).",
+          "keyPoints": [
+            {
+              "text": "-5 - (-12)",
+              "note": "Becomes -5 + 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace \\(-(-12)\\) with \\(+12\\).",
+              "work": "\\(-5 - (-12) = -5 + 12\\)"
+            },
+            {
+              "explain": "Reorder using commutativity of addition.",
+              "work": "\\(12 - 5\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) from \\(12\\).",
+              "work": "\\(7\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q9",
+          "type": "mc",
+          "stem": "Fill in the blank to make the equation true: \\(\\underline{\\qquad} + (-9) = 4\\).",
+          "options": [
+            "\\(13\\)",
+            "\\(-5\\)",
+            "\\(5\\)",
+            "\\(-13\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(\\square + (-9) = 4\\) as \\(\\square - 9 = 4\\), then add \\(9\\) to \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "+ (-9) = 4",
+              "note": "Adding -9 is subtracting 9, so add 9 to 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the missing number be \\(x\\) and rewrite \\(+(-9)\\) as \\(-9\\).",
+              "work": "\\(x - 9 = 4\\)"
+            },
+            {
+              "explain": "Add \\(9\\) to both sides to undo subtracting \\(9\\).",
+              "work": "\\(x = 4 + 9\\)"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "\\(x = 13\\)"
+            },
+            {
+              "explain": "Check: \\(13 + (-9) = 13 - 9 = 4\\).",
+              "work": "\\(13\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q11",
+          "type": "mc",
+          "stem": "The temperature was \\(36^\\circ\\text{C}\\) and it dropped to \\(-12^\\circ\\text{C}\\). Find the drop in temperature.",
+          "options": [
+            "\\(48^\\circ\\text{C}\\)",
+            "\\(24^\\circ\\text{C}\\)",
+            "\\(12^\\circ\\text{C}\\)",
+            "\\(36^\\circ\\text{C}\\)"
+          ],
+          "answer": 0,
+          "hint": "To go from \\(36^\\circ\\text{C}\\) down to \\(0^\\circ\\text{C}\\) is a drop of \\(36^\\circ\\text{C}\\), and down to \\(-12^\\circ\\text{C}\\) is another \\(12^\\circ\\text{C}\\).",
+          "keyPoints": [
+            {
+              "text": "36^\\circ\\text{C}",
+              "note": "Starting temperature."
+            },
+            {
+              "text": "-12^\\circ\\text{C}",
+              "note": "Subtract: 36 - (-12) = 48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the temperature drop as starting temperature minus final temperature.",
+              "work": "\\(\\text{Drop} = 36 - (-12)\\)"
+            },
+            {
+              "explain": "Change subtracting a negative into adding a positive.",
+              "work": "\\(36 + 12\\)"
+            },
+            {
+              "explain": "Add \\(36\\) and \\(12\\).",
+              "work": "\\(48\\)"
+            },
+            {
+              "explain": "State the drop in temperature with units.",
+              "work": "\\(48^\\circ\\text{C}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4928,6 +6780,166 @@
             {
               "text": "which statement must be true?",
               "note": "Use the positive condition when multiplying the inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q19c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the answer to \\((-9) \\times 9\\).",
+          "options": [
+            "\\(-81\\)",
+            "\\(81\\)",
+            "\\(-18\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the magnitudes (\\(9 \\times 9 = 81\\)), then apply the sign rule: negative \\(\\times\\) positive \\(=\\) negative!",
+          "keyPoints": [
+            {
+              "text": "(-9) \\times 9",
+              "note": "Different signs multiply to a negative product: −(9 × 9) = −81."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign of the product: a negative number multiplied by a positive number gives a negative result.",
+              "work": "\\((-) \\times (+) = (-)\\)"
+            },
+            {
+              "explain": "Multiply the numerical values: \\(9 \\times 9 = 81\\).",
+              "work": "\\(9 \\times 9 = 81\\)"
+            },
+            {
+              "explain": "Attach the negative sign to get \\(-81\\).",
+              "work": "\\((-9) \\times 9 = -81\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(-81\\).",
+              "work": "\\(\\text{Answer: } -81\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q19d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the answer to \\(50 \\div (-2)\\).",
+          "options": [
+            "\\(25\\)",
+            "\\(-25\\)",
+            "\\(-100\\)",
+            "\\(-48\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(50 \\div 2 = 25\\), and apply the sign rule: positive \\(\\div\\) negative \\(=\\) negative!",
+          "keyPoints": [
+            {
+              "text": "50 \\div (-2)",
+              "note": "Positive ÷ negative = negative; 50 ÷ 2 = 25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign: dividing a positive integer by a negative integer gives a negative result.",
+              "work": "\\((+) \\div (-) = (-)\\)"
+            },
+            {
+              "explain": "Divide the magnitudes: \\(50 \\div 2 = 25\\).",
+              "work": "\\(50 \\div 2 = 25\\)"
+            },
+            {
+              "explain": "Combine the sign and value: \\(-25\\). Check: \\((-25) \\times (-2) = 50\\).",
+              "work": "\\(50 \\div (-2) = -25\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(-25\\).",
+              "work": "\\(\\text{Answer: } -25\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q19f",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the answer to \\((-4) \\times (-10)\\).",
+          "options": [
+            "\\(-40\\)",
+            "\\(-14\\)",
+            "\\(14\\)",
+            "\\(40\\)"
+          ],
+          "answer": 3,
+          "hint": "Two negative signs multiplied together make a POSITIVE product: \\((-4) \\times (-10) = +(4 \\times 10)\\)!",
+          "keyPoints": [
+            {
+              "text": "(-4) \\times (-10)",
+              "note": "Negative × negative = positive: 4 × 10 = 40."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the sign rule: multiplying two negative integers always produces a positive result.",
+              "work": "\\((-) \\times (-) = (+)\\)"
+            },
+            {
+              "explain": "Multiply the numerical magnitudes: \\(4 \\times 10 = 40\\).",
+              "work": "\\(4 \\times 10 = 40\\)"
+            },
+            {
+              "explain": "Attach the positive sign to get \\(40\\).",
+              "work": "\\((-4) \\times (-10) = 40\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(40\\).",
+              "work": "\\(\\text{Answer: } 40\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t1-q30",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Two integers have a sum of \\(-6\\) and a product of \\(-135\\). What are the two integers?",
+          "options": [
+            "\\(-15\\text{ and } 9\\)",
+            "\\(15\\text{ and } -9\\)",
+            "\\(-27\\text{ and } 5\\)",
+            "\\(-9\\text{ and } 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Since the product is negative (\\(-135\\)), one integer is negative and one is positive! List factor pairs of \\(135\\) that differ by \\(6\\), and make the larger magnitude negative so the sum is \\(-6\\).",
+          "keyPoints": [
+            {
+              "text": "sum of \\(-6\\) and a product of \\(-135\\)",
+              "note": "Factor pair of 135 differing by 6 is 15 and 9 → −15 and +9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the product is negative (\\(-135\\)), one integer must be negative and the other positive.",
+              "work": "\\(a \\times b = -135 \\implies \\text{opposite signs}\\)"
+            },
+            {
+              "explain": "List factor pairs of \\(135\\): \\((1, 135), (3, 45), (5, 27), (9, 15)\\).",
+              "work": "\\(135 = 9 \\times 15, \\quad 15 - 9 = 6\\)"
+            },
+            {
+              "explain": "Since the sum is \\(-6\\) (negative), assign the negative sign to the larger magnitude: \\(-15\\) and \\(+9\\).",
+              "work": "\\(-15 + 9 = -6, \\quad (-15) \\times 9 = -135\\)"
+            },
+            {
+              "explain": "Therefore, the two integers are \\(-15\\) and \\(9\\).",
+              "work": "\\(\\text{Answer: } -15 \\text{ and } 9\\)"
             }
           ],
           "timeLimit": 60,

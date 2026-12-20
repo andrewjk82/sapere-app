@@ -363,15 +363,9 @@
           "parts": [
             {
               "id": "y12a-3e-q5a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that \\( y = 12x - x^3 \\) is an odd function. What symmetry does its graph display?",
-              "options": [
-                "It is odd because \\( f(-x) = f(x) \\). The graph displays line symmetry about the y-axis.",
-                "It is odd because \\( f(-x) = -f(x) \\). The graph displays line symmetry about the x-axis.",
-                "It is odd because \\( f(-x) = f(x) \\). The graph displays rotational point symmetry about the origin.",
-                "It is odd because \\( f(-x) = -f(x) \\). The graph displays rotational point symmetry of 180 degrees about the origin."
-              ],
-              "answer": 3,
+              "answer": "It is odd because \\( f(-x) = -f(x) \\). The graph displays rotational point symmetry of 180 degrees about the origin.",
               "steps": [
                 {
                   "explain": "Substitute \\( -x \\) into the function to check for parity.",
@@ -826,15 +820,9 @@
           "parts": [
             {
               "id": "y12a-3e-q12a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the derivative of \\( y = x + \\frac{4}{x} \\) is \\( y' = \\frac{x^2 - 4}{x^2} \\).",
-              "options": [
-                "\\( y' = 1 + \\frac{4}{x^2} \\)",
-                "\\( y' = \\frac{x^2 - 4}{x^2} \\)",
-                "\\( y' = \\frac{x^2 + 4}{x^2} \\)",
-                "\\( y' = 1 - \\frac{1}{x^2} \\)"
-              ],
-              "answer": 1,
+              "answer": "\\( y' = \\frac{x^2 - 4}{x^2} \\)",
               "steps": [
                 {
                   "explain": "Differentiate \\( y = x + 4x^{-1} \\).",
@@ -880,15 +868,9 @@
             },
             {
               "id": "y12a-3e-q12c",
-              "type": "mc",
+              "type": "review",
               "stem": "c) Show that the function is odd. What symmetry does its graph have?",
-              "options": [
-                "The function is even and displays line symmetry about the y-axis.",
-                "The function is neither even nor odd.",
-                "The function is odd and displays rotational point symmetry of 180 degrees about the origin.",
-                "The function is odd and displays line symmetry about the y-axis."
-              ],
-              "answer": 2,
+              "answer": "The function is odd and displays rotational point symmetry of 180 degrees about the origin.",
               "steps": [
                 {
                   "explain": "Check for parity.",

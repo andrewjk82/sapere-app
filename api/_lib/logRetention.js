@@ -49,6 +49,15 @@ export async function purgeOldLogs(db, FieldPath, { now = new Date(), limit = 50
     deleted[name] = await deleteDocs(db, snap.docs);
   }
 
+  // Teacher "see student's note" pictures: normally deleted when the viewer or lesson closes; anything left is gone after 3 h.
+  for (const name of ['live_notes', 'live_note_requests']) {
+    const stale = await db.collection(name)
+      .where('createdAt', '<', new Date(now.getTime() - 3 * 60 * 60 * 1000))
+      .limit(limit)
+      .get();
+    deleted[name] = await deleteDocs(db, stale.docs);
+  }
+
   // sync_meta holds the per-day challenge_boot docs alongside permanent markers
   // (students_*, hsc_*, curriculum, questions, newQuestions, ...) that are "old"
   // only because nothing has changed them. Those must survive, so filter the page

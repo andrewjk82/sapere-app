@@ -3263,6 +3263,1404 @@
               "note": "An equivalent fraction keeps the same value when numerator and denominator are multiplied by the same number."
             }
           ]
+        },
+        {
+          "id": "form2hy2022-q1c",
+          "type": "mc",
+          "stem": "Write \\(35\\%\\) as a decimal.",
+          "difficulty": "easy",
+          "options": [
+            "0.35",
+            "3.5",
+            "0.035",
+            "35"
+          ],
+          "answer": 0,
+          "hint": "'Per cent' means 'out of 100'. Divide by 100 (move the decimal point 2 places LEFT).",
+          "steps": [
+            {
+              "explain": "Percent means per hundred.",
+              "work": "\\(35\\%=\\dfrac{35}{100}\\)"
+            },
+            {
+              "explain": "Divide by 100: move the decimal point two places to the left.",
+              "work": "\\(35.0\\to0.35\\)"
+            },
+            {
+              "explain": "Answer.",
+              "work": "\\(0.35\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "as a decimal",
+              "note": "Divide by 100."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q10a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(10\\%\\) of \\(\\$350\\).",
+          "options": [
+            "\\(\\$35\\)",
+            "\\(\\$3.50\\)",
+            "\\(\\$3500\\)",
+            "\\(\\$45\\)"
+          ],
+          "answer": 0,
+          "hint": "Ten percent means one tenth.",
+          "steps": [
+            {
+              "explain": "Write 10% as one tenth.",
+              "work": "\\(10\\%=\\frac1{10}\\)"
+            },
+            {
+              "explain": "Find one tenth of 350.",
+              "work": "\\(350\\div10=35\\)"
+            },
+            {
+              "explain": "The amount is $35.",
+              "work": "\\(\\$35\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q10b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Tom received a mark of \\(23\\) out of \\(25\\) in a mathematics assessment. Find his mark in the assessment as a percentage.",
+          "options": [
+            "\\(92\\%\\)",
+            "\\(88\\%\\)",
+            "\\(23\\%\\)",
+            "\\(115\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Turn the fraction 23/25 into an equivalent fraction out of 100.",
+          "steps": [
+            {
+              "explain": "Write the score as a fraction.",
+              "work": "\\(\\frac{23}{25}\\)"
+            },
+            {
+              "explain": "Multiply numerator and denominator by 4.",
+              "work": "\\(\\frac{23}{25}=\\frac{92}{100}\\)"
+            },
+            {
+              "explain": "A fraction out of 100 gives a percentage.",
+              "work": "\\(92\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q10c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The school hall has \\(650\\) seats. If it is \\(80\\%\\) full, how many seats are vacant?",
+          "options": [
+            "\\(130\\)",
+            "\\(520\\)",
+            "\\(80\\)",
+            "\\(570\\)"
+          ],
+          "answer": 0,
+          "hint": "First find how many seats are occupied, then subtract from the total.",
+          "steps": [
+            {
+              "explain": "Find 80% of 650.",
+              "work": "\\(0.8\\times650=520\\)"
+            },
+            {
+              "explain": "Subtract occupied seats from total seats.",
+              "work": "\\(650-520=130\\)"
+            },
+            {
+              "explain": "So 130 seats are vacant.",
+              "work": "\\(130\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q10d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Sarah drank \\(750\\text{ mL}\\) of water from her drink bottle after finishing her netball game. If her drink bottle had \\(1.25\\text{ L}\\) of water before the game, what percentage of the water did she drink after the game?",
+          "options": [
+            "\\(60\\%\\)",
+            "\\(75\\%\\)",
+            "\\(50\\%\\)",
+            "\\(40\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert litres to millilitres so both quantities use the same unit.",
+          "steps": [
+            {
+              "explain": "Convert 1.25 L to millilitres.",
+              "work": "\\(1.25\\text{ L}=1250\\text{ mL}\\)"
+            },
+            {
+              "explain": "Form the fraction drunk.",
+              "work": "\\(\\frac{750}{1250}=\\frac35\\)"
+            },
+            {
+              "explain": "Convert three fifths to a percentage.",
+              "work": "\\(\\frac35\\times100\\%=60\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q10e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write the following numbers in ascending order: \\(\\frac58,\\ 61.7\\%,\\ 0.661,\\ \\frac{13}{20}\\).",
+          "options": [
+            "\\(61.7\\%,\\ \\frac58,\\ \\frac{13}{20},\\ 0.661\\)",
+            "\\(\\frac58,\\ 61.7\\%,\\ \\frac{13}{20},\\ 0.661\\)",
+            "\\(0.661,\\ \\frac{13}{20},\\ \\frac58,\\ 61.7\\%\\)",
+            "\\(61.7\\%,\\ \\frac{13}{20},\\ \\frac58,\\ 0.661\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert every value to a decimal before comparing.",
+          "steps": [
+            {
+              "explain": "Convert each value to a decimal.",
+              "work": "\\(\\frac58=0.625,\\quad61.7\\%=0.617,\\quad\\frac{13}{20}=0.65\\)"
+            },
+            {
+              "explain": "Compare all four decimals.",
+              "work": "\\(0.617<0.625<0.650<0.661\\)"
+            },
+            {
+              "explain": "Return to the original forms in that order.",
+              "work": "\\(61.7\\%,\\ \\frac58,\\ \\frac{13}{20},\\ 0.661\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q10a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Great Lakes Senior College only has students in Year 11 or Year 12. There are 70 teachers and 560 students. Of these, 320 students are in Year 12. Find the ratio of teachers to students.",
+          "options": [
+            "\\(1:8\\)",
+            "\\(7:56\\)",
+            "\\(8:1\\)",
+            "\\(70:560\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the ratio in the requested order, then divide both terms by their highest common factor.",
+          "steps": [
+            {
+              "explain": "Start with teachers to students.",
+              "work": "\\(70:560\\)"
+            },
+            {
+              "explain": "Divide both terms by 70.",
+              "work": "\\(70\\div70:560\\div70=1:8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q10b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Great Lakes Senior College only has students in Year 11 or Year 12. There are 70 teachers and 560 students. Of these, 320 students are in Year 12. Find the ratio of Year 12 students to teachers.",
+          "options": [
+            "\\(32:7\\)",
+            "\\(7:32\\)",
+            "\\(320:70\\)",
+            "\\(16:7\\)"
+          ],
+          "answer": 0,
+          "hint": "Put Year 12 students first, then simplify.",
+          "steps": [
+            {
+              "explain": "Write the requested ratio.",
+              "work": "\\(320:70\\)"
+            },
+            {
+              "explain": "Divide both terms by 10.",
+              "work": "\\(320\\div10:70\\div10=32:7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q10c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Great Lakes Senior College only has students in Year 11 or Year 12. There are 70 teachers and 560 students. Of these, 320 students are in Year 12. Find the ratio of Year 11 students to total students.",
+          "options": [
+            "\\(3:7\\)",
+            "\\(4:7\\)",
+            "\\(3:4\\)",
+            "\\(7:3\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the number in Year 11 before forming the ratio.",
+          "steps": [
+            {
+              "explain": "Subtract Year 12 students from all students.",
+              "work": "\\(560-320=240\\)"
+            },
+            {
+              "explain": "Write and simplify the ratio.",
+              "work": "\\(240:560=3:7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Fully simplify the ratio 25 minutes to 2 hours.",
+          "options": [
+            "\\(5:24\\)",
+            "\\(25:2\\)",
+            "\\(5:12\\)",
+            "\\(12:5\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both quantities to the same unit before simplifying.",
+          "steps": [
+            {
+              "explain": "Convert 2 hours to minutes.",
+              "work": "\\(2\\text{ h}=120\\text{ min}\\)"
+            },
+            {
+              "explain": "Simplify the ratio.",
+              "work": "\\(25:120=5:24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write 6:35 pm in 24-hour time.",
+          "options": [
+            "\\(18:35\\)",
+            "\\(06:35\\)",
+            "\\(16:35\\)",
+            "\\(20:35\\)"
+          ],
+          "answer": 0,
+          "hint": "For a pm time other than 12 pm, add 12 to the hour.",
+          "steps": [
+            {
+              "explain": "Change the hour to 24-hour time.",
+              "work": "\\(6+12=18\\)"
+            },
+            {
+              "explain": "Keep the minutes unchanged.",
+              "work": "\\(18:35\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the time 6 hours and 48 minutes after 11:37 am.",
+          "options": [
+            "\\(6:25\\text{ pm}\\)",
+            "\\(5:25\\text{ pm}\\)",
+            "\\(6:15\\text{ pm}\\)",
+            "\\(5:15\\text{ pm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the minutes first; if they make 60 or more, exchange 60 minutes for one hour.",
+          "steps": [
+            {
+              "explain": "Add 48 minutes.",
+              "work": "\\(11{:}37+48\\text{ min}=12{:}25\\text{ pm}\\)"
+            },
+            {
+              "explain": "Add the remaining 6 hours.",
+              "work": "\\(12{:}25\\text{ pm}+6\\text{ h}=6{:}25\\text{ pm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Cici and Tom divide a prize in the ratio 3:2. If Tom receives $80, how much does Cici receive?",
+          "options": [
+            "\\(\\$120\\)",
+            "\\(\\$80\\)",
+            "\\(\\$200\\)",
+            "\\(\\$53.33\\)"
+          ],
+          "answer": 0,
+          "hint": "Tom’s 2 parts total $80; find one part first.",
+          "steps": [
+            {
+              "explain": "Find the value of one part.",
+              "work": "\\(\\$80\\div2=\\$40\\)"
+            },
+            {
+              "explain": "Cici receives 3 parts.",
+              "work": "\\(3\\times\\$40=\\$120\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How many litres of petrol can you buy with $50 if petrol costs 212 cents/L. Round your answer to 1 decimal place.",
+          "options": [
+            "\\(23.6\\text{ L}\\)",
+            "\\(10.6\\text{ L}\\)",
+            "\\(2.4\\text{ L}\\)",
+            "\\(236\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert the price to dollars per litre, then divide the money by the price.",
+          "steps": [
+            {
+              "explain": "Convert cents to dollars.",
+              "work": "\\(212\\text{ cents}=\\$2.12\\)"
+            },
+            {
+              "explain": "Divide money by price per litre.",
+              "work": "\\(\\$50\\div\\$2.12=23.5849\\ldots\\text{ L}\\)"
+            },
+            {
+              "explain": "Round to one decimal place.",
+              "work": "\\(23.6\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A car travels at 65km/h. How many minutes will it take to travel 14km? Round your answer to the nearest minute.",
+          "options": [
+            "\\(13\\text{ min}\\)",
+            "\\(11\\text{ min}\\)",
+            "\\(22\\text{ min}\\)",
+            "\\(14\\text{ min}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use time = distance ÷ speed, then convert hours to minutes.",
+          "steps": [
+            {
+              "explain": "Find the time in hours.",
+              "work": "\\(t=\\frac{14}{65}\\text{ h}=0.21538\\ldots\\text{ h}\\)"
+            },
+            {
+              "explain": "Convert hours to minutes.",
+              "work": "\\(0.21538\\ldots\\times60=12.923\\ldots\\text{ min}\\)"
+            },
+            {
+              "explain": "Round to the nearest minute.",
+              "work": "\\(13\\text{ min}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "wghs22-y7-t2-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify the ratio \\(6 : 9\\) fully.",
+          "options": [
+            "\\(1 : 3\\)",
+            "\\(2 : 3\\)",
+            "\\(3 : 2\\)",
+            "\\(2 : 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor (HCF) of 6 and 9, which is 3, and divide both parts by 3.",
+          "keyPoints": [
+            {
+              "text": "6 : 9",
+              "note": "Divide both sides of the ratio by their HCF (3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor (HCF) of \\(6\\) and \\(9\\): both are divisible by \\(3\\).",
+              "work": "\\(\\text{HCF}(6, 9) = 3\\)"
+            },
+            {
+              "explain": "Divide both parts of the ratio by \\(3\\).",
+              "work": "\\((6 \\div 3) : (9 \\div 3)\\)"
+            },
+            {
+              "explain": "Compute each division: \\(6 \\div 3 = 2\\) and \\(9 \\div 3 = 3\\).",
+              "work": "\\(2 : 3\\)"
+            },
+            {
+              "explain": "Since \\(2\\) and \\(3\\) share no common factor other than \\(1\\), \\(2 : 3\\) is in simplest form.",
+              "work": "\\(\\text{Answer: } 2 : 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify the ratio \\(15 : 90 : 40\\) fully.",
+          "options": [
+            "\\(3 : 18 : 8\\)",
+            "\\(1 : 6 : 8\\)",
+            "\\(3 : 9 : 4\\)",
+            "\\(5 : 30 : 12\\)"
+          ],
+          "answer": 0,
+          "hint": "All three numbers end in 0 or 5, so divide every single part of the ratio by 5.",
+          "keyPoints": [
+            {
+              "text": "15 : 90 : 40",
+              "note": "Divide ALL three numbers by their HCF (5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(15\\), \\(90\\), and \\(40\\). Since all three end in \\(0\\) or \\(5\\), their HCF is \\(5\\).",
+              "work": "\\(\\text{HCF}(15, 90, 40) = 5\\)"
+            },
+            {
+              "explain": "Divide each of the three numbers by \\(5\\).",
+              "work": "\\((15 \\div 5) : (90 \\div 5) : (40 \\div 5)\\)"
+            },
+            {
+              "explain": "Calculate each quotient: \\(15 \\div 5 = 3\\), \\(90 \\div 5 = 18\\), and \\(40 \\div 5 = 8\\).",
+              "work": "\\(3 : 18 : 8\\)"
+            },
+            {
+              "explain": "Check if any number greater than \\(1\\) divides \\(3\\), \\(18\\), AND \\(8\\): no (since \\(3\\) does not divide \\(8\\)).",
+              "work": "\\(\\text{Answer: } 3 : 18 : 8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the ratio \\(2.5 : 7\\) fully.",
+          "options": [
+            "\\(5 : 7\\)",
+            "\\(5 : 14\\)",
+            "\\(25 : 7\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 1,
+          "hint": "A simplified ratio must contain whole numbers only! Multiply BOTH sides by 2 to turn 2.5 into the whole number 5.",
+          "keyPoints": [
+            {
+              "text": "2.5 : 7",
+              "note": "Multiply both parts by 2 to clear the .5 decimal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Remove the decimal \\(2.5\\) by multiplying BOTH sides of the ratio by \\(2\\).",
+              "work": "\\((2.5 \\times 2) : (7 \\times 2)\\)"
+            },
+            {
+              "explain": "Calculate each product: \\(2.5 \\times 2 = 5\\) and \\(7 \\times 2 = 14\\).",
+              "work": "\\(5 : 14\\)"
+            },
+            {
+              "explain": "Check for any common factors of \\(5\\) and \\(14\\): \\(5\\) is prime and does not divide \\(14\\).",
+              "work": "\\(\\text{HCF}(5, 14) = 1\\)"
+            },
+            {
+              "explain": "Therefore, the fully simplified ratio is \\(5 : 14\\).",
+              "work": "\\(\\text{Answer: } 5 : 14\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the ratio \\(800\\text{ mL} : 3\\text{ L}\\) fully.",
+          "options": [
+            "\\(800 : 3\\)",
+            "\\(4 : 15\\)",
+            "\\(8 : 3\\)",
+            "\\(4 : 15\\text{ mL}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert both quantities to the same unit first (3 L = 3000 mL), drop the units, then simplify 800 : 3000 by dividing by 200.",
+          "keyPoints": [
+            {
+              "text": "800\\text{ mL} : 3\\text{ L}",
+              "note": "Convert L to mL (1 L = 1000 mL) first; final ratios have NO units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(3\\text{ L}\\) into millilitres using \\(1\\text{ L} = 1000\\text{ mL}\\).",
+              "work": "\\(3\\text{ L} = 3 \\times 1000 = 3000\\text{ mL}\\)"
+            },
+            {
+              "explain": "Write the ratio in the same unit and drop the units.",
+              "work": "\\(800 : 3000\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(100\\) to get \\(8 : 30\\), then divide both sides by \\(2\\).",
+              "work": "\\(800 : 3000 = 8 : 30 = 4 : 15\\)"
+            },
+            {
+              "explain": "Remember that simplified ratios have no units, so the answer is \\(4 : 15\\).",
+              "work": "\\(\\text{Answer: } 4 : 15\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q16a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Mary, Sarah and Lily share the rent of their house in the ratio \\(5 : 3 : 4\\). Sarah pays \\(\\$180\\) per week. Who pays the most rent?",
+          "options": [
+            "Mary",
+            "Sarah",
+            "Lily",
+            "They all pay the same"
+          ],
+          "answer": 0,
+          "hint": "Match the names in order with the numbers in the ratio: Mary = 5 parts, Sarah = 3 parts, Lily = 4 parts. Whoever has the largest number of parts pays the most!",
+          "keyPoints": [
+            {
+              "text": "5 : 3 : 4",
+              "note": "Ratio order matches the names: Mary (5), Sarah (3), Lily (4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match each person in order to their number of parts in the ratio \\(5 : 3 : 4\\).",
+              "work": "\\(\\text{Mary} = 5\\text{ parts}, \\; \\text{Sarah} = 3\\text{ parts}, \\; \\text{Lily} = 4\\text{ parts}\\)"
+            },
+            {
+              "explain": "Compare the number of parts: \\(5 > 4 > 3\\).",
+              "work": "\\(5 > 4 > 3\\)"
+            },
+            {
+              "explain": "Mary has the largest share (\\(5\\) parts), so she pays the most rent.",
+              "work": "\\(\\text{Largest share: Mary (5 parts)}\\)"
+            },
+            {
+              "explain": "Therefore, Mary pays the most rent.",
+              "work": "\\(\\text{Answer: Mary}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q16b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Mary, Sarah and Lily share the rent of their house in the ratio \\(5 : 3 : 4\\). Sarah pays \\(\\$180\\) per week. How much does Lily pay per week?",
+          "options": [
+            "\\(\\$60\\)",
+            "\\(\\$200\\)",
+            "\\(\\$240\\)",
+            "\\(\\$300\\)"
+          ],
+          "answer": 2,
+          "hint": "Sarah has 3 parts = $180. Divide $180 by 3 to find the value of 1 part, then multiply by Lily's 4 parts.",
+          "keyPoints": [
+            {
+              "text": "Sarah pays \\(\\$180\\)",
+              "note": "Sarah is the 2nd person, so 3 parts = $180."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify Sarah's share in the ratio \\(5 : 3 : 4\\): Sarah has \\(3\\) parts, which equals \\(\\$180\\).",
+              "work": "\\(3\\text{ parts} = \\$180\\)"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(\\$180\\) by \\(3\\).",
+              "work": "\\(1\\text{ part} = \\dfrac{\\$180}{3} = \\$60\\)"
+            },
+            {
+              "explain": "Lily has \\(4\\) parts, so multiply \\(\\$60\\) by \\(4\\).",
+              "work": "\\(\\text{Lily} = 4 \\times \\$60 = \\$240\\)"
+            },
+            {
+              "explain": "Therefore, Lily pays \\(\\$240\\) per week.",
+              "work": "\\(\\text{Answer: } \\$240\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q16c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Mary, Sarah and Lily share the rent of their house in the ratio \\(5 : 3 : 4\\). Sarah pays \\(\\$180\\) per week. How much do they pay in total for the week?",
+          "options": [
+            "\\(\\$540\\)",
+            "\\(\\$660\\)",
+            "\\(\\$720\\)",
+            "\\(\\$900\\)"
+          ],
+          "answer": 2,
+          "hint": "Since 1 part = $60, either add all parts together first (5 + 3 + 4 = 12 parts) and multiply by $60, or find Mary ($300), Sarah ($180), and Lily ($240) and add them.",
+          "keyPoints": [
+            {
+              "text": "in total for the week",
+              "note": "Total parts = 5 + 3 + 4 = 12 parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the value of \\(1\\) part from Sarah's share (\\(3\\text{ parts} = \\$180\\)).",
+              "work": "\\(1\\text{ part} = \\dfrac{\\$180}{3} = \\$60\\)"
+            },
+            {
+              "explain": "Find the total number of parts in the ratio: \\(5 + 3 + 4 = 12\\) parts.",
+              "work": "\\(\\text{Total parts} = 5 + 3 + 4 = 12\\)"
+            },
+            {
+              "explain": "Multiply the total parts by \\(\\$60\\) per part: \\(12 \\times \\$60 = \\$720\\) (check: Mary \\(\\$300\\) + Sarah \\(\\$180\\) + Lily \\(\\$240\\) = \\(\\$720\\)).",
+              "work": "\\(\\text{Total} = 12 \\times \\$60 = \\$720\\)"
+            },
+            {
+              "explain": "Therefore, they pay \\(\\$720\\) in total for the week.",
+              "work": "\\(\\text{Answer: } \\$720\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t2-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which number has the smallest value: \\(35\\%\\), \\(0.4\\), or \\(\\dfrac{1}{3}\\)?",
+          "options": [
+            "\\(35\\%\\)",
+            "\\(0.4\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "All three are equal"
+          ],
+          "answer": 2,
+          "hint": "Convert all three to decimals: 35% = 0.35, 0.4 = 0.40, and 1/3 = 0.333...!",
+          "keyPoints": [
+            {
+              "text": "Which number",
+              "note": "Apply the core fraction, index, or number property."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the conversion or calculation.",
+              "work": "\\(35\\% = 0.35, \\; 0.4 = 0.40, \\; \\dfrac{1}{3} \\approx 0.333\\)"
+            },
+            {
+              "explain": "Evaluate to find the exact answer.",
+              "work": "\\(0.333 < 0.35 < 0.40\\)"
+            },
+            {
+              "explain": "Double-check your result.",
+              "work": "\\(\\text{Verified: } \\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(\\dfrac{1}{3}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{1}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t2-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the missing number to make the statement true: \\(70\\% = \\dfrac{\\square}{50}\\).",
+          "options": [
+            "\\(35\\)",
+            "\\(70\\)",
+            "\\(14\\)",
+            "\\(25\\)"
+          ],
+          "answer": 0,
+          "hint": "Write 70% as 70/100, then divide top and bottom by 2 to get a denominator of 50!",
+          "keyPoints": [
+            {
+              "text": "Find the",
+              "note": "Apply the core fraction, index, or number property."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the conversion or calculation.",
+              "work": "\\(70\\% = \\dfrac{70}{100}\\)"
+            },
+            {
+              "explain": "Evaluate to find the exact answer.",
+              "work": "\\(\\dfrac{70 \\div 2}{100 \\div 2} = \\dfrac{35}{50}\\)"
+            },
+            {
+              "explain": "Double-check your result.",
+              "work": "\\(\\text{Verified: } 35\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(35\\).",
+              "work": "\\(\\text{Answer: } 35\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t2-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Express \\(83\\%\\) as a decimal.",
+          "options": [
+            "\\(8.3\\)",
+            "\\(0.83\\)",
+            "\\(0.083\\)",
+            "\\(83.0\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide by 100 (move the decimal point 2 places to the left).",
+          "keyPoints": [
+            {
+              "text": "Express \\(83\\%\\)",
+              "note": "Show each fraction, decimal, or divisibility step clearly."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the first step carefully.",
+              "work": "\\(83 \\div 100\\)"
+            },
+            {
+              "explain": "Simplify or evaluate to find the result.",
+              "work": "\\(0.83\\)"
+            },
+            {
+              "explain": "Verify your answer.",
+              "work": "\\(\\text{Verified: } 0.83\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(0.83\\).",
+              "work": "\\(0.83\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q7",
+          "type": "mc",
+          "stem": "Change \\(300\\%\\) to a number.",
+          "options": [
+            "\\(0.3\\)",
+            "\\(3\\)",
+            "\\(30\\)",
+            "\\(3000\\)"
+          ],
+          "answer": 1,
+          "hint": "Percent means \"out of \\(100\\)\", so divide by \\(100\\): \\(\\frac{300}{100}\\).",
+          "keyPoints": [
+            {
+              "text": "300\\%",
+              "note": "To convert any percentage to a number, divide by \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(\\%\\) means \"per \\(100\\)\".",
+              "work": "\\(300\\% = \\frac{300}{100}\\)"
+            },
+            {
+              "explain": "Divide \\(300\\) by \\(100\\) by cancelling the two trailing zeros.",
+              "work": "\\(\\frac{300}{100} = 3\\)"
+            },
+            {
+              "explain": "Check by converting back: \\(3 \\times 100\\% = 300\\%\\).",
+              "work": "Verified: \\(3 = 300\\%\\)."
+            },
+            {
+              "explain": "State the final number.",
+              "work": "\\(3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q9",
+          "type": "mc",
+          "stem": "Write \\(\\frac{1}{8}\\) as a percentage.",
+          "options": [
+            "\\(8\\%\\)",
+            "\\(12.5\\%\\)",
+            "\\(18\\%\\)",
+            "\\(1.25\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(\\frac{1}{8}\\) by \\(100\\%\\), i.e., divide \\(100\\) by \\(8\\). (Alternatively, \\(\\frac{1}{8}\\) is half of \\(\\frac{1}{4} = 25\\%\\).)",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{8}",
+              "note": "Convert a fraction to a percentage by multiplying by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\).",
+              "work": "\\(\\frac{1}{8} \\times 100\\% = \\frac{100}{8}\\%\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing top and bottom by \\(4\\).",
+              "work": "\\(\\frac{100 \\div 4}{8 \\div 4}\\% = \\frac{25}{2}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(25\\) by \\(2\\) to express as a decimal percentage.",
+              "work": "\\(25 \\div 2 = 12.5\\)"
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "\\(12.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q2",
+          "type": "mc",
+          "stem": "\\(\\frac{1}{4}\\) written as a percentage is equal to which value?",
+          "options": [
+            "\\(20\\%\\)",
+            "\\(25\\%\\)",
+            "\\(40\\%\\)",
+            "\\(50\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(\\frac{1}{4}\\) by \\(100\\%\\) (or scale the denominator up to \\(100\\): \\(\\frac{1 \\times 25}{4 \\times 25} = \\frac{25}{100}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{4}",
+              "note": "Convert a fraction to a percentage by multiplying by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(\\frac{1}{4}\\) by \\(100\\%\\).",
+              "work": "\\(\\frac{1}{4} \\times 100\\% = \\frac{100}{4}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(4\\).",
+              "work": "\\(100 \\div 4 = 25\\)"
+            },
+            {
+              "explain": "Check by scaling the fraction to denominator \\(100\\): \\(\\frac{1 \\times 25}{4 \\times 25} = \\frac{25}{100} = 25\\%\\).",
+              "work": "Verified."
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "\\(25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q4",
+          "type": "mc",
+          "stem": "Arrange \\(\\frac{3}{4},\\ \\frac{4}{5},\\ 70\\%,\\ 0.78\\) from smallest to largest (ascending order).",
+          "options": [
+            "\\(70\\%,\\ \\frac{3}{4},\\ 0.78,\\ \\frac{4}{5}\\)",
+            "\\(\\frac{3}{4},\\ 70\\%,\\ 0.78,\\ \\frac{4}{5}\\)",
+            "\\(70\\%,\\ 0.78,\\ \\frac{3}{4},\\ \\frac{4}{5}\\)",
+            "\\(\\frac{4}{5},\\ 0.78,\\ \\frac{3}{4},\\ 70\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert all four values to decimals (or all to percentages) so you can compare them directly: \\(0.75, 0.80, 0.70, 0.78\\).",
+          "keyPoints": [
+            {
+              "text": "smallest to largest",
+              "note": "Convert every number into the same form (e.g. decimals) before ordering."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each fraction and percentage into a decimal.",
+              "work": "\\(\\frac{3}{4} = 0.75\\), \\(\\frac{4}{5} = 0.80\\), \\(70\\% = 0.70\\), and \\(0.78 = 0.78\\)."
+            },
+            {
+              "explain": "Order the four decimals from smallest to largest.",
+              "work": "\\(0.70 < 0.75 < 0.78 < 0.80\\)"
+            },
+            {
+              "explain": "Replace each decimal with its original form from the question.",
+              "work": "\\(70\\%,\\ \\frac{3}{4},\\ 0.78,\\ \\frac{4}{5}\\)"
+            },
+            {
+              "explain": "Double-check using percentages: \\(70\\% < 75\\% < 78\\% < 80\\%\\).",
+              "work": "\\(70\\%,\\ \\frac{3}{4},\\ 0.78,\\ \\frac{4}{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q5",
+          "type": "mc",
+          "stem": "Convert \\(\\frac{13}{20}\\) to a percentage.",
+          "options": [
+            "\\(13\\%\\)",
+            "\\(52\\%\\)",
+            "\\(65\\%\\)",
+            "\\(75\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply top and bottom by \\(5\\) so the denominator becomes \\(100\\): \\(\\frac{13 \\times 5}{20 \\times 5} = \\frac{65}{100}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{13}{20}",
+              "note": "Since \\(20 \\times 5 = 100\\), multiply numerator and denominator by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find what multiplies the denominator \\(20\\) to make \\(100\\).",
+              "work": "\\(20 \\times 5 = 100\\)"
+            },
+            {
+              "explain": "Multiply both numerator and denominator by \\(5\\).",
+              "work": "\\(\\frac{13 \\times 5}{20 \\times 5} = \\frac{65}{100}\\)"
+            },
+            {
+              "explain": "Convert the hundredths fraction directly into a percentage.",
+              "work": "\\(\\frac{65}{100} = 65\\%\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(65\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q2",
+          "type": "mc",
+          "stem": "Which of the following groups is arranged from smallest to largest?",
+          "options": [
+            "\\(0.705, \\; 72\\%, \\; \\dfrac{3}{4}\\)",
+            "\\(72\\%, \\; 0.705, \\; \\dfrac{3}{4}\\)",
+            "\\(0.705, \\; \\dfrac{3}{4}, \\; 72\\%\\)",
+            "\\(\\dfrac{3}{4}, \\; 0.705, \\; 72\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert all three numbers to decimals (or percentages) so you can compare them directly.",
+          "keyPoints": [
+            {
+              "text": "smallest to largest",
+              "note": "Convert each value to a decimal: 0.705, 0.72, and 0.75."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep \\(0.705\\) as a decimal.",
+              "work": "\\(0.705 = 0.705\\)"
+            },
+            {
+              "explain": "Convert \\(72\\%\\) to a decimal by dividing by \\(100\\).",
+              "work": "\\(72\\% = \\frac{72}{100} = 0.72 = 0.720\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{3}{4}\\) to a decimal by dividing \\(3 \\div 4\\).",
+              "work": "\\(\\frac{3}{4} = 0.75 = 0.750\\)"
+            },
+            {
+              "explain": "Order the decimals from smallest to largest: \\(0.705 < 0.720 < 0.750\\).",
+              "work": "\\(0.705, \\; 72\\%, \\; \\frac{3}{4}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q6a",
+          "type": "mc",
+          "stem": "In the conversion table shown, complete the first row for the decimal \\(0.5\\) (giving the simplest fraction and percentage).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"44\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\) and \\(50\\%\\)",
+            "\\(\\dfrac{1}{5}\\) and \\(50\\%\\)",
+            "\\(\\dfrac{1}{2}\\) and \\(5\\%\\)",
+            "\\(\\dfrac{5}{100}\\) and \\(50\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(0.5\\) is five tenths (\\(\\frac{5}{10}\\)), and multiplying by \\(100\\%\\) converts a decimal to a percentage.",
+          "keyPoints": [
+            {
+              "text": "0.5",
+              "note": "5 tenths = 1/2, and 0.5 × 100% = 50%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the decimal \\(0.5\\) as a fraction with denominator \\(10\\).",
+              "work": "\\(0.5 = \\frac{5}{10}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{5}{10}\\) by dividing top and bottom by \\(5\\).",
+              "work": "\\(\\frac{5 \\div 5}{10 \\div 5} = \\frac{1}{2}\\)"
+            },
+            {
+              "explain": "Convert \\(0.5\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(0.5 \\times 100\\% = 50\\%\\)"
+            },
+            {
+              "explain": "Confirm the completed first row (highlighted in green).",
+              "work": "\\(\\text{Fraction} = \\frac{1}{2}, \\quad \\text{Percentage} = 50\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"44\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">1/2</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">50%</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q6b",
+          "type": "mc",
+          "stem": "In the conversion table shown, complete the second row for the fraction \\(\\dfrac{3}{10}\\) (giving the decimal and percentage).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"78\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+          },
+          "options": [
+            "\\(0.3\\) and \\(30\\%\\)",
+            "\\(0.03\\) and \\(3\\%\\)",
+            "\\(0.3\\) and \\(3\\%\\)",
+            "\\(3.0\\) and \\(30\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(3\\) by \\(10\\) for the decimal, then multiply by \\(100\\%\\) for the percentage.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{10}",
+              "note": "Three tenths is 0.3, which is 30%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\frac{3}{10}\\) to a decimal by dividing \\(3\\) by \\(10\\).",
+              "work": "\\(\\frac{3}{10} = 0.3\\)"
+            },
+            {
+              "explain": "Convert \\(0.3\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(0.3 \\times 100\\% = 30\\%\\)"
+            },
+            {
+              "explain": "Check by scaling the denominator to \\(100\\): \\(\\frac{3}{10} = \\frac{30}{100} = 30\\%\\).",
+              "work": "\\(\\frac{30}{100} = 30\\%\\)"
+            },
+            {
+              "explain": "Confirm the completed second row (highlighted in green).",
+              "work": "\\(\\text{Decimal} = 0.3, \\quad \\text{Percentage} = 30\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"78\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"165\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">0.3</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">30%</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q6c",
+          "type": "mc",
+          "stem": "In the conversion table shown, complete the third row for the percentage \\(24\\%\\) (giving the simplest fraction and decimal).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"112\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{6}{25}\\) and \\(0.24\\)",
+            "\\(\\dfrac{12}{50}\\) and \\(0.24\\)",
+            "\\(\\dfrac{6}{25}\\) and \\(2.4\\)",
+            "\\(\\dfrac{24}{10}\\) and \\(0.24\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(24\\%\\) as \\(\\frac{24}{100}\\), divide top and bottom by \\(4\\) for the simplest fraction, and divide \\(24\\) by \\(100\\) for the decimal.",
+          "keyPoints": [
+            {
+              "text": "24\\%",
+              "note": "Per cent means out of 100: 24/100."
+            },
+            {
+              "text": "simplest fraction",
+              "note": "Divide both 24 and 100 by their HCF of 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(24\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(24\\% = \\frac{24}{100}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{24}{100}\\) by dividing both numerator and denominator by \\(4\\).",
+              "work": "\\(\\frac{24 \\div 4}{100 \\div 4} = \\frac{6}{25}\\)"
+            },
+            {
+              "explain": "Convert \\(24\\%\\) to a decimal by dividing \\(24\\) by \\(100\\).",
+              "work": "\\(24 \\div 100 = 0.24\\)"
+            },
+            {
+              "explain": "Confirm the completed third row (highlighted in green).",
+              "work": "\\(\\text{Fraction} = \\frac{6}{25}, \\quad \\text{Decimal} = 0.24\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"112\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"65\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">6/25</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">0.24</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q6d",
+          "type": "mc",
+          "stem": "In the conversion table shown, complete the fourth row for the fraction \\(\\dfrac{27}{50}\\) (giving the decimal and percentage).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"146\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text></svg>"
+          },
+          "options": [
+            "\\(0.54\\) and \\(54\\%\\)",
+            "\\(0.27\\) and \\(27\\%\\)",
+            "\\(0.54\\) and \\(5.4\\%\\)",
+            "\\(0.46\\) and \\(46\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator of \\(\\frac{27}{50}\\) by \\(2\\) to get a fraction out of \\(100\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{27}{50}",
+              "note": "Double top and bottom to get 54/100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale the fraction to have denominator \\(100\\) by multiplying top and bottom by \\(2\\).",
+              "work": "\\(\\frac{27 \\times 2}{50 \\times 2} = \\frac{54}{100}\\)"
+            },
+            {
+              "explain": "Read the percentage directly from the numerator over \\(100\\).",
+              "work": "\\(\\frac{54}{100} = 54\\%\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{54}{100}\\) to a decimal.",
+              "work": "\\(54 \\div 100 = 0.54\\)"
+            },
+            {
+              "explain": "Confirm the completed fourth row (highlighted in green).",
+              "work": "\\(\\text{Decimal} = 0.54, \\quad \\text{Percentage} = 54\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"146\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"180\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"180\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.5</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3/10</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">24%</text><text x=\"65\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">27/50</text><text x=\"165\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">0.54</text><text x=\"265\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">54%</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q2a",
+          "type": "mc",
+          "stem": "In the equivalence table shown, complete the second row for the decimal \\(0.6\\) (giving the simplest fraction and percentage).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"78\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{3}{5}\\) and \\(60\\%\\)",
+            "\\(\\dfrac{6}{100}\\) and \\(6\\%\\)",
+            "\\(\\dfrac{3}{5}\\) and \\(6\\%\\)",
+            "\\(\\dfrac{2}{3}\\) and \\(60\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(0.6 = \\frac{6}{10}\\) and simplify by dividing by \\(2\\); multiply \\(0.6\\) by \\(100\\%\\) for the percentage.",
+          "keyPoints": [
+            {
+              "text": "0.6",
+              "note": "6/10 simplifies to 3/5; 0.6 × 100% = 60%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.6\\) as a fraction with denominator \\(10\\).",
+              "work": "\\(0.6 = \\frac{6}{10}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{6}{10}\\) by dividing top and bottom by \\(2\\).",
+              "work": "\\(\\frac{6 \\div 2}{10 \\div 2} = \\frac{3}{5}\\)"
+            },
+            {
+              "explain": "Multiply \\(0.6\\) by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\(0.6 \\times 100\\% = 60\\%\\)"
+            },
+            {
+              "explain": "Confirm the completed second row (highlighted in green).",
+              "work": "\\(\\frac{3}{5} \\text{ and } 60\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"78\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">3/5</text><text x=\"165\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">60%</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q2b",
+          "type": "mc",
+          "stem": "In the equivalence table shown, complete the third row for the percentage \\(4\\%\\) (giving the simplest fraction and decimal).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"112\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{25}\\) and \\(0.04\\)",
+            "\\(\\dfrac{2}{5}\\) and \\(0.4\\)",
+            "\\(\\dfrac{1}{25}\\) and \\(0.4\\)",
+            "\\(\\dfrac{1}{4}\\) and \\(0.04\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4\\% = \\frac{4}{100}\\), simplify by dividing by \\(4\\), and divide \\(4\\) by \\(100\\) to get \\(0.04\\).",
+          "keyPoints": [
+            {
+              "text": "4\\%",
+              "note": "4/100 = 1/25 = 0.04 (not 0.4!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(4\\% = \\frac{4}{100}\\)"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(4\\).",
+              "work": "\\(\\frac{4 \\div 4}{100 \\div 4} = \\frac{1}{25}\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{4}{100}\\) to a decimal by moving the decimal point \\(2\\) places left.",
+              "work": "\\(4 \\div 100 = 0.04\\)"
+            },
+            {
+              "explain": "Confirm the completed third row (highlighted in green).",
+              "work": "\\(\\frac{1}{25} \\text{ and } 0.04\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"112\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"65\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">1/25</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">0.04</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3396,6 +4794,256 @@
               "note": "Use all students as the denominator, not just the students who own a phone."
             }
           ]
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q8",
+          "type": "mc",
+          "stem": "Express \\(132\\) seconds as a percentage of \\(2\\) minutes.",
+          "options": [
+            "\\(66\\%\\)",
+            "\\(90.9\\%\\)",
+            "\\(110\\%\\)",
+            "\\(132\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "First convert \\(2\\) minutes into seconds (\\(2 \\times 60 = 120\\) seconds) so both quantities have the same unit, then compute \\(\\frac{132}{120} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "132\\) seconds as a percentage of \\(2\\) minutes",
+              "note": "Always convert both quantities to the same unit first: \\(2\\text{ min} = 120\\text{ s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\) minutes to seconds so both quantities are in seconds.",
+              "work": "\\(2\\text{ minutes} = 2 \\times 60 = 120\\text{ seconds}\\)."
+            },
+            {
+              "explain": "Form the fraction of \\(132\\) seconds out of \\(120\\) seconds and multiply by \\(100\\%\\).",
+              "work": "\\(\\frac{132}{120} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{132}{120}\\) by dividing numerator and denominator by \\(12\\).",
+              "work": "\\(\\frac{132 \\div 12}{120 \\div 12} \\times 100\\% = \\frac{11}{10} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Evaluate the percentage.",
+              "work": "\\(11 \\times 10\\% = 110\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q11",
+          "type": "mc",
+          "stem": "At the school concert, there were \\(12\\) teachers, \\(45\\) boys, \\(48\\) girls and \\(35\\) parents. What percentage of those at the concert were parents?",
+          "options": [
+            "\\(20\\%\\)",
+            "\\(25\\%\\)",
+            "\\(35\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First add all four groups together to find the total number of people at the concert (\\(140\\)), then calculate \\(\\frac{35}{140} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "percentage of those at the concert were parents",
+              "note": "\\(\\frac{\\text{number of parents}}{\\text{total people}} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of people at the concert by adding all four groups.",
+              "work": "\\(12 + 45 + 48 + 35 = 140\\) people."
+            },
+            {
+              "explain": "Write the number of parents as a fraction of the total attendance.",
+              "work": "\\(\\frac{35}{140}\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(35\\).",
+              "work": "\\(\\frac{35 \\div 35}{140 \\div 35} = \\frac{1}{4}\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{1}{4}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(\\frac{1}{4} \\times 100\\% = 25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q5",
+          "type": "mc",
+          "stem": "Convert \\(84\\text{ h}\\) out of \\(5\\text{ days}\\) as a percentage.",
+          "options": [
+            "\\(70\\%\\)",
+            "\\(60\\%\\)",
+            "\\(84\\%\\)",
+            "\\(35\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First convert \\(5\\text{ days}\\) into hours (\\(5 \\times 24 = 120\\text{ h}\\)), then compute \\(\\frac{84}{120} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "84\\text{ h}",
+              "note": "Quantity is in hours."
+            },
+            {
+              "text": "5\\text{ days}",
+              "note": "Convert days to hours: 5 × 24 = 120 h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(5\\text{ days}\\) into hours so both quantities have the same unit (\\(1\\text{ day} = 24\\text{ h}\\)).",
+              "work": "\\(5\\text{ days} = 5 \\times 24 = 120\\text{ h}\\)"
+            },
+            {
+              "explain": "Write \\(84\\text{ h}\\) as a fraction of \\(120\\text{ h}\\).",
+              "work": "\\(\\frac{84}{120}\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(12\\).",
+              "work": "\\(\\frac{84 \\div 12}{120 \\div 12} = \\frac{7}{10}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to express as a percentage.",
+              "work": "\\(\\frac{7}{10} \\times 100\\% = 70\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q7",
+          "type": "mc",
+          "stem": "Kai took \\(36\\) photos on a roll of film. When the film was developed, only \\(27\\) photos were printed. What percentage of photos were NOT printed?",
+          "options": [
+            "\\(25\\%\\)",
+            "\\(75\\%\\)",
+            "\\(9\\%\\)",
+            "\\(33\\frac{1}{3}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First subtract to find how many photos were NOT printed (\\(36 - 27 = 9\\)), then divide by \\(36\\) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "36",
+              "note": "Total number of photos taken."
+            },
+            {
+              "text": "27",
+              "note": "Number of printed photos, so 36 - 27 = 9 were not printed."
+            },
+            {
+              "text": "NOT printed",
+              "note": "Find the percentage of unprinted photos, not printed ones."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of photos that were NOT printed.",
+              "work": "\\(36 - 27 = 9\\text{ photos}\\)"
+            },
+            {
+              "explain": "Write the unprinted photos as a fraction of the total \\(36\\) photos.",
+              "work": "\\(\\frac{9}{36}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{9}{36}\\) by dividing numerator and denominator by \\(9\\).",
+              "work": "\\(\\frac{9 \\div 9}{36 \\div 9} = \\frac{1}{4}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\(\\frac{1}{4} \\times 100\\% = 25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q8",
+          "type": "mc",
+          "stem": "Express \\(40\\text{ g}\\) out of \\(2\\text{ kg}\\) as a percentage.",
+          "options": [
+            "\\(2\\%\\)",
+            "\\(20\\%\\)",
+            "\\(0.2\\%\\)",
+            "\\(5\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(2\\text{ kg}\\) into grams (\\(2000\\text{ g}\\)) first, then compute \\(\\frac{40}{2000} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "2\\text{ kg}",
+              "note": "2 kg = 2000 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\text{ kg}\\) to grams so both masses have the same unit.",
+              "work": "\\(2\\text{ kg} = 2 \\times 1000 = 2000\\text{ g}\\)"
+            },
+            {
+              "explain": "Write \\(40\\text{ g}\\) as a fraction of \\(2000\\text{ g}\\).",
+              "work": "\\(\\frac{40}{2000}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\(\\frac{40}{2000} \\times 100\\% = \\frac{40}{20}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(40\\) by \\(20\\).",
+              "work": "\\(2\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q12",
+          "type": "mc",
+          "stem": "Sam has \\(\\dfrac{2}{3}\\) of his cake left from the day before. If he eats \\(\\dfrac{1}{3}\\) of this today, what percentage of the original cake would he have left?",
+          "options": [
+            "\\(44.\\dot{4}\\%\\)",
+            "\\(33.\\dot{3}\\%\\)",
+            "\\(22.\\dot{2}\\%\\)",
+            "\\(66.\\dot{6}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "If Sam eats \\(\\frac{1}{3}\\) of what he has, he keeps \\(\\frac{2}{3}\\) of his \\(\\frac{2}{3}\\) cake — multiply \\(\\frac{2}{3} \\times \\frac{2}{3}\\), then convert to a percentage.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2}{3}\\) of his cake left",
+              "note": "Starting fraction of the original cake."
+            },
+            {
+              "text": "eats \\(\\dfrac{1}{3}\\) of this",
+              "note": "Fraction remaining of this piece is 1 - 1/3 = 2/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since Sam eats \\(\\frac{1}{3}\\) of the leftover cake, he still has \\(1 - \\frac{1}{3} = \\frac{2}{3}\\) of the leftover piece.",
+              "work": "\\(1 - \\frac{1}{3} = \\frac{2}{3}\\)"
+            },
+            {
+              "explain": "Find the fraction of the original cake left by multiplying \\(\\frac{2}{3}\\) by \\(\\frac{2}{3}\\).",
+              "work": "\\(\\frac{2}{3} \\times \\frac{2}{3} = \\frac{4}{9}\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{4}{9}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(\\frac{4}{9} \\times 100\\% = \\frac{400}{9}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(400\\) by \\(9\\) to get the recurring percentage (\\(44\\frac{4}{9}\\%\\)).",
+              "work": "\\(44.\\dot{4}\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4179,6 +5827,1089 @@
             {
               "text": "He was given a 10% discount",
               "note": "Subtracting 10% is the same as multiplying the original price by 90%."
+            }
+          ]
+        },
+        {
+          "id": "form2hy2022-q2c",
+          "type": "mc",
+          "stem": "Find \\(40\\%\\) of \\(200\\).",
+          "difficulty": "easy",
+          "options": [
+            "80",
+            "8",
+            "20",
+            "160"
+          ],
+          "answer": 0,
+          "hint": "'Percent of' means multiply: \\(40\\%=\\dfrac{40}{100}\\).",
+          "steps": [
+            {
+              "explain": "Write the percentage as a fraction.",
+              "work": "\\(40\\%=\\dfrac{40}{100}\\)"
+            },
+            {
+              "explain": "Multiply by 200.",
+              "work": "\\(\\dfrac{40}{100}\\times200=40\\times2\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(=80\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check: 10% of 200 is 20, so 40% is \\(4\\times20=80\\) ✓.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Percent of a quantity: multiply the fraction by the quantity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form2hy2022-q3f",
+          "type": "mc",
+          "stem": "Decrease \\(\\$40\\) by \\(15\\%\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\$34\\)",
+            "\\(\\$6\\)",
+            "\\(\\$46\\)",
+            "\\(\\$25\\)"
+          ],
+          "answer": 0,
+          "hint": "Find 15% of \\(\\$40\\) first, then SUBTRACT it from \\(\\$40\\) (or find 85% directly).",
+          "steps": [
+            {
+              "explain": "Find the 15% amount.",
+              "work": "\\(15\\%\\times40=\\dfrac{15}{100}\\times40=6\\)"
+            },
+            {
+              "explain": "Decrease means take it away.",
+              "work": "\\(40-6=34\\)"
+            },
+            {
+              "explain": "Answer.",
+              "work": "\\(\\$34\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Another way: the new price is \\(85\\%\\) of the old: \\(0.85\\times40=34\\) ✓.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Decrease",
+              "note": "Find the percentage amount, then subtract."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form2hy2022-q7d",
+          "type": "mc",
+          "stem": "In a certain town, some people were affected by a virus. In the first month, \\(20\\%\\) of the population contracted the virus making them sick. In the following month, \\(20\\%\\) of the sick people recovered and \\(20\\%\\) of the healthy people contracted the virus. What percentage of the population is healthy at the end of the second month?",
+          "difficulty": "hard",
+          "options": [
+            "68%",
+            "64%",
+            "76%",
+            "80%"
+          ],
+          "answer": 0,
+          "hint": "Track TWO groups through the second month: the sick (20% of the town) and the healthy (80%). Work out how many recover and how many get sick, as percentages of the WHOLE population.",
+          "steps": [
+            {
+              "explain": "After month 1: \\(20\\%\\) sick and \\(80\\%\\) healthy.",
+              "work": "\\(\\text{sick}=20\\%,\\qquad\\text{healthy}=80\\%\\)"
+            },
+            {
+              "explain": "Month 2, recoveries: 20% of the sick people.",
+              "work": "\\(20\\%\\times20\\%=\\dfrac{1}{5}\\times\\dfrac{1}{5}=\\dfrac{1}{25}=4\\%\\ \\text{of the population recover}\\)"
+            },
+            {
+              "explain": "Month 2, new infections: 20% of the healthy people.",
+              "work": "\\(20\\%\\times80\\%=\\dfrac{1}{5}\\times\\dfrac{4}{5}=\\dfrac{4}{25}=16\\%\\ \\text{of the population get sick}\\)"
+            },
+            {
+              "explain": "New healthy percentage: start at 80, add the recoveries, subtract the new infections.",
+              "work": "\\(80+4-16=68\\)% → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What percentage",
+              "note": "Track the sick and healthy groups as percentages of the whole population."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "khs23-y7-t2-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Out of \\(240\\) students, \\(12.5\\%\\) failed a fitness assessment. How many students passed the assessment?",
+          "options": [
+            "\\(30\\)",
+            "\\(210\\)",
+            "\\(220\\)",
+            "\\(227.5\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember 12.5% = 1/8! Find 1/8 of 240 (= 30 who failed), then subtract 30 from 240 to get the number who PASSED!",
+          "keyPoints": [
+            {
+              "text": "Out of \\(240\\)",
+              "note": "Watch signs, denominators, and what the question asks for (e.g. passed vs failed)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the conversion, common denominator, or percentage step.",
+              "work": "\\(12.5\\% \\text{ of } 240 = \\dfrac{1}{8} \\times 240 = 30\\text{ failed}\\)"
+            },
+            {
+              "explain": "Complete the calculation and simplify fully.",
+              "work": "\\(240 - 30 = 210\\text{ passed}\\)"
+            },
+            {
+              "explain": "Double-check your result against the wording of the problem.",
+              "work": "\\(\\text{Verified: } 210\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(210\\).",
+              "work": "\\(210\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t2-q30a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A Family Discount Card gives \\(20\\%\\) off all adult tickets and \\(50\\%\\) off all child tickets. An adult ticket normally costs \\(\\$15\\) and a child ticket normally costs \\(\\$8\\). How much will it cost to buy \\(2\\) adult tickets and \\(3\\) child tickets with the discount card?",
+          "options": [
+            "\\(\\$36\\)",
+            "\\(\\$42\\)",
+            "\\(\\$54\\)",
+            "\\(\\$30\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the discounted price of 1 adult ticket (80% of $15 = $12) and 1 child ticket (50% of $8 = $4), then calculate 2($12) + 3($4)!",
+          "keyPoints": [
+            {
+              "text": "2\\) adult tickets and \\(3\\) child tickets",
+              "note": "Adult: $15 × 0.8 = $12; Child: $8 × 0.5 = $4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the discounted price of \\(1\\) adult ticket (\\(20\\%\\) off \\(\\$15\\)): \\(\\$15 - \\$3 = \\$12\\).",
+              "work": "\\(\\text{Adult} = \\$15 \\times 0.8 = \\$12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 132\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"132\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"14\" width=\"238\" height=\"78\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"145\" y=\"34\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" text-decoration=\"underline\" fill=\"#0f172a\">Family Discount Card</text><text x=\"145\" y=\"56\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">20% off all adult tickets</text><text x=\"145\" y=\"76\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">50% off all child tickets</text><text x=\"145\" y=\"124\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Discounted prices: Adult = $12 (blue), Child = $4 (red)</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the discounted price of \\(1\\) child ticket (\\(50\\%\\) off \\(\\$8\\)): \\(\\$8 \\div 2 = \\$4\\).",
+              "work": "\\(\\text{Child} = \\$8 \\times 0.5 = \\$4\\)"
+            },
+            {
+              "explain": "Find the total for \\(2\\) adults and \\(3\\) children: \\(2(\\$12) + 3(\\$4) = \\$24 + \\$12 = \\$36\\).",
+              "work": "\\(\\$24 + \\$12 = \\$36\\)"
+            },
+            {
+              "explain": "Therefore, the total cost with the discount card is \\(\\$36\\).",
+              "work": "\\(\\text{Answer: } \\$36\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 106\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"106\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"14\" width=\"238\" height=\"78\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"145\" y=\"34\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" text-decoration=\"underline\" fill=\"#0f172a\">Family Discount Card</text><text x=\"145\" y=\"56\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">20% off all adult tickets</text><text x=\"145\" y=\"76\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">50% off all child tickets</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t2-q30b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The Family Discount Card costs \\(\\$60\\) per year. For a family of \\(2\\) adults (\\(\\$15\\) each) and \\(3\\) children (\\(\\$8\\) each), one cinema trip costs \\(\\$54\\) normally or \\(\\$36\\) with the card. How many times in the same year must they go to the cinema before they start to save money on the cost of the card?",
+          "options": [
+            "\\(3\\text{ times}\\)",
+            "\\(4\\text{ times}\\)",
+            "\\(5\\text{ times}\\)",
+            "\\(2\\text{ times}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find how much they save per trip ($54 - $36 = $18). Divide the $60 card cost by $18 (3.33... trips) and round UP to the next whole trip!",
+          "keyPoints": [
+            {
+              "text": "start to save money",
+              "note": "Total savings must strictly EXCEED the $60 card cost."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the savings on each cinema trip: \\(\\$54 - \\$36 = \\$18\\) saved per trip.",
+              "work": "\\(\\text{Saving per trip} = \\$54 - \\$36 = \\$18\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 132\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"132\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"14\" width=\"238\" height=\"78\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"145\" y=\"34\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" text-decoration=\"underline\" fill=\"#0f172a\">Family Discount Card</text><text x=\"145\" y=\"56\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">20% off all adult tickets</text><text x=\"145\" y=\"76\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">50% off all child tickets</text><text x=\"145\" y=\"124\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Saves $18 per trip -> 3 trips = $54 (< $60); 4 trips = $72 (> $60)!</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide the \\(\\$60\\) card cost by \\(\\$18\\) per trip: \\(60 \\div 18 = 3\\dfrac{1}{3}\\) trips.",
+              "work": "\\(\\dfrac{60}{18} = 3.33...\\text{ trips}\\)"
+            },
+            {
+              "explain": "Check \\(3\\) trips: \\(3 \\times \\$18 = \\$54 < \\$60\\) (not yet saving). Check \\(4\\) trips: \\(4 \\times \\$18 = \\$72 > \\$60\\) (net saving of \\(\\$12\\)).",
+              "work": "\\(4 \\times \\$18 = \\$72 > \\$60\\)"
+            },
+            {
+              "explain": "Therefore, they must go \\(4\\) times in the same year to start saving money.",
+              "work": "\\(\\text{Answer: } 4\\text{ times}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 106\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"106\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"14\" width=\"238\" height=\"78\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"145\" y=\"34\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" text-decoration=\"underline\" fill=\"#0f172a\">Family Discount Card</text><text x=\"145\" y=\"56\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">20% off all adult tickets</text><text x=\"145\" y=\"76\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">50% off all child tickets</text></svg>"
+          }
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q10",
+          "type": "mc",
+          "stem": "Find \\(30\\%\\) of \\(\\$170\\).",
+          "options": [
+            "\\(\\$17\\)",
+            "\\(\\$34\\)",
+            "\\(\\$51\\)",
+            "\\(\\$119\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(\\$170\\) first (\\(\\$17\\)), then multiply by \\(3\\) to get \\(30\\%\\).",
+          "keyPoints": [
+            {
+              "text": "30\\%\\) of \\(\\$170",
+              "note": "\\(10\\%\\) of \\(\\$170 = \\$17\\), so \\(30\\% = 3 \\times \\$17\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(30\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(30\\% = \\frac{30}{100} = \\frac{3}{10}\\)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{3}{10}\\) by \\(\\$170\\).",
+              "work": "\\(\\frac{3}{10} \\times \\$170\\)"
+            },
+            {
+              "explain": "Divide \\(170\\) by \\(10\\) first (giving \\(10\\% = \\$17\\)), then multiply by \\(3\\).",
+              "work": "\\(3 \\times \\$17\\)"
+            },
+            {
+              "explain": "Evaluate the final amount.",
+              "work": "\\(\\$51\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q12",
+          "type": "mc",
+          "stem": "Kai spent \\(30\\%\\) of his money to buy a book for \\(\\$18\\). How much did he have before buying the book?",
+          "options": [
+            "\\(\\$54\\)",
+            "\\(\\$60\\)",
+            "\\(\\$48\\)",
+            "\\(\\$90\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the unitary method: \\(30\\% = \\$18\\). Divide both sides by \\(3\\) to find \\(10\\%\\) (\\(\\$6\\)), then multiply by \\(10\\) to get \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "30\\%\\) of his money to buy a book for \\(\\$18",
+              "note": "Work backwards from \\(30\\% = \\$18\\) to \\(100\\%\\) using the unitary method."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the percentage spent to the dollar amount spent.",
+              "work": "\\(30\\% = \\$18\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(10\\%\\) of Kai's money (or divide by \\(30\\) to find \\(1\\% = \\$0.60\\)).",
+              "work": "\\(10\\% = \\frac{\\$18}{3} = \\$6\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(10\\) to find \\(100\\%\\) (his total money before buying the book).",
+              "work": "\\(100\\% = 10 \\times \\$6 = \\$60\\)"
+            },
+            {
+              "explain": "Check by computing \\(30\\%\\) of \\(\\$60\\).",
+              "work": "\\(0.3 \\times \\$60 = \\$18\\) (matches!)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q7",
+          "type": "mc",
+          "stem": "Complete the equation \\(20\\% \\times \\square = 40\\).",
+          "options": [
+            "\\(8\\)",
+            "\\(80\\)",
+            "\\(200\\)",
+            "\\(2000\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(20\\% = \\frac{1}{5}\\), one-fifth of the missing number equals \\(40\\), so multiply \\(40\\) by \\(5\\)!",
+          "keyPoints": [
+            {
+              "text": "20\\% \\times \\square = 40",
+              "note": "\\(20\\% = \\frac{1}{5} = 0.2\\), so \\(\\square = 40 \\div 0.2 = 40 \\times 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(20\\%\\) as a simple fraction.",
+              "work": "\\(20\\% = \\frac{20}{100} = \\frac{1}{5}\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
+              "work": "\\(\\frac{1}{5} \\times \\square = 40\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(5\\) to isolate the missing number.",
+              "work": "\\(\\square = 40 \\times 5 = 200\\)"
+            },
+            {
+              "explain": "Check: \\(20\\% \\times 200 = 0.2 \\times 200 = 40\\).",
+              "work": "\\(200\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q10a",
+          "type": "mc",
+          "stem": "A pair of shoes that normally cost \\(\\$250\\) is now on sale at a discount of \\(30\\%\\). What is the discount amount?",
+          "options": [
+            "\\(\\$30\\)",
+            "\\(\\$75\\)",
+            "\\(\\$175\\)",
+            "\\(\\$25\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(30\\%\\) of \\(\\$250\\) (tip: \\(10\\%\\) of \\(\\$250\\) is \\(\\$25\\), so \\(30\\%\\) is \\(3 \\times \\$25\\)).",
+          "keyPoints": [
+            {
+              "text": "discount amount",
+              "note": "Calculate \\(30\\% \\times \\$250\\) (do not subtract yet!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(30\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(\\frac{30}{100} \\times \\$250\\)"
+            },
+            {
+              "explain": "Cancel the zeros from \\(30\\) and \\(250\\) against \\(100\\).",
+              "work": "\\(3 \\times \\$25\\)"
+            },
+            {
+              "explain": "Multiply to get the dollar discount.",
+              "work": "\\(\\$75\\)"
+            },
+            {
+              "explain": "Confirm this is the discount amount (amount saved).",
+              "work": "Discount \\(= \\$75\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q10b",
+          "type": "mc",
+          "stem": "A pair of shoes that normally cost \\(\\$250\\) is now on sale at a discount of \\(30\\%\\). What is the new discounted price?",
+          "options": [
+            "\\(\\$75\\)",
+            "\\(\\$175\\)",
+            "\\(\\$220\\)",
+            "\\(\\$325\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the \\(30\\%\\) discount (\\(\\$75\\)) from the original price \\(\\$250\\) (or directly calculate \\(70\\%\\) of \\(\\$250\\)).",
+          "keyPoints": [
+            {
+              "text": "new discounted price",
+              "note": "Discounted price \\(= \\text{original price} - \\text{discount}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(30\\%\\) discount amount.",
+              "work": "\\(30\\% \\times \\$250 = \\$75\\)"
+            },
+            {
+              "explain": "Subtract the discount from the original price of \\(\\$250\\).",
+              "work": "\\(\\$250 - \\$75\\)"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "\\(\\$175\\)"
+            },
+            {
+              "explain": "Check by computing \\(70\\%\\) of \\(\\$250\\): \\(0.7 \\times 250 = \\$175\\).",
+              "work": "\\(\\$175\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q4",
+          "type": "mc",
+          "stem": "Find \\(2\\dfrac{1}{2}\\%\\) of \\(80\\text{ kg}\\).",
+          "options": [
+            "\\(2\\text{ kg}\\)",
+            "\\(20\\text{ kg}\\)",
+            "\\(0.2\\text{ kg}\\)",
+            "\\(4\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(2\\frac{1}{2}\\%\\) as \\(\\frac{2.5}{100} = 0.025\\) and multiply by \\(80\\).",
+          "keyPoints": [
+            {
+              "text": "2\\dfrac{1}{2}\\%",
+              "note": "Equals 2.5% = 0.025 as a decimal."
+            },
+            {
+              "text": "80\\text{ kg}",
+              "note": "Multiply 0.025 by 80."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number percentage to a decimal percentage.",
+              "work": "\\(2\\frac{1}{2}\\% = 2.5\\%\\)"
+            },
+            {
+              "explain": "Convert \\(2.5\\%\\) to a fraction out of \\(100\\).",
+              "work": "\\(\\frac{2.5}{100} = 0.025\\)"
+            },
+            {
+              "explain": "Multiply by \\(80\\text{ kg}\\).",
+              "work": "\\(0.025 \\times 80 = 2\\)"
+            },
+            {
+              "explain": "Include the unit in the final answer.",
+              "work": "\\(2\\text{ kg}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q8",
+          "type": "mc",
+          "stem": "A basketball team has won \\(50\\) games out of \\(75\\) played and has \\(45\\) games still to play. How many of the remaining games must the team win so that its percentage of games won for the entire season will be \\(60\\%\\)?",
+          "options": [
+            "\\(22\\)",
+            "\\(27\\)",
+            "\\(72\\)",
+            "\\(18\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the total number of games in the entire season (\\(75 + 45 = 120\\)), calculate \\(60\\%\\) of \\(120\\), then subtract the \\(50\\) wins already achieved.",
+          "keyPoints": [
+            {
+              "text": "75",
+              "note": "Games already played."
+            },
+            {
+              "text": "45",
+              "note": "Games still to play; total season games = 75 + 45 = 120."
+            },
+            {
+              "text": "60\\%",
+              "note": "Target total wins = 60% of 120."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of games in the entire season.",
+              "work": "\\(\\text{Total games} = 75 + 45 = 120\\)"
+            },
+            {
+              "explain": "Calculate \\(60\\%\\) of \\(120\\) to find the total number of wins required.",
+              "work": "\\(60\\% \\times 120 = 0.6 \\times 120 = 72\\text{ wins}\\)"
+            },
+            {
+              "explain": "Subtract the \\(50\\) games the team has already won.",
+              "work": "\\(72 - 50 = 22\\)"
+            },
+            {
+              "explain": "Check: winning \\(22\\) of the remaining \\(45\\) games gives \\(\\frac{50 + 22}{120} = \\frac{72}{120} = 60\\%\\).",
+              "work": "\\(22\\text{ games}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q7",
+          "type": "mc",
+          "stem": "Find \\(75\\%\\) of a day, in hours.",
+          "options": [
+            "\\(18\\text{ hours}\\)",
+            "\\(16\\text{ hours}\\)",
+            "\\(12\\text{ hours}\\)",
+            "\\(20\\text{ hours}\\)"
+          ],
+          "answer": 0,
+          "hint": "A day has \\(24\\text{ hours}\\), and \\(75\\% = \\frac{3}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "75\\%",
+              "note": "75% = 3/4."
+            },
+            {
+              "text": "day",
+              "note": "1 day = 24 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ day}\\) into hours.",
+              "work": "\\(1\\text{ day} = 24\\text{ hours}\\)"
+            },
+            {
+              "explain": "Write \\(75\\%\\) as a simplified fraction.",
+              "work": "\\(75\\% = \\frac{75}{100} = \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{3}{4}\\) by \\(24\\) (divide \\(24 \\div 4 = 6\\), then \\(3 \\times 6\\)).",
+              "work": "\\(\\frac{3}{4} \\times 24 = 3 \\times 6 = 18\\)"
+            },
+            {
+              "explain": "Include units.",
+              "work": "\\(18\\text{ hours}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "(a) Find \\(37.5\\%\\) of \\(\\$425\\), to the nearest cent.",
+          "options": [
+            "\\(\\$15.94\\)",
+            "\\(\\$159.38\\)",
+            "\\(\\$265.63\\)",
+            "\\(\\$1133.33\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Of\" means multiply. Change 37.5% into a decimal by dividing by 100, then multiply by 425. Round the money to 2 decimal places (cents).",
+          "steps": [
+            {
+              "explain": "\"Find a percentage <span style=\"color:#2563eb;font-weight:700\">of</span> an amount\" means <span style=\"color:#2563eb;font-weight:700\">multiply</span> the amount by the percentage written as a decimal.",
+              "work": "\\(37.5\\%\\text{ of }\\$425\\)"
+            },
+            {
+              "explain": "Change the percentage to a decimal by dividing by \\(100\\) (move the decimal point 2 places left).",
+              "work": "\\(37.5\\%=37.5\\div100=0.375\\)"
+            },
+            {
+              "explain": "Multiply by the amount.",
+              "work": "\\(0.375\\times425=159.375\\)"
+            },
+            {
+              "explain": "Round to the nearest cent (2 decimal places). The third decimal digit is \\(5\\), so we round the second digit up.",
+              "work": "\\(\\$159.375\\approx\\$159.38\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\$15.94\\) uses \\(3.75\\%\\) (decimal point slipped). \\(\\$265.63\\) is \\(62.5\\%\\), the part that is NOT \\(37.5\\%\\). \\(\\$1133.33\\) divides \\(425\\) by \\(0.375\\) instead of multiplying.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 100,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 1,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher",
+            "part": "a"
+          },
+          "keyPoints": [
+            {
+              "text": "nearest cent",
+              "note": "Money is rounded to 2 decimal places. A 5 in the third decimal place rounds up."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(b) Liam worked with his brother Alex and received \\(\\$250\\) which amounted to \\(30\\%\\) of the total payment received for the work that they did together. How much was the total payment, to the nearest cent, for the total work completed?",
+          "options": [
+            "\\(\\$75.00\\)",
+            "\\(\\$833.33\\)",
+            "\\(\\$750.00\\)",
+            "\\(\\$8.33\\)"
+          ],
+          "answer": 1,
+          "hint": "You know the PART (250) and its percentage (30%). Find 1% by dividing, then multiply by 100 to get the whole payment (100%).",
+          "steps": [
+            {
+              "explain": "We are told that <span style=\"color:#2563eb;font-weight:700\">\\(30\\%\\)</span> of the total payment is <span style=\"color:#2563eb;font-weight:700\">\\(\\$250\\)</span>. We want the whole payment, which is \\(100\\%\\).",
+              "work": "\\(30\\%\\to\\$250\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"114.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30%</text><text x=\"77.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $250</text><rect x=\"134.0\" y=\"34\" width=\"266.0\" height=\"34\" fill=\"#e2e8f0\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70%</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= ?</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total payment = 100% = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "Find <span style=\"color:#16a34a;font-weight:700\">\\(1\\%\\)</span> by dividing both sides by \\(30\\).",
+              "work": "\\(1\\%=\\$250\\div30=\\$8.3333\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\).",
+              "work": "\\(100\\%=8.3333\\ldots\\times100=\\$833.333\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\text{total}\\approx\\$833.33\\)"
+            },
+            {
+              "explain": "Check: \\(30\\%\\) of \\(\\$833.33\\) is \\(0.3\\times833.33=249.999\\approx\\$250\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(\\$75=0.3\\times250\\) takes \\(30\\%\\) of the wrong number. \\(\\$750=3\\times250\\) just multiplies by \\(3\\). \\(\\$8.33\\) is only \\(1\\%\\) of the payment.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 1,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher",
+            "part": "b"
+          },
+          "keyPoints": [
+            {
+              "text": "total payment",
+              "note": "The $250 is the 30% PART. The question asks for the whole, which is 100%."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q2",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "BJ Stereo and Electronics was having an end of financial year sale. Everything in the store was being marked down by \\(30\\%\\) off the ticketed price. Fiona purchased a new television set marked at \\(\\$995\\). For being a loyal customer, she also received a further \\(5\\%\\) discount. How much did Fiona save on this purchase altogether?",
+          "options": [
+            "\\(\\$298.50\\)",
+            "\\(\\$333.33\\)",
+            "\\(\\$348.25\\)",
+            "\\(\\$661.68\\)"
+          ],
+          "answer": 1,
+          "hint": "Do the two discounts one after the other: the second 5% is taken off the SALE price, not the ticket price. Savings = original price − final price.",
+          "steps": [
+            {
+              "explain": "Discount 1: the ticket price is \\(\\$995\\). A \\(30\\%\\) discount means Fiona pays <span style=\"color:#2563eb;font-weight:700\">\\(70\\%\\)</span>.",
+              "work": "\\(100\\%-30\\%=70\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"114.0\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30% off</text><text x=\"77.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $298.50</text><rect x=\"134.0\" y=\"34\" width=\"266.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">pay 70%</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $696.50</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Ticket price $995 = 100%</text></svg>"
+              }
+            },
+            {
+              "explain": "Sale price after the first discount.",
+              "work": "\\(0.7\\times995=\\$696.50\\)"
+            },
+            {
+              "explain": "Discount 2: a further \\(5\\%\\) is taken off the <span style=\"color:#dc2626;font-weight:700\">sale price</span> (\\(\\$696.50\\)), so she pays <span style=\"color:#2563eb;font-weight:700\">\\(95\\%\\)</span> of it.",
+              "work": "\\(100\\%-5\\%=95\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"19.0\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"29.5\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5%</text><rect x=\"39.0\" y=\"34\" width=\"361.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"219.5\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">pay 95% of $696.50</text><text x=\"219.5\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $661.675</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Sale price $696.50 = 100%</text></svg>"
+              }
+            },
+            {
+              "explain": "Final price paid.",
+              "work": "\\(0.95\\times696.50=\\$661.675\\)"
+            },
+            {
+              "explain": "Savings = original price \\(-\\) final price.",
+              "work": "\\(995-661.675=\\$333.325\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\text{saving}\\approx\\$333.33\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\$298.50\\) is only the first discount. \\(\\$348.25\\) adds the percentages (\\(35\\%\\) of \\(\\$995\\)). \\(\\$661.68\\) is the price Fiona pays, not the amount she saves.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 200,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 2,
+            "section": "Part A: Percentage Applications",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "a further",
+              "note": "The second 5% is taken off the already reduced sale price, so you cannot just add 30% + 5%."
+            },
+            {
+              "text": "save",
+              "note": "Saving = original price minus the price actually paid."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The land area of Texas is approximately \\(700\\,000\\text{ km}^2\\). It equates to \\(7.4\\%\\) of the USA’s total land area. Calculate the land area of the USA, correct to the nearest square kilometre.",
+          "options": [
+            "\\(51\\,800\\text{ km}^2\\)",
+            "\\(94\\,594\\text{ km}^2\\)",
+            "\\(9\\,459\\,459\\text{ km}^2\\)",
+            "\\(9\\,459\\,460\\text{ km}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Texas is a PART (7.4%) of the USA. Find 1% by dividing 700 000 by 7.4, then multiply by 100 to get the whole USA.",
+          "steps": [
+            {
+              "explain": "Texas is only <span style=\"color:#2563eb;font-weight:700\">\\(7.4\\%\\)</span> of the USA. So \\(7.4\\%\\to700\\,000\\text{ km}^2\\), and we need \\(100\\%\\).",
+              "work": "\\(7.4\\%\\to700\\,000\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"28.1\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"34.1\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7.4%</text><text x=\"52.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= 700 000 km²</text><rect x=\"48.1\" y=\"34\" width=\"351.9\" height=\"34\" fill=\"#e2e8f0\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"224.1\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rest of the USA</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">USA total land area = 100% = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(1\\%\\) by dividing by \\(7.4\\).",
+              "work": "\\(1\\%=700\\,000\\div7.4=94\\,594.5945\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\).",
+              "work": "\\(100\\%=94\\,594.5945\\ldots\\times100=9\\,459\\,459.459\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest square kilometre: the digit after the decimal point is \\(4\\), so round down.",
+              "work": "\\(\\text{USA land area}\\approx9\\,459\\,459\\text{ km}^2\\)"
+            },
+            {
+              "explain": "Why not the others? \\(51\\,800\\) is \\(7.4\\%\\) of \\(700\\,000\\) (the wrong way round). \\(94\\,594\\) is only \\(1\\%\\) of the USA. \\(9\\,459\\,460\\) rounds the wrong way, because \\(0.459\\) is less than \\(0.5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 3,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "equates to",
+              "note": "7.4% is the part (Texas). The whole USA is 100%."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Five people share a \\(\\$1000\\) prize in the following way.<br>Penny \\(25\\%\\)<br>Philip \\(\\dfrac{1}{5}\\)<br>Jay \\(12.5\\%\\)<br>Sabrina \\(0.15\\)<br>Macie ?<br>How much money did Macie receive?",
+          "options": [
+            "\\(\\$225.00\\)",
+            "\\(\\$27.50\\)",
+            "\\(\\$725.00\\)",
+            "\\(\\$275.00\\)"
+          ],
+          "answer": 3,
+          "hint": "Write every share as a percentage first. Macie gets whatever is left of 100%. Then take that percentage of $1000.",
+          "steps": [
+            {
+              "explain": "Change each share to a percentage so they can be added.",
+              "work": "\\(\\dfrac{1}{5}=\\dfrac{20}{100}=20\\%\\quad 0.15=0.15\\times100\\%=15\\%\\)"
+            },
+            {
+              "explain": "Add the four known shares.",
+              "work": "\\(25\\%+20\\%+12.5\\%+15\\%=72.5\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"95.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"67.5\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25%</text><text x=\"67.5\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Penny</text><rect x=\"115.0\" y=\"34\" width=\"76.0\" height=\"34\" fill=\"#fcd34d\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"153.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20%</text><text x=\"153.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Philip</text><rect x=\"191.0\" y=\"34\" width=\"47.5\" height=\"34\" fill=\"#86efac\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"214.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.5%</text><text x=\"214.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Jay</text><rect x=\"238.5\" y=\"34\" width=\"57.0\" height=\"34\" fill=\"#c4b5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15%</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Sabrina</text><rect x=\"295.5\" y=\"34\" width=\"104.5\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"347.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><text x=\"347.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Macie</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Whole prize = 100%</text></svg>"
+              }
+            },
+            {
+              "explain": "Macie gets the rest of the \\(100\\%\\).",
+              "work": "\\(100\\%-72.5\\%=27.5\\%\\)"
+            },
+            {
+              "explain": "Find \\(27.5\\%\\) of \\(\\$1000\\).",
+              "work": "\\(27.5\\%=0.275\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(0.275\\times1000=\\$275\\)"
+            },
+            {
+              "explain": "Write the money with cents.",
+              "work": "\\(\\text{Macie received }\\$275.00\\)"
+            },
+            {
+              "explain": "Why not the others? \\(\\$225\\) uses \\(22.5\\%\\) (arithmetic slip). \\(\\$27.50\\) is \\(2.75\\%\\), with the decimal point in the wrong place. \\(\\$725.00\\) is the total of the other four shares, not Macie’s.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 150,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 7,
+            "question": 4,
+            "section": "Part A: Percentage Applications",
+            "marks": 2,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "Five people share",
+              "note": "All five shares must add up to 100% of the prize."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-q5",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A real estate agent earns a monthly salary based on their sales. She has a tiered commission structure:<br>• She earns \\(1.5\\%\\) commission on the first \\(\\$500\\,000\\) of sales<br>• She earns \\(2\\%\\) commission on the total of sales above \\(\\$500\\,000\\)<br>In a particular month, the agent earns \\(\\$33\\,500\\).<br>What was the total value of the agent’s sales in that month?",
+          "options": [
+            "\\(\\$1\\,300\\,000\\)",
+            "\\(\\$1\\,307\\,500\\)",
+            "\\(\\$1\\,675\\,000\\)",
+            "\\(\\$1\\,800\\,000\\)"
+          ],
+          "answer": 3,
+          "hint": "Split the earnings into two tiers. First find the commission on the first $500 000. What is left of the $33 500 came from the 2% tier, so work backwards to the sales above $500 000.",
+          "steps": [
+            {
+              "explain": "Tier 1: commission on the first \\(\\$500\\,000\\) at \\(1.5\\%\\).",
+              "work": "\\(0.015\\times500\\,000=\\$7500\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"105.6\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"72.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first $500 000</text><text x=\"72.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5% = $7 500</text><rect x=\"125.6\" y=\"34\" width=\"274.4\" height=\"34\" fill=\"#fcd34d\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"262.8\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sales above $500 000</text><text x=\"262.8\" y=\"86.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2% = ?</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total sales = ?</text></svg>"
+              }
+            },
+            {
+              "explain": "The rest of the earnings came from tier 2 (\\(2\\%\\) of the sales above \\(\\$500\\,000\\)).",
+              "work": "\\(33\\,500-7500=\\$26\\,000\\)"
+            },
+            {
+              "explain": "Let \\(x\\) be the sales above \\(\\$500\\,000\\). Then \\(2\\%\\) of \\(x\\) is \\(\\$26\\,000\\).",
+              "work": "\\(0.02\\times x=26\\,000\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(0.02\\).",
+              "work": "\\(x=26\\,000\\div0.02=\\$1\\,300\\,000\\)"
+            },
+            {
+              "explain": "The total sales are the first \\(\\$500\\,000\\) plus the sales above it. Do <span style=\"color:#dc2626;font-weight:700\">not</span> add the commission \\(\\$7500\\)!",
+              "work": "\\(\\text{total}=500\\,000+1\\,300\\,000=\\$1\\,800\\,000\\)"
+            },
+            {
+              "explain": "Check: \\(0.015\\times500\\,000+0.02\\times1\\,300\\,000=7500+26\\,000=\\$33\\,500\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \\(\\$1\\,300\\,000\\) is only the sales above \\(\\$500\\,000\\). \\(\\$1\\,307\\,500\\) adds the commission \\(\\$7500\\) instead of the first \\(\\$500\\,000\\) of sales. \\(\\$1\\,675\\,000=33\\,500\\div0.02\\) wrongly assumes all sales earned \\(2\\%\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 8,
+            "question": 5,
+            "section": "Part A: Percentage Applications",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "tiered commission",
+              "note": "Each rate applies only to its own slice of the sales."
+            }
+          ]
+        },
+        {
+          "id": "hghs-y7-a3-t4-2026-pc-b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "When Sam returned home from work, he had 2 hours of ’free time’ before dinner. Sam spent \\(25\\%\\) of that time on the computer, \\(20\\%\\) playing the guitar, \\(40\\%\\) outside playing with his dog and \\(10\\%\\) reading a book. Sam needs to spend 10 minutes helping prepare dinner and setting the dinner table.<br>Show with calculations whether or not Sam has left enough time for this chore.",
+          "options": [
+            "Yes: \\(12\\) minutes are left, which is more than the \\(10\\) minutes needed",
+            "Yes: exactly \\(10\\) minutes are left",
+            "No: only \\(6\\) minutes are left, which is less than the \\(10\\) minutes needed",
+            "No: only \\(5\\) minutes are left, which is less than the \\(10\\) minutes needed"
+          ],
+          "answer": 2,
+          "hint": "Change 2 hours into minutes first. Find each activity as a percentage of 120 minutes, add them up, and subtract from 120. Then compare what is left with the 10 minutes needed.",
+          "steps": [
+            {
+              "explain": "Change the free time into minutes so all the times use the same unit.",
+              "work": "\\(2\\text{ hours}=2\\times60=120\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Computer: \\(25\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.25\\times120=30\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Guitar: \\(20\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.2\\times120=24\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Outside with the dog: \\(40\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.4\\times120=48\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Reading: \\(10\\%\\) of \\(120\\) minutes.",
+              "work": "\\(0.1\\times120=12\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Add all the time used.",
+              "work": "\\(30+24+48+12=114\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Time left over = total \\(-\\) time used.",
+              "work": "\\(120-114=6\\text{ minutes}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 128\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34\" width=\"95.0\" height=\"34\" fill=\"#93c5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"67.5\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"67.5\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">computer</text><rect x=\"115.0\" y=\"34\" width=\"76.0\" height=\"34\" fill=\"#fcd34d\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"153.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"153.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">guitar</text><rect x=\"191.0\" y=\"34\" width=\"152.0\" height=\"34\" fill=\"#86efac\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"267.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48</text><text x=\"267.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">dog</text><rect x=\"343.0\" y=\"34\" width=\"38.0\" height=\"34\" fill=\"#c4b5fd\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"362.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"362.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">book</text><rect x=\"381.0\" y=\"34\" width=\"19.0\" height=\"34\" fill=\"#fda4af\" fill-opacity=\".45\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"390.5\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"390.5\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">left</text><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 minutes of free time</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare with the \\(10\\) minutes needed for the chore: \\(6<10\\).",
+              "work": "\\(6\\text{ minutes}<10\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Quick check: \\(25+20+40+10=95\\%\\) is used, so \\(5\\%\\) is left, and \\(0.05\\times120=6\\text{ minutes}\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others? \"\\(12\\) minutes\" is only the reading time. \"\\(10\\) minutes exactly\" does not match the \\(6\\) minutes calculated. \"\\(5\\) minutes\" is the leftover \\(5\\%\\), not \\(5\\) minutes: \\(5\\%\\) of \\(120\\) is \\(6\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School Year 7 Mathematics Assessment 3 Term 4 2026",
+            "school": "Hornsby Girls High School",
+            "year": 2026,
+            "page": 11,
+            "question": 1,
+            "section": "B: Percentage Applications",
+            "marks": 3,
+            "origin": "teacher"
+          },
+          "keyPoints": [
+            {
+              "text": "2 hours",
+              "note": "Convert 2 hours into 120 minutes before taking percentages."
+            },
+            {
+              "text": "Show with calculations",
+              "note": "Write the minutes for each activity, then the total, then the comparison."
             }
           ]
         }

@@ -18,10 +18,31 @@ let idsCache = null;          // Promise<{ id: topicId }>
 let homeworkQuestionIndexCache = null; // Promise<{ homework reference key: [{ questionId, topicId }] }>
 
 // ---------- fetch ------------------------------------------------------------------------------
-const fetchJson = async (url) => {
-  const r = await fetch(url, { cache: 'default' });
-  if (!r.ok) throw new Error(`${url} → ${r.status}`);
-  return r.json();
+// A request on weak Wi-Fi can stall without ever failing; give up so the caller's error/retry path runs instead
+// of a spinner that never ends. Topic files are small (tens of KB), so this is generous.
+const FETCH_TIMEOUT_MS = 20000;
+const fetchJson = async (url, options = {}) => {
+  const controller = typeof AbortController === 'function' && !options.signal ? new AbortController() : null;
+  const timer = controller ? setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS) : null;
+  try {
+    const r = await fetch(url, { cache: 'default', ...(controller ? { signal: controller.signal } : {}), ...options });
+    if (!r.ok) {
+      const error = new Error(`${url} → ${r.status}`);
+      error.status = r.status;
+      error.url = url;
+      throw error;
+    }
+    return await r.json();
+  } catch (e) {
+    if (controller?.signal.aborted) {
+      const error = new Error(`${url} → timeout`);
+      error.url = url;
+      throw error;
+    }
+    throw e;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
 };
 
 export const getManifest = async () => {
@@ -50,6 +71,30 @@ export const getHomeworkQuestionIndex = async () => {
     .then((m) => m.sourceRefs ? fetchJson(`/content/${m.sourceRefs}`) : {})
     .catch(() => { homeworkQuestionIndexCache = null; return {}; });
   return homeworkQuestionIndexCache;
+};
+
+/** The past-paper list: [{ id, title, school, year, grade, exam, course?, count, file }] (tools/content/papers.mjs). */
+let papersCache = null;
+export const getPastPapers = () => {
+  if (!papersCache) papersCache = getManifest()
+    .then((m) => (m.papers ? fetchJson(`/content/${m.papers}`) : []))
+    .catch((e) => { papersCache = null; throw e; });
+  return papersCache;
+};
+
+/** One paper with its questions: { id, title, …, topics: { id: title }, qs: [[questionId, label, section, topicId]] }, or null. */
+export const getPastPaper = async (id) => {
+  const entry = (await getPastPapers()).find((p) => p.id === id);
+  return entry ? fetchJson(`/content/${entry.file}`) : null;
+};
+
+/** Papers with questions on a topic, most questions first: [[paperId, count]]. */
+let paperTopicsCache = null;
+export const getPapersOnTopic = async (topicId) => {
+  if (!paperTopicsCache) paperTopicsCache = getManifest()
+    .then((m) => (m.paperTopics ? fetchJson(`/content/${m.paperTopics}`) : {}))
+    .catch((e) => { paperTopicsCache = null; throw e; });
+  return (await paperTopicsCache)[topicId] || [];
 };
 
 // ---------- legacy shape adapter (shared with api/content.js) ----------------------------------
@@ -201,11 +246,34 @@ export const adminInactiveQuestions = async () => {
 export const adminPendingQuestions = async () => (await adminInactiveQuestions()).filter((d) => d.reviewStatus === 'pending');
 /** Every active id with its chapter/topic — loaded once, for id-prefix search. */
 let allIdsCache = null;
+const refreshManifest = async () => {
+  manifestAt = Date.now();
+  allIdsCache = null;
+  const url = `${MANIFEST_URL}?refresh=${manifestAt}`;
+  manifestPromise = fetchJson(url, { cache: 'no-store' }).catch((e) => {
+    manifestPromise = null;
+    throw e;
+  });
+  return manifestPromise;
+};
+const getAllIds = (file) => {
+  if (!allIdsCache) allIdsCache = fetchJson(`/content/${file}`).catch((e) => { allIdsCache = null; throw e; });
+  return allIdsCache;
+};
 export const searchIds = async (prefix) => {
-  const m = await getManifest();
-  if (!allIdsCache) allIdsCache = fetchJson(`/content/${m.allIds}`).catch((e) => { allIdsCache = null; throw e; });
+  let m = await getManifest();
+  let rows;
+  try {
+    rows = await getAllIds(m.allIds);
+  } catch (error) {
+    // During a deployment, an edge may briefly serve the prior manifest after its
+    // hash-named all-ids file has been removed. Bypass that cached manifest once.
+    if (error?.status !== 404) throw error;
+    m = await refreshManifest();
+    rows = await getAllIds(m.allIds);
+  }
   const p = String(prefix).toLowerCase();
-  return (await allIdsCache).filter(([id]) => id.toLowerCase().startsWith(p)).map(([id, chapterId, topicId]) => ({ id, chapterId, topicId }));
+  return rows.filter(([id]) => id.toLowerCase().startsWith(p)).map(([id, chapterId, topicId]) => ({ id, chapterId, topicId }));
 };
 /**
  * Single question by id, overlay-aware, for admin use. If `id` is a SUB-QUESTION's own id — never

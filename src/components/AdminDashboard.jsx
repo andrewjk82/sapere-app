@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
-import { doc, getDoc, setDoc, serverTimestamp } from 'firebase/firestore';
+import { doc, setDoc, serverTimestamp } from 'firebase/firestore';
 import {
   AlertTriangle,
   Eye,
@@ -13,9 +13,9 @@ import {
   Bell,
   ChevronRight,
   Upload,
-  Activity,
 } from 'lucide-react';
 import { db } from '../firebase/config';
+import useLiveDoc from '../hooks/useLiveDoc';
 import taxonomyData from '../../tools/scripts/output/question_types_taxonomy.json';
 import HomeworkInbox from './homework/HomeworkInbox';
 
@@ -254,10 +254,8 @@ const AdminDashboard = ({
   onReviewAll,
   onSendReminders,
   setActiveTab,
-  onNavigateToTraffic,
 }) => {
   const buckets = useMemo(() => buildBuckets(students), [students]);
-  const [todayCompletionSummary, setTodayCompletionSummary] = useState(null);
   const [importStatus, setImportStatus] = useState(null); // null | 'running' | 'done' | 'error'
   const [importMsg, setImportMsg] = useState('');
 
@@ -298,27 +296,13 @@ const AdminDashboard = ({
   const totalLessons = students.reduce((acc, s) => acc + (s.lessons || 0), 0);
   const hoursTutored = `${Math.round(totalLessons * 1.5)}h`;
 
-  useEffect(() => {
-    let cancelled = false;
-
-    const fetchTodayCompletions = async () => {
-      try {
-        const summarySnap = await getDoc(doc(db, 'admin_daily_summary', todayKey));
-        if (cancelled) return;
-        setTodayCompletionSummary(
-          summarySnap.exists() ? summarySnap.data().students || {} : {}
-        );
-      } catch (error) {
-        console.warn('Failed to load today completion summary:', error?.code || error);
-        if (!cancelled) setTodayCompletionSummary({});
-      }
-    };
-
-    fetchTodayCompletions();
-    return () => {
-      cancelled = true;
-    };
-  }, [todayKey]);
+  // Live: one read per student completion while the dashboard is on screen (was a single getDoc on mount,
+  // which on an iPad could show the on-device copy for minutes).
+  const todayLive = useLiveDoc(['admin_daily_summary', todayKey]);
+  const todayCompletionSummary = useMemo(
+    () => (todayLive.data === undefined ? null : (todayLive.data?.students || {})),
+    [todayLive.data],
+  );
 
   const completedTodayCount = useMemo(() => {
     if (!todayCompletionSummary) return 0;
@@ -572,22 +556,6 @@ const AdminDashboard = ({
               <span className="ad__send-info">
                 <strong>{importStatus === 'running' ? 'Importing...' : importStatus === 'done' ? 'Import Complete' : 'Import Question Types'}</strong>
                 <span>{importMsg || `${taxonomyData.types?.length || 21} HSC types → Firestore (one-time)`}</span>
-              </span>
-              <ChevronRight size={18} className="ad__send-arr" />
-            </button>
-            <button
-              type="button"
-              className="ad__send"
-              onClick={onNavigateToTraffic}
-              title="Open the real-time telemetry and database traffic monitor"
-              style={{ marginTop: '8px' }}
-            >
-              <span className="ad__send-ic" style={{ color: '#6366f1' }}>
-                <Activity size={18} />
-              </span>
-              <span className="ad__send-info">
-                <strong>Traffic Live Monitor</strong>
-                <span>Inspect Firestore Reads, Writes and page hotspots</span>
               </span>
               <ChevronRight size={18} className="ad__send-arr" />
             </button>

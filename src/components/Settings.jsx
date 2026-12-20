@@ -3,9 +3,10 @@ import { Bell, KeyRound, LogOut, Mail, ShieldCheck, User, Pencil, X, Check, Came
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
-import { db, requestNotificationPermission } from '../firebase/config';
+import { db, requestNotificationPermission, wantsForcedLongPolling, requestForcedLongPolling, clearForcedLongPolling } from '../firebase/config';
 import { doc, setDoc, updateDoc, getDoc } from 'firebase/firestore';
-import AvatarPickerModal from './AvatarPickerModal';
+import { MyHero } from './hero/PixelHero';
+import Face from './hero/Face';
 import FilmingGuidelinesModal from './FilmingGuidelinesModal';
 import ShareAppQrModal from './ShareAppQrModal';
 import { CURRENT_APP_VERSION } from '../constants/appVersion';
@@ -14,7 +15,7 @@ import { isScribbleEraseOn, setScribbleEraseOn } from '../utils/scribbleErase';
 import { isHoldToShapeOn, setHoldToShapeOn } from '../utils/shapeSnap';
 import { requestSecretNoteClearModalPreview } from '../services/secretNoteBonusService';
 import { SPRINT_PAYOUT_PREVIEW_EVENT } from '../services/timesTableSprintService';
-import { MAX_DREAM_CHARS } from '../utils/avatarUtils';
+import { THEMES, getTheme, applyTheme } from '../utils/themeStyle';
 
 // Extra QR codes in the teacher's Share dialog (students only see the app's own).
 const TEACHER_QR_LINKS = [{ id: 'jjmoney', label: 'JJ Money', url: 'https://jjmoney-public.vercel.app', display: 'jjmoney-public.vercel.app' }];
@@ -37,9 +38,15 @@ const Settings = () => {
   const [answerSoundOn, setAnswerSoundState] = useState(() => isAnswerSoundOn());
   const [scribbleEraseOn, setScribbleEraseState] = useState(() => isScribbleEraseOn());
   const [holdToShapeOn, setHoldToShapeState] = useState(() => isHoldToShapeOn());
+  const [themeId, setThemeId] = useState(() => getTheme());
   const { showToast } = useToast();
   const [loading, setLoading] = useState(false);
-  const [avatarOpen, setAvatarOpen] = useState(false);
+  const pickTheme = async (id) => {
+    setThemeId(applyTheme(id));
+    if (!user?.uid) return;
+    try { await setDoc(doc(db, 'users', user.uid), { theme: id }, { merge: true }); }
+    catch { showToast('Saved on this device only — check your connection to keep it on every device.', 'error'); }
+  };
   const [isEditing, setIsEditing] = useState(false);
   const { profile } = useProfile();
   const [editData, setEditData] = useState({
@@ -52,14 +59,12 @@ const Settings = () => {
     dreamJob: '',
     dreamImageUrl: ''
   });
-  const [uploading, setUploading] = useState(false);
   const [cloudVersion, setCloudVersion] = useState(null);
-  const [studySession, setStudySession] = useState({ enabled: false, zoomLink: '', manualOpen: false });
+  const [studySession, setStudySession] = useState({ enabled: false, zoomLink: '', zoomLink2: '', manualOpen: false });
   const [studySessionSaving, setStudySessionSaving] = useState(false);
   const [studySessionOpening, setStudySessionOpening] = useState(false);
   const [showFilmingGuidelinesPreview, setShowFilmingGuidelinesPreview] = useState(false);
   const [qrModalOpen, setQrModalOpen] = useState(false);
-  const fileInputRef = useRef(null);
 
   const displayName = useMemo(() => profile?.firstName ? `${profile.firstName} ${profile.lastName}` : (user?.displayName || user?.email?.split('@')[0] || 'Account'), [profile, user]);
   const fallbackUrl = useMemo(() => {
@@ -100,7 +105,7 @@ const Settings = () => {
     getDoc(doc(db, 'system_config', 'onlineStudySession')).then((snap) => {
       if (snap.exists()) {
         const data = snap.data();
-        setStudySession({ enabled: !!data.enabled, zoomLink: data.zoomLink || '', manualOpen: !!data.manualOpen });
+        setStudySession({ enabled: !!data.enabled, zoomLink: data.zoomLink || '', zoomLink2: data.zoomLink2 || '', manualOpen: !!data.manualOpen });
       }
     }).catch(() => {});
   }, [isAdmin]);
@@ -112,6 +117,7 @@ const Settings = () => {
       await setDoc(doc(db, 'system_config', 'onlineStudySession'), {
         enabled: studySession.enabled,
         zoomLink: studySession.zoomLink.trim(),
+        zoomLink2: (studySession.zoomLink2 || '').trim(),
         updatedAt: new Date().toISOString(),
         updatedBy: user.email,
       }, { merge: true });
@@ -154,67 +160,6 @@ const Settings = () => {
     }
   };
 
-  const handleImageUpload = async (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-
-    setUploading(true);
-    const reader = new FileReader();
-    reader.onload = (event) => {
-      const img = new Image();
-      img.onload = async () => {
-        const MAX_SIZE = 400; // shown at card/avatar size; this string is copied into every read of the profile + leaderboard docs
-        let width = img.width;
-        let height = img.height;
-
-        if (width > MAX_SIZE || height > MAX_SIZE) {
-          if (width > height) {
-            height = Math.round((height * MAX_SIZE) / width);
-            width = MAX_SIZE;
-          } else {
-            width = Math.round((width * MAX_SIZE) / height);
-            height = MAX_SIZE;
-          }
-        }
-
-        const canvas = document.createElement('canvas');
-        canvas.width = width;
-        canvas.height = height;
-        const ctx = canvas.getContext('2d');
-        ctx.drawImage(img, 0, 0, width, height);
-        
-        let quality = 0.7;
-        let compressedDataUrl = canvas.toDataURL('image/jpeg', quality);
-        
-        // Iteratively compress until under ~45KB (it is stored inline in users/{uid} and leaderboard/{uid})
-        while (compressedDataUrl.length > MAX_DREAM_CHARS && quality > 0.1) {
-           quality -= 0.1;
-           compressedDataUrl = canvas.toDataURL('image/jpeg', quality);
-        }
-
-        if (compressedDataUrl.length > MAX_DREAM_CHARS) {
-          showToast("Image is too large. Please try a smaller photo.", 'warning');
-          setUploading(false);
-          return;
-        }
-        
-        try {
-          await setDoc(doc(db, 'users', user.uid), { dreamImageUrl: compressedDataUrl }, { merge: true });
-          setEditData(prev => ({ ...prev, dreamImageUrl: compressedDataUrl }));
-          // Sync dream image to leaderboard so the race view updates immediately
-          setDoc(doc(db, 'leaderboard', user.uid), { avatarUrl: compressedDataUrl }, { merge: true })
-            .catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-        } catch (error) {
-          console.error("Save failed:", error);
-          showToast("Failed to save image.", 'error');
-        } finally {
-          setUploading(false);
-        }
-      };
-      img.src = event.target.result;
-    };
-    reader.readAsDataURL(file);
-  };
 
   const handleResetPassword = async () => {
     if (!user?.email) return;
@@ -314,6 +259,7 @@ const Settings = () => {
       <div className="app-page__header">
         <div className="app-page__title">
           <h2>Settings</h2>
+          <p>Your profile, colours, sounds and account</p>
         </div>
       </div>
 
@@ -343,9 +289,9 @@ const Settings = () => {
             </div>
 
             <div className="settings-profile" style={{ marginBottom: '2rem' }}>
-              <div className="settings-profile__avatar clickable-avatar" onClick={() => setAvatarOpen(true)} role="button" tabIndex={0}>
-                <img src={avatarUrl} alt="Avatar" />
-                <div className="avatar-overlay">Change</div>
+              <div className={`settings-profile__avatar${isAdmin ? '' : ' clickable-avatar'}`} onClick={isAdmin ? undefined : () => window.dispatchEvent(new Event('sapere:open-hero'))} role={isAdmin ? undefined : 'button'} tabIndex={isAdmin ? undefined : 0}>
+                {isAdmin ? <img src={avatarUrl} alt="Avatar" /> : <Face photo={profile?.dreamImageUrl} hero={profile?.avatar} />}
+                {!isAdmin && <div className="avatar-overlay">Change</div>}
               </div>
               <div>
                 <strong>{displayName}</strong>
@@ -489,6 +435,59 @@ const Settings = () => {
               </label>
             </section>
           )}
+
+          {!isAdmin && (
+            <section className="app-panel page-card" style={{ marginTop: '24px' }}>
+              <div className="page-card__header"><h3>My Hero</h3></div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 14, flexWrap: 'wrap' }}>
+                <div style={{ width: 84 }}><MyHero walkPet /></div>
+                <button type="button" className="app-button app-button--primary" onClick={() => window.dispatchEvent(new Event('sapere:open-hero'))}>Wardrobe &amp; Shop</button>
+              </div>
+            </section>
+          )}
+
+          {!isAdmin && (
+            <section className="app-panel page-card" style={{ marginTop: '24px' }}>
+              <div className="page-card__header">
+                <h3>Colour theme</h3>
+              </div>
+              <p className="settings-muted" style={{ marginTop: 8 }}>Pick the colours you like. It stays on every device you sign in on.</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 16 }}>
+                {THEMES.map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => pickTheme(t.id)}
+                    aria-pressed={themeId === t.id}
+                    style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, padding: '12px 14px', borderRadius: 22, cursor: 'pointer', background: t.bg, border: themeId === t.id ? `3px solid ${t.accent}` : '3px solid transparent', minWidth: 92, fontWeight: 800, color: t.ink || '#4a2f2a' }}
+                  >
+                    <span style={{ width: 40, height: 40, borderRadius: 999, background: t.accent, display: 'grid', placeItems: 'center', color: '#fff', fontWeight: 900 }}>{themeId === t.id ? '✓' : ''}</span>
+                    {t.name}
+                  </button>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <section className="app-panel page-card" style={{ marginTop: '24px' }}>
+            <div className="page-card__header">
+              <h3>Connection</h3>
+            </div>
+            <p className="settings-muted" style={{ marginTop: 8 }}>
+              If lists, lessons or sync keep failing on this device (some school or centre Wi-Fi blocks the data connection), switch to the compatibility connection. It is a little slower but gets through.
+            </p>
+            <div className="settings-actions" style={{ marginTop: 12 }}>
+              {wantsForcedLongPolling() ? (
+                <button type="button" className="app-button" onClick={() => { clearForcedLongPolling(); window.location.reload(); }}>
+                  Compatibility connection is ON — turn off
+                </button>
+              ) : (
+                <button type="button" className="app-button app-button--primary" onClick={() => { requestForcedLongPolling(); window.location.reload(); }}>
+                  Use compatibility connection
+                </button>
+              )}
+            </div>
+          </section>
 
           <section className="app-panel page-card" style={{ marginTop: '24px' }}>
             <div className="page-card__header">
@@ -901,6 +900,13 @@ const Settings = () => {
                   onChange={(e) => setStudySession((s) => ({ ...s, zoomLink: e.target.value }))}
                   style={{ width: '100%', padding: '12px 14px', borderRadius: '12px', border: '1px solid #e2e8f0', fontSize: '0.85rem', marginBottom: '12px', boxSizing: 'border-box' }}
                 />
+                <input
+                  type="url"
+                  placeholder="Second room (Zoom) — shown until 10:30 PM"
+                  value={studySession.zoomLink2}
+                  onChange={(e) => setStudySession((s) => ({ ...s, zoomLink2: e.target.value }))}
+                  style={{ width: '100%', padding: '12px 14px', borderRadius: '12px', border: '1px solid #e2e8f0', fontSize: '0.85rem', marginBottom: '12px', boxSizing: 'border-box' }}
+                />
                 <button
                   className="app-button"
                   onClick={handleSaveStudySession}
@@ -979,29 +985,6 @@ const Settings = () => {
         }}
       />
 
-      <AvatarPickerModal
-        open={avatarOpen}
-        title="My Persona"
-        subtitle="Choose your face"
-        initialStyle={profile?.avatarStyle || 'avataaars'}
-        initialSeed={profile?.avatarSeed || (user?.email?.split('@')[0] ?? '')}
-        onClose={() => setAvatarOpen(false)}
-        onApply={async ({ avatarStyle, avatarSeed, avatarUrl: nextUrl }) => {
-          if (!user?.uid) return;
-          await setDoc(
-            doc(db, 'users', user.uid),
-            { avatarStyle, avatarSeed, avatarUrl: nextUrl, updatedAt: new Date().toISOString() },
-            { merge: true },
-          );
-          // Sync avatar to leaderboard so the race view updates immediately
-          setDoc(
-            doc(db, 'leaderboard', user.uid),
-            { avatarUrl: nextUrl },
-            { merge: true },
-          ).catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-          setAvatarOpen(false);
-        }}
-      />
 
       <ShareAppQrModal open={qrModalOpen} onClose={() => setQrModalOpen(false)} extraLinks={isAdmin ? TEACHER_QR_LINKS : []} />
     </div>

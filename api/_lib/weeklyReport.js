@@ -356,11 +356,12 @@ export function renderWeeklyReportBody({ name, label, days, dailyByDate, calcByD
       hwSessions.map((ses, idx) => {
         const hasMark = ses.homeworkScore != null && ses.homeworkTotal != null && Number(ses.homeworkTotal) > 0;
         const done = ses.isHomeworkCompleted === true;
+        const excused = ses.homeworkStatus === 'excused';
         const markPct = hasMark ? (Number(ses.homeworkScore) / Number(ses.homeworkTotal)) * 100 : null;
         const markColor = markPct == null ? C.sub : markPct >= 80 ? '#16a34a' : markPct >= 50 ? '#d97706' : '#dc2626';
         const right = hasMark
           ? `<span style="font-size:14px;font-weight:900;color:${markColor};">${Number(ses.homeworkScore)}/${Number(ses.homeworkTotal)}</span>`
-          : `<span style="font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:${done ? '#f0fdf4' : '#fff7ed'};color:${done ? '#166534' : '#9a3412'};">${done ? 'Submitted' : 'Pending'}</span>`;
+          : `<span style="font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:${done ? '#f0fdf4' : excused ? '#f1f5f9' : '#fff7ed'};color:${done ? '#166534' : excused ? '#64748b' : '#9a3412'};">${done ? 'Submitted' : excused ? 'Excused' : 'Pending'}</span>`;
         return `<tr><td style="padding:13px 0;${idx < hwSessions.length - 1 ? `border-bottom:1px solid ${C.lineSoft};` : ''}">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
             <td style="font-size:13.5px;font-weight:700;color:${C.ink};line-height:1.5;">${esc((ses.homework || 'Homework').trim())}
@@ -448,7 +449,7 @@ export function renderWeeklyReportBody({ name, label, days, dailyByDate, calcByD
 // Weekly report email — uses the shared branded shell.
 export function buildEmailShell(title, body) {
   const inner = `
-    <div style="background:linear-gradient(135deg,#7c3aed,#a78bfa);padding:28px 32px;">
+    <div style="background:#7c5ce0;background-image:linear-gradient(160deg,#9276ec,#6a49d6);border-radius:32px 32px 28px 28px;box-shadow:inset 0 3px 0 rgba(255,255,255,0.25),inset 0 -6px 12px rgba(60,30,140,0.25);padding:28px 32px;">
       <div style="font-size:11px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.75);">Weekly report</div>
       <div style="font-family:'Outfit',sans-serif;font-size:22px;font-weight:800;color:#ffffff;margin-top:6px;">${esc(title)}</div>
     </div>

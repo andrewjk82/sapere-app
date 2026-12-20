@@ -1,3 +1,4 @@
+import { markActivity } from '../utils/bingoActivity';
 /**
  * studyTimeService.js
  *
@@ -25,13 +26,16 @@ import {
 } from 'firebase/firestore';
 import { db } from '../firebase/config';
 import { localCache } from './localCacheService';
-import { trackRead, trackWrite } from './trafficTrackerService';
 
 export const TOTALS_COLLECTION = 'study_time_totals';
-export const META_DOC_PATH = ['study_time_leaderboard', 'top10'];
+export const META_DOC_PATH = ['study_time_leaderboard', 'top10_v2'];
+// All-time seconds. A new field (2026-12-05 restart): the old `totalSec` was corrupted by an overwrite bug, and
+// an outdated cached app may still write it, so nothing here reads it any more.
+export const TOTAL_FIELD = 'studySec';
+const ACK_WAIT_MS = 8000;
 export const TOP_N = 10;
 
-const CACHE_KEY = 'studytimer:leaderboard';
+const CACHE_KEY = 'studytimer:leaderboard:v2';
 
 // ── Leaderboard meta (cached + realtime) ────────────────────────────────────
 
@@ -63,7 +67,6 @@ export const subscribeStudyTimeMeta = (onChange) => {
       const data = snap.exists()
         ? snap.data()
         : { version: 0, signature: '', top10: [] };
-      if (!snap.metadata.fromCache) trackRead(1, 'studytime_meta');
       writeCachedTop10(data);
       onChange(data);
     },
@@ -72,7 +75,7 @@ export const subscribeStudyTimeMeta = (onChange) => {
 };
 
 const signatureOf = (top10) =>
-  top10.map((e) => `${e.uid}:${e.totalSec}`).join('|');
+  top10.map((e) => `${e.uid}:${e.totalSec}:${e.hero ? JSON.stringify(e.hero) : ''}`).join('|');
 
 /**
  * True when `newTotalSec` could change the visible top 10. Uses only the
@@ -96,17 +99,17 @@ export const refreshTop10 = async () => {
 
   const snap = await getDocs(query(
     collection(db, TOTALS_COLLECTION),
-    orderBy('totalSec', 'desc'),
+    orderBy(TOTAL_FIELD, 'desc'),
     limit(TOP_N),
   ));
-  trackRead(snap.size || 1, 'studytime_top10');
 
   const top10 = snap.docs.map((d) => {
     const data = d.data();
     return {
       uid: data.uid || d.id,
       avatarUrl: data.avatarUrl || '',
-      totalSec: Number(data.totalSec) || 0,
+      hero: data.hero || null,
+      totalSec: Number(data[TOTAL_FIELD]) || 0,
     };
   });
   const signature = signatureOf(top10);
@@ -131,7 +134,6 @@ export const refreshTop10 = async () => {
     tx.set(metaRef, published, { merge: true });
   });
 
-  if (published) trackWrite(1, 'studytime_meta');
   return published;
 };
 
@@ -146,9 +148,8 @@ export const fetchOwnRank = async (totalSec) => {
   try {
     const agg = await getCountFromServer(query(
       collection(db, TOTALS_COLLECTION),
-      where('totalSec', '>', totalSec),
+      where(TOTAL_FIELD, '>', totalSec),
     ));
-    trackRead(1, 'studytime_rank');
     return (agg.data().count || 0) + 1;
   } catch (err) {
     console.warn('[studytime] rank lookup failed:', err?.code || err);
@@ -161,8 +162,7 @@ export const fetchMyTotal = async (uid) => {
   if (!uid) return null;
   try {
     const snap = await getDoc(doc(db, TOTALS_COLLECTION, uid));
-    trackRead(1, 'studytime_my_total');
-    return snap.exists() ? snap.data() : null;
+    return snap.exists() ? { ...snap.data(), totalSec: Number(snap.data()[TOTAL_FIELD]) || 0 } : null;
   } catch (err) {
     console.warn('[studytime] own total fetch failed:', err?.code || err);
     return null;
@@ -186,10 +186,11 @@ export const fetchMyTotal = async (uid) => {
  *
  * @returns {{ totalSec: number, meta: object|null }}
  */
-export const flushStudySession = async ({ uid, dateStr, subject, deltaSec, avatarUrl, hourBreakdown = null, priorTotalSec = null, currentMeta = null }) => {
+export const flushStudySession = async ({ uid, dateStr, subject, deltaSec, avatarUrl, hero = null, hourBreakdown = null, priorTotalSec = null, currentMeta = null }) => {
   if (!uid || !dateStr || !subject || !Number.isFinite(deltaSec) || deltaSec <= 0) {
     return { totalSec: null, meta: currentMeta };
   }
+  markActivity(uid, 'studySec', deltaSec, dateStr);
 
   const dailyStatsRef = doc(db, 'users', uid, 'daily_stats', dateStr);
   const totalsRef = doc(db, TOTALS_COLLECTION, uid);
@@ -210,14 +211,26 @@ export const flushStudySession = async ({ uid, dateStr, subject, deltaSec, avata
     studyTimeTotalSec: increment(deltaSec),
     ...(Object.keys(studyTimeByHour).length > 0 ? { studyTimeByHour } : {}),
   }, { merge: true });
+  // `merge: true`, never `mergeFields` with increment(): a field named in mergeFields is cleared before the
+  // transform runs, so the all-time total became just the latest chunk (2026-11-27 → 12-03).
   batch.set(totalsRef, {
     uid,
     avatarUrl: avatarUrl || '',
-    totalSec: increment(deltaSec),
+    [TOTAL_FIELD]: increment(deltaSec),
     updatedAt: serverTimestamp(),
   }, { merge: true });
-  await batch.commit();
-  trackWrite(2, 'studytime_flush');
+  // The hero map is replaced whole (a deep merge would keep items the student took off).
+  if (hero) batch.update(totalsRef, { hero });
+  // The write is queued on the device (persistent cache) the moment commit() is called, but its promise only
+  // resolves once the server has it — never while offline. So don't let a bad connection hold the timer up.
+  let acked = false;
+  const committed = batch.commit()
+    .then(() => { acked = true; })
+    .catch((err) => console.warn('[studytime] write rejected:', err?.code || err));
+  await Promise.race([committed, new Promise((resolve) => { setTimeout(resolve, ACK_WAIT_MS); })]);
+  if (!acked) {
+    return { totalSec: Number.isFinite(priorTotalSec) ? priorTotalSec + deltaSec : null, meta: currentMeta };
+  }
 
   let totalSec;
   if (Number.isFinite(priorTotalSec)) {

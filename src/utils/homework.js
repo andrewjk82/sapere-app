@@ -7,8 +7,10 @@ export const MAX_HOMEWORK_PAGES = 40;
 export const UPLOAD_BATCH_MAX_PAGES = 8;
 export const UPLOAD_BATCH_MAX_BYTES = 5 * 1024 * 1024;
 export const HOMEWORK_RETENTION_DAYS = 3;
-// Lessons older than this with homework never started don't clutter the student's list.
-export const HOMEWORK_ACTIVE_WINDOW_DAYS = 14;
+// An unsubmitted homework stays a to-do this long, the same window the teacher's "Homework assigned" list reads, so
+// the two screens agree. It was 14 days: older ones vanished for the student, who then looked finished (and could
+// no longer submit) while the teacher still saw Awaiting (2026-11-04, Hyunjin).
+export const HOMEWORK_ACTIVE_WINDOW_DAYS = 56;
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -46,6 +48,8 @@ export const toDriveOpenUrl = (url) => {
 export const getHomeworkStatus = (session) => {
   if (session?.isHomeworkCompleted === true || session?.homeworkStatus === 'checked') return 'checked';
   if (session?.homeworkStatus === 'submitted') return 'submitted';
+  // Set by the teacher: excused stays in the student's history, deleted is gone from every homework list.
+  if (session?.homeworkStatus === 'excused' || session?.homeworkStatus === 'deleted') return session.homeworkStatus;
   return 'todo';
 };
 
@@ -63,6 +67,7 @@ export const getHomeworkItems = (sessions, { today = new Date() } = {}) => {
         .filter((t) => t.id),
       status: getHomeworkStatus(s),
     }))
+    .filter((item) => item.status !== 'excused' && item.status !== 'deleted')
     .filter((item) => item.status !== 'todo' || item.date >= cutoff)
     .sort((a, b) => b.date.localeCompare(a.date));
 };
@@ -91,6 +96,7 @@ export const getHomeworkHistory = (sessions, { today = new Date() } = {}) => {
         wrongCount: Object.values(s.homeworkMarks || {}).filter(isWrongMark).length,
       };
     })
+    .filter((item) => item.status !== 'deleted')
     .sort((a, b) => b.date.localeCompare(a.date));
 };
 
@@ -107,6 +113,29 @@ export const curriculumDocIdsForProfile = (profile = {}) => {
     candidates.forEach((id) => { if (!ids.includes(id)) ids.push(id); });
   });
   return ids;
+};
+
+// The curriculum doc a topic id lives in: 'y7-1k' → 'Year_7', 'y11a-2A' → 'Year_11_Advanced', 'y12e1-3B' →
+// 'Year_12_Extension 1'. Lets homework find its worksheets from the session's own topics even when the profile on
+// this device names a different year (a Year 6 student doing Year 7 topics).
+const SENIOR_COURSES = { a: 'Advanced', e1: 'Extension 1', e2: 'Extension 2' };
+export const curriculumDocIdForTopic = (topicId) => {
+  const m = /^y(\d+)(a|e1|e2)?-/.exec(String(topicId || ''));
+  if (!m) return '';
+  const n = Number(m[1]);
+  if (n >= 11) return SENIOR_COURSES[m[2]] ? `Year_${n}_${SENIOR_COURSES[m[2]]}` : '';
+  return m[2] ? '' : `Year_${n}`;
+};
+
+export const curriculumDocIdsForHomework = (profile, topicIds = []) => [...new Set([
+  ...topicIds.map(curriculumDocIdForTopic).filter(Boolean),
+  ...curriculumDocIdsForProfile(profile || {}),
+])];
+
+// True when a 'YYYY-MM-DD' assigned date is more than 7 days before today (exactly 7 days is not yet over).
+export const isAssignedOverAWeekAgo = (date, today = new Date().toLocaleDateString('en-CA')) => {
+  const days = (Date.parse(`${today}T00:00:00Z`) - Date.parse(`${date}T00:00:00Z`)) / 86400000;
+  return days > 7;
 };
 
 export const buildTopicPdfMap = (curriculumDocs) => {

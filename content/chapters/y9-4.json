@@ -3277,6 +3277,374 @@
               "note": "Look for two equal factors: 49 is a square and the middle coefficient is −14."
             }
           ]
+        },
+        {
+          "id": "nsbhs2018-y9-q2bi",
+          "difficulty": "medium",
+          "stem": "Factorise \\(5a^2-20a^4\\).",
+          "hint": "Take out the greatest common factor, then factor the difference of squares.",
+          "steps": [
+            {
+              "explain": "Both terms share 5a². Factor it out first.",
+              "work": "\\(5a^2-20a^4=5a^2(1-4a^2)\\)"
+            },
+            {
+              "explain": "The bracket is a difference of squares: 1²−(2a)².",
+              "work": "\\(5a^2(1-4a^2)=5a^2(1-2a)(1+2a)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 4 2018 Yr 9 yearly-2.pdf",
+            "school": "North Sydney Boys High School",
+            "year": 2018
+          },
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Identify this given information first, then connect it to the matching formula, diagram, or rule."
+            }
+          ],
+          "type": "mc",
+          "options": [
+            "\\(5a^2(1-4a^2)\\)",
+            "\\(5a(1-4a^3)\\)",
+            "\\(5a^2(1-4a)(1+4a)\\)",
+            "\\(5a^2(1-2a)(1+2a)\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "form3hy2022-q1di",
+          "type": "mc",
+          "stem": "Factorise fully: \\(8x-12\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(4(2x-3)\\)",
+            "\\(2(4x-6)\\)",
+            "\\(4(2x+3)\\)",
+            "\\(8(x-12)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the HIGHEST common factor of 8 and 12.",
+          "steps": [
+            {
+              "explain": "The HCF of 8 and 12 is 4.",
+              "work": "\\(8x=4\\times2x,\\qquad12=4\\times3\\)"
+            },
+            {
+              "explain": "Take 4 outside the bracket.",
+              "work": "\\(4(2x-3)\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check by expanding: \\(4\\times2x-4\\times3=8x-12\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Mistake: \\(2(4x-6)\\) is not FULLY factorised (4x − 6 still has a common factor 2).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Use the highest common factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form3hy2022-q1dii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(9ab+3b\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(3b(3a+1)\\)",
+            "\\(3(3ab+b)\\)",
+            "\\(b(9a+3)\\)",
+            "\\(3b(3a)\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms contain a factor of 3 and a factor of \\(b\\).",
+          "steps": [
+            {
+              "explain": "HCF of the numbers 9 and 3 is 3; both terms contain \\(b\\). The HCF is \\(3b\\).",
+              "work": "\\(9ab=3b\\times3a,\\qquad3b=3b\\times1\\)"
+            },
+            {
+              "explain": "Write the HCF outside, the remaining factors inside.",
+              "work": "\\(3b(3a+1)\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Don't lose the 1: \\(3b\\times1=3b\\) (the last term).",
+              "work": ""
+            },
+            {
+              "explain": "Mistake: \\(3(3ab+b)\\) is not fully factorised.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the highest common factor including the letter."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form3hy2022-q1diii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2-10x\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(x(x-10)\\)",
+            "\\(x(x+10)\\)",
+            "\\(x(x-5)\\)",
+            "\\((x-10)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms have the common factor \\(x\\).",
+          "steps": [
+            {
+              "explain": "Write each term with the factor \\(x\\).",
+              "work": "\\(x^2=x\\times x,\\qquad10x=x\\times10\\)"
+            },
+            {
+              "explain": "Take \\(x\\) outside.",
+              "work": "\\(x(x-10)\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check: \\(x(x-10)=x^2-10x\\) ✓.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the common factor x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise \\(9a - 36\\).",
+          "options": [
+            "\\(9(a - 4)\\)",
+            "\\(9(a - 36)\\)",
+            "\\(3(3a - 12)\\)",
+            "\\(9(a + 4)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the HIGHEST common factor of \\(9a\\) and \\(36\\) (which is \\(9\\), not \\(3\\))!",
+          "keyPoints": [
+            {
+              "text": "9a - 36",
+              "note": "HCF = 9 → 9(a − 4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(9a\\) and \\(36\\): \\(\\text{HCF}(9, 36) = 9\\).",
+              "work": "\\(\\text{HCF} = 9\\)"
+            },
+            {
+              "explain": "Divide each term by \\(9\\): \\(9a \\div 9 = a\\) and \\(-36 \\div 9 = -4\\).",
+              "work": "\\(9a - 36 = 9(a - 4)\\)"
+            },
+            {
+              "explain": "Check by expanding back: \\(9(a - 4) = 9a - 36\\). Exact!",
+              "work": "\\(9(a - 4) = 9a - 36\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised form is \\(9(a - 4)\\).",
+              "work": "\\(\\text{Answer: } 9(a - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(-16x^2 + 12x\\).",
+          "options": [
+            "\\(-4x(4x - 3)\\)",
+            "\\(-4x(4x + 3)\\)",
+            "\\(4x(4x - 3)\\)",
+            "\\(-4(4x^2 - 3x)\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the full HCF \\(-4x\\) (both the number \\(4\\) and the variable \\(x\\)) — remember factoring out a negative flips \\(+12x\\) to \\(-3\\)!",
+          "keyPoints": [
+            {
+              "text": "-16x^2 + 12x",
+              "note": "Factor out −4x: −4x(4x − 3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(-16x^2\\) and \\(12x\\): both share \\(4\\) and \\(x\\). Factor out \\(-4x\\).",
+              "work": "\\(\\text{Common factor} = -4x\\)"
+            },
+            {
+              "explain": "Divide each term by \\(-4x\\): \\(\\dfrac{-16x^2}{-4x} = 4x\\) and \\(\\dfrac{+12x}{-4x} = -3\\).",
+              "work": "\\(-16x^2 + 12x = -4x(4x - 3)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(-4x(4x) - 4x(-3) = -16x^2 + 12x\\). Exact!",
+              "work": "\\(-4x(4x - 3) = -16x^2 + 12x\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised form is \\(-4x(4x - 3)\\).",
+              "work": "\\(\\text{Answer: } -4x(4x - 3)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3bi",
+          "type": "mc",
+          "stem": "Factorise fully: \\(ab^2 - 2abc + a^2b^2\\).",
+          "options": [
+            "\\(ab(b - 2c + ab)\\)",
+            "\\(ab(b - 2c + a^2b)\\)",
+            "\\(a(b^2 - 2bc + ab^2)\\)",
+            "\\(ab(b - 2c + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "The highest common factor of all three terms is \\(ab\\). Divide each term by \\(ab\\).",
+          "keyPoints": [
+            {
+              "text": "ab^2 - 2abc + a^2b^2",
+              "note": "The highest common factor of all three terms is \\(ab\\). Divide each term by \\(ab\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of all three terms",
+              "work": "Every term contains at least \\(a^1\\) and \\(b^1\\), so \\(\\text{HCF} = ab\\)."
+            },
+            {
+              "explain": "Divide each term by \\(ab\\)",
+              "work": "\\(\\frac{ab^2}{ab} = b\\), \\(\\frac{-2abc}{ab} = -2c\\), and \\(\\frac{a^2b^2}{ab} = ab\\)."
+            },
+            {
+              "explain": "Write in factorised form",
+              "work": "\\(ab(b - 2c + ab)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(ab(b - 2c + ab) = ab^2 - 2abc + a^2b^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4c1",
+          "type": "mc",
+          "stem": "Fully factorise \\(21xy - 3x\\).",
+          "options": [
+            "\\(3x(7y - 1)\\)",
+            "\\(3x(7y)\\)",
+            "\\(3(7xy - x)\\)",
+            "\\(x(21y - 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the HCF \\(3x\\) from both terms — remember \\(\\frac{-3x}{3x} = -1\\), so do not drop the \\(-1\\)!",
+          "keyPoints": [
+            {
+              "text": "21xy - 3x",
+              "note": "HCF is \\(3x\\); dividing \\(-3x\\) by \\(3x\\) leaves \\(-1\\) inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(21xy\\) and \\(3x\\).",
+              "work": "\\(\\text{HCF}(21, 3) = 3\\) and common variable is \\(x\\), so HCF \\(= 3x\\)."
+            },
+            {
+              "explain": "Divide each term by \\(3x\\).",
+              "work": "\\(\\frac{21xy}{3x} = 7y\\) and \\(\\frac{-3x}{3x} = -1\\)."
+            },
+            {
+              "explain": "Write the fully factorised expression.",
+              "work": "\\(3x(7y - 1)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(3x(7y) - 3x(1) = 21xy - 3x\\).",
+              "work": "Final answer: \\(3x(7y - 1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-di",
+          "type": "mc",
+          "stem": "Fully factorise \\(4a^2 + 10a\\).",
+          "options": [
+            "\\(2a(2a + 5)\\)",
+            "\\(2(2a^2 + 5a)\\)",
+            "\\(a(4a + 10)\\)",
+            "\\(4a(a + 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the highest common factor of both terms, which is \\(2a\\).",
+          "keyPoints": [
+            {
+              "text": "4a^2 + 10a",
+              "note": "HCF = 2a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(4a^2\\) and \\(10a\\).",
+              "work": "\\(\\text{HCF}(4a^2, 10a) = 2a\\)"
+            },
+            {
+              "explain": "Divide each term by \\(2a\\) to find what goes inside the brackets.",
+              "work": "\\(\\frac{4a^2}{2a} = 2a, \\quad \\frac{10a}{2a} = 5\\)"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "\\(2a(2a + 5)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(2a(2a + 5) = 4a^2 + 10a\\).",
+              "work": "\\(2a(2a + 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3589,6 +3957,324 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "form3hy2022-q1div",
+          "type": "mc",
+          "stem": "Factorise fully: \\(a^2-b^2\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\((a-b)(a+b)\\)",
+            "\\((a-b)^2\\)",
+            "\\((a+b)^2\\)",
+            "\\(a(a-b)\\)"
+          ],
+          "answer": 0,
+          "hint": "This is a DIFFERENCE OF TWO SQUARES: \\(a^2-b^2=(a-b)(a+b)\\).",
+          "steps": [
+            {
+              "explain": "Both terms are perfect squares separated by a minus.",
+              "work": "\\(a^2-b^2\\)"
+            },
+            {
+              "explain": "Use the difference of squares rule.",
+              "work": "\\((a-b)(a+b)\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check: \\((a-b)(a+b)=a^2+ab-ab-b^2=a^2-b^2\\) ✓.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Use the difference of squares identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p14b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise \\(x^2 - 25\\).",
+          "options": [
+            "\\((x - 5)(x + 5)\\)",
+            "\\((x - 5)^2\\)",
+            "\\((x + 5)^2\\)",
+            "\\((x - 25)(x + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice \\(25 = 5^2\\), so \\(x^2 - 25 = x^2 - 5^2\\) is a difference of two squares: \\((a - b)(a + b)\\)!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 25",
+              "note": "x² − 5² = (x − 5)(x + 5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(25\\) as \\(5^2\\) to reveal a difference of two squares.",
+              "work": "\\(x^2 - 25 = x^2 - 5^2\\)"
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\) with \\(a = x\\) and \\(b = 5\\).",
+              "work": "\\((x - 5)(x + 5)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 5x - 5x - 25 = x^2 - 25\\). Exact!",
+              "work": "\\((x - 5)(x + 5) = x^2 - 25\\)"
+            },
+            {
+              "explain": "Therefore, \\(x^2 - 25 = (x - 5)(x + 5)\\).",
+              "work": "\\(\\text{Answer: } (x - 5)(x + 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(\\dfrac{4}{9} - a^2\\).",
+          "options": [
+            "\\(\\left(\\dfrac{2}{3} - a\\right)\\left(\\dfrac{2}{3} + a\\right)\\)",
+            "\\(\\left(\\dfrac{2}{3} - a\\right)^2\\)",
+            "\\(\\left(\\dfrac{4}{9} - a\\right)\\left(\\dfrac{4}{9} + a\\right)\\)",
+            "\\(\\left(a - \\dfrac{2}{3}\\right)\\left(a + \\dfrac{2}{3}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\dfrac{4}{9}\\) as \\(\\left(\\dfrac{2}{3}\\right)^2\\), then apply the difference of two squares \\(A^2 - B^2 = (A - B)(A + B)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{4}{9} - a^2",
+              "note": "(2/3)² − a² = (2/3 − a)(2/3 + a)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that \\(\\dfrac{4}{9} = \\left(\\dfrac{2}{3}\\right)^2\\), so this is a difference of two squares.",
+              "work": "\\(\\dfrac{4}{9} - a^2 = \\left(\\dfrac{2}{3}\\right)^2 - a^2\\)"
+            },
+            {
+              "explain": "Apply \\(A^2 - B^2 = (A - B)(A + B)\\) with \\(A = \\dfrac{2}{3}\\) and \\(B = a\\).",
+              "work": "\\(\\left(\\dfrac{2}{3} - a\\right)\\left(\\dfrac{2}{3} + a\\right)\\)"
+            },
+            {
+              "explain": "Check the order: \\(\\left(a - \\dfrac{2}{3}\\right)\\left(a + \\dfrac{2}{3}\\right) = a^2 - \\dfrac{4}{9}\\), which has the opposite sign!",
+              "work": "\\(\\left(\\dfrac{2}{3}\\right)^2 - a^2 = \\dfrac{4}{9} - a^2\\)"
+            },
+            {
+              "explain": "Therefore, the factorised form is \\(\\left(\\dfrac{2}{3} - a\\right)\\left(\\dfrac{2}{3} + a\\right)\\).",
+              "work": "\\(\\text{Answer: } \\left(\\dfrac{2}{3} - a\\right)\\left(\\dfrac{2}{3} + a\\right)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise fully: \\(2m^2 n^2 - 18n^4\\).",
+          "options": [
+            "\\(2n^2(m - 3n)(m + 3n)\\)",
+            "\\(2n^2(m^2 - 9n^2)\\)",
+            "\\(2(mn - 3n^2)(mn + 3n^2)\\)",
+            "\\(2n^2(m - 9n)(m + n)\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the HCF \\(2n^2\\) FIRST (leaving \\(m^2 - 9n^2\\)), then apply difference of two squares!",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "2n²(m² − 9n²) = 2n²(m − 3n)(m + 3n)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Pull out the highest common factor \\(2n^2\\) from both terms.",
+              "work": "\\(2n^2(m^2 - 9n^2)\\)"
+            },
+            {
+              "explain": "Recognise \\(m^2 - 9n^2 = m^2 - (3n)^2\\) as a difference of two squares.",
+              "work": "\\(2n^2(m^2 - (3n)^2)\\)"
+            },
+            {
+              "explain": "Factorise the difference of squares into \\((m - 3n)(m + 3n)\\).",
+              "work": "\\(2n^2(m - 3n)(m + 3n)\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised expression is \\(2n^2(m - 3n)(m + 3n)\\).",
+              "work": "\\(\\text{Answer: } 2n^2(m - 3n)(m + 3n)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2a",
+          "type": "mc",
+          "stem": "Factorise fully: \\(18 - 32x^2\\).",
+          "options": [
+            "\\(2(3 - 4x)(3 + 4x)\\)",
+            "\\(2(9 - 16x^2)\\)",
+            "\\((3 - 4x)(3 + 4x)\\)",
+            "\\(2(4x - 3)(4x + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Always extract the common factor \\(2\\) first to get \\(2(9 - 16x^2)\\), then apply the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "18 - 32x^2",
+              "note": "Always extract the common factor \\(2\\) first to get \\(2(9 - 16x^2)\\), then apply the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the HCF \\(2\\)",
+              "work": "\\(18 - 32x^2 = 2(9 - 16x^2)\\)."
+            },
+            {
+              "explain": "Recognise the difference of two squares",
+              "work": "\\(9 - 16x^2 = 3^2 - (4x)^2\\)."
+            },
+            {
+              "explain": "Factorise using \\(a^2 - b^2 = (a - b)(a + b)\\)",
+              "work": "\\(2(3 - 4x)(3 + 4x)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(2(9 - 16x^2) = 18 - 32x^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4c2",
+          "type": "mc",
+          "stem": "Fully factorise \\(3d^2 - 3\\).",
+          "options": [
+            "\\(3(d^2 - 1)\\)",
+            "\\(3(d - 1)(d + 1)\\)",
+            "\\((3d - 3)(d + 1)\\)",
+            "\\(3(d - 1)^2\\)"
+          ],
+          "answer": 1,
+          "hint": "First take out the common factor \\(3\\) to get \\(3(d^2 - 1)\\), then factorise \\(d^2 - 1\\) as a difference of two squares!",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Always check if a factorised bracket like \\((d^2 - 1)\\) can be factorised further."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(3\\).",
+              "work": "\\(3d^2 - 3 = 3(d^2 - 1)\\)"
+            },
+            {
+              "explain": "Recognise \\(d^2 - 1 = d^2 - 1^2\\) as a difference of two squares.",
+              "work": "\\(d^2 - 1 = (d - 1)(d + 1)\\)"
+            },
+            {
+              "explain": "Substitute back to write the complete factorisation.",
+              "work": "\\(3(d - 1)(d + 1)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(3(d^2 - 1) = 3d^2 - 3\\).",
+              "work": "Final answer: \\(3(d - 1)(d + 1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q1ii",
+          "type": "mc",
+          "stem": "Fully factorise \\(1 - x^4y^4\\).",
+          "options": [
+            "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)",
+            "\\((1 - x^2y^2)(1 + x^2y^2)\\)",
+            "\\((1 - xy)^2(1 + xy)^2\\)",
+            "\\((1 - x^2y^2)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the difference of two squares twice: first to \\(1 - x^4y^4\\), then again to \\(1 - x^2y^2\\).",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Do not stop after one step — factorise (1 - x^2 y^2) as well!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(1 - x^4y^4\\) as a difference of two squares: \\(1^2 - (x^2y^2)^2\\).",
+              "work": "\\(1 - x^4y^4 = (1 - x^2y^2)(1 + x^2y^2)\\)"
+            },
+            {
+              "explain": "Notice that the first factor \\(1 - x^2y^2\\) is itself a difference of two squares: \\(1^2 - (xy)^2\\).",
+              "work": "\\(1 - x^2y^2 = (1 - xy)(1 + xy)\\)"
+            },
+            {
+              "explain": "Substitute this back into the product.",
+              "work": "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)"
+            },
+            {
+              "explain": "Check that \\(1 + x^2y^2\\) is a sum of squares and cannot be factorised further over the reals.",
+              "work": "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-dii",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^2 - 36\\).",
+          "options": [
+            "\\((x - 6)(x + 6)\\)",
+            "\\((x - 6)^2\\)",
+            "\\((x - 18)(x + 2)\\)",
+            "\\((x + 6)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(x^2 - 6^2\\) as a difference of two squares: \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 36",
+              "note": "Difference of two squares: x^2 - 6^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(36\\) as \\(6^2\\).",
+              "work": "\\(x^2 - 36 = x^2 - 6^2\\)"
+            },
+            {
+              "explain": "Apply the difference of two squares identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "\\((x - 6)(x + 6)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 + 6x - 6x - 36 = x^2 - 36\\).",
+              "work": "\\((x - 6)(x + 6)\\)"
+            },
+            {
+              "explain": "State the factorised result.",
+              "work": "\\((x - 6)(x + 6)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4189,6 +4875,213 @@
             "marks": 2,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "form3hy2022-q3di",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2+6x+9\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\((x+3)^2\\)",
+            "\\((x+3)(x-3)\\)",
+            "\\((x+9)(x+1)\\)",
+            "\\((x-3)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to 9 and add to 6.",
+          "steps": [
+            {
+              "explain": "Pairs of factors of 9: \\(1,9\\) and \\(3,3\\).",
+              "work": ""
+            },
+            {
+              "explain": "Which pair adds to 6? \\(3+3=6\\) ✓.",
+              "work": "\\((x+3)(x+3)\\)"
+            },
+            {
+              "explain": "Write as a perfect square.",
+              "work": "\\((x+3)^2\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Find two numbers that multiply to 9 and add to 6."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form3hy2022-q3dii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2+4x-21\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\((x+7)(x-3)\\)",
+            "\\((x-7)(x+3)\\)",
+            "\\((x+21)(x-1)\\)",
+            "\\((x-21)(x+1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(-21\\) and add to \\(+4\\).",
+          "steps": [
+            {
+              "explain": "Pairs multiplying to \\(-21\\): \\(1,-21\\); \\(-1,21\\); \\(3,-7\\); \\(-3,7\\).",
+              "work": ""
+            },
+            {
+              "explain": "Which pair adds to \\(+4\\)? \\(-3+7=4\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Write the factors.",
+              "work": "\\((x-3)(x+7)\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check: \\((x-3)(x+7)=x^2+7x-3x-21=x^2+4x-21\\) ✓.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Numbers multiply to −21 and add to 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-p14c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(x^2 + 7x - 18\\).",
+          "options": [
+            "\\((x + 9)(x - 2)\\)",
+            "\\((x - 9)(x + 2)\\)",
+            "\\((x + 6)(x - 3)\\)",
+            "\\((x + 9)(x + 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that MULTIPLY to \\(-18\\) and ADD to \\(+7\\) (try \\(+9\\) and \\(-2\\))!",
+          "keyPoints": [
+            {
+              "text": "x^2 + 7x - 18",
+              "note": "Product = −18, Sum = +7 → +9 and −2 → (x + 9)(x − 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For a monic quadratic \\(x^2 + bx + c\\), find two numbers with product \\(-18\\) and sum \\(+7\\).",
+              "work": "\\(p \\times q = -18, \\quad p + q = 7\\)"
+            },
+            {
+              "explain": "Test factor pairs of \\(-18\\): \\(9 \\times (-2) = -18\\) and \\(9 + (-2) = 7\\).",
+              "work": "\\(p = 9, \\quad q = -2\\)"
+            },
+            {
+              "explain": "Write the factorised form: \\((x + 9)(x - 2)\\).",
+              "work": "\\((x + 9)(x - 2)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 - 2x + 9x - 18 = x^2 + 7x - 18\\). Exact!",
+              "work": "\\(\\text{Answer: } (x + 9)(x - 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-p14e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(5x^2 - 45x + 100\\).",
+          "options": [
+            "\\(5(x - 4)(x - 5)\\)",
+            "\\(5(x + 4)(x + 5)\\)",
+            "\\((5x - 20)(x - 5)\\)",
+            "\\(5(x - 10)(x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "ALWAYS pull out the common numerical factor FIRST: \\(5(x^2 - 9x + 20)\\), then factorise the simple quadratic inside!",
+          "keyPoints": [
+            {
+              "text": "5x^2 - 45x + 100",
+              "note": "Take out 5 first: 5(x² − 9x + 20) = 5(x − 4)(x − 5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(5\\) from all three terms first.",
+              "work": "\\(5(x^2 - 9x + 20)\\)"
+            },
+            {
+              "explain": "Inside the brackets, find two numbers multiplying to \\(+20\\) and adding to \\(-9\\): \\(-4\\) and \\(-5\\).",
+              "work": "\\((-4)(-5) = 20, \\quad -4 + (-5) = -9\\)"
+            },
+            {
+              "explain": "Write the fully factorised form: \\(5(x - 4)(x - 5)\\).",
+              "work": "\\(5(x - 4)(x - 5)\\)"
+            },
+            {
+              "explain": "Check: \\(5(x^2 - 9x + 20) = 5x^2 - 45x + 100\\). Exact!",
+              "work": "\\(\\text{Answer: } 5(x - 4)(x - 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3bii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2 + 3x - 28\\).",
+          "options": [
+            "\\((x + 7)(x + 4)\\)",
+            "\\((x + 7)(x - 4)\\)",
+            "\\((x - 7)(x + 4)\\)",
+            "\\((x + 14)(x - 2)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers whose product is \\(-28\\) and whose sum is \\(+3\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 3x - 28",
+              "note": "Find two integers whose product is \\(-28\\) and whose sum is \\(+3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify required product and sum",
+              "work": "Product \\(= -28\\) and sum \\(= +3\\)."
+            },
+            {
+              "explain": "Find the factor pair",
+              "work": "\\(+7 \\times (-4) = -28\\) and \\(7 + (-4) = +3\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\((x + 7)(x - 4)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(x^2 - 4x + 7x - 28 = x^2 + 3x - 28\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -143,6 +143,678 @@
             "sourceFile": "/Users/andrewkim/Desktop/Paperdone/ Done/Trail E1/Cheltenham Girls 2020 3U Trials & Solutions.pdf",
             "sourcePages": "10"
           }
+        },
+        {
+          "id": "cranbrook2020e1-q7a",
+          "type": "review",
+          "stem": "Prove that \\(2\\times1!+5\\times2!+10\\times3!+\\cdots+(n^2+1)\\,n!=n\\,(n+1)!\\) for \\(n\\in\\mathbb{Z}^+\\) by mathematical induction.",
+          "difficulty": "hard",
+          "answer": "Base case \\(n=1\\): \\(2\\times1!=2=1\\times2!\\). Assume true for \\(n=k\\). Then \\(k(k+1)!+\\left((k+1)^2+1\\right)(k+1)!=(k+1)!\\left(k^2+3k+2\\right)=(k+1)(k+2)!\\), which is the statement for \\(n=k+1\\). ∎",
+          "manual": true,
+          "hint": "Three parts: (1) BASE case, (2) ASSUME it is true for \\(n=k\\), (3) PROVE it for \\(n=k+1\\) by adding the next term and factorising.",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\): the left side has one term \\((1^2+1)\\,1!=2\\).",
+              "work": "\\(\\text{LHS}=2,\\qquad\\text{RHS}=1\\times2!=2\\) ✓ true for \\(n=1\\)"
+            },
+            {
+              "explain": "Assumption: suppose it is true for \\(n=k\\) (for some \\(k\\ge1\\)).",
+              "work": "\\(2\\times1!+\\cdots+(k^2+1)k!=k\\,(k+1)!\\)"
+            },
+            {
+              "explain": "Step: for \\(n=k+1\\) add the next term \\(\\left((k+1)^2+1\\right)(k+1)!\\) to both sides.",
+              "work": "\\(\\text{LHS}_{k+1}=k\\,(k+1)!+\\left((k+1)^2+1\\right)(k+1)!\\)"
+            },
+            {
+              "explain": "Factor out \\((k+1)!\\).",
+              "work": "\\(=(k+1)!\\left[k+(k+1)^2+1\\right]=(k+1)!\\left(k+k^2+2k+1+1\\right)=(k+1)!\\left(k^2+3k+2\\right)\\)"
+            },
+            {
+              "explain": "Factorise the quadratic and use \\((k+1)!\\,(k+2)=(k+2)!\\).",
+              "work": "\\(=(k+1)!\\,(k+1)(k+2)=(k+1)\\,(k+2)!\\) = \\((k+1)\\,\\left((k+1)+1\\right)!\\) = RHS for \\(n=k+1\\)"
+            },
+            {
+              "explain": "Conclusion: true for \\(n=1\\), and if true for \\(n=k\\) then true for \\(n=k+1\\). So it is true for all \\(n\\in\\mathbb{Z}^+\\) by mathematical induction.  ∎",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Base case, assumption, then add the next term and factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2020 Mathematics Extension 1 HSC Assessment Task 4",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "danebank2021-y12e1-q12a",
+          "type": "review",
+          "stem": "Use the principle of mathematical induction to show that for all integers \\(n\\geq1\\), \\(1^3+2^3+3^3+\\ldots+n^3=\\dfrac{n^2}{4}(n+1)^2\\).",
+          "difficulty": "hard",
+          "answer": "Step 1 (n = 1): LHS = 1, RHS = (1/4)(4) = 1 ✓. Step 2 (assume true for n = k): 1³ + … + k³ = k²(k+1)²/4. Step 3 (n = k+1): LHS = k²(k+1)²/4 + (k+1)³ = (k+1)²[k²/4 + (k+1)] = (k+1)²(k²+4k+4)/4 = (k+1)²(k+2)²/4 = RHS for n = k+1. Step 4: true for n=1 and n=k ⇒ n=k+1, so true for all n ≥ 1 by induction.",
+          "manual": true,
+          "hint": "Four steps: prove \\(n=1\\), assume \\(n=k\\), prove \\(n=k+1\\) (use the assumption), conclude.",
+          "steps": [
+            {
+              "explain": "Prove true for \\(n=1\\).",
+              "work": "\\(\\text{LHS}=1^3=1,\\qquad\\text{RHS}=\\dfrac{1^2}{4}(2)^2=1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(1^3+2^3+\\ldots+k^3=\\dfrac{k^2}{4}(k+1)^2\\)"
+            },
+            {
+              "explain": "Prove for \\(n=k+1\\): add the next cube to both sides.",
+              "work": "\\(\\text{LHS}=\\dfrac{k^2(k+1)^2}{4}+(k+1)^3=\\dfrac{(k+1)^2}{4}\\left[k^2+4(k+1)\\right]\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\dfrac{(k+1)^2}{4}(k+2)^2=\\dfrac{(k+1)^2}{4}\\left((k+1)+1\\right)^2\\) which is the formula for \\(n=k+1\\)."
+            },
+            {
+              "explain": "Conclusion: true for \\(n=1\\), and true for \\(n=k\\) implies true for \\(n=k+1\\), so by induction true for all integers \\(n\\geq1\\). ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Prove \\(n=1\\), assume \\(n=k\\), prove \\(n=k+1\\), conclude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "origin": "teacher",
+            "note": "Open response: teacher review."
+          }
+        },
+        {
+          "id": "fortst2020-e1-q12b",
+          "type": "review",
+          "stem": "Malek was asked to prove \\(\\cos(\\pi-\\theta)=-\\cos\\theta\\) for all real \\(\\theta\\). He attempts his proof using mathematical induction. Explain why his method would not yield an appropriate proof.",
+          "difficulty": "medium",
+          "answer": "Mathematical induction proves a statement for every positive integer \\(n\\) (the statement must be indexed by integers), but \\(\\theta\\) is a real number, so induction cannot prove it for all real \\(\\theta\\).",
+          "hint": "Induction works by stepping \\(n=1\\to2\\to3\\to\\cdots\\). What kind of numbers does that cover?",
+          "steps": [
+            {
+              "explain": "The principle of mathematical induction: (1) prove the statement for the first integer (e.g. \\(n=1\\)); (2) prove that if it is true for \\(n=k\\) then it is true for \\(n=k+1\\). Then it is true for all integers \\(n\\ge 1\\) (the first case, then the next, then the next...).",
+              "work": ""
+            },
+            {
+              "explain": "The required condition: the statement must be about a whole-number variable \\(n=1,2,3,\\dots\\) so that \\(k\\to k+1\\) reaches every case.",
+              "work": ""
+            },
+            {
+              "explain": "The identity is stated for ALL REAL \\(\\theta\\), e.g. \\(\\theta=0.5\\) or \\(\\theta=\\sqrt{2}\\). These values can never be reached by starting at an integer and adding 1 each time, so induction cannot prove the statement for all real \\(\\theta\\).",
+              "work": ""
+            },
+            {
+              "explain": "Options B and C are false statements about induction, and D is false (the identity is a standard true result), so only A is correct.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why his method would not yield an appropriate proof",
+              "note": "Induction only works for whole-number cases (first, second, third and so on); real numbers cannot be reached."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q14di",
+          "type": "mc",
+          "stem": "By considering the terms of an arithmetic series, show that \\((1+2+\\cdots+n)^{2}=\\dfrac{1}{4}n^{2}(n+1)^{2}\\). Which expression gives the sum \\(1+2+\\cdots+n\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{n(n+1)}{2}\\)",
+            "\\(\\dfrac{n(n-1)}{2}\\)",
+            "\\(n(n+1)\\)",
+            "\\(\\dfrac{n^{2}(n+1)}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(1+2+\\cdots+n\\) is an arithmetic series with \\(a=1\\), \\(d=1\\). Use \\(S_{n}=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]\\).",
+          "steps": [
+            {
+              "explain": "Identify the series: first term \\(a=1\\), common difference \\(d=1\\), \\(n\\) terms.",
+              "work": "\\(a=1,\\quad d=1\\)"
+            },
+            {
+              "explain": "Use the sum formula.",
+              "work": "\\(S_{n}=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]=\\dfrac{n}{2}\\left[2+(n-1)\\right]=\\dfrac{n}{2}(n+1)\\)"
+            },
+            {
+              "explain": "So \\(1+2+\\cdots+n=\\dfrac{n(n+1)}{2}\\). Square both sides to finish the proof.",
+              "work": "\\((1+2+\\cdots+n)^{2}=\\left(\\dfrac{n(n+1)}{2}\\right)^{2}=\\dfrac{n^{2}(n+1)^{2}}{4}=\\dfrac{1}{4}n^{2}(n+1)^{2}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Check \\(n=3\\): \\(1+2+3=6=\\dfrac{3\\times 4}{2}\\) ✓. Option B is the sum to \\(n-1\\); C forgets the division by 2.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By considering the terms of an arithmetic series",
+              "note": "Sum of 1 to n is an arithmetic series; apply the sum formula then square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q14dii",
+          "type": "mc",
+          "stem": "By using the Principle of Mathematical Induction prove that \\(1^{3}+2^{3}+\\cdots+n^{3}=(1+2+\\cdots+n)^{2}\\) for all \\(n\\ge 1\\). In the inductive step, assume the result for \\(n=k\\) and use part (i). Then \\(1^{3}+2^{3}+\\cdots+k^{3}+(k+1)^{3}\\) equals",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{(k+1)^{2}(k+2)^{2}}{4}\\)",
+            "\\(\\dfrac{(k+1)^{2}\\left(k^{2}+4\\right)}{4}\\)",
+            "\\(\\dfrac{(k+1)^{4}}{4}\\)",
+            "\\(\\dfrac{k^{2}(k+1)^{3}}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Replace \\(1^{3}+\\cdots+k^{3}\\) with \\((1+\\cdots+k)^{2}=\\dfrac{k^{2}(k+1)^{2}}{4}\\) (part (i)), then factor out \\((k+1)^{2}\\).",
+          "steps": [
+            {
+              "explain": "Step 1 (\\(n=1\\)): LHS \\(=1^{3}=1\\), RHS \\(=(1)^{2}=1\\). True for \\(n=1\\).",
+              "work": "\\(\\text{LHS}=1,\\quad \\text{RHS}=1\\)"
+            },
+            {
+              "explain": "Step 2 (assumption): assume true for \\(n=k\\).",
+              "work": "\\(1^{3}+2^{3}+\\cdots+k^{3}=(1+2+\\cdots+k)^{2}\\)"
+            },
+            {
+              "explain": "Step 3: to prove for \\(n=k+1\\), start with the LHS and use the assumption.",
+              "work": "\\(\\text{LHS}=\\underbrace{1^{3}+\\cdots+k^{3}}_{=(1+\\cdots+k)^{2}}+(k+1)^{3}=(1+\\cdots+k)^{2}+(k+1)^{3}\\)"
+            },
+            {
+              "explain": "Use part (i): \\((1+\\cdots+k)^{2}=\\dfrac{k^{2}(k+1)^{2}}{4}\\).",
+              "work": "\\(=\\dfrac{k^{2}(k+1)^{2}}{4}+(k+1)^{3}\\)"
+            },
+            {
+              "explain": "Factor out the common \\((k+1)^{2}\\) and put over a common denominator 4.",
+              "work": "\\(=(k+1)^{2}\\left[\\dfrac{k^{2}}{4}+(k+1)\\right]=(k+1)^{2}\\cdot\\dfrac{k^{2}+4k+4}{4}\\)"
+            },
+            {
+              "explain": "\\(k^{2}+4k+4=(k+2)^{2}\\), so the LHS equals \\(\\dfrac{(k+1)^{2}(k+2)^{2}}{4}\\).",
+              "work": "\\(=\\dfrac{1}{4}(k+1)^{2}(k+2)^{2}\\)"
+            },
+            {
+              "explain": "By part (i) with \\(n=k+1\\) this is exactly \\((1+2+\\cdots+k+(k+1))^{2}\\), the RHS. Conclusion: true for \\(n=1\\); true for \\(n=k\\) implies true for \\(n=k+1\\); so true for all \\(n\\ge 1\\) by induction. ✓",
+              "work": "\\(=\\left(1+2+\\cdots+k+(k+1)\\right)^{2}\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By using the Principle of Mathematical Induction prove that",
+              "note": "Induction on sum of cubes: use the part (i) formula for the sum of the first k integers, then factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q12b1",
+          "type": "mc",
+          "stem": "Consider the statement \\(P(n)\\): \\(2^{0}+2^{1}+2^{2}+\\cdots+2^{n-1}=2^{n}-1\\), and the following attempted proof by induction. Proof: Assume the statement is true for \\(n=k\\), that is \\(2^{0}+2^{1}+\\cdots+2^{k-1}=2^{k}-1\\) (1). Next, we show it is true for \\(n=k+1\\) by noting that if \\(2^{0}+2^{1}+\\cdots+2^{k-1}+2^{k}=2^{k+1}-1\\) is true, then \\(2^{0}+\\cdots+2^{k-1}+2^{k}=2\\times2^{k}-1\\), that is \\(2^{0}+\\cdots+2^{k-1}+2^{k}=2^{k}+2^{k}-1\\). Now subtracting \\(2^{k}\\) from both sides, we have \\(2^{0}+\\cdots+2^{k-1}=2^{k}-1\\), which is true by statement (1). Therefore, by the principle of induction, the statement \\(P(n)\\) is true. Give two reasons why the given proof is incorrect and does not prove \\(P(n)\\).",
+          "difficulty": "hard",
+          "options": [
+            "There is no base case (\\(n=1\\) is never verified); and the proof starts from the statement for \\(n=k+1\\) (what is to be proved) and works on both sides",
+            "The assumption for \\(n=k\\) is wrong; and the final answer should be \\(2^{n+1}-1\\)",
+            "The proof is correct, but it needs the sum formula for a geometric series",
+            "The step must be proved for \\(n=k-1\\) first; and \\(2^{0}\\) should be \\(2^{1}\\)"
+          ],
+          "answer": 0,
+          "hint": "A proof by induction needs: (1) a BASE CASE, (2) an ASSUMPTION for \\(n=k\\), (3) a STEP that starts from the assumed case and derives \\(n=k+1\\) (never start from the thing you want to prove), (4) a CONCLUSION. Check which of these the attempt does or does not have.",
+          "steps": [
+            {
+              "explain": "Check (1): is the base case \\(n=1\\) proved? The attempt never checks \\(n=1\\) (\\(2^{0}=2^{1}-1\\)). Missing step.",
+              "work": "\\(\\text{no base case}\\)"
+            },
+            {
+              "explain": "Check (3): the attempt STARTS from the claim for \\(n=k+1\\) (\\(\\ldots=2^{k+1}-1\\)) and manipulates BOTH sides until it reaches statement (1). This assumes what is to be proved (circular): it should start from the left side of \\(P(k+1)\\) and use (1) to reach the right side.",
+              "work": "\\(\\text{starts from }P(k+1)\\text{ (assumes it)}\\)"
+            },
+            {
+              "explain": "The assumption (2) is fine and the formula itself is correct, so reasons A are the two real faults.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B/D invent faults that are not there; C is false: the structure is flawed, so the proof is NOT correct.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Give two reasons why the given proof is incorrect",
+              "note": "Missing base case; starts from what it must prove."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q12b2",
+          "type": "mc",
+          "stem": "Consider the statement \\(P(n)\\): \\(2^{0}+2^{1}+2^{2}+\\cdots+2^{n-1}=2^{n}-1\\). Provide a correct complete proof by induction of the statement \\(P(n)\\). Which proof is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(n=1\\): LHS \\(=2^{0}=1\\), RHS \\(=2^{1}-1=1\\) ✓. Assume \\(2^{0}+\\cdots+2^{k-1}=2^{k}-1\\). Then \\(2^{0}+\\cdots+2^{k-1}+2^{k}=2^{k}-1+2^{k}=2\\times2^{k}-1=2^{k+1}-1\\). True for \\(n=k+1\\); by induction true for all \\(n\\ge1\\).",
+            "Assume \\(2^{0}+\\cdots+2^{k-1}=2^{k}-1\\). Then \\(2^{0}+\\cdots+2^{k}=2^{k}-1+2^{k}=2^{k+1}-1\\). By induction true for all \\(n\\).",
+            "\\(n=1\\): \\(2^{0}=2^{1}-1\\) ✓. Assume \\(2^{0}+\\cdots+2^{k-1}=2^{k}-1\\). Then adding \\(2^{k}\\): \\(2^{k}-1+2^{k}=2^{k+2}-1\\). True for all \\(n\\).",
+            "\\(n=1\\): \\(1=1\\) ✓. Assume true for \\(n=k+1\\); then \\(2^{0}+\\cdots+2^{k}=2^{k+1}-1\\) is true for \\(n=k\\). By induction true for all \\(n\\)."
+          ],
+          "answer": 0,
+          "hint": "Four parts: BASE CASE \\(n=1\\); ASSUME \\(n=k\\); STEP: start from the left side of \\(P(k+1)\\), split off the last term \\(2^{k}\\), use the assumption, simplify to \\(2^{k+1}-1\\); CONCLUDE.",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\): LHS is just \\(2^{0}\\); RHS \\(=2^{1}-1\\).",
+              "work": "\\(\\text{LHS}=2^{0}=1,\\quad\\text{RHS}=2^{1}-1=1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assumption: for \\(n=k\\) (an integer \\(k\\ge1\\)), \\(2^{0}+2^{1}+\\cdots+2^{k-1}=2^{k}-1\\).",
+              "work": "\\(S_{k}=2^{k}-1\\)"
+            },
+            {
+              "explain": "Step: start from the left side for \\(n=k+1\\) (the same sum, with one more term \\(2^{k}\\)) and use the assumption on the first \\(k\\) terms.",
+              "work": "\\(2^{0}+\\cdots+2^{k-1}+2^{k}=\\left(2^{k}-1\\right)+2^{k}\\)"
+            },
+            {
+              "explain": "Simplify: \\(2^{k}+2^{k}=2\\times2^{k}=2^{k+1}\\).",
+              "work": "\\(=2\\times2^{k}-1=2^{k+1}-1=\\text{RHS for }n=k+1\\)"
+            },
+            {
+              "explain": "True for \\(n=1\\) and \\(n=k\\Rightarrow n=k+1\\), so true for all \\(n\\ge1\\). Why not the others: B has no base case; C has an algebra slip (\\(2^{k}+2^{k}\\ne2^{k+2}\\)); D assumes the WRONG direction.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Provide a correct complete proof by induction",
+              "note": "Base case, assume, add 2^k, simplify to 2^(k+1) − 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q12c",
+          "type": "mc",
+          "stem": "Use mathematical induction to prove for all integers \\(n\\ge1\\) that \\(1\\times2+2\\times3+3\\times4+\\cdots+n(n+1)=\\dfrac13n(n+1)(n+2)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=1\\times2=2,\\ \\text{RHS}=\\dfrac{1}{3}(1)(2)(3)=2.\\ \\text{Assume }S_{k}=\\dfrac13k(k+1)(k+2)\\\\ &S_{k+1}=\\dfrac13k(k+1)(k+2)+(k+1)(k+2)=\\dfrac{1}{3}(k+1)(k+2)(k+3)\\end{aligned}\\)",
+            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=1\\times2=2,\\ \\text{RHS}=\\dfrac{1}{3}(1)(2)(3)=2.\\ \\text{Assume }S_{k}=\\dfrac13k(k+1)(k+2)\\\\ &S_{k+1}=\\dfrac13k(k+1)(k+2)+k(k+1)=\\dfrac{1}{3}(k+1)(k+2)(k+3)\\end{aligned}\\)",
+            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=1\\times2=2,\\ \\text{RHS}=\\dfrac{1}{3}(1)(2)(3)=2.\\ \\text{Assume }S_{k}=\\dfrac13k(k+1)(k+2)\\\\ &S_{k+1}=\\dfrac13k(k+1)(k+2)+(k+1)(k+2)=\\dfrac{1}{3}(k+1)(k+2)(k+2)\\end{aligned}\\)",
+            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=1\\times2=2,\\ \\text{RHS}=\\dfrac{1}{3}(1)(2)(3)=6\\\\ &\\text{(base case fails)}\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "hint": "Base case \\(n=1\\); assume \\(P(k)\\); for \\(P(k+1)\\) ADD the NEXT term \\((k+1)(k+2)\\) to the assumed sum, then factor out \\((k+1)(k+2)\\).",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\): LHS \\(=1\\times2=2\\). RHS \\(=\\dfrac{1}{3}(1)(2)(3)=2\\). Equal ✓.",
+              "work": "\\(\\text{LHS}=2=\\text{RHS}\\)"
+            },
+            {
+              "explain": "Assume \\(P(k)\\): \\(1\\times2+\\cdots+k(k+1)=\\dfrac13k(k+1)(k+2)\\).",
+              "work": "\\(S_{k}=\\dfrac13k(k+1)(k+2)\\)"
+            },
+            {
+              "explain": "RTP \\(P(k+1)\\): \\(S_{k+1}=\\dfrac{1}{3}(k+1)(k+2)(k+3)\\). The \\((k+1)\\)th term is \\((k+1)\\big((k+1)+1\\big)=(k+1)(k+2)\\).",
+              "work": "\\(S_{k+1}=S_{k}+(k+1)(k+2)\\)"
+            },
+            {
+              "explain": "Substitute the assumption and factor out the common factor \\((k+1)(k+2)\\).",
+              "work": "\\(=\\dfrac13k(k+1)(k+2)+(k+1)(k+2)=(k+1)(k+2)\\left(\\dfrac{k}{3}+1\\right)\\)"
+            },
+            {
+              "explain": "Simplify the bracket: \\(\\dfrac{k}{3}+1=\\dfrac{k+3}{3}\\).",
+              "work": "\\(=\\dfrac{1}{3}(k+1)(k+2)(k+3)\\)"
+            },
+            {
+              "explain": "This is \\(P(k+1)\\). \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so \\(P(n)\\) is true for all \\(n\\ge1\\) by induction. ∎ Why not the others: B adds \\(k(k+1)\\) (the \\(k\\)th term, not the \\((k+1)\\)th); C factors incorrectly (\\(k+2\\) instead of \\(k+3\\)); D evaluates the base case wrongly.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction to prove",
+              "note": "Base \\(n=1\\); add the \\((k+1)\\)th term \\((k+1)(k+2)\\); factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q13b",
+          "type": "review",
+          "stem": "Prove by mathematical induction, \\(a+ar+ar^{2}+\\dots+ar^{n-1}=\\dfrac{a(r^{n}-1)}{r-1}\\), for all integers \\(n\\ge1\\).",
+          "difficulty": "medium",
+          "answer": "BASE CASE \\(n=1\\): LHS \\(=a\\); RHS \\(=\\dfrac{a(r-1)}{r-1}=a\\) ✓. ASSUME \\(n=k\\): \\(a+\\dots+ar^{k-1}=\\dfrac{a(r^{k}-1)}{r-1}\\). For \\(n=k+1\\) add the next term \\(ar^{k}\\): \\(\\dfrac{a(r^{k}-1)}{r-1}+ar^{k}=\\dfrac{a(r^{k}-1)+ar^{k}(r-1)}{r-1}=\\dfrac{a\\left(r^{k}-1+r^{k+1}-r^{k}\\right)}{r-1}=\\dfrac{a(r^{k+1}-1)}{r-1}\\). True for \\(n=1\\) and for \\(k+1\\) whenever true for \\(k\\): true for all \\(n\\ge1\\).",
+          "hint": "Induction steps: BASE CASE \\(n=1\\); ASSUME \\(S_k=\\dfrac{a(r^{k}-1)}{r-1}\\); STEP: \\(S_{k+1}=S_k+ar^{k}\\) (the next term has power \\(k\\), because the last term for \\(n\\) terms is \\(ar^{n-1}\\)). Combine over the denominator \\(r-1\\) and simplify.",
+          "steps": [
+            {
+              "explain": "BASE CASE: \\(n=1\\). LHS is the single term \\(a\\) (\\(=ar^{0}\\)). RHS: \\(\\dfrac{a(r^{1}-1)}{r-1}=a\\).",
+              "work": "\\(\\text{LHS}=a=\\text{RHS}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "ASSUMPTION: for some integer \\(k\\ge1\\), \\(a+ar+\\dots+ar^{k-1}=\\dfrac{a(r^{k}-1)}{r-1}\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP: for \\(n=k+1\\) the sum has one more term, \\(ar^{k}\\) (the \\(n\\)th term is \\(ar^{n-1}\\)). Add it to the assumed sum.",
+              "work": "\\(S_{k+1}=\\dfrac{a(r^{k}-1)}{r-1}+ar^{k}\\)"
+            },
+            {
+              "explain": "Common denominator \\(r-1\\): \\(ar^{k}=\\dfrac{ar^{k}(r-1)}{r-1}\\).",
+              "work": "\\(=\\dfrac{a(r^{k}-1)+ar^{k}(r-1)}{r-1}=\\dfrac{a\\left(r^{k}-1+r^{k+1}-r^{k}\\right)}{r-1}\\)"
+            },
+            {
+              "explain": "The \\(r^{k}\\) terms cancel.",
+              "work": "\\(=\\dfrac{a\\left(r^{k+1}-1\\right)}{r-1}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "True for \\(n=1\\), and true for \\(k\\Rightarrow\\) true for \\(k+1\\): true for all integers \\(n\\ge1\\) by induction. Why not the others: B adds the wrong term (\\(ar^{k+1}\\) instead of \\(ar^{k}\\)); C only checks the base case; D assumes the thing to be proved.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by mathematical induction",
+              "note": "Step: add the next term \\(ar^{k}\\); common denominator \\(r-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q13a",
+          "type": "review",
+          "stem": "Prove by mathematical induction that, for all integers \\(n\\ge1\\), \\(\\dfrac{2}{1\\times3}+\\dfrac{2}{2\\times4}+\\dfrac{2}{3\\times5}+\\dots+\\dfrac{2}{n(n+2)}=\\dfrac32-\\dfrac{2n+3}{(n+1)(n+2)}\\).",
+          "difficulty": "hard",
+          "answer": "BASE CASE \\(n=1\\): LHS \\(=\\dfrac{2}{1\\times3}=\\dfrac23\\); RHS \\(=\\dfrac32-\\dfrac{5}{2\\times3}=\\dfrac{9-5}{6}=\\dfrac23\\) ✓. ASSUME true for \\(n=k\\). Then for \\(n=k+1\\), add the next term \\(\\dfrac{2}{(k+1)(k+3)}\\) to the assumed RHS: \\(\\dfrac32-\\dfrac{2k+3}{(k+1)(k+2)}+\\dfrac{2}{(k+1)(k+3)}=\\dfrac32-\\dfrac{(2k+3)(k+3)-2(k+2)}{(k+1)(k+2)(k+3)}=\\dfrac32-\\dfrac{2k^{2}+7k+5}{(k+1)(k+2)(k+3)}=\\dfrac32-\\dfrac{(2k+5)(k+1)}{(k+1)(k+2)(k+3)}=\\dfrac32-\\dfrac{2k+5}{(k+2)(k+3)}\\), which is the formula for \\(n=k+1\\). By induction it is true for all \\(n\\ge1\\).",
+          "hint": "Induction: (1) BASE CASE \\(n=1\\); (2) ASSUME \\(S_k=\\dfrac32-\\dfrac{2k+3}{(k+1)(k+2)}\\); (3) STEP: \\(S_{k+1}=S_k+\\dfrac{2}{(k+1)(k+3)}\\) (the NEXT term is the formula with \\(n=k+1\\)). Get a common denominator and factor the numerator.",
+          "steps": [
+            {
+              "explain": "BASE CASE: \\(n=1\\). LHS is just the first term; RHS is the formula.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{2}{1\\times3}=\\dfrac23\\\\ \\text{RHS}&=\\dfrac32-\\dfrac{2+3}{2\\times3}=\\dfrac{9-5}{6}=\\dfrac23\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "ASSUMPTION: for some integer \\(k\\ge1\\), \\(\\dfrac{2}{1\\times3}+\\dots+\\dfrac{2}{k(k+2)}=\\dfrac32-\\dfrac{2k+3}{(k+1)(k+2)}\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP: we must prove the sum to \\(k+1\\) terms is \\(\\dfrac32-\\dfrac{2(k+1)+3}{(k+2)(k+3)}=\\dfrac32-\\dfrac{2k+5}{(k+2)(k+3)}\\). The sum to \\(k+1\\) terms is the assumed sum plus the \\((k+1)\\)th term \\(\\dfrac{2}{(k+1)(k+3)}\\).",
+              "work": "\\(S_{k+1}=\\dfrac32-\\dfrac{2k+3}{(k+1)(k+2)}+\\dfrac{2}{(k+1)(k+3)}\\)"
+            },
+            {
+              "explain": "Combine the two fractions over the common denominator \\((k+1)(k+2)(k+3)\\).",
+              "work": "\\(=\\dfrac32-\\dfrac{(2k+3)(k+3)-2(k+2)}{(k+1)(k+2)(k+3)}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\((2k+3)(k+3)=2k^{2}+9k+9\\); subtract \\(2(k+2)=2k+4\\).",
+              "work": "\\(2k^{2}+9k+9-2k-4=2k^{2}+7k+5=(2k+5)(k+1)\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\((k+1)\\).",
+              "work": "\\(\\begin{aligned}S_{k+1}&=\\dfrac32-\\dfrac{(2k+5)(k+1)}{(k+1)(k+2)(k+3)}\\\\ &=\\dfrac32-\\dfrac{2k+5}{(k+2)(k+3)}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "True for \\(n=1\\), and true for \\(k\\Rightarrow\\) true for \\(k+1\\): true for all \\(n\\ge1\\) by induction. Why not the others: B never does the algebra; C uses a base case \\(n=0\\) (outside the domain \\(n\\ge1\\)); D checks examples only.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by mathematical induction",
+              "note": "Base \\(n=1\\); step: add the \\((k+1)\\)th term \\(\\dfrac{2}{(k+1)(k+3)}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q13a",
+          "type": "review",
+          "stem": "Use mathematical induction to prove that \\(4+7+10+\\cdots+(3n+1)=\\dfrac{n(3n+5)}{2}\\) for all integers \\(n\\ge1\\).",
+          "difficulty": "medium",
+          "answer": "Step 1 (n=1): LHS \\(=4\\), RHS \\(=\\dfrac{1\\times8}{2}=4\\). Step 2: assume true for \\(n=k\\): \\(4+7+\\cdots+(3k+1)=\\dfrac{k(3k+5)}{2}\\). Step 3: for \\(n=k+1\\) add the next term \\(3k+4\\): \\(\\dfrac{k(3k+5)}{2}+(3k+4)=\\dfrac{3k^{2}+11k+8}{2}=\\dfrac{(k+1)(3k+8)}{2}=\\dfrac{(k+1)(3(k+1)+5)}{2}\\). Step 4: true for \\(n=1\\) and \\(k\\Rightarrow k+1\\), so true for all integers \\(n\\ge1\\) by mathematical induction.",
+          "hint": "Four parts: (1) test \\(n=1\\); (2) ASSUME the formula for \\(n=k\\); (3) add the NEXT term \\((3(k+1)+1)=3k+4\\) to the assumed sum and show it equals the formula with \\(n=k+1\\); (4) write the conclusion.",
+          "steps": [
+            {
+              "explain": "Step 1: prove the formula is true for \\(n=1\\) (the first term is \\(4\\)).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=4\\\\ \\text{RHS}&=\\dfrac{1\\times(3\\times1+5)}{2}=\\dfrac{8}{2}=4\\\\ \\text{LHS}&=\\text{RHS}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Step 2: ASSUME the formula is true for \\(n=k\\) (\\(k\\ge1\\) an integer).",
+              "work": "\\(4+7+10+\\cdots+(3k+1)=\\dfrac{k(3k+5)}{2}\\qquad(*)\\)"
+            },
+            {
+              "explain": "Step 3: Prove it for \\(n=k+1\\). We must show: \\(4+7+\\cdots+(3k+1)+(3k+4)=\\dfrac{(k+1)(3k+8)}{2}\\). The next term is \\(3(k+1)+1=3k+4\\).",
+              "work": ""
+            },
+            {
+              "explain": "Use the assumption \\((*)\\) for the first \\(k\\) terms and add the next term.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{k(3k+5)}{2}+(3k+4)\\\\ &=\\dfrac{k(3k+5)+2(3k+4)}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\(k(3k+5)=3k^{2}+5k\\) and \\(2(3k+4)=6k+8\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{3k^{2}+5k+6k+8}{2}=\\dfrac{3k^{2}+11k+8}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: \\(3k^{2}+11k+8=(3k+8)(k+1)\\) (check: \\(3k^{2}+3k+8k+8\\)).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{(k+1)(3k+8)}{2}\\\\ &=\\dfrac{(k+1)\\left(3(k+1)+5\\right)}{2}=\\text{RHS for }n=k+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Step 4: Conclusion.",
+              "work": "The formula is true for \\(n=1\\). If it is true for \\(n=k\\) then it is true for \\(n=k+1\\). Hence, by mathematical induction, it is true for all integers \\(n\\ge1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction",
+              "note": "Test \\(n=1\\), assume \\(n=k\\), prove \\(n=k+1\\), conclude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2023-e1-q11e",
+          "type": "review",
+          "stem": "Use the principle of mathematical induction to prove that for all positive integers \\(n\\ge1\\): \\(1+5+25+\\dots+5^{n-1}=\\dfrac{1}{4}\\left(5^{n}-1\\right)\\)",
+          "difficulty": "medium",
+          "answer": "Let \\(S(n)\\) be the statement. n = 1: LHS = 1, RHS = \\(\\dfrac{1}{4}(5-1)=1\\), true. Assume \\(S(k)\\): \\(1+5+\\dots+5^{k-1}=\\dfrac{1}{4}(5^{k}-1)\\). Then LHS of \\(S(k+1)\\) \\(=\\dfrac{1}{4}(5^{k}-1)+5^{k}=\\dfrac{5^{k}-1+4\\cdot5^{k}}{4}=\\dfrac{5\\cdot5^{k}-1}{4}=\\dfrac{1}{4}(5^{k+1}-1)\\), which is the RHS of \\(S(k+1)\\). So \\(S(k)\\Rightarrow S(k+1)\\); by induction \\(S(n)\\) is true for all \\(n\\ge1\\).",
+          "hint": "Four stages: (1) test \\(n=1\\); (2) ASSUME it is true for \\(n=k\\); (3) PROVE it for \\(n=k+1\\) by adding the next term \\(5^{k}\\) to your assumption; (4) write the conclusion sentence.",
+          "steps": [
+            {
+              "explain": "Name the statement so you can refer to it. Let \\(S(n)\\): \\(1+5+25+\\dots+5^{n-1}=\\dfrac{1}{4}(5^{n}-1)\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP 1 (Basis). Test \\(n=1\\). The sum has just one term, \\(5^{0}=1\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=1\\\\ \\text{RHS}&=\\dfrac{1}{4}(5^{1}-1)=\\dfrac{4}{4}=1\\\\ \\text{LHS}&=\\text{RHS}\\ \\Rightarrow S(1)\\text{ is true}\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 2 (Assumption). Assume \\(S(k)\\) is true for some integer \\(k\\ge1\\). Write this down in full, you will use it in the next step.",
+              "work": "\\(\\begin{aligned}1+5+25+\\dots+5^{k-1}&=\\dfrac{1}{4}\\left(5^{k}-1\\right)\\quad(\\ast)\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 3 (Prove \\(S(k+1)\\)). We want: \\(1+5+\\dots+5^{k-1}+5^{k}=\\dfrac{1}{4}\\left(5^{k+1}-1\\right)\\). Start with the LHS. The <span style=\"color:#2563eb;font-weight:700\">first \\(k\\) terms</span> are the sum in \\((\\ast)\\); the NEW term is \\(5^{k}\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\underbrace{1+5+\\dots+5^{k-1}}_{\\text{use }(\\ast)}+5^{k}\\\\ &=\\dfrac{1}{4}\\left(5^{k}-1\\right)+5^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(5^{k}\\) over a denominator of 4 and combine: \\(5^{k}=\\dfrac{4\\cdot5^{k}}{4}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{5^{k}-1+4\\cdot5^{k}}{4}\\\\ &=\\dfrac{5\\cdot5^{k}-1}{4}\\\\ &=\\dfrac{1}{4}\\left(5^{k+1}-1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This equals the RHS of \\(S(k+1)\\). So if \\(S(k)\\) is true then \\(S(k+1)\\) is true.",
+              "work": ""
+            },
+            {
+              "explain": "STEP 4 (Conclusion). \\(S(1)\\) is true, and \\(S(k)\\Rightarrow S(k+1)\\). Hence by the principle of mathematical induction \\(S(n)\\) is true for all positive integers \\(n\\ge1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the principle of mathematical induction to prove",
+              "note": "Show all four stages: basis, assumption, proof for \\(k+1\\), conclusion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12e",
+          "type": "review",
+          "stem": "Use mathematical induction to prove \\(\\dfrac{1}{2}+\\dfrac{2}{2^{2}}+\\dfrac{3}{2^{3}}+\\cdots+\\dfrac{n}{2^{n}}=2-\\dfrac{n+2}{2^{n}}\\) for integers \\(n\\ge1\\).",
+          "difficulty": "hard",
+          "answer": "Step 1 (\\(n=1\\)): LHS \\(=\\dfrac{1}{2}\\), RHS \\(=2-\\dfrac{3}{2}=\\dfrac{1}{2}\\). True. Step 2: assume true for \\(n=k\\): \\(\\dfrac{1}{2}+\\cdots+\\dfrac{k}{2^{k}}=2-\\dfrac{k+2}{2^{k}}\\). Step 3 (\\(n=k+1\\)): add \\(\\dfrac{k+1}{2^{k+1}}\\) to both sides: LHS \\(=2-\\dfrac{k+2}{2^{k}}+\\dfrac{k+1}{2^{k+1}}=2-\\dfrac{2(k+2)-(k+1)}{2^{k+1}}=2-\\dfrac{k+3}{2^{k+1}}=2-\\dfrac{(k+1)+2}{2^{k+1}}\\), which is the statement for \\(n=k+1\\). Step 4: true for \\(n=1\\) and true for \\(k+1\\) whenever true for \\(k\\), so by induction true for all integers \\(n\\ge1\\).",
+          "hint": "Four steps: (1) test \\(n=1\\); (2) assume \\(n=k\\); (3) prove \\(n=k+1\\) by adding the next term \\(\\dfrac{k+1}{2^{k+1}}\\) and putting everything over \\(2^{k+1}\\); (4) conclude.",
+          "steps": [
+            {
+              "explain": "Let \\(S(n)\\) be the statement \\(\\dfrac{1}{2}+\\dfrac{2}{2^{2}}+\\cdots+\\dfrac{n}{2^{n}}=2-\\dfrac{n+2}{2^{n}}\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP 1 (base case): test \\(n=1\\). The left side has one term.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{2}\\\\ \\text{RHS}&=2-\\dfrac{1+2}{2^{1}}=2-\\dfrac{3}{2}=\\dfrac{1}{2}\\\\ \\text{LHS}&=\\text{RHS}\\ \\checkmark\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"170.0\" y=\"18.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(n) = 1/2 + 2/4 + ... + n/2ⁿ  →  2</text><rect x=\"30\" y=\"175.0\" width=\"34\" height=\"35.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"47.0\" y=\"189.0\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"47.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=1</text><rect x=\"80\" y=\"140.0\" width=\"34\" height=\"70.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"97.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"97.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=2</text><rect x=\"130\" y=\"113.8\" width=\"34\" height=\"96.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"147.0\" y=\"127.8\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.375</text><text x=\"147.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=3</text><rect x=\"180\" y=\"96.2\" width=\"34\" height=\"113.8\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"197.0\" y=\"110.2\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.625</text><text x=\"197.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=4</text><rect x=\"230\" y=\"85.3\" width=\"34\" height=\"124.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"247.0\" y=\"99.3\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.781</text><text x=\"247.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=5</text><rect x=\"280\" y=\"78.8\" width=\"34\" height=\"131.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"297.0\" y=\"92.8\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.875</text><text x=\"297.0\" y=\"225.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n=6</text><line x1=\"20.0\" y1=\"70.0\" x2=\"330.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"330.0\" y=\"65.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "STEP 2 (assumption): assume \\(S(k)\\) is true for some integer \\(k\\ge1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}+\\dfrac{2}{2^{2}}+\\cdots+\\dfrac{k}{2^{k}}&=2-\\dfrac{k+2}{2^{k}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 3 (what to prove): we must show \\(S(k+1)\\): replace \\(n\\) by \\(k+1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}+\\cdots+\\dfrac{k}{2^{k}}+\\dfrac{k+1}{2^{k+1}}&=2-\\dfrac{k+3}{2^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Start from the left side of \\(S(k+1)\\). The first \\(k\\) terms equal the assumption, so replace them. Then add the new term.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\left(2-\\dfrac{k+2}{2^{k}}\\right)+\\dfrac{k+1}{2^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put the two fractions over the common denominator \\(2^{k+1}\\): multiply the top and bottom of \\(\\dfrac{k+2}{2^{k}}\\) by 2.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2-\\dfrac{2(k+2)}{2^{k+1}}+\\dfrac{k+1}{2^{k+1}}\\\\ &=2-\\dfrac{2k+4-(k+1)}{2^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the numerator: \\(2k+4-k-1=k+3\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2-\\dfrac{k+3}{2^{k+1}}=\\text{RHS of }S(k+1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 4 (conclusion): \\(S(1)\\) is true, and \\(S(k)\\Rightarrow S(k+1)\\). By mathematical induction \\(S(n)\\) is true for all integers \\(n\\ge1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Base case \\(n=1\\); assume \\(n=k\\); add \\(\\dfrac{k+1}{2^{k+1}}\\); common denominator \\(2^{k+1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -356,6 +1028,531 @@
               }
             }
           ]
+        },
+        {
+          "id": "cranbrook2020e1-q1",
+          "type": "mc",
+          "stem": "The expression \\(3^n+7^{n+1}\\) for \\(n\\in\\mathbb{Z}^+\\) is divisible by:",
+          "difficulty": "medium",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "Test the first two values of \\(n\\): a divisor that fails for even ONE value of \\(n\\) can be eliminated. The survivor can then be proved by induction.",
+          "steps": [
+            {
+              "explain": "Substitute \\(n=1\\).",
+              "work": "\\(3^1+7^2=3+49=52\\)"
+            },
+            {
+              "explain": "Test the four options on \\(52\\): \\(52\\div3\\) is not whole; \\(52\\div5\\) is not whole; \\(52\\div10\\) is not whole; \\(52\\div4=13\\) ✓.",
+              "work": "only 4 divides 52"
+            },
+            {
+              "explain": "Confirm with \\(n=2\\).",
+              "work": "\\(3^2+7^3=9+343=352=4\\times88\\) ✓"
+            },
+            {
+              "explain": "Why it always works (induction step): if \\(3^k+7^{k+1}=4m\\), then",
+              "work": "\\(3^{k+1}+7^{k+2}=3\\left(3^k+7^{k+1}\\right)+4\\times7^{k+1}=12m+4\\times7^{k+1}=4\\left(3m+7^{k+1}\\right)\\)"
+            },
+            {
+              "explain": "Both pieces are multiples of 4, so the expression is divisible by 4 for all \\(n\\).",
+              "work": "<span style=\"color:#047857;font-weight:700\">B</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is divisible by",
+              "note": "Test small values of n and rule out options."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2020 Mathematics Extension 1 HSC Assessment Task 4",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cranbrook2020e1-q7b",
+          "type": "review",
+          "stem": "Prove that \\(x^{2n}-y^{2n}\\) is divisible by \\((x+y)\\) for \\(n\\in\\mathbb{Z}^+\\) by mathematical induction where \\(x,y\\in\\mathbb{R}\\).",
+          "difficulty": "hard",
+          "answer": "Base case \\(n=1\\): \\(x^2-y^2=(x-y)(x+y)\\). Assume \\(x^{2k}-y^{2k}=(x+y)P\\). Then \\(x^{2k+2}-y^{2k+2}=x^2(x^{2k}-y^{2k})+y^{2k}(x^2-y^2)\\), both parts divisible by \\((x+y)\\). ∎",
+          "manual": true,
+          "hint": "To prove 'divisible', write the expression as \\((x+y)\\times\\text{something}\\). For the step, split \\(x^{2k+2}-y^{2k+2}\\) cleverly so that the ASSUMPTION appears.",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\).",
+              "work": "\\(x^2-y^2=(x-y)(x+y)\\) which is divisible by \\((x+y)\\) ✓"
+            },
+            {
+              "explain": "Assumption: suppose true for \\(n=k\\): there is a polynomial \\(P\\) with",
+              "work": "\\(x^{2k}-y^{2k}=(x+y)P\\)"
+            },
+            {
+              "explain": "Step: for \\(n=k+1\\) split the expression, adding and subtracting \\(x^2y^{2k}\\).",
+              "work": "\\(x^{2k+2}-y^{2k+2}=x^2x^{2k}-x^2y^{2k}+x^2y^{2k}-y^2y^{2k}\\)"
+            },
+            {
+              "explain": "Group the first pair and the second pair.",
+              "work": "\\(=x^2\\left(x^{2k}-y^{2k}\\right)+y^{2k}\\left(x^2-y^2\\right)\\)"
+            },
+            {
+              "explain": "Use the assumption on the first bracket and \\(x^2-y^2=(x-y)(x+y)\\) on the second.",
+              "work": "\\(=x^2(x+y)P+y^{2k}(x-y)(x+y)=(x+y)\\left[x^2P+y^{2k}(x-y)\\right]\\)"
+            },
+            {
+              "explain": "Both pieces contain the factor \\((x+y)\\), so \\(x^{2k+2}-y^{2k+2}\\) is divisible by \\((x+y)\\). True for \\(n=1\\) and \\(n=k\\Rightarrow n=k+1\\), so true for all \\(n\\in\\mathbb{Z}^+\\) by induction.  ∎",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by",
+              "note": "Show the expression equals (x + y) times something."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2020 Mathematics Extension 1 HSC Assessment Task 4",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q12c",
+          "type": "mc",
+          "stem": "Use mathematical induction to prove that, for every positive integer \\(n\\), \\(13\\times 6^{n}+2\\) is divisible by 5. In the inductive step, assume \\(13\\cdot 6^{k}+2=5N\\) where \\(N\\) is an integer. Then \\(13\\cdot 6^{k+1}+2\\) equals",
+          "difficulty": "hard",
+          "options": [
+            "\\(5(6N-2)\\)",
+            "\\(5(6N+2)\\)",
+            "\\(5(N-12)\\)",
+            "\\(5(N+6)\\)"
+          ],
+          "answer": 0,
+          "hint": "From the assumption, \\(13\\cdot 6^{k}=5N-2\\). Write \\(6^{k+1}=6\\cdot 6^{k}\\) and substitute.",
+          "steps": [
+            {
+              "explain": "Step 1 (base case, \\(n=1\\)): \\(13\\times 6^{1}+2=80=5\\times 16\\), which is divisible by 5. ✓",
+              "work": "\\(13\\times 6+2=80=5\\times 16\\)"
+            },
+            {
+              "explain": "Step 2 (assumption): assume the result is true for \\(n=k\\), so \\(13\\cdot 6^{k}+2=5N\\) for some integer \\(N\\). Rearrange to isolate \\(13\\cdot 6^{k}\\).",
+              "work": "\\(13\\cdot 6^{k}=5N-2\\)"
+            },
+            {
+              "explain": "Step 3 (prove for \\(n=k+1\\)): use \\(6^{k+1}=6\\cdot 6^{k}\\) and substitute \\(13\\cdot 6^{k}=5N-2\\).",
+              "work": "\\(13\\cdot 6^{k+1}+2=6\\left(13\\cdot 6^{k}\\right)+2=6(5N-2)+2\\)"
+            },
+            {
+              "explain": "Expand and simplify (watch the signs: \\(-12+2=-10\\)).",
+              "work": "\\(=30N-12+2=30N-10\\)"
+            },
+            {
+              "explain": "Factor out 5.",
+              "work": "\\(=5(6N-2)\\)"
+            },
+            {
+              "explain": "\\(6N-2\\) is an integer (call it \\(M\\)), so \\(13\\cdot 6^{k+1}+2=5M\\) is divisible by 5. Conclusion: true for \\(n=1\\); if true for \\(n=k\\) then true for \\(n=k+1\\); so by mathematical induction it is true for all positive integers \\(n\\). Option B has a sign slip \\(-12+2=+2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is divisible by 5",
+              "note": "Induction for divisibility: substitute the assumption for the 6 to the power k term, expand, factor out the divisor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "frensham2021-y12e1-q11b",
+          "type": "review",
+          "stem": "Prove by mathematical induction that \\(2^{2n}+6n-1\\) is divisible by 3 for all integers \\(n\\ge1\\).",
+          "difficulty": "hard",
+          "answer": "\\(n=1\\): \\(2^{2}+6-1=9=3\\times3\\) ✓. Assume true for \\(n=k\\): \\(2^{2k}+6k-1=3M\\), so \\(2^{2k}=3M-6k+1\\). For \\(n=k+1\\): \\(2^{2(k+1)}+6(k+1)-1=4\\cdot2^{2k}+6k+5=4(3M-6k+1)+6k+5=12M-18k+9=3(4M-6k+3)\\), a multiple of 3. True for \\(n=1\\) and \\(k\\Rightarrow k+1\\), so true for all \\(n\\ge1\\).",
+          "hint": "Four steps: BASE CASE \\(n=1\\); ASSUME \\(2^{2k}+6k-1=3M\\) (\\(M\\) an integer) and rearrange for \\(2^{2k}\\); PROVE the \\(k+1\\) case, using \\(2^{2(k+1)}=4\\cdot2^{2k}\\) and substituting; CONCLUDE.",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\).",
+              "work": "\\(2^{2(1)}+6(1)-1=4+6-1=9=3\\times3\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\): the expression is a multiple of 3 (\\(M\\) an integer). Rearrange for \\(2^{2k}\\).",
+              "work": "\\(2^{2k}+6k-1=3M\\ \\Rightarrow\\ 2^{2k}=3M-6k+1\\quad(\\ast)\\)"
+            },
+            {
+              "explain": "Goal: \\(2^{2(k+1)}+6(k+1)-1=3Q\\) for an integer \\(Q\\). Use \\(2^{2(k+1)}=2^{2k+2}=2^{2k}\\cdot2^{2}=4\\cdot2^{2k}\\).",
+              "work": "\\(2^{2(k+1)}+6(k+1)-1=4\\cdot2^{2k}+6k+5\\)"
+            },
+            {
+              "explain": "Substitute \\((\\ast)\\) and expand.",
+              "work": "\\(=4(3M-6k+1)+6k+5=12M-24k+4+6k+5=12M-18k+9\\)"
+            },
+            {
+              "explain": "Factor out 3: \\(Q=4M-6k+3\\) is an integer because \\(M\\) and \\(k\\) are integers.",
+              "work": "\\(=3(4M-6k+3)=3Q\\)"
+            },
+            {
+              "explain": "Conclusion: true for \\(n=1\\), and true for \\(k\\) implies true for \\(k+1\\), so by mathematical induction it is true for all integers \\(n\\ge1\\). Why not the others: B uses \\(2\\cdot2^{2k}\\) (wrong: \\(2^{2}=4\\)); C assumes the \\(k+1\\) case; D checks a few values only (not a proof).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by mathematical induction",
+              "note": "Base n = 1; replace 2 to the 2k using the hypothesis, and 2 to the 2(k+1) is 4 times 2 to the 2k."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Frensham School 2021 Year 12 Trial HSC Examination Mathematics Extension 1",
+            "school": "Frensham School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-e1-q13a",
+          "type": "mc",
+          "stem": "Use mathematical induction to prove that \\(3^{2n+1}+2^{n+2}\\) is divisible by \\(7\\) for integers \\(n\\ge1\\). Which proof is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(n=1\\): \\(3^{3}+2^{3}=35=7\\times5\\). Assume \\(3^{2k+1}+2^{k+2}=7p\\), so \\(3^{2k+1}=7p-2^{k+2}\\). Then \\(3^{2k+3}+2^{k+3}=9(7p-2^{k+2})+2\\cdot2^{k+2}=63p-7\\cdot2^{k+2}=7\\left(9p-2^{k+2}\\right)\\). True for \\(n=k+1\\); by induction true for all \\(n\\ge1\\).",
+            "Assume \\(3^{2k+1}+2^{k+2}=7p\\). Then \\(3^{2k+3}+2^{k+3}=9(7p-2^{k+2})+2\\cdot2^{k+2}=7\\left(9p-2^{k+2}\\right)\\). By induction true for all \\(n\\).",
+            "\\(n=1\\): \\(3^{3}+2^{3}=35\\). Assume true for \\(n=k+1\\); show it is true for \\(n=k\\). Hence true for all \\(n\\).",
+            "\\(n=1\\): \\(35=7\\times5\\). Assume \\(3^{2k+1}+2^{k+2}=7p\\). Then \\(3^{2k+3}+2^{k+3}=3\\left(7p-2^{k+2}\\right)+2\\cdot2^{k+2}=7\\left(3p-2^{k+1}\\right)\\). By induction true for all \\(n\\ge1\\)."
+          ],
+          "answer": 0,
+          "hint": "Induction has 3 parts: (1) BASE CASE \\(n=1\\); (2) ASSUME \\(n=k\\): \\(3^{2k+1}+2^{k+2}=7p\\); (3) STEP: prove \\(n=k+1\\) by rewriting \\(3^{2(k+1)+1}=3^{2k+3}=3^{2}\\times3^{2k+1}\\) and substituting the assumption.",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\): evaluate \\(3^{2(1)+1}+2^{1+2}=3^{3}+2^{3}=27+8\\).",
+              "work": "\\(27+8=35=7\\times5\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assumption: for \\(n=k\\), \\(3^{2k+1}+2^{k+2}=7p\\) for some integer \\(p\\). Rearrange: \\(3^{2k+1}=7p-2^{k+2}\\).",
+              "work": "\\(3^{2k+1}+2^{k+2}=7p\\ \\Rightarrow\\ 3^{2k+1}=7p-2^{k+2}\\)"
+            },
+            {
+              "explain": "Step: show \\(3^{2k+3}+2^{k+3}\\) is divisible by 7. Write \\(3^{2k+3}=3^{2}\\times3^{2k+1}=9\\times3^{2k+1}\\) and \\(2^{k+3}=2\\times2^{k+2}\\).",
+              "work": "\\(3^{2k+3}+2^{k+3}=9\\times3^{2k+1}+2\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Substitute \\(3^{2k+1}=7p-2^{k+2}\\), expand and collect the \\(2^{k+2}\\) terms.",
+              "work": "\\(=9\\left(7p-2^{k+2}\\right)+2\\times2^{k+2}=63p-9\\times2^{k+2}+2\\times2^{k+2}=63p-7\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Factor out 7: an integer \\(q=9p-2^{k+2}\\).",
+              "work": "\\(=7\\left(9p-2^{k+2}\\right)=7q\\)"
+            },
+            {
+              "explain": "Conclusion: true for \\(n=1\\); true for \\(n=k\\Rightarrow\\) true for \\(n=k+1\\); by induction true for all \\(n\\ge1\\). Why not the others: B has no base case; C assumes the wrong direction; D uses \\(3^{2k+3}=3\\times3^{2k+1}\\) (it is \\(9\\times\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction to prove that",
+              "note": "Write 3^(2k+3) = 9 × 3^(2k+1) and substitute."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Girraween High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q10",
+          "type": "mc",
+          "stem": "Emma made an error proving that \\(2^{n}+(-1)^{n+1}\\) is divisible by 3 for all integers \\(n\\ge1\\) using mathematical induction. The proof is shown below.\n\nStep 1: To prove \\(2^{n}+(-1)^{n+1}\\) is divisible by 3 (\\(n\\) is integer). To prove true for \\(n=1\\): \\(2^{1}+(-1)^{1+1}=2+1=3\\times1\\). Result is true for \\(n=1\\). (Line 1)\n\nStep 2: Assume true for \\(n=k\\): \\(2^{k}+(-1)^{k+1}=3m\\) (\\(m\\) is an integer). (Line 2)\n\nStep 3: To prove true for \\(n=k+1\\): \\(2^{k+1}+(-1)^{k+1+1}=2(2^{k})+(-1)^{k+2}\\). (Line 3) \\(=2\\left[3m+(-1)^{k+1}\\right]+(-1)^{k+2}\\). (Line 4) \\(=2\\times3m+2\\times(-1)^{k+2}+(-1)^{k+2}=3\\left[2m+(-1)^{k+2}\\right]\\), which is a multiple of 3 since \\(m\\) and \\(k\\) are integers.\n\nStep 4: True by induction.\n\nIn which line did Emma make an error?",
+          "difficulty": "hard",
+          "options": [
+            "Line 1",
+            "Line 2",
+            "Line 3",
+            "Line 4"
+          ],
+          "answer": 3,
+          "hint": "Check each line: Line 1 is the base case, Line 2 is the assumption, Line 3 just splits \\(2^{k+1}=2\\cdot2^{k}\\). In Line 4 she replaces \\(2^{k}\\). From Line 2, \\(2^{k}=3m-(-1)^{k+1}\\) — look carefully at the SIGN of the \\((-1)^{k+1}\\) term she used.",
+          "steps": [
+            {
+              "explain": "Line 1: \\(n=1\\): \\(2^{1}+(-1)^{2}=2+1=3=3\\times1\\). Correct.",
+              "work": "\\(2+1=3\\times1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Line 2: the assumption \\(2^{k}+(-1)^{k+1}=3m\\) is the correct statement of \\(P(k)\\).",
+              "work": "\\(2^{k}+(-1)^{k+1}=3m\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Line 3: \\(2^{k+1}=2\\cdot2^{k}\\) and \\((-1)^{k+1+1}=(-1)^{k+2}\\). Correct.",
+              "work": "\\(2^{k+1}+(-1)^{k+2}=2(2^{k})+(-1)^{k+2}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Line 4: she needs \\(2^{k}\\) from Line 2. Subtract \\((-1)^{k+1}\\) from both sides: \\(2^{k}=3m-(-1)^{k+1}\\). She wrote \\(2^{k}=3m+(-1)^{k+1}\\) — a SIGN ERROR.",
+              "work": "\\(\\text{correct: }2^{k}=3m-(-1)^{k+1}\\qquad\\text{Emma: }2^{k}=3m+(-1)^{k+1}\\ \\times\\)"
+            },
+            {
+              "explain": "Fix it: \\(2\\left[3m-(-1)^{k+1}\\right]+(-1)^{k+2}=6m-2(-1)^{k+1}+(-1)^{k+2}\\). Since \\((-1)^{k+2}=-(-1)^{k+1}\\), this is \\(6m+2(-1)^{k+2}+(-1)^{k+2}=6m+3(-1)^{k+2}=3\\left[2m+(-1)^{k+2}\\right]\\) — the same final result, so the proof can be repaired, but Line 4 as written is wrong.",
+              "work": "\\(=3\\left[2m+(-1)^{k+2}\\right]\\)"
+            },
+            {
+              "explain": "So the error is in Line 4. Why not the others: Lines 1–3 are all correct statements.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "In which line did Emma make an error?",
+              "note": "Solve Line 2 for \\(2^{k}\\): subtract \\((-1)^{k+1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q12b",
+          "type": "mc",
+          "stem": "Use mathematical induction to prove that \\(15^{n}+2^{3n}-2\\) is a multiple of 7 for \\(n\\ge1\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\begin{aligned}&n=1:\\ 15+8-2=21=7\\times3.\\quad\\text{Assume }15^{k}+2^{3k}-2=7q,\\ \\text{so }15^{k}=7q-2^{3k}+2\\\\ &15^{k+1}+2^{3(k+1)}-2=15(7q-2^{3k}+2)+8\\cdot2^{3k}-2=7(15q-2^{3k}+4)\\ \\text{a multiple of 7}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&n=1:\\ 15+8-2=21=7\\times3.\\quad\\text{Assume }15^{k}+2^{3k}-2=7q,\\ \\text{so }15^{k}=7q-2^{3k}+2\\\\ &15^{k+1}+2^{3(k+1)}-2=15(7q-2^{3k}+2)+8\\cdot2^{3k}-2=7(15q-2^{3k}+4)+2^{3k}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&n=1:\\ 15+8-2=21=7\\times3.\\quad\\text{Assume }15^{k}+2^{3k}-2=7q,\\ \\text{so }15^{k}=7q+2^{3k}-2\\\\ &15^{k+1}+2^{3(k+1)}-2=15(7q+2^{3k}-2)+8\\cdot2^{3k}-2=7(15q+\\ldots)+23\\cdot2^{3k}-32\\end{aligned}\\)",
+            "\\(\\begin{aligned}&n=1:\\ 15+8-2=21\\ \\text{so the result is true for all }n\\\\ &\\text{(no inductive step)}\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "hint": "Three steps: BASE CASE \\(n=1\\); ASSUME \\(P(k)\\): \\(15^{k}+2^{3k}-2=7q\\); PROVE \\(P(k+1)\\). In the last step write \\(15^{k+1}=15\\cdot15^{k}\\) and \\(2^{3(k+1)}=8\\cdot2^{3k}\\), and substitute \\(15^{k}=7q-2^{3k}+2\\) from the assumption.",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\): \\(15^{1}+2^{3}-2=15+8-2=21=7\\times3\\) ✓ a multiple of 7.",
+              "work": "\\(15+8-2=21=7\\times3\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\) (\\(k\\ge1\\)): \\(15^{k}+2^{3k}-2=7q\\) for some integer \\(q\\). Rearrange to get \\(15^{k}\\).",
+              "work": "\\(15^{k}=7q-2^{3k}+2\\)"
+            },
+            {
+              "explain": "Prove \\(n=k+1\\): \\(15^{k+1}+2^{3(k+1)}-2\\). Split the powers: \\(15^{k+1}=15\\cdot15^{k}\\), \\(2^{3k+3}=2^{3}\\cdot2^{3k}=8\\cdot2^{3k}\\).",
+              "work": "\\(15\\cdot15^{k}+8\\cdot2^{3k}-2\\)"
+            },
+            {
+              "explain": "Substitute \\(15^{k}=7q-2^{3k}+2\\).",
+              "work": "\\(=15\\left(7q-2^{3k}+2\\right)+8\\cdot2^{3k}-2=105q-15\\cdot2^{3k}+30+8\\cdot2^{3k}-2\\)"
+            },
+            {
+              "explain": "Collect: \\(-15\\cdot2^{3k}+8\\cdot2^{3k}=-7\\cdot2^{3k}\\) and \\(30-2=28\\). Everything now has a factor 7.",
+              "work": "\\(=105q-7\\cdot2^{3k}+28=7\\left(15q-2^{3k}+4\\right)\\)"
+            },
+            {
+              "explain": "\\(15q-2^{3k}+4\\) is an integer, so the expression is a multiple of 7. \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so by mathematical induction it is true for all \\(n\\ge1\\). ∎",
+              "work": "\\(=7M\\quad(M\\in\\mathbb{Z})\\)"
+            },
+            {
+              "explain": "Why not the others: B leaves a leftover \\(+2^{3k}\\) (an arithmetic slip); C uses \\(15^{k}=7q+2^{3k}-2\\) (wrong sign from the assumption); D has no inductive step.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction to prove that",
+              "note": "Base \\(n=1\\); \\(15^{k}=7q-2^{3k}+2\\); \\(15^{k+1}=15\\cdot15^{k}\\), \\(2^{3k+3}=8\\cdot2^{3k}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q13a1",
+          "type": "review",
+          "stem": "Melinda aims to prove that \\(7^{n}-3^{n}\\) is divisible by \\(4\\) for all positive integral values of \\(n\\). Part of her proof is shown below. \\(\\textit{Assume true for }n=k\\textit{, i.e. }7^{k}-3^{k}=4p\\), where \\(p\\) is a positive integer. \\(\\textit{Show that }7^{k+1}-3^{k+1}=4q\\), where \\(q\\) is a positive integer. LHS \\(=7^{k+1}-3^{k+1}\\) [unreadable lines] \\(=4q\\). \\(\\therefore\\) if true for \\(n=k\\) also true for \\(n=k+1\\); therefore by induction it is also true for all positive integral values of \\(n\\). Melinda spilled some ink on her work. Write what you think Melinda might have written in those unreadable lines.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 226\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"6\" y=\"6\" width=\"368\" height=\"214\" rx=\"10\" fill=\"#fffdf5\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"18.0\" y=\"30.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Assume true for n = k, i.e. 7ᵏ − 3ᵏ = 4p, where p is a positive integer.</text><text x=\"18.0\" y=\"52.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Show that 7ᵏ⁺¹ − 3ᵏ⁺¹ = 4q, where q is a positive integer.</text><text x=\"18.0\" y=\"74.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">LHS = 7ᵏ⁺¹ − 3ᵏ⁺¹</text><path d=\"M30,98 C48,88 110,92 150,96 C170,98 196,86 214,94 C250,102 276,96 290,108 C304,122 296,146 280,152 C250,160 214,150 190,156 C150,164 92,160 60,152 C30,146 22,114 30,98 Z\" fill=\"#9bbf5e\" stroke=\"#6b8e3a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"24.0\" y=\"178.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">= 4q</text><text x=\"18.0\" y=\"200.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">∴ if true for n = k also true for n = k + 1</text></svg>"
+          },
+          "answer": "\\(7^{k+1}-3^{k+1}=7\\cdot7^{k}-3\\cdot3^{k}\\). From the assumption \\(7^{k}=4p+3^{k}\\), so \\(=7\\left(4p+3^{k}\\right)-3\\cdot3^{k}=28p+7\\cdot3^{k}-3\\cdot3^{k}=28p+4\\cdot3^{k}=4\\left(7p+3^{k}\\right)=4q\\), where \\(q=7p+3^{k}\\) is a positive integer.",
+          "hint": "Split \\(7^{k+1}=7\\cdot7^{k}\\). Then use the ASSUMPTION \\(7^{k}-3^{k}=4p\\) to rewrite \\(7^{k}\\) as \\(4p+3^{k}\\) and substitute. Finally factor out a \\(4\\).",
+          "steps": [
+            {
+              "explain": "Start from the LHS and split the powers: \\(a^{k+1}=a\\cdot a^{k}\\).",
+              "work": "\\(7^{k+1}-3^{k+1}=7\\cdot7^{k}-3\\cdot3^{k}\\)"
+            },
+            {
+              "explain": "Use the induction ASSUMPTION \\(7^{k}-3^{k}=4p\\). Make \\(7^{k}\\) the subject: \\(7^{k}=4p+3^{k}\\), and substitute into the first term.",
+              "work": "\\(\\begin{aligned}&=7\\left(4p+3^{k}\\right)-3\\cdot3^{k}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 226\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"6\" y=\"6\" width=\"368\" height=\"214\" rx=\"10\" fill=\"#fffdf5\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"18.0\" y=\"30.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Assume true for n = k, i.e. 7ᵏ − 3ᵏ = 4p, where p is a positive integer.</text><text x=\"18.0\" y=\"52.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Show that 7ᵏ⁺¹ − 3ᵏ⁺¹ = 4q, where q is a positive integer.</text><text x=\"18.0\" y=\"74.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">LHS = 7ᵏ⁺¹ − 3ᵏ⁺¹</text><path d=\"M30,98 C48,88 110,92 150,96 C170,98 196,86 214,94 C250,102 276,96 290,108 C304,122 296,146 280,152 C250,160 214,150 190,156 C150,164 92,160 60,152 C30,146 22,114 30,98 Z\" fill=\"#ecfccb\" stroke=\"#84cc16\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"34.0\" y=\"116.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\">= 7·7ᵏ − 3·3ᵏ</text><text x=\"34.0\" y=\"134.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\">= 7(4p + 3ᵏ) − 3·3ᵏ = 28p + 4·3ᵏ</text><text x=\"34.0\" y=\"150.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"24.0\" y=\"178.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">= 4q</text><text x=\"18.0\" y=\"200.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">∴ if true for n = k also true for n = k + 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Expand and collect the \\(3^{k}\\) terms: \\(7\\cdot3^{k}-3\\cdot3^{k}=4\\cdot3^{k}\\).",
+              "work": "\\(\\begin{aligned}&=28p+7\\cdot3^{k}-3\\cdot3^{k}\\\\ &=28p+4\\cdot3^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(4\\). Both terms are multiples of \\(4\\).",
+              "work": "\\(\\begin{aligned}&=4\\left(7p+3^{k}\\right)\\\\ &=4q,\\qquad q=7p+3^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(q=7p+3^{k}\\) is a positive integer because \\(p\\) is a positive integer and \\(3^{k}\\) is a positive integer. This is exactly the line \\(=4q\\) at the bottom of the ink spill.",
+              "work": "\\(q=7p+3^{k}\\in\\mathbb{Z}^{+}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Write what you think Melinda might have written in those unreadable lines",
+              "note": "Split \\(7^{k+1}=7\\cdot7^{k}\\) and use \\(7^{k}=4p+3^{k}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q13a2",
+          "type": "review",
+          "stem": "Melinda aims to prove that \\(7^{n}-3^{n}\\) is divisible by \\(4\\) for all positive integral values of \\(n\\). Part of her proof is shown below. \\(\\textit{Assume true for }n=k\\textit{, i.e. }7^{k}-3^{k}=4p\\), where \\(p\\) is a positive integer. \\(\\textit{Show that }7^{k+1}-3^{k+1}=4q\\), where \\(q\\) is a positive integer. LHS \\(=7^{k+1}-3^{k+1}\\) [unreadable lines] \\(=4q\\). \\(\\therefore\\) if true for \\(n=k\\) also true for \\(n=k+1\\); therefore by induction it is also true for all positive integral values of \\(n\\). Apart from the obscured lines, another step has been left out of the proof. Write the missing step.",
+          "difficulty": "easy",
+          "answer": "The BASE CASE is missing: prove the statement true for \\(n=1\\). When \\(n=1\\): \\(7^{1}-3^{1}=4\\), which is divisible by \\(4\\). So the statement is true for \\(n=1\\).",
+          "hint": "A proof by induction has THREE parts: (1) base case, (2) assumption for \\(n=k\\), (3) prove for \\(n=k+1\\) and conclude. Which of these is missing from Melinda's work?",
+          "steps": [
+            {
+              "explain": "List the parts of a proof by mathematical induction: STEP 1 prove the statement is true for the first value (\\(n=1\\)); STEP 2 assume it is true for \\(n=k\\); STEP 3 show it is then true for \\(n=k+1\\); STEP 4 conclude.",
+              "work": ""
+            },
+            {
+              "explain": "Compare with Melinda's proof: she has STEP 2 (assume true for \\(n=k\\)), STEP 3 (show for \\(n=k+1\\), obscured), and STEP 4 (the conclusion). STEP 1, the BASE CASE, is missing.",
+              "work": ""
+            },
+            {
+              "explain": "Write the missing step: test \\(n=1\\) (the smallest positive integer).",
+              "work": "\\(\\begin{aligned}n=1:\\quad7^{1}-3^{1}&=7-3=4\\\\ &=4\\times1,\\ \\text{divisible by }4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore the statement is true for \\(n=1\\). Without this, the chain of implications \\(P(1)\\Rightarrow P(2)\\Rightarrow\\cdots\\) never starts.",
+              "work": "\\(P(1)\\ \\text{is true}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "another step has been left out of the proof",
+              "note": "Missing: the BASE CASE \\(n=1\\): \\(7-3=4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2023-e1-q14c",
+          "type": "review",
+          "stem": "Use Mathematical Induction to prove that \\(13^{n}+6^{n-1}\\) is divisible by 7 for all positive integers \\(n\\ge1\\).",
+          "difficulty": "hard",
+          "answer": "Let \\(S(n)\\): \\(13^{n}+6^{n-1}=7M\\) for some integer \\(M\\). n = 1: \\(13+1=14=7\\times2\\), true. Assume \\(S(k)\\): \\(13^{k}+6^{k-1}=7M\\), so \\(6^{k-1}=7M-13^{k}\\). Then \\(13^{k+1}+6^{k}=13\\cdot13^{k}+6\\cdot6^{k-1}=13\\cdot13^{k}+6\\left(7M-13^{k}\\right)=7\\cdot13^{k}+42M=7\\left(13^{k}+6M\\right)\\), divisible by 7. So \\(S(k)\\Rightarrow S(k+1)\\). By induction \\(S(n)\\) is true for all \\(n\\ge1\\).",
+          "hint": "Divisibility induction: write the assumption as \\(13^{k}+6^{k-1}=7M\\). For \\(k+1\\), split \\(13^{k+1}=13\\cdot13^{k}\\) and \\(6^{k}=6\\cdot6^{k-1}\\), then replace \\(6^{k-1}\\) by \\(7M-13^{k}\\) so that everything has a factor of 7.",
+          "steps": [
+            {
+              "explain": "Statement: \\(S(n)\\): \\(13^{n}+6^{n-1}\\) is divisible by 7. Equivalently, \\(13^{n}+6^{n-1}=7M\\) for some integer \\(M\\).",
+              "work": ""
+            },
+            {
+              "explain": "STEP 1 (Basis). Test \\(n=1\\): \\(13^{1}+6^{0}=13+1=14=7\\times2\\). Divisible by 7, so \\(S(1)\\) is true.",
+              "work": "\\(\\begin{aligned}13^{1}+6^{0}&=14=7\\times2\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 2 (Assumption). Assume \\(S(k)\\) is true for some integer \\(k\\ge1\\). Write it with an integer \\(M\\), and rearrange it for later.",
+              "work": "\\(\\begin{aligned}13^{k}+6^{k-1}&=7M\\\\ 6^{k-1}&=7M-13^{k}\\quad(\\ast)\\end{aligned}\\)"
+            },
+            {
+              "explain": "STEP 3 (Prove \\(S(k+1)\\)). Show \\(13^{k+1}+6^{k}\\) is divisible by 7. Split each power so that \\(13^{k}\\) and \\(6^{k-1}\\) appear.",
+              "work": "\\(\\begin{aligned}13^{k+1}+6^{k}&=13\\cdot13^{k}+6\\cdot6^{k-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\((\\ast)\\) for \\(6^{k-1}\\), expand and collect: \\(13-6=7\\).",
+              "work": "\\(\\begin{aligned}&=13\\cdot13^{k}+6\\left(7M-13^{k}\\right)\\\\ &=13\\cdot13^{k}+42M-6\\cdot13^{k}\\\\ &=7\\cdot13^{k}+42M\\\\ &=7\\left(13^{k}+6M\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(13^{k}+6M\\) is an integer, so the expression is 7 times an integer, i.e. divisible by 7. So if \\(S(k)\\) is true then \\(S(k+1)\\) is true.",
+              "work": ""
+            },
+            {
+              "explain": "STEP 4 (Conclusion). \\(S(1)\\) is true and \\(S(k)\\Rightarrow S(k+1)\\), so by mathematical induction \\(13^{n}+6^{n-1}\\) is divisible by 7 for all positive integers \\(n\\ge1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use Mathematical Induction to prove",
+              "note": "Basis \\(n=1\\), assume \\(7M\\), rewrite \\(6^{k-1}=7M-13^{k}\\), factor out 7, conclude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

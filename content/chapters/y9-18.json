@@ -368,6 +368,652 @@
             "grade": "9",
             "sourceQuestion": "fm-q7"
           }
+        },
+        {
+          "id": "form3hy2022-q7a",
+          "type": "mc",
+          "stem": "A scale model of a proposed building is in the ratio of \\(1:400\\). Calculate the width of the lobby entrance on the real building if it is 12 mm wide on the model. Give your answer in metres.",
+          "difficulty": "medium",
+          "options": [
+            "\\(4.8\\ \\text{m}\\)",
+            "\\(48\\ \\text{m}\\)",
+            "\\(0.48\\ \\text{m}\\)",
+            "\\(4800\\ \\text{m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the model length by 400, then change millimetres to metres (÷ 1000).",
+          "steps": [
+            {
+              "explain": "Real width in millimetres.",
+              "work": "\\(12\\times400=4800\\ \\text{mm}\\)"
+            },
+            {
+              "explain": "Convert: \\(1000\\ \\text{mm}=1\\ \\text{m}\\).",
+              "work": "\\(4800\\div1000=4.8\\ \\text{m}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Check: 4.8 m is a sensible width for a doorway (a lobby entrance).",
+              "work": ""
+            },
+            {
+              "explain": "Mistake: \\(4800\\ \\text{m}\\) forgets to convert units.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate the width",
+              "note": "Multiply by the scale factor, then convert the units."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form III Mathematics Half-Yearly Examination 2022",
+            "school": "Form III Half-Yearly",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-4b-q11",
+          "type": "mc",
+          "stem": "Express the following ratio in the simplest form: \\(3\\dfrac{1}{4}:\\dfrac{2}{5}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(65:8\\)",
+            "\\(13:2\\)",
+            "\\(13:8\\)",
+            "\\(65:2\\)"
+          ],
+          "answer": 0,
+          "hint": "Turn the mixed number into an improper fraction, then multiply both parts by the common denominator (20) to remove the fractions.",
+          "steps": [
+            {
+              "explain": "Convert \\(3\\dfrac{1}{4}\\) to an improper fraction: \\(3\\times 4+1=13\\), so \\(\\dfrac{13}{4}\\).",
+              "work": "\\(3\\dfrac{1}{4}=\\dfrac{13}{4}\\)"
+            },
+            {
+              "explain": "Write the ratio with both parts as fractions.",
+              "work": "\\(\\dfrac{13}{4}:\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "The denominators are 4 and 5: multiply BOTH sides of the ratio by their lowest common multiple, 20.",
+              "work": "\\(\\dfrac{13}{4}\\times 20=65,\\qquad \\dfrac{2}{5}\\times 20=8\\)"
+            },
+            {
+              "explain": "The ratio is \\(65:8\\). It cannot be simplified further (65 and 8 have no common factor).",
+              "work": "\\(65:8\\)"
+            },
+            {
+              "explain": "Option B forgot to multiply the second part by 20 properly; the check \\(\\dfrac{65}{8}=8.125\\) equals \\(\\dfrac{13}{4}\\div\\dfrac{2}{5}=\\dfrac{13}{4}\\times\\dfrac{5}{2}=\\dfrac{65}{8}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express the following ratio in the simplest form",
+              "note": "Make both parts whole numbers by multiplying by the common denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Mathematics Task 4B (2022)",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2022-y9-4b-q12",
+          "type": "mc",
+          "stem": "If a scale of \\(1:50\\) is used to make the following drawing, what is the actual height of a tree whose height in the drawing is \\(10\\ \\text{cm}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\ \\text{m}\\)",
+            "\\(500\\ \\text{m}\\)",
+            "\\(0.2\\ \\text{m}\\)",
+            "\\(50\\ \\text{m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Scale \\(1:50\\) means 1 cm on the drawing is 50 cm in real life. Multiply the drawing length by 50, then convert to metres (\\(100\\ \\text{cm}=1\\ \\text{m}\\)).",
+          "steps": [
+            {
+              "explain": "Set up equal ratios: drawing : actual \\(=1:50\\) so \\(10:x\\) has the same ratio.",
+              "work": "\\(1:50=10:x\\)"
+            },
+            {
+              "explain": "The drawing length is multiplied by 50 to get the real length.",
+              "work": "\\(x=10\\times 50=500\\ \\text{cm}\\)"
+            },
+            {
+              "explain": "Convert to metres: divide by 100.",
+              "work": "\\(500\\ \\text{cm}=500\\div 100=5\\ \\text{m}\\)"
+            },
+            {
+              "explain": "Option B (500 m) forgets to convert from cm; option D (50 m) is a factor-of-10 slip.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "what is the actual height of a tree",
+              "note": "Multiply the drawing length by the scale, then convert the units."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School Year 9 Mathematics Task 4B (2022)",
+            "school": "Killara High School",
+            "grade": "9",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "brig22-y9-a2-n5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A bag contains \\(12\\) white, \\(15\\) blue and \\(9\\) yellow marbles. What is the ratio of blue to yellow marbles?",
+          "options": [
+            "\\(3 : 5\\)",
+            "\\(5 : 3\\)",
+            "\\(3 : 4\\)",
+            "\\(4 : 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Write blue FIRST and yellow SECOND (\\(15 : 9\\)), then divide both numbers by their HCF (\\(3\\))!",
+          "keyPoints": [
+            {
+              "text": "blue to yellow",
+              "note": "Order matters: 15 : 9 = 5 : 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the ratio in the exact order requested (blue : yellow): \\(15 : 9\\).",
+              "work": "\\(\\text{Blue} : \\text{Yellow} = 15 : 9\\)"
+            },
+            {
+              "explain": "Find the highest common factor of \\(15\\) and \\(9\\): \\(\\text{HCF}(15, 9) = 3\\).",
+              "work": "\\(\\text{HCF}(15, 9) = 3\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\): \\(15 \\div 3 = 5\\) and \\(9 \\div 3 = 3\\).",
+              "work": "\\(15 : 9 = 5 : 3\\)"
+            },
+            {
+              "explain": "Therefore, the ratio of blue to yellow marbles is \\(5 : 3\\).",
+              "work": "\\(\\text{Answer: } 5 : 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-n7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If typing \\(875\\) words in \\(25\\) minutes, what typing speed in \\(\\text{words/min}\\) is this?",
+          "options": [
+            "\\(25\\)",
+            "\\(30\\)",
+            "\\(35\\)",
+            "\\(875\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide total words by total minutes: \\(875 \\div 25\\) (remember every \\(100\\) contains four \\(25\\)s)!",
+          "keyPoints": [
+            {
+              "text": "words/min",
+              "note": "875 ÷ 25 = 35 words/min."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the rate formula: \\(\\text{Speed} = \\dfrac{\\text{Words}}{\\text{Minutes}}\\).",
+              "work": "\\(\\text{Speed} = \\dfrac{875}{25}\\)"
+            },
+            {
+              "explain": "Split \\(875 = 800 + 75\\): \\(800 \\div 25 = 32\\) and \\(75 \\div 25 = 3\\).",
+              "work": "\\(\\dfrac{800}{25} + \\dfrac{75}{25} = 32 + 3 = 35\\)"
+            },
+            {
+              "explain": "Check: \\(35 \\times 25 = 875\\). Exact!",
+              "work": "\\(35 \\times 25 = 875\\)"
+            },
+            {
+              "explain": "Therefore, the typing speed is \\(35\\text{ words/min}\\).",
+              "work": "\\(\\text{Answer: } 35\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-n18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify the ratio \\(9\\text{ cm}\\) to \\(24\\text{ mm}\\).",
+          "options": [
+            "\\(3 : 8\\)",
+            "\\(15 : 4\\)",
+            "\\(4 : 15\\)",
+            "\\(45 : 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert BOTH lengths to the same unit first! \\(9\\text{ cm} = 90\\text{ mm}\\), so simplify \\(90 : 24\\)!",
+          "keyPoints": [
+            {
+              "text": "9\\text{ cm}\\) to \\(24\\text{ mm}",
+              "note": "Convert 9 cm = 90 mm → 90 : 24 = 15 : 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(9\\text{ cm}\\) to millimetres using \\(1\\text{ cm} = 10\\text{ mm}\\): \\(9 \\times 10 = 90\\text{ mm}\\).",
+              "work": "\\(9\\text{ cm} : 24\\text{ mm} = 90\\text{ mm} : 24\\text{ mm}\\)"
+            },
+            {
+              "explain": "Drop the matching units and find \\(\\text{HCF}(90, 24) = 6\\).",
+              "work": "\\(\\text{HCF}(90, 24) = 6\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\): \\(90 \\div 6 = 15\\) and \\(24 \\div 6 = 4\\).",
+              "work": "\\(90 : 24 = 15 : 4\\)"
+            },
+            {
+              "explain": "Therefore, the simplified ratio is \\(15 : 4\\).",
+              "work": "\\(\\text{Answer: } 15 : 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-n19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Divide \\(\\$495\\) in the ratio of \\(6 : 5\\).",
+          "options": [
+            "\\(\\$270 : \\$225\\)",
+            "\\(\\$225 : \\$270\\)",
+            "\\(\\$297 : \\$198\\)",
+            "\\(\\$265 : \\$230\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the ratio parts (\\(6 + 5 = 11\\)), divide \\(\\$495 \\div 11 = \\$45\\) per part, then multiply \\(6 \\times \\$45\\) and \\(5 \\times \\$45\\)!",
+          "keyPoints": [
+            {
+              "text": "ratio of \\(6 : 5\\)",
+              "note": "11 parts = $495 → 1 part = $45 → $270 : $225."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts: \\(6 + 5 = 11\\text{ parts}\\).",
+              "work": "\\(\\text{Total parts} = 6 + 5 = 11\\)"
+            },
+            {
+              "explain": "Divide \\(\\$495\\) by \\(11\\) to find the value of \\(1\\) part: \\(495 \\div 11 = 45\\).",
+              "work": "\\(1\\text{ part} = \\dfrac{495}{11} = \\$45\\)"
+            },
+            {
+              "explain": "Calculate each share: \\(6 \\times \\$45 = \\$270\\) and \\(5 \\times \\$45 = \\$225\\).",
+              "work": "\\(6 \\times 45 = \\$270, \\quad 5 \\times 45 = \\$225\\)"
+            },
+            {
+              "explain": "Check: \\(\\$270 + \\$225 = \\$495\\). Therefore, the shares are \\(\\$270 : \\$225\\).",
+              "work": "\\(\\text{Answer: } \\$270 : \\$225\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-n20a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Convert a speed of \\(35\\text{ m/s}\\) to \\(\\text{km/h}\\).",
+          "options": [
+            "\\(126\\text{ km/h}\\)",
+            "\\(12.6\\text{ km/h}\\)",
+            "\\(9.72\\text{ km/h}\\)",
+            "\\(210\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "To convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\), multiply by \\(3600\\) (seconds in an hour) and divide by \\(1000\\) (metres in a km) — i.e., multiply by \\(3.6\\)!",
+          "keyPoints": [
+            {
+              "text": "35\\text{ m/s}\\) to \\(\\text{km/h}",
+              "note": "35 × 3.6 = 126 km/h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply by \\(3600\\) to find metres travelled in \\(1\\text{ hour}\\): \\(35 \\times 3600 = 126{,}000\\text{ m/h}\\).",
+              "work": "\\(35 \\times 3600 = 126{,}000\\text{ m/h}\\)"
+            },
+            {
+              "explain": "Divide by \\(1000\\) to convert metres to kilometres: \\(126{,}000 \\div 1000 = 126\\text{ km/h}\\).",
+              "work": "\\(126{,}000 \\div 1000 = 126\\text{ km/h}\\)"
+            },
+            {
+              "explain": "Shortcut check: \\(35 \\times 3.6 = 126\\text{ km/h}\\).",
+              "work": "\\(35 \\times 3.6 = 126\\text{ km/h}\\)"
+            },
+            {
+              "explain": "Therefore, \\(35\\text{ m/s} = 126\\text{ km/h}\\).",
+              "work": "\\(\\text{Answer: } 126\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "brig22-y9-a2-n20b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Travelling at a speed of \\(35\\text{ m/s}\\) (\\(126\\text{ km/h}\\)), find the distance travelled in \\(3\\text{ hours}\\).",
+          "options": [
+            "\\(105\\text{ km}\\)",
+            "\\(378\\text{ km}\\)",
+            "\\(368\\text{ km}\\)",
+            "\\(42\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\) with speed in \\(\\text{km/h}\\) (\\(126\\text{ km/h}\\)) and time in hours (\\(3\\text{ h}\\))!",
+          "keyPoints": [
+            {
+              "text": "distance travelled in \\(3\\text{ hours}\\)",
+              "note": "126 km/h × 3 h = 378 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the speed in \\(\\text{km/h}\\) to match the time in hours: \\(35\\text{ m/s} = 35 \\times 3.6 = 126\\text{ km/h}\\).",
+              "work": "\\(\\text{Speed} = 126\\text{ km/h}, \\quad \\text{Time} = 3\\text{ h}\\)"
+            },
+            {
+              "explain": "Apply \\(\\text{Distance} = \\text{Speed} \\times \\text{Time}\\).",
+              "work": "\\(D = 126 \\times 3\\)"
+            },
+            {
+              "explain": "Multiply: \\(100 \\times 3 + 20 \\times 3 + 6 \\times 3 = 300 + 60 + 18 = 378\\text{ km}\\).",
+              "work": "\\(D = 378\\text{ km}\\)"
+            },
+            {
+              "explain": "Therefore, the distance travelled in \\(3\\text{ hours}\\) is \\(378\\text{ km}\\).",
+              "work": "\\(\\text{Answer: } 378\\text{ km}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1h",
+          "type": "mc",
+          "stem": "Convert \\(98\\text{ m/s}\\) to kilometres per hour.",
+          "options": [
+            "\\(27.2\\text{ km/h}\\)",
+            "\\(352.8\\text{ km/h}\\)",
+            "\\(5.88\\text{ km/h}\\)",
+            "\\(3528\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "To convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\), multiply by \\(3600\\) (seconds in an hour) and divide by \\(1000\\) (metres in a km) — i.e., multiply by \\(3.6\\).",
+          "keyPoints": [
+            {
+              "text": "98\\text{ m/s}",
+              "note": "\\(\\text{m/s} \\times 3.6 = \\text{km/h}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many metres are covered in \\(1\\) hour (\\(3600\\) seconds).",
+              "work": "\\(98 \\times 3600 = 352\\,800\\text{ m/h}\\)"
+            },
+            {
+              "explain": "Convert metres to kilometres by dividing by \\(1000\\).",
+              "work": "\\(\\frac{352\\,800}{1000} = 352.8\\text{ km/h}\\)"
+            },
+            {
+              "explain": "Note the shortcut: \\(98 \\times 3.6 = 352.8\\).",
+              "work": "Verified."
+            },
+            {
+              "explain": "State the converted speed.",
+              "work": "\\(352.8\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q4iii",
+          "type": "mc",
+          "stem": "The sloping in-ground pool shown is filled from empty using a pump with a constant flow rate. Which description correctly describes the graph of water depth against time?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2.5 m</text></svg>"
+          },
+          "options": [
+            "It starts steep and curves concave down (rising more slowly) while filling the sloping bottom, then becomes a straight line of constant slope once water covers the shallow end.",
+            "It is a single straight line through the origin from start to finish.",
+            "It starts flat and curves concave up (rising faster and faster) for the entire time.",
+            "It is a straight line at first and then curves concave down near the top."
+          ],
+          "answer": 0,
+          "hint": "As water fills the deep sloping wedge, the horizontal water surface area grows wider, so depth rises more slowly; once the shallow end is covered, the surface area is constant!",
+          "keyPoints": [
+            {
+              "text": "constant flow rate",
+              "note": "Rate of depth rise = flow rate / horizontal water surface area."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "At the very bottom of the deep end, the horizontal water surface area is tiny, so the water level rises very quickly at first.",
+              "work": "\\(\\text{Small surface area} \\implies \\text{steep initial slope}\\)"
+            },
+            {
+              "explain": "As water rises up the sloping floor, the surface area widens steadily, so the depth rises more and more slowly (blue concave-down curve).",
+              "work": "\\(\\text{Growing surface area} \\implies \\text{decreasing slope (concave down)}\\)"
+            },
+            {
+              "explain": "Once the water reaches the shallow-end floor (\\(1.3\\text{ m}\\) from the bottom), the cross-section is a uniform \\(25\\text{ m} \\times 8\\text{ m}\\) rectangle, so the depth rises at a constant rate (red straight line).",
+              "work": "\\(\\text{Constant surface area} \\implies \\text{straight line}\\)"
+            },
+            {
+              "explain": "Combine both stages into the depth-vs-time graph shown.",
+              "work": "\\(\\text{Concave down curve, then straight line}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><line x1=\"55\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"155\" x2=\"55\" y2=\"20\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 269.0 158.3 L 275.0 155.0 L 269.0 151.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 58.3 26.0 L 55.0 20.0 L 51.7 26.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 55 155 Q 85 110 155 85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"155\" y1=\"85\" x2=\"245\" y2=\"35\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"85\" r=\"3.5\" fill=\"#111\"/><text x=\"165\" y=\"176\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">Time</text><text x=\"26\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">Depth</text><rect x=\"43.2\" y=\"123.4\" width=\"149.7\" height=\"15.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"118\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">Slowing (sloping floor)</text><rect x=\"140.1\" y=\"61.4\" width=\"155.8\" height=\"15.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"218\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Constant rate (straight)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sj-q1",
+          "type": "mc",
+          "stem": "Ray visits his friend Phil and then returns home by the same route. He always walks \\(2\\text{ km/h}\\) when going uphill, \\(6\\text{ km/h}\\) when going downhill, and \\(3\\text{ km/h}\\) on level ground. If his total walking time is \\(6\\) hours, find the total distance that he walks.",
+          "options": [
+            "\\(18\\text{ km}\\)",
+            "\\(9\\text{ km}\\)",
+            "\\(24\\text{ km}\\)",
+            "\\(12\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Every uphill stretch on the way there becomes a downhill stretch on the way back! Notice that \\(\\frac{1}{2} + \\frac{1}{6} = \\frac{2}{3} = \\frac{1}{3} + \\frac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "returns home by the same route",
+              "note": "Uphill b km out = downhill b km back; downhill c km out = uphill c km back."
+            },
+            {
+              "text": "total walking time is \\(6\\) hours",
+              "note": "Round-trip time = (2/3)(a + b + c) = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the level, uphill, and downhill distances on the way to Phil's be \\(a\\), \\(b\\), and \\(c\\) km. Write the outbound time.",
+              "work": "\\(t_{\\text{out}} = \\frac{a}{3} + \\frac{b}{2} + \\frac{c}{6}\\)"
+            },
+            {
+              "explain": "On the return trip, uphill and downhill swap, while level stays level.",
+              "work": "\\(t_{\\text{back}} = \\frac{a}{3} + \\frac{b}{6} + \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Add both times and simplify: \\(\\frac{1}{2} + \\frac{1}{6} = \\frac{4}{6} = \\frac{2}{3}\\), matching \\(\\frac{1}{3} + \\frac{1}{3} = \\frac{2}{3}\\).",
+              "work": "\\(\\frac{2a}{3} + \\frac{2b}{3} + \\frac{2c}{3} = 6 \\implies \\frac{2}{3}(a + b + c) = 6\\)"
+            },
+            {
+              "explain": "Solve for the one-way distance \\(a + b + c = 9\\text{ km}\\), then double it for the round trip.",
+              "work": "\\(a + b + c = 9 \\implies \\text{Total distance} = 2 \\times 9 = 18\\text{ km}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-b",
+          "type": "mc",
+          "stem": "Divide \\(\\$2\\,247\\) in the ratio \\(3 : 2 : 1\\).",
+          "options": [
+            "\\(\\$1\\,123.50 : \\$749 : \\$374.50\\)",
+            "\\(\\$1\\,124 : \\$749 : \\$374\\)",
+            "\\(\\$1\\,123.50 : \\$750 : \\$373.50\\)",
+            "\\(\\$749 : \\$1\\,123.50 : \\$374.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Total parts \\(= 3 + 2 + 1 = 6\\); divide \\(\\$2\\,247\\) by \\(6\\) to find \\(1\\) part, then multiply by \\(3\\), \\(2\\), and \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "3 : 2 : 1",
+              "note": "Total parts = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the ratio.",
+              "work": "\\(3 + 2 + 1 = 6\\text{ parts}\\)"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(\\$2\\,247\\) by \\(6\\).",
+              "work": "\\(1\\text{ part} = \\frac{\\$2\\,247}{6} = \\$374.50\\)"
+            },
+            {
+              "explain": "Multiply \\(\\$374.50\\) by \\(3\\) and by \\(2\\) to find the remaining shares.",
+              "work": "\\(3\\text{ parts} = \\$1\\,123.50, \\quad 2\\text{ parts} = \\$749\\)"
+            },
+            {
+              "explain": "Check the sum: \\(1123.50 + 749 + 374.50 = \\$2\\,247\\).",
+              "work": "\\(\\$1\\,123.50 : \\$749 : \\$374.50\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-bi",
+          "type": "mc",
+          "stem": "The graph shows the temperature of hot water cooling over time. Was the water cooling more rapidly at \\(2\\) hours or at \\(8\\) hours, and why?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+          },
+          "options": [
+            "At \\(2\\) hours, because the graph is much steeper (greater downward gradient) at \\(t = 2\\) than at \\(t = 8\\).",
+            "At \\(8\\) hours, because the temperature is lower at \\(t = 8\\) than at \\(t = 2\\).",
+            "At \\(8\\) hours, because the curve is flatter and closer to the dashed line.",
+            "At the same rate, because the water cools steadily over time."
+          ],
+          "answer": 0,
+          "hint": "The rate of cooling is represented by the steepness (slope) of the curve.",
+          "keyPoints": [
+            {
+              "text": "cooling more rapidly",
+              "note": "Faster rate of change = steeper graph."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(t = 2\\) (red dot) and \\(t = 8\\) (blue dot) on the cooling curve.",
+              "work": "\\(\\text{Compare steepness at } t = 2 \\text{ and } t = 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><circle cx=\"96\" cy=\"110.68698398515701\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"228\" cy=\"132.75212478233337\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"85.7\" y=\"89.3\" width=\"88.6\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"130\" y=\"100.68698398515701\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Steep at t=2</text><rect x=\"163.5\" y=\"103.4\" width=\"129.0\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"228\" y=\"114.75212478233337\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">Nearly flat at t=8</text><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+              }
+            },
+            {
+              "explain": "At \\(t = 2\\), the curve drops steeply downward, showing a fast rate of temperature decrease.",
+              "work": "\\(t = 2 \\implies \\text{steep downward slope}\\)"
+            },
+            {
+              "explain": "At \\(t = 8\\), the curve is almost horizontal (nearly flat), showing very slow cooling.",
+              "work": "\\(t = 8 \\implies \\text{nearly zero slope}\\)"
+            },
+            {
+              "explain": "Conclude the water was cooling more rapidly at \\(2\\) hours.",
+              "work": "\\(2\\text{ hours (graph is steeper)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-bii",
+          "type": "mc",
+          "stem": "As time passes, the temperature of the water shown in the graph approaches the temperature of the room. What is the temperature of the room?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+          },
+          "options": [
+            "\\(20^\\circ\\text{C}\\)",
+            "\\(0^\\circ\\text{C}\\)",
+            "\\(100^\\circ\\text{C}\\)",
+            "\\(25^\\circ\\text{C}\\)"
+          ],
+          "answer": 0,
+          "hint": "Read the temperature value of the horizontal dashed asymptote that the curve approaches as \\(t\\) gets large.",
+          "keyPoints": [
+            {
+              "text": "approaches the temperature of the room",
+              "note": "Read the horizontal dashed asymptote."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Follow the curve to the right as time \\(t\\) increases toward \\(10\\) hours and beyond.",
+              "work": "\\(t \\to \\infty\\)"
+            },
+            {
+              "explain": "Notice the horizontal dashed line (highlighted in red) that the curve levels off toward without crossing.",
+              "work": "\\(\\text{Horizontal asymptote at } 20^\\circ\\text{C}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><rect x=\"137.2\" y=\"111.6\" width=\"115.5\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"195\" y=\"123\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Room temp = 20°C</text><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the temperature on the vertical axis at this dashed line.",
+              "work": "\\(20^\\circ\\text{C}\\)"
+            },
+            {
+              "explain": "State the room temperature.",
+              "work": "\\(20^\\circ\\text{C}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

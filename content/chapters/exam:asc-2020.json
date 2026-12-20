@@ -393,7 +393,7 @@
             },
             {
               "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(0.23 + 0.16 + 0.35 + 0.25 = 0.99 \neq 1 \\Rightarrow \\text{invalid}\\)"
+              "work": "\\(0.23 + 0.16 + 0.35 + 0.25 = 0.99 \\neq 1 \\Rightarrow \\text{invalid}\\)"
             },
             {
               "explain": "Final answer: (A) \\(P(X=x)\\): 0.23, 0.16, 0.35, 0.25. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
@@ -436,11 +436,11 @@
             },
             {
               "explain": "What rule or formula applies? Identify the relevant differentiation/integration/series/finance formula for this stem. Why apply it now? It converts the worded task into an equation or antiderivative you can evaluate. A common mistake is using the wrong standard form (for example confusing d/dx sin x with cos of a composite without the chain factor, or mixing simple and compound interest).",
-              "work": "\\(4 \\times 0.3 = 1.2 \neq 1\\)"
+              "work": "\\(4 \\times 0.3 = 1.2 \\neq 1\\)"
             },
             {
               "explain": "Carry out the algebra carefully: expand, differentiate or integrate term by term, substitute limits or parameters, and simplify. Check signs, chain-rule factors, and whether +C is required for indefinite integrals. This intermediate expression feeds the final simplified answer.",
-              "work": "\\(4 \\times 0.5 = 2.0 \neq 1\\)"
+              "work": "\\(4 \\times 0.5 = 2.0 \\neq 1\\)"
             },
             {
               "explain": "Final answer: (B) \\(P(X=x)\\): 0.1, 0.4, 0.3, 0.2. Interpret it in context (gradient, area, amount of money, exact value) and confirm it matches one option exactly. If two roots appeared, discard any that violate the domain or problem conditions.",
@@ -3940,16 +3940,10 @@
         },
         {
           "id": "asc2020-q30v",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A fish population starts at 500. It grows by 8% per year but 60 fish are harvested at the end of each year.\n\n(a) Show that after 2 years the population is $T_2 = 500(1.08)^2 - 60(1.08+1)$.\n\n(b) Find a formula for $T_n$.\n\n(c) During what year does the population fall below zero?",
-          "options": [
-            "(b) \\(T_n = 500(1.08)^n - 60n\\) (c) During year \\(n = 8\\)",
-            "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 18\\)",
-            "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 10\\) from the start (approximately)",
-            "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 14\\) from the start (approximately)"
-          ],
-          "answer": 3,
+          "answer": "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 14\\) from the start (approximately)",
           "hint": "Follow the same structure as the drop-bear problem. Sum the geometric series for accumulated harvests.",
           "solution": "The correct answer is (b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 14\\) from the start (approximately).",
           "steps": [
@@ -5311,7 +5305,7 @@
           "solution": "The correct answer is \\(t = 30\\) minutes after 9:45 am (10:15 am).",
           "steps": [
             {
-              "explain": "Flow rate zero means \\(\\dfrac{dV}{dt} = 0\\). Given \\(\\dfrac{dV}{dt} = -0.3\\sin\\dfrac{\\pi t}{30}\\), and \\(-0.3 \neq 0\\), we need \\(\\sin\\dfrac{\\pi t}{30} = 0\\).",
+              "explain": "Flow rate zero means \\(\\dfrac{dV}{dt} = 0\\). Given \\(\\dfrac{dV}{dt} = -0.3\\sin\\dfrac{\\pi t}{30}\\), and \\(-0.3 \\neq 0\\), we need \\(\\sin\\dfrac{\\pi t}{30} = 0\\).",
               "work": "\\(\\sin\\dfrac{\\pi t}{30} = 0\\)"
             },
             {

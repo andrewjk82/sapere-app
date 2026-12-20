@@ -1,24 +1,24 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, lazy, Suspense } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Filter, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, BellRing, RotateCcw } from 'lucide-react';
+import { Search, Filter, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, UserPlus, BellRing, RotateCcw } from 'lucide-react';
 import { studentService } from '../services/studentService';
-import { db } from '../firebase/config';
-import { collection, doc, getDoc, getDocs, limit, query, where, setDoc, writeBatch } from 'firebase/firestore';
-import AvatarPickerModal from './AvatarPickerModal';
+import { db, requestForcedLongPolling, wantsForcedLongPolling } from '../firebase/config';
+import { collection, doc, getDoc, getDocs, setDoc, writeBatch } from 'firebase/firestore';
+import { useAdminFeed } from '../context/AdminFeedContext';
+import useLiveDoc from '../hooks/useLiveDoc';
+import Face from './hero/Face';
 import StudentProfileModal from './StudentProfileModal';
+
+const GroupCards = lazy(() => import('./class/GroupCards'));
 
 const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStudent }) => {
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [isSendingReminders, setIsSendingReminders] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
-  const [avatarOpen, setAvatarOpen] = useState(false);
-  const [activeStudent, setActiveStudent] = useState(null);
   const [activeMenuId, setActiveMenuId] = useState(null);
   const [profileOpen, setProfileOpen] = useState(false);
   const [profileStudent, setProfileStudent] = useState(null);
-  const [completionStates, setCompletionStates] = useState({}); // { studentId: 'pending' | 'done' | 'ended' }
-  const [reviewPendingStates, setReviewPendingStates] = useState({});
-  const [weeklyActivity, setWeeklyActivity] = useState({}); // { studentId: number of days practised this week }
+  const { pendingGrading } = useAdminFeed();
 
   const [isResettingAllXP, setIsResettingAllXP] = useState(false);
 
@@ -89,7 +89,6 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
   };
 
   const todayStr = new Date().toLocaleDateString('en-CA'); // Local YYYY-MM-DD, avoids UTC timezone shift
-  const COMPLETION_REFRESH_TTL_MS = 5 * 60 * 1000;
 
   // Mon→Sun date strings for the current week (local, YYYY-MM-DD).
   const weekDates = useMemo(() => {
@@ -105,124 +104,64 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
     return dates;
   }, [todayStr]);
 
-  // Build a stable ID-list from `students` so the effect doesn't re-run every
-  // time the parent passes in a new array reference with the same contents.
-  const studentSig = useMemo(
-    () => (students || []).map(s => `${s.source || ''}|${s.id}`).join(','),
-    [students]
-  );
 
+
+  // Today's completion: live view of the one admin_daily_summary doc (1 read per student completion while this
+  // screen is up). It used to be a getDoc re-run at most every 5 minutes, which on an iPad served the on-device
+  // copy for minutes after a student had finished.
+  const todaySummary = useLiveDoc(['admin_daily_summary', todayStr]);
+  // { studentId: 'pending' | 'done' | 'ended' }
+  const completionStates = useMemo(() => {
+    if (!students || students.length === 0 || todaySummary.data === undefined) return {};
+    const summary = todaySummary.data?.students || {};
+    const next = {};
+    students.forEach((student) => {
+      const item = summary[student.id];
+      if (!item) { next[student.id] = 'pending'; return; }
+      const calcEnabled = student.calculationEnabled !== false;
+      const dailyDone = item.dailyDone === true;
+      const calcDone = item.calcDone === true;
+      const dailyEnded = item.dailyEnded === true || item.dailyStatus === 'ended';
+      const calcEnded = item.calcEnded === true || item.calcStatus === 'ended';
+      const allRequiredDone = dailyDone && (!calcEnabled || calcDone);
+      const anyEnded = dailyEnded || (calcEnabled && calcEnded);
+      next[student.id] = allRequiredDone ? 'done' : (anyEnded ? 'ended' : 'pending');
+    });
+    return next;
+  }, [students, todaySummary.data]);
+
+  // REVIEW badge from the shared pending-grading listener (AdminFeedContext) —
+  // replaces one grading_queue query per student on every visit to this tab.
+  const reviewPendingStates = useMemo(() => {
+    const pending = {};
+    pendingGrading.forEach((item) => { if (item.userId) pending[item.userId] = true; });
+    return pending;
+  }, [pendingGrading]);
+
+  // Weekly activity — how many days this week each student did a challenge. Past days are read once
+  // (they no longer change); today comes from the live summary above.
+  const [pastWeekSummaries, setPastWeekSummaries] = useState([]);
   React.useEffect(() => {
-    if (!students || students.length === 0) return;
     let cancelled = false;
-
-    // One summary document replaces 2N per-student daily/calc stat reads.
-    const fetchCompletions = async () => {
-      try {
-        const summarySnap = await getDoc(doc(db, 'admin_daily_summary', todayStr));
-        if (cancelled) return;
-        const summary = summarySnap.exists() ? (summarySnap.data().students || {}) : {};
-        const next = {};
-        students.forEach((student) => {
-          const item = summary[student.id];
-          if (!item) {
-            next[student.id] = 'pending';
-            return;
-          }
-          const calcEnabled = student.calculationEnabled !== false;
-          const dailyDone = item.dailyDone === true;
-          const calcDone = item.calcDone === true;
-          const dailyEnded = item.dailyEnded === true || item.dailyStatus === 'ended';
-          const calcEnded = item.calcEnded === true || item.calcStatus === 'ended';
-          const allRequiredDone = dailyDone && (!calcEnabled || calcDone);
-          const anyEnded = dailyEnded || (calcEnabled && calcEnded);
-          next[student.id] = allRequiredDone ? 'done' : (anyEnded ? 'ended' : 'pending');
-        });
-        setCompletionStates(next);
-      } catch (err) {
-        console.error("Failed to fetch admin_daily_summary:", err);
-        // If the query fails (e.g. Quota Exceeded), we log it instead of crashing.
-      }
-    };
-
-    // Throttle: this is cheap now (1 read), but still avoid focus bounce churn.
-    // (rapid focus/blur shouldn't pile up reads).
-    let lastRefreshAt = 0;
-    const refresh = () => {
-      const now = Date.now();
-      if (now - lastRefreshAt < COMPLETION_REFRESH_TTL_MS) return;
-      lastRefreshAt = now;
-      fetchCompletions();
-    };
-
-    const onVisibilityChange = () => {
-      if (!document.hidden) refresh();
-    };
-
-    refresh(); // initial
-    window.addEventListener('focus', refresh);
-    document.addEventListener('visibilitychange', onVisibilityChange);
-
-    return () => {
-      cancelled = true;
-      window.removeEventListener('focus', refresh);
-      document.removeEventListener('visibilitychange', onVisibilityChange);
-    };
-  }, [studentSig, todayStr]);
-
-  React.useEffect(() => {
-    if (!students || students.length === 0) return;
-    let cancelled = false;
-
-    const fetchPendingReviews = async () => {
-      const checks = await Promise.all(students.map(async (student) => {
-        try {
-          const snap = await getDocs(query(
-            collection(db, 'grading_queue'),
-            where('userId', '==', student.id),
-            where('status', '==', 'pending'),
-            limit(1)
-          ));
-          return [student.id, !snap.empty];
-        } catch {
-          return [student.id, false];
-        }
-      }));
-      if (!cancelled) setReviewPendingStates(Object.fromEntries(checks));
-    };
-
-    fetchPendingReviews();
-    return () => {
-      cancelled = true;
-    };
-  }, [studentSig]);
-
-  // Weekly activity — how many days this week each student did a challenge.
-  // 7 reads total (one admin_daily_summary doc per day), not 7 per student.
-  React.useEffect(() => {
-    if (!students || students.length === 0) return;
-    let cancelled = false;
-    (async () => {
-      const snaps = await Promise.all(
-        weekDates.map((d) => getDoc(doc(db, 'admin_daily_summary', d)).catch(() => null)),
-      );
-      if (cancelled) return;
-      const counts = {};
-      students.forEach((s) => { counts[s.id] = 0; });
-      snaps.forEach((snap) => {
-        if (!snap || !snap.exists()) return;
-        const summary = snap.data().students || {};
-        students.forEach((s) => {
-          const item = summary[s.id];
-          if (item && (item.dailyDone || item.calcDone || item.dailyEnded || item.calcEnded)) {
-            counts[s.id] = (counts[s.id] || 0) + 1;
-          }
-        });
-      });
-      setWeeklyActivity(counts);
-    })();
+    const past = weekDates.filter((d) => d < todayStr);
+    Promise.all(past.map((d) => getDoc(doc(db, 'admin_daily_summary', d)).catch(() => null))).then((snaps) => {
+      if (!cancelled) setPastWeekSummaries(snaps.map((snap) => (snap?.exists() ? snap.data().students || {} : {})));
+    });
     return () => { cancelled = true; };
-  }, [studentSig]);
+  }, [weekDates, todayStr]);
+  // { studentId: number of days practised this week }
+  const weeklyActivity = useMemo(() => {
+    if (!students || students.length === 0) return {};
+    const days = [...pastWeekSummaries, todaySummary.data?.students || {}];
+    const counts = {};
+    students.forEach((s) => {
+      counts[s.id] = days.filter((summary) => {
+        const item = summary[s.id];
+        return item && (item.dailyDone || item.calcDone || item.dailyEnded || item.calcEnded);
+      }).length;
+    });
+    return counts;
+  }, [students, pastWeekSummaries, todaySummary.data]);
 
   const handleManualRefresh = async () => {
     setIsRefreshing(true);
@@ -230,6 +169,13 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
       await onRefreshStudents(false, true);
     } catch (err) {
       console.error('Refresh failed:', err);
+      // Installed app (no address bar): switch this device to the slower but sturdier connection and reload.
+      if (!wantsForcedLongPolling() && window.confirm('Sync failed — this network may be blocking the data connection.\n\nSwitch to the compatibility connection and reload?')) {
+        requestForcedLongPolling();
+        window.location.reload();
+        return;
+      }
+      window.alert('Sync failed — the student list could not be fully loaded. Check the connection and try again.');
     } finally {
       setIsRefreshing(false);
     }
@@ -287,8 +233,13 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
       <div className="app-page__header">
         <div className="app-page__title">
           <h2>Students</h2>
+          {todaySummary.status === 'offline' && (
+            <span role="status" style={{ marginLeft: 10, padding: '3px 10px', borderRadius: 999, background: '#fef3c7', color: '#92400e', fontSize: '0.75rem', fontWeight: 800 }}>
+              Offline – showing saved data
+            </span>
+          )}
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
           <button
             onClick={handleResetAllXP}
             disabled={isResettingAllXP}
@@ -318,6 +269,10 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
             <RefreshCw size={18} className={isRefreshing ? 'animate-spin' : ''} />
             {isRefreshing ? 'Syncing...' : 'Sync Students'}
           </button>
+          <button onClick={onAddStudent} className="app-button app-button--primary" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <UserPlus size={18} />
+            Add Student
+          </button>
         </div>
       </div>
 
@@ -337,13 +292,12 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
         </button>
       </div>
 
+      <Suspense fallback={null}><GroupCards students={students} onSelectStudent={onSelectStudent} /></Suspense>
+
       <div className="student-list-grid">
         {filteredStudents.length > 0 ? (
           filteredStudents.map((student, index) => {
             const isMenuOpen = activeMenuId === student.id;
-            // Prioritize dreamImageUrl (photo) > avatarUrl > Dicebear fallback
-            const studentImage = student.dreamImageUrl || student.avatarUrl || `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(student.name || student.id)}`;
-
             const isActive = (student.status || 'Active') === 'Active';
             // Normalise the year label — some records store just "9".
             const rawLevel = String(student.level || '').trim();
@@ -362,7 +316,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
             const weekCount = Math.min(7, weeklyActivity[student.id] || 0);
             const xpLabel = (student.totalXP || 0).toLocaleString();
 
-            const tileStyle = { flex: 1, minWidth: 0, background: '#f8fafc', borderRadius: '13px', padding: '10px 12px' };
+            const tileStyle = { flex: '1 1 0', minWidth: 0, background: '#f8fafc', borderRadius: '13px', padding: '10px 11px' };
             const tileLabelStyle = { fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#94a3b8' };
 
             return (
@@ -397,7 +351,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
                       border: '1px solid rgba(15,23,42,0.05)', flexShrink: 0,
                     }}
                   >
-                    <img src={studentImage} alt={student.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                    <Face photo={student.dreamImageUrl} hero={student.avatar} label={student.name} />
                   </div>
 
                   <div style={{ flex: 1, minWidth: 0 }}>
@@ -473,7 +427,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
 
                 {/* Info tiles — today / this week / XP */}
                 <div style={{ display: 'flex', gap: '8px' }}>
-                  <div style={tileStyle}>
+                  <div style={{ ...tileStyle, flexGrow: 1.25 }}>
                     <div style={tileLabelStyle}>Today</div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '6px' }}>
                       <span style={{ width: '7px', height: '7px', borderRadius: '50%', background: today.color, flexShrink: 0 }} />
@@ -483,19 +437,19 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
                     </div>
                   </div>
 
-                  <div style={tileStyle}>
+                  <div style={{ ...tileStyle, flexGrow: 1.3 }}>
                     <div style={tileLabelStyle}>This week</div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '6px' }}>
-                      <div style={{ display: 'flex', gap: '3px' }}>
+                      <div style={{ display: 'flex', gap: '2px', flex: '1 1 auto', minWidth: 0 }}>
                         {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-                          <span key={i} style={{ width: '6px', height: '6px', borderRadius: '50%', background: i < weekCount ? '#6366f1' : '#e2e8f0' }} />
+                          <span key={i} style={{ flex: '1 1 0', maxWidth: '6px', aspectRatio: '1', borderRadius: '50%', background: i < weekCount ? '#6366f1' : '#e2e8f0' }} />
                         ))}
                       </div>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1e1b4b' }}>{weekCount}/7</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1e1b4b', flexShrink: 0 }}>{weekCount}/7</span>
                     </div>
                   </div>
 
-                  <div style={tileStyle}>
+                  <div style={{ ...tileStyle, flexGrow: 0.95 }}>
                     <div style={tileLabelStyle}>XP</div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '5px', marginTop: '6px' }}>
                       <Trophy size={13} style={{ color: '#f59e0b', flexShrink: 0 }} />
@@ -522,28 +476,6 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
         }}
       />
 
-      <AvatarPickerModal
-        open={avatarOpen}
-        title={activeStudent ? `${activeStudent.name}'s Persona` : 'Student Persona'}
-        subtitle="Choose an avatar for this student"
-        initialStyle={activeStudent?.avatarStyle || 'avataaars'}
-        initialSeed={activeStudent?.avatarSeed || (activeStudent?.name?.split(' ')?.[0] ?? '')}
-        onClose={() => {
-          setAvatarOpen(false);
-          setActiveStudent(null);
-        }}
-        onApply={async ({ avatarStyle, avatarSeed, avatarUrl }) => {
-          if (!activeStudent?.id) return;
-          await studentService.updateStudent(activeStudent.id, {
-            avatarStyle,
-            avatarSeed,
-            avatarUrl,
-            updatedAt: new Date().toISOString(),
-          });
-          setAvatarOpen(false);
-          setActiveStudent(null);
-        }}
-      />
     </div>
   );
 };

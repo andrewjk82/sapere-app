@@ -16,6 +16,7 @@ import {
 import { db } from "../firebase/config";
 import { upsertManualStudentLeaderboard, removeFromLeaderboard } from "./leaderboardService";
 import { localCache } from "./localCacheService";
+import { serverRead } from "../utils/serverRead";
 import { buildAvatarUrl, buildDisplayName } from "../utils/avatarUtils";
 
 const COLLECTION_NAME = "students";
@@ -78,6 +79,9 @@ const memGet = (key) => {
   return entry.data;
 };
 const memSet = (key, data) => memCache.set(key, { data, expiresAt: Date.now() + MEM_CACHE_TTL_MS });
+// Background revalidation rescans users/ + students/ only past this age (or on a version bump).
+const ROSTER_STALE_MS = 6 * 60 * 60_000;
+const rosterListeners = new Set();
 const memInvalidate = (tutorId) => {
   memCache.delete(getStudentsCacheKey(tutorId, false));
   memCache.delete(getStudentsCacheKey(tutorId, true));
@@ -125,11 +129,20 @@ export const studentService = {
     }
   },
 
+  // Background roster revalidation results (see getStudents). Returns an unsubscribe fn.
+  onRosterUpdate(callback) {
+    rosterListeners.add(callback);
+    return () => rosterListeners.delete(callback);
+  },
+
   // 학생 목록 수동 가져오기 (1회성)
-  async getStudents(tutorId, isAdmin = false, { forceRefresh = false } = {}) {
+  // revalidate: background check behind a cached roster — 1 sync_meta read, and the full
+  // users/ + students/ rescan only when the roster version moved or the cache is older
+  // than ROSTER_STALE_MS. (It used to be a forceRefresh: a full ~1 MB rescan on every login.)
+  async getStudents(tutorId, isAdmin = false, { forceRefresh = false, revalidate = false } = {}) {
     const cacheKey = getStudentsCacheKey(tutorId, isAdmin);
 
-    if (!forceRefresh) {
+    if (!forceRefresh && !revalidate) {
       // Fast path: in-memory hit (skips even the sync_meta Firestore read)
       const mem = memGet(cacheKey);
       if (mem) return mem;
@@ -137,19 +150,24 @@ export const studentService = {
 
     const cached = forceRefresh ? null : localCache.get(cacheKey);
     // Stale cache is better than a blank teacher shell while users/ is scanned.
-    if (!forceRefresh && cached?.students?.length) {
+    if (!forceRefresh && !revalidate && cached?.students?.length) {
       memSet(cacheKey, cached.students);
-      // Refresh in background — do not block login on full users scan.
+      // Revalidate in background — do not block login on the users scan.
       Promise.resolve().then(() => {
-        studentService.getStudents(tutorId, isAdmin, { forceRefresh: true }).catch(() => {});
+        studentService.getStudents(tutorId, isAdmin, { revalidate: true }).catch(() => {});
       });
       return cached.students;
     }
 
     try {
-      const metaSnap = await getDoc(doc(db, "sync_meta", getStudentsMetaId(tutorId, isAdmin)));
-      const remoteVersion = metaVersionOf(metaSnap.data());
-      if (cached?.students && cached?.version === remoteVersion && remoteVersion > 0) {
+      // All reads go through a listener (utils/serverRead): server data only, and it answers on the iPad app.
+      const metaRead = serverRead(doc(db, "sync_meta", getStudentsMetaId(tutorId, isAdmin)));
+      // An explicit Sync does not depend on the meta read.
+      const metaSnap = forceRefresh ? await metaRead.catch(() => null) : await metaRead;
+      const remoteVersion = metaVersionOf(metaSnap?.data());
+      // XP / last activity / new sign-ups don't bump the roster version, hence the age cap.
+      const cacheFresh = Date.now() - Number(cached?.savedAt || 0) < ROSTER_STALE_MS;
+      if (cached?.students && cached?.version === remoteVersion && remoteVersion > 0 && cacheFresh) {
         memSet(cacheKey, cached.students);
         return cached.students;
       }
@@ -159,7 +177,7 @@ export const studentService = {
         ? query(studentsRef) 
         : query(studentsRef, where("tutorId", "==", tutorId));
 
-      const manualSnap = await getDocs(manualQuery);
+      const manualSnap = await serverRead(manualQuery, { ms: 20_000 });
       const manualStudents = manualSnap.docs.map(doc => ({
         id: doc.id,
         source: 'manual',
@@ -172,12 +190,7 @@ export const studentService = {
         // Teachers can still teach with manual students while registered accounts load.
         try {
           const usersRef = collection(db, "users");
-          const usersSnap = await Promise.race([
-            getDocs(usersRef),
-            new Promise((_, reject) => {
-              setTimeout(() => reject(new Error('users-scan-timeout')), 8000);
-            }),
-          ]);
+          const usersSnap = await serverRead(usersRef, { ms: forceRefresh || revalidate ? 25000 : 8000 });
           registeredStudents = usersSnap.docs
             .filter(doc =>
               doc.data().email !== "andrewjk82@gmail.com" &&
@@ -195,12 +208,16 @@ export const studentService = {
             }));
         } catch (scanErr) {
           console.warn('[studentService] registered users scan skipped:', scanErr?.message || scanErr);
-          // Fall back to manual-only roster so the teacher UI still opens.
-          if (manualStudents.length > 0) {
-            const partial = mergeDuplicateStudentRecords(manualStudents, []);
-            memSet(cacheKey, partial);
-            return partial;
+          // An explicit Sync must not pretend it worked with half a roster.
+          if (forceRefresh) throw scanErr;
+          // A background check never swaps a full cached roster for a manual-only one.
+          if (cached?.students?.length) return cached.students;
+          // Fall back to manual-only roster so the teacher UI still opens. Not remembered, and one background
+          // retry puts the full roster on screen (onRosterUpdate) without a reload.
+          if (!revalidate) {
+            setTimeout(() => { studentService.getStudents(tutorId, isAdmin, { revalidate: true }).catch(() => {}); }, 3000);
           }
+          return mergeDuplicateStudentRecords(manualStudents, []);
         }
       }
 
@@ -214,6 +231,7 @@ export const studentService = {
       }
       memSet(cacheKey, students);
       localCache.set(cacheKey, { version, savedAt: Date.now(), students });
+      if (revalidate) rosterListeners.forEach((cb) => { try { cb(students); } catch { /* listener */ } });
       return students;
     } catch (error) {
       if (cached?.students) return cached.students;

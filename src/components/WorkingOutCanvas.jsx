@@ -1,22 +1,25 @@
 import React, { useRef, useState, useImperativeHandle, forwardRef, useEffect, useCallback } from 'react';
 import { flushSync } from 'react-dom';
-import { PenTool, PenLine, Highlighter, Eraser, MousePointer2, RotateCcw, RotateCw, Trash2, ChevronLeft, ChevronRight, Grid3x3, Minus, Square, Circle, LassoSelect, ClipboardPaste } from 'lucide-react';
+import { PenTool, PenLine, Highlighter, Eraser, MousePointer2, RotateCcw, RotateCw, Trash2, ChevronLeft, ChevronRight, Grid3x3, Minus, Square, Circle, LassoSelect, ClipboardPaste, ImagePlus, ScanLine } from 'lucide-react';
 import StickerLayer from './StickerLayer';
 import LassoOverlay from './LassoOverlay';
 import { useLassoTool } from '../utils/useLassoTool';
-import { drawPenSegments, drawTip } from '../utils/inkRender';
+import { registerLiveCanvas } from '../utils/liveNoteRegistry';
+import { drawPenSegments, drawTip, drawHighlighterStroke } from '../utils/inkRender';
 import { eraseStrokesAlong, STROKE_ERASE_RADIUS } from '../utils/strokeErase';
-import { isScribbleEraseOn, scribbleTargets } from '../utils/scribbleErase';
+import { isScribbleEraseOn, scribbleErase } from '../utils/scribbleErase';
 import { recognizeShape, isHoldToShapeOn, HOLD_MS, HOLD_MOVE } from '../utils/shapeSnap';
 import { snapAngle } from '../utils/lassoSelect';
 import { loadPadSettings, savePadSettings, loadPenDevice, savePenDevice } from '../utils/padSettings';
-import { newGridSticker, cleanStickerPages, drawGridSticker, stickerBox, STICKER_MAX_PER_PAGE } from '../utils/canvasStickers';
+import { newGridSticker, newImageSticker, cleanStickerPages, drawGridSticker, drawImageSticker, stickerBox, STICKER_MAX_PER_PAGE } from '../utils/canvasStickers';
+import { prepareImage } from '../utils/imageSticker';
+const ScanCropper = React.lazy(() => import('./ScanCropper'));
 import {
-  PAGE_W, PAGE_H, EXPORT_SCALE, SNAP_ZOOM, fitScale, clampPos, zoomAt, pageCentre, viewForCentre, backingScale, classifyTwoFinger, classifyMultiTap,
+  PAGE_W, PAGE_H, EXPORT_SCALE, SNAP_ZOOM, fitScale, clampPos, zoomAt, pageCentre, viewForCentre, viewAtTop, backingScale, classifyTwoFinger, classifyMultiTap,
 } from '../utils/padView';
 
 // ⬆ Bump this every time you modify the canvas so you can confirm the deployed version
-const CANVAS_VERSION = 'v10.13-finger-scroll3';
+const CANVAS_VERSION = 'v10.14-pen-not-gesture';
 
 // Minimum squared distance between captured points (~1.4px).
 const MIN_DIST_SQ = 2;
@@ -115,6 +118,10 @@ function drawStroke(ctx, stroke, dpr, includeTip = false) {
     ctx.restore();
     return;
   }
+  if (stroke?.penStyle === 'highlighter') {
+    drawHighlighterStroke(ctx, stroke.points, stroke.color, dpr);
+    return;
+  }
   drawPenSegments(ctx, stroke.points, 1, stroke.color, dpr, includeTip);
 }
 
@@ -202,7 +209,7 @@ export const analyzeInkPages = (pagesStrokes = []) => {
   };
 };
 
-const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isGraph: isGraphProp, onPageChange, onInkChange, hideTitle = false, maxPages = 0 }, ref) => {
+const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isGraph: isGraphProp, onPageChange, onInkChange, hideTitle = false, maxPages = 0, allowImages = false }, ref) => {
   const bgCanvasRef = useRef(null);
   const liveCanvasRef = useRef(null);
   const displayCanvasRef = useRef(null); // top layer: tip + pointer events
@@ -225,6 +232,13 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
   const rafIdRef = useRef(0);          // pending requestAnimationFrame id for live render
   const canceledPenStrokeRef = useRef(null);
   const canvasWrapperRef = useRef(null);
+  const liveApiRef = useRef(null);
+  const liveTouchRef = useRef(null);
+  useEffect(() => {
+    const reg = registerLiveCanvas({ getElement: () => canvasWrapperRef.current, getApi: () => liveApiRef.current });
+    liveTouchRef.current = reg.touch;
+    return reg.unregister;
+  }, []);
   // The page is a fixed A4 sheet in a viewport: `view` = { zoom, pos } (pos = the page's top-left in screen px),
   // `viewSize` = the viewport's size. Everything drawn lives in page units (see utils/padView).
   const viewportRef = useRef(null);
@@ -355,6 +369,44 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
     });
     setEditingStickerId(null);
   };
+  // Photos / screenshots / scans (notebooks only): shrunk to a JPEG and placed like a sticker, under the ink.
+  const imageInputRef = useRef(null);
+  const scanInputRef = useRef(null);
+  const [scanFile, setScanFile] = useState(null);
+  const [imageNote, setImageNote] = useState('');
+  const stickerCountRef = useRef(0);
+  stickerCountRef.current = pageStickers.length;
+  const placeImage = useCallback(({ src, ar }) => {
+    if (stickerCountRef.current >= STICKER_MAX_PER_PAGE) { setImageNote(`This page is full (${STICKER_MAX_PER_PAGE} images or grids). Add a page first.`); return; }
+    const sticker = newImageSticker(`i${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`, src, ar, PAGE_W, PAGE_H);
+    setStickerPages((prev) => {
+      const all = prev.slice();
+      const page = currentPageRef.current;
+      all[page] = [...(all[page] || []), sticker];
+      return all;
+    });
+    setEditingStickerId(sticker.id);
+    setImageNote('');
+  }, []);
+  const insertImageFile = useCallback(async (file) => {
+    if (!file || !/^image\//.test(file.type)) return;
+    try { placeImage(await prepareImage(file)); } catch { setImageNote('That image could not be opened.'); }
+  }, [placeImage]);
+  useEffect(() => {
+    if (!allowImages || isSubmitted) return undefined;
+    const onPaste = (e) => {
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      const file = [...(e.clipboardData?.files || [])].find((f) => /^image\//.test(f.type));
+      if (!file) return;
+      e.preventDefault();
+      insertImageFile(file);
+    };
+    window.addEventListener('paste', onPaste);
+    return () => window.removeEventListener('paste', onPaste);
+  }, [allowImages, isSubmitted, insertImageFile]);
+  useEffect(() => { if (!imageNote) return undefined; const t = setTimeout(() => setImageNote(''), 4000); return () => clearTimeout(t); }, [imageNote]);
+
   const addGridSticker = () => {
     const canvas = displayCanvasRef.current;
     if (!canvas || isSubmitted || pageStickers.length >= STICKER_MAX_PER_PAGE) return;
@@ -460,6 +512,15 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       clearCanvas(liveCanvasRef.current, getLiveCtx());
       clearCanvas(displayCanvasRef.current, getTipCtx());
       drawStroke(getLiveCtx(), stroke, dpr);
+      liveDrawnIdxRef.current = pts.length;
+      return;
+    }
+
+    if (stroke.penStyle === 'highlighter') {
+      // Repainted whole each frame: adding to it piece by piece would stack the translucent colour.
+      clearCanvas(liveCanvasRef.current, getLiveCtx());
+      clearCanvas(displayCanvasRef.current, getTipCtx());
+      drawHighlighterStroke(getLiveCtx(), pts, stroke.color, dpr, predictedPtsRef.current);
       liveDrawnIdxRef.current = pts.length;
       return;
     }
@@ -818,13 +879,11 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
     }
     stroke.completed = true;
     delete stroke.holdScale; delete stroke.holdLine;   // only needed while the pen is still down
-    // Scribble-to-erase (opt-in, Settings): a dense zigzag over existing ink erases that ink instead of adding a stroke.
+    // Scribble-to-erase (opt-in, Settings): a dense zigzag over existing ink erases the ink inside it instead of adding a stroke.
     if (!stroke.isEraser && isScribbleEraseOn()) {
-      const hits = scribbleTargets(stroke.points, strokesRef.current);
-      if (hits.length > 0) {
-        const before = strokesRef.current;
-        const drop = new Set(hits);
-        const after = before.filter((_, i) => !drop.has(i));
+      const before = strokesRef.current;
+      const after = scribbleErase(stroke.points, before);
+      if (after) {
         strokesRef.current = after;
         clearCanvas(liveCanvasRef.current, getLiveCtx());
         clearCanvas(displayCanvasRef.current, getTipCtx());
@@ -1183,6 +1242,8 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
     setCurrentPage(idx);
     setStrokes([]);
     resetHistory();
+    // Keep the zoom, but start the new page at its top instead of where the last one was being written.
+    setView(viewAtTop(viewRef.current, viewSizeRef.current));
   };
 
   const goToPage = (idx) => {
@@ -1240,6 +1301,11 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
     let oneFinger = null;    // a single finger sliding the page: { id, x0, y0, base: page position at the start, fired }
     // A pen is on the screen (a lost pointerup must not block scrolling for ever: the claim expires after 2 s without pen movement).
     const penOnScreen = () => penDownRef.current && performance.now() - lastPenAtRef.current < 2000;
+
+    // Apple Pencil also arrives as a touch, and a resting palm is a big touch: neither is a gesture finger.
+    const fingerTouches = (list) => Array.from(list).filter((t) => t.touchType !== 'stylus' && Math.max(t.radiusX || 0, t.radiusY || 0) < 50);
+    // Pen on the glass or just lifted → two-finger gestures must not start (they discard the stroke being written).
+    const penBusy = () => penOnScreen() || performance.now() - lastPenAtRef.current < 500;
 
     const isInsideBoard = (target) =>
       !!(target && (wrapper === target || wrapper.contains(target)));
@@ -1366,9 +1432,11 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
         }
       }
 
-      if (e.touches.length >= 2) {
+      const fingers = fingerTouches(e.touches);
+      if (fingers.length === e.touches.length && e.touches.length === e.changedTouches.length) activeTouches.clear();   // fresh sequence: drop pointers whose up was lost
+      if (fingers.length >= 2 && !penBusy()) {
         oneFinger = null;
-        gestureStart(touchPoints(e.touches));
+        gestureStart(touchPoints(fingers));
         // Stop parent scroll containers (Secret Note left column, etc.)
         if (e.cancelable !== false) e.preventDefault();
       }
@@ -1395,17 +1463,19 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
         }
         return;
       }
-      if (!boardActive || !gesture || e.touches.length < 2) return;
+      if (gesture && penBusy()) { gesture = null; return; }   // the pencil came down: writing wins
+      const fingers = fingerTouches(e.touches);
+      if (!boardActive || !gesture || fingers.length < 2) return;
       if (e.cancelable !== false) e.preventDefault();
-      gestureMove(touchPoints(e.touches));
+      gestureMove(touchPoints(fingers));
     };
 
     const onTouchEnd = (e) => {
       if (e.touches.length === 0) oneFinger = null;
-      if (e.touches.length < 2) {
+      if (fingerTouches(e.touches).length < 2) {
         gesture = null;
       }
-      if (e.touches.length === 0) boardActive = false;
+      if (e.touches.length === 0) { boardActive = false; activeTouches.clear(); }
     };
 
     // ── Pointer path (when first finger is pointer-captured on canvas,
@@ -1419,7 +1489,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       if (!isInsideBoard(e.target)) return;
       boardActive = true;
       activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      if (activeTouches.size >= 2) gestureStart([...activeTouches.values()]);
+      if (activeTouches.size >= 2 && !penBusy()) gestureStart([...activeTouches.values()]);
     };
 
     const onPointerMove = (e) => {
@@ -1428,6 +1498,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       if (!activeTouches.has(e.pointerId)) return;
       activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (activeTouches.size < 2 || !gesture) return;
+      if (penBusy()) { gesture = null; return; }
       if (e.cancelable !== false) e.preventDefault();
       gestureMove([...activeTouches.values()]);
     };
@@ -1548,8 +1619,9 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       const cssW = tempCanvas.width / dpr;
       const cssH = tempCanvas.height / dpr;
       stickers.forEach((st) => {
-        const { left, top, side } = stickerBox(st, cssW, cssH);
-        drawGridSticker(ctx, left * dpr, top * dpr, side * dpr);
+        const { left, top, side, height } = stickerBox(st, cssW, cssH);
+        if (st.type === 'image') drawImageSticker(ctx, st, left * dpr, top * dpr, side * dpr, height * dpr);
+        else drawGridSticker(ctx, left * dpr, top * dpr, side * dpr);
       });
       (pageStrokes || []).forEach(s => replayStroke(ctx, s, dpr));
       return tempCanvas.toDataURL('image/png');
@@ -1566,7 +1638,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
       return committed;
     };
 
-    return {
+    const api = {
       hasContent: () => {
         const all = [...pagesRef.current];
         all[currentPageRef.current] = getCurrentPageStrokes();
@@ -1589,12 +1661,14 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
           (force || pageHasInk(pageStrokes)) ? getCompositeDataURL(pageStrokes, stickerPages[currentPage] || []) : null
         );
       },
-      exportPageImages: async ({ force = false } = {}) => {
+      exportPageImages: async ({ force = false, includeStickerPages = false } = {}) => {
         const all = [...pagesRef.current];
         all[currentPageRef.current] = getCurrentPageStrokes();
         return all
           .map((ps, index) => ({ ps, index }))
-          .filter(({ ps, index }) => (force ? index === currentPageRef.current || pageHasInk(ps) : pageHasInk(ps)))
+          .filter(({ ps, index }) => (includeStickerPages && (stickerPages[index] || []).length
+            ? true
+            : (force ? index === currentPageRef.current || pageHasInk(ps) : pageHasInk(ps))))
           .map(({ ps, index }) => getCompositeDataURL(ps || [], stickerPages[index] || []));
       },
       getPagesData: () => {
@@ -1655,6 +1729,8 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
         });
       },
     };
+    liveApiRef.current = api;
+    return api;
   }, [currentPage, isGraph, pageTypes, initialIsGraph, stickerPages, resetView, setView]);
 
   // Paper (ruled lines / graph grid) drawn with CSS on the page element, scaled with the page.
@@ -1671,16 +1747,16 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
   };
 
   return (
-    <div ref={canvasWrapperRef} className="working-out-canvas" style={{ display: 'flex', flexDirection: 'column', height: '100%', minHeight: '400px', width: '100%', borderRadius: '24px', overflow: 'hidden', border: '1px solid #e2e8f0', background: '#fff', position: 'relative', touchAction: 'manipulation', userSelect: 'none', WebkitUserSelect: 'none', WebkitTouchCallout: 'none' }}>
+    <div ref={canvasWrapperRef} onPointerDownCapture={() => liveTouchRef.current?.()} className="working-out-canvas" style={{ display: 'flex', flexDirection: 'column', height: '100%', minHeight: '400px', width: '100%', borderRadius: '24px', overflow: 'hidden', border: '1px solid #e2e8f0', background: '#fff', position: 'relative', touchAction: 'manipulation', userSelect: 'none', WebkitUserSelect: 'none', WebkitTouchCallout: 'none' }}>
       <style>{SKETCH_GUARD_STYLE}</style>
       {!isSubmitted && (
         <div style={hideTitle
           ? { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '4px', padding: '6px 8px', background: '#f8fafc', borderBottom: '1px solid #e2e8f0' }
           : { display: 'flex', flexDirection: 'column', background: '#f8fafc', borderBottom: '1px solid #e2e8f0' }}>
           {/* Row 1: drawing tools (one line with row 2 when the title is hidden: `contents` lets both rows share the toolbar line) */}
-          <div style={hideTitle ? { display: 'contents' } : { display: 'flex', padding: '8px 14px', gap: '6px', alignItems: 'center' }}>
+          <div style={hideTitle ? { display: 'contents' } : { display: 'flex', flexWrap: 'wrap', padding: '8px 14px', gap: '6px', alignItems: 'center' }}>
             {hideTitle ? null : (
-              <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#64748b', marginRight: 'auto', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#64748b', marginRight: 'auto', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: '6px', whiteSpace: 'nowrap' }}>
                 {isGraph ? 'Graphing Canvas' : 'Working Out Pad'}
                 <span style={{ fontSize: '0.6rem', fontWeight: 700, color: '#a5b4fc', background: '#eef2ff', borderRadius: '4px', padding: '1px 5px', letterSpacing: '0.05em' }}>{CANVAS_VERSION}</span>
               </span>
@@ -1760,7 +1836,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
             </div>
           </div>
           {/* Row 2: page navigation + undo + clear */}
-          <div style={hideTitle ? { display: 'contents' } : { display: 'flex', padding: '6px 14px 8px', gap: '6px', alignItems: 'center', borderTop: '1px solid #e2e8f0' }}>
+          <div style={hideTitle ? { display: 'contents' } : { display: 'flex', flexWrap: 'wrap', padding: '6px 14px 8px', gap: '6px', alignItems: 'center', borderTop: '1px solid #e2e8f0' }}>
             <button onClick={handleUndo} disabled={!undoStack.length} aria-label="Undo" title="Undo" style={{ width: '30px', height: '30px', borderRadius: '8px', border: 'none', cursor: undoStack.length ? 'pointer' : 'default', background: '#f1f5f9', color: '#64748b', opacity: undoStack.length ? 1 : 0.4, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <RotateCcw size={15} />
             </button>
@@ -1792,6 +1868,32 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
             >
               <Grid3x3 size={15} /> {!hideTitle && 'Grid'}
             </button>
+            {allowImages && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => imageInputRef.current?.click()}
+                  disabled={pageStickers.length >= STICKER_MAX_PER_PAGE}
+                  title="Add a photo or screenshot (you can also paste one)"
+                  aria-label="Add image"
+                  style={{ height: '30px', padding: '0 10px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px', background: '#f1f5f9', color: '#64748b', fontWeight: 800, fontSize: '0.72rem' }}
+                >
+                  <ImagePlus size={15} /> Image
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scanInputRef.current?.click()}
+                  disabled={pageStickers.length >= STICKER_MAX_PER_PAGE}
+                  title="Photograph a page and straighten it"
+                  aria-label="Scan a page"
+                  style={{ height: '30px', padding: '0 10px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px', background: '#f1f5f9', color: '#64748b', fontWeight: 800, fontSize: '0.72rem' }}
+                >
+                  <ScanLine size={15} /> Scan
+                </button>
+                <input ref={imageInputRef} type="file" accept="image/*" hidden onChange={(e) => { insertImageFile(e.target.files?.[0]); e.target.value = ''; }} />
+                <input ref={scanInputRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) setScanFile(f); e.target.value = ''; }} />
+              </>
+            )}
             <div style={{ flex: 1, minWidth: 0 }} />
             {confirmClear ? (
               <>
@@ -1819,7 +1921,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
             {historyFlash.label}
           </div>
         )}
-        <div style={{ position: 'absolute', left: pagePos.x, top: pagePos.y, width: PAGE_W * u, height: PAGE_H * u, visibility: cssScale > 0 ? 'visible' : 'hidden', boxShadow: '0 1px 6px rgba(15,23,42,0.18)', overflow: 'hidden', ...bgStyle }}>
+        <div style={{ position: 'absolute', left: pagePos.x, top: pagePos.y, width: PAGE_W * u, height: PAGE_H * u, visibility: cssScale > 0 ? 'inherit' : 'hidden', boxShadow: '0 1px 6px rgba(15,23,42,0.18)', overflow: 'hidden', ...bgStyle }}>
           {isGraph && (
             <>
               <div style={{ position: 'absolute', top: '50%', left: 0, right: 0, height: '2px', background: '#94a3b8', transform: 'translateY(-50%)', pointerEvents: 'none' }} />
@@ -1833,7 +1935,7 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
           />
           <canvas
             ref={liveCanvasRef}
-            style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}
+            style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none', mixBlendMode: activeTool === 'highlighter' ? 'multiply' : undefined }}
           />
           <canvas
             ref={displayCanvasRef}
@@ -1867,6 +1969,14 @@ const WorkingOutCanvas = React.memo(forwardRef(({ questionType, isSubmitted, isG
             />
           )}
         </div>
+        {imageNote && (
+          <div role="status" style={{ position: 'absolute', left: '50%', top: 12, transform: 'translateX(-50%)', zIndex: 30, padding: '8px 14px', borderRadius: 12, background: 'rgba(30,27,75,0.9)', color: '#fff', fontSize: '0.78rem', fontWeight: 800 }}>{imageNote}</div>
+        )}
+        {scanFile && (
+          <React.Suspense fallback={null}>
+            <ScanCropper file={scanFile} onCancel={() => setScanFile(null)} onDone={(img) => { setScanFile(null); placeImage(img); }} />
+          </React.Suspense>
+        )}
         {view.zoom > SNAP_ZOOM && (
           <button
             type="button"

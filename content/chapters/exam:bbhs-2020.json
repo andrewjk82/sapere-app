@@ -452,16 +452,10 @@
         },
         {
           "id": "bbhs2020-11a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "In a triangle, the sides are 8, 10 and 7. Show that $\\cos A = \\dfrac{23}{32}$, where $A$ is the angle opposite the side of length 7.",
-          "options": [
-            "\\(-\\cos A = \\dfrac{8^2 + 10^2 - 7^2}{2 \\times 8 \\times 10} = \\dfrac{64 + 100 - 49}{160} = \\dfrac{115}{160} = \\dfrac{23}{32}\\)",
-            "\\(\\cos A = \\dfrac{8^2 + 10^2 - 7^2}{2 \\times 8 \\times 10} = \\dfrac{64 + 100 - 49}{160} = \\dfrac{115}{160} = \\dfrac{23}{32}\\)",
-            "\\(\\cos A = \\frac{1}{2 \\times 8 \\times 10} = \\dfrac{64 + 100 - 49}{160} = \\dfrac{115}{160} = \\dfrac{23}{32}\\)",
-            "\\(\\cos A = \\frac{2 \\times 8 \\times 10}{8^2 + 10^2 - 7^2} = \\dfrac{64 + 100 - 49}{160} = \\dfrac{115}{160} = \\dfrac{23}{32}\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\cos A = \\dfrac{8^2 + 10^2 - 7^2}{2 \\times 8 \\times 10} = \\dfrac{64 + 100 - 49}{160} = \\dfrac{115}{160} = \\dfrac{23}{32}\\)",
           "hint": "Use the cosine rule: $c^2 = a^2 + b^2 - 2ab\\cos C$.",
           "solution": "The correct answer is \\(\\cos A = \\dfrac{8^2 + 10^2 - 7^2}{2 \\times 8 \\times 10} = \\dfrac{64 + 100 - 49}{160} = \\dfrac{115}{160} = \\dfrac{23}{32}\\).",
           "steps": [
@@ -1282,16 +1276,10 @@
         },
         {
           "id": "bbhs2020-18a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "Show that $\\dfrac{d}{dx}(e^{2x}\\cos x) = e^{2x}(2\\cos x - \\sin x)$.",
-          "options": [
-            "By the product rule: \\(\\frac{d}{dx}(e^{2x}\\cos x) = 2e^{2x}\\sin x - e^{2x}\\cos x = e^{2x}(2\\sin x - \\cos x)\\).",
-            "By the product rule: \\(\\dfrac{d}{dx}(e^{2x}\\cos x) = e^{2x}\\cos x - e^{2x}\\sin x = e^{2x}(\\cos x - \\sin x)\\).",
-            "By the product rule: \\(\\dfrac{d}{dx}(e^{2x}\\cos x) = 2e^{2x}\\cos x + e^{2x}\\sin x = e^{2x}(2\\cos x + \\sin x)\\).",
-            "By the product rule: \\(\\frac{d}{dx}(e^{2x}\\cos x) = 2e^{2x}\\cos x - e^{2x}\\sin x = e^{2x}(2\\cos x - \\sin x)\\)."
-          ],
-          "answer": 3,
+          "answer": "By the product rule: \\(\\frac{d}{dx}(e^{2x}\\cos x) = 2e^{2x}\\cos x - e^{2x}\\sin x = e^{2x}(2\\cos x - \\sin x)\\).",
           "hint": "Apply the product rule with $u = e^{2x}$ and $v = \\cos x$.",
           "solution": "The correct answer is By the product rule: \\(\\frac{d}{dx}(e^{2x}\\cos x) = 2e^{2x}\\cos x - e^{2x}\\sin x = e^{2x}(2\\cos x - \\sin x)\\)..",
           "steps": [
@@ -1702,16 +1690,10 @@
         },
         {
           "id": "bbhs2020-21",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Show that $\\displaystyle\\int_0^2 \\sqrt{4x+1}\\,dx = \\dfrac{13}{3}$.",
-          "options": [
-            "\\(\\left[\\dfrac{(4x+1)^{3/2}}{3}\\right]_0^2 = \\dfrac{27}{3} - \\dfrac{1}{3} = \\dfrac{26}{3}\\)",
-            "\\(\\left[\\dfrac{(4x+1)^{3/2}}{6}\\right]_0^2 = \\dfrac{27}{6} - \\dfrac{1}{6} = \\dfrac{26}{6} = \\dfrac{13}{3}\\)",
-            "\\(\\left[\\dfrac{(4x+1)^{3/2}}{6}\\right]_0^2 = \\dfrac{1}{6} - \\dfrac{27}{6} = -\\dfrac{26}{6} = -\\dfrac{13}{3}\\)",
-            "\\(\\left[\\dfrac{(4x+1)^{3/2}}{6}\\right]_0^2 = \\dfrac{9}{6} - \\dfrac{1}{6} = \\dfrac{8}{6} = \\dfrac{4}{3}\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\left[\\dfrac{(4x+1)^{3/2}}{6}\\right]_0^2 = \\dfrac{27}{6} - \\dfrac{1}{6} = \\dfrac{26}{6} = \\dfrac{13}{3}\\)",
           "hint": "Write $\\sqrt{4x+1} = (4x+1)^{1/2}$ and use the reverse chain rule to integrate.",
           "solution": "The correct answer is \\(\\left[\\frac{(4x+1)^{3/2}}{6}\\right]_0^2 = \\frac{27}{6} - \\frac{1}{6} = \\frac{26}{6} = \\frac{13}{3}\\).",
           "steps": [
@@ -2560,16 +2542,10 @@
         },
         {
           "id": "bbhs2020-28a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The time (minutes) a customer queues has PDF $f(x) = k(64 - x^2)$ for $0 \\leq x \\leq 8$, and 0 otherwise. Show that $k = \\dfrac{3}{1024}$.",
-          "options": [
-            "\\(-\\int_0^8 k(64-x^2)\\,dx = k\\left[64x - \\frac{x^3}{3}\\right]_0^8 = k \\cdot \\frac{1024}{3} = 1 \\Rightarrow k = \\frac{3}{1024}\\)",
-            "\\(\\int_0^8 k(64-x^2)\\,dx = k\\left[64x - \\frac{1}{3}\\right]_0^8 = k \\cdot \\frac{1024}{3} = 1 \\Rightarrow k = \\frac{3}{1024}\\)",
-            "\\(\\int_0^8 k(64-x^2)\\,dx = k\\left[64x - \\frac{3}{x^3}\\right]_0^8 = k \\cdot \\frac{1024}{3} = 1 \\Rightarrow k = \\frac{3}{1024}\\)",
-            "\\(\\int_0^8 k(64-x^2)\\,dx = k\\left[64x - \\frac{x^3}{3}\\right]_0^8 = k \\cdot \\frac{1024}{3} = 1 \\Rightarrow k = \\frac{3}{1024}\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(\\int_0^8 k(64-x^2)\\,dx = k\\left[64x - \\frac{x^3}{3}\\right]_0^8 = k \\cdot \\frac{1024}{3} = 1 \\Rightarrow k = \\frac{3}{1024}\\)",
           "hint": "For a valid PDF, $\\int_{-\\infty}^{\\infty} f(x)\\,dx = 1$.",
           "solution": "The correct answer is \\(\\int_0^8 k(64-x^2)\\,dx = k\\left[64x - \\frac{x^3}{3}\\right]_0^8 = k \\cdot \\frac{1024}{3} = 1 \\Rightarrow k = \\frac{3}{1024}\\).",
           "steps": [
@@ -3081,16 +3057,10 @@
         },
         {
           "id": "bbhs2020-32a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "A window is a rectangle of width $2r$ and height $h$, surmounted by a semicircle of radius $r$. The perimeter is $16\\pi$ metres. Show that $h = 8\\pi - r - \\dfrac{1}{2}\\pi r$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "Perimeter \\(= 2h + 2r + \\pi r = 16\\pi\\), so \\(2h = 16\\pi - 2r - \\pi r\\), giving \\(h = 8\\pi - r - \\frac{1}{2}\\pi r\\)."
-          ],
-          "answer": 3,
+          "answer": "Perimeter \\(= 2h + 2r + \\pi r = 16\\pi\\), so \\(2h = 16\\pi - 2r - \\pi r\\), giving \\(h = 8\\pi - r - \\frac{1}{2}\\pi r\\).",
           "hint": "The perimeter consists of: two vertical sides ($2h$), the base ($2r$), and the semicircle ($\\pi r$).",
           "solution": "The correct answer is Perimeter \\(= 2h + 2r + \\pi r = 16\\pi\\), so \\(2h = 16\\pi - 2r - \\pi r\\), giving \\(h = 8\\pi - r - \\frac{1}{2}\\pi r\\)..",
           "steps": [
@@ -3634,16 +3604,10 @@
         },
         {
           "id": "bbhs2020s-11a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "In a triangle, the sides are 9, 12 and 6. Show that $\\cos A = \\dfrac{7}{8}$, where $A$ is the angle opposite the side of length 6.",
-          "options": [
-            "\\(-\\cos A = \\dfrac{9^2 + 12^2 - 6^2}{2 \\times 9 \\times 12} = \\dfrac{81 + 144 - 36}{216} = \\dfrac{189}{216} = \\dfrac{7}{8}\\)",
-            "\\(\\cos A = \\dfrac{9^2 + 12^2 - 6^2}{2 \\times 9 \\times 12} = \\dfrac{81 + 144 - 36}{216} = \\dfrac{189}{216} = \\dfrac{7}{8}\\)",
-            "\\(\\cos A = \\frac{1}{2 \\times 9 \\times 12} = \\dfrac{81 + 144 - 36}{216} = \\dfrac{189}{216} = \\dfrac{7}{8}\\)",
-            "\\(\\cos A = \\frac{2 \\times 9 \\times 12}{9^2 + 12^2 - 6^2} = \\dfrac{81 + 144 - 36}{216} = \\dfrac{189}{216} = \\dfrac{7}{8}\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\cos A = \\dfrac{9^2 + 12^2 - 6^2}{2 \\times 9 \\times 12} = \\dfrac{81 + 144 - 36}{216} = \\dfrac{189}{216} = \\dfrac{7}{8}\\)",
           "hint": "Use the cosine rule: $\\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc}$.",
           "solution": "The correct answer is \\(\\cos A = \\dfrac{9^2 + 12^2 - 6^2}{2 \\times 9 \\times 12} = \\dfrac{81 + 144 - 36}{216} = \\dfrac{189}{216} = \\dfrac{7}{8}\\).",
           "steps": [
@@ -4155,16 +4119,10 @@
         },
         {
           "id": "bbhs2020s-18a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "Show that $\\dfrac{d}{dx}(e^{3x}\\sin x) = e^{3x}(3\\sin x + \\cos x)$.",
-          "options": [
-            "-By the product rule: \\(\\frac{d}{dx}(e^{3x}\\sin x) = 3e^{3x}\\sin x + e^{3x}\\cos x = e^{3x}(3\\sin x + \\cos x)\\).",
-            "By the product rule: \\(\\dfrac{d}{dx}(e^{3x}\\sin x) = e^{3x}\\sin x + e^{3x}\\cos x = e^{3x}(\\sin x + \\cos x)\\).",
-            "By the product rule: \\(\\dfrac{d}{dx}(e^{3x}\\sin x) = 3e^{3x}\\sin x - e^{3x}\\cos x = e^{3x}(3\\sin x - \\cos x)\\).",
-            "By the product rule: \\(\\frac{d}{dx}(e^{3x}\\sin x) = 3e^{3x}\\sin x + e^{3x}\\cos x = e^{3x}(3\\sin x + \\cos x)\\)."
-          ],
-          "answer": 3,
+          "answer": "By the product rule: \\(\\frac{d}{dx}(e^{3x}\\sin x) = 3e^{3x}\\sin x + e^{3x}\\cos x = e^{3x}(3\\sin x + \\cos x)\\).",
           "hint": "Apply the product rule with $u = e^{3x}$ and $v = \\sin x$.",
           "solution": "The correct answer is By the product rule: \\(\\frac{d}{dx}(e^{3x}\\sin x) = 3e^{3x}\\sin x + e^{3x}\\cos x = e^{3x}(3\\sin x + \\cos x)\\)..",
           "steps": [
@@ -4361,16 +4319,10 @@
         },
         {
           "id": "bbhs2020s-21",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Show that $\\displaystyle\\int_0^3 \\sqrt{4x+4}\\,dx = \\dfrac{28}{3}$.",
-          "options": [
-            "\\(-\\int_0^3 2\\sqrt{x+1}\\,dx = \\left[\\frac{4}{3}(x+1)^{3/2}\\right]_0^3 = \\frac{4}{3}(8) - \\frac{4}{3}(1) = \\frac{28}{3}\\)",
-            "\\(\\int_0^3 2\\sqrt{x+1}\\,dx = \\left[\\frac{1}{3}(x+1)^{3/2}\\right]_0^3 = \\frac{4}{3}(8) - \\frac{4}{3}(1) = \\frac{28}{3}\\)",
-            "\\(\\int_0^3 2\\sqrt{x+1}\\,dx = \\left[\\frac{3}{4}(x+1)^{3/2}\\right]_0^3 = \\frac{4}{3}(8) - \\frac{4}{3}(1) = \\frac{28}{3}\\)",
-            "\\(\\int_0^3 2\\sqrt{x+1}\\,dx = \\left[\\frac{4}{3}(x+1)^{3/2}\\right]_0^3 = \\frac{4}{3}(8) - \\frac{4}{3}(1) = \\frac{28}{3}\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(\\int_0^3 2\\sqrt{x+1}\\,dx = \\left[\\frac{4}{3}(x+1)^{3/2}\\right]_0^3 = \\frac{4}{3}(8) - \\frac{4}{3}(1) = \\frac{28}{3}\\)",
           "hint": "Write $\\sqrt{4x+4} = 2\\sqrt{x+1} = 2(x+1)^{1/2}$ and integrate using the reverse chain rule.",
           "solution": "The correct answer is \\(\\int_0^3 2\\sqrt{x+1}\\,dx = \\left[\\frac{4}{3}(x+1)^{3/2}\\right]_0^3 = \\frac{4}{3}(8) - \\frac{4}{3}(1) = \\frac{28}{3}\\).",
           "steps": [
@@ -4986,16 +4938,10 @@
         },
         {
           "id": "bbhs2020s-28a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The time (minutes) spent at a self-serve checkout has PDF $f(x) = k(25 - x^2)$ for $0 \\leq x \\leq 5$, and 0 otherwise. Show that $k = \\dfrac{3}{250}$.",
-          "options": [
-            "\\(-\\int_0^5 k(25-x^2)\\,dx = k\\left[25x - \\frac{x^3}{3}\\right]_0^5 = k \\cdot \\frac{250}{3} = 1 \\Rightarrow k = \\frac{3}{250}\\)",
-            "\\(\\int_0^5 k(25-x^2)\\,dx = k\\left[25x - \\frac{1}{3}\\right]_0^5 = k \\cdot \\frac{250}{3} = 1 \\Rightarrow k = \\frac{3}{250}\\)",
-            "\\(\\int_0^5 k(25-x^2)\\,dx = k\\left[25x - \\frac{3}{x^3}\\right]_0^5 = k \\cdot \\frac{250}{3} = 1 \\Rightarrow k = \\frac{3}{250}\\)",
-            "\\(\\int_0^5 k(25-x^2)\\,dx = k\\left[25x - \\frac{x^3}{3}\\right]_0^5 = k \\cdot \\frac{250}{3} = 1 \\Rightarrow k = \\frac{3}{250}\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(\\int_0^5 k(25-x^2)\\,dx = k\\left[25x - \\frac{x^3}{3}\\right]_0^5 = k \\cdot \\frac{250}{3} = 1 \\Rightarrow k = \\frac{3}{250}\\)",
           "hint": "For a valid PDF, $\\int_{-\\infty}^{\\infty} f(x)\\,dx = 1$.",
           "solution": "The correct answer is \\(\\int_0^5 k(25-x^2)\\,dx = k\\left[25x - \\frac{x^3}{3}\\right]_0^5 = k \\cdot \\frac{250}{3} = 1 \\Rightarrow k = \\frac{3}{250}\\).",
           "steps": [
@@ -5489,16 +5435,10 @@
         },
         {
           "id": "bbhs2020s-32a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "A window is a rectangle of width $2r$ and height $h$, surmounted by a semicircle of radius $r$. The perimeter is $20\\pi$ metres. Show that $h = 10\\pi - r - \\dfrac{1}{2}\\pi r$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "Perimeter \\(= 2h + 2r + \\pi r = 20\\pi\\), so \\(2h = 20\\pi - 2r - \\pi r\\), giving \\(h = 10\\pi - r - \\frac{1}{2}\\pi r\\)."
-          ],
-          "answer": 3,
+          "answer": "Perimeter \\(= 2h + 2r + \\pi r = 20\\pi\\), so \\(2h = 20\\pi - 2r - \\pi r\\), giving \\(h = 10\\pi - r - \\frac{1}{2}\\pi r\\).",
           "hint": "The perimeter consists of: two vertical sides ($2h$), the base ($2r$), and the semicircle ($\\pi r$).",
           "solution": "The correct answer is Perimeter \\(= 2h + 2r + \\pi r = 20\\pi\\), so \\(2h = 20\\pi - 2r - \\pi r\\), giving \\(h = 10\\pi - r - \\frac{1}{2}\\pi r\\)..",
           "steps": [

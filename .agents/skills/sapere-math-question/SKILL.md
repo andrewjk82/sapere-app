@@ -141,6 +141,18 @@ If a profile does not exist for the target chapter, **DO NOT proceed with modify
 
 ### Pedagogical Guidelines
 
+**Primary-school / OC explanation level:** When a question is intended for primary
+students (including OC thinking-skills questions), write for a child seeing the
+idea for the first time. Use short, familiar sentences and explain one small
+idea at a time. Avoid unexplained terms such as “necessary condition”,
+“injective”, “premise”, or “conclusion”; replace them with the actual clue in
+the question and say what it means in everyday words. For logic questions, show
+the clue as a small labelled picture, table, or sequence and highlight the part
+being used. For number questions, include a tiny worked example with each
+counting or calculation step shown. Explain what the highlighted part tells the
+student, and do not add abstract notation or decorative/repeated diagrams that
+do not help solve that exact question. Keep source question wording unchanged.
+
 1. **Step 1 — 문제 파악**: 주어진 정보 정리, 어떤 개념이 필요한지 명시
 2. **Step 2 — 핵심 공식/원리**: 적용할 수학적 원리를 명시하고, 왜 이것이 적용되는지 설명
 3. **Step 3 — 풀이 과정**: 실제 계산을 단계적으로 보여줌
@@ -598,6 +610,15 @@ the defects in the student UI.
   for fractions, `\sqrt{...}` for roots, `\sin`/`\cos` etc. for functions,
   and `^\circ` for degree symbols. Do not leave slash fractions such as
   `a/b`, raw trig equations, or bare LaTeX commands that render as prose.
+- Do not rely on the UI to infer math mode. Wrap math inside mixed prose too,
+  especially stems and choices such as `x=-2 and 3`; use `\text{...}` for the
+  words inside a math choice. Apply the same check to hints, explanations,
+  key points, and nested multipart entries. Keep exponents grouped (for
+  example, `e^{2x}`); never reconstruct them from Unicode superscript pieces.
+- In every batch, parse all changed math spans with KaTeX and visually inspect
+  at least one rendered question that mixes prose and math. Check each option
+  independently because a single unwrapped choice can render in a different
+  font or as literal text while neighboring choices look correct.
 - Wrap each separate math line individually, including multiline working.
   Check radicals and nested fractions for balanced braces and delimiters.
 - Recalculate the answer independently. Confirm exactly one correct option,
@@ -625,6 +646,42 @@ the defects in the student UI.
 - Review all step figures as well as the question figure; copied SVGs can
   preserve a defect across every step. Make each changed diagram visually
   distinct only where it communicates the next reasoning step.
+- **SVG math typography (2026-11-25, `khs23-y8-t4a-q16c` incident):** Because
+  `MathView.jsx` does not run KaTeX inside `figure.svg`, NEVER write raw slash
+  fractions (`y = 1/2`) or hyphen minus (`y = -x - 1`) in plain Arial SVG text.
+  Always use `KaTeX_Math, 'Times New Roman', serif` (italic) for variables,
+  `KaTeX_Main, 'Times New Roman', serif` with Unicode minus (`−`) for operators
+  and numbers, and draw **stacked vertical fractions** (numerator + horizontal
+  vinculum `<line>` + denominator) with a subtle white pill backdrop (`fill="#ffffff"
+  fill-opacity="0.92"`) placed clear of all lines and axes. Also wrap math in `hint`
+  with `\(...\)`.
+- **Exact angle sectors & multi-step geometry visuals (2026-11-25, `khs23-y8-t4a-q25`
+  & `wghs20-y7-yr-p1-s1-q1` incidents):** NEVER mark angles with floating `<circle>`
+  dots. Always compute exact unit vectors along both rays from the exact vertex and
+  draw an exact SVG `<path>` sector + arc between the two rays. Center angle value
+  labels along the interior angle bisector so they never touch a side or hypotenuse.
+  For multi-step geometry proofs (construction lines, parallel Z/F/U angles,
+  overlapping shapes), include a dedicated progressive SVG on EVERY reasoning step
+  highlighting the exact construction line, Z/F/U path, and matching angle pairs used
+  in that step.
+
+### Printed marks of the paper (배점) — always, with every new paper
+When you add a past paper to the bank, its printed marks go in with it, in the same commit. Standing rule, never needs
+to be repeated; no one has to ask. (The class marking screen scores a paper from these marks.)
+
+1. `npm run content:papers` — the paper must be listed. A new id shape needs one line in `PAPERS` in `tools/content/papers.mjs`.
+2. `npm run content:paper-marks -- <paperId>` — prints the question labels that need a mark.
+   Labels shown as `pa:12` name the section; write them the same way in `--marks`.
+3. Read the marks off the paper itself (right-hand column, "(2 marks)", "[2]"). Open the page and look; do not trust text
+   extraction alone. Include every part on the paper, also parts not added to the bank.
+4. `npm run content:paper-marks -- <paperId> --total <cover total> --marks '{"1":1,"11ai":2,"11b":3}'` — saves only if every
+   bank question has a mark and the sum equals the cover total.
+5. Never guess or split a mark. If it cannot be read, or the bank splits a question the paper marks as one:
+   `npm run content:paper-marks -- <paperId> --skip "reason"`.
+6. Commit `tools/content/paper-marks.json` and `paper-marks-status.json` with the questions. `npm run content:validate` lists any
+   paper still without marks: that list must be empty before you push.
+
+Adding more questions to a paper that already has marks: run `npm run content:paper-marks` again; it reports labels with no mark.
 
 ### Final batch gate
 - Search every newly added ID and scan all of its math-bearing fields for

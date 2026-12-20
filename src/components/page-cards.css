@@ -1,0 +1,80 @@
+/* ───────── Same cards and buttons on every page ─────────
+   Panels: 28px corners, no border, the soft puffy shadow. Tiles (the clickable picks on Daily Study / Daily Challenge):
+   24px corners, same shadow, flat card colour (no gradient). Main buttons: purple pill in the theme colour.
+   Only looks are set here; layout and behaviour of each page are untouched. */
+html[data-clay="1"] .cs__panel,
+html[data-clay="1"] .cs__rec,
+html[data-clay="1"] .xh-hero,
+html[data-clay="1"] .xh-sec,
+html[data-clay="1"] .xh-card,
+html[data-clay="1"] .xh-stat,
+html[data-clay="1"] .xh-next {
+  border: 0 !important; border-radius: 28px; box-shadow: var(--clay-puff);
+}
+html[data-clay="1"] .cs__test-card,
+html[data-clay="1"] .tts-hub-card {
+  border: 0 !important; border-radius: 24px; box-shadow: var(--clay-puff-sm);
+}
+html[data-clay="1"] .tts-hub-card { background: var(--clay-card) !important; }
+/* inline white cards at 22px / 26px corners (the skin in clay-app.css already handles 20 / 24 / 28 / 32) */
+html[data-clay="1"] .app-shell__main [style*="background: rgb(255, 255, 255)"][style*="border-radius: 22px"],
+html[data-clay="1"] .app-shell__main [style*="background: rgb(255, 255, 255)"][style*="border-radius: 26px"] {
+  box-shadow: var(--clay-puff) !important; border-radius: 28px !important;
+}
+/* Main button: purple pill (Exam Prep / OC) */
+html[data-clay="1"] .xh-btn { border-radius: 999px; }
+html[data-clay="1"] .xh-btn--primary { background: var(--clay-purple); box-shadow: var(--clay-puff-sm); }
+html[data-clay="1"] .xh-btn:not(.xh-btn--primary) { background: var(--clay-card); border-color: transparent; box-shadow: var(--clay-puff-sm); }
+html[data-clay="1"] .app-shell__main .exam-prep-start { background: var(--clay-purple) !important; border-radius: 999px !important; box-shadow: var(--clay-puff-sm) !important; }
+
+/* ───────── Same page width and left edge on every student page (wide screens) ─────────
+   Every page uses the full width next to the menu, like the Schedule. Before this each page had its own cap
+   (900 / 960 / 980 / 1080 / 1240) and sat centred, so the left edge and the width changed from page to page. */
+@media (min-width: 921px) {
+  html.has-dock .app-shell .app-shell__main > .app-page,
+  html.has-dock .app-shell .app-shell__main > .xh {
+    max-width: none; width: 100%; margin-left: 0; margin-right: 0; box-sizing: border-box;
+  }
+  html.has-dock .app-shell .app-shell__main > .xh { padding: 0; }
+  html.has-dock .app-shell .app-shell__main .cs,
+  html.has-dock .app-shell .app-shell__main .tts-hub { max-width: none; margin-left: 0; margin-right: 0; }
+}
+
+/* ───────── Daily Study tiles: same look as the dashboard tiles ─────────
+   Icon in a colour square (top-left), title and status left-aligned, soft card colour; finished = green.
+   CSS only: the tile markup and click behaviour of ChallengeStartView are untouched. */
+html[data-clay="1"] .cs__test-card { background: var(--clay-card); height: 190px; }
+html[data-clay="1"] .cs__test-card--pending,
+html[data-clay="1"] .cs__test-card--ended,
+html[data-clay="1"] .cs__test-card--loading,
+html[data-clay="1"] .cs__test-card--neutral { background: var(--clay-card); }
+html[data-clay="1"] .cs__test-card--completed { background: #e3f4e8; box-shadow: none; border: 2px solid #bfe3c9 !important; }
+html[data-clay="1"] .cs__test-card--with-note .cs__tile-title { transform: none; }
+html[data-clay="1"] .cs__tile-main { text-align: center; padding: 14px 18px; }
+/* Every title sits at the same height, centred, whether or not the tile has a note strip under it */
+html[data-clay="1"] .cs__tile-title {
+  position: absolute; left: 12px; right: 12px; top: 82px; text-align: center; font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em;
+}
+html[data-clay="1"] .cs__tile-watermark {
+  top: 16px; left: 18px; right: auto; width: 44px; height: 44px; padding: 10px; box-sizing: border-box; border-radius: 14px;
+  background: color-mix(in srgb, var(--clay-purple) 24%, #fff); color: color-mix(in srgb, var(--clay-purple) 85%, #000) !important; opacity: 1 !important; stroke-width: 2.2; z-index: 0;
+}
+html[data-clay="1"] .cs__test-card--completed .cs__tile-watermark { background: #cdeed8; color: #1f8a4f !important; }
+html[data-clay="1"] .cs__tile-status { left: auto; right: 14px; top: 14px; }
+html[data-clay="1"] .cs__note-strip { background: var(--clay-inset); border-top: 0; justify-content: flex-start; padding-left: 18px; }
+
+/* ───────── Daily Challenge hub: big icon cards ───────── */
+html[data-clay="1"] .tts-hub__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+html[data-clay="1"] .tts-hub__reset { padding: 8px 16px; border-radius: 999px; background: var(--clay-inset); color: var(--clay-soft); font-weight: 800; font-size: 0.85rem; white-space: nowrap; }
+html[data-clay="1"] .tts-hub-card { aspect-ratio: auto; min-height: 250px; padding: 20px 14px; gap: 6px; justify-content: flex-start; }
+html[data-clay="1"] .tts-hub-card__glyph {
+  width: 80px; height: 80px; margin-bottom: 8px; display: grid; place-items: center; border-radius: 28px;
+  background: color-mix(in srgb, var(--hub-accent) 24%, #fff); color: color-mix(in srgb, var(--hub-accent) 82%, #000); font-size: 2.4rem; box-shadow: var(--clay-puff-sm);
+}
+html[data-clay="1"] .tts-hub-card__name { font-size: 1.2rem; font-weight: 800; color: var(--clay-ink); }
+html[data-clay="1"] .tts-hub-card__tries { font-size: 0.78rem; font-weight: 700; color: var(--clay-soft); }
+html[data-clay="1"] .tts-hub-card__play {
+  margin-top: auto; padding: 9px 26px; border-radius: 999px; background: color-mix(in srgb, var(--hub-accent) 24%, #fff); color: color-mix(in srgb, var(--hub-accent) 82%, #000); font-weight: 800; font-size: 0.95rem; box-shadow: var(--clay-puff-sm);
+}
+/* the finished tile has a 2px border, so its title starts 2px higher to line up with the others */
+html[data-clay="1"] .cs__test-card--completed .cs__tile-title { top: 80px; }

@@ -1,10 +1,15 @@
 import { useState, useEffect, useMemo, useCallback, useRef, lazy, Suspense } from 'react';
+import WhatsNewModal from './components/WhatsNewModal';
+import { shouldShowWhatsNew } from './utils/whatsNew';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence, useScroll, useMotionValueEvent } from 'framer-motion';
 import { useAuth } from './context/AuthContext';
 import { useToast } from './context/ToastContext';
 import { useProfile } from './context/ProfileContext';
+import { examIdForTab } from './utils/examHub';
+import { syncSpecialWeekly } from './services/specialWeeklyService';
 import { studentService } from './services/studentService';
+import useLiveDoc from './hooks/useLiveDoc';
 import Sidebar from './components/Sidebar';
 import ErrorBoundary from './components/ErrorBoundary';
 import MedalCelebrationModal from './components/MedalCelebrationModal';
@@ -17,8 +22,6 @@ import {
 import { notifyTeacherCalcStuck } from './utils/challengeUtils';
 import { playSchoolBell } from './utils/schoolBell';
 import { installButtonFeedback } from './utils/uiFeedback';
-// Side-effect: installs window.__sapereTrafficTracker used by firestoreWrapper.
-import { setTrafficUserContext } from './services/trafficTrackerService';
 
 // 한 페이지 로드당 종소리 1회만 — React StrictMode 이중 마운트/재렌더 방지.
 let bellRungThisLoad = false;
@@ -48,6 +51,8 @@ installButtonFeedback();
     });
   } catch (_) { /* sessionStorage unavailable */ }
 })();
+
+if (import.meta.env.PROD) startDeployWatcher();
 
 const lazyWithReload = (importer) => {
   // Convert the importer function to a stable string key for sessionStorage.
@@ -82,27 +87,31 @@ const lazyWithReload = (importer) => {
       })
   );
 };
-// Dashboard and Schedule are eagerly imported — they are the first screens
-// students and tutors see, so lazy-loading them only adds latency and risks
-// "Failed to fetch dynamically imported module" errors on stale deploys.
+// Dashboard is eagerly imported — it is the first screen students and tutors
+// see. Schedule/Library/Feedback are code-split (lazyWithReload handles stale-
+// deploy chunk errors): Schedule pulled pdf.js + the ink canvas (~700 KB of
+// source) into the bundle every login had to download before first paint.
 import Dashboard from './components/Dashboard';
-import Feedback from './components/Feedback';
-import CurriculumGraph3D from './components/CurriculumGraph3D';
-import Schedule from './components/Schedule';
-import Library from './components/Library';
+const Feedback = lazyWithReload(() => import('./components/Feedback'));
+const CurriculumGraph3D = lazyWithReload(() => import('./components/CurriculumGraph3D'));
+const Schedule = lazyWithReload(() => import('./components/Schedule'));
+const Library = lazyWithReload(() => import('./components/Library'));
 import { StudyTimerPill } from './components/studyTimer/StudyTimerPill';
 import { reloadWithRepair, chunkUrlsInImporter } from './utils/crashRecovery';
+import { startDeployWatcher, isDeployStale, reloadForNewDeploy } from './utils/deployWatcher';
 import { StudyTimerSessionModal } from './components/studyTimer/StudyTimerSessionModal';
 const StudentList = lazyWithReload(() => import('./components/StudentList'));
+const ClassPage = lazyWithReload(() => import('./components/ClassPage'));
 const Curriculum = lazyWithReload(() => import('./components/Curriculum'));
 const DailyChallenge = lazyWithReload(() => import('./components/DailyChallenge'));
 const TimesTableSprint = lazyWithReload(() => import('./components/TimesTableSprint'));
 const StudyTimerPage = lazyWithReload(() => import('./components/studyTimer/StudyTimerPage'));
 const Settings = lazyWithReload(() => import('./components/Settings'));
+const HeroPage = lazyWithReload(() => import('./components/hero/HeroPage'));
 const StudentDetail = lazyWithReload(() => import('./components/StudentDetail'));
 const ReportsAdmin = lazyWithReload(() => import('./components/ReportsAdmin'));
 const ExamPrep = lazyWithReload(() => import('./components/ExamPrep'));
-const Scholarship = lazyWithReload(() => import('./components/Scholarship'));
+const OcSelectivePrep = lazyWithReload(() => import('./components/OcSelectivePrep'));
 const DnaWarmupReviewPage = lazyWithReload(() => import('./components/hsc/DnaWarmupReviewPage'));
 const QuestionPreStepsReviewPage = lazyWithReload(() => import('./components/hsc/QuestionPreStepsReviewPage'));
 import Login from './pages/Login';
@@ -110,6 +119,8 @@ import Signup from './pages/Signup';
 import AuthLayout from './pages/AuthLayout';
 import LeaderboardModal from './components/LeaderboardModal';
 import FlameBuddy from './components/FlameBuddy';
+import Face from './components/hero/Face';
+import { heroPack } from './utils/pixelHero';
 import SecretNoteClearModal from './components/SecretNoteClearModal';
 import SprintPayoutModal from './components/SprintPayoutModal';
 import ModeBonusPenaltyModal from './components/ModeBonusPenaltyModal';
@@ -135,6 +146,7 @@ import {
 import { checkPendingSprintPayouts, markSprintPayoutSeen, SPRINT_PAYOUT_PREVIEW_EVENT } from './services/timesTableSprintService';
 import { applyTeacherApprovals as applyExamPrepApprovals, applyTeacherRejections as applyExamPrepRejections } from './services/examPrepService';
 import LoadingScreen from './components/LoadingScreen';
+import { useLiveNoteResponder } from './services/liveNoteService';
 import './components/app-shell.css';
 import './components/mobile-capsule.css';
 
@@ -147,6 +159,21 @@ const isNewer = (cloud, local) => {
     if ((c[i] || 0) < (l[i] || 0)) return false;
   }
   return false;
+};
+
+const BANK_JUMP_KEY = 'sapere:bankJump';
+const BANK_JUMP_MS = 45_000;
+const readBankJump = () => {
+  try {
+    const v = JSON.parse(sessionStorage.getItem(BANK_JUMP_KEY) || 'null');
+    return v?.id && Date.now() - v.at < BANK_JUMP_MS ? v.id : null;
+  } catch { return null; }
+};
+const writeBankJump = (id) => {
+  try {
+    if (id) sessionStorage.setItem(BANK_JUMP_KEY, JSON.stringify({ id, at: Date.now() }));
+    else sessionStorage.removeItem(BANK_JUMP_KEY);
+  } catch { /* storage blocked: a reload goes to Class as before */ }
 };
 
 const isIOSStandaloneApp = () => {
@@ -368,6 +395,7 @@ function App() {
   const { user, isAdmin, logout, refreshUser, resendVerificationEmail } = useAuth();
   const { profile: sharedProfile, profileLoading: sharedProfileLoading, profileMissing: sharedProfileMissing } = useProfile();
   const { showToast } = useToast();
+  useLiveNoteResponder(user && !isAdmin ? user.uid : null);
 
   const [newVersionAvailable, setNewVersionAvailable] = useState(false);
   const [cloudAppVersion, setCloudAppVersion] = useState('');
@@ -722,19 +750,44 @@ function App() {
   // page" lives.
   const [activeTab, setActiveTab] = useState(() => {
     try {
+      // A device that last signed in as the teacher opens straight on Class (no Dashboard flash while auth loads).
+      if (localStorage.getItem('sapere:teacherDevice') === '1') return 'Class';
       return sessionStorage.getItem('sapere:activeTab') || 'Dashboard';
     } catch {
       return 'Dashboard';
     }
   });
+  // Teachers always open on Class (the lesson in progress). The iPad home-screen app is rarely relaunched — iOS keeps
+  // it alive — so coming back after 30+ minutes in the background counts as opening it too.
+  const classDefaultDoneRef = useRef(false);
+  useEffect(() => {
+    try { if (isAdmin) localStorage.setItem('sapere:teacherDevice', '1'); else if (user) localStorage.removeItem('sapere:teacherDevice'); } catch { /* ignore */ }
+    if (!isAdmin) return undefined;
+    if (!classDefaultDoneRef.current) {
+      classDefaultDoneRef.current = true;
+      setActiveTab(readBankJump() ? 'Curriculum' : 'Class');
+    }
+    let hiddenAt = 0;
+    const onVis = () => {
+      if (document.visibilityState === 'hidden') { hiddenAt = Date.now(); return; }
+      if (hiddenAt && Date.now() - hiddenAt > 30 * 60_000) { setSelectedStudentId(null); setActiveTab('Class'); }
+      hiddenAt = 0;
+    };
+    document.addEventListener('visibilitychange', onVis);
+    return () => document.removeEventListener('visibilitychange', onVis);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isAdmin, Boolean(user)]);
   useEffect(() => {
     try {
       sessionStorage.setItem('sapere:activeTab', activeTab);
     } catch { /* ignore */ }
   }, [activeTab]);
   const [reportsInitialTab, setReportsInitialTab] = useState('reports');
+  const [reportsStudent, setReportsStudent] = useState(null);   // { id, name } — Reports & Review limited to one student
   // Question id to open in the Question Bank when jumping there from Reports & Review.
-  const [bankJumpId, setBankJumpId] = useState(null);
+  // A question being opened from Reports & Review is remembered for a moment: if the app reloads on the way (a screen's
+  // code file replaced by a new deploy), it comes back to that question instead of the Class page.
+  const [bankJumpId, setBankJumpId] = useState(() => readBankJump());
   const [showJourneyMap, setShowJourneyMap] = useState(false);
   const [selectedStudentId, setSelectedStudentId] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -755,6 +808,32 @@ function App() {
   const [verificationChecking, setVerificationChecking] = useState(false);
   const [verificationMessage, setVerificationMessage] = useState('');
   
+  // Other students draw this hero on the XP leaderboard: copy it there once whenever it changes (merge writes by
+  // XP awards leave it alone). updateDoc, so a student with no row yet doesn't get a half-made one.
+  const heroJson = sharedProfile?.avatar ? JSON.stringify(heroPack(sharedProfile.avatar)) : '';
+  const boardPhoto = sharedProfile?.dreamImageUrl || '';
+  useEffect(() => {
+    if (isAdmin || !user?.uid || (!heroJson && !boardPhoto)) return;
+    const key = `sapere:heroPublished2:${user.uid}`;
+    const stamp = `${heroJson}|${boardPhoto.length}:${boardPhoto.slice(-24)}`;
+    try { if (localStorage.getItem(key) === stamp) return; } catch { /* storage blocked */ }
+    updateDoc(doc(db, 'leaderboard', user.uid), { ...(heroJson ? { hero: JSON.parse(heroJson) } : {}), ...(boardPhoto ? { avatarUrl: boardPhoto } : {}) })
+      .then(() => { try { localStorage.setItem(key, stamp); } catch { /* storage blocked */ } })
+      .catch((e) => console.warn('[hero] leaderboard copy failed:', e?.code || e));
+    // Study Time Leaders draws heroes from its own totals rows; same rule (no row yet = nothing to update).
+    if (heroJson) {
+      updateDoc(doc(db, 'study_time_totals', user.uid), { hero: JSON.parse(heroJson) })
+        .catch((e) => { if (e?.code !== 'not-found') console.warn('[hero] study time copy failed:', e?.code || e); });
+    }
+  }, [isAdmin, user?.uid, heroJson, boardPhoto]);
+
+  // Settings (and anything without the tab setter) asks for the My Hero page with an event.
+  useEffect(() => {
+    const open = () => { setSelectedStudentId(null); setActiveTab('MyHero'); window.scrollTo(0, 0); };
+    window.addEventListener('sapere:open-hero', open);
+    return () => window.removeEventListener('sapere:open-hero', open);
+  }, []);
+
   const handleChallengeBack = useCallback(() => {
     setActiveTab('Dashboard');
   }, []);
@@ -947,7 +1026,6 @@ function App() {
     if (!user?.uid || sharedProfileLoading) return;
     setProfile(sharedProfile);
     setProfileLoaded(true);
-    setTrafficUserContext(user.uid, sharedProfile?.role);
     const cacheKey = getProfileCacheKey(user.uid);
     if (sharedProfile) localCache.set(cacheKey, sharedProfile);
     else localCache.remove(cacheKey);
@@ -1068,6 +1146,23 @@ function App() {
     })();
   }, [isAdmin, profileLoaded, user?.uid, profile?.calcAutoMode, profile?.firstName, profile?.displayName]);
 
+  // OC / Selective / Scholarship results that did not reach the teacher yet (utils/specialWeekly): checked when the app
+  // is opened and when it comes back to the front. Writes only if something is unsent; `profile` is already in memory.
+  const specialKeysRef = useRef([]);
+  useEffect(() => { specialKeysRef.current = Object.keys(profile?.specialWeekly || {}); }, [profile]);
+  const specialOn = !isAdmin && profileLoaded && profile?.scholarshipEnabled === true;
+  useEffect(() => {
+    if (!specialOn || !user?.uid) return undefined;
+    const run = () => {
+      if (document.visibilityState === 'hidden') return;
+      syncSpecialWeekly({ uid: user.uid, existingKeys: specialKeysRef.current })
+        .catch((err) => console.warn('Special-test summary not sent (non-critical):', err?.code || err));
+    };
+    run();
+    document.addEventListener('visibilitychange', run);
+    return () => document.removeEventListener('visibilitychange', run);
+  }, [specialOn, user?.uid]);
+
   const dismissCelebration = useCallback(() => {
     if (user?.uid && !medalCelebrationPreview) {
       try { localStorage.removeItem(`calc:pending-medals:${user.uid}`); } catch { /* noop */ }
@@ -1077,6 +1172,7 @@ function App() {
   }, [user?.uid, medalCelebrationPreview]);
 
   const hasProfile = Boolean(profile);
+  const rosterRequestRef = useRef(0);
   const handleRefreshStudents = useCallback(async (silent = false, forceRefresh = false) => {
     // 1. Need a signed-in user. Profile can still be loading for teachers —
     //    isAdmin is derived from auth email, not the profile doc.
@@ -1101,21 +1197,33 @@ function App() {
     // Full-page spinner only on explicit user-triggered refresh — never on login.
     if (!silent) setLoading(true);
 
+    let syncError = null;
+    const request = ++rosterRequestRef.current;
+    const roster = studentService.getStudents(user.uid, isAdmin, { forceRefresh });
     try {
       // Cap wait so a slow/hanging roster fetch never traps the whole shell.
       const data = await Promise.race([
-        studentService.getStudents(user.uid, isAdmin, { forceRefresh }),
+        roster,
         new Promise((_, reject) => {
-          window.setTimeout(() => reject(new Error('students-timeout')), 10000);
+          window.setTimeout(() => reject(new Error('students-timeout')), forceRefresh ? 35000 : 10000);
         }),
       ]);
       setStudents(Array.isArray(data) ? data : []);
       setLoadError('');
     } catch (err) {
-      if (err?.message === 'students-timeout') {
+      if (forceRefresh) {
+        // Explicit Sync failed: keep the roster on screen and tell the caller (StudentList shows it).
+        console.error(err);
+        syncError = err;
+      } else if (err?.message === 'students-timeout') {
         console.warn('[App] Student roster fetch timed out — shell stays open');
         // Keep any previously loaded students; don't blank the UI.
         setLoadError('');
+        // The read carries on: show it when it lands (unless a newer request has started), else try once more.
+        const show = (data) => { if (request === rosterRequestRef.current && Array.isArray(data)) setStudents(data); };
+        roster.then(show)
+          .catch(() => studentService.getStudents(user.uid, isAdmin).then(show))
+          .catch((e) => console.warn('[App] Student roster retry failed:', e));
       } else {
         console.error(err);
         // Only show blocking error on explicit refresh; login path stays usable.
@@ -1127,6 +1235,7 @@ function App() {
     } finally {
       setLoading(false);
     }
+    if (syncError) throw syncError;
   }, [user, profileLoaded, hasProfile, isAdmin]);
 
 
@@ -1142,6 +1251,54 @@ function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user?.uid, isAdmin, profileLoaded]);
 
+  // Live roster signal (teacher only): sync_meta/students_admin is bumped whenever the roster changes (student
+  // added/edited/signed up). One read per change while the app is on screen; a bump rescans the roster from the
+  // server, so the teacher's iPad no longer waits for a cache age-out or a manual Sync.
+  const rosterMeta = useLiveDoc(['sync_meta', 'students_admin'], { enabled: Boolean(user && isAdmin) });
+  const rosterVersionRef = useRef(null);
+  const rosterRescanAtRef = useRef(0);
+  const rosterRescanTimerRef = useRef(0);
+  useEffect(() => () => window.clearTimeout(rosterRescanTimerRef.current), []);
+  useEffect(() => {
+    if (rosterMeta.status !== 'live' || !rosterMeta.data) return;
+    const version = Number(rosterMeta.data.version || 0);
+    const seen = rosterVersionRef.current;
+    rosterVersionRef.current = version;
+    if (seen === null || version <= seen) return;
+    // Any signed-in account can bump this doc, so a forced rescan runs at most once a minute; a burst of bumps
+    // (or a malicious loop) collapses into one trailing rescan instead of a users/ scan per bump.
+    const wait = Math.max(0, rosterRescanAtRef.current + 60_000 - Date.now());
+    window.clearTimeout(rosterRescanTimerRef.current);
+    rosterRescanTimerRef.current = window.setTimeout(() => {
+      rosterRescanAtRef.current = Date.now();
+      handleRefreshStudents(true, true).catch(() => {});
+    }, wait);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [rosterMeta.status, rosterMeta.data]);
+
+  // Teacher's iPad: back from the background or back online, check the roster again.
+  useEffect(() => {
+    if (!isAdmin || !user?.uid) return undefined;
+    let hiddenAt = 0;
+    const resume = () => { handleRefreshStudents(true).catch(() => {}); };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') { hiddenAt = Date.now(); return; }
+      if (hiddenAt && Date.now() - hiddenAt > 60_000) resume();
+      hiddenAt = 0;
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('online', resume);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibility);
+      window.removeEventListener('online', resume);
+    };
+  }, [isAdmin, user?.uid, handleRefreshStudents]);
+
+  // A background roster revalidation that did rescan replaces the cached list on screen.
+  useEffect(() => studentService.onRosterUpdate((fresh) => {
+    if (Array.isArray(fresh)) setStudents(fresh);
+  }), []);
+
   // Hard safety: if anything above stalls, never keep the full-page spinner forever.
   useEffect(() => {
     if (!loading) return undefined;
@@ -1153,13 +1310,22 @@ function App() {
   }, [loading]);
 
   const handleAddStudent = async () => {
-    if (!newStudent.name || !newStudent.subject || !newStudent.email) {
-      showToast("Please fill in all fields including the student's email.", 'warning');
+    const name = newStudent.name.trim();
+    if (!name) {
+      showToast("Please enter the student's name.", 'warning');
       return;
     }
     
     try {
-      await studentService.addStudent(user.uid, newStudent);
+      // Email is optional: young students may not have one and are managed by the teacher only.
+      await studentService.addStudent(user.uid, {
+        ...newStudent,
+        name,
+        email: newStudent.email.trim().toLowerCase(),
+        subject: newStudent.subject.trim() || 'Maths',
+      });
+      showToast(`${name} added.`, 'success');
+      handleRefreshStudents(true, true).catch(() => {});
       setNewStudent({ name: '', email: '', subject: '', level: 'Year 10' });
       setIsModalOpen(false);
     } catch (error) {
@@ -1336,6 +1502,16 @@ function App() {
 
 
     switch (activeTab) {
+      case 'Class':
+        if (isAdmin) return (
+          <ClassPage
+            students={students}
+            onSelectStudent={(id) => setSelectedStudentId(id)}
+            onOpenReports={(student, tab) => { handleTabChange('Reports'); setReportsInitialTab(tab || 'reports'); setReportsStudent(student); }}
+          />
+        );
+        // A student on a former teacher device: fall through to their Dashboard.
+      // eslint-disable-next-line no-fallthrough
       case 'Dashboard':
         return (
           <Dashboard
@@ -1346,10 +1522,6 @@ function App() {
             onShowLeaderboard={() => setShowLeaderboard(true)}
             setActiveTab={handleTabChange}
             onOpenJourneyMap={() => setShowJourneyMap(true)}
-            onNavigateToTraffic={() => {
-              setReportsInitialTab('traffic');
-              setActiveTab('Reports');
-            }}
           />
         );
       case 'Students':
@@ -1377,6 +1549,7 @@ function App() {
           <TimesTableSprint
             key={`sprint-${user?.uid}`}
             onBack={() => handleTabChange('Dashboard')}
+            onGoStudy={() => handleTabChange('Challenge')}
             setIsLocked={setIsLocked}
             onQuizActiveChange={setSprintQuizInProgress}
           />
@@ -1389,8 +1562,10 @@ function App() {
         return <Curriculum initialSearchId={bankJumpId} onInitialSearchConsumed={() => setBankJumpId(null)} />;
       case 'ExamPrep':
         return <ExamPrep profile={profile} onExamActiveChange={setExamInProgress} />;
+      case 'OcPrep':
+      case 'SelectivePrep':
       case 'Scholarship':
-        return <Scholarship profile={profile} />;
+        return <OcSelectivePrep key={activeTab} examId={examIdForTab(activeTab)} profile={profile} setActiveTab={handleTabChange} />;
       case 'Library':
         return <Library />;
       case 'Reports':
@@ -1398,7 +1573,9 @@ function App() {
           <ReportsAdmin
             initialViewMode={reportsInitialTab}
             setInitialViewMode={setReportsInitialTab}
-            onOpenInBank={(id) => { setBankJumpId(id); handleTabChange('Curriculum'); }}
+            studentFilter={reportsStudent}
+            onClearStudentFilter={() => setReportsStudent(null)}
+            onOpenInBank={(id) => { writeBankJump(id); setBankJumpId(id); handleTabChange('Curriculum', { keepJump: true }); }}
           />
         );
       case 'DnaWarmupReview':
@@ -1407,6 +1584,8 @@ function App() {
         return <QuestionPreStepsReviewPage />;
       case 'Settings':
         return <Settings />;
+      case 'MyHero':
+        return <HeroPage onBack={() => handleTabChange('Dashboard')} />;
       default:
         return (
           <div className="app-placeholder">
@@ -1416,14 +1595,18 @@ function App() {
     }
   };
 
-  const handleTabChange = (tab) => {
+  const handleTabChange = (tab, { keepJump = false } = {}) => {
     if (isLocked) {
       showToast("Please finish your current challenge before switching tabs.", 'warning');
       return;
     }
+    // A newer build is live: this tab's lazy chunks are gone, so refresh now instead of crashing on open.
+    if (isDeployStale()) { reloadForNewDeploy(); return; }
     if (tab === 'Reports') {
       setReportsInitialTab('reports');
+      setReportsStudent(null);
     }
+    if (!keepJump) writeBankJump(null);
     setActiveTab(tab);
     setSelectedStudentId(null);
   };
@@ -1445,6 +1628,8 @@ function App() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      {!isLocked && shouldShowWhatsNew({ isAdmin, role: profile?.role }) && createPortal(<WhatsNewModal />, document.body)}
 
       {celebrationMedals && celebrationMedals.length > 0 && createPortal(
         <MedalCelebrationModal
@@ -1560,7 +1745,9 @@ function App() {
 
       {/* ── Journey Map overlay — rendered via portal to escape filter/stacking context ── */}
       {showJourneyMap && createPortal(
-        <CurriculumGraph3D profile={profile} onClose={() => setShowJourneyMap(false)} />,
+        <Suspense fallback={null}>
+          <CurriculumGraph3D profile={profile} onClose={() => setShowJourneyMap(false)} />
+        </Suspense>,
         document.body
       )}
 
@@ -1641,12 +1828,12 @@ function App() {
                   />
                 </div>
                 <div className="app-form-field">
-                  <label>Email Address</label>
+                  <label>Email Address (optional)</label>
                   <input 
                     type="email" 
                     value={newStudent.email}
                     onChange={(e) => setNewStudent({...newStudent, email: e.target.value})}
-                    placeholder="student@example.com" 
+                    placeholder="Leave blank if they have no email" 
                   />
                 </div>
                 <div className="app-form-field">
@@ -1664,12 +1851,8 @@ function App() {
                     value={newStudent.level}
                     onChange={(e) => setNewStudent({...newStudent, level: e.target.value})}
                   >
-                    <option value="Year 7">Year 7</option>
-                    <option value="Year 8">Year 8</option>
-                    <option value="Year 9">Year 9</option>
-                    <option value="Year 10">Year 10</option>
-                    <option value="Year 11">Year 11</option>
-                    <option value="Year 12">Year 12</option>
+                    <option value="Kindergarten">Kindergarten</option>
+                    {Array.from({ length: 12 }, (_, i) => <option key={i} value={`Year ${i + 1}`}>Year {i + 1}</option>)}
                   </select>
                 </div>
                 <button 
@@ -1719,7 +1902,7 @@ function App() {
               }}
               style={{ cursor: 'pointer', flexShrink: 0 }}
             >
-              <img src={avatarUrl} alt="Avatar" />
+              {isAdmin ? <img src={avatarUrl} alt="Avatar" /> : <Face photo={sharedProfile?.dreamImageUrl} hero={sharedProfile?.avatar} />}
             </div>
 
             <AnimatePresence>

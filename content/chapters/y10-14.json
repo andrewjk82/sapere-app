@@ -3355,6 +3355,968 @@
               "note": "Convert each logarithmic equation to an equivalent exponential equation."
             }
           ]
+        },
+        {
+          "id": "abbots2023y10-e1",
+          "type": "mc",
+          "stem": "Solve \\(\\log_{a}(x+1)+\\log_{a}3=\\log_{a}(x+18)\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=\\dfrac{15}{2}\\)",
+            "\\(x=\\dfrac{17}{2}\\)",
+            "\\(x=5\\)",
+            "\\(x=15\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the left side with the log law \\(\\log_{a}M+\\log_{a}N=\\log_{a}(MN)\\). When two logs with the same base are equal, their ARGUMENTS are equal. Then solve the linear equation, and check the arguments stay positive.",
+          "steps": [
+            {
+              "explain": "Add of logs \\(=\\) log of the PRODUCT.",
+              "work": "\\(\\log_{a}\\big(3(x+1)\\big)=\\log_{a}(x+18)\\)"
+            },
+            {
+              "explain": "Same base on both sides, so the arguments are equal.",
+              "work": "\\(3x+3=x+18\\)"
+            },
+            {
+              "explain": "Subtract \\(x\\) and \\(3\\).",
+              "work": "\\(2x=15\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(x=\\dfrac{15}{2}\\)"
+            },
+            {
+              "explain": "Check: \\(x+1=\\dfrac{17}{2}>0\\) and \\(x+18>0\\) ✓ so the solution is valid. Why not the others: \\(\\dfrac{17}{2}\\) is \\(x+1\\); \\(5\\) and \\(15\\) are arithmetic slips (\\(3x=x+15\\) then forgetting to halve).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve \\(\\log_{a}(x+1)+\\log_{a}3=\\log_{a}(x+18)\\).",
+              "note": "\\(\\log M+\\log N=\\log(MN)\\); equate arguments."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Year 10 Mathematics Stage 5.3 Ext Assessment Task 4",
+            "school": "Abbotsleigh",
+            "grade": "10",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "abbots2023y10-e5",
+          "type": "mc",
+          "stem": "Solve for \\(b\\). Give answer in simplest form. \\(2+\\log_{10}\\sqrt{1+b}+3\\log_{10}\\sqrt{1-b}=\\log_{10}\\sqrt{1-b^{2}}\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(b=\\dfrac{99}{100}\\)",
+            "\\(b=\\dfrac{1}{100}\\)",
+            "\\(b=-\\dfrac{99}{100}\\)",
+            "\\(b=\\dfrac{101}{100}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\sqrt{1-b^{2}}=\\sqrt{(1-b)(1+b)}=\\sqrt{1-b}\\,\\sqrt{1+b}\\), so the RIGHT side splits into two logs. Then the \\(\\log_{10}\\sqrt{1+b}\\) terms cancel and only \\(\\log_{10}\\sqrt{1-b}\\) remains.",
+          "steps": [
+            {
+              "explain": "Difference of squares: \\(1-b^{2}=(1-b)(1+b)\\). The root of a product is the product of the roots, and log of a product is a sum.",
+              "work": "\\(\\log_{10}\\sqrt{1-b^{2}}=\\log_{10}\\sqrt{1-b}+\\log_{10}\\sqrt{1+b}\\)"
+            },
+            {
+              "explain": "Substitute and subtract \\(\\log_{10}\\sqrt{1+b}\\) from both sides.",
+              "work": "\\(2+3\\log_{10}\\sqrt{1-b}=\\log_{10}\\sqrt{1-b}\\)"
+            },
+            {
+              "explain": "Collect: \\(2+2\\log_{10}\\sqrt{1-b}=0\\).",
+              "work": "\\(\\log_{10}\\sqrt{1-b}=-1\\)"
+            },
+            {
+              "explain": "Index form: \\(\\log_{10}N=-1\\iff N=10^{-1}=\\dfrac{1}{10}\\).",
+              "work": "\\(\\sqrt{1-b}=\\dfrac{1}{10}\\)"
+            },
+            {
+              "explain": "Square both sides: \\(1-b=\\dfrac{1}{100}\\).",
+              "work": "\\(b=1-\\dfrac{1}{100}=\\dfrac{99}{100}\\)"
+            },
+            {
+              "explain": "Check: \\(1-b=0.01>0\\) and \\(1+b>0\\), so the logs are defined ✓. Why not the others: \\(\\dfrac{1}{100}\\) is \\(1-b\\); \\(-\\dfrac{99}{100}\\) a sign slip; \\(\\dfrac{101}{100}\\) makes \\(1-b<0\\) (log undefined).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve for \\(b\\). Give answer in simplest form.",
+              "note": "\\(1-b^{2}=(1-b)(1+b)\\); logs of a product add."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Year 10 Mathematics Stage 5.3 Ext Assessment Task 4",
+            "school": "Abbotsleigh",
+            "grade": "10",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girr2019-y10-q27b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate using the laws of logarithms: \\(\\log_{10} 5 + \\log_{10} 20\\).",
+          "options": [
+            "\\(100\\)",
+            "\\(25\\)",
+            "\\(2\\)",
+            "\\(10\\)"
+          ],
+          "answer": 2,
+          "hint": "Combine the sum of logarithms into a single logarithm of a product: \\(\\log_{10}(5 \\times 20)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} 5 + \\log_{10} 20\\)",
+              "note": "Use \\(\\log a + \\log b = \\log(ab)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the product law of logarithms \\(\\log_b M + \\log_b N = \\log_b(MN)\\).",
+              "work": "\\(\\log_{10}(5 \\times 20)\\)"
+            },
+            {
+              "explain": "Multiply \\(5 \\times 20 = 100\\).",
+              "work": "\\(\\log_{10} 100\\)"
+            },
+            {
+              "explain": "Rewrite \\(100\\) as \\(10^2\\).",
+              "work": "\\(\\log_{10}(10^2) = 2\\)"
+            },
+            {
+              "explain": "State the evaluated value.",
+              "work": "\\(2\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Simplify \\(\\log_a 4 + \\log_a 6 - \\log_a 8\\).",
+          "options": [
+            "\\(\\log_a 2\\)",
+            "\\(\\log_a 16\\)",
+            "\\(\\log_a 192\\)",
+            "\\(\\log_a 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the product and quotient laws of logarithms: \\(\\log_a\\left(\\dfrac{4 \\times 6}{8}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a 4 + \\log_a 6 - \\log_a 8\\)",
+              "note": "Addition multiplies inside the log; subtraction divides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the product law to the first two terms.",
+              "work": "\\(\\log_a(4 \\times 6) - \\log_a 8 = \\log_a 24 - \\log_a 8\\)"
+            },
+            {
+              "explain": "Apply the quotient law to subtract \\(\\log_a 8\\).",
+              "work": "\\(\\log_a\\left(\\dfrac{24}{8}\\right)\\)"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{24}{8} = 3\\).",
+              "work": "\\(\\log_a 3\\)"
+            },
+            {
+              "explain": "State the simplified logarithm.",
+              "work": "\\(\\log_a 3\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2019-y10-q27d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Evaluate \\(\\log_{16}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
+          "options": [
+            "\\(-\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(-\\dfrac{1}{4}\\)",
+            "\\(-8\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(\\log_{16}\\left(\\dfrac{1}{\\sqrt{2}}\\right) = x\\), rewrite as \\(16^x = 2^{-\\frac{1}{2}}\\), and express both sides with base \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{16}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\)",
+              "note": "Write \\(16 = 2^4\\) and \\(\\dfrac{1}{\\sqrt{2}} = 2^{-\\frac{1}{2}}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the logarithm equal to \\(x\\) and convert to exponential form.",
+              "work": "\\(16^x = \\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Express both sides as powers of base \\(2\\).",
+              "work": "\\((2^4)^x = 2^{-\\frac{1}{2}} \\Rightarrow 2^{4x} = 2^{-\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Equate the exponents.",
+              "work": "\\(4x = -\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "\\(x = -\\dfrac{1}{8}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2017-y10-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve \\(\\log_2(x + 5) + \\log_2(x - 2) = \\log_2(9x - 1)\\).",
+          "options": [
+            "\\(x = 3 \\pm 3\\sqrt{2}\\)",
+            "\\(x = 3 + 3\\sqrt{2}\\)",
+            "\\(x = 3 - 3\\sqrt{2}\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 1,
+          "hint": "Combine the left-hand side using \\(\\log_2 A + \\log_2 B = \\log_2(AB)\\), equate the arguments, solve the quadratic, and check the domain \\(x > 2\\).",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Remember logarithm arguments must be strictly positive (\\(x > 2\\)), so reject the negative root!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the logarithms on the left-hand side using the product law.",
+              "work": "\\(\\log_2\\{(x + 5)(x - 2)\\} = \\log_2(9x - 1)\\)"
+            },
+            {
+              "explain": "Equate the arguments and expand to form a quadratic equation.",
+              "work": "\\((x + 5)(x - 2) = 9x - 1 \\implies x^2 + 3x - 10 = 9x - 1 \\implies x^2 - 6x - 9 = 0\\)"
+            },
+            {
+              "explain": "Solve using the quadratic formula.",
+              "work": "\\(x = \\dfrac{6 \\pm \\sqrt{36 + 36}}{2} = \\dfrac{6 \\pm 6\\sqrt{2}}{2} = 3 \\pm 3\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Check the domain \\(x - 2 > 0 \\implies x > 2\\): reject \\(3 - 3\\sqrt{2} \\approx -1.24\\), leaving \\(x = 3 + 3\\sqrt{2}\\).",
+              "work": "\\(x = 3 + 3\\sqrt{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "penrith2024-y10-s2-q2",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\log_{10} 2 + \\log_{10} 5 + \\log_{10} x - \\log_{10} 3 = 2\\).",
+          "options": [
+            "\\(x = 30\\)",
+            "\\(x = 3\\)",
+            "\\(x = 6\\)",
+            "\\(x = 300\\)"
+          ],
+          "answer": 0,
+          "steps": [
+            {
+              "explain": "Combine all logarithms on the left-hand side into a single logarithm using \\(\\log a + \\log b = \\log(ab)\\) and \\(\\log a - \\log b = \\log\\left(\\dfrac{a}{b}\\right)\\).",
+              "work": "\\(\\log_{10}\\left(\\dfrac{2 \\times 5 \\times x}{3}\\right) = 2\\)\n\n\\(\\log_{10}\\left(\\dfrac{10x}{3}\\right) = 2\\)"
+            },
+            {
+              "explain": "Convert from logarithmic form to exponential form (\\(\\log_{10} N = 2 \\iff N = 10^2 = 100\\)) and solve for \\(x\\).",
+              "work": "\\(\\dfrac{10x}{3} = 10^2 = 100\\)\n\n\\(10x = 300 \\implies x = 30\\)"
+            }
+          ],
+          "hint": "Combine the left-hand side into a single base-\\(10\\) logarithm, then rewrite \\(\\log_{10}(\\dots) = 2\\) as \\(10^2 = 100\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} 2 + \\log_{10} 5 + \\log_{10} x - \\log_{10} 3 = 2\\)",
+              "note": "Combine into \\(\\log_{10}\\left(\\dfrac{10x}{3}\\right) = 2\\), then set \\(\\dfrac{10x}{3} = 10^2 = 100\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "scots2016-y10-pb-q5aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Solve the following: \\(\\log_x\\!\\left(\\dfrac{1}{16}\\right) = -4\\)",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = \\dfrac{1}{2}\\)",
+            "\\(x = 4\\)",
+            "\\(x = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite the logarithmic equation in exponential form: \\(\\log_b a = c \\iff b^c = a\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_x\\!\\left(\\dfrac{1}{16}\\right) = -4\\)",
+              "note": "Convert to exponential form \\(x^{-4} = \\dfrac{1}{16}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert to exponential form.",
+              "work": "\\(x^{-4} = \\dfrac{1}{16}\\)"
+            },
+            {
+              "explain": "Rewrite \\(\\dfrac{1}{16}\\) as \\(2^{-4}\\) and solve for positive base \\(x\\).",
+              "work": "\\(x^{-4} = 2^{-4} \\implies x = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Evaluate the following: \\(\\log_8 4\\)",
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(\\log_8 4 = x\\), convert to \\(8^x = 4\\), and write both sides with base \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_8 4\\)",
+              "note": "Set \\(8^x = 4\\) and convert both sides to base \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x = \\log_8 4\\) and rewrite in exponential form.",
+              "work": "\\(8^x = 4\\)"
+            },
+            {
+              "explain": "Write both sides with base \\(2\\) (\\(8 = 2^3\\) and \\(4 = 2^2\\)).",
+              "work": "\\((2^3)^x = 2^2 \\implies 2^{3x} = 2^2\\)"
+            },
+            {
+              "explain": "Equate exponents and solve for \\(x\\).",
+              "work": "\\(3x = 2 \\implies x = \\dfrac{2}{3}\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q5c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify fully: \\(\\log 4p - 2\\log 3q\\)",
+          "options": [
+            "\\(\\log\\!\\left(\\dfrac{4p}{9q^2}\\right)\\)",
+            "\\(\\log\\!\\left(\\dfrac{4p}{6q}\\right)\\)",
+            "\\(\\log\\!\\left(\\dfrac{4p}{3q^2}\\right)\\)",
+            "\\(\\log(4p - 9q^2)\\)"
+          ],
+          "answer": 0,
+          "hint": "First use the power law \\(2\\log 3q = \\log((3q)^2) = \\log(9q^2)\\), then combine using the quotient law \\(\\log A - \\log B = \\log\\!\\left(\\dfrac{A}{B}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log 4p - 2\\log 3q\\)",
+              "note": "Remember to square BOTH \\(3\\) and \\(q\\): \\((3q)^2 = 9q^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move the coefficient \\(2\\) inside as an exponent.",
+              "work": "\\(\\log 4p - \\log((3q)^2) = \\log 4p - \\log 9q^2\\)"
+            },
+            {
+              "explain": "Combine the subtraction of logarithms into a single logarithm of a quotient.",
+              "work": "\\(\\log\\!\\left(\\dfrac{4p}{9q^2}\\right)\\)"
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q5d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Solve for \\(x\\): \\(\\log_2(2x + 6) - \\log_2(x - 3) = 3\\)",
+          "options": [
+            "\\(x = 5\\)",
+            "\\(x = 3\\)",
+            "\\(x = 4\\)",
+            "\\(x = 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the left-hand side into a single logarithm \\(\\log_2\\!\\left(\\dfrac{2x + 6}{x - 3}\\right) = 3\\), then convert to exponential form using \\(2^3 = 8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_2(2x + 6) - \\log_2(x - 3) = 3\\)",
+              "note": "Combine using the log subtraction law, then rewrite with \\(2^3 = 8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two logarithms on the left-hand side.",
+              "work": "\\(\\log_2\\!\\left(\\dfrac{2x + 6}{x - 3}\\right) = 3\\)"
+            },
+            {
+              "explain": "Convert to exponential form (\\(2^3 = 8\\)).",
+              "work": "\\(\\dfrac{2x + 6}{x - 3} = 2^3 = 8\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\((x - 3)\\) and solve for \\(x\\).",
+              "work": "\\(2x + 6 = 8(x - 3) \\implies 2x + 6 = 8x - 24 \\implies 6x = 30 \\implies x = 5\\)"
+            },
+            {
+              "explain": "Check domain: \\(2(5) + 6 = 16 > 0\\) and \\(5 - 3 = 2 > 0\\), so \\(x = 5\\) is valid.",
+              "work": "\\(x = 5\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q1k",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Write \\(y = 3^x\\) in logarithmic form.",
+          "options": [
+            "\\(x = \\log_3 y\\)",
+            "\\(y = \\log_3 x\\)",
+            "\\(x = \\log_y 3\\)",
+            "\\(3 = \\log_x y\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall the equivalence \\(y = a^x \\iff x = \\log_a y\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 3^x\\) in logarithmic form",
+              "note": "Base \\(3\\) stays the base of the log: \\(x = \\log_3 y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(y = 3^x\\) from index form to logarithmic form.",
+              "work": "\\(y = 3^x \\iff x = \\log_3 y\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q3di",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify: \\(\\log_{10} 50 - \\log_{10} 5\\)",
+          "options": [
+            "\\(1\\)",
+            "\\(10\\)",
+            "\\(\\log_{10} 45\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the quotient law \\(\\log_a M - \\log_a N = \\log_a\\!\\left(\\dfrac{M}{N}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} 50 - \\log_{10} 5\\)",
+              "note": "Combine to \\(\\log_{10}\\!\\left(\\dfrac{50}{5}\\right) = \\log_{10} 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the subtraction law of logarithms and evaluate \\(\\log_{10} 10\\).",
+              "work": "\\(\\log_{10}\\!\\left(\\dfrac{50}{5}\\right) = \\log_{10} 10 = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q3dii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Simplify: \\(\\log_6 12 + \\log_6 3\\)",
+          "options": [
+            "\\(2\\)",
+            "\\(36\\)",
+            "\\(\\log_6 15\\)",
+            "\\(6\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the product law \\(\\log_a M + \\log_a N = \\log_a(MN)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_6 12 + \\log_6 3\\)",
+              "note": "Combine to \\(\\log_6(12 \\times 3) = \\log_6 36\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the addition law of logarithms and evaluate \\(\\log_6(6^2)\\).",
+              "work": "\\(\\log_6(12 \\times 3) = \\log_6 36 = \\log_6(6^2) = 2\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q5ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve: \\(\\log_3 x = -2\\)",
+          "options": [
+            "\\(x = \\dfrac{1}{9}\\)",
+            "\\(x = -9\\)",
+            "\\(x = -6\\)",
+            "\\(x = 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert from logarithmic form to exponential form: \\(x = 3^{-2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_3 x = -2\\)",
+              "note": "Rewrite as \\(x = 3^{-2} = \\dfrac{1}{3^2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert to exponential form and evaluate.",
+              "work": "\\(x = 3^{-2} = \\dfrac{1}{3^2} = \\dfrac{1}{9}\\)"
+            }
+          ]
+        },
+        {
+          "id": "sgs2015-y10-q5cii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Solve: \\(\\log_x 216 = 3\\)",
+          "options": [
+            "\\(x = 6\\)",
+            "\\(x = 72\\)",
+            "\\(x = 8\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert to exponential form \\(x^3 = 216\\) and take the cube root.",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_x 216 = 3\\)",
+              "note": "Convert to \\(x^3 = 216\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert to exponential form and take the cube root.",
+              "work": "\\(x^3 = 216 \\implies x = \\sqrt[3]{216} = 6\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\log_{10} x = 2\\), find \\(x\\).",
+          "options": [
+            "\\(100\\)",
+            "\\(20\\)",
+            "\\(1000\\)",
+            "\\(0.01\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite the logarithmic equation in exponential form: \\(x = 10^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} x = 2\\)",
+              "note": "Convert to \\(x = 10^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert to exponential form.",
+              "work": "\\(x = 10^2 = 100\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q1e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "If \\(\\log_a 2 = 0.27\\) and \\(\\log_a 3 = 0.428\\), find \\(\\log_a 4.5\\).",
+          "options": [
+            "\\(0.586\\)",
+            "\\(0.698\\)",
+            "\\(0.158\\)",
+            "\\(1.126\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4.5\\) as a fraction using only factors of \\(2\\) and \\(3\\): \\(4.5 = \\dfrac{9}{2} = \\dfrac{3^2}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a 4.5\\)",
+              "note": "Write \\(4.5 = \\dfrac{9}{2} = \\dfrac{3^2}{2}\\), then use log laws."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(4.5\\) as \\(\\dfrac{3^2}{2}\\) and apply logarithm laws.",
+              "work": "\\(\\log_a 4.5 = \\log_a\\!\\left(\\dfrac{3^2}{2}\\right) = 2\\log_a 3 - \\log_a 2\\)"
+            },
+            {
+              "explain": "Substitute the given values and evaluate.",
+              "work": "\\(2(0.428) - 0.27 = 0.856 - 0.27 = 0.586\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q6b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Evaluate \\(\\log_5 25 - \\log_5 \\sqrt{5}\\).",
+          "options": [
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{5}{2}\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(25 = 5^2\\) and \\(\\sqrt{5} = 5^{\\frac{1}{2}}\\) and evaluate each logarithm.",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_5 25 - \\log_5 \\sqrt{5}\\)",
+              "note": "\\(\\log_5(5^2) = 2\\) and \\(\\log_5(5^{1/2}) = \\dfrac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate each term using \\(\\log_5(5^k) = k\\) and subtract.",
+              "work": "\\(\\log_5(5^2) - \\log_5(5^{\\frac{1}{2}}) = 2 - \\dfrac{1}{2} = \\dfrac{3}{2}\\)"
+            }
+          ]
+        },
+        {
+          "id": "bhhs2011-y10-q7b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "xp": 10,
+          "stem": "Solve for \\(x\\): \\(\\log_{10} x - \\dfrac{3}{\\log_{10} x} = 2\\)",
+          "options": [
+            "\\(x = 1000\\) or \\(x = \\dfrac{1}{10}\\)",
+            "\\(x = 3\\) or \\(x = -1\\)",
+            "\\(x = 1000\\) only",
+            "\\(x = 100\\) or \\(x = \\dfrac{1}{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(m = \\log_{10} x\\), multiply through by \\(m\\) to form a quadratic \\(m^2 - 2m - 3 = 0\\), solve for \\(m\\), then convert back using \\(x = 10^m\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} x - \\dfrac{3}{\\log_{10} x} = 2\\)",
+              "note": "Substitute \\(m = \\log_{10} x\\) to get \\(m^2 - 2m - 3 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(m = \\log_{10} x\\) (\\(m \\neq 0\\)) and multiply both sides by \\(m\\).",
+              "work": "\\(m - \\dfrac{3}{m} = 2 \\implies m^2 - 2m - 3 = 0\\)"
+            },
+            {
+              "explain": "Factorise and solve for \\(m\\).",
+              "work": "\\((m - 3)(m + 1) = 0 \\implies m = 3 \\text{ or } m = -1\\)"
+            },
+            {
+              "explain": "Convert back to \\(x = 10^m\\).",
+              "work": "\\(\\log_{10} x = 3 \\implies x = 10^3 = 1000;\\qquad \\log_{10} x = -1 \\implies x = 10^{-1} = \\dfrac{1}{10}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "What is the solution to the equation \\(\\log_2(x - 1) = 8\\)?",
+          "options": [
+            "\\(4\\)",
+            "\\(17\\)",
+            "\\(65\\)",
+            "\\(257\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert from logarithmic form to exponential form: \\(\\log_2(x - 1) = 8 \\iff x - 1 = 2^8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_2(x - 1) = 8\\)",
+              "note": "Rewrite as \\(x - 1 = 2^8 = 256\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite in exponential form and solve for \\(x\\).",
+              "work": "\\(x - 1 = 2^8 = 256 \\implies x = 257\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q24ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Find the value of \\(x\\) in the simplest form in the equation \\(\\log_7 x = -3\\).",
+          "options": [
+            "\\(\\dfrac{1}{343}\\)",
+            "\\(-343\\)",
+            "\\(-21\\)",
+            "\\(\\dfrac{1}{49}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert to exponential form: \\(x = 7^{-3} = \\dfrac{1}{7^3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_7 x = -3\\)",
+              "note": "\\(x = 7^{-3} = \\dfrac{1}{343}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite in exponential form and evaluate \\(7^3 = 343\\).",
+              "work": "\\(x = 7^{-3} = \\dfrac{1}{7^3} = \\dfrac{1}{343}\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q24aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Find the value of \\(x\\) in the simplest form in the equation \\(\\log_5 8 = \\log_5 x - 2\\log_5 3\\).",
+          "options": [
+            "\\(72\\)",
+            "\\(48\\)",
+            "\\(\\dfrac{8}{9}\\)",
+            "\\(14\\)"
+          ],
+          "answer": 0,
+          "hint": "Use log laws to combine the right-hand side into a single logarithm: \\(\\log_5 x - \\log_5 3^2 = \\log_5\\left(\\dfrac{x}{9}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_5 8 = \\log_5 x - 2\\log_5 3\\)",
+              "note": "Write \\(2\\log_5 3 = \\log_5 9\\), then \\(\\log_5\\left(\\dfrac{x}{9}\\right) = \\log_5 8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power and quotient laws of logarithms to the right-hand side.",
+              "work": "\\(\\log_5 8 = \\log_5 x - \\log_5 3^2 = \\log_5\\!\\left(\\dfrac{x}{9}\\right)\\)"
+            },
+            {
+              "explain": "Equate the arguments and solve for \\(x\\).",
+              "work": "\\(\\dfrac{x}{9} = 8 \\implies x = 72\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q24bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\log_a b = 3.4\\) and \\(\\log_a c = 4.7\\), find the value of \\(\\log_a abc\\).",
+          "options": [
+            "\\(9.1\\)",
+            "\\(8.1\\)",
+            "\\(15.98\\)",
+            "\\(10.1\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand using the product law: \\(\\log_a(abc) = \\log_a a + \\log_a b + \\log_a c\\) — don’t forget \\(\\log_a a = 1\\)!",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a abc\\)",
+              "note": "Remember \\(\\log_a a = 1\\), so add \\(1 + 3.4 + 4.7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the product into a sum of logs and substitute \\(\\log_a a = 1\\).",
+              "work": "\\(\\log_a a + \\log_a b + \\log_a c = 1 + 3.4 + 4.7 = 9.1\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q24bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\log_a b = 3.4\\) and \\(\\log_a c = 4.7\\), find the value of \\(\\log_a \\dfrac{b^2}{c}\\).",
+          "options": [
+            "\\(2.1\\)",
+            "\\(11.5\\)",
+            "\\(-1.3\\)",
+            "\\(6.86\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the quotient and power laws: \\(\\log_a\\left(\\dfrac{b^2}{c}\\right) = 2\\log_a b - \\log_a c\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a \\dfrac{b^2}{c}\\)",
+              "note": "Rewrite as \\(2\\log_a b - \\log_a c\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using log laws and substitute the given values.",
+              "work": "\\(2\\log_a b - \\log_a c = 2(3.4) - 4.7 = 6.8 - 4.7 = 2.1\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-mc4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "\\(\\log_{10} x = -3\\) in index form is:",
+          "options": [
+            "\\(10^{-3} = x\\)",
+            "\\(10^x = -3\\)",
+            "\\((-3)^{10} = x\\)",
+            "\\(x^{-3} = 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall \\(\\log_b a = c \\iff b^c = a\\) with base \\(b = 10\\), exponent \\(c = -3\\), and result \\(a = x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} x = -3\\)",
+              "note": "Base 10 raised to power \\(-3\\) equals \\(x\\): \\(10^{-3} = x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert directly from logarithmic to exponential (index) form.",
+              "work": "\\(\\log_{10} x = -3 \\iff 10^{-3} = x\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-mc10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "If \\(\\log_a 5 = x\\) and \\(\\log_a 6 = y\\), then \\(\\log_a\\left(\\dfrac{5}{6}\\right)\\) simplifies to:",
+          "options": [
+            "\\(x + y\\)",
+            "\\(x - y\\)",
+            "\\(xy\\)",
+            "\\(\\dfrac{x}{y}\\)"
+          ],
+          "answer": 1,
+          "hint": "Apply the quotient law of logarithms: \\(\\log_a\\left(\\dfrac{M}{N}\\right) = \\log_a M - \\log_a N\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a\\left(\\dfrac{5}{6}\\right)\\)",
+              "note": "Log of a quotient equals difference of logs: \\(\\log_a 5 - \\log_a 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the quotient law of logarithms.",
+              "work": "\\(\\log_a\\left(\\dfrac{5}{6}\\right) = \\log_a 5 - \\log_a 6 = x - y\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b1q6",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 90,
+          "xp": 5,
+          "stem": "Show \\(\\log_5\\left(\\dfrac{1}{125}\\right) + \\log_2 8 = 0\\) (show all working).",
+          "answer": "Write \\(\\dfrac{1}{125} = 5^{-3}\\) and \\(8 = 2^3\\). Then \\(\\text{LHS} = \\log_5(5^{-3}) + \\log_2(2^3) = -3 + 3 = 0 = \\text{RHS}\\).",
+          "hint": "Rewrite \\(\\dfrac{1}{125}\\) as a power of 5 and \\(8\\) as a power of 2.",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_5\\left(\\dfrac{1}{125}\\right) + \\log_2 8 = 0\\)",
+              "note": "\\(\\dfrac{1}{125} = 5^{-3}\\) and \\(8 = 2^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express each argument as a power of its base and evaluate.",
+              "work": "\\(\\text{LHS} = \\log_5(5^{-3}) + \\log_2(2^3) = -3 + 3 = 0 = \\text{RHS}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b2q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Simplify \\(3\\log_a 2 + 4\\log_a 4\\).",
+          "options": [
+            "\\(11\\log_a 2\\)",
+            "\\(7\\log_a 6\\)",
+            "\\(12\\log_a 8\\)",
+            "\\(7\\log_a 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4 = 2^2\\) so \\(4\\log_a 4 = 4\\log_a(2^2) = 8\\log_a 2\\), then add \\(3\\log_a 2 + 8\\log_a 2\\) (also equals \\(\\log_a 2048\\)).",
+          "keyPoints": [
+            {
+              "text": "\\(3\\log_a 2 + 4\\log_a 4\\)",
+              "note": "Rewrite \\(\\log_a 4 = 2\\log_a 2\\) to combine like log terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(\\log_a 4 = \\log_a(2^2) = 2\\log_a 2\\) and collect like terms.",
+              "work": "\\(3\\log_a 2 + 4(2\\log_a 2) = 3\\log_a 2 + 8\\log_a 2 = 11\\log_a 2\\ (= \\log_a 2048)\\)"
+            }
+          ]
         }
       ]
     },
@@ -4004,7 +4966,7 @@
           "steps": [
             {
               "explain": "Use the change of base formula to express both logarithms in a common base, such as base \\(10\\) or natural log.",
-              "work": "\\(log_{x} y = \frac{log y}{log x}\\) and \\(log_{y} x = \frac{log x}{log y}\\)"
+              "work": "\\(log_{x} y = \\frac{log y}{log x}\\) and \\(log_{y} x = \\frac{log x}{log y}\\)"
             },
             {
               "explain": "Substitute these fractions into the original expression and multiply.",
@@ -4345,6 +5307,78 @@
             }
           ],
           "answer": "See the worked solution."
+        },
+        {
+          "id": "girr2019-y10-q27a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "xp": 1,
+          "stem": "Solve for \\(x\\), correct to \\(3\\) decimal places: \\(3^x = 7\\).",
+          "options": [
+            "\\(2.333\\)",
+            "\\(1.771\\)",
+            "\\(0.565\\)",
+            "\\(1.946\\)"
+          ],
+          "answer": 1,
+          "hint": "Take logarithms of both sides: \\(x = \\dfrac{\\log 7}{\\log 3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\(3^x = 7\\)",
+              "note": "Use the change-of-base formula \\(x = \\dfrac{\\ln 7}{\\ln 3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take \\(\\log_{10}\\) (or \\(\\ln\\)) of both sides.",
+              "work": "\\(\\log(3^x) = \\log 7\\)"
+            },
+            {
+              "explain": "Bring the exponent \\(x\\) to the front using the power law of logarithms.",
+              "work": "\\(x\\log 3 = \\log 7\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(\\log 3\\) and evaluate.",
+              "work": "\\(x = \\dfrac{\\log 7}{\\log 3} \\approx 1.77124\\)"
+            },
+            {
+              "explain": "Round to \\(3\\) decimal places.",
+              "work": "\\(1.771\\)"
+            }
+          ]
+        },
+        {
+          "id": "girr2020-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "For any real number \\(a > 0\\) (\\(a \\ne 1\\)), the value of \\(\\log_a a^2 + \\log_{\\sqrt{a}} a^2\\) is:",
+          "options": [
+            "\\(8\\)",
+            "\\(6\\)",
+            "\\(4\\)",
+            "\\(3\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate each log separately: \\(\\log_a a^2 = 2\\), and write \\(a^2 = (\\sqrt{a})^4\\) to find \\(\\log_{\\sqrt{a}} a^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_a a^2 + \\log_{\\sqrt{a}} a^2\\)",
+              "note": "Since \\(a^2 = (a^{1/2})^4\\), \\(\\log_{\\sqrt{a}} a^2 = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate each logarithm by expressing the argument as a power of the base.",
+              "work": "\\(\\log_a a^2 = 2, \\qquad \\log_{\\sqrt{a}} a^2 = \\log_{a^{1/2}} (a^{1/2})^4 = 4\\)"
+            },
+            {
+              "explain": "Add the two values.",
+              "work": "\\(2 + 4 = 6\\)"
+            }
+          ]
         }
       ]
     },
@@ -4615,138 +5649,6 @@
           "xp": 1
         },
         {
-          "id": "y10-14c-q4a",
-          "type": "review",
-          "difficulty": "medium",
-          "stem": "Consider logarithmic functions with different bases.\nSketch the graphs of \\(y = \\log_3 x\\) and \\(y = \\log_5 x\\) on the same set of axes, for \\(y\\) values between \\(-3\\) and \\(3\\).",
-          "answer": "Check graph",
-          "hint": "Find the \\(x\\) values for \\(y = 1\\) for both functions to see which curve is lower.",
-          "solution": "Check graph",
-          "steps": [
-            {
-              "explain": "Identify the key points. For \\(y = \\log_3 x\\), when \\(y = 1\\), \\(x = 3\\). For \\(y = \\log_5 x\\), when \\(y = 1\\), \\(x = 5\\).",
-              "work": "Check graph"
-            },
-            {
-              "explain": "Both pass through the \\(x\\)-intercept \\((1, 0)\\) and share the vertical asymptote \\(x = 0\\). Why this step? It isolates one clear idea so the next calculation is reliable. What rule applies is shown in the working. A common student slip here is a sign error or mis-copied value, so re-check before continuing.",
-              "work": "Check graph"
-            },
-            {
-              "explain": "Since \\(5 > 3\\), the graph of \\(\\log_5 x\\) rises more slowly than \\(\\log_3 x\\) for \\(x > 1\\), and falls more slowly for \\(0 < x < 1\\).",
-              "work": "Check graph",
-              "figure": {
-                "jsxGraph": {
-                  "width": 400,
-                  "height": 300,
-                  "boundingbox": [
-                    -2,
-                    4,
-                    15,
-                    -4
-                  ],
-                  "boardOptions": {
-                    "keepaspectratio": false
-                  },
-                  "script": "board.suspendUpdate();\nboard.create('axis', [[0,0],[1,0]]);\nboard.create('axis', [[0,0],[0,1]]);\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(3); }, 0.001, 15], {strokeColor:'blue',strokeWidth:2, name:'y=log_3 x', withLabel:true});\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(5); }, 0.001, 15], {strokeColor:'red',strokeWidth:2, name:'y=log_5 x', withLabel:true});\nboard.unsuspendUpdate();"
-                }
-              }
-            }
-          ],
-          "manual": true,
-          "timeLimit": 90,
-          "xp": 2
-        },
-        {
-          "id": "y10-14c-q4b",
-          "type": "review",
-          "difficulty": "medium",
-          "stem": "Consider logarithmic functions with different bases.\nIn what ways are the graphs similar?",
-          "answer": "Both have x-intercept at (1,0) and a vertical asymptote at x=0.",
-          "hint": "Look at the intercepts and asymptotes.",
-          "solution": "Both have x-intercept at (1,0) and a vertical asymptote at x=0.",
-          "steps": [
-            {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Graphs of exponential and logarithm functions: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(\\text{Domain: } x > 0 \\\\ \\text{Range: All real } y\\)"
-            },
-            {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "\\(\\text{x-intercept at } x = 1 \\\\ \\text{Vertical asymptote at } x = 0\\)"
-            },
-            {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "Both have x-intercept at (1,0) and a vertical asymptote at x=0."
-            },
-            {
-              "explain": "Final answer: Both have x-intercept at (1,0) and a vertical asymptote at x=0.. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "Both have x-intercept at (1,0) and a vertical asymptote at x=0."
-            }
-          ],
-          "manual": true,
-          "timeLimit": 90,
-          "xp": 2
-        },
-        {
-          "id": "y10-14c-q4c",
-          "type": "review",
-          "difficulty": "medium",
-          "stem": "Consider logarithmic functions with different bases.\nHow do the graphs differ?",
-          "answer": "The steepness differs.\ny=log_5 x rises slower than y=log_3 x for x > 1.",
-          "hint": "Look at the position of the curves for \\(x > 1\\) and \\(0 < x < 1\\).",
-          "solution": "The steepness differs.\ny=log_5 x rises slower than y=log_3 x for x > 1.",
-          "steps": [
-            {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Graphs of exponential and logarithm functions: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
-            },
-            {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
-            },
-            {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "The steepness differs.\ny=log_5 x rises slower than y=log_3 x for x > 1."
-            },
-            {
-              "explain": "Final answer: The steepness differs.\ny=log_5 x rises slower than y=log_3 x for x > 1.. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "The steepness differs.\ny=log_5 x rises slower than y=log_3 x for x > 1."
-            }
-          ],
-          "manual": true,
-          "timeLimit": 90,
-          "xp": 2
-        },
-        {
-          "id": "y10-14c-q4d",
-          "type": "review",
-          "difficulty": "medium",
-          "stem": "Consider logarithmic functions with different bases.\nWithout using a table of values, sketch the graph of \\(y = \\log_6 x\\) on the same set of axes used in part a.",
-          "answer": "Check graph",
-          "hint": "Consider the effect of increasing the base from 5 to 6.",
-          "solution": "Check graph",
-          "steps": [
-            {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Graphs of exponential and logarithm functions: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
-            },
-            {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
-            },
-            {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "Check graph"
-            },
-            {
-              "explain": "Final answer: Check graph. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "Check graph"
-            }
-          ],
-          "manual": true,
-          "timeLimit": 90,
-          "xp": 2
-        },
-        {
           "id": "y10-14c-q5a",
           "type": "review",
           "difficulty": "medium",
@@ -4981,104 +5883,97 @@
               "id": "y10-14c-q4a",
               "type": "review",
               "stem": "Sketch the graphs of \\(y = \\log_3 x\\) and \\(y = \\log_5 x\\) on the same set of axes, for \\(y\\) values between \\(-3\\) and \\(3\\).",
-              "answer": "Check graph",
+              "answer": "Both curves pass through \\((1, 0)\\) and have the asymptote \\(x = 0\\). \\(y = \\log_3 x\\) passes through \\((3, 1)\\) and \\(y = \\log_5 x\\) passes through \\((5, 1)\\).",
               "steps": [
                 {
-                  "explain": "Identify the key points. For \\(y = \\log_3 x\\), when \\(y = 1\\), \\(x = 3\\). For \\(y = \\log_5 x\\), when \\(y = 1\\), \\(x = 5\\)."
+                  "explain": "Rewrite each function in exponential form.",
+                  "work": "\\(y = \\log_3 x\\) means \\(x = 3^y\\), and \\(y = \\log_5 x\\) means \\(x = 5^y\\)."
                 },
                 {
-                  "explain": "Both pass through the \\(x\\)-intercept \\((1, 0)\\) and share the vertical asymptote \\(x = 0\\)."
+                  "explain": "Find some points.",
+                  "work": "For \\(\\log_3 x\\): \\(\\left(\\dfrac{1}{3}, -1\\right), (1, 0), (3, 1), (9, 2)\\). For \\(\\log_5 x\\): \\(\\left(\\dfrac{1}{5}, -1\\right), (1, 0), (5, 1), (25, 2)\\)."
                 },
                 {
-                  "explain": "Since \\(5 > 3\\), the graph of \\(\\log_5 x\\) rises more slowly than \\(\\log_3 x\\) for \\(x > 1\\), and falls more slowly for \\(0 < x < 1\\).",
+                  "explain": "Draw smooth increasing curves with the y-axis as a vertical asymptote.",
+                  "work": "The curves cross at \\((1, 0)\\).",
                   "figure": {
-                    "jsxGraph": {
-                      "width": 400,
-                      "height": 300,
-                      "boundingbox": [
-                        -2,
-                        4,
-                        15,
-                        -4
-                      ],
-                      "boardOptions": {
-                        "keepaspectratio": false
-                      },
-                      "script": "board.suspendUpdate();\nboard.create('axis', [[0,0],[1,0]]);\nboard.create('axis', [[0,0],[0,1]]);\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(3); }, 0.001, 15], {strokeColor:'blue',strokeWidth:2, name:'y=log_3 x', withLabel:true});\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(5); }, 0.001, 15], {strokeColor:'red',strokeWidth:2, name:'y=log_5 x', withLabel:true});\nboard.unsuspendUpdate();"
-                    }
+                    "svg": "<svg viewBox=\"0 0 430 330\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36.0\" y1=\"300.0\" x2=\"406.5\" y2=\"300.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"304.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−3</text><line x1=\"36.0\" y1=\"255.0\" x2=\"406.5\" y2=\"255.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"259.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"36.0\" y1=\"210.0\" x2=\"406.5\" y2=\"210.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−1</text><line x1=\"36.0\" y1=\"120.0\" x2=\"406.5\" y2=\"120.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"124.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">1</text><line x1=\"36.0\" y1=\"75.0\" x2=\"406.5\" y2=\"75.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"79.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text><line x1=\"36.0\" y1=\"30.0\" x2=\"406.5\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text><line x1=\"14.0\" y1=\"165.0\" x2=\"419.5\" y2=\"165.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36.0\" y1=\"313.5\" x2=\"36.0\" y2=\"12.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M428 165 l-9 -4 v8 z M36 4 l-4 9 h8 z\" fill=\"#475569\"/><text x=\"427.5\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">x</text><text x=\"48.0\" y=\"10.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">y</text><line x1=\"101.0\" y1=\"162.0\" x2=\"101.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"101.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">5</text><line x1=\"166.0\" y1=\"162.0\" x2=\"166.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"166.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10</text><line x1=\"231.0\" y1=\"162.0\" x2=\"231.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"231.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15</text><line x1=\"296.0\" y1=\"162.0\" x2=\"296.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">20</text><line x1=\"361.0\" y1=\"162.0\" x2=\"361.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"361.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">25</text><polyline points=\"36.5,300.0 36.5,299.1 36.5,298.2 36.5,297.3 36.5,296.4 36.5,295.5 36.5,294.6 36.6,293.7 36.6,292.8 36.6,291.9 36.6,291.0 36.6,290.1 36.6,289.2 36.6,288.3 36.7,287.4 36.7,286.5 36.7,285.6 36.7,284.7 36.7,283.8 36.7,282.9 36.7,282.0 36.8,281.1 36.8,280.2 36.8,279.3 36.8,278.4 36.8,277.5 36.9,276.6 36.9,275.7 36.9,274.8 36.9,273.9 36.9,273.0 37.0,272.1 37.0,271.2 37.0,270.3 37.0,269.4 37.0,268.5 37.1,267.6 37.1,266.7 37.1,265.8 37.1,264.9 37.2,264.0 37.2,263.1 37.2,262.2 37.2,261.3 37.3,260.4 37.3,259.5 37.3,258.6 37.4,257.7 37.4,256.8 37.4,255.9 37.4,255.0 37.5,254.1 37.5,253.2 37.5,252.3 37.6,251.4 37.6,250.5 37.6,249.6 37.7,248.7 37.7,247.8 37.8,246.9 37.8,246.0 37.8,245.1 37.9,244.2 37.9,243.3 38.0,242.4 38.0,241.5 38.1,240.6 38.1,239.7 38.1,238.8 38.2,237.9 38.2,237.0 38.3,236.1 38.3,235.2 38.4,234.3 38.4,233.4 38.5,232.5 38.6,231.6 38.6,230.7 38.7,229.8 38.7,228.9 38.8,228.0 38.9,227.1 38.9,226.2 39.0,225.3 39.0,224.4 39.1,223.5 39.2,222.6 39.3,221.7 39.3,220.8 39.4,219.9 39.5,219.0 39.6,218.1 39.6,217.2 39.7,216.3 39.8,215.4 39.9,214.5 40.0,213.6 40.1,212.7 40.1,211.8 40.2,210.9 40.3,210.0 40.4,209.1 40.5,208.2 40.6,207.3 40.7,206.4 40.8,205.5 40.9,204.6 41.1,203.7 41.2,202.8 41.3,201.9 41.4,201.0 41.5,200.1 41.6,199.2 41.8,198.3 41.9,197.4 42.0,196.5 42.2,195.6 42.3,194.7 42.4,193.8 42.6,192.9 42.7,192.0 42.9,191.1 43.0,190.2 43.2,189.3 43.3,188.4 43.5,187.5 43.7,186.6 43.8,185.7 44.0,184.8 44.2,183.9 44.4,183.0 44.6,182.1 44.8,181.2 44.9,180.3 45.1,179.4 45.3,178.5 45.6,177.6 45.8,176.7 46.0,175.8 46.2,174.9 46.4,174.0 46.7,173.1 46.9,172.2 47.1,171.3 47.4,170.4 47.6,169.5 47.9,168.6 48.2,167.7 48.4,166.8 48.7,165.9 49.0,165.0 49.3,164.1 49.6,163.2 49.9,162.3 50.2,161.4 50.5,160.5 50.8,159.6 51.2,158.7 51.5,157.8 51.8,156.9 52.2,156.0 52.6,155.1 52.9,154.2 53.3,153.3 53.7,152.4 54.1,151.5 54.5,150.6 54.9,149.7 55.3,148.8 55.7,147.9 56.2,147.0 56.6,146.1 57.1,145.2 57.5,144.3 58.0,143.4 58.5,142.5 59.0,141.6 59.5,140.7 60.1,139.8 60.6,138.9 61.1,138.0 61.7,137.1 62.3,136.2 62.8,135.3 63.4,134.4 64.0,133.5 64.7,132.6 65.3,131.7 66.0,130.8 66.6,129.9 67.3,129.0 68.0,128.1 68.7,127.2 69.4,126.3 70.2,125.4 70.9,124.5 71.7,123.6 72.5,122.7 73.3,121.8 74.2,120.9 75.0,120.0 75.9,119.1 76.8,118.2 77.7,117.3 78.6,116.4 79.5,115.5 80.5,114.6 81.5,113.7 82.5,112.8 83.5,111.9 84.6,111.0 85.7,110.1 86.8,109.2 87.9,108.3 89.0,107.4 90.2,106.5 91.4,105.6 92.7,104.7 93.9,103.8 95.2,102.9 96.5,102.0 97.9,101.1 99.2,100.2 100.6,99.3 102.1,98.4 103.5,97.5 105.1,96.6 106.6,95.7 108.2,94.8 109.8,93.9 111.4,93.0 113.1,92.1 114.8,91.2 116.5,90.3 118.3,89.4 120.1,88.5 122.0,87.6 123.9,86.7 125.9,85.8 127.9,84.9 129.9,84.0 132.0,83.1 134.1,82.2 136.3,81.3 138.5,80.4 140.8,79.5 143.2,78.6 145.5,77.7 148.0,76.8 150.5,75.9 153.0,75.0 155.6,74.1 158.3,73.2 161.0,72.3 163.7,71.4 166.6,70.5 169.5,69.6 172.5,68.7 175.5,67.8 178.6,66.9 181.8,66.0 185.0,65.1 188.3,64.2 191.7,63.3 195.1,62.4 198.7,61.5 202.3,60.6 206.0,59.7 209.8,58.8 213.6,57.9 217.6,57.0 221.6,56.1 225.7,55.2 229.9,54.3 234.2,53.4 238.6,52.5 243.2,51.6 247.8,50.7 252.5,49.8 257.3,48.9 262.2,48.0 267.2,47.1 272.3,46.2 277.6,45.3 283.0,44.4 288.4,43.5 294.1,42.6 299.8,41.7 305.6,40.8 311.6,39.9 317.8,39.0 324.0,38.1 330.4,37.2 337.0,36.3 343.6,35.4 350.5,34.5 357.5,33.6 364.6,32.7 371.9,31.8 379.4,30.9 387.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"22.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = log₃ x</text><polyline points=\"36.1,300.0 36.1,299.2 36.1,298.5 36.1,297.7 36.1,297.0 36.1,296.2 36.1,295.4 36.1,294.7 36.1,293.9 36.1,293.2 36.1,292.4 36.1,291.6 36.1,290.9 36.1,290.1 36.2,289.4 36.2,288.6 36.2,287.8 36.2,287.1 36.2,286.3 36.2,285.5 36.2,284.8 36.2,284.0 36.2,283.3 36.2,282.5 36.2,281.7 36.2,281.0 36.2,280.2 36.2,279.5 36.2,278.7 36.2,277.9 36.2,277.2 36.2,276.4 36.2,275.7 36.3,274.9 36.3,274.1 36.3,273.4 36.3,272.6 36.3,271.9 36.3,271.1 36.3,270.3 36.3,269.6 36.3,268.8 36.3,268.1 36.3,267.3 36.3,266.5 36.4,265.8 36.4,265.0 36.4,264.3 36.4,263.5 36.4,262.7 36.4,262.0 36.4,261.2 36.4,260.5 36.4,259.7 36.5,258.9 36.5,258.2 36.5,257.4 36.5,256.6 36.5,255.9 36.5,255.1 36.5,254.4 36.5,253.6 36.6,252.8 36.6,252.1 36.6,251.3 36.6,250.6 36.6,249.8 36.6,249.0 36.7,248.3 36.7,247.5 36.7,246.8 36.7,246.0 36.7,245.2 36.8,244.5 36.8,243.7 36.8,243.0 36.8,242.2 36.8,241.4 36.9,240.7 36.9,239.9 36.9,239.2 36.9,238.4 37.0,237.6 37.0,236.9 37.0,236.1 37.0,235.4 37.1,234.6 37.1,233.8 37.1,233.1 37.2,232.3 37.2,231.5 37.2,230.8 37.3,230.0 37.3,229.3 37.3,228.5 37.4,227.7 37.4,227.0 37.5,226.2 37.5,225.5 37.5,224.7 37.6,223.9 37.6,223.2 37.7,222.4 37.7,221.7 37.8,220.9 37.8,220.1 37.9,219.4 37.9,218.6 38.0,217.9 38.0,217.1 38.1,216.3 38.1,215.6 38.2,214.8 38.2,214.1 38.3,213.3 38.4,212.5 38.4,211.8 38.5,211.0 38.6,210.3 38.6,209.5 38.7,208.7 38.8,208.0 38.9,207.2 39.0,206.5 39.0,205.7 39.1,204.9 39.2,204.2 39.3,203.4 39.4,202.6 39.5,201.9 39.6,201.1 39.7,200.4 39.8,199.6 39.9,198.8 40.0,198.1 40.1,197.3 40.2,196.6 40.3,195.8 40.4,195.0 40.6,194.3 40.7,193.5 40.8,192.8 40.9,192.0 41.1,191.2 41.2,190.5 41.4,189.7 41.5,189.0 41.7,188.2 41.8,187.4 42.0,186.7 42.2,185.9 42.3,185.2 42.5,184.4 42.7,183.6 42.9,182.9 43.0,182.1 43.2,181.4 43.4,180.6 43.6,179.8 43.9,179.1 44.1,178.3 44.3,177.5 44.5,176.8 44.8,176.0 45.0,175.3 45.3,174.5 45.5,173.7 45.8,173.0 46.0,172.2 46.3,171.5 46.6,170.7 46.9,169.9 47.2,169.2 47.5,168.4 47.8,167.7 48.1,166.9 48.5,166.1 48.8,165.4 49.2,164.6 49.5,163.9 49.9,163.1 50.3,162.3 50.7,161.6 51.1,160.8 51.5,160.1 51.9,159.3 52.4,158.5 52.8,157.8 53.3,157.0 53.8,156.3 54.3,155.5 54.8,154.7 55.3,154.0 55.8,153.2 56.4,152.5 56.9,151.7 57.5,150.9 58.1,150.2 58.7,149.4 59.3,148.6 60.0,147.9 60.6,147.1 61.3,146.4 62.0,145.6 62.7,144.8 63.5,144.1 64.2,143.3 65.0,142.6 65.8,141.8 66.6,141.0 67.5,140.3 68.3,139.5 69.2,138.8 70.1,138.0 71.1,137.2 72.1,136.5 73.0,135.7 74.1,135.0 75.1,134.2 76.2,133.4 77.3,132.7 78.4,131.9 79.6,131.2 80.8,130.4 82.1,129.6 83.3,128.9 84.6,128.1 86.0,127.4 87.3,126.6 88.8,125.8 90.2,125.1 91.7,124.3 93.3,123.5 94.8,122.8 96.5,122.0 98.1,121.3 99.8,120.5 101.6,119.7 103.4,119.0 105.3,118.2 107.2,117.5 109.1,116.7 111.1,115.9 113.2,115.2 115.3,114.4 117.5,113.7 119.8,112.9 122.1,112.1 124.5,111.4 126.9,110.6 129.4,109.9 132.0,109.1 134.6,108.3 137.4,107.6 140.2,106.8 143.0,106.1 146.0,105.3 149.0,104.5 152.1,103.8 155.3,103.0 158.6,102.3 162.0,101.5 165.5,100.7 169.0,100.0 172.7,99.2 176.5,98.5 180.4,97.7 184.3,96.9 188.4,96.2 192.6,95.4 197.0,94.6 201.4,93.9 206.0,93.1 210.6,92.4 215.5,91.6 220.4,90.8 225.5,90.1 230.7,89.3 236.1,88.6 241.6,87.8 247.3,87.0 253.1,86.3 259.1,85.5 265.2,84.8 271.6,84.0 278.0,83.2 284.7,82.5 291.6,81.7 298.6,81.0 305.9,80.2 313.3,79.4 321.0,78.7 328.8,77.9 336.9,77.2 345.2,76.4 353.7,75.6 362.5,74.9 371.5,74.1 380.7,73.4 390.2,72.6 400.0,71.8\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"61.8\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">y = log₅ x</text><circle cx=\"49.0\" cy=\"165.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"69.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">(1, 0)</text><circle cx=\"75.0\" cy=\"120.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"67.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">(3, 1)</text><circle cx=\"101.0\" cy=\"120.0\" r=\"3.5\" fill=\"#059669\"/><text x=\"119.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">(5, 1)</text></svg>"
                   }
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "solution": "Both curves pass through \\((1, 0)\\) and have the asymptote \\(x = 0\\). \\(y = \\log_3 x\\) passes through \\((3, 1)\\) and \\(y = \\log_5 x\\) passes through \\((5, 1)\\).",
+              "hint": "Use \\(x = b^y\\) to find points."
             },
             {
               "id": "y10-14c-q4b",
               "type": "review",
               "stem": "In what ways are the graphs similar?",
-              "answer": "Both have x-intercept at (1,0) and a vertical asymptote at x=0.",
+              "answer": "Both pass through \\((1, 0)\\), both have the vertical asymptote \\(x = 0\\), both are increasing, and both have domain \\(x > 0\\) and range all real \\(y\\).",
               "steps": [
                 {
-                  "explain": "Identify common features.",
-                  "work": "\\text{Domain: } x > 0 \\\\ \\text{Range: All real } y"
+                  "explain": "Compare the intercepts and asymptotes.",
+                  "work": "Since \\(\\log_b 1 = 0\\), both pass through \\((1, 0)\\). Both have the vertical asymptote \\(x = 0\\)."
                 },
                 {
-                  "explain": "Identify intercepts and asymptotes.",
-                  "work": "\\text{x-intercept at } x = 1 \\\\ \\text{Vertical asymptote at } x = 0"
+                  "explain": "Compare domain, range and shape.",
+                  "work": "Both have domain \\(x > 0\\) and range all real \\(y\\). Both increase and are concave down.",
+                  "figure": {
+                    "svg": "<svg viewBox=\"0 0 430 330\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36.0\" y1=\"300.0\" x2=\"406.5\" y2=\"300.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"304.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−3</text><line x1=\"36.0\" y1=\"255.0\" x2=\"406.5\" y2=\"255.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"259.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"36.0\" y1=\"210.0\" x2=\"406.5\" y2=\"210.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−1</text><line x1=\"36.0\" y1=\"120.0\" x2=\"406.5\" y2=\"120.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"124.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">1</text><line x1=\"36.0\" y1=\"75.0\" x2=\"406.5\" y2=\"75.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"79.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text><line x1=\"36.0\" y1=\"30.0\" x2=\"406.5\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text><line x1=\"14.0\" y1=\"165.0\" x2=\"419.5\" y2=\"165.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36.0\" y1=\"313.5\" x2=\"36.0\" y2=\"12.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M428 165 l-9 -4 v8 z M36 4 l-4 9 h8 z\" fill=\"#475569\"/><text x=\"427.5\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">x</text><text x=\"48.0\" y=\"10.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">y</text><line x1=\"101.0\" y1=\"162.0\" x2=\"101.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"101.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">5</text><line x1=\"166.0\" y1=\"162.0\" x2=\"166.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"166.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10</text><line x1=\"231.0\" y1=\"162.0\" x2=\"231.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"231.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15</text><line x1=\"296.0\" y1=\"162.0\" x2=\"296.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">20</text><line x1=\"361.0\" y1=\"162.0\" x2=\"361.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"361.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">25</text><line x1=\"36.0\" y1=\"313.5\" x2=\"36.0\" y2=\"12.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><polyline points=\"36.5,300.0 36.5,299.1 36.5,298.2 36.5,297.3 36.5,296.4 36.5,295.5 36.5,294.6 36.6,293.7 36.6,292.8 36.6,291.9 36.6,291.0 36.6,290.1 36.6,289.2 36.6,288.3 36.7,287.4 36.7,286.5 36.7,285.6 36.7,284.7 36.7,283.8 36.7,282.9 36.7,282.0 36.8,281.1 36.8,280.2 36.8,279.3 36.8,278.4 36.8,277.5 36.9,276.6 36.9,275.7 36.9,274.8 36.9,273.9 36.9,273.0 37.0,272.1 37.0,271.2 37.0,270.3 37.0,269.4 37.0,268.5 37.1,267.6 37.1,266.7 37.1,265.8 37.1,264.9 37.2,264.0 37.2,263.1 37.2,262.2 37.2,261.3 37.3,260.4 37.3,259.5 37.3,258.6 37.4,257.7 37.4,256.8 37.4,255.9 37.4,255.0 37.5,254.1 37.5,253.2 37.5,252.3 37.6,251.4 37.6,250.5 37.6,249.6 37.7,248.7 37.7,247.8 37.8,246.9 37.8,246.0 37.8,245.1 37.9,244.2 37.9,243.3 38.0,242.4 38.0,241.5 38.1,240.6 38.1,239.7 38.1,238.8 38.2,237.9 38.2,237.0 38.3,236.1 38.3,235.2 38.4,234.3 38.4,233.4 38.5,232.5 38.6,231.6 38.6,230.7 38.7,229.8 38.7,228.9 38.8,228.0 38.9,227.1 38.9,226.2 39.0,225.3 39.0,224.4 39.1,223.5 39.2,222.6 39.3,221.7 39.3,220.8 39.4,219.9 39.5,219.0 39.6,218.1 39.6,217.2 39.7,216.3 39.8,215.4 39.9,214.5 40.0,213.6 40.1,212.7 40.1,211.8 40.2,210.9 40.3,210.0 40.4,209.1 40.5,208.2 40.6,207.3 40.7,206.4 40.8,205.5 40.9,204.6 41.1,203.7 41.2,202.8 41.3,201.9 41.4,201.0 41.5,200.1 41.6,199.2 41.8,198.3 41.9,197.4 42.0,196.5 42.2,195.6 42.3,194.7 42.4,193.8 42.6,192.9 42.7,192.0 42.9,191.1 43.0,190.2 43.2,189.3 43.3,188.4 43.5,187.5 43.7,186.6 43.8,185.7 44.0,184.8 44.2,183.9 44.4,183.0 44.6,182.1 44.8,181.2 44.9,180.3 45.1,179.4 45.3,178.5 45.6,177.6 45.8,176.7 46.0,175.8 46.2,174.9 46.4,174.0 46.7,173.1 46.9,172.2 47.1,171.3 47.4,170.4 47.6,169.5 47.9,168.6 48.2,167.7 48.4,166.8 48.7,165.9 49.0,165.0 49.3,164.1 49.6,163.2 49.9,162.3 50.2,161.4 50.5,160.5 50.8,159.6 51.2,158.7 51.5,157.8 51.8,156.9 52.2,156.0 52.6,155.1 52.9,154.2 53.3,153.3 53.7,152.4 54.1,151.5 54.5,150.6 54.9,149.7 55.3,148.8 55.7,147.9 56.2,147.0 56.6,146.1 57.1,145.2 57.5,144.3 58.0,143.4 58.5,142.5 59.0,141.6 59.5,140.7 60.1,139.8 60.6,138.9 61.1,138.0 61.7,137.1 62.3,136.2 62.8,135.3 63.4,134.4 64.0,133.5 64.7,132.6 65.3,131.7 66.0,130.8 66.6,129.9 67.3,129.0 68.0,128.1 68.7,127.2 69.4,126.3 70.2,125.4 70.9,124.5 71.7,123.6 72.5,122.7 73.3,121.8 74.2,120.9 75.0,120.0 75.9,119.1 76.8,118.2 77.7,117.3 78.6,116.4 79.5,115.5 80.5,114.6 81.5,113.7 82.5,112.8 83.5,111.9 84.6,111.0 85.7,110.1 86.8,109.2 87.9,108.3 89.0,107.4 90.2,106.5 91.4,105.6 92.7,104.7 93.9,103.8 95.2,102.9 96.5,102.0 97.9,101.1 99.2,100.2 100.6,99.3 102.1,98.4 103.5,97.5 105.1,96.6 106.6,95.7 108.2,94.8 109.8,93.9 111.4,93.0 113.1,92.1 114.8,91.2 116.5,90.3 118.3,89.4 120.1,88.5 122.0,87.6 123.9,86.7 125.9,85.8 127.9,84.9 129.9,84.0 132.0,83.1 134.1,82.2 136.3,81.3 138.5,80.4 140.8,79.5 143.2,78.6 145.5,77.7 148.0,76.8 150.5,75.9 153.0,75.0 155.6,74.1 158.3,73.2 161.0,72.3 163.7,71.4 166.6,70.5 169.5,69.6 172.5,68.7 175.5,67.8 178.6,66.9 181.8,66.0 185.0,65.1 188.3,64.2 191.7,63.3 195.1,62.4 198.7,61.5 202.3,60.6 206.0,59.7 209.8,58.8 213.6,57.9 217.6,57.0 221.6,56.1 225.7,55.2 229.9,54.3 234.2,53.4 238.6,52.5 243.2,51.6 247.8,50.7 252.5,49.8 257.3,48.9 262.2,48.0 267.2,47.1 272.3,46.2 277.6,45.3 283.0,44.4 288.4,43.5 294.1,42.6 299.8,41.7 305.6,40.8 311.6,39.9 317.8,39.0 324.0,38.1 330.4,37.2 337.0,36.3 343.6,35.4 350.5,34.5 357.5,33.6 364.6,32.7 371.9,31.8 379.4,30.9 387.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"22.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = log₃ x</text><polyline points=\"36.1,300.0 36.1,299.2 36.1,298.5 36.1,297.7 36.1,297.0 36.1,296.2 36.1,295.4 36.1,294.7 36.1,293.9 36.1,293.2 36.1,292.4 36.1,291.6 36.1,290.9 36.1,290.1 36.2,289.4 36.2,288.6 36.2,287.8 36.2,287.1 36.2,286.3 36.2,285.5 36.2,284.8 36.2,284.0 36.2,283.3 36.2,282.5 36.2,281.7 36.2,281.0 36.2,280.2 36.2,279.5 36.2,278.7 36.2,277.9 36.2,277.2 36.2,276.4 36.2,275.7 36.3,274.9 36.3,274.1 36.3,273.4 36.3,272.6 36.3,271.9 36.3,271.1 36.3,270.3 36.3,269.6 36.3,268.8 36.3,268.1 36.3,267.3 36.3,266.5 36.4,265.8 36.4,265.0 36.4,264.3 36.4,263.5 36.4,262.7 36.4,262.0 36.4,261.2 36.4,260.5 36.4,259.7 36.5,258.9 36.5,258.2 36.5,257.4 36.5,256.6 36.5,255.9 36.5,255.1 36.5,254.4 36.5,253.6 36.6,252.8 36.6,252.1 36.6,251.3 36.6,250.6 36.6,249.8 36.6,249.0 36.7,248.3 36.7,247.5 36.7,246.8 36.7,246.0 36.7,245.2 36.8,244.5 36.8,243.7 36.8,243.0 36.8,242.2 36.8,241.4 36.9,240.7 36.9,239.9 36.9,239.2 36.9,238.4 37.0,237.6 37.0,236.9 37.0,236.1 37.0,235.4 37.1,234.6 37.1,233.8 37.1,233.1 37.2,232.3 37.2,231.5 37.2,230.8 37.3,230.0 37.3,229.3 37.3,228.5 37.4,227.7 37.4,227.0 37.5,226.2 37.5,225.5 37.5,224.7 37.6,223.9 37.6,223.2 37.7,222.4 37.7,221.7 37.8,220.9 37.8,220.1 37.9,219.4 37.9,218.6 38.0,217.9 38.0,217.1 38.1,216.3 38.1,215.6 38.2,214.8 38.2,214.1 38.3,213.3 38.4,212.5 38.4,211.8 38.5,211.0 38.6,210.3 38.6,209.5 38.7,208.7 38.8,208.0 38.9,207.2 39.0,206.5 39.0,205.7 39.1,204.9 39.2,204.2 39.3,203.4 39.4,202.6 39.5,201.9 39.6,201.1 39.7,200.4 39.8,199.6 39.9,198.8 40.0,198.1 40.1,197.3 40.2,196.6 40.3,195.8 40.4,195.0 40.6,194.3 40.7,193.5 40.8,192.8 40.9,192.0 41.1,191.2 41.2,190.5 41.4,189.7 41.5,189.0 41.7,188.2 41.8,187.4 42.0,186.7 42.2,185.9 42.3,185.2 42.5,184.4 42.7,183.6 42.9,182.9 43.0,182.1 43.2,181.4 43.4,180.6 43.6,179.8 43.9,179.1 44.1,178.3 44.3,177.5 44.5,176.8 44.8,176.0 45.0,175.3 45.3,174.5 45.5,173.7 45.8,173.0 46.0,172.2 46.3,171.5 46.6,170.7 46.9,169.9 47.2,169.2 47.5,168.4 47.8,167.7 48.1,166.9 48.5,166.1 48.8,165.4 49.2,164.6 49.5,163.9 49.9,163.1 50.3,162.3 50.7,161.6 51.1,160.8 51.5,160.1 51.9,159.3 52.4,158.5 52.8,157.8 53.3,157.0 53.8,156.3 54.3,155.5 54.8,154.7 55.3,154.0 55.8,153.2 56.4,152.5 56.9,151.7 57.5,150.9 58.1,150.2 58.7,149.4 59.3,148.6 60.0,147.9 60.6,147.1 61.3,146.4 62.0,145.6 62.7,144.8 63.5,144.1 64.2,143.3 65.0,142.6 65.8,141.8 66.6,141.0 67.5,140.3 68.3,139.5 69.2,138.8 70.1,138.0 71.1,137.2 72.1,136.5 73.0,135.7 74.1,135.0 75.1,134.2 76.2,133.4 77.3,132.7 78.4,131.9 79.6,131.2 80.8,130.4 82.1,129.6 83.3,128.9 84.6,128.1 86.0,127.4 87.3,126.6 88.8,125.8 90.2,125.1 91.7,124.3 93.3,123.5 94.8,122.8 96.5,122.0 98.1,121.3 99.8,120.5 101.6,119.7 103.4,119.0 105.3,118.2 107.2,117.5 109.1,116.7 111.1,115.9 113.2,115.2 115.3,114.4 117.5,113.7 119.8,112.9 122.1,112.1 124.5,111.4 126.9,110.6 129.4,109.9 132.0,109.1 134.6,108.3 137.4,107.6 140.2,106.8 143.0,106.1 146.0,105.3 149.0,104.5 152.1,103.8 155.3,103.0 158.6,102.3 162.0,101.5 165.5,100.7 169.0,100.0 172.7,99.2 176.5,98.5 180.4,97.7 184.3,96.9 188.4,96.2 192.6,95.4 197.0,94.6 201.4,93.9 206.0,93.1 210.6,92.4 215.5,91.6 220.4,90.8 225.5,90.1 230.7,89.3 236.1,88.6 241.6,87.8 247.3,87.0 253.1,86.3 259.1,85.5 265.2,84.8 271.6,84.0 278.0,83.2 284.7,82.5 291.6,81.7 298.6,81.0 305.9,80.2 313.3,79.4 321.0,78.7 328.8,77.9 336.9,77.2 345.2,76.4 353.7,75.6 362.5,74.9 371.5,74.1 380.7,73.4 390.2,72.6 400.0,71.8\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"61.8\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">y = log₅ x</text><circle cx=\"49.0\" cy=\"165.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"69.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\">(1, 0)</text></svg>"
+                  }
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "solution": "Both pass through \\((1, 0)\\), both have the vertical asymptote \\(x = 0\\), both are increasing, and both have domain \\(x > 0\\) and range all real \\(y\\).",
+              "hint": "Compare intercepts, asymptotes, domain and range."
             },
             {
               "id": "y10-14c-q4c",
               "type": "review",
               "stem": "How do the graphs differ?",
-              "answer": "The steepness differs. y=log_5 x rises slower than y=log_3 x for x > 1.",
+              "answer": "\\(y = \\log_5 x\\) rises more slowly than \\(y = \\log_3 x\\). For \\(x > 1\\), \\(\\log_3 x\\) is above \\(\\log_5 x\\). For \\(0 < x < 1\\), \\(\\log_3 x\\) is below \\(\\log_5 x\\).",
               "steps": [
                 {
-                  "explain": "Observe the steepness of the curves."
+                  "explain": "Compare the curves for \\(x > 1\\).",
+                  "work": "At \\(x = 9\\): \\(\\log_3 9 = 2\\) but \\(\\log_5 9 \\approx 1.37\\). So \\(\\log_3 x\\) is higher.",
+                  "figure": {
+                    "svg": "<svg viewBox=\"0 0 430 330\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36.0\" y1=\"300.0\" x2=\"406.5\" y2=\"300.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"304.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−3</text><line x1=\"36.0\" y1=\"255.0\" x2=\"406.5\" y2=\"255.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"259.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"36.0\" y1=\"210.0\" x2=\"406.5\" y2=\"210.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−1</text><line x1=\"36.0\" y1=\"120.0\" x2=\"406.5\" y2=\"120.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"124.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">1</text><line x1=\"36.0\" y1=\"75.0\" x2=\"406.5\" y2=\"75.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"79.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text><line x1=\"36.0\" y1=\"30.0\" x2=\"406.5\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text><line x1=\"14.0\" y1=\"165.0\" x2=\"419.5\" y2=\"165.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36.0\" y1=\"313.5\" x2=\"36.0\" y2=\"12.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M428 165 l-9 -4 v8 z M36 4 l-4 9 h8 z\" fill=\"#475569\"/><text x=\"427.5\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">x</text><text x=\"48.0\" y=\"10.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">y</text><line x1=\"101.0\" y1=\"162.0\" x2=\"101.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"101.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">5</text><line x1=\"166.0\" y1=\"162.0\" x2=\"166.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"166.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10</text><line x1=\"231.0\" y1=\"162.0\" x2=\"231.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"231.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15</text><line x1=\"296.0\" y1=\"162.0\" x2=\"296.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">20</text><line x1=\"361.0\" y1=\"162.0\" x2=\"361.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"361.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">25</text><polyline points=\"36.5,300.0 36.5,299.1 36.5,298.2 36.5,297.3 36.5,296.4 36.5,295.5 36.5,294.6 36.6,293.7 36.6,292.8 36.6,291.9 36.6,291.0 36.6,290.1 36.6,289.2 36.6,288.3 36.7,287.4 36.7,286.5 36.7,285.6 36.7,284.7 36.7,283.8 36.7,282.9 36.7,282.0 36.8,281.1 36.8,280.2 36.8,279.3 36.8,278.4 36.8,277.5 36.9,276.6 36.9,275.7 36.9,274.8 36.9,273.9 36.9,273.0 37.0,272.1 37.0,271.2 37.0,270.3 37.0,269.4 37.0,268.5 37.1,267.6 37.1,266.7 37.1,265.8 37.1,264.9 37.2,264.0 37.2,263.1 37.2,262.2 37.2,261.3 37.3,260.4 37.3,259.5 37.3,258.6 37.4,257.7 37.4,256.8 37.4,255.9 37.4,255.0 37.5,254.1 37.5,253.2 37.5,252.3 37.6,251.4 37.6,250.5 37.6,249.6 37.7,248.7 37.7,247.8 37.8,246.9 37.8,246.0 37.8,245.1 37.9,244.2 37.9,243.3 38.0,242.4 38.0,241.5 38.1,240.6 38.1,239.7 38.1,238.8 38.2,237.9 38.2,237.0 38.3,236.1 38.3,235.2 38.4,234.3 38.4,233.4 38.5,232.5 38.6,231.6 38.6,230.7 38.7,229.8 38.7,228.9 38.8,228.0 38.9,227.1 38.9,226.2 39.0,225.3 39.0,224.4 39.1,223.5 39.2,222.6 39.3,221.7 39.3,220.8 39.4,219.9 39.5,219.0 39.6,218.1 39.6,217.2 39.7,216.3 39.8,215.4 39.9,214.5 40.0,213.6 40.1,212.7 40.1,211.8 40.2,210.9 40.3,210.0 40.4,209.1 40.5,208.2 40.6,207.3 40.7,206.4 40.8,205.5 40.9,204.6 41.1,203.7 41.2,202.8 41.3,201.9 41.4,201.0 41.5,200.1 41.6,199.2 41.8,198.3 41.9,197.4 42.0,196.5 42.2,195.6 42.3,194.7 42.4,193.8 42.6,192.9 42.7,192.0 42.9,191.1 43.0,190.2 43.2,189.3 43.3,188.4 43.5,187.5 43.7,186.6 43.8,185.7 44.0,184.8 44.2,183.9 44.4,183.0 44.6,182.1 44.8,181.2 44.9,180.3 45.1,179.4 45.3,178.5 45.6,177.6 45.8,176.7 46.0,175.8 46.2,174.9 46.4,174.0 46.7,173.1 46.9,172.2 47.1,171.3 47.4,170.4 47.6,169.5 47.9,168.6 48.2,167.7 48.4,166.8 48.7,165.9 49.0,165.0 49.3,164.1 49.6,163.2 49.9,162.3 50.2,161.4 50.5,160.5 50.8,159.6 51.2,158.7 51.5,157.8 51.8,156.9 52.2,156.0 52.6,155.1 52.9,154.2 53.3,153.3 53.7,152.4 54.1,151.5 54.5,150.6 54.9,149.7 55.3,148.8 55.7,147.9 56.2,147.0 56.6,146.1 57.1,145.2 57.5,144.3 58.0,143.4 58.5,142.5 59.0,141.6 59.5,140.7 60.1,139.8 60.6,138.9 61.1,138.0 61.7,137.1 62.3,136.2 62.8,135.3 63.4,134.4 64.0,133.5 64.7,132.6 65.3,131.7 66.0,130.8 66.6,129.9 67.3,129.0 68.0,128.1 68.7,127.2 69.4,126.3 70.2,125.4 70.9,124.5 71.7,123.6 72.5,122.7 73.3,121.8 74.2,120.9 75.0,120.0 75.9,119.1 76.8,118.2 77.7,117.3 78.6,116.4 79.5,115.5 80.5,114.6 81.5,113.7 82.5,112.8 83.5,111.9 84.6,111.0 85.7,110.1 86.8,109.2 87.9,108.3 89.0,107.4 90.2,106.5 91.4,105.6 92.7,104.7 93.9,103.8 95.2,102.9 96.5,102.0 97.9,101.1 99.2,100.2 100.6,99.3 102.1,98.4 103.5,97.5 105.1,96.6 106.6,95.7 108.2,94.8 109.8,93.9 111.4,93.0 113.1,92.1 114.8,91.2 116.5,90.3 118.3,89.4 120.1,88.5 122.0,87.6 123.9,86.7 125.9,85.8 127.9,84.9 129.9,84.0 132.0,83.1 134.1,82.2 136.3,81.3 138.5,80.4 140.8,79.5 143.2,78.6 145.5,77.7 148.0,76.8 150.5,75.9 153.0,75.0 155.6,74.1 158.3,73.2 161.0,72.3 163.7,71.4 166.6,70.5 169.5,69.6 172.5,68.7 175.5,67.8 178.6,66.9 181.8,66.0 185.0,65.1 188.3,64.2 191.7,63.3 195.1,62.4 198.7,61.5 202.3,60.6 206.0,59.7 209.8,58.8 213.6,57.9 217.6,57.0 221.6,56.1 225.7,55.2 229.9,54.3 234.2,53.4 238.6,52.5 243.2,51.6 247.8,50.7 252.5,49.8 257.3,48.9 262.2,48.0 267.2,47.1 272.3,46.2 277.6,45.3 283.0,44.4 288.4,43.5 294.1,42.6 299.8,41.7 305.6,40.8 311.6,39.9 317.8,39.0 324.0,38.1 330.4,37.2 337.0,36.3 343.6,35.4 350.5,34.5 357.5,33.6 364.6,32.7 371.9,31.8 379.4,30.9 387.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"22.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = log₃ x</text><polyline points=\"36.1,300.0 36.1,299.2 36.1,298.5 36.1,297.7 36.1,297.0 36.1,296.2 36.1,295.4 36.1,294.7 36.1,293.9 36.1,293.2 36.1,292.4 36.1,291.6 36.1,290.9 36.1,290.1 36.2,289.4 36.2,288.6 36.2,287.8 36.2,287.1 36.2,286.3 36.2,285.5 36.2,284.8 36.2,284.0 36.2,283.3 36.2,282.5 36.2,281.7 36.2,281.0 36.2,280.2 36.2,279.5 36.2,278.7 36.2,277.9 36.2,277.2 36.2,276.4 36.2,275.7 36.3,274.9 36.3,274.1 36.3,273.4 36.3,272.6 36.3,271.9 36.3,271.1 36.3,270.3 36.3,269.6 36.3,268.8 36.3,268.1 36.3,267.3 36.3,266.5 36.4,265.8 36.4,265.0 36.4,264.3 36.4,263.5 36.4,262.7 36.4,262.0 36.4,261.2 36.4,260.5 36.4,259.7 36.5,258.9 36.5,258.2 36.5,257.4 36.5,256.6 36.5,255.9 36.5,255.1 36.5,254.4 36.5,253.6 36.6,252.8 36.6,252.1 36.6,251.3 36.6,250.6 36.6,249.8 36.6,249.0 36.7,248.3 36.7,247.5 36.7,246.8 36.7,246.0 36.7,245.2 36.8,244.5 36.8,243.7 36.8,243.0 36.8,242.2 36.8,241.4 36.9,240.7 36.9,239.9 36.9,239.2 36.9,238.4 37.0,237.6 37.0,236.9 37.0,236.1 37.0,235.4 37.1,234.6 37.1,233.8 37.1,233.1 37.2,232.3 37.2,231.5 37.2,230.8 37.3,230.0 37.3,229.3 37.3,228.5 37.4,227.7 37.4,227.0 37.5,226.2 37.5,225.5 37.5,224.7 37.6,223.9 37.6,223.2 37.7,222.4 37.7,221.7 37.8,220.9 37.8,220.1 37.9,219.4 37.9,218.6 38.0,217.9 38.0,217.1 38.1,216.3 38.1,215.6 38.2,214.8 38.2,214.1 38.3,213.3 38.4,212.5 38.4,211.8 38.5,211.0 38.6,210.3 38.6,209.5 38.7,208.7 38.8,208.0 38.9,207.2 39.0,206.5 39.0,205.7 39.1,204.9 39.2,204.2 39.3,203.4 39.4,202.6 39.5,201.9 39.6,201.1 39.7,200.4 39.8,199.6 39.9,198.8 40.0,198.1 40.1,197.3 40.2,196.6 40.3,195.8 40.4,195.0 40.6,194.3 40.7,193.5 40.8,192.8 40.9,192.0 41.1,191.2 41.2,190.5 41.4,189.7 41.5,189.0 41.7,188.2 41.8,187.4 42.0,186.7 42.2,185.9 42.3,185.2 42.5,184.4 42.7,183.6 42.9,182.9 43.0,182.1 43.2,181.4 43.4,180.6 43.6,179.8 43.9,179.1 44.1,178.3 44.3,177.5 44.5,176.8 44.8,176.0 45.0,175.3 45.3,174.5 45.5,173.7 45.8,173.0 46.0,172.2 46.3,171.5 46.6,170.7 46.9,169.9 47.2,169.2 47.5,168.4 47.8,167.7 48.1,166.9 48.5,166.1 48.8,165.4 49.2,164.6 49.5,163.9 49.9,163.1 50.3,162.3 50.7,161.6 51.1,160.8 51.5,160.1 51.9,159.3 52.4,158.5 52.8,157.8 53.3,157.0 53.8,156.3 54.3,155.5 54.8,154.7 55.3,154.0 55.8,153.2 56.4,152.5 56.9,151.7 57.5,150.9 58.1,150.2 58.7,149.4 59.3,148.6 60.0,147.9 60.6,147.1 61.3,146.4 62.0,145.6 62.7,144.8 63.5,144.1 64.2,143.3 65.0,142.6 65.8,141.8 66.6,141.0 67.5,140.3 68.3,139.5 69.2,138.8 70.1,138.0 71.1,137.2 72.1,136.5 73.0,135.7 74.1,135.0 75.1,134.2 76.2,133.4 77.3,132.7 78.4,131.9 79.6,131.2 80.8,130.4 82.1,129.6 83.3,128.9 84.6,128.1 86.0,127.4 87.3,126.6 88.8,125.8 90.2,125.1 91.7,124.3 93.3,123.5 94.8,122.8 96.5,122.0 98.1,121.3 99.8,120.5 101.6,119.7 103.4,119.0 105.3,118.2 107.2,117.5 109.1,116.7 111.1,115.9 113.2,115.2 115.3,114.4 117.5,113.7 119.8,112.9 122.1,112.1 124.5,111.4 126.9,110.6 129.4,109.9 132.0,109.1 134.6,108.3 137.4,107.6 140.2,106.8 143.0,106.1 146.0,105.3 149.0,104.5 152.1,103.8 155.3,103.0 158.6,102.3 162.0,101.5 165.5,100.7 169.0,100.0 172.7,99.2 176.5,98.5 180.4,97.7 184.3,96.9 188.4,96.2 192.6,95.4 197.0,94.6 201.4,93.9 206.0,93.1 210.6,92.4 215.5,91.6 220.4,90.8 225.5,90.1 230.7,89.3 236.1,88.6 241.6,87.8 247.3,87.0 253.1,86.3 259.1,85.5 265.2,84.8 271.6,84.0 278.0,83.2 284.7,82.5 291.6,81.7 298.6,81.0 305.9,80.2 313.3,79.4 321.0,78.7 328.8,77.9 336.9,77.2 345.2,76.4 353.7,75.6 362.5,74.9 371.5,74.1 380.7,73.4 390.2,72.6 400.0,71.8\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"61.8\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">y = log₅ x</text><circle cx=\"153.0\" cy=\"75.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"149.0\" y=\"65.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">(9, 2)</text><circle cx=\"153.0\" cy=\"103.6\" r=\"3.5\" fill=\"#059669\"/><text x=\"161.0\" y=\"122.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">(9, 1.37)</text></svg>"
+                  }
                 },
                 {
-                  "explain": "For \\(x > 1\\), \\(\\log_5 x\\) is closer to the x-axis than \\(\\log_3 x\\) because a larger base means it takes a larger \\(x\\) to reach the same \\(y\\)-value."
+                  "explain": "Compare the curves for \\(0 < x < 1\\).",
+                  "work": "The logarithms are negative here, and \\(\\log_3 x\\) is lower than \\(\\log_5 x\\)."
                 },
                 {
-                  "explain": "For \\(0 < x < 1\\), \\(\\log_5 x\\) is also closer to the y-axis than \\(\\log_3 x\\)."
+                  "explain": "Conclude.",
+                  "work": "The larger the base, the flatter the graph: each curve reaches \\(y = 1\\) when \\(x\\) equals its base."
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "solution": "\\(y = \\log_5 x\\) rises more slowly than \\(y = \\log_3 x\\). For \\(x > 1\\), \\(\\log_3 x\\) is above \\(\\log_5 x\\). For \\(0 < x < 1\\), \\(\\log_3 x\\) is below \\(\\log_5 x\\).",
+              "hint": "Compare the curves for \\(x > 1\\) and for \\(0 < x < 1\\)."
             },
             {
               "id": "y10-14c-q4d",
               "type": "review",
               "stem": "Without using a table of values, sketch the graph of \\(y = \\log_6 x\\) on the same set of axes used in part a.",
-              "answer": "Check graph",
+              "answer": "An increasing curve through \\((1, 0)\\) and \\((6, 1)\\), with asymptote \\(x = 0\\). It is flatter than \\(y = \\log_5 x\\): below it for \\(x > 1\\) and above it for \\(0 < x < 1\\).",
               "steps": [
                 {
-                  "explain": "We know that for logarithmic functions, a larger base results in a graph that is closer to the x-axis for \\(x > 1\\)."
+                  "explain": "Use the pattern from part c.",
+                  "work": "The base 6 is larger than 5, so the curve is flatter than \\(y = \\log_5 x\\)."
                 },
                 {
-                  "explain": "Since \\(6 > 5\\), the graph of \\(y = \\log_6 x\\) will pass through \\((1,0)\\) but will rise even slower than \\(y = \\log_5 x\\)."
-                },
-                {
-                  "explain": "Sketch the curve so that for \\(x > 1\\), it is below the \\(\\log_5 x\\) curve.",
+                  "explain": "Mark the key points and draw.",
+                  "work": "It passes through \\((1, 0)\\) and \\((6, 1)\\), with the y-axis as an asymptote.",
                   "figure": {
-                    "jsxGraph": {
-                      "width": 400,
-                      "height": 300,
-                      "boundingbox": [
-                        -2,
-                        4,
-                        15,
-                        -4
-                      ],
-                      "boardOptions": {
-                        "keepaspectratio": false
-                      },
-                      "script": "board.suspendUpdate();\nboard.create('axis', [[0,0],[1,0]]);\nboard.create('axis', [[0,0],[0,1]]);\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(3); }, 0.001, 15], {strokeColor:'blue',strokeWidth:1, dash:2});\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(5); }, 0.001, 15], {strokeColor:'red',strokeWidth:1, dash:2});\nboard.create('functiongraph', [function(x){ return Math.log(x)/Math.log(6); }, 0.001, 15], {strokeColor:'green',strokeWidth:2, name:'y=log_6 x', withLabel:true});\nboard.unsuspendUpdate();"
-                    }
+                    "svg": "<svg viewBox=\"0 0 430 330\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36.0\" y1=\"300.0\" x2=\"406.5\" y2=\"300.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"304.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−3</text><line x1=\"36.0\" y1=\"255.0\" x2=\"406.5\" y2=\"255.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"259.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−2</text><line x1=\"36.0\" y1=\"210.0\" x2=\"406.5\" y2=\"210.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">−1</text><line x1=\"36.0\" y1=\"120.0\" x2=\"406.5\" y2=\"120.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"124.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">1</text><line x1=\"36.0\" y1=\"75.0\" x2=\"406.5\" y2=\"75.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"79.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">2</text><line x1=\"36.0\" y1=\"30.0\" x2=\"406.5\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">3</text><line x1=\"14.0\" y1=\"165.0\" x2=\"419.5\" y2=\"165.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36.0\" y1=\"313.5\" x2=\"36.0\" y2=\"12.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M428 165 l-9 -4 v8 z M36 4 l-4 9 h8 z\" fill=\"#475569\"/><text x=\"427.5\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">x</text><text x=\"48.0\" y=\"10.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">y</text><line x1=\"101.0\" y1=\"162.0\" x2=\"101.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"101.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">5</text><line x1=\"166.0\" y1=\"162.0\" x2=\"166.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"166.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">10</text><line x1=\"231.0\" y1=\"162.0\" x2=\"231.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"231.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">15</text><line x1=\"296.0\" y1=\"162.0\" x2=\"296.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"296.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">20</text><line x1=\"361.0\" y1=\"162.0\" x2=\"361.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"361.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">25</text><polyline points=\"36.5,300.0 36.5,299.1 36.5,298.2 36.5,297.3 36.5,296.4 36.5,295.5 36.5,294.6 36.6,293.7 36.6,292.8 36.6,291.9 36.6,291.0 36.6,290.1 36.6,289.2 36.6,288.3 36.7,287.4 36.7,286.5 36.7,285.6 36.7,284.7 36.7,283.8 36.7,282.9 36.7,282.0 36.8,281.1 36.8,280.2 36.8,279.3 36.8,278.4 36.8,277.5 36.9,276.6 36.9,275.7 36.9,274.8 36.9,273.9 36.9,273.0 37.0,272.1 37.0,271.2 37.0,270.3 37.0,269.4 37.0,268.5 37.1,267.6 37.1,266.7 37.1,265.8 37.1,264.9 37.2,264.0 37.2,263.1 37.2,262.2 37.2,261.3 37.3,260.4 37.3,259.5 37.3,258.6 37.4,257.7 37.4,256.8 37.4,255.9 37.4,255.0 37.5,254.1 37.5,253.2 37.5,252.3 37.6,251.4 37.6,250.5 37.6,249.6 37.7,248.7 37.7,247.8 37.8,246.9 37.8,246.0 37.8,245.1 37.9,244.2 37.9,243.3 38.0,242.4 38.0,241.5 38.1,240.6 38.1,239.7 38.1,238.8 38.2,237.9 38.2,237.0 38.3,236.1 38.3,235.2 38.4,234.3 38.4,233.4 38.5,232.5 38.6,231.6 38.6,230.7 38.7,229.8 38.7,228.9 38.8,228.0 38.9,227.1 38.9,226.2 39.0,225.3 39.0,224.4 39.1,223.5 39.2,222.6 39.3,221.7 39.3,220.8 39.4,219.9 39.5,219.0 39.6,218.1 39.6,217.2 39.7,216.3 39.8,215.4 39.9,214.5 40.0,213.6 40.1,212.7 40.1,211.8 40.2,210.9 40.3,210.0 40.4,209.1 40.5,208.2 40.6,207.3 40.7,206.4 40.8,205.5 40.9,204.6 41.1,203.7 41.2,202.8 41.3,201.9 41.4,201.0 41.5,200.1 41.6,199.2 41.8,198.3 41.9,197.4 42.0,196.5 42.2,195.6 42.3,194.7 42.4,193.8 42.6,192.9 42.7,192.0 42.9,191.1 43.0,190.2 43.2,189.3 43.3,188.4 43.5,187.5 43.7,186.6 43.8,185.7 44.0,184.8 44.2,183.9 44.4,183.0 44.6,182.1 44.8,181.2 44.9,180.3 45.1,179.4 45.3,178.5 45.6,177.6 45.8,176.7 46.0,175.8 46.2,174.9 46.4,174.0 46.7,173.1 46.9,172.2 47.1,171.3 47.4,170.4 47.6,169.5 47.9,168.6 48.2,167.7 48.4,166.8 48.7,165.9 49.0,165.0 49.3,164.1 49.6,163.2 49.9,162.3 50.2,161.4 50.5,160.5 50.8,159.6 51.2,158.7 51.5,157.8 51.8,156.9 52.2,156.0 52.6,155.1 52.9,154.2 53.3,153.3 53.7,152.4 54.1,151.5 54.5,150.6 54.9,149.7 55.3,148.8 55.7,147.9 56.2,147.0 56.6,146.1 57.1,145.2 57.5,144.3 58.0,143.4 58.5,142.5 59.0,141.6 59.5,140.7 60.1,139.8 60.6,138.9 61.1,138.0 61.7,137.1 62.3,136.2 62.8,135.3 63.4,134.4 64.0,133.5 64.7,132.6 65.3,131.7 66.0,130.8 66.6,129.9 67.3,129.0 68.0,128.1 68.7,127.2 69.4,126.3 70.2,125.4 70.9,124.5 71.7,123.6 72.5,122.7 73.3,121.8 74.2,120.9 75.0,120.0 75.9,119.1 76.8,118.2 77.7,117.3 78.6,116.4 79.5,115.5 80.5,114.6 81.5,113.7 82.5,112.8 83.5,111.9 84.6,111.0 85.7,110.1 86.8,109.2 87.9,108.3 89.0,107.4 90.2,106.5 91.4,105.6 92.7,104.7 93.9,103.8 95.2,102.9 96.5,102.0 97.9,101.1 99.2,100.2 100.6,99.3 102.1,98.4 103.5,97.5 105.1,96.6 106.6,95.7 108.2,94.8 109.8,93.9 111.4,93.0 113.1,92.1 114.8,91.2 116.5,90.3 118.3,89.4 120.1,88.5 122.0,87.6 123.9,86.7 125.9,85.8 127.9,84.9 129.9,84.0 132.0,83.1 134.1,82.2 136.3,81.3 138.5,80.4 140.8,79.5 143.2,78.6 145.5,77.7 148.0,76.8 150.5,75.9 153.0,75.0 155.6,74.1 158.3,73.2 161.0,72.3 163.7,71.4 166.6,70.5 169.5,69.6 172.5,68.7 175.5,67.8 178.6,66.9 181.8,66.0 185.0,65.1 188.3,64.2 191.7,63.3 195.1,62.4 198.7,61.5 202.3,60.6 206.0,59.7 209.8,58.8 213.6,57.9 217.6,57.0 221.6,56.1 225.7,55.2 229.9,54.3 234.2,53.4 238.6,52.5 243.2,51.6 247.8,50.7 252.5,49.8 257.3,48.9 262.2,48.0 267.2,47.1 272.3,46.2 277.6,45.3 283.0,44.4 288.4,43.5 294.1,42.6 299.8,41.7 305.6,40.8 311.6,39.9 317.8,39.0 324.0,38.1 330.4,37.2 337.0,36.3 343.6,35.4 350.5,34.5 357.5,33.6 364.6,32.7 371.9,31.8 379.4,30.9 387.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"22.0\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">y = log₃ x</text><polyline points=\"36.1,300.0 36.1,299.2 36.1,298.5 36.1,297.7 36.1,297.0 36.1,296.2 36.1,295.4 36.1,294.7 36.1,293.9 36.1,293.2 36.1,292.4 36.1,291.6 36.1,290.9 36.1,290.1 36.2,289.4 36.2,288.6 36.2,287.8 36.2,287.1 36.2,286.3 36.2,285.5 36.2,284.8 36.2,284.0 36.2,283.3 36.2,282.5 36.2,281.7 36.2,281.0 36.2,280.2 36.2,279.5 36.2,278.7 36.2,277.9 36.2,277.2 36.2,276.4 36.2,275.7 36.3,274.9 36.3,274.1 36.3,273.4 36.3,272.6 36.3,271.9 36.3,271.1 36.3,270.3 36.3,269.6 36.3,268.8 36.3,268.1 36.3,267.3 36.3,266.5 36.4,265.8 36.4,265.0 36.4,264.3 36.4,263.5 36.4,262.7 36.4,262.0 36.4,261.2 36.4,260.5 36.4,259.7 36.5,258.9 36.5,258.2 36.5,257.4 36.5,256.6 36.5,255.9 36.5,255.1 36.5,254.4 36.5,253.6 36.6,252.8 36.6,252.1 36.6,251.3 36.6,250.6 36.6,249.8 36.6,249.0 36.7,248.3 36.7,247.5 36.7,246.8 36.7,246.0 36.7,245.2 36.8,244.5 36.8,243.7 36.8,243.0 36.8,242.2 36.8,241.4 36.9,240.7 36.9,239.9 36.9,239.2 36.9,238.4 37.0,237.6 37.0,236.9 37.0,236.1 37.0,235.4 37.1,234.6 37.1,233.8 37.1,233.1 37.2,232.3 37.2,231.5 37.2,230.8 37.3,230.0 37.3,229.3 37.3,228.5 37.4,227.7 37.4,227.0 37.5,226.2 37.5,225.5 37.5,224.7 37.6,223.9 37.6,223.2 37.7,222.4 37.7,221.7 37.8,220.9 37.8,220.1 37.9,219.4 37.9,218.6 38.0,217.9 38.0,217.1 38.1,216.3 38.1,215.6 38.2,214.8 38.2,214.1 38.3,213.3 38.4,212.5 38.4,211.8 38.5,211.0 38.6,210.3 38.6,209.5 38.7,208.7 38.8,208.0 38.9,207.2 39.0,206.5 39.0,205.7 39.1,204.9 39.2,204.2 39.3,203.4 39.4,202.6 39.5,201.9 39.6,201.1 39.7,200.4 39.8,199.6 39.9,198.8 40.0,198.1 40.1,197.3 40.2,196.6 40.3,195.8 40.4,195.0 40.6,194.3 40.7,193.5 40.8,192.8 40.9,192.0 41.1,191.2 41.2,190.5 41.4,189.7 41.5,189.0 41.7,188.2 41.8,187.4 42.0,186.7 42.2,185.9 42.3,185.2 42.5,184.4 42.7,183.6 42.9,182.9 43.0,182.1 43.2,181.4 43.4,180.6 43.6,179.8 43.9,179.1 44.1,178.3 44.3,177.5 44.5,176.8 44.8,176.0 45.0,175.3 45.3,174.5 45.5,173.7 45.8,173.0 46.0,172.2 46.3,171.5 46.6,170.7 46.9,169.9 47.2,169.2 47.5,168.4 47.8,167.7 48.1,166.9 48.5,166.1 48.8,165.4 49.2,164.6 49.5,163.9 49.9,163.1 50.3,162.3 50.7,161.6 51.1,160.8 51.5,160.1 51.9,159.3 52.4,158.5 52.8,157.8 53.3,157.0 53.8,156.3 54.3,155.5 54.8,154.7 55.3,154.0 55.8,153.2 56.4,152.5 56.9,151.7 57.5,150.9 58.1,150.2 58.7,149.4 59.3,148.6 60.0,147.9 60.6,147.1 61.3,146.4 62.0,145.6 62.7,144.8 63.5,144.1 64.2,143.3 65.0,142.6 65.8,141.8 66.6,141.0 67.5,140.3 68.3,139.5 69.2,138.8 70.1,138.0 71.1,137.2 72.1,136.5 73.0,135.7 74.1,135.0 75.1,134.2 76.2,133.4 77.3,132.7 78.4,131.9 79.6,131.2 80.8,130.4 82.1,129.6 83.3,128.9 84.6,128.1 86.0,127.4 87.3,126.6 88.8,125.8 90.2,125.1 91.7,124.3 93.3,123.5 94.8,122.8 96.5,122.0 98.1,121.3 99.8,120.5 101.6,119.7 103.4,119.0 105.3,118.2 107.2,117.5 109.1,116.7 111.1,115.9 113.2,115.2 115.3,114.4 117.5,113.7 119.8,112.9 122.1,112.1 124.5,111.4 126.9,110.6 129.4,109.9 132.0,109.1 134.6,108.3 137.4,107.6 140.2,106.8 143.0,106.1 146.0,105.3 149.0,104.5 152.1,103.8 155.3,103.0 158.6,102.3 162.0,101.5 165.5,100.7 169.0,100.0 172.7,99.2 176.5,98.5 180.4,97.7 184.3,96.9 188.4,96.2 192.6,95.4 197.0,94.6 201.4,93.9 206.0,93.1 210.6,92.4 215.5,91.6 220.4,90.8 225.5,90.1 230.7,89.3 236.1,88.6 241.6,87.8 247.3,87.0 253.1,86.3 259.1,85.5 265.2,84.8 271.6,84.0 278.0,83.2 284.7,82.5 291.6,81.7 298.6,81.0 305.9,80.2 313.3,79.4 321.0,78.7 328.8,77.9 336.9,77.2 345.2,76.4 353.7,75.6 362.5,74.9 371.5,74.1 380.7,73.4 390.2,72.6 400.0,71.8\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"61.8\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">y = log₅ x</text><polyline points=\"36.1,300.0 36.1,299.3 36.1,298.5 36.1,297.8 36.1,297.1 36.1,296.4 36.1,295.6 36.1,294.9 36.1,294.2 36.1,293.4 36.1,292.7 36.1,292.0 36.1,291.3 36.1,290.5 36.1,289.8 36.1,289.1 36.1,288.3 36.1,287.6 36.1,286.9 36.1,286.1 36.1,285.4 36.1,284.7 36.1,284.0 36.1,283.2 36.1,282.5 36.1,281.8 36.1,281.0 36.1,280.3 36.1,279.6 36.1,278.9 36.1,278.1 36.1,277.4 36.2,276.7 36.2,275.9 36.2,275.2 36.2,274.5 36.2,273.8 36.2,273.0 36.2,272.3 36.2,271.6 36.2,270.8 36.2,270.1 36.2,269.4 36.2,268.7 36.2,267.9 36.2,267.2 36.2,266.5 36.2,265.7 36.2,265.0 36.2,264.3 36.3,263.6 36.3,262.8 36.3,262.1 36.3,261.4 36.3,260.6 36.3,259.9 36.3,259.2 36.3,258.4 36.3,257.7 36.3,257.0 36.3,256.3 36.4,255.5 36.4,254.8 36.4,254.1 36.4,253.3 36.4,252.6 36.4,251.9 36.4,251.2 36.4,250.4 36.4,249.7 36.5,249.0 36.5,248.2 36.5,247.5 36.5,246.8 36.5,246.1 36.5,245.3 36.5,244.6 36.6,243.9 36.6,243.1 36.6,242.4 36.6,241.7 36.6,241.0 36.7,240.2 36.7,239.5 36.7,238.8 36.7,238.0 36.7,237.3 36.8,236.6 36.8,235.9 36.8,235.1 36.8,234.4 36.8,233.7 36.9,232.9 36.9,232.2 36.9,231.5 36.9,230.7 37.0,230.0 37.0,229.3 37.0,228.6 37.1,227.8 37.1,227.1 37.1,226.4 37.2,225.6 37.2,224.9 37.2,224.2 37.3,223.5 37.3,222.7 37.3,222.0 37.4,221.3 37.4,220.5 37.5,219.8 37.5,219.1 37.6,218.4 37.6,217.6 37.6,216.9 37.7,216.2 37.7,215.4 37.8,214.7 37.8,214.0 37.9,213.3 38.0,212.5 38.0,211.8 38.1,211.1 38.1,210.3 38.2,209.6 38.3,208.9 38.3,208.2 38.4,207.4 38.5,206.7 38.5,206.0 38.6,205.2 38.7,204.5 38.8,203.8 38.9,203.0 38.9,202.3 39.0,201.6 39.1,200.9 39.2,200.1 39.3,199.4 39.4,198.7 39.5,197.9 39.6,197.2 39.7,196.5 39.8,195.8 39.9,195.0 40.0,194.3 40.2,193.6 40.3,192.8 40.4,192.1 40.5,191.4 40.7,190.7 40.8,189.9 41.0,189.2 41.1,188.5 41.3,187.7 41.4,187.0 41.6,186.3 41.7,185.6 41.9,184.8 42.1,184.1 42.3,183.4 42.4,182.6 42.6,181.9 42.8,181.2 43.0,180.5 43.2,179.7 43.4,179.0 43.7,178.3 43.9,177.5 44.1,176.8 44.4,176.1 44.6,175.3 44.9,174.6 45.1,173.9 45.4,173.2 45.7,172.4 46.0,171.7 46.2,171.0 46.5,170.2 46.9,169.5 47.2,168.8 47.5,168.1 47.8,167.3 48.2,166.6 48.6,165.9 48.9,165.1 49.3,164.4 49.7,163.7 50.1,163.0 50.5,162.2 50.9,161.5 51.4,160.8 51.8,160.0 52.3,159.3 52.8,158.6 53.3,157.9 53.8,157.1 54.3,156.4 54.9,155.7 55.4,154.9 56.0,154.2 56.6,153.5 57.2,152.7 57.8,152.0 58.4,151.3 59.1,150.6 59.8,149.8 60.5,149.1 61.2,148.4 61.9,147.6 62.7,146.9 63.5,146.2 64.3,145.5 65.1,144.7 66.0,144.0 66.9,143.3 67.8,142.5 68.7,141.8 69.7,141.1 70.7,140.4 71.7,139.6 72.8,138.9 73.8,138.2 74.9,137.4 76.1,136.7 77.3,136.0 78.5,135.3 79.7,134.5 81.0,133.8 82.4,133.1 83.7,132.3 85.1,131.6 86.6,130.9 88.1,130.2 89.6,129.4 91.2,128.7 92.8,128.0 94.5,127.2 96.2,126.5 98.0,125.8 99.8,125.0 101.7,124.3 103.6,123.6 105.6,122.9 107.6,122.1 109.8,121.4 111.9,120.7 114.2,119.9 116.5,119.2 118.8,118.5 121.3,117.8 123.8,117.0 126.4,116.3 129.0,115.6 131.8,114.8 134.6,114.1 137.5,113.4 140.5,112.7 143.6,111.9 146.7,111.2 150.0,110.5 153.4,109.7 156.8,109.0 160.4,108.3 164.0,107.6 167.8,106.8 171.7,106.1 175.7,105.4 179.8,104.6 184.0,103.9 188.4,103.2 192.9,102.5 197.5,101.7 202.2,101.0 207.1,100.3 212.2,99.5 217.4,98.8 222.7,98.1 228.2,97.3 233.9,96.6 239.7,95.9 245.7,95.2 251.9,94.4 258.2,93.7 264.8,93.0 271.5,92.2 278.5,91.5 285.6,90.8 292.9,90.1 300.5,89.3 308.3,88.6 316.3,87.9 324.6,87.1 333.1,86.4 341.8,85.7 350.8,85.0 360.1,84.2 369.6,83.5 379.5,82.8 389.6,82.0 400.0,81.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"98.3\" text-anchor=\"end\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">y = log₆ x</text><circle cx=\"49.0\" cy=\"165.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"69.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">(1, 0)</text><circle cx=\"114.0\" cy=\"120.0\" r=\"3.5\" fill=\"#d97706\"/><text x=\"128.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">(6, 1)</text></svg>"
                   }
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "solution": "An increasing curve through \\((1, 0)\\) and \\((6, 1)\\), with asymptote \\(x = 0\\). It is flatter than \\(y = \\log_5 x\\): below it for \\(x > 1\\) and above it for \\(0 < x < 1\\).",
+              "hint": "Where does the base fit compared with 3 and 5?"
             }
           ],
           "answer": "Check review",
@@ -5229,6 +6124,223 @@
               "work": "\\(\\boxed{y=\\log_{10}x\\text{ as sketched}}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"50%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"Graph of y = log10(x) with intercept (1, 0) and point (10, 1)\"><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"6\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 8 5 L 0 8.5 z\" fill=\"#334155\"/></marker><marker id=\"curveArrow\" viewBox=\"0 0 10 10\" refX=\"6\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 8 5 L 0 8.5 z\" fill=\"#4f46e5\"/></marker></defs><line x1=\"50\" y1=\"160\" x2=\"410\" y2=\"160\" stroke=\"#334155\" stroke-width=\"1.8\" marker-end=\"url(#arrow)\"/><line x1=\"80\" y1=\"245\" x2=\"80\" y2=\"25\" stroke=\"#334155\" stroke-width=\"1.8\" marker-end=\"url(#arrow)\"/><text x=\"418\" y=\"164\" text-anchor=\"start\" font-family=\"Georgia, serif\" font-size=\"14\" font-style=\"italic\" fill=\"#334155\">x</text><text x=\"80\" y=\"16\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" font-style=\"italic\" fill=\"#334155\">y</text><text x=\"72\" y=\"175\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"12\" fill=\"#64748b\">O</text><line x1=\"340\" y1=\"160\" x2=\"340\" y2=\"105\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"80\" y1=\"105\" x2=\"340\" y2=\"105\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"76\" y1=\"105\" x2=\"80\" y2=\"105\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"72\" y=\"109\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#334155\">1</text><line x1=\"340\" y1=\"160\" x2=\"340\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"340\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"500\" fill=\"#334155\">10</text><path d=\"M 81.2 245 C 81.8 225, 83.5 205, 88.5 188 C 93.5 171, 99 164, 106 160 C 120 152, 150 137, 184 127 C 225 118, 280 110, 340 105 C 365 103, 385 101, 405 99.5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" stroke-linecap=\"round\" marker-end=\"url(#curveArrow)\"/><circle cx=\"106\" cy=\"160\" r=\"4.5\" fill=\"#059669\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#047857\">(1, 0)</text><circle cx=\"340\" cy=\"105\" r=\"4.5\" fill=\"#059669\"/><text x=\"348\" y=\"96\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#047857\">(10, 1)</text><text x=\"220\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4338ca\">y = log<tspan font-size=\"10\" dy=\"3\">10</tspan><tspan font-size=\"14\" dy=\"-3\"> x</tspan></text></svg>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "scots2016-y10-pb-q5e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The graph of \\(y = \\log_2 x\\) is shown below. Find the value of \\(k\\).",
+          "options": [
+            "\\(k = 3\\)",
+            "\\(k = 4\\)",
+            "\\(k = 2\\)",
+            "\\(k = 16\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute the point \\(P(8, k)\\) into \\(y = \\log_2 x\\) and evaluate \\(\\log_2 8\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\log_2 x\\)",
+              "note": "Substitute \\(x = 8\\) and \\(y = k\\) from point \\(P(8, k)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 8\\) and \\(y = k\\) into \\(y = \\log_2 x\\).",
+              "work": "\\(k = \\log_2 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 206\" width=\"100%\" style=\"max-width:345px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"36\" y1=\"138\" x2=\"315\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"65\" y1=\"196\" x2=\"65\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"142\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"65\" y=\"15\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"56\" y=\"151\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">0</text><polyline points=\"71.5,194.0 75.4,175.0 79.3,162.1 83.2,152.4 87.1,144.6 91.0,138.0 94.9,132.4 98.8,127.4 102.7,123.0 106.6,119.0 110.5,115.4 114.4,112.1 118.3,109.0 122.2,106.1 126.1,103.5 130.0,101.0 133.9,98.6 137.8,96.4 141.7,94.3 145.6,92.3 149.5,90.4 153.4,88.6 157.3,86.8 161.2,85.1 165.1,83.5 169.0,82.0 172.9,80.5 176.8,79.1 180.7,77.7 184.6,76.4 188.5,75.1 192.4,73.8 196.3,72.6 200.2,71.4 204.1,70.3 208.0,69.1 211.9,68.0 215.8,67.0 219.7,66.0 223.6,65.0 227.5,64.0 231.4,63.0 235.3,62.1 239.2,61.2 243.1,60.3 247.0,59.4 250.9,58.5 254.8,57.7 258.7,56.9 262.6,56.1 266.5,55.3 270.4,54.5 274.3,53.7 278.2,53.0 282.1,52.3 286.0,51.6 289.9,50.8 293.8,50.1 297.7,49.5 301.6,48.8\" fill=\"none\" stroke=\"#9f1239\" stroke-width=\"2.3\"/><line x1=\"65\" y1=\"54\" x2=\"273\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><line x1=\"273\" y1=\"54\" x2=\"273\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><rect x=\"263\" y=\"128\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#9f1239\" stroke-width=\"1.3\"/><circle cx=\"273\" cy=\"54\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"54\" y=\"58\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A (3)</text><text x=\"273\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">B (8)</text><text x=\"98\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"280\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">P(8, 3)</text><text x=\"112\" y=\"182\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y = log₂ x</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(2^3 = 8\\), evaluate the logarithm.",
+              "work": "\\(k = \\log_2(2^3) = 3\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 206\" width=\"100%\" style=\"max-width:345px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"36\" y1=\"138\" x2=\"315\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"65\" y1=\"196\" x2=\"65\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"322\" y=\"142\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"65\" y=\"15\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><text x=\"56\" y=\"151\" text-anchor=\"end\" font-size=\"11\" fill=\"#1e293b\">0</text><polyline points=\"71.5,194.0 75.4,175.0 79.3,162.1 83.2,152.4 87.1,144.6 91.0,138.0 94.9,132.4 98.8,127.4 102.7,123.0 106.6,119.0 110.5,115.4 114.4,112.1 118.3,109.0 122.2,106.1 126.1,103.5 130.0,101.0 133.9,98.6 137.8,96.4 141.7,94.3 145.6,92.3 149.5,90.4 153.4,88.6 157.3,86.8 161.2,85.1 165.1,83.5 169.0,82.0 172.9,80.5 176.8,79.1 180.7,77.7 184.6,76.4 188.5,75.1 192.4,73.8 196.3,72.6 200.2,71.4 204.1,70.3 208.0,69.1 211.9,68.0 215.8,67.0 219.7,66.0 223.6,65.0 227.5,64.0 231.4,63.0 235.3,62.1 239.2,61.2 243.1,60.3 247.0,59.4 250.9,58.5 254.8,57.7 258.7,56.9 262.6,56.1 266.5,55.3 270.4,54.5 274.3,53.7 278.2,53.0 282.1,52.3 286.0,51.6 289.9,50.8 293.8,50.1 297.7,49.5 301.6,48.8\" fill=\"none\" stroke=\"#9f1239\" stroke-width=\"2.3\"/><line x1=\"65\" y1=\"54\" x2=\"273\" y2=\"54\" stroke=\"#9f1239\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><line x1=\"273\" y1=\"54\" x2=\"273\" y2=\"138\" stroke=\"#9f1239\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><rect x=\"263\" y=\"128\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#9f1239\" stroke-width=\"1.3\"/><circle cx=\"273\" cy=\"54\" r=\"3.6\" fill=\"#9f1239\"/><text x=\"54\" y=\"58\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"273\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"98\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">C</text><text x=\"280\" y=\"48\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">P(8, k)</text><text x=\"112\" y=\"182\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y = log₂ x</text></svg>"
+          }
+        },
+        {
+          "id": "sgs2015-y10-q2e",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "The diagram above shows the graph of \\(y = \\log_a x\\). What is the value of the base \\(a\\)?",
+          "options": [
+            "\\(a = 4\\)",
+            "\\(a = 2\\)",
+            "\\(a = 1\\)",
+            "\\(a = 10\\)"
+          ],
+          "answer": 0,
+          "hint": "The graph passes through \\((4, 1)\\). Substitute \\(x = 4, y = 1\\) into \\(y = \\log_a x\\).",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\log_a x\\)",
+              "note": "Point \\((4, 1)\\) lies on the curve, so \\(1 = \\log_a 4 \\implies a^1 = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute the point \\((4, 1)\\) into \\(y = \\log_a x\\) and convert to exponential form.",
+              "work": "\\(1 = \\log_a 4 \\implies a^1 = 4 \\implies a = 4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 186\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"42\" y1=\"118\" x2=\"295\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"70\" y1=\"176\" x2=\"70\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"122\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"60\" y=\"24\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><polyline points=\"80.5,162.0 84.7,151.3 88.9,143.3 93.1,137.0 97.3,131.7 101.5,127.1 105.7,123.2 109.9,119.6 114.1,116.5 118.3,113.6 122.5,110.9 126.7,108.5 130.9,106.2 135.1,104.1 139.3,102.1 143.5,100.2 147.7,98.5 151.9,96.8 156.1,95.2 160.3,93.7 164.5,92.3 168.7,90.9 172.9,89.6 177.1,88.3 181.3,87.1 185.5,85.9 189.7,84.8 193.9,83.7 198.1,82.6 202.3,81.6 206.5,80.6 210.7,79.6 214.9,78.7 219.1,77.8 223.3,76.9 227.5,76.0 231.7,75.2 235.9,74.4 240.1,73.6 244.3,72.8 248.5,72.1 252.7,71.3 256.9,70.6 261.1,69.9 265.3,69.2 269.5,68.5 273.7,67.9 277.9,67.2 282.1,66.6 286.3,66.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"70\" y1=\"74\" x2=\"238\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"238\" y1=\"74\" x2=\"238\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"62\" y=\"78\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">1</text><text x=\"118\" y=\"134\" font-size=\"12\" fill=\"#1e293b\">1</text><text x=\"238\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">4</text><circle cx=\"238\" cy=\"74\" r=\"4\" fill=\"#dc2626\"/><text x=\"246\" y=\"68\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">(4, 1) ⇒ a = 4</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 186\" width=\"100%\" style=\"max-width:330px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"42\" y1=\"118\" x2=\"295\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"70\" y1=\"176\" x2=\"70\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"122\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">x</text><text x=\"60\" y=\"24\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\" fill=\"#1e293b\">y</text><polyline points=\"80.5,162.0 84.7,151.3 88.9,143.3 93.1,137.0 97.3,131.7 101.5,127.1 105.7,123.2 109.9,119.6 114.1,116.5 118.3,113.6 122.5,110.9 126.7,108.5 130.9,106.2 135.1,104.1 139.3,102.1 143.5,100.2 147.7,98.5 151.9,96.8 156.1,95.2 160.3,93.7 164.5,92.3 168.7,90.9 172.9,89.6 177.1,88.3 181.3,87.1 185.5,85.9 189.7,84.8 193.9,83.7 198.1,82.6 202.3,81.6 206.5,80.6 210.7,79.6 214.9,78.7 219.1,77.8 223.3,76.9 227.5,76.0 231.7,75.2 235.9,74.4 240.1,73.6 244.3,72.8 248.5,72.1 252.7,71.3 256.9,70.6 261.1,69.9 265.3,69.2 269.5,68.5 273.7,67.9 277.9,67.2 282.1,66.6 286.3,66.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"70\" y1=\"74\" x2=\"238\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"238\" y1=\"74\" x2=\"238\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"62\" y=\"78\" text-anchor=\"end\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">1</text><text x=\"118\" y=\"134\" font-size=\"12\" fill=\"#1e293b\">1</text><text x=\"238\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\">4</text></svg>"
+          }
+        },
+        {
+          "id": "sgs2015-y10-q7e",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "The diagram above shows the graph of \\(y = \\log_3 x\\). Use it and your knowledge of shifted graphs to sketch \\(y = \\log_3(x + 1) - 1\\). Clearly show any asymptotes and intercepts.",
+          "answer": "Shift \\(y = \\log_3 x\\) left by \\(1\\) unit and down by \\(1\\) unit: vertical asymptote \\(x = -1\\), \\(y\\)-intercept \\((0, -1)\\), and \\(x\\)-intercept \\((2, 0)\\).",
+          "hint": "Replacing \\(x\\) by \\(x + 1\\) shifts left 1 (moving the vertical asymptote from \\(x = 0\\) to \\(x = -1\\)), and subtracting \\(1\\) shifts down 1. Check both intercepts algebraically!",
+          "keyPoints": [
+            {
+              "text": "sketch \\(y = \\log_3(x + 1) - 1\\)",
+              "note": "Vertical asymptote \\(x = -1\\); intercepts \\((0, -1)\\) and \\((2, 0)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Shift the vertical asymptote \\(1\\) unit left: \\(x = -1\\). Find the \\(y\\)-intercept at \\(x = 0\\).",
+              "work": "\\(x = 0 \\implies y = \\log_3(1) - 1 = 0 - 1 = -1 \\implies (0, -1)\\)"
+            },
+            {
+              "explain": "Find the \\(x\\)-intercept by setting \\(y = 0\\) and sketch the shifted curve.",
+              "work": "\\(\\log_3(x + 1) = 1 \\implies x + 1 = 3 \\implies x = 2 \\implies (2, 0)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"25\" y1=\"95\" x2=\"295\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"125\" y1=\"186\" x2=\"125\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"99\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"125\" y=\"12\" text-anchor=\"middle\" font-size=\"12\" font-style=\"italic\">y</text><line x1=\"79\" y1=\"20\" x2=\"79\" y2=\"182\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/><text x=\"73\" y=\"34\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">x = −1</text><polyline points=\"98.3,173.7 102.0,166.8 105.7,160.8 109.4,155.6 113.0,151.1 116.7,146.9 120.4,143.2 124.1,139.8 127.8,136.7 131.4,133.8 135.1,131.0 138.8,128.5 142.5,126.1 146.2,123.8 149.8,121.7 153.5,119.7 157.2,117.7 160.9,115.9 164.6,114.1 168.2,112.5 171.9,110.8 175.6,109.3 179.3,107.8 183.0,106.3 186.6,105.0 190.3,103.6 194.0,102.3 197.7,101.0 201.4,99.8 205.0,98.6 208.7,97.5 212.4,96.4 216.1,95.3 219.8,94.2 223.4,93.2 227.1,92.2 230.8,91.2 234.5,90.2 238.2,89.3 241.8,88.4 245.5,87.5 249.2,86.6 252.9,85.7 256.6,84.9 260.2,84.1 263.9,83.3 267.6,82.5 271.3,81.7 275.0,81.0 278.6,80.2 282.3,79.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"125\" cy=\"139\" r=\"3.6\" fill=\"#16a34a\"/><text x=\"133\" y=\"151\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">(0, −1)</text><circle cx=\"217\" cy=\"95\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"217\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(2, 0)</text></svg>"
+              }
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" style=\"max-width:320px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"42\" y1=\"112\" x2=\"295\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"80\" y1=\"170\" x2=\"80\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"302\" y=\"116\" font-size=\"12\" font-style=\"italic\">x</text><text x=\"70\" y=\"24\" text-anchor=\"end\" font-size=\"12\" font-style=\"italic\">y</text><polyline points=\"90.1,172.6 94.7,157.6 99.3,146.7 103.9,138.2 108.5,131.1 113.1,125.2 117.7,119.9 122.3,115.3 126.9,111.2 131.5,107.5 136.1,104.0 140.7,100.9 145.3,98.0 149.9,95.2 154.5,92.7 159.1,90.3 163.7,88.0 168.3,85.9 172.9,83.8 177.5,81.9 182.1,80.1 186.7,78.3 191.3,76.6 195.9,75.0 200.5,73.4 205.1,71.9 209.7,70.5 214.3,69.1 218.9,67.7 223.5,66.4 228.1,65.2 232.7,63.9 237.3,62.8 241.9,61.6 246.5,60.5 251.1,59.4 255.7,58.3 260.3,57.3 264.9,56.3 269.5,55.3 274.1,54.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.1\"/><line x1=\"80\" y1=\"68\" x2=\"218\" y2=\"68\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"218\" y1=\"68\" x2=\"218\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"72\" y=\"72\" text-anchor=\"end\" font-size=\"12\">1</text><text x=\"132\" y=\"128\" font-size=\"12\">1</text><text x=\"218\" y=\"128\" text-anchor=\"middle\" font-size=\"12\">3</text><text x=\"230\" y=\"59.2\" font-size=\"12\" font-style=\"italic\">y = log₃ x</text></svg>"
+          }
+        },
+        {
+          "id": "manly2023-y10-b4q4a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Consider the logarithmic function \\(y = \\log_{10}(x - 1) + 1\\). State the permissible \\(x\\)-values (domain) and the permissible \\(y\\)-values (range).",
+          "options": [
+            "Domain: \\(x > 1\\), Range: all real \\(y\\)",
+            "Domain: \\(x \\ge 1\\), Range: all real \\(y\\)",
+            "Domain: \\(x > 0\\), Range: \\(y > 1\\)",
+            "Domain: all real \\(x\\), Range: \\(y > 1\\)"
+          ],
+          "answer": 0,
+          "hint": "The argument of a logarithm must be STRICTLY POSITIVE: \\(x - 1 > 0\\). A log function outputs all real numbers.",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\log_{10}(x - 1) + 1\\)",
+              "note": "Require \\(x - 1 > 0 \\implies x > 1\\); range of any log graph is all real \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Require \\(x - 1 > 0\\) for the logarithm to be defined.",
+              "work": "\\(\\text{Domain: } x > 1, \\qquad \\text{Range: } y \\in \\mathbb{R}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q4b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "xp": 5,
+          "stem": "Consider the logarithmic function \\(y = \\log_{10}(x - 1) + 1\\). State the equation of the asymptote.",
+          "options": [
+            "\\(x = 1\\)",
+            "\\(y = 1\\)",
+            "\\(x = -1\\)",
+            "\\(x = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "The vertical asymptote occurs at the boundary where the log argument equals zero: \\(x - 1 = 0\\).",
+          "keyPoints": [
+            {
+              "text": "equation of the asymptote",
+              "note": "Set \\(x - 1 = 0\\) to get vertical asymptote \\(x = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set the argument of the logarithm equal to zero.",
+              "work": "\\(x - 1 = 0 \\implies x = 1\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q4c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "Consider the logarithmic function \\(y = \\log_{10}(x - 1) + 1\\). Determine the \\(x\\)-intercept.",
+          "options": [
+            "\\(x = 1.1\\)",
+            "\\(x = 2\\)",
+            "\\(x = 11\\)",
+            "\\(x = 0.1\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(y = 0\\) so \\(\\log_{10}(x - 1) = -1\\), then convert to exponential form: \\(x - 1 = 10^{-1} = 0.1\\).",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)-intercept",
+              "note": "\\(\\log_{10}(x - 1) = -1 \\implies x - 1 = 0.1 \\implies x = 1.1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(y = 0\\) and isolate the logarithm.",
+              "work": "\\(\\log_{10}(x - 1) + 1 = 0 \\implies \\log_{10}(x - 1) = -1\\)"
+            },
+            {
+              "explain": "Convert to index form and solve for \\(x\\).",
+              "work": "\\(x - 1 = 10^{-1} = 0.1 \\implies x = 1.1\\text{ (i.e. }(1.1, 0)\\text{)}\\)"
+            }
+          ]
+        },
+        {
+          "id": "manly2023-y10-b4q4d",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 120,
+          "xp": 7,
+          "stem": "Sketch the graph of \\(y = \\log_{10}(x - 1) + 1\\), labelling all relevant features.",
+          "answer": "Increasing logarithmic curve to the right of the vertical asymptote \\(x = 1\\) (dashed), crossing the \\(x\\)-axis at \\((1.1, 0)\\) and passing through \\((2, 1)\\) and \\((11, 2)\\).",
+          "hint": "Draw dashed vertical asymptote \\(x = 1\\), plot the \\(x\\)-intercept \\((1.1, 0)\\) and a second key point \\((2, 1)\\), and sketch an increasing log curve.",
+          "keyPoints": [
+            {
+              "text": "\\(y = \\log_{10}(x - 1) + 1\\)",
+              "note": "Vertical asymptote \\(x = 1\\), \\(x\\)-int \\((1.1, 0)\\), passes through \\((2, 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the vertical asymptote \\(x = 1\\) and plot \\((1.1, 0)\\) and \\((2, 1)\\).",
+              "work": "\\(\\text{Asymptote: } x = 1;\\ x\\text{-int: } (1.1, 0);\\ \\text{point: } (2, 1)\\)",
+              "figure": {
+                "svg": "<svg viewBox=\"0 0 300 190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"30\" y1=\"112\" x2=\"275\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"75\" y1=\"182\" x2=\"75\" y2=\"14\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><line x1=\"103\" y1=\"18\" x2=\"103\" y2=\"180\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><text x=\"109\" y=\"28\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">x = 1</text><polyline points=\"103.6,131.6 105.8,112.0 108.0,104.9 110.3,100.4 112.5,97.1 114.8,94.5 117.0,92.4 119.2,90.6 121.5,89.1 123.7,87.7 126.0,86.4 128.2,85.3 130.4,84.2 132.7,83.3 134.9,82.4 137.2,81.6 139.4,80.8 141.6,80.1 143.9,79.4 146.1,78.7 148.4,78.1 150.6,77.5 152.8,77.0 155.1,76.5 157.3,75.9 159.6,75.5 161.8,75.0 164.0,74.5 166.3,74.1 168.5,73.7 170.8,73.3 173.0,72.9 175.2,72.5 177.5,72.1 179.7,71.7 182.0,71.4 184.2,71.1 186.4,70.7 188.7,70.4 190.9,70.1 193.2,69.8 195.4,69.5 197.6,69.2 199.9,68.9 202.1,68.6 204.4,68.4 206.6,68.1 208.8,67.8 211.1,67.6 213.3,67.3 215.6,67.1 217.8,66.8 220.0,66.6 222.3,66.4 224.5,66.2 226.8,65.9 229.0,65.7 231.2,65.5 233.5,65.3 235.7,65.1 238.0,64.9 240.2,64.7 242.4,64.5 244.7,64.3 246.9,64.1 249.2,63.9 251.4,63.7 253.6,63.5 255.9,63.4 258.1,63.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><circle cx=\"105.80000000000001\" cy=\"112\" r=\"3.2\" fill=\"#16a34a\"/><text x=\"113.80000000000001\" y=\"126\" font-size=\"10\" font-weight=\"700\" fill=\"#16a34a\">(1.1, 0)</text><circle cx=\"131\" cy=\"84\" r=\"3.4\" fill=\"#dc2626\"/><text x=\"139\" y=\"80\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">(2, 1)</text></svg>"
               }
             }
           ]
@@ -6281,6 +7393,182 @@
           "hint": "Read each part carefully.",
           "solution": "Completed in parts.",
           "timeLimit": 90
+        },
+        {
+          "id": "abbots2023y10-e6",
+          "type": "mc",
+          "stem": "Miss Humphries would like her \\(50\\,000\\) savings account to increase to a million dollars so that she can buy her dream house. If the current compounding interest rate is \\(6\\%\\) p.a, and the bank offers bi-annual compounding, how long will it take for this to occur?",
+          "difficulty": "hard",
+          "options": [
+            "\\(50.7\\) years",
+            "\\(101.3\\) years",
+            "\\(51.4\\) years",
+            "\\(25.3\\) years"
+          ],
+          "answer": 0,
+          "hint": "Compound interest \\(A=P(1+r)^{n}\\). Bi-annual compounding means TWICE a year: the rate per period is \\(\\dfrac{6\\%}{2}=3\\%\\) and the number of periods is \\(2\\times\\) years. Isolate \\((1.03)^{n}\\) and use LOGS to find \\(n\\), then DIVIDE by 2 to get years.",
+          "steps": [
+            {
+              "explain": "Rate per period \\(=0.06\\div2=0.03\\). Let \\(n\\) be the number of 6-month periods.",
+              "work": "\\(1\\,000\\,000=50\\,000(1.03)^{n}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(50\\,000\\).",
+              "work": "\\((1.03)^{n}=20\\)"
+            },
+            {
+              "explain": "Take logs of both sides and use \\(\\log a^{n}=n\\log a\\).",
+              "work": "\\(n\\log1.03=\\log20\\)"
+            },
+            {
+              "explain": "Divide by \\(\\log1.03\\).",
+              "work": "\\(n=\\dfrac{\\log20}{\\log1.03}=\\dfrac{1.3010}{0.012837}=101.34\\)"
+            },
+            {
+              "explain": "\\(n\\) counts 6-month periods, so divide by 2 to get years.",
+              "work": "\\(\\dfrac{101.34}{2}=50.67\\approx50.7\\ \\text{years}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(101.3\\) forgets to divide by 2; \\(51.4\\) uses annual compounding \\(\\dfrac{\\log20}{\\log1.06}\\); \\(25.3\\) divides by 4.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how long will it take for this to occur?",
+              "note": "3% per half-year; \\(n=\\dfrac{\\log20}{\\log1.03}\\); divide by 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Year 10 Mathematics Stage 5.3 Ext Assessment Task 4",
+            "school": "Abbotsleigh",
+            "grade": "10",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2024-y10-s5-q2a",
+          "type": "mc",
+          "stem": "Jacinta is a seismologist calculating the energy released by an earthquake in Indonesia with a Richter magnitude of \\(5.3\\). She uses the formula \\(\\log_{10} E = 11.8 + 1.5M\\), where \\(E\\) is the energy in kJ released and \\(M\\) is the Richter magnitude. Calculate the energy released by the \\(5.3\\) magnitude earthquake in scientific notation correct to \\(3\\) significant figures.",
+          "options": [
+            "\\(5.62 \\times 10^{18}\\text{ kJ}\\)",
+            "\\(1.98 \\times 10^{19}\\text{ kJ}\\)",
+            "\\(5.62 \\times 10^{19}\\text{ kJ}\\)",
+            "\\(5.63 \\times 10^{19}\\text{ kJ}\\)"
+          ],
+          "answer": 2,
+          "steps": [
+            {
+              "explain": "Substitute \\(M = 5.3\\) into \\(\\log_{10} E = 11.8 + 1.5M\\).",
+              "work": "\\(\\log_{10} E = 11.8 + 1.5(5.3) = 11.8 + 7.95 = 19.75\\)"
+            },
+            {
+              "explain": "Convert from logarithmic to exponential form and round to \\(3\\) significant figures.",
+              "work": "\\(E = 10^{19.75} = 5.62341\\ldots \\times 10^{19} \\approx 5.62 \\times 10^{19}\\text{ kJ}\\)"
+            }
+          ],
+          "hint": "Substitute \\(M = 5.3\\) to find \\(\\log_{10} E = 19.75\\), then compute \\(E = 10^{19.75}\\) to \\(3\\) significant figures.",
+          "keyPoints": [
+            {
+              "text": "\\(\\log_{10} E = 11.8 + 1.5M\\)",
+              "note": "After finding \\(\\log_{10} E = 19.75\\), undo \\(\\log_{10}\\) with \\(E = 10^{19.75} \\approx 5.62 \\times 10^{19}\\)."
+            }
+          ],
+          "difficulty": "medium",
+          "timeLimit": 75,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "penrith2024-y10-s5-q2b",
+          "type": "mc",
+          "stem": "An earthquake has Richter magnitude \\(M = 5.3\\), with energy \\(\\log_{10} E = 11.8 + 1.5M\\) (in kJ) and intensity relation \\(M = \\log_{10}\\left(\\dfrac{I}{I_0}\\right)\\). Another earthquake \\(4\\) times as intense as this earthquake has been forecasted. Calculate the Richter magnitude of this earthquake (to \\(2\\) decimal places), and hence find the energy release (to \\(3\\) significant figures).",
+          "options": [
+            "\\(M \\approx 21.20,\\ E \\approx 3.98 \\times 10^{43}\\text{ kJ}\\)",
+            "\\(M \\approx 5.90,\\ E \\approx 2.25 \\times 10^{20}\\text{ kJ}\\)",
+            "\\(M \\approx 5.90,\\ E \\approx 1.12 \\times 10^{20}\\text{ kJ}\\)",
+            "\\(M \\approx 5.90,\\ E \\approx 4.50 \\times 10^{20}\\text{ kJ}\\)"
+          ],
+          "answer": 3,
+          "steps": [
+            {
+              "explain": "Find the new Richter magnitude \\(M_{\\text{new}}\\) when intensity is multiplied by \\(4\\): \\(I_{\\text{new}} = 4I\\), where \\(\\dfrac{I}{I_0} = 10^{5.3}\\).",
+              "work": "\\(M_{\\text{new}} = \\log_{10}\\left(\\dfrac{4I}{I_0}\\right) = \\log_{10} 4 + \\log_{10}\\left(\\dfrac{I}{I_0}\\right)\\)\n\n\\(= \\log_{10} 4 + 5.3 \\approx 0.60206 + 5.3 = 5.90206 \\approx 5.90\\)"
+            },
+            {
+              "explain": "Substitute the unrounded \\(M_{\\text{new}} = 5.3 + \\log_{10} 4\\) into \\(\\log_{10} E = 11.8 + 1.5M_{\\text{new}}\\) to find the energy release.",
+              "work": "\\(\\log_{10} E = 11.8 + 1.5(5.90206) = 20.65309\\)\n\n\\(E = 10^{20.65309} \\approx 4.50 \\times 10^{20}\\text{ kJ}\\)"
+            }
+          ],
+          "hint": "Use \\(\\log_{10}\\left(\\dfrac{4I}{I_0}\\right) = \\log_{10} 4 + 5.3\\) to find the new magnitude, then substitute it into \\(\\log_{10} E = 11.8 + 1.5M\\).",
+          "keyPoints": [
+            {
+              "text": "\\(4\\) times as intense",
+              "note": "Multiplying intensity by \\(4\\) ADDS \\(\\log_{10} 4 \\approx 0.602\\) to the Richter magnitude (it does NOT multiply \\(5.3\\) by \\(4\\))."
+            }
+          ],
+          "difficulty": "hard",
+          "timeLimit": 120,
+          "meta": {
+            "source": "Penrith Selective High School 2024 Year 10 Task 4",
+            "school": "Penrith Selective High School",
+            "year": 10
+          }
+        },
+        {
+          "id": "pymble2021-y10-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 90,
+          "xp": 7,
+          "stem": "The graph below shows the number of rabbits in a colony. During which week will the population of the colony double its original size?",
+          "options": [
+            "1st week",
+            "2nd week",
+            "3rd week",
+            "4th week"
+          ],
+          "answer": 1,
+          "hint": "Read the starting population at \\(t = 0\\) (the vertical intercept), double it, and read across to the curve and down to the week axis.",
+          "keyPoints": [
+            {
+              "text": "double its original size",
+              "note": "Original size is the population at 0 weeks (100), so double is 200."
+            },
+            {
+              "text": "During which week",
+              "note": "Between 0 and 1 is the 1st week; between 1 and 2 is the 2nd week."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the original population: At \\(0\\) weeks (on the vertical axis), the colony starts with \\(100\\) rabbits.",
+              "work": "\\(P_0 = 100\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"75\" y1=\"40\" x2=\"75\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"87\" y1=\"40\" x2=\"87\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"99\" y1=\"40\" x2=\"99\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"111\" y1=\"40\" x2=\"111\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"123\" y1=\"40\" x2=\"123\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"135\" y1=\"40\" x2=\"135\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"147\" y1=\"40\" x2=\"147\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"159\" y1=\"40\" x2=\"159\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"171\" y1=\"40\" x2=\"171\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"183\" y1=\"40\" x2=\"183\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"195\" y1=\"40\" x2=\"195\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"219\" y1=\"40\" x2=\"219\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"231\" y1=\"40\" x2=\"231\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"243\" y1=\"40\" x2=\"243\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"255\" y1=\"40\" x2=\"255\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"267\" y1=\"40\" x2=\"267\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"279\" y1=\"40\" x2=\"279\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"291\" y1=\"40\" x2=\"291\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"303\" y1=\"40\" x2=\"303\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"315\" y1=\"40\" x2=\"315\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"240\" x2=\"315\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"232\" x2=\"315\" y2=\"232\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"224\" x2=\"315\" y2=\"224\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"216\" x2=\"315\" y2=\"216\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"208\" x2=\"315\" y2=\"208\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"200\" x2=\"315\" y2=\"200\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"192\" x2=\"315\" y2=\"192\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"184\" x2=\"315\" y2=\"184\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"176\" x2=\"315\" y2=\"176\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"168\" x2=\"315\" y2=\"168\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"160\" x2=\"315\" y2=\"160\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"152\" x2=\"315\" y2=\"152\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"144\" x2=\"315\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"136\" x2=\"315\" y2=\"136\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"128\" x2=\"315\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"120\" x2=\"315\" y2=\"120\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"104\" x2=\"315\" y2=\"104\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"96\" x2=\"315\" y2=\"96\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"88\" x2=\"315\" y2=\"88\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"80\" x2=\"315\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"72\" x2=\"315\" y2=\"72\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"64\" x2=\"315\" y2=\"64\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"56\" x2=\"315\" y2=\"56\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"40\" x2=\"315\" y2=\"40\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"244\" x2=\"75\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><line x1=\"71\" y1=\"240\" x2=\"332\" y2=\"240\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><text x=\"135\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">1</text><text x=\"195\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">2</text><text x=\"255\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">3</text><text x=\"315\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><text x=\"66\" y=\"204\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">100</text><text x=\"66\" y=\"164\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">200</text><text x=\"66\" y=\"124\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">300</text><text x=\"66\" y=\"84\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">400</text><text x=\"66\" y=\"44\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">500</text><text x=\"195\" y=\"276\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">number of weeks</text><text x=\"22\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 22 140)\">population</text><polyline points=\"75.0,200.0 81.0,198.4 87.0,196.6 93.0,194.9 99.0,193.0 105.0,191.1 111.0,189.1 117.0,187.0 123.0,184.8 129.0,182.5 135.0,180.2 141.0,177.7 147.0,175.2 153.0,172.5 159.0,169.7 165.0,166.9 171.0,163.9 177.0,160.7 183.0,157.5 189.0,154.1 195.0,150.6 201.0,146.9 207.0,143.1 213.0,139.1 219.0,134.9 225.0,130.6 231.0,126.1 237.0,121.5 243.0,116.6 249.0,111.5 255.0,106.3 261.0,100.8 267.0,95.0 273.0,89.1 279.0,82.9 285.0,76.4 291.0,69.7 297.0,62.7 303.0,55.5 309.0,47.9 315.0,40.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"75\" cy=\"200\" r=\"4.5\" fill=\"#2563eb\"/><line x1=\"75\" y1=\"160\" x2=\"178.4\" y2=\"160\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"178.4\" y1=\"160\" x2=\"178.4\" y2=\"240\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><circle cx=\"178.4\" cy=\"160\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"128\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Double = 200</text><text x=\"178\" y=\"232\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">t ≈ 1.7 (2nd week)</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate double the original population: Double of \\(100\\) is \\(200\\) rabbits.",
+              "work": "\\(2 \\times 100 = 200\\)"
+            },
+            {
+              "explain": "Read the corresponding time from the graph: Trace horizontally from \\(200\\) on the vertical axis to the curve, then straight down to the horizontal axis. It lands at approximately \\(t \\approx 1.7\\) weeks, which is between \\(1\\) and \\(2\\) weeks — during the 2nd week.",
+              "work": "\\(1 < t < 2 \\implies \\text{2nd week}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"100%\" style=\"max-width:360px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif\"><defs>\n  <marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n  <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n    <path d=\"M 1 2 L 8 5 L 1 8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </marker>\n</defs><line x1=\"75\" y1=\"40\" x2=\"75\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"87\" y1=\"40\" x2=\"87\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"99\" y1=\"40\" x2=\"99\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"111\" y1=\"40\" x2=\"111\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"123\" y1=\"40\" x2=\"123\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"135\" y1=\"40\" x2=\"135\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"147\" y1=\"40\" x2=\"147\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"159\" y1=\"40\" x2=\"159\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"171\" y1=\"40\" x2=\"171\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"183\" y1=\"40\" x2=\"183\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"195\" y1=\"40\" x2=\"195\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"219\" y1=\"40\" x2=\"219\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"231\" y1=\"40\" x2=\"231\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"243\" y1=\"40\" x2=\"243\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"255\" y1=\"40\" x2=\"255\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"267\" y1=\"40\" x2=\"267\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"279\" y1=\"40\" x2=\"279\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"291\" y1=\"40\" x2=\"291\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"303\" y1=\"40\" x2=\"303\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"315\" y1=\"40\" x2=\"315\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"240\" x2=\"315\" y2=\"240\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"232\" x2=\"315\" y2=\"232\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"224\" x2=\"315\" y2=\"224\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"216\" x2=\"315\" y2=\"216\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"208\" x2=\"315\" y2=\"208\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"200\" x2=\"315\" y2=\"200\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"192\" x2=\"315\" y2=\"192\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"184\" x2=\"315\" y2=\"184\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"176\" x2=\"315\" y2=\"176\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"168\" x2=\"315\" y2=\"168\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"160\" x2=\"315\" y2=\"160\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"152\" x2=\"315\" y2=\"152\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"144\" x2=\"315\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"136\" x2=\"315\" y2=\"136\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"128\" x2=\"315\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"120\" x2=\"315\" y2=\"120\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"104\" x2=\"315\" y2=\"104\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"96\" x2=\"315\" y2=\"96\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"88\" x2=\"315\" y2=\"88\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"80\" x2=\"315\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"72\" x2=\"315\" y2=\"72\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"64\" x2=\"315\" y2=\"64\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"56\" x2=\"315\" y2=\"56\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#cbd5e1\" stroke-width=\"0.45\"/><line x1=\"75\" y1=\"40\" x2=\"315\" y2=\"40\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"75\" y1=\"244\" x2=\"75\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><line x1=\"71\" y1=\"240\" x2=\"332\" y2=\"240\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><text x=\"135\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">1</text><text x=\"195\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">2</text><text x=\"255\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">3</text><text x=\"315\" y=\"257\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\">4</text><text x=\"66\" y=\"204\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">100</text><text x=\"66\" y=\"164\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">200</text><text x=\"66\" y=\"124\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">300</text><text x=\"66\" y=\"84\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">400</text><text x=\"66\" y=\"44\" text-anchor=\"end\" font-size=\"12\" fill=\"#1e293b\">500</text><text x=\"195\" y=\"276\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">number of weeks</text><text x=\"22\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" transform=\"rotate(-90 22 140)\">population</text><polyline points=\"75.0,200.0 81.0,198.4 87.0,196.6 93.0,194.9 99.0,193.0 105.0,191.1 111.0,189.1 117.0,187.0 123.0,184.8 129.0,182.5 135.0,180.2 141.0,177.7 147.0,175.2 153.0,172.5 159.0,169.7 165.0,166.9 171.0,163.9 177.0,160.7 183.0,157.5 189.0,154.1 195.0,150.6 201.0,146.9 207.0,143.1 213.0,139.1 219.0,134.9 225.0,130.6 231.0,126.1 237.0,121.5 243.0,116.6 249.0,111.5 255.0,106.3 261.0,100.8 267.0,95.0 273.0,89.1 279.0,82.9 285.0,76.4 291.0,69.7 297.0,62.7 303.0,55.5 309.0,47.9 315.0,40.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/></svg>"
+          }
         }
       ]
     },

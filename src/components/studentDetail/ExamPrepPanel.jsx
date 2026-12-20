@@ -2,8 +2,8 @@ import { motion } from "framer-motion";
 import { useEffect, useMemo, useState } from "react";
 import { Sparkles, Trophy, Target, CalendarDays } from "lucide-react";
 import { db } from "../../firebase/config";
-import { doc, onSnapshot } from "firebase/firestore";
-import { CURRICULUM_DATA } from "../../constants/curriculumData";
+import { doc, getDoc } from "firebase/firestore";
+import { CURRICULUM_DATA, trackLabel } from "../../constants/curriculumData";
 
 // Flatten Year 11/12 (which are split by course) into a flat chapter list.
 const flattenChapters = (yearKey, courseKey = null) => {
@@ -29,10 +29,10 @@ const allYearKeys = Object.keys(CURRICULUM_DATA);
  * Lives in the Challenge tab right under Basic Calculation and mirrors its
  * card layout: a left-side section title + a right-side enable/disable pill.
  * When enabled, the panel expands to show cumulative topic analysis pulled
- * from `students/{uid}/exam_prep/summary` (mirrored by the student app on
- * every round finish).
+ * from `users/{uid}/examPrep/state`, the stats + history the student app saves
+ * at the end of every session (the same document the D-1 report reads).
  */
-export default function ExamPrepPanel({ styles, student, studentId, onUpdateSetting }) {
+export default function ExamPrepPanel({ styles, student, studentId, statsUid, onUpdateSetting }) {
   const enabled = student?.examPrepEnabled === true;
   const [summary, setSummary] = useState(null);
 
@@ -93,13 +93,23 @@ export default function ExamPrepPanel({ styles, student, studentId, onUpdateSett
     setActiveCourse(null);
   };
 
+  // The student's account id (for a manual record linked to an account it is the account's id, not the record's).
+  const accountUid = statsUid || studentId;
   useEffect(() => {
-    if (!studentId || !enabled) { setSummary(null); return undefined; }
-    const ref = doc(db, "students", studentId, "exam_prep", "summary");
-    return onSnapshot(ref, (snap) => {
-      setSummary(snap.exists() ? snap.data() : null);
-    }, (err) => console.warn("exam_prep summary listen failed:", err));
-  }, [studentId, enabled]);
+    if (!accountUid || !enabled) { setSummary(null); return undefined; }
+    // One read when the panel opens, not a live listener: the numbers only change when the student ends a session,
+    // so keeping a listener open on this page would only bill reads for nothing. Reload the page to refresh.
+    let cancelled = false;
+    getDoc(doc(db, "users", accountUid, "examPrep", "state"))
+      .then((snap) => {
+        if (cancelled) return;
+        if (!snap.exists()) { setSummary(null); return; }
+        const d = snap.data() || {};
+        setSummary({ ...(d.stats || {}), lastRound: Array.isArray(d.history) ? d.history[0] : undefined });
+      })
+      .catch((err) => console.warn("exam prep state read failed:", err?.code || err));
+    return () => { cancelled = true; };
+  }, [accountUid, enabled]);
 
   const sessions = summary?.sessions || 0;
   const attempted = summary?.attempted || 0;
@@ -334,7 +344,7 @@ export default function ExamPrepPanel({ styles, student, studentId, onUpdateSett
                       fontWeight: 800, fontSize: "0.78rem", cursor: "pointer",
                     }}
                   >
-                    {y}
+                    {trackLabel(y)}
                   </button>
                 );
               })}

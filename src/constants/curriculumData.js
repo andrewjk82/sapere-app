@@ -959,136 +959,219 @@ export const CURRICULUM_DATA = {
   ],
   'Year 6': [
     {
-      id: 'y6-wn',
-      title: 'Whole Numbers',
-      modules: 6,
+      id: 'y6-1',
+      title: 'Positive and negative whole numbers',
+      modules: 5,
       topics: [
-        { id: 'y6-wn-1', code: 'WN1', title: 'Roman Numerals: Convert Roman numerals to Hindu-Arabic and vice-versa up to 2000' },
-        { id: 'y6-wn-2', code: 'WN2', title: 'Place Value and Expanded Notation: Place value of digits in large numbers; reading and writing numbers in words; expanded notation with powers of 10' },
-        { id: 'y6-wn-3', code: 'WN3', title: 'Rounding and Estimation: Round numbers to the nearest 10, 100, 1000, 10000; order numbers using inequality symbols' },
-        { id: 'y6-wn-4', code: 'WN4', title: 'Basic Operations: Add, subtract, multiply, and divide large whole numbers including remainders and vertical column methods' },
-        { id: 'y6-wn-5', code: 'WN5', title: 'Powers and Exponential Notation: Calculate squares and cubes; simplify using exponential notation and BODMAS order of operations' },
-        { id: 'y6-wn-6', code: 'WN6', title: 'Word Problems and Averages: Calculate averages of multiple numbers; solve word problems and translate verbal descriptions into mathematical expressions' }
+        { id: 'y6-1a', code: '1A', title: 'Place value', page: 4 },
+        { id: 'y6-1b', code: '1B', title: 'The number line', page: 8 },
+        { id: 'y6-1c', code: '1C', title: 'Counting', page: 11 },
+        { id: 'y6-1d', code: '1D', title: 'The integers', page: 14 },
+        { id: 'y6-1e', code: '1E', title: 'Review questions', page: 18 }
       ]
     },
     {
-      id: 'y6-frac',
+      id: 'y6-2',
+      title: 'Addition and subtraction',
+      modules: 6,
+      topics: [
+        { id: 'y6-2a', code: '2A', title: 'Mental strategies for addition', page: 22 },
+        { id: 'y6-2b', code: '2B', title: 'The standard addition algorithm', page: 26 },
+        { id: 'y6-2c', code: '2C', title: 'Mental strategies for subtraction', page: 29 },
+        { id: 'y6-2d', code: '2D', title: 'Subtraction algorithms', page: 32 },
+        { id: 'y6-2e', code: '2E', title: 'Working with larger numbers', page: 35 },
+        { id: 'y6-2f', code: '2F', title: 'Review questions', page: 38 }
+      ]
+    },
+    {
+      id: 'y6-3',
+      title: 'Multiples and factors',
+      modules: 3,
+      topics: [
+        { id: 'y6-3a', code: '3A', title: 'Multiples and products', page: 42 },
+        { id: 'y6-3b', code: '3B', title: 'Factors and primes', page: 49 },
+        { id: 'y6-3c', code: '3C', title: 'Review questions', page: 56 }
+      ]
+    },
+    {
+      id: 'y6-4',
+      title: 'Multiplication and division',
+      modules: 8,
+      topics: [
+        { id: 'y6-4a', code: '4A', title: 'Mental strategies for multiplication', page: 60 },
+        { id: 'y6-4b', code: '4B', title: 'Breaking a multiplication apart', page: 63 },
+        { id: 'y6-4c', code: '4C', title: 'The multiplication algorithm', page: 65 },
+        { id: 'y6-4d', code: '4D', title: 'Connecting multiplication and division', page: 70 },
+        { id: 'y6-4e', code: '4E', title: 'The long division algorithm', page: 76 },
+        { id: 'y6-4f', code: '4F', title: 'The short division algorithm', page: 81 },
+        { id: 'y6-4g', code: '4G', title: 'Tests for divisibility', page: 83 },
+        { id: 'y6-4h', code: '4H', title: 'Review questions', page: 89 }
+      ]
+    },
+    {
+      id: 'y6-5',
+      title: 'Length, perimeter, area and volume',
+      modules: 10,
+      topics: [
+        { id: 'y6-5a', code: '5A', title: 'Length', page: 94 },
+        { id: 'y6-5b', code: '5B', title: 'Converting length measurements', page: 98 },
+        { id: 'y6-5c', code: '5C', title: 'Calculating perimeter', page: 103 },
+        { id: 'y6-5d', code: '5D', title: 'Area', page: 108 },
+        { id: 'y6-5e', code: '5E', title: 'Area of composite shapes', page: 111 },
+        { id: 'y6-5f', code: '5F', title: 'Area of triangles', page: 115 },
+        { id: 'y6-5g', code: '5G', title: 'Hectares', page: 120 },
+        { id: 'y6-5h', code: '5H', title: 'Volume', page: 122 },
+        { id: 'y6-5i', code: '5I', title: 'Liquid measure', page: 128 },
+        { id: 'y6-5j', code: '5J', title: 'Review questions', page: 131 }
+      ]
+    },
+    {
+      id: 'y6-6',
       title: 'Fractions',
+      modules: 7,
+      topics: [
+        { id: 'y6-6a', code: '6A', title: 'What is a fraction?', page: 136 },
+        { id: 'y6-6b', code: '6B', title: 'Fractions on the number line', page: 140 },
+        { id: 'y6-6c', code: '6C', title: 'Area model for fractions', page: 143 },
+        { id: 'y6-6d', code: '6D', title: 'Equivalent fractions and simplest form', page: 148 },
+        { id: 'y6-6e', code: '6E', title: 'Comparing fractions', page: 154 },
+        { id: 'y6-6f', code: '6F', title: 'Improper fractions and mixed numbers', page: 159 },
+        { id: 'y6-6g', code: '6G', title: 'Review questions', page: 163 }
+      ]
+    },
+    {
+      id: 'y6-7',
+      title: 'Fraction arithmetic',
+      modules: 8,
+      topics: [
+        { id: 'y6-7a', code: '7A', title: 'Adding fractions with the same denominator', page: 168 },
+        { id: 'y6-7b', code: '7B', title: 'Adding fractions with different denominators', page: 170 },
+        { id: 'y6-7c', code: '7C', title: 'Subtraction of fractions', page: 175 },
+        { id: 'y6-7d', code: '7D', title: 'Multiplying fractions: Taking a fraction of a number', page: 179 },
+        { id: 'y6-7e', code: '7E', title: 'Multiplying fractions: A fraction of a fraction', page: 181 },
+        { id: 'y6-7f', code: '7F', title: 'Fractions and division', page: 185 },
+        { id: 'y6-7g', code: '7G', title: 'Dividing by a fraction', page: 187 },
+        { id: 'y6-7h', code: '7H', title: 'Review questions', page: 191 }
+      ]
+    },
+    {
+      id: 'y6-8',
+      title: 'Decimals',
+      modules: 11,
+      topics: [
+        { id: 'y6-8a', code: '8A', title: 'Decimal numbers', page: 196 },
+        { id: 'y6-8b', code: '8B', title: 'Comparing decimal numbers', page: 205 },
+        { id: 'y6-8c', code: '8C', title: 'Adding decimals', page: 208 },
+        { id: 'y6-8d', code: '8D', title: 'Subtracting decimals', page: 211 },
+        { id: 'y6-8e', code: '8E', title: 'Multiplying decimals by 10, 100 or 1000', page: 213 },
+        { id: 'y6-8f', code: '8F', title: 'Dividing decimals by 10, 100 or 1000', page: 218 },
+        { id: 'y6-8g', code: '8G', title: 'Multiplying decimals by a whole number', page: 221 },
+        { id: 'y6-8h', code: '8H', title: 'Division and decimals', page: 223 },
+        { id: 'y6-8i', code: '8I', title: 'Multiplying whole numbers by decimals', page: 227 },
+        { id: 'y6-8j', code: '8J', title: 'Rounding decimals', page: 230 },
+        { id: 'y6-8k', code: '8K', title: 'Review questions', page: 233 }
+      ]
+    },
+    {
+      id: 'y6-9',
+      title: 'Percentages',
       modules: 4,
       topics: [
-        { id: 'y6-frac-1', code: 'FRAC1', title: 'Basic Fractions and Equivalent Fractions: Understanding basic fractions, shaded regions, equivalent fractions, and simplifying fractions.' },
-        { id: 'y6-frac-2', code: 'FRAC2', title: 'Mixed Numerals and Improper Fractions: Converting between mixed and improper fractions, and comparing fractions.' },
-        { id: 'y6-frac-3', code: 'FRAC3', title: 'Fraction Operations: Adding, subtracting, and multiplying proper and mixed fractions.' },
-        { id: 'y6-frac-4', code: 'FRAC4', title: 'Fraction Word Problems: Solving real-world problems involving fractions and fractional units.' }
+        { id: 'y6-9a', code: '9A', title: 'Converting fractions to percentages', page: 236 },
+        { id: 'y6-9b', code: '9B', title: 'Decimals and percentages', page: 240 },
+        { id: 'y6-9c', code: '9C', title: 'Percentage \'of\' a quantity', page: 243 },
+        { id: 'y6-9d', code: '9D', title: 'Review questions', page: 247 }
       ]
     },
     {
-      id: 'y6-rn',
-      title: 'Represents Numbers (B)',
+      id: 'y6-10',
+      title: 'Lines and angles',
       modules: 4,
       topics: [
-        { id: 'y6-rn-1', code: 'MA3-RN-03', title: 'Integers on a number line: Locate and represent positive and negative integers; order integers; understand direction and distance from zero' },
-        { id: 'y6-rn-2', code: 'MA3-RN-01', title: 'Fractions, decimals, percentages: Make connections between benchmark fractions, decimals and percentages (e.g. ½ = 0.5 = 50%); convert fluently between forms' },
-        { id: 'y6-rn-3', code: 'MA3-RN-01', title: 'Percentage discounts: Determine percentage discounts of 10%, 25% and 50%; apply to real money contexts' },
-        { id: 'y6-rn-4', code: 'MA3-RN-03', title: 'Ordering negative integers: Compare and order positive and negative integers; represent on a horizontal and vertical number line' }
+        { id: 'y6-10a', code: '10A', title: 'Lines and angles', page: 250 },
+        { id: 'y6-10b', code: '10B', title: 'Using a protractor', page: 256 },
+        { id: 'y6-10c', code: '10C', title: 'Finding unknown angles', page: 262 },
+        { id: 'y6-10d', code: '10D', title: 'Review questions', page: 267 }
       ]
     },
     {
-      id: 'y6-ar',
-      title: 'Additive Relations (B)',
-      modules: 4,
-      topics: [
-        { id: 'y6-ar-1', code: 'MA3-AR-01', title: 'Efficient strategies — large numbers: Choose and apply efficient mental and written strategies for addition and subtraction of large numbers' },
-        { id: 'y6-ar-2', code: 'MA3-AR-01', title: 'Add and subtract decimals: Apply known strategies to add and subtract decimal numbers to 3 decimal places' },
-        { id: 'y6-ar-3', code: 'MA3-AR-01', title: 'Budgeting contexts: Solve problems involving addition and subtraction in real-life budgeting and financial contexts' },
-        { id: 'y6-ar-4', code: 'MA3-AR-01', title: 'Reasonableness: Use leading digit approximation and rounding of decimal numbers to check solutions' }
-      ]
-    },
-    {
-      id: 'y6-mr',
-      title: 'Multiplicative Relations (B)',
-      modules: 5,
-      topics: [
-        { id: 'y6-mr-1', code: 'MA3-MR-01', title: 'Multiply and divide whole numbers: Select and apply strategies for multi-digit multiplication and division including long division' },
-        { id: 'y6-mr-2', code: 'MA3-MR-01', title: 'Multiply and divide decimals by powers of 10: Multiply and divide decimal numbers by 10, 100 and 1000; connect to place value shifts' },
-        { id: 'y6-mr-3', code: 'MA3-MR-01', title: 'Equivalent number sentences: Use equivalent number sentences involving multiplication and division to find unknown quantities' },
-        { id: 'y6-mr-4', code: 'MA3-MR-01', title: 'Number patterns: Represent and describe number patterns formed by multiples; identify rules in sequences' },
-        { id: 'y6-mr-5', code: 'MA3-MR-01', title: 'Order of operations (full): Explore brackets and full order of operations (BODMAS) to write and evaluate multi-step number sentences' }
-      ]
-    },
-    {
-      id: 'y6-rqf',
-      title: 'Representing Quantity Fractions (B)',
-      modules: 5,
-      topics: [
-        { id: 'y6-rqf-1', code: 'MA3-RQF-01', title: 'Compare fractions (different denominators): Compare fractions using equivalence; compare fractions with different denominators by finding common denominators' },
-        { id: 'y6-rqf-2', code: 'MA3-RQF-01', title: 'Add fractions with related denominators: Use equivalence to add and subtract fractional quantities including fractions with related denominators' },
-        { id: 'y6-rqf-3', code: 'MA3-RQF-01', title: 'Fractions of whole numbers: Find fractional quantities of whole numbers — halves, quarters, fifths and tenths; solve word problems' },
-        { id: 'y6-rqf-4', code: 'MA3-RQF-02', title: 'Fractions as division: Recognise that a fraction represents division; build up to the whole from a given fractional part' },
-        { id: 'y6-rqf-5', code: 'MA3-RQF-01', title: 'Simplify fractions: Simplify fractions using highest common factor; understand equivalence across forms' }
-      ]
-    },
-    {
-      id: 'y6-gm',
-      title: 'Geometric Measure (B)',
+      id: 'y6-11',
+      title: 'Two-dimensional shapes',
       modules: 6,
       topics: [
-        { id: 'y6-gm-1', code: 'MA3-GM-01', title: 'All 4 quadrants: Use the full Cartesian coordinate system across all 4 quadrants; plot and describe locations using positive and negative coordinates' },
-        { id: 'y6-gm-2', code: 'MA3-GM-02', title: 'Convert metric length units: Connect decimal representations to the metric system; convert between mm, cm, m and km' },
-        { id: 'y6-gm-3', code: 'MA3-GM-02', title: 'Solve length problems: Solve problems involving comparison of lengths using appropriate units of measurement' },
-        { id: 'y6-gm-4', code: 'MA3-GM-03', title: 'Angles on a straight line: Investigate that angles on a straight line sum to 180°; apply to find unknown angles' },
-        { id: 'y6-gm-5', code: 'MA3-GM-03', title: 'Angles at a point: Investigate that angles at a point sum to 360°; apply to find unknown angles' },
-        { id: 'y6-gm-6', code: 'MA3-GM-03', title: 'Vertically opposite angles: Investigate the relationships formed by the intersection of straight lines; identify and use vertically opposite angles' }
+        { id: 'y6-11a', code: '11A', title: 'Triangles', page: 272 },
+        { id: 'y6-11b', code: '11B', title: 'Quadrilaterals', page: 280 },
+        { id: 'y6-11c', code: '11C', title: 'The rhombus', page: 287 },
+        { id: 'y6-11d', code: '11D', title: 'Pentagons', page: 289 },
+        { id: 'y6-11e', code: '11E', title: 'Circles', page: 292 },
+        { id: 'y6-11f', code: '11F', title: 'Review questions', page: 297 }
       ]
     },
     {
-      id: 'y6-2ds',
-      title: '2D Spatial Structure (B)',
+      id: 'y6-12',
+      title: 'Three-dimensional objects',
+      modules: 3,
+      topics: [
+        { id: 'y6-12a', code: '12A', title: 'Polyhedra, prisms, pyramids and cylinders', page: 300 },
+        { id: 'y6-12b', code: '12B', title: 'Nets of three-dimensional objects', page: 305 },
+        { id: 'y6-12c', code: '12C', title: 'Review questions', page: 309 }
+      ]
+    },
+    {
+      id: 'y6-13',
+      title: 'Measurement',
       modules: 5,
       topics: [
-        { id: 'y6-2ds-1', code: 'MA2-2DS-01', title: 'Transformations on a grid: Translate, reflect and rotate shapes on a coordinate grid; describe transformations precisely' },
-        { id: 'y6-2ds-2', code: 'MA2-2DS-01', title: 'Enlargement: Explore the enlargement transformation; understand scale and similarity' },
-        { id: 'y6-2ds-3', code: 'MA3-2DS-03', title: 'Area of composite figures: Find the area of composite figures by subdivision into familiar shapes' },
-        { id: 'y6-2ds-4', code: 'MA3-2DS-02', title: 'Area of parallelograms: Calculate the area of a parallelogram using base × height via subdivision and rearrangement' },
-        { id: 'y6-2ds-5', code: 'MA3-2DS-02', title: 'Area of triangles: Determine the area of a triangle using ½ × base × height' }
+        { id: 'y6-13a', code: '13A', title: 'Mass', page: 312 },
+        { id: 'y6-13b', code: '13B', title: 'Calculating different masses', page: 316 },
+        { id: 'y6-13c', code: '13C', title: 'Reading and recording time', page: 318 },
+        { id: 'y6-13d', code: '13D', title: 'Temperature', page: 321 },
+        { id: 'y6-13e', code: '13E', title: 'Review questions', page: 325 }
       ]
     },
     {
-      id: 'y6-3ds',
-      title: '3D Spatial Structure (B)',
-      modules: 2,
-      topics: [
-        { id: 'y6-3ds-1', code: 'MA3-3DS-01', title: 'Construct 3D objects: Construct prisms and pyramids using nets; make objects using cubes' },
-        { id: 'y6-3ds-2', code: 'MA3-3DS-02', title: 'Volume — cm³ and m³: Use cubic centimetres and cubic metres; recognise the multiplicative structure (l × w × h) to find volume of rectangular prisms' }
-      ]
-    },
-    {
-      id: 'y6-nsm',
-      title: 'Non-Spatial Measure (B)',
-      modules: 2,
-      topics: [
-        { id: 'y6-nsm-1', code: 'MA3-NSM-01', title: 'Convert mass units: Convert between common metric units of mass (mg, g, kg, t); net mass vs gross mass' },
-        { id: 'y6-nsm-2', code: 'MA3-NSM-02', title: 'Duration problems: Solve problems involving duration using 12- and 24-hour time; personal and transport timetables' }
-      ]
-    },
-    {
-      id: 'y6-data',
-      title: 'Data (B)',
+      id: 'y6-14',
+      title: 'Maps and coordinates',
       modules: 3,
       topics: [
-        { id: 'y6-data-1', code: 'MA3-DATA-01', title: 'Extended data displays: Interpret and compare dot plots, pie charts, side-by-side column graphs, line graphs and two-way tables' },
-        { id: 'y6-data-2', code: 'MA3-DATA-01', title: 'Misleading data: Identify and explain misleading data and graphs in digital media and real contexts' },
-        { id: 'y6-data-3', code: 'MA3-DATA-01', title: 'Data in digital media: Interpret data presented in digital media and broader contexts; critically evaluate representations' }
+        { id: 'y6-14a', code: '14A', title: 'Maps and grid references', page: 328 },
+        { id: 'y6-14b', code: '14B', title: 'The Cartesian plane', page: 330 },
+        { id: 'y6-14c', code: '14C', title: 'Review questions', page: 333 }
       ]
     },
     {
-      id: 'y6-chan',
-      title: 'Chance (B)',
+      id: 'y6-15',
+      title: 'Data',
+      modules: 9,
+      topics: [
+        { id: 'y6-15a', code: '15A', title: 'Using tables', page: 337 },
+        { id: 'y6-15b', code: '15B', title: 'Mode, median and mean', page: 341 },
+        { id: 'y6-15c', code: '15C', title: 'Dot plots', page: 347 },
+        { id: 'y6-15d', code: '15D', title: 'Column graphs', page: 350 },
+        { id: 'y6-15e', code: '15E', title: 'Line graphs', page: 353 },
+        { id: 'y6-15f', code: '15F', title: 'Pie charts', page: 356 },
+        { id: 'y6-15g', code: '15G', title: 'The statistical data investigation process', page: 359 },
+        { id: 'y6-15h', code: '15H', title: 'Probability', page: 364 },
+        { id: 'y6-15i', code: '15I', title: 'Review questions', page: 368 }
+      ]
+    },
+    {
+      id: 'y6-16',
+      title: 'Algebra',
       modules: 3,
       topics: [
-        { id: 'y6-chan-1', code: 'MA3-CHAN-01', title: 'Create random generators: Create random generators (spinners, cards, dice); describe probabilities using fractions' },
-        { id: 'y6-chan-2', code: 'MA3-CHAN-01', title: 'Small and large trials: Conduct chance experiments with both small and large numbers of trials; record systematically' },
-        { id: 'y6-chan-3', code: 'MA3-CHAN-01', title: 'Observed vs expected: Compare observed frequencies of outcomes with expected theoretical results; use proportional reasoning' }
+        { id: 'y6-16a', code: '16A', title: 'Finding an unknown', page: 372 },
+        { id: 'y6-16b', code: '16B', title: 'Pronumerals', page: 374 },
+        { id: 'y6-16c', code: '16C', title: 'Number patterns', page: 379 }
+      ]
+    },
+    {
+      id: 'y6-17',
+      title: 'Symmetry and transformation',
+      modules: 2,
+      topics: [
+        { id: 'y6-17a', code: '17A', title: 'Symmetry of two-dimensional shapes', page: 384 },
+        { id: 'y6-17b', code: '17B', title: 'Transformation and tessellation', page: 386 }
       ]
     }
   ],
@@ -2438,7 +2521,9 @@ export const CURRICULUM_DATA = {
           { id: 'y11a-13A', code: '13A', title: 'Random variables and frequency tables' },
           { id: 'y11a-13B', code: '13B', title: 'Cumulative frequency' },
           { id: 'y11a-13C', code: '13C', title: 'Grouped data' },
-          { id: 'y11a-13-13d', code: '13D', title: 'Review' }
+          { id: 'y11a-13D', code: '13D', title: 'Scatterplots and correlation' },
+          { id: 'y11a-13E', code: '13E', title: 'Least-squares regression' },
+          { id: 'y11a-13-13d', code: '13F', title: 'Review' }
         ]
       }
     ],
@@ -2708,11 +2793,12 @@ export const CURRICULUM_DATA = {
       { id: 'y12s-1', title: 'Financial Maths: Annuities', modules: 10 },
       { id: 'y12s-2', title: 'Statistical Analysis', modules: 12 }
     ],
+    // CambridgeMATHS NSW Stage 6 Mathematics Advanced Year 12, 2nd edition (2026) — see utils/advY12Renumber.
     'Advanced': [
       {
         id: 'y12a-1',
         title: 'Chapter 1: Sequences and series',
-        modules: 10,
+        modules: 9,
         topics: [
           { id: 'y12a-1A', code: '1A', title: 'Sequences and how to specify them' },
           { id: 'y12a-1B', code: '1B', title: 'Arithmetic sequences' },
@@ -2723,76 +2809,68 @@ export const CURRICULUM_DATA = {
           { id: 'y12a-1G', code: '1G', title: 'Summing a geometric series' },
           { id: 'y12a-1H', code: '1H', title: 'The limiting sum of a geometric series' },
           { id: 'y12a-1I', code: '1I', title: 'Recurring decimals and geometric series' },
-          { id: 'y12a-1j', code: '1J', title: 'Revision' }
+          { id: 'y12a-1R', code: '1R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-2',
-        title: 'Chapter 2: Graphs and equations',
-        modules: 10,
+        title: 'Chapter 2: Curve-sketching using the derivative',
+        modules: 9,
         topics: [
-          { id: 'y12a-2A', code: '2A', title: 'The sign of a function' },
-          { id: 'y12a-2B', code: '2B', title: 'Vertical and horizontal asymptotes' },
-          { id: 'y12a-2C', code: '2C', title: 'A curve-sketching menu' },
-          { id: 'y12a-2D', code: '2D', title: 'Solving inequations' },
-          { id: 'y12a-2E', code: '2E', title: 'Using graphs to solve equations and inequations' },
-          { id: 'y12a-2F', code: '2F', title: 'Review of translations and reflections' },
-          { id: 'y12a-2G', code: '2G', title: 'Dilations' },
-          { id: 'y12a-2H', code: '2H', title: 'Combinations of transformations' },
-          { id: 'y12a-2I', code: '2I', title: 'Trigonometric graphs' },
-          { id: 'y12a-2-2j', code: '2J', title: 'Review' }
+          { id: 'y12a-2A', code: '2A', title: 'Increasing, decreasing, and stationary at a point' },
+          { id: 'y12a-2B', code: '2B', title: 'Stationary points and turning points' },
+          { id: 'y12a-2C', code: '2C', title: 'Second and higher derivatives' },
+          { id: 'y12a-2D', code: '2D', title: 'Concavity and points of inflection' },
+          { id: 'y12a-2E', code: '2E', title: 'Systematic curve sketching with the derivative' },
+          { id: 'y12a-2F', code: '2F', title: 'Global maximum and minimum' },
+          { id: 'y12a-2G', code: '2G', title: 'Review of continuity and differentiability' },
+          { id: 'y12a-2H', code: '2H', title: 'Applications of maximisation and minimisation' },
+          { id: 'y12a-2I', code: '2I', title: 'Primitive functions' },
+          { id: 'y12a-2R', code: '2R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-3',
-        title: 'Chapter 3: Curve-sketching using the derivative',
-        modules: 9,
+        title: 'Chapter 3: Integration',
+        modules: 8,
         topics: [
-          { id: 'y12a-3A', code: '3A', title: 'Increasing, decreasing and stationary at a point' },
-          { id: 'y12a-3B', code: '3B', title: 'Stationary points and turning points' },
-          { id: 'y12a-3C', code: '3C', title: 'Second and higher derivatives' },
-          { id: 'y12a-3D', code: '3D', title: 'Concavity and points of inflection' },
-          { id: 'y12a-3E', code: '3E', title: 'Systematic curve sketching with the derivative' },
-          { id: 'y12a-3F', code: '3F', title: 'Global maximum and minimum' },
-          { id: 'y12a-3G', code: '3G', title: 'Applications of maximisation and minimisation' },
-          { id: 'y12a-3H', code: '3H', title: 'Primitive functions' },
-          { id: 'y12a-3I', code: '3I', title: 'Chapter review exercise' }
+          { id: 'y12a-3A', code: '3A', title: 'Areas and the definite integral' },
+          { id: 'y12a-3B', code: '3B', title: 'The fundamental theorem of calculus' },
+          { id: 'y12a-3C', code: '3C', title: 'The definite integral and its properties' },
+          { id: 'y12a-3D', code: '3D', title: 'Challenge — proving the fundamental theorem' },
+          { id: 'y12a-3E', code: '3E', title: 'The indefinite integral' },
+          { id: 'y12a-3F', code: '3F', title: 'Finding areas by integration' },
+          { id: 'y12a-3G', code: '3G', title: 'The trapezoidal rule' },
+          { id: 'y12a-3H', code: '3H', title: 'The reverse chain rule' },
+          { id: 'y12a-3R', code: '3R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-4',
-        title: 'Chapter 4: Integration',
-        modules: 10,
+        title: 'Chapter 4: Exponential functions',
+        modules: 6,
         topics: [
-          { id: 'y12a-4A', code: '4A', title: 'Areas and the definite integral' },
-          { id: 'y12a-4B', code: '4B', title: 'The fundamental theorem of calculus' },
-          { id: 'y12a-4C', code: '4C', title: 'The definite integral and its properties' },
-          { id: 'y12a-4D', code: '4D', title: 'Challenge – proving the fundamental theorem' },
-          { id: 'y12a-4E', code: '4E', title: 'The indefinite integral' },
-          { id: 'y12a-4F', code: '4F', title: 'Finding areas by integration' },
-          { id: 'y12a-4G', code: '4G', title: 'Areas of compound regions' },
-          { id: 'y12a-4H', code: '4H', title: 'The trapezoidal rule' },
-          { id: 'y12a-4I', code: '4I', title: 'The reverse chain rule' },
-          { id: 'y12a-4-4j', code: '4J', title: 'Review' }
+          { id: 'y12a-4A', code: '4A', title: 'Review of the exponential function base e' },
+          { id: 'y12a-4B', code: '4B', title: 'Differentiation involving exponential functions' },
+          { id: 'y12a-4C', code: '4C', title: 'Applications of differentiation' },
+          { id: 'y12a-4D', code: '4D', title: 'Integration involving exponential functions' },
+          { id: 'y12a-4E', code: '4E', title: 'Applications of integration' },
+          { id: 'y12a-4F', code: '4F', title: 'Exponential functions with other bases' },
+          { id: 'y12a-4R', code: '4R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-5',
-        title: 'Chapter 5: The exponential and logarithmic functions',
-        modules: 12,
+        title: 'Chapter 5: Logarithmic functions',
+        modules: 6,
         topics: [
-          { id: 'y12a-5A', code: '5A', title: 'Review of exponential functions base e' },
-          { id: 'y12a-5B', code: '5B', title: 'Differentiation of exponential functions' },
+          { id: 'y12a-5A', code: '5A', title: 'Review of the logarithmic function base e' },
+          { id: 'y12a-5B', code: '5B', title: 'Differentiation involving logarithmic functions' },
           { id: 'y12a-5C', code: '5C', title: 'Applications of differentiation' },
-          { id: 'y12a-5D', code: '5D', title: 'Integration of exponential functions' },
+          { id: 'y12a-5D', code: '5D', title: 'Integration involving reciprocal functions' },
           { id: 'y12a-5E', code: '5E', title: 'Applications of integration' },
-          { id: 'y12a-5F', code: '5F', title: 'Review of logarithmic functions' },
-          { id: 'y12a-5G', code: '5G', title: 'Differentiation of logarithmic functions' },
-          { id: 'y12a-5H', code: '5H', title: 'Applications of differentiation of loge x' },
-          { id: 'y12a-5I', code: '5I', title: 'Integration of the reciprocal function' },
-          { id: 'y12a-5J', code: '5J', title: 'Applications of integration of 1 / x' },
-          { id: 'y12a-5K', code: '5K', title: 'Calculus with other bases' },
-          { id: 'y12a-5L', code: '5L', title: 'Chapter 5 Revision' }
+          { id: 'y12a-5F', code: '5F', title: 'Calculus with logarithms to other bases' },
+          { id: 'y12a-5R', code: '5R', title: 'Chapter Review Exercise' }
         ]
       },
       {
@@ -2800,26 +2878,26 @@ export const CURRICULUM_DATA = {
         title: 'Chapter 6: The trigonometric functions',
         modules: 6,
         topics: [
-          { id: 'y12a-6A', code: '6A', title: 'The behaviour of sin x near the origin' },
-          { id: 'y12a-6B', code: '6B', title: 'Differentiating the trigonometric functions' },
+          { id: 'y12a-6A', code: '6A', title: 'Trigonometric graphs and modelling' },
+          { id: 'y12a-6B', code: '6B', title: 'Differentiation with trigonometric functions' },
           { id: 'y12a-6C', code: '6C', title: 'Applications of differentiation' },
-          { id: 'y12a-6D', code: '6D', title: 'Integrating the trigonometric functions' },
+          { id: 'y12a-6D', code: '6D', title: 'Integration with trigonometric functions' },
           { id: 'y12a-6E', code: '6E', title: 'Applications of integration' },
-          { id: 'y12a-6-6f', code: '6F', title: 'Review' }
+          { id: 'y12a-6F', code: '6F', title: 'Challenge — The derivative of sin x is cos x' },
+          { id: 'y12a-6R', code: '6R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-7',
         title: 'Chapter 7: Motion and rates',
-        modules: 7,
+        modules: 5,
         topics: [
-          { id: 'y12a-7A', code: '7A', title: 'Average velocity and speed' },
-          { id: 'y12a-7B', code: '7B', title: 'Velocity and acceleration as derivatives' },
-          { id: 'y12a-7C', code: '7C', title: 'Integrating with respect to time' },
-          { id: 'y12a-7D', code: '7D', title: 'Rates and differentiation' },
-          { id: 'y12a-7E', code: '7E', title: 'Rates and integration' },
-          { id: 'y12a-7F', code: '7F', title: 'Exponential growth and decay' },
-          { id: 'y12a-7-7g', code: '7G', title: 'Review' }
+          { id: 'y12a-7A', code: '7A', title: 'Motion review plus acceleration' },
+          { id: 'y12a-7B', code: '7B', title: 'Motion and integration' },
+          { id: 'y12a-7C', code: '7C', title: 'Rates and differentiation' },
+          { id: 'y12a-7D', code: '7D', title: 'Rates and integration' },
+          { id: 'y12a-7E', code: '7E', title: 'Exponential growth and decay' },
+          { id: 'y12a-7R', code: '7R', title: 'Chapter Review Exercise' }
         ]
       },
       {
@@ -2832,39 +2910,37 @@ export const CURRICULUM_DATA = {
           { id: 'y12a-8C', code: '8C', title: 'Simple and compound interest' },
           { id: 'y12a-8D', code: '8D', title: 'Investing money by regular instalments' },
           { id: 'y12a-8E', code: '8E', title: 'Paying off a loan' },
-          { id: 'y12a-8F', code: '8F', title: 'Chapter review exercise' }
+          { id: 'y12a-8F', code: '8F', title: 'The pension from a super fund or annuity' },
+          { id: 'y12a-8R', code: '8R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-9',
-        title: 'Chapter 9: Displaying and interpreting data',
-        modules: 7,
+        title: 'Chapter 9: Discrete probability distributions',
+        modules: 3,
         topics: [
-          { id: 'y12a-9A', code: '9A', title: 'Displaying data' },
-          { id: 'y12a-9B', code: '9B', title: 'Grouped data and histograms' },
-          { id: 'y12a-9C', code: '9C', title: 'Quartiles and interquartile range' },
-          { id: 'y12a-9D', code: '9D', title: 'Bivariate data' },
-          { id: 'y12a-9E', code: '9E', title: 'Formulae for correlation and regression' },
-          { id: 'y12a-9F', code: '9F', title: 'Using technology with bivariate data' },
-          { id: 'y12a-9-9g', code: '9G', title: 'Review' }
+          { id: 'y12a-9A', code: '9A', title: 'The language of probability distributions' },
+          { id: 'y12a-9B', code: '9B', title: 'Mean or expected value' },
+          { id: 'y12a-9C', code: '9C', title: 'Variance and standard deviation' },
+          { id: 'y12a-9R', code: '9R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12a-10',
         title: 'Chapter 10: Continuous probability distributions',
-        modules: 8,
+        modules: 6,
         topics: [
-          { id: 'y12a-10A', code: '10A', title: 'Relative frequency' },
+          { id: 'y12a-10A', code: '10A', title: 'Cumulative frequency and grouping' },
           { id: 'y12a-10B', code: '10B', title: 'Continuous distributions' },
           { id: 'y12a-10C', code: '10C', title: 'Mean and variance of a distribution' },
           { id: 'y12a-10D', code: '10D', title: 'The standard normal distribution' },
           { id: 'y12a-10E', code: '10E', title: 'General normal distributions' },
           { id: 'y12a-10F', code: '10F', title: 'Applications of the normal distribution' },
-          { id: 'y12a-10G', code: '10G', title: 'Investigations using the normal distribution' },
-          { id: 'y12a-10-10h', code: '10H', title: 'Review' }
+          { id: 'y12a-10R', code: '10R', title: 'Chapter Review Exercise' }
         ]
       }
     ],
+    // CambridgeMATHS NSW Stage 6 Mathematics Extension 1 Year 12, 2nd edition (2026) — see utils/ext1Y12Renumber.
     'Extension 1': [
       {
         id: 'y12e1-1',
@@ -2880,7 +2956,7 @@ export const CURRICULUM_DATA = {
           { id: 'y12e1-1G', code: '1G', title: 'Summing a geometric series' },
           { id: 'y12e1-1H', code: '1H', title: 'The limiting sum of a geometric series' },
           { id: 'y12e1-1I', code: '1I', title: 'Recurring decimals and geometric series' },
-          { id: 'y12e1-1-1j', code: '1J', title: 'Review' }
+          { id: 'y12e1-1R', code: '1R', title: 'Chapter Review Exercise' }
         ]
       },
       {
@@ -2890,222 +2966,227 @@ export const CURRICULUM_DATA = {
         topics: [
           { id: 'y12e1-2A', code: '2A', title: 'Using mathematical induction for series' },
           { id: 'y12e1-2B', code: '2B', title: 'Proving divisibility by mathematical induction' },
-          { id: 'y12e1-2-2c', code: '2C', title: 'Review' }
+          { id: 'y12e1-2R', code: '2R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-3',
-        title: 'Chapter 3: Graphs and equations',
-        modules: 10,
+        title: 'Chapter 3: Curve-sketching using the derivative',
+        modules: 11,
         topics: [
-          { id: 'y12e1-3A', code: '3A', title: 'The sign of a function' },
-          { id: 'y12e1-3B', code: '3B', title: 'Vertical and horizontal asymptotes' },
-          { id: 'y12e1-3C', code: '3C', title: 'A curve-sketching menu' },
-          { id: 'y12e1-3D', code: '3D', title: 'Solving inequations' },
-          { id: 'y12e1-3E', code: '3E', title: 'Using graphs to solve equations and inequations' },
-          { id: 'y12e1-3F', code: '3F', title: 'Regions in the coordinate plane' },
-          { id: 'y12e1-3G', code: '3G', title: 'Review of translations and reflections' },
-          { id: 'y12e1-3H', code: '3H', title: 'Dilations' },
-          { id: 'y12e1-3I', code: '3I', title: 'Combinations of transformations' },
-          { id: 'y12e1-3J', code: '3J', title: 'Trigonometric graphs' },
-          { id: 'y12e1-3-3k', code: '3K', title: 'Review' }
+          { id: 'y12e1-3A', code: '3A', title: 'Increasing, decreasing, and stationary at a point' },
+          { id: 'y12e1-3B', code: '3B', title: 'Stationary points and turning points' },
+          { id: 'y12e1-3C', code: '3C', title: 'Some less familiar curves' },
+          { id: 'y12e1-3D', code: '3D', title: 'Second and higher derivatives' },
+          { id: 'y12e1-3E', code: '3E', title: 'Concavity and points of inflection' },
+          { id: 'y12e1-3F', code: '3F', title: 'Systematic curve sketching with the derivative' },
+          { id: 'y12e1-3G', code: '3G', title: 'Global maximum and minimum' },
+          { id: 'y12e1-3H', code: '3H', title: 'Review of continuity and differentiability' },
+          { id: 'y12e1-3I', code: '3I', title: 'Applications of maximisation and minimisation' },
+          { id: 'y12e1-3J', code: '3J', title: 'Maximisation and minimisation in geometry' },
+          { id: 'y12e1-3K', code: '3K', title: 'Primitive functions' },
+          { id: 'y12e1-3R', code: '3R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-4',
-        title: 'Chapter 4: Curve-sketching using the derivative',
-        modules: 10,
+        title: 'Chapter 4: Integration',
+        modules: 9,
         topics: [
-          { id: 'y12e1-4A', code: '4A', title: 'Increasing, decreasing and stationary at a point' },
-          { id: 'y12e1-4B', code: '4B', title: 'Stationary points and turning points' },
-          { id: 'y12e1-4C', code: '4C', title: 'Some less familiar curves' },
-          { id: 'y12e1-4D', code: '4D', title: 'Second and higher derivatives' },
-          { id: 'y12e1-4E', code: '4E', title: 'Concavity and points of inflection' },
-          { id: 'y12e1-4F', code: '4F', title: 'Systematic curve sketching with the derivative' },
-          { id: 'y12e1-4G', code: '4G', title: 'Global maximum and minimum' },
-          { id: 'y12e1-4H', code: '4H', title: 'Applications of maximisation and minimisation' },
-          { id: 'y12e1-4I', code: '4I', title: 'Maximisation and minimisation in geometry' },
-          { id: 'y12e1-4J', code: '4J', title: 'Primitive functions' },
-          { id: 'y12e1-4-4k', code: '4K', title: 'Review' }
+          { id: 'y12e1-4A', code: '4A', title: 'Areas and the definite integral' },
+          { id: 'y12e1-4B', code: '4B', title: 'The fundamental theorem of calculus' },
+          { id: 'y12e1-4C', code: '4C', title: 'The definite integral and its properties' },
+          { id: 'y12e1-4D', code: '4D', title: 'Proving the fundamental theorem' },
+          { id: 'y12e1-4E', code: '4E', title: 'The indefinite integral' },
+          { id: 'y12e1-4F', code: '4F', title: 'Finding areas by integration' },
+          { id: 'y12e1-4G', code: '4G', title: 'Areas of compound regions' },
+          { id: 'y12e1-4H', code: '4H', title: 'The trapezoidal rule' },
+          { id: 'y12e1-4I', code: '4I', title: 'The reverse chain rule' },
+          { id: 'y12e1-4R', code: '4R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-5',
-        title: 'Chapter 5: Integration',
-        modules: 9,
+        title: 'Chapter 5: Exponential functions',
+        modules: 6,
         topics: [
-          { id: 'y12e1-5A', code: '5A', title: 'Areas and the definite integral' },
-          { id: 'y12e1-5B', code: '5B', title: 'The fundamental theorem of calculus' },
-          { id: 'y12e1-5C', code: '5C', title: 'The definite integral and its properties' },
-          { id: 'y12e1-5D', code: '5D', title: 'Proving the fundamental theorem' },
-          { id: 'y12e1-5E', code: '5E', title: 'The indefinite integral' },
-          { id: 'y12e1-5F', code: '5F', title: 'Finding areas by integration' },
-          { id: 'y12e1-5G', code: '5G', title: 'Areas of compound regions' },
-          { id: 'y12e1-5H', code: '5H', title: 'The trapezoidal rule' },
-          { id: 'y12e1-5I', code: '5I', title: 'The reverse chain rule' },
-          { id: 'y12e1-5-5j', code: '5J', title: 'Review' }
+          { id: 'y12e1-5A', code: '5A', title: 'Review of the exponential function base e' },
+          { id: 'y12e1-5B', code: '5B', title: 'Differentiation involving exponential functions' },
+          { id: 'y12e1-5C', code: '5C', title: 'Applications of differentiation' },
+          { id: 'y12e1-5D', code: '5D', title: 'Integration involving exponential functions' },
+          { id: 'y12e1-5E', code: '5E', title: 'Applications of integration' },
+          { id: 'y12e1-5F', code: '5F', title: 'Exponential functions with other bases' },
+          { id: 'y12e1-5R', code: '5R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-6',
-        title: 'Chapter 6: The exponential and logarithmic functions',
-        modules: 11,
+        title: 'Chapter 6: Logarithmic functions',
+        modules: 6,
         topics: [
-          { id: 'y12e1-6A', code: '6A', title: 'Review of exponential functions base e' },
-          { id: 'y12e1-6B', code: '6B', title: 'Differentiation of exponential functions' },
+          { id: 'y12e1-6A', code: '6A', title: 'Review of the logarithmic function base e' },
+          { id: 'y12e1-6B', code: '6B', title: 'Differentiation involving logarithmic functions' },
           { id: 'y12e1-6C', code: '6C', title: 'Applications of differentiation' },
-          { id: 'y12e1-6D', code: '6D', title: 'Integration of exponential functions' },
+          { id: 'y12e1-6D', code: '6D', title: 'Integration involving reciprocal functions' },
           { id: 'y12e1-6E', code: '6E', title: 'Applications of integration' },
-          { id: 'y12e1-6F', code: '6F', title: 'Review of logarithmic functions' },
-          { id: 'y12e1-6G', code: '6G', title: 'Differentiation of logarithmic functions' },
-          { id: 'y12e1-6H', code: '6H', title: 'Applications of differentiation of log_e x' },
-          { id: 'y12e1-6I', code: '6I', title: 'Integration of the reciprocal function' },
-          { id: 'y12e1-6J', code: '6J', title: 'Applications of integration of 1/x' },
-          { id: 'y12e1-6K', code: '6K', title: 'Calculus with other bases' },
-          { id: 'y12e1-6-6l', code: '6L', title: 'Review' }
+          { id: 'y12e1-6F', code: '6F', title: 'Calculus with logarithms to other bases' },
+          { id: 'y12e1-6R', code: '6R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-7',
         title: 'Chapter 7: The trigonometric functions',
-        modules: 5,
+        modules: 6,
         topics: [
-          { id: 'y12e1-7A', code: '7A', title: 'The behaviour of sin x near the origin' },
-          { id: 'y12e1-7B', code: '7B', title: 'Differentiating the trigonometric functions' },
+          { id: 'y12e1-7A', code: '7A', title: 'Trigonometric graphs and modelling' },
+          { id: 'y12e1-7B', code: '7B', title: 'Differentiation with trigonometric functions' },
           { id: 'y12e1-7C', code: '7C', title: 'Applications of differentiation' },
-          { id: 'y12e1-7D', code: '7D', title: 'Integrating the trigonometric functions' },
+          { id: 'y12e1-7D', code: '7D', title: 'Integration with trigonometric functions' },
           { id: 'y12e1-7E', code: '7E', title: 'Applications of integration' },
-          { id: 'y12e1-7-7f', code: '7F', title: 'Review' }
+          { id: 'y12e1-7F', code: '7F', title: 'Proving that the derivative of sin x is cos x' },
+          { id: 'y12e1-7R', code: '7R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-8',
-        title: 'Chapter 8: Vectors',
-        modules: 6,
+        title: 'Chapter 8: Motion and rates',
+        modules: 5,
         topics: [
-          { id: 'y12e1-8A', code: '8A', title: 'Directed intervals and vectors' },
-          { id: 'y12e1-8B', code: '8B', title: 'Components and column vectors' },
-          { id: 'y12e1-8C', code: '8C', title: 'The dot product (or scalar product)' },
-          { id: 'y12e1-8D', code: '8D', title: 'Geometric problems' },
-          { id: 'y12e1-8E', code: '8E', title: 'Projections' },
-          { id: 'y12e1-8F', code: '8F', title: 'Applications to physical situations' },
-          { id: 'y12e1-8-8g', code: '8G', title: 'Review' }
+          { id: 'y12e1-8A', code: '8A', title: 'Motion review plus acceleration' },
+          { id: 'y12e1-8B', code: '8B', title: 'Motion and integration' },
+          { id: 'y12e1-8C', code: '8C', title: 'Rates and differentiation' },
+          { id: 'y12e1-8D', code: '8D', title: 'Rates and integration' },
+          { id: 'y12e1-8E', code: '8E', title: 'Exponential growth and decay' },
+          { id: 'y12e1-8R', code: '8R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-9',
-        title: 'Chapter 9: Motion and rates',
-        modules: 6,
+        title: 'Chapter 9: Vectors',
+        modules: 7,
         topics: [
-          { id: 'y12e1-9A', code: '9A', title: 'Average velocity and speed' },
-          { id: 'y12e1-9B', code: '9B', title: 'Velocity and acceleration as derivatives' },
-          { id: 'y12e1-9C', code: '9C', title: 'Integrating with respect to time' },
-          { id: 'y12e1-9D', code: '9D', title: 'Rates and differentiation' },
-          { id: 'y12e1-9E', code: '9E', title: 'Review of related rates' },
-          { id: 'y12e1-9F', code: '9F', title: 'Rates and integration' },
-          { id: 'y12e1-9-9g', code: '9G', title: 'Review' }
+          { id: 'y12e1-9A', code: '9A', title: 'Directed line segments and vectors' },
+          { id: 'y12e1-9B', code: '9B', title: 'Components and column vectors' },
+          { id: 'y12e1-9C', code: '9C', title: 'The dot product (or scalar product)' },
+          { id: 'y12e1-9D', code: '9D', title: 'Coordinates in 3-dimensional space' },
+          { id: 'y12e1-9E', code: '9E', title: 'Vectors in three dimensions' },
+          { id: 'y12e1-9F', code: '9F', title: 'The dot product in 3-dimensional space' },
+          { id: 'y12e1-9G', code: '9G', title: 'Projections' },
+          { id: 'y12e1-9R', code: '9R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-10',
-        title: 'Chapter 10: Projectile motion',
-        modules: 2,
+        title: 'Chapter 10: Vectors and motion',
+        modules: 5,
         topics: [
-          { id: 'y12e1-10A', code: '10A', title: 'Projectile motion — the time equations' },
-          { id: 'y12e1-10B', code: '10B', title: 'Projectile motion — the equation of path' },
-          { id: 'y12e1-10-10c', code: '10C', title: 'Review' }
+          { id: 'y12e1-10A', code: '10A', title: 'Displacement and velocity with vectors' },
+          { id: 'y12e1-10B', code: '10B', title: 'Calculus and acceleration with vectors' },
+          { id: 'y12e1-10C', code: '10C', title: 'Resultants and relative velocity' },
+          { id: 'y12e1-10D', code: '10D', title: 'Projectile motion — the time equations' },
+          { id: 'y12e1-10E', code: '10E', title: 'Projectile motion — the equation of path' },
+          { id: 'y12e1-10R', code: '10R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-11',
-        title: 'Chapter 11: Trigonometric equations',
-        modules: 3,
+        title: 'Chapter 11: Inverse trigonometric functions',
+        modules: 2,
         topics: [
-          { id: 'y12e1-11A', code: '11A', title: 'Equations involving compound angles' },
-          { id: 'y12e1-11B', code: '11B', title: 'The sum of sine and cosine functions' },
-          { id: 'y12e1-11C', code: '11C', title: 'Using the t-formula to solve equations' },
-          { id: 'y12e1-11-11d', code: '11D', title: 'Review' }
+          { id: 'y12e1-11A', code: '11A', title: 'Defining the inverse trigonometric functions' },
+          { id: 'y12e1-11B', code: '11B', title: 'Graphs involving inverse trigonometric functions' },
+          { id: 'y12e1-11R', code: '11R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-12',
-        title: 'Chapter 12: Further calculus',
-        modules: 6,
+        title: 'Chapter 12: Further calculus skills',
+        modules: 7,
         topics: [
-          { id: 'y12e1-12A', code: '12A', title: 'Inverse trigonometric functions — differentiating' },
-          { id: 'y12e1-12B', code: '12B', title: 'Inverse trigonometric functions — integrating' },
-          { id: 'y12e1-12C', code: '12C', title: 'Further trigonometric integrals' },
-          { id: 'y12e1-12D', code: '12D', title: 'Integration by substitution' },
-          { id: 'y12e1-12E', code: '12E', title: 'Further integration by substitution' },
-          { id: 'y12e1-12F', code: '12F', title: 'Volumes of rotation' },
-          { id: 'y12e1-12-12g', code: '12G', title: 'Review' }
+          { id: 'y12e1-12A', code: '12A', title: 'Parametric differentiation' },
+          { id: 'y12e1-12B', code: '12B', title: 'Differentiating inverse functions' },
+          { id: 'y12e1-12C', code: '12C', title: 'Differentiating inverse trigonometric functions' },
+          { id: 'y12e1-12D', code: '12D', title: 'Integration using inverse trigonometric functions' },
+          { id: 'y12e1-12E', code: '12E', title: 'Integration by substitution' },
+          { id: 'y12e1-12F', code: '12F', title: 'Further integration by substitution' },
+          { id: 'y12e1-12G', code: '12G', title: 'Further trigonometric integrals' },
+          { id: 'y12e1-12R', code: '12R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-13',
-        title: 'Chapter 13: Differential equations',
+        title: 'Chapter 13: Further applications of calculus',
         modules: 5,
         topics: [
-          { id: 'y12e1-13A', code: '13A', title: 'Differential equations' },
-          { id: 'y12e1-13B', code: '13B', title: 'Slope fields' },
-          { id: 'y12e1-13C', code: '13C', title: 'Separable differentiable equations' },
-          { id: 'y12e1-13D', code: '13D', title: 'y\' = g(y) and the logistic equation' },
-          { id: 'y12e1-13E', code: '13E', title: 'Applications of differential equations' },
-          { id: 'y12e1-13-13f', code: '13F', title: 'Review' }
+          { id: 'y12e1-13A', code: '13A', title: 'Review of sketching polynomials' },
+          { id: 'y12e1-13B', code: '13B', title: 'Testing polynomial zeroes for multiplicity' },
+          { id: 'y12e1-13C', code: '13C', title: 'Related rates' },
+          { id: 'y12e1-13D', code: '13D', title: 'Modified exponential growth and decay' },
+          { id: 'y12e1-13E', code: '13E', title: 'Volumes of rotation' },
+          { id: 'y12e1-13R', code: '13R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-14',
-        title: 'Chapter 14: Series and finance',
+        title: 'Chapter 14: Differential equations',
         modules: 5,
         topics: [
-          { id: 'y12e1-14A', code: '14A', title: 'Applications of APs and GPs' },
-          { id: 'y12e1-14B', code: '14B', title: 'The use of logarithms with GPs' },
-          { id: 'y12e1-14C', code: '14C', title: 'Simple and compound interest' },
-          { id: 'y12e1-14D', code: '14D', title: 'Investing money by regular instalments' },
-          { id: 'y12e1-14E', code: '14E', title: 'Paying off a loan' },
-          { id: 'y12e1-14-14f', code: '14F', title: 'Review' }
+          { id: 'y12e1-14A', code: '14A', title: 'Differential equations' },
+          { id: 'y12e1-14B', code: '14B', title: 'Slope fields' },
+          { id: 'y12e1-14C', code: '14C', title: 'Separable differential equations' },
+          { id: 'y12e1-14D', code: '14D', title: 'y\' = g(y) and logistic DEs' },
+          { id: 'y12e1-14E', code: '14E', title: 'Applications of differential equations' },
+          { id: 'y12e1-14R', code: '14R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-15',
-        title: 'Chapter 15: Displaying and interpreting data',
+        title: 'Chapter 15: Series and finance',
         modules: 6,
         topics: [
-          { id: 'y12e1-15A', code: '15A', title: 'Displaying data' },
-          { id: 'y12e1-15B', code: '15B', title: 'Grouped data and histograms' },
-          { id: 'y12e1-15C', code: '15C', title: 'Quartiles and interquartile range' },
-          { id: 'y12e1-15D', code: '15D', title: 'Bivariate data' },
-          { id: 'y12e1-15E', code: '15E', title: 'Formulae for correlation and regression' },
-          { id: 'y12e1-15F', code: '15F', title: 'Using technology with bivariate data' },
-          { id: 'y12e1-15-15g', code: '15G', title: 'Review' }
+          { id: 'y12e1-15A', code: '15A', title: 'Applications of APs and GPs' },
+          { id: 'y12e1-15B', code: '15B', title: 'The use of logarithms with GPs' },
+          { id: 'y12e1-15C', code: '15C', title: 'Simple and compound interest' },
+          { id: 'y12e1-15D', code: '15D', title: 'Investing money by regular instalments' },
+          { id: 'y12e1-15E', code: '15E', title: 'Paying off a loan' },
+          { id: 'y12e1-15F', code: '15F', title: 'The pension from a super fund or annuity' },
+          { id: 'y12e1-15R', code: '15R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-16',
-        title: 'Chapter 16: Continuous probability distributions',
-        modules: 7,
+        title: 'Chapter 16: Discrete probability distributions',
+        modules: 3,
         topics: [
-          { id: 'y12e1-16A', code: '16A', title: 'Relative frequency' },
-          { id: 'y12e1-16B', code: '16B', title: 'Continuous distributions' },
-          { id: 'y12e1-16C', code: '16C', title: 'Mean and variance of a distribution' },
-          { id: 'y12e1-16D', code: '16D', title: 'The standard normal distribution' },
-          { id: 'y12e1-16E', code: '16E', title: 'General normal distributions' },
-          { id: 'y12e1-16F', code: '16F', title: 'Applications of the normal distribution' },
-          { id: 'y12e1-16G', code: '16G', title: 'Investigations using the normal distribution' },
-          { id: 'y12e1-16-16h', code: '16H', title: 'Review' }
+          { id: 'y12e1-16A', code: '16A', title: 'The language of probability distributions' },
+          { id: 'y12e1-16B', code: '16B', title: 'Mean or expected value' },
+          { id: 'y12e1-16C', code: '16C', title: 'Variance and standard deviation' },
+          { id: 'y12e1-16R', code: '16R', title: 'Chapter Review Exercise' }
         ]
       },
       {
         id: 'y12e1-17',
-        title: 'Chapter 17: Binomial distributions',
-        modules: 4,
+        title: 'Chapter 17: Continuous probability distributions',
+        modules: 6,
         topics: [
-          { id: 'y12e1-17A', code: '17A', title: 'Binomial probability' },
-          { id: 'y12e1-17B', code: '17B', title: 'Binomial distributions' },
-          { id: 'y12e1-17C', code: '17C', title: 'Normal approximations to a binomial' },
-          { id: 'y12e1-17D', code: '17D', title: 'Sample proportions' },
-          { id: 'y12e1-17-17e', code: '17E', title: 'Review' }
+          { id: 'y12e1-17A', code: '17A', title: 'Cumulative frequency and grouping' },
+          { id: 'y12e1-17B', code: '17B', title: 'Continuous distributions' },
+          { id: 'y12e1-17C', code: '17C', title: 'Mean and variance of a distribution' },
+          { id: 'y12e1-17D', code: '17D', title: 'The standard normal distribution' },
+          { id: 'y12e1-17E', code: '17E', title: 'General normal distributions' },
+          { id: 'y12e1-17F', code: '17F', title: 'Applications of the normal distribution' },
+          { id: 'y12e1-17R', code: '17R', title: 'Chapter Review Exercise' }
+        ]
+      },
+      {
+        id: 'y12e1-18',
+        title: 'Chapter 18: Binomial distributions and the central limit theorem',
+        modules: 3,
+        topics: [
+          { id: 'y12e1-18A', code: '18A', title: 'Binomial probability' },
+          { id: 'y12e1-18B', code: '18B', title: 'Binomial distributions' },
+          { id: 'y12e1-18C', code: '18C', title: 'The central limit theorem' },
+          { id: 'y12e1-18R', code: '18R', title: 'Chapter Review Exercise' }
         ]
       }
     ],
@@ -3217,17 +3298,23 @@ export const CURRICULUM_DATA = {
       }
     ],
   },
-  // Scholarship exam preparation — not a school year. One chapter per exam provider; each section of the
-  // exam is a topic (its own worksheet PDF, notes and homework link, set in the Curriculum editor).
+  // Special tests (shown to people as "Special tests", see trackLabel) — not a school year. One chapter per
+  // test; each section of the test is a topic (its own worksheet PDF, notes and homework link, set in the
+  // Curriculum editor). The chapter `sch-acer` is displayed as "Scholarship" and holds the ACER sections.
+  // The key stays 'Scholarship' because stored data (student assignments, content `year`) is keyed on it.
   // Assigned to a student like a year (EditStudentModal lists every key here).
   'Scholarship': [
     {
       id: 'sch-acer',
-      title: 'ACER',
+      title: 'Scholarship',
       topics: [
-        { id: 'sch-acer-reading', title: 'Reading and Viewing' },
-        { id: 'sch-acer-writing', title: 'Writing' },
-        { id: 'sch-acer-maths', title: 'Mathematics' },
+        { id: 'sch-acer-reading', title: 'ACER Reading and Viewing' },
+        { id: 'sch-acer-writing', title: 'ACER Writing' },
+        { id: 'sch-acer-maths', title: 'ACER Mathematics' },
+        { id: 'sch-acer-edutest-verbal', title: 'Edutest Verbal Reasoning' },
+        { id: 'sch-acer-edutest-numerical', title: 'Edutest Numerical Reasoning' },
+        { id: 'sch-acer-edutest-maths', title: 'Edutest Mathematics' },
+        { id: 'sch-acer-edutest-reading', title: 'Edutest Reading Comprehension' },
       ],
     },
     {
@@ -3246,7 +3333,12 @@ export const CURRICULUM_DATA = {
       topics: [
         { id: 'sch-oc-english', title: 'English' },
         { id: 'sch-oc-maths', title: 'Mathematics' },
+        { id: 'sch-oc-thinking', title: 'Thinking Skills' },
       ],
     },
   ],
 };
+
+/** What a year key is called on screen. Only the Scholarship key differs: the group is shown as "Special tests". */
+export const TRACK_LABELS = { Scholarship: 'Special tests' };
+export const trackLabel = (key) => TRACK_LABELS[key] || key;

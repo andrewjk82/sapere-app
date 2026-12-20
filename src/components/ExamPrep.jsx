@@ -1,10 +1,12 @@
+import { packReport } from '../utils/packReport';
+import { reporterName } from '../utils/avatarUtils';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   GraduationCap, Settings as SettingsIcon, Play, ArrowLeft, ArrowRight,
-  Lock, Trophy, Sparkles, Clock, Lightbulb, RotateCcw, ChevronRight, CheckCircle2, XCircle,
+  Lock, Trophy, Sparkles, Lightbulb, RotateCcw, ChevronRight, CheckCircle2, XCircle,
   Flag, BookmarkPlus, X, Target, PenLine, LayoutGrid, AlignJustify, BookOpen,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
@@ -34,8 +36,10 @@ const EXAM_QUICK_INSERTS = [
   { label: '\u2265', latex: '\\ge', title: 'Greater than or equal to' },
 ];
 import { db } from '../firebase/config';
-import { addDoc, collection, serverTimestamp } from 'firebase/firestore';
+import { collection, doc, serverTimestamp } from 'firebase/firestore';
+import { writeWithMedia } from '../utils/submissionMedia';
 import { getNoteCount, getDueCount } from '../utils/secretNote';
+import { takePlanStart } from '../utils/planStart';
 import SecretNoteView from './challenge/SecretNoteView';
 import WorkingOutCanvas from './WorkingOutCanvas';
 import LessonPlayer from './lessons/LessonPlayer';
@@ -155,14 +159,13 @@ const QuizView = ({
   onQuit,
   onReport,
   user,
+  profile,
 }) => {
   const [draft, setDraft] = useState(null);
   const [showHint, setShowHint] = useState(false);
   const [showFeedback, setShowFeedback] = useState(false);
   const [lastRes, setLastRes] = useState(null); // { userAnswer, correct, pending, ... }
   const [focusedBlank, setFocusedBlank] = useState(0);
-  const [timeLeft, setTimeLeft] = useState(0);
-  const [questionStartTime, setQuestionStartTime] = useState(null);
   const [showCanvas, setShowCanvas] = useState(true);
   const [isGraphPaper, setIsGraphPaper] = useState(false);
   const [advancing, setAdvancing] = useState(false);
@@ -202,9 +205,6 @@ const QuizView = ({
     setLastRes(null);
     setFocusedBlank(0);
     setAdvancing(false);
-    const limit = q.timeLimit || 120;
-    setTimeLeft(limit);
-    setQuestionStartTime(Date.now());
   }, [q?.id]);
 
   useEffect(() => { showFeedbackRef.current = showFeedback; }, [showFeedback]);
@@ -231,35 +231,6 @@ const QuizView = ({
       if (timeoutId != null) clearTimeout(timeoutId);
     };
   }, [showFeedback, q?.id]);
-
-  useEffect(() => {
-    if (!q || !questionStartTime || showFeedback) return;
-    const limit = (q?.timeLimit || 120) * 1000;
-    const endTime = questionStartTime + limit;
-    const timer = setInterval(() => {
-      if (showFeedbackRef.current) { clearInterval(timer); return; }
-      const remaining = Math.max(0, Math.ceil((endTime - Date.now()) / 1000));
-      setTimeLeft(remaining);
-      if (remaining <= 0) {
-        clearInterval(timer);
-        if (!showFeedbackRef.current) {
-          const timed = {
-            userAnswer: '',
-            correct: false,
-            questionId: q?.id,
-            topicId: q?.topicId,
-            topicTitle: q?.topicTitle,
-            timedOut: true,
-            pending: false,
-          };
-          setLastRes(timed);
-          setShowFeedback(true);
-          onAnswered?.(timed, q);
-        }
-      }
-    }, 200);
-    return () => clearInterval(timer);
-  }, [questionStartTime, showFeedback, q?.timeLimit, q?.id, onAnswered, q]);
 
   if (!q) return null;
 
@@ -304,7 +275,7 @@ const QuizView = ({
     if (needsTeacher && user?.uid) {
       const canvasDataUrl = answerImages[0] || null;
 
-      addDoc(collection(db, 'grading_queue'), {
+      writeWithMedia('grading_queue', doc(collection(db, 'grading_queue')), {
         userId: user.uid,
         userName: user.displayName || user.email || 'Student',
         userEmail: user.email || '',
@@ -314,7 +285,8 @@ const QuizView = ({
         questionType: q.type || 'short_answer',
         options: Array.isArray(q.options) ? q.options.map(o => typeof o === 'string' ? o : (o?.text || String(o))) : [],
         answerText: typeof userAnswer === 'string' ? userAnswer.trim() : null,
-        answerImage: canvasDataUrl,
+        // One copy only: every reader uses answerImages first (this doc is downloaded in full by the admin feed).
+        answerImage: answerImages.length ? null : canvasDataUrl,
         answerImages,
         hasDrawing: answerImages.length > 0,
         status: 'pending',
@@ -329,7 +301,7 @@ const QuizView = ({
       }).catch(err => console.warn('grading_queue write failed:', err));
       notifyTeacherPendingReview({
         studentId: user.uid,
-        studentName: user.displayName || user.email || 'Student',
+        studentName: reporterName(user, profile),
         studentEmail: user.email || '',
         questionText: q.question || q.text || '',
         challengeType: 'exam_prep',
@@ -407,43 +379,15 @@ const QuizView = ({
         >
           <Flag size={16} />
         </button>
-        <div style={{
-          display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', fontWeight: 800,
-          color: timeLeft <= 10 ? '#f43f5e' : timeLeft <= 30 ? '#f97316' : '#64748b',
-          background: timeLeft <= 10 ? '#fff1f2' : timeLeft <= 30 ? '#fff7ed' : '#fff',
-          padding: '6px 12px', borderRadius: '10px', boxShadow: '0 4px 12px rgba(0,0,0,0.03)',
-          transition: 'background 0.3s, color 0.3s',
-          minWidth: '70px', justifyContent: 'center',
-        }}>
-          <Clock size={14} /> {timeLeft}s
-        </div>
       </div>
     </div>
   );
-
-  const timeLimit = q?.timeLimit || 120;
-  const timerPct = Math.min(100, (timeLeft / timeLimit) * 100);
-  const timerBarColor = timeLeft <= 10 ? '#f43f5e' : timeLeft <= 30 ? '#f97316' : '#6366f1';
-  const timerGlow = timeLeft <= 10 ? 'rgba(244,63,94,0.35)' : timeLeft <= 30 ? 'rgba(249,115,22,0.25)' : 'transparent';
 
   const progressBar = (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
       {/* Deck mastery (correct-once questions / full pool) */}
       <div style={{ width: '100%', height: '3px', background: '#e2e8f0', borderRadius: '999px', overflow: 'hidden' }}>
         <div style={{ height: '100%', width: `${masteryPct}%`, background: '#a78bfa', borderRadius: '999px', transition: 'width 0.3s' }} />
-      </div>
-      {/* Timer bar */}
-      <div style={{ width: '100%', height: '5px', background: '#e2e8f0', borderRadius: '999px', overflow: 'visible' }}>
-        <motion.div
-          initial={false}
-          animate={{ width: `${timerPct}%`, backgroundColor: timerBarColor }}
-          transition={{ duration: 0.2 }}
-          style={{
-            height: '100%', borderRadius: '999px',
-            boxShadow: timeLeft <= 30 ? `0 0 8px 2px ${timerGlow}` : 'none',
-            transition: 'box-shadow 0.3s',
-          }}
-        />
       </div>
     </div>
   );
@@ -1144,7 +1088,7 @@ const ResultPanel = ({ result, onRestart, onExit, onReview, cumulativeAnalysis, 
       <button onClick={onExit} className="app-button" style={{ padding: '16px', borderRadius: '18px', background: '#fff', color: '#475569', fontWeight: 800, border: '1px solid #e2e8f0', display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: '8px' }}>
         <ArrowLeft size={16} /> Back to setup
       </button>
-      <button onClick={onRestart} className="app-button app-button--primary" style={{ padding: '16px', borderRadius: '18px', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: '8px' }}>
+      <button onClick={onRestart} className="app-button app-button--primary exam-prep-start" style={{ padding: '16px', borderRadius: '18px', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: '8px' }}>
         <Play size={16} /> Continue practice
       </button>
     </div>
@@ -1325,7 +1269,6 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
   }, []);
   const selectedChips = selection.chapters.map((id) => allChapters.find((c) => c.id === id)).filter(Boolean);
   const hasTopics = selectedChips.length > 0;
-  const today = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' });
 
   // Topics from pool analysis (deck progress + lifetime accuracy)
   const topicRows = useMemo(() => {
@@ -1370,7 +1313,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
   };
 
   return (
-    <div style={{ maxWidth: '960px', margin: '0 auto' }}>
+    <div style={{ width: '100%', minWidth: 0 }}>
       {/* Shared SVG gradients for rings */}
       <svg width={0} height={0} style={{ position: 'absolute', overflow: 'hidden' }} aria-hidden>
         <defs>
@@ -1383,24 +1326,10 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
       </svg>
 
       {/* ── Header ── */}
-      <div style={{
-        display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between',
-        gap: '16px', flexWrap: 'wrap', marginBottom: '22px',
-      }}>
-        <div>
-          <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7c3aed' }}>
-            Exam Prep
-          </div>
-          <h1 style={{
-            fontWeight: 800, fontSize: isNarrow ? '1.75rem' : '2rem', lineHeight: 1.15,
-            color: '#0f172a', margin: '6px 0 0', letterSpacing: '-0.03em',
-          }}>
-            Practice deck
-          </h1>
-        </div>
-        <div style={{ textAlign: isNarrow ? 'left' : 'right', fontSize: '0.8rem', color: '#94a3b8', fontWeight: 600, lineHeight: 1.5, paddingTop: '4px' }}>
-          <div>{today}</div>
-          <div>{stats.sessions || 0} session{(stats.sessions || 0) === 1 ? '' : 's'} · quit anytime</div>
+      <div className="app-page__header" style={{ marginBottom: '22px' }}>
+        <div className="app-page__title">
+          <h2>Exam Prep</h2>
+          <p>Practice deck · {stats.sessions || 0} session{(stats.sessions || 0) === 1 ? '' : 's'} · quit anytime</p>
         </div>
       </div>
 
@@ -1514,6 +1443,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
                   <button
                     onClick={onStart}
                     disabled={!hasTopics || loading}
+                    className={hasTopics && !loading ? 'exam-prep-start' : undefined}
                     style={{
                       ...btnBase,
                       background: !hasTopics || loading
@@ -1930,9 +1860,9 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
     if (!target || !reportMessage.trim() || !user?.uid) return;
     setSubmittingReport(true);
     try {
-      await addDoc(collection(db, 'reports'), {
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
-        studentName: user.displayName || user.email || 'Student',
+        studentName: reporterName(user, profile),
         questionId: target.id || '',
         source: 'exam_prep',
         questionData: {
@@ -1953,7 +1883,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
         message: reportMessage.trim(),
         status: 'open',
         createdAt: serverTimestamp(),
-      });
+      }));
       showToast('Report submitted — we will review it.', 'success');
       reportTargetRef.current = null;
       setReportTarget(null);
@@ -1965,22 +1895,6 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
       setSubmittingReport(false);
     }
   };
-
-  if (!enabled) {
-    return (
-      <div className="app-page" style={{ padding: '40px 20px' }}>
-        <div className="app-panel" style={{ maxWidth: '520px', margin: '0 auto', padding: '40px 28px', textAlign: 'center', borderRadius: '28px' }}>
-          <div style={{ width: '64px', height: '64px', borderRadius: '50%', background: '#f1f5f9', display: 'grid', placeItems: 'center', margin: '0 auto 16px' }}>
-            <Lock size={26} color="#94a3b8" />
-          </div>
-          <h2 style={{ margin: 0, color: '#1e1b4b', fontWeight: 900 }}>Exam Prep is locked</h2>
-          <p style={{ color: '#64748b', fontWeight: 600, marginTop: '8px' }}>
-            Ask your teacher to enable Exam Prep in your profile.
-          </p>
-        </div>
-      </div>
-    );
-  }
 
   const handleStart = async () => {
     if (!uid) return;
@@ -2018,6 +1932,33 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
       setLoading(false);
     }
   };
+
+  // "Today's plan" → Exam Prep: begin the practice straight away instead of waiting on the setup screen.
+  // (This effect and the locked-screen return below sit after handleStart on purpose: all hooks stay above the return.)
+  const [planStart] = useState(() => takePlanStart(['exam-prep']));
+  const planStartHandledRef = useRef(false);
+  useEffect(() => {
+    if (!planStart || planStartHandledRef.current || !enabled || !uid || stage !== 'setup' || !selection.chapters?.length) return;
+    planStartHandledRef.current = true;
+    handleStart();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- once, when Exam Prep is ready to start
+  }, [planStart, enabled, uid, stage, selection.chapters?.length]);
+
+  if (!enabled) {
+    return (
+      <div className="app-page" style={{ padding: '40px 20px' }}>
+        <div className="app-panel" style={{ maxWidth: '520px', margin: '0 auto', padding: '40px 28px', textAlign: 'center', borderRadius: '28px' }}>
+          <div style={{ width: '64px', height: '64px', borderRadius: '50%', background: '#f1f5f9', display: 'grid', placeItems: 'center', margin: '0 auto 16px' }}>
+            <Lock size={26} color="#94a3b8" />
+          </div>
+          <h2 style={{ margin: 0, color: '#1e1b4b', fontWeight: 900 }}>Exam Prep is locked</h2>
+          <p style={{ color: '#64748b', fontWeight: 600, marginTop: '8px' }}>
+            Ask your teacher to enable Exam Prep in your profile.
+          </p>
+        </div>
+      </div>
+    );
+  }
 
   const handleAnswered = (res, q) => {
     if (!uid || !q) return;
@@ -2092,8 +2033,8 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
   const inQuiz = stage === 'quiz';
 
   return (
-    <div className="app-page" style={{ padding: inQuiz ? 'clamp(8px, 1.5vw, 16px)' : 'clamp(16px, 3vw, 28px) clamp(12px, 3vw, 28px) 80px', minHeight: inQuiz ? '100vh' : undefined }}>
-      <div style={{ maxWidth: inQuiz ? '100%' : 'min(1080px, 100%)', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className="app-page" style={{ padding: inQuiz ? 'clamp(8px, 1.5vw, 16px)' : '0 0 80px', minHeight: inQuiz ? '100vh' : undefined }}>
+      <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '16px' }}>
 
         {/* ── Exam Prep content ── */}
         {true && (
@@ -2122,6 +2063,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
             onRequestNext={handleRequestNext}
             onQuit={handleQuit}
             user={user}
+            profile={profile}
             onReport={(q, studentAnswer, sketchDataUrl) => {
               reportTargetRef.current = { ...q, _studentAnswer: studentAnswer, _sketchDataUrl: sketchDataUrl };
               setReportTarget(q);

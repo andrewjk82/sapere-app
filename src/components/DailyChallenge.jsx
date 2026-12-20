@@ -1,5 +1,8 @@
+import { packReport } from '../utils/packReport';
+import { syncSpecialWeekly } from '../services/specialWeeklyService';
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
+import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   X, Flag, ChevronLeft, ChevronRight,
@@ -7,10 +10,11 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
-import { db } from '../firebase/config';
+import { db, wantsForcedLongPolling, requestForcedLongPolling, resetFirestoreCacheOncePerDay } from '../firebase/config';
 import {
-  doc, getDoc, setDoc, deleteDoc, collection, addDoc, getDocs, query, updateDoc, serverTimestamp, runTransaction,
+  doc, getDoc, setDoc, deleteDoc, collection, getDocs, query, updateDoc, serverTimestamp, writeBatch, increment, deleteField,
 } from 'firebase/firestore';
+import { writeWithMedia } from '../utils/submissionMedia';
 import { localCache } from '../services/localCacheService';
 import { generateCalculationSet } from '../services/calculationGenerator';
 import { generateLearningRecommendations } from '../utils/analyticsUtils';
@@ -18,13 +22,17 @@ import MathView, { toDisplayText } from './MathView';
 import {
   fetchOrCreateDailyAssignment,
   prepareNextDailyAssignment,
-  markDailyAssignmentCompleted,
+  buildExtraRound,
+  queueDailyAssignmentCompleted,
   markDailyAssignmentStarted,
   getAssignedChapters,
   fetchQuestionsByIds,
 } from '../services/dailyAssignmentService';
 import { applyLiveContent, liveLookupIds } from '../utils/liveQuestionContent';
 import { updatePoolAfterQuiz } from '../services/practicePoolService';
+import { flushExtraRounds } from '../services/extraRoundService';
+import { addPendingRound, buildRound, loadRunningTotals, newestTotals, pendingXp } from '../utils/extraRoundStore';
+import ExtraRoundsPanel from './challenge/ExtraRoundsPanel';
 import {
   ensureCalcProgress,
   evaluateWeeklyProgress,
@@ -46,6 +54,7 @@ import {
   applyModeTimeScale,
   getModeBonusXp,
   getChallengeMode,
+  isTimedSession,
 } from '../constants/challengeModes';
 
 // Custom hooks
@@ -55,6 +64,9 @@ import { useChallengeStatus } from '../hooks/useChallengeStatus';
 import { useChallengeHistory } from '../hooks/useChallengeHistory';
 
 // Secret Notebook (local-only mistake review)
+import {
+  FIRST_TRY, HINT_TRY, PRACTICE, usesAnswerAttempts, extraRoundXp, nextAttempt, pointsForAttempt, applyPartResults, pointsForParts, sessionScore,
+} from '../utils/answerAttempts';
 import { addMistakes, canGrade, getSyncSnapshot, getNoteCount, getDueCount, getNextDueAt } from '../utils/secretNote';
 import { markLocalChallengeCompleted } from '../services/secretNoteBonusService';
 
@@ -65,7 +77,12 @@ import {
   gradeMcSelection,
 } from '../utils/mcOptionShuffle';
 import { parseHintSteps } from '../utils/hintSteps';
+import { takePlanStart } from '../utils/planStart';
+import { buildRecentPracticePatch } from '../utils/recentPractice';
+import { queueWriteGroups } from '../utils/queueWriteGroups';
 import LoadingScreen from './LoadingScreen';
+import { reporterName } from '../utils/avatarUtils';
+import { slimResultsForDraft, storeDraftImages, hydrateDraftResults, clearDraftImages } from '../utils/quizDraftImages';
 
 // FlameBuddy's hint bubble wants one plain string. `hint` is not always a
 // string in the bank (some seeds store an array of step objects), and
@@ -84,6 +101,7 @@ import {
   applyChallengeStatus,
   getChallengeStatusState,
   writeChallengeStatusMeta,
+  queueChallengeStatusMeta,
   mergeChallengeBootCache,
   summarizeResults,
   summarizeByKey,
@@ -91,6 +109,7 @@ import {
   notifyTeacherChallengeCompleted,
   notifyTeacherPendingReview,
   updateAdminDailySummary,
+  queueAdminDailySummary,
   pruneOldChallengeStats,
   createSessionSeed,
   correctQuestionAnswer,
@@ -136,6 +155,9 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   const [flash, setFlash] = useState(null);
   const [countdown, setCountdown] = useState(0);
   const [questionStartTime, setQuestionStartTime] = useState(null);
+  // Daily Practice: which go this is on the current question, and which parts of a multi-part question are already right.
+  const [attempt, setAttempt] = useState(FIRST_TRY);
+  const [solvedParts, setSolvedParts] = useState({});
   // Duration (seconds) the countdown effect should run for from questionStartTime.
   // Normally the question's full (mode-scaled) timeLimit, but on draft-resume this
   // must be the fast-forwarded remaining time — see resumeDurationRef usage below.
@@ -147,7 +169,12 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   const [calcSessionMeta, setCalcSessionMeta] = useState(null);
   const [isFinishing, setIsFinishing] = useState(false);
   const isFinishingRef = useRef(false);
+  // Briefly blocks taps after moving on, so a second tap on Next can't act on the new question.
+  const [tapShield, setTapShield] = useState(false);
+  const tapShieldTimerRef = useRef(null);
+  useEffect(() => () => clearTimeout(tapShieldTimerRef.current), []);
   const [loading, setLoading] = useState(false);
+  const [loadStage, setLoadStage] = useState('');
   const [challengeMode, setChallengeMode] = useState('normal');
   const challengeModeRef = useRef('normal');
 
@@ -220,12 +247,27 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     finishQuizRef,
   });
 
-  // ── Quiz draft persistence — timer keeps running even when window is closed ──
+  // ── Quiz draft persistence — a timed session's clock keeps running even when the window is closed ──
   const draftKey = user?.uid ? `quiz_draft_${user.uid}` : null;
   const today = new Date().toLocaleDateString('en-CA');
 
   // Save draft on every meaningful state change while quiz is running.
   // We record savedAt so on return we can compute elapsed time precisely.
+  // Working-out images go to IndexedDB once per answer (utils/quizDraftImages); the draft below only carries
+  // them until IndexedDB has confirmed it holds them.
+  const draftImagesStoredRef = useRef({});
+  const [draftImagesTick, setDraftImagesTick] = useState(0);
+  useEffect(() => {
+    if (step !== 'quiz' || !user?.uid) return;
+    let cancelled = false;
+    storeDraftImages(user.uid, today, answerResults, draftImagesStoredRef.current).then((done) => {
+      if (cancelled || Object.keys(done).length === 0) return;
+      draftImagesStoredRef.current = { ...draftImagesStoredRef.current, ...done };
+      setDraftImagesTick((n) => n + 1);
+    });
+    return () => { cancelled = true; };
+  }, [step, answerResults, user?.uid, today]);
+
   useEffect(() => {
     if (step !== 'quiz' || !draftKey || questions.length === 0) return;
     const draft = {
@@ -237,17 +279,23 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       currentIdx,
       score,
       userAnswers,
-      answerResults,
+      answerResults: slimResultsForDraft(answerResults, draftImagesStoredRef.current),
       shuffledOptions,
       subAnswers,
       timeLeft,
+      attempt,
+      solvedParts,
       savedAt: Date.now(),
     };
     try { localStorage.setItem(draftKey, JSON.stringify(draft)); } catch {}
-  }, [step, currentIdx, score, userAnswers, answerResults, shuffledOptions, subAnswers, timeLeft]);
+  }, [step, currentIdx, score, userAnswers, answerResults, shuffledOptions, subAnswers, timeLeft, attempt, solvedParts, draftImagesTick]);
 
   // Clear draft when quiz finishes (normally or abandoned).
-  const clearDraft = () => { if (draftKey) try { localStorage.removeItem(draftKey); } catch {} };
+  const clearDraft = () => {
+    if (draftKey) try { localStorage.removeItem(draftKey); } catch {}
+    draftImagesStoredRef.current = {};
+    clearDraftImages(user?.uid);
+  };
 
   // On mount: check for an in-progress draft from today.
   // Fast-forward the timer: each question that would have timed out while the
@@ -257,11 +305,24 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   const [restoredDraft, setRestoredDraft] = useState(null);
   useEffect(() => {
     if (!draftKey) return;
+    let cancelled = false;
+    (async () => {
     try {
       const raw = localStorage.getItem(draftKey);
       if (!raw) return;
       const draft = JSON.parse(raw);
-      if (draft.date !== today) { localStorage.removeItem(draftKey); return; }
+      if (draft.date !== today) { localStorage.removeItem(draftKey); clearDraftImages(user?.uid); return; }
+      // Working-out images are kept in IndexedDB, not in the draft: put them back before anything uses the results.
+      const hydrated = await hydrateDraftResults(user?.uid, draft.date, draft.answerResults);
+      if (cancelled) return;
+      draft.answerResults = hydrated.results;
+      draftImagesStoredRef.current = hydrated.stored;
+
+      // No clock, nothing to burn: an untimed session resumes exactly where the student left it.
+      if (!isTimedSession(draft.challengeType)) {
+        setRestoredDraft({ ...draft, allExpired: false });
+        return;
+      }
 
       // How many seconds elapsed since the window was closed?
       let elapsed = Math.max(0, (Date.now() - (draft.savedAt || Date.now())) / 1000);
@@ -292,6 +353,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       const allExpired = idx >= draft.questions.length;
       setRestoredDraft({ ...draft, currentIdx: idx, userAnswers: ua, answerResults: ar, timeLeft: Math.floor(qTimeLeft), allExpired });
     } catch {}
+    })();
+    return () => { cancelled = true; };
   }, [draftKey]);
 
   // ── Convenience helpers ──
@@ -370,11 +433,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   // Question-based correct count for display (a multi-part question counts as
   // correct only when every part is right). Keeps the headline/denominator in
   // terms of assigned questions while XP stays point-based.
-  const resultQuestionsCorrect = useMemo(() => (answerResults || []).filter((r) => {
-    if (!r || typeof r !== 'object') return false;
-    if (r.totalPoints) return Number(r.pointsEarned || 0) >= Number(r.totalPoints);
-    return !!r.correct || Number(r.pointsEarned || 0) >= 1;
-  }).length, [answerResults]);
+  const resultQuestionsCorrect = useMemo(() => sessionScore(answerResults), [answerResults]);
 
   const learningInsights = useMemo(() => {
     if (dailyStats.length === 0) return [];
@@ -674,6 +733,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   };
 
   const startDailyQuiz = async (modeId = 'normal') => {
+    let stage = 'setup'; // which step failed, shown in the error so a screenshot is enough to diagnose
     try {
       const mode = getChallengeMode(modeId);
       challengeModeRef.current = mode.id;
@@ -702,6 +762,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       // legitimately exceed 20s. The rebuild is a one-time cost per student per
       // signature change; 45s lets it finish instead of hard-failing with
       // "Failed to start challenge (Assignment load timed out)".
+      stage = 'load';
+      setLoadStage('Getting today’s questions');
       const assignment = await Promise.race([
         fetchOrCreateDailyAssignment({
           uid: user?.uid,
@@ -711,6 +773,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         }),
         new Promise((_, reject) => setTimeout(() => reject(new Error('Assignment load timed out')), 45000)),
       ]);
+      stage = 'prepare';
+      setLoadStage('Preparing the quiz');
       const rawQs = (assignment.questions || []).map(correctQuestionAnswer);
       if (rawQs.length === 0) throw new Error('No daily assignment questions were generated.');
       const combinedQs = applyModeTimeScale(rawQs, mode.id);
@@ -724,6 +788,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       // Firestore setDoc promises only resolve on backend acknowledgement, so an
       // offline/quota-stalled connection leaves the write pending forever — never
       // rejecting, so the catch never fires and `loading` never clears.
+      stage = 'begin';
       beginQuiz(combinedQs);
       setAbandonedToday(true);
       mergeChallengeBootCache(user?.uid, { date: today, dailyStatus: 'abandoned', todayCompleted: false, abandonedToday: true, savedAt: Date.now() });
@@ -749,7 +814,25 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       }
     } catch (error) {
       console.error('Critical error in startDailyQuiz:', error);
-      showToast(`Failed to start challenge${error?.message ? ` (${error.message})` : ''}. Please check your assigned curriculum or try again later.`, 'error');
+      // The load stalled (no answer from Firestore): switch this device to long polling, which gets through networks
+      // that swallow the normal connection, and reload once so the setting applies.
+      const detail = error?.message || error?.code || (error ? String(error) : '') || 'no details';
+      if ((stage === 'load' && (!error?.message || /timed out|timeout/i.test(error.message))) && !wantsForcedLongPolling()) {
+        requestForcedLongPolling();
+        showToast('The connection is slow. Reconnecting in a safer mode…', 'info');
+        setTimeout(() => window.location.reload(), 1500);
+        return;
+      }
+      // Already in long-polling mode and still no answer: the copy of the data kept on this device is the likely culprit
+      // (an iPad whose phone works fine). Clear it once and reload; the next start rebuilds it from the server.
+      if (stage === 'load' && (!error?.message || /timed out|timeout/i.test(error.message)) && wantsForcedLongPolling()) {
+        if (await resetFirestoreCacheOncePerDay()) {
+          showToast('Refreshing this device’s saved data…', 'info');
+          setTimeout(() => window.location.reload(), 1200);
+          return;
+        }
+      }
+      showToast(`Failed to start challenge (${stage}: ${detail}). Please check your assigned curriculum or try again later.`, 'error');
       if (setIsLocked) setIsLocked(false);
       setLoading(false);
     }
@@ -763,6 +846,53 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     startDailyQuiz();
   };
 
+  // Extra rounds, open once today's Daily Practice is done. Nothing is written when one starts, and leaving part-way
+  // costs nothing: only a finished round touches Firestore (see finishExtraRound).
+  const [extraRoundBusy, setExtraRoundBusy] = useState(false);
+  const extraRoundIdsRef = useRef([]);
+  const knownXpRef = useRef(0);
+  // The student has stopped: send what is waiting. Backing out to the start screen and leaving this page both count;
+  // sending the app to the background and reopening it are handled in ProfileContext.
+  const profileForFlushRef = useRef(null);
+  profileForFlushRef.current = studentProfile;
+  useEffect(() => {
+    if (step === 'start' && user?.uid) flushExtraRounds({ uid: user.uid, profile: profileForFlushRef.current });
+  }, [step, user?.uid]);
+  useEffect(() => () => {
+    if (user?.uid) flushExtraRounds({ uid: user.uid, profile: profileForFlushRef.current });
+  }, [user?.uid]);
+
+  const startExtraRound = async () => {
+    if (!todayCompleted || extraRoundBusy || !user?.uid) return;
+    setExtraRoundBusy(true);
+    try {
+      const qs = await buildExtraRound({
+        uid: user.uid,
+        studentProfile,
+        questionCount: getQuestionCount('daily'),
+        sessionIds: extraRoundIdsRef.current,
+      });
+      if (qs.length === 0) {
+        showToast('No more questions are available right now. Please try again tomorrow.', 'info');
+        return;
+      }
+      extraRoundIdsRef.current = [...extraRoundIdsRef.current, ...qs.map((q) => String(q.id))];
+      challengeModeRef.current = 'normal';
+      setChallengeMode('normal');
+      setChallengeType('extra');
+      setCurrentSessionId(null);
+      setCalcSessionMeta(null);
+      setResultXpSnapshot(null);
+      initQuizState(qs);
+      beginQuiz(qs);
+    } catch (err) {
+      console.error('Extra round failed to start:', err);
+      showToast('Could not start an extra round. Please check your connection and try again.', 'error');
+    } finally {
+      setExtraRoundBusy(false);
+    }
+  };
+
   const requestStartCalc = () => {
     if (calcCompletedToday || calcAbandonedToday) {
       showToast("Today's Daily Calculation has already been used. Please try again tomorrow.", 'info');
@@ -771,9 +901,24 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     startCalculationQuiz();
   };
 
+
+  // "Today's plan" on the dashboard sends the student here with the session to start. Taken on first render so a stale
+  // request can never fire later; acted on once the day's status is known and there is no half-finished quiz to resume.
+  const [planStart] = useState(() => takePlanStart(['daily', 'calc']));
+  const planStartHandledRef = useRef(false);
+  useEffect(() => {
+    if (!planStart || planStartHandledRef.current || step !== 'start' || !todayStatusReady) return;
+    planStartHandledRef.current = true;
+    if (restoredDraft) return;                 // a quiz is waiting to be resumed — let the student choose
+    if (planStart === 'daily') requestStartDaily(); else requestStartCalc();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once per request; the start functions read current state
+  }, [planStart, step, todayStatusReady, restoredDraft]);
+
   const setupQuestion = (q, idx = currentIdx) => {
     setTimeLeft(q.timeLimit || 30);
     setQuestionStartTime(Date.now());
+    setAttempt(FIRST_TRY);
+    setSolvedParts({});
     setSelectedOption(null);
     setSelectedOptionIdx(null);
     setIsCorrect(null);
@@ -830,7 +975,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
 
   // ~50% time remaining → FlameBuddy hint nudge (if this question has a hint).
   useEffect(() => {
-    if (step !== 'quiz' || !user?.uid) return;
+    // Daily Practice gives hints only after a wrong answer.
+    if (step !== 'quiz' || !user?.uid || usesAnswerAttempts(challengeType)) return;
     const q = questions[currentIdx];
     if (!q) return;
     const limit = Number(q.timeLimit) || 30;
@@ -870,7 +1016,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   }, [step, currentIdx, timeLeft, questions]);
 
   useEffect(() => {
-    if (step !== 'quiz' || !questionStartTime) return;
+    if (step !== 'quiz' || !questionStartTime || !isTimedSession(challengeType)) return;
 
     // Use the fast-forwarded remaining duration on draft-resume (if set); otherwise
     // this is a fresh question and the full mode-scaled timeLimit applies.
@@ -917,9 +1063,9 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       clearInterval(timer);
       document.removeEventListener('visibilitychange', handleVisibility);
     };
-  }, [step, questionStartTime, currentIdx]);
+  }, [step, questionStartTime, currentIdx, challengeType]);
 
-  // Keep the screen awake during a timed question so the OS doesn't
+  // Keep the screen awake during a question so the OS doesn't
   // auto-sleep the display mid-countdown in the first place.
   useEffect(() => {
     if (step !== 'quiz' || !('wakeLock' in navigator)) return undefined;
@@ -962,20 +1108,23 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         try { sketchDataUrl = await canvasRef.current?.exportImage?.({ force: false }) || null; } catch { /* ignore */ }
       }
 
-      await addDoc(collection(db, 'reports'), {
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
-        studentName: user.displayName || user.email || 'Student',
+        studentName: reporterName(user, studentProfile),
         questionId: currentQ?.id || '',
         questionIndex: answerIndex,
         studentAnswer,
         answerResult,
         sketchDataUrl,
         hasSketch: Boolean(sketchDataUrl),
-        source: challengeType === 'calc' ? 'calc' : 'daily',
-        // Direct pointers so Restore Credit never needs to scan all stat docs
-        statRoot: 'users',
-        statCollection: challengeType === 'calc' ? 'calc_stats' : 'daily_stats',
-        statId: today,
+        source: challengeType === 'extra' ? 'extra' : challengeType === 'calc' ? 'calc' : 'daily',
+        // Direct pointers so Restore Credit never needs to scan all stat docs. Extra rounds have no stat record of
+        // their own: pointing at today's challenge would restore credit on an unrelated question.
+        ...(challengeType === 'extra' ? {} : {
+          statRoot: 'users',
+          statCollection: challengeType === 'calc' ? 'calc_stats' : 'daily_stats',
+          statId: today,
+        }),
         questionData: {
           id: currentQ?.id || '',
           question: currentQ?.question || currentQ?.text || '',
@@ -994,7 +1143,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         message: reportMessage,
         status: 'open',
         createdAt: serverTimestamp()
-      });
+      }));
       markSessionReportSubmitted();
       setIsReporting(false);
       setReportedQuestion(null);
@@ -1015,14 +1164,33 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     setReportMessage('');
   }, []);
 
+  // Ready for another go: nothing selected, MC options reshuffled, right parts of a multi-part question left in place.
+  const resetAnswerForRetry = (q, partResults) => {
+    setSelectedOption(null);
+    setSelectedOptionIdx(null);
+    setIsCorrect(null);
+    if (answerInputRef.current && 'value' in answerInputRef.current) answerInputRef.current.value = '';
+    if (partResults) {
+      setSubAnswers((prev) => {
+        const next = { ...prev };
+        partResults.forEach((r) => { if (!r.correct && !r.pending) delete next[r.id]; });
+        return next;
+      });
+    } else if (getOptions(q).length > 1 && q.type !== 'short_answer') {
+      setShuffledOptions(prepareShuffledMcOptions(q));
+    }
+  };
+
   const handleAnswer = async (optionText, optIdx = null) => {
     if (step === 'feedback' || isSubmittingCanvas) return;
-    
+
     const currentQ = questions[currentIdx];
+    const inPractice = usesAnswerAttempts(challengeType) && attempt === PRACTICE;
     const isShortAnswer = currentQ?.type === 'short_answer';
     const isGraphSketch = currentQ?.type === 'graph_sketch' || currentQ?.type === 'teacher_review' || currentQ?.requiresManualGrading === true;
     
     let correct = false;
+    let partResults = null;
     let canvasDataUrl = null;
     let canvasPageImages = [];
 
@@ -1042,7 +1210,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     }
 
     // Capture canvas for graph_sketch always, or for any question if split screen is active (Senior Students)
-    if (canvasRef.current && (isGraphSketch || (showSplitScreen && canvasRef.current?.hasContent?.()))) {
+    if (!inPractice && canvasRef.current && (isGraphSketch || (showSplitScreen && canvasRef.current?.hasContent?.()))) {
       try {
         canvasPageImages = await canvasExportWithTimeout(() => Promise.resolve(canvasRef.current.exportPageImages?.() || []));
         canvasDataUrl = canvasPageImages[0] || await canvasExportWithTimeout(() => Promise.resolve(canvasRef.current.exportImage()));
@@ -1102,18 +1270,21 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
 
       correct = gradableResults.length === 0 || gradableResults.every(r => r.correct);
       const pointsEarned = gradableResults.filter(r => r.correct).length;
+      partResults = subResults;
 
-      // Store sub-results in result object for history view
-      currentQ.lastSubResults = subResults;
-      currentQ.pointsEarned = pointsEarned;
-      currentQ.totalPoints = gradableResults.length;
+      // Store sub-results in result object for history view (Daily Practice: the first go is what review shows)
+      if (!usesAnswerAttempts(challengeType) || attempt === FIRST_TRY) {
+        currentQ.lastSubResults = subResults;
+        currentQ.pointsEarned = pointsEarned;
+        currentQ.totalPoints = gradableResults.length;
+      }
 
-      if (pointsEarned > 0) {
+      if (pointsEarned > 0 && !usesAnswerAttempts(challengeType)) {
         setScore(prev => prev + pointsEarned);
       }
     } else if (isShortAnswer) {
       correct = answersMatch(optionText, currentQ.answer);
-      if (correct) setScore(prev => prev + 1);
+      if (correct && !usesAnswerAttempts(challengeType)) setScore(prev => prev + 1);
     } else if (currentQ?.type === 'fill_blank') {
       // Per-blank grading: every blank must match its expected answer.
       // `optionText` arrives as an array of user-entered strings.
@@ -1124,15 +1295,30 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       currentQ.lastBlankResults = perBlank;
       currentQ.pointsEarned = perBlank.filter(Boolean).length;
       currentQ.totalPoints = blanks.length;
-      if (correct) setScore(prev => prev + 1);
+      if (correct && !usesAnswerAttempts(challengeType)) setScore(prev => prev + 1);
     } else if (currentQ?.type === 'interactive_grid') {
       correct = Array.isArray(optionText) && optionText.length === parseInt(currentQ.answer, 10);
-      if (correct) setScore(prev => prev + 1);
+      if (correct && !usesAnswerAttempts(challengeType)) setScore(prev => prev + 1);
     } else {
       // Shared MC grading — handles index seeds + post-shuffle remapping.
       const displayOpts = (shuffledOptions?.length ? shuffledOptions : getOptions(currentQ));
       correct = gradeMcSelection(currentQ, optionText, optIdx, displayOpts);
-      if (correct) setScore(prev => prev + 1);
+      if (correct && !usesAnswerAttempts(challengeType)) setScore(prev => prev + 1);
+    }
+
+    // Practice after the solution: tell the student how it went. The result is already settled at no points.
+    if (inPractice) {
+      playAnswerResult(correct);
+      setFlash(correct ? 'correct' : 'wrong');
+      if (correct) {
+        setSelectedOption(optionText);
+        setSelectedOptionIdx(optIdx);
+        setIsCorrect(true);
+        setStep('feedback');
+      } else {
+        resetAnswerForRetry(currentQ, partResults);
+      }
+      return;
     }
 
     if (isGraphSketch) {
@@ -1150,7 +1336,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             typeof opt === 'string' ? opt : (opt?.text || String(opt))
           ) : [],
           graphData: currentQ?.graphData || null,
-          answerImage: canvasDataUrl || null,
+          // One copy only when page images exist: every reader uses answerImages first (the admin feed downloads this doc in full).
+          answerImage: (canvasPageImages || []).some(url => url && url.length > 100) ? null : (canvasDataUrl || null),
           // Filter out empty/falsy pages so the grading view doesn't render blank image slots
           answerImages: (canvasPageImages || []).filter(url => url && url.length > 100),
           // Always save typed text — shown alongside or instead of the drawing
@@ -1182,7 +1369,13 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             : [],
           requiresManualGrading: currentQ?.requiresManualGrading || true,
         };
-        const gradingDocRef = await addDoc(collection(db, 'grading_queue'), gradingEntry);
+        // Never await the write: addDoc resolves only once the server acks it, so on a stalled
+        // connection the student sat on a disabled "Saving Graph..." button (2026-11-02, Jihwan — three
+        // submits all reached the server in the same second). Firestore queues the write offline and
+        // flushes it later; the id is client-generated, so auto-grade just waits for the commit.
+        const gradingDocRef = doc(collection(db, 'grading_queue'));
+        const gradingWrite = writeWithMedia('grading_queue', gradingDocRef, gradingEntry);
+        gradingWrite.catch((err) => console.error('Failed to submit for review', err));
         // Skip AI grading when:
         //  - nothing submitted (empty board + no typed answer), or
         //  - drawing exists but ink is not "substantial" (dots/blank waste Gemini quota).
@@ -1194,7 +1387,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         const inkOk = submitInkLevel === 'substantial' || typedOnly;
         if (hasSubmittedContent && inkOk) {
           // Fire-and-forget: ask Gemini to pre-grade so the teacher sees an AI assessment
-          fetch('/api/auto-grade', {
+          gradingWrite.then(() => fetch('/api/auto-grade', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ gradingItemId: gradingDocRef.id }),
@@ -1202,7 +1395,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             const body = await r.json().catch(() => ({}));
             if (!body.success) console.warn('[auto-grade] failed:', body.message || body.error || r.status);
             else console.log('[auto-grade] ok:', gradingDocRef.id);
-          }).catch((err) => console.warn('[auto-grade] network error:', err?.message));
+          })).catch((err) => console.warn('[auto-grade] network error:', err?.message));
         } else {
           console.log(
             '[auto-grade] skipped —',
@@ -1234,11 +1427,22 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     
     // Scoring is now handled in the logic above based on sub-questions or individual results
     
-    setUserAnswers(prev => {
-      const newAnswers = [...prev];
-      newAnswers[currentIdx] = optionText;
-      return newAnswers;
-    });
+    const attemptFlow = usesAnswerAttempts(challengeType) && !isGraphSketch
+      && !(partResults && partResults.every((r) => r.pending));
+    const parts = attemptFlow && partResults ? applyPartResults(solvedParts, partResults, attempt) : null;
+    const allPartsSolved = parts ? partResults.every((r) => r.pending || parts[r.id] !== undefined) : false;
+    const solved = parts ? allPartsSolved : correct;
+    const attemptPoints = parts ? pointsForParts(parts) : (correct ? pointsForAttempt(attempt) : 0);
+    const attemptTotal = parts ? partResults.filter((r) => !r.pending).length : 1;
+
+    // What was picked first stays the record of this question; a retry only adds to it.
+    if (!attemptFlow || attempt === FIRST_TRY) {
+      setUserAnswers(prev => {
+        const newAnswers = [...prev];
+        newAnswers[currentIdx] = optionText;
+        return newAnswers;
+      });
+    }
 
     // Sketch ink for this submit — shared by answerResults + FlameBuddy speech.
     // empty | light (dots) | substantial (real steps)
@@ -1262,7 +1466,20 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     const hadWorkingOut = inkLevel === 'substantial';
     const hadAnyInk = inkLevel === 'light' || inkLevel === 'substantial';
 
-    setAnswerResults(prev => {
+    if (attemptFlow && attempt === HINT_TRY) {
+      setAnswerResults(prev => {
+        const newResults = [...prev];
+        newResults[currentIdx] = {
+          ...newResults[currentIdx],
+          attempts: HINT_TRY,
+          retryAnswer: optionText,
+          pointsEarned: attemptPoints,
+          solvedOnAttempt: solved ? HINT_TRY : null,
+          ...(canvasDataUrl ? { workingOut: canvasDataUrl, workingOutPages: canvasPageImages } : {}),
+        };
+        return newResults;
+      });
+    } else setAnswerResults(prev => {
       const newResults = [...prev];
       const pEarned = currentQ?.subQuestions?.length > 0 
         ? (currentQ.pointsEarned || 0)
@@ -1291,8 +1508,9 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         // `_shuffledOrder` to recover exactly which option was picked.
         selectedOptionIdx: optIdx,
         correct,
-        pointsEarned: pEarned,
-        totalPoints: tPoints,
+        pointsEarned: attemptFlow ? attemptPoints : pEarned,
+        totalPoints: attemptFlow ? attemptTotal : tPoints,
+        ...(attemptFlow ? { attempts: FIRST_TRY, solvedOnAttempt: solved ? FIRST_TRY : null } : {}),
         isPending: isGraphSketch,
         isManual: Boolean(currentQ?.isManual),
         workingOut: canvasDataUrl, // Store the handwritten work
@@ -1306,6 +1524,23 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       };
       return newResults;
     });
+
+    if (parts) setSolvedParts(parts);
+
+    if (attemptFlow && !solved) {
+      // Stays on this question: a hint, then the worked solution. It is in the Secret Note from the first wrong answer.
+      if (attempt === FIRST_TRY && user?.uid) {
+        try {
+          addMistakes('daily', user.uid, [currentQ]);
+        } catch (e) {
+          console.warn('secret note capture failed (non-fatal):', e);
+        }
+      }
+      setFlash('wrong');
+      setAttempt(nextAttempt(attempt, false));
+      resetAnswerForRetry(currentQ, partResults);
+      return;
+    }
 
     setStep('feedback');
     // Brief pastel flash on the quiz view to give an instant emotional cue.
@@ -1337,6 +1572,14 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   }, [autoTransitionTimer]);
 
   const nextQuestion = async () => {
+    if (tapShieldTimerRef.current) return;
+    setTapShield(true);
+    tapShieldTimerRef.current = setTimeout(() => {
+      tapShieldTimerRef.current = null;
+      setTapShield(false);
+    }, 700);
+    // A focused button would otherwise take a second Enter / Space press.
+    document.activeElement?.blur?.();
     if (autoTransitionTimer) {
       clearTimeout(autoTransitionTimer.timer);
       clearInterval(autoTransitionTimer.interval);
@@ -1366,9 +1609,55 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       // manual click) permanently blocks every later click from doing
       // anything, which looks like "Finish button doesn't respond".
       isFinishingRef.current = false;
+      // Any special-test result still waiting on this device goes to the teacher too (writes only if there is one).
+      if (!isAdmin && user?.uid) syncSpecialWeekly({ uid: user.uid }).catch(() => {});
     }
   };
+  // A finished extra round goes on the device only. Everything is sent in one batch when the student stops (see
+  // services/extraRoundService), so playing more rounds costs Firestore nothing more.
+  const finishExtraRound = () => {
+    clearDraft();
+    try {
+      window.dispatchEvent(new CustomEvent('sapere:quiz-session', { detail: { uid: user?.uid, phase: 'end', challengeType } }));
+    } catch { /* ignore */ }
+    const results = answerResults || [];
+    const roundScore = sessionScore(results);
+    const xpEarned = extraRoundXp(getEarnedXp(roundScore, TOTAL_QUESTIONS, 'daily', hasCalculationTest), studentProfile?.year || assignedYear);
+    const xpBefore = Math.max((Number(studentProfile?.totalXP) || 0) + pendingXp(user?.uid), knownXpRef.current);
+    knownXpRef.current = xpBefore + xpEarned;
+    if (quizStartTimeRef.current) setElapsedSeconds(Math.round((Date.now() - quizStartTimeRef.current) / 1000));
+    setResultXpSnapshot({
+      score: roundScore,
+      total: TOTAL_QUESTIONS,
+      earned: xpEarned,
+      baseXp: xpEarned,
+      modeBonus: 0,
+      challengeMode: 'normal',
+      previousTotal: xpBefore,
+      newTotal: xpBefore + xpEarned,
+    });
+    if (setIsLocked) setIsLocked(false);
+    setStep('result');
+    if (!user?.uid) return;
+
+    const round = buildRound({
+      date: new Date().toLocaleDateString('en-CA'),
+      finishedAt: Date.now(),
+      xp: xpEarned,
+      score: roundScore,
+      total: TOTAL_QUESTIONS,
+      questions,
+      userAnswers,
+      answerResults: results,
+    });
+    if (!addPendingRound(user.uid, round)) flushExtraRounds({ uid: user.uid, profile: studentProfile, extraRounds: [round] });
+  };
+
   const finishQuizInner = async (isAbandoned = false) => {
+    if (challengeType === 'extra') {
+      finishExtraRound();
+      return;
+    }
     clearDraft();
     // Release FlameBuddy quiz hold so post-result / briefing can speak again.
     try {
@@ -1384,12 +1673,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     // number of assigned questions (e.g. 15), not the expanded sub-question
     // point total (e.g. 21). A multi-part question counts as fully correct only
     // when every part is right.
-    const isQuestionFullyCorrect = (r) => {
-      if (!r || typeof r !== 'object') return false;
-      if (r.totalPoints) return Number(r.pointsEarned || 0) >= Number(r.totalPoints);
-      return !!r.correct || Number(r.pointsEarned || 0) >= 1;
-    };
-    const questionsCorrect = isAbandoned ? 0 : currentAnswerResults.filter(isQuestionFullyCorrect).length;
+    // A question solved on the second go counts as half, so this can be a decimal in Daily Practice.
+    const questionsCorrect = isAbandoned ? 0 : sessionScore(currentAnswerResults);
     const displayTotal = TOTAL_QUESTIONS;
 
     try {
@@ -1418,6 +1703,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       const xpEarned = isAbandoned ? 0 : baseXp + modeBonus;
       const maxXpWithBonus = Math.round(maxXp * (1 + (Number(mode.bonusPercent) || 0)));
       const xpBefore = Number(studentProfile?.totalXP) || 0;
+      knownXpRef.current = xpBefore + xpEarned;
       setResultXpSnapshot({
         score: isAbandoned ? 0 : questionsCorrect,
         total: displayTotal,
@@ -1485,19 +1771,15 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             return withoutWorkingOutImages(r);
           }
           const woRef = doc(db, 'users', user.uid, statColName, today, 'working_out', String(idx));
-          workingOutWrites.push(
-            setDoc(woRef, {
-              questionIdx: idx,
-              workingOut: single,
-              workingOutPages: pages,
-              savedAt: now.toISOString(),
-            }).catch(e => console.warn(`working_out[${idx}] save failed (non-fatal):`, e?.code || e))
-          );
+          workingOutWrites.push(() => setDoc(woRef, {
+            questionIdx: idx,
+            workingOut: single,
+            workingOutPages: pages,
+            savedAt: now.toISOString(),
+          }).catch(e => console.warn(`working_out[${idx}] save failed (non-fatal):`, e?.code || e)));
           const rest = withoutWorkingOutImages(r);
           return { ...rest, hasWorkingOut: true };
         });
-        // Best-effort — don't block the main save on these
-        Promise.allSettled(workingOutWrites);
 
         // Also strip any embedded base64 image data that might have leaked into
         // questions/options or userAnswers (defence-in-depth — should never
@@ -1569,6 +1851,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         // (topicId, topicCode, topicTitle, correct) so the main stat doc stays small.
         const insightResults = slimAnswerResults.map(r => r ? {
           correct: r.correct,
+          // Which bank question it was, for finding the weak kind of question inside a topic (Daily Calculation's are generated).
+          ...(challengeType !== 'calc' && r.questionId ? { questionId: String(r.questionId) } : {}),
           topicId: r.topicId || '',
           topicCode: r.topicCode || '',
           topicTitle: r.topicTitle || '',
@@ -1658,10 +1942,115 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             setCalcAbandonedToday(false);
           }
         }
-        // 1. Save the lightweight challenge stat record first. Detail/working-out
-        // saves are best-effort so large payloads never turn completion into a
-        // false "Session Ended" state.
-        await setDoc(ref, record, { merge: true });
+        // 1. Queue every write for this result in one pass, without waiting for the server, so a student who closes
+        // the app during a stalled connection still gets all of it once the device reconnects (see queueWriteGroups).
+        // Images and the detail snapshot start afterwards: the SDK sends writes in order, and these can be megabytes.
+        const adminSummaryPayload = {
+          userId: user.uid,
+          date: today,
+          challengeType,
+          score: questionsCorrect,
+          total: displayTotal,
+          xpEarned,
+          studentProfile,
+          user,
+        };
+        // Summary for Dashboard / FlameBuddy (utils/recentPractice) — rides along on the users/{uid} write below.
+        const recentPracticeInput = {
+          type: challengeType,
+          date: today,
+          score: questionsCorrect,
+          total: displayTotal,
+          completed: !isAbandoned,
+          topicStats,
+          deleteMarker: deleteField(),
+        };
+        const leaderboardName = studentProfile?.name || studentProfile?.displayName ||
+          (studentProfile?.firstName ? `${studentProfile.firstName} ${studentProfile.lastName || ''}`.trim() : '') ||
+          user?.displayName || 'Student';
+        const leaderboardAvatarUrl = studentProfile?.dreamImageUrl || studentProfile?.avatarUrl ||
+          (studentProfile?.avatarStyle && studentProfile?.avatarSeed
+            ? `https://api.dicebear.com/7.x/${studentProfile.avatarStyle}/svg?seed=${encodeURIComponent(studentProfile.avatarSeed)}`
+            : `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user?.email || leaderboardName || 'sapere')}`);
+        const [resultSaved, xpSaved] = queueWriteGroups(() => writeBatch(db), [
+          // The result and what the teacher's dashboard shows.
+          [
+            (batch) => batch.set(ref, record, { merge: true }),
+            (batch) => queueAdminDailySummary(batch, adminSummaryPayload),
+            (batch) => queueChallengeStatusMeta(batch, user.uid, today, challengeType, isAbandoned ? 'abandoned' : 'completed'),
+            ...(challengeType === 'daily' && !isAbandoned
+              ? [(batch) => queueDailyAssignmentCompleted(batch, user.uid, today)]
+              : []),
+          ],
+          // XP and progress. increment() instead of a transaction: a transaction needs the server, so it cannot be
+          // queued. The leaderboard gets the same increment (its entry is created at sign-up).
+          [
+            (batch) => batch.set(doc(db, 'users', user.uid, 'chapterProgress', `${String(assignedYear || 'General').replace(' ', '_')}_daily`), {
+              year: assignedYear || 'General',
+              chapterId: record.chapterId,
+              chapterTitle: record.chapterTitle,
+              assignedChapters,
+              assignedTopics,
+              difficultyMix: nextDifficultyMix,
+              lastResultStats: resultStats,
+              lastTopicStats: topicStats,
+              lastChapterStats: chapterStats,
+              lastScore: actualScore,
+              lastTotal: totalPossibleScore,
+              updatedAt: now.toISOString(),
+            }, { merge: true }),
+            (batch) => batch.set(doc(db, 'sync_meta', getChallengeBootMetaId(user.uid, today)), {
+              version: Date.now(),
+              progressVersion: Date.now(),
+              updatedAt: serverTimestamp(),
+            }, { merge: true }),
+            (batch) => batch.set(doc(db, 'users', user.uid), {
+              totalXP: increment(xpEarned),
+              challengesCompleted: increment(1),
+              lastActive: now.toISOString(),
+              recentPractice: buildRecentPracticePatch(studentProfile?.recentPractice, recentPracticeInput),
+              // Secret Notebook summary for the teacher's student profile.
+              ...(secretNoteSync || {}),
+            }, { merge: true }),
+            (batch) => batch.set(doc(db, 'leaderboard', user.uid), {
+              name: leaderboardName,
+              avatarUrl: leaderboardAvatarUrl,
+              // Same increment as the student document, so a stale on-device total cannot overwrite newer XP.
+              totalXP: increment(xpEarned),
+              lastUpdated: serverTimestamp(),
+              role: studentProfile?.role || 'student',
+              year: assignedYear || '',
+            }, { merge: true }),
+          ],
+        ]);
+        resultSaved.catch((err) => {
+          console.error('Challenge result save failed:', err);
+          showToast(`Save Failed: ${err?.message || 'Database error'}. Your score was ${actualScore}/${TOTAL_QUESTIONS}`, 'error');
+        });
+        xpSaved.catch((err) => {
+          console.warn('progress/xp sync failed after challenge save (non-critical):', err?.code || err?.message || err);
+          setDoc(doc(db, 'users', user.uid), {
+            recentPractice: buildRecentPracticePatch(studentProfile?.recentPractice, recentPracticeInput),
+          }, { merge: true }).catch(() => {});
+          setDoc(ref, {
+            progressSyncFailed: true,
+            progressSyncError: err?.code || err?.message || 'unknown',
+          }, { merge: true }).catch(() => {});
+        });
+
+        // Best-effort: none of these block anything else.
+        workingOutWrites.forEach((startWrite) => startWrite());
+        if (detailSnapshot) {
+          setDoc(doc(db, 'users', user.uid, statColName, today, 'detail_snapshot', 'main'), detailSnapshot, { merge: true })
+            .catch((err) => {
+              console.warn('detail snapshot save failed (non-critical):', err?.code || err);
+              setDoc(ref, {
+                detailSaveFailed: true,
+                detailAvailable: false,
+                detailSaveError: err?.code || err?.message || 'unknown',
+              }, { merge: true }).catch(() => {});
+            });
+        }
 
         // New stat → Dashboard week bar chart + insights are stale; drop caches
         // so the next Dashboard visit (or live listener) re-reads immediately.
@@ -1724,119 +2113,9 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             }
           }
         } catch (_) { /* non-fatal */ }
-        if (detailSnapshot) {
-          try {
-            await setDoc(doc(db, 'users', user.uid, statColName, today, 'detail_snapshot', 'main'), detailSnapshot, { merge: true });
-          } catch (err) {
-            console.warn('detail snapshot save failed (non-critical):', err?.code || err);
-            setDoc(ref, {
-              detailSaveFailed: true,
-              detailAvailable: false,
-              detailSaveError: err?.code || err?.message || 'unknown',
-            }, { merge: true }).catch(() => {});
-          }
-        }
-        // Awaited (with one retry) rather than fire-and-forget — a silently
-        // dropped write here leaves the teacher's dashboard showing "Not
-        // started" for a student who actually finished (2026-08-03 incident:
-        // daily_stats saved fine, but this summary write never landed and
-        // nothing surfaced the failure). Still non-fatal to finishQuiz itself
-        // if both attempts fail — the student's own stats are unaffected.
-        const adminSummaryPayload = {
-          userId: user.uid,
-          date: today,
-          challengeType,
-          score: questionsCorrect,
-          total: displayTotal,
-          xpEarned,
-          studentProfile,
-          user,
-        };
-        try {
-          await updateAdminDailySummary(adminSummaryPayload);
-        } catch (err) {
-          console.warn('admin daily summary update failed, retrying once:', err?.code || err);
-          try {
-            await updateAdminDailySummary(adminSummaryPayload);
-          } catch (err2) {
-            console.warn('admin daily summary update failed after retry (non-critical):', err2?.code || err2);
-          }
-        }
-
         // Point-delete old YYYY-MM-DD stat docs (no full subcollection scan).
         const pruneCol = challengeType === 'calc' ? 'calc_stats' : 'daily_stats';
         pruneOldChallengeStats(user.uid, pruneCol).catch(() => {});
-
-        // 2. Atomic Update for XP and Progress
-        try {
-          await runTransaction(db, async (transaction) => {
-            const userRef = doc(db, 'users', user.uid);
-            const progressRef = doc(db, 'users', user.uid, 'chapterProgress', `${String(assignedYear || 'General').replace(' ', '_')}_daily`);
-
-            const userSnap = await transaction.get(userRef);
-
-            // Update chapter progress
-            transaction.set(progressRef, {
-              year: assignedYear || 'General',
-              chapterId: record.chapterId,
-              chapterTitle: record.chapterTitle,
-              assignedChapters,
-              assignedTopics,
-              difficultyMix: nextDifficultyMix,
-              lastResultStats: resultStats,
-              lastTopicStats: topicStats,
-              lastChapterStats: chapterStats,
-              lastScore: actualScore,
-              lastTotal: totalPossibleScore,
-              updatedAt: now.toISOString(),
-            }, { merge: true });
-            transaction.set(doc(db, 'sync_meta', getChallengeBootMetaId(user.uid, today)), {
-              version: Date.now(),
-              progressVersion: Date.now(),
-              updatedAt: serverTimestamp(),
-            }, { merge: true });
-
-            // Update overall XP/Points - Use set with merge for maximum robustness
-            const userData = userSnap.data() || {};
-            const currentXP = Number(userData.totalXP) || 0;
-            const currentCount = Number(userData.challengesCompleted) || 0;
-
-            const newXP = currentXP + xpEarned;
-            transaction.set(userRef, {
-              totalXP: newXP,
-              challengesCompleted: currentCount + 1,
-              lastActive: now.toISOString(),
-              // Secret Notebook summary for the teacher's student profile.
-              ...(secretNoteSync || {}),
-            }, { merge: true });
-
-            // 3. Update dedicated Leaderboard collection for efficient global reads
-            const leaderboardRef = doc(db, 'leaderboard', user.uid);
-            const displayName = studentProfile?.name || studentProfile?.displayName ||
-                              (studentProfile?.firstName ? `${studentProfile.firstName} ${studentProfile.lastName || ''}`.trim() : '') ||
-                              user?.displayName || 'Student';
-
-            const avatarUrl = studentProfile?.dreamImageUrl || studentProfile?.avatarUrl ||
-                             (studentProfile?.avatarStyle && studentProfile?.avatarSeed
-                               ? `https://api.dicebear.com/7.x/${studentProfile.avatarStyle}/svg?seed=${encodeURIComponent(studentProfile.avatarSeed)}`
-                               : `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user?.email || displayName || 'sapere')}`);
-
-            transaction.set(leaderboardRef, {
-              name: displayName,
-              avatarUrl: avatarUrl,
-              totalXP: newXP,
-              lastUpdated: serverTimestamp(),
-              role: userData.role || 'student',
-              year: assignedYear || ''
-            }, { merge: true });
-          });
-        } catch (err) {
-          console.warn('progress/xp sync failed after challenge save (non-critical):', err?.code || err?.message || err);
-          setDoc(ref, {
-            progressSyncFailed: true,
-            progressSyncError: err?.code || err?.message || 'unknown',
-          }, { merge: true }).catch(() => {});
-        }
 
         if (!isAbandoned) {
           const displayName = studentProfile?.name || studentProfile?.displayName ||
@@ -1936,15 +2215,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
           },
           savedAt: Date.now(),
         });
-        writeChallengeStatusMeta(user.uid, today, challengeType, isAbandoned ? 'abandoned' : 'completed')
-          .catch((err) => console.warn('challenge status meta update failed (non-critical):', err?.code || err));
-
         if (challengeType === 'daily') {
-          if (!isAbandoned) {
-            markDailyAssignmentCompleted(user.uid, today)
-              .catch((err) => console.warn('daily assignment completion update failed (non-critical):', err?.code || err));
-          }
-          
           // --- PROACTIVE GENERATION ---
           // Re-fetch the profile once so any teacher curriculum change made
           // during the test is applied, then pre-build the NEXT daily
@@ -2188,8 +2459,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       <div className="challenge-container" style={{ maxWidth: '600px', margin: '0 auto', width: '100%', paddingBottom: '40px' }}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
           {history.length > 0 ? history.map((item, idx) => (
-            <motion.div 
-              key={`${item.statCollection || item.challengeType || 'daily'}-${item.id || idx}`}
+            <React.Fragment key={`${item.statCollection || item.challengeType || 'daily'}-${item.id || idx}`}>
+            <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: idx * 0.05 }}
@@ -2214,6 +2485,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
                 </div>
               </div>
             </motion.div>
+            {item.hasExtraRounds && <ExtraRoundsPanel uid={user?.uid} date={item.id} summary={item.extraSummary} isMobile={isMobile} />}
+            </React.Fragment>
           )) : (
             <div className="app-empty" style={{ padding: '60px 0', background: '#f8fafc', borderRadius: '24px' }}>
               <Trophy size={48} style={{ color: '#cbd5e1', margin: '0 auto 16px', opacity: 0.5 }} />
@@ -2274,7 +2547,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
     );
   };
 
-  if (loading) return <LoadingScreen />;
+  if (loading) return <LoadingScreen detail={loadStage} />;
 
   return (
     <div className="app-page">
@@ -2361,6 +2634,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
                         setShuffledOptions(d.shuffledOptions || []);
                         setSubAnswers(d.subAnswers || {});
                         setTimeLeft(d.timeLeft);
+                        setAttempt(d.attempt || FIRST_TRY);
+                        setSolvedParts(d.solvedParts || {});
                         // The per-question countdown effect only runs once questionStartTime
                         // is set (normally done by setupQuestion() on a fresh start / next
                         // question). This resume path skips that, so questionStartTime
@@ -2410,6 +2685,16 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
                   calcAbandonedToday={calcAbandonedToday}
                   history={history}
                   onStartDailyQuiz={requestStartDaily}
+                  onStartExtraRound={startExtraRound}
+                  extraRoundBusy={extraRoundBusy}
+                  extraRoundsToday={(
+                    <ExtraRoundsPanel
+                      uid={user?.uid}
+                      date={new Date().toLocaleDateString('en-CA')}
+                      summary={newestTotals(studentProfile?.extraPractice, loadRunningTotals(user?.uid), new Date().toLocaleDateString('en-CA'))}
+                      isMobile={isMobile}
+                    />
+                  )}
                   onStartCalculationQuiz={requestStartCalc}
                   onViewHistory={handleViewFeedback}
                   newFeedbackCount={Number(studentProfile?.unreadFeedbackCount) || 0}
@@ -2435,14 +2720,25 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
                 />
               )}
 
+              {tapShield && createPortal(
+                <div key="tap-shield" aria-hidden="true" style={{ position: 'fixed', inset: 0, zIndex: 2147483647 }} />,
+                document.body
+              )}
+
               {(step === 'quiz' || step === 'feedback') && (
                 <ChallengeQuizView
                   key="quiz"
                   step={step}
+                  onReport={() => { reportedQuestionRef.current = null; setReportedQuestion(null); setIsReporting(true); }}
                   questions={questions}
                   currentIdx={currentIdx}
                   TOTAL_QUESTIONS={TOTAL_QUESTIONS}
                   timeLeft={timeLeft}
+                  timed={isTimedSession(challengeType)}
+                  sessionLabel={challengeType === 'extra' ? 'Extra round' : 'Daily Study'}
+                  attempt={usesAnswerAttempts(challengeType) ? attempt : FIRST_TRY}
+                  showFirstTryHint={!usesAnswerAttempts(challengeType)}
+                  lockedParts={usesAnswerAttempts(challengeType) ? solvedParts : {}}
                   countdown={countdown}
                   flash={flash}
                   selectedOption={selectedOption}
@@ -2472,6 +2768,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
               {step === 'result' && (
                 <ChallengeResultView
                   key="result"
+                  onAnotherRound={challengeType !== 'calc' && todayCompleted ? startExtraRound : null}
+                  anotherRoundBusy={extraRoundBusy}
                   questions={questions}
                   userAnswers={userAnswers}
                   answerResults={answerResults}
@@ -2552,7 +2850,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             key={`history-review-${selectedChallenge.id}`}
             questions={selectedChallenge.questions}
             userAnswers={selectedChallenge.userAnswers || []}
-            answerResults={selectedChallenge.answerResults || []}
+            // The pictures of the working out live in their own docs and arrive after the record.
+            answerResults={(selectedChallenge.answerResults || []).map((r, i) => (r && workingOutByIdx[i] ? { ...r, ...workingOutByIdx[i] } : r))}
             startIdx={0}
             isMobile={isMobile}
             isTabletLayout={isTabletCanvasLayout}

@@ -1,4 +1,4 @@
-import React, { useLayoutEffect, useRef } from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import MathGraph from './MathGraph';
 import NumberLine from './NumberLine';
 import GeometryFigure from './GeometryFigure';
@@ -8,6 +8,9 @@ import SvgGraph from './SvgGraph';
 import { encodeSvgDataUrl } from '../utils/geometrySvg';
 import { toDisplayText } from '../utils/mathPreprocess';
 import { insertKeyPointMarkers, keyPointMarkersToHtml } from '../utils/keyPoints';
+import { markGlossaryTerms, lookupTerm } from '../utils/conceptSearch';
+import GlossaryPopup from './GlossaryPopup';
+import { useProfile } from '../context/ProfileContext';
 import TrigonometricBoundaryAnglesTable from './TrigonometricBoundaryAnglesTable';
 
 // toDisplayText lives in a React-free module so the seed/seeder LaTeX
@@ -106,8 +109,10 @@ const fitWideMath = (target) => {
 
 // `keyPoints` (optional, [{ text, note }]) highlights parts of the content — see
 // utils/keyPoints.js; `onKeyPointClick(index, markElement)` fires when one is tapped.
-const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, onKeyPointClick }) => {
+const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, onKeyPointClick, glossary = false, glossaryYear = '' }) => {
   const containerRef = useRef(null);
+  const [glPop, setGlPop] = useState(null); // { entry, rect }
+  const { profile: glProfile } = useProfile();
   const hasKeyPoints = typeof content === 'string' && Array.isArray(keyPoints) && keyPoints.length > 0;
   const keyPointsSig = hasKeyPoints ? JSON.stringify(keyPoints) : '';
 
@@ -283,6 +288,7 @@ const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, o
             throwOnError: false,
           });
           fitWideMath(target);
+          if (glossary) markGlossaryTerms(target, glossaryYear || glProfile?.year || '');
         } catch (err) {
           console.warn('KaTeX render error:', err);
         }
@@ -315,7 +321,7 @@ const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, o
       if (retryTimer) clearTimeout(retryTimer);
       window.removeEventListener('resize', handleResize);
     };
-  }, [content, rawGraphData, keyPointsSig]);
+  }, [content, rawGraphData, keyPointsSig, glossary]);
 
   const hasText = lines.some((l) => String(l || '').trim().length > 0);
   const combinedStyle = {
@@ -364,7 +370,14 @@ const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, o
         <div
           ref={containerRef}
           style={{ ...textStyle, width: '100%', minWidth: 0, maxWidth: '100%', boxSizing: 'border-box' }}
-          onClick={onKeyPointClick ? (e) => {
+          onClick={(onKeyPointClick || glossary) ? (e) => {
+            const gl = glossary ? e.target.closest?.('.sapere-gl') : null;
+            if (gl) {
+              const entry = lookupTerm(gl.dataset.term, glossaryYear || glProfile?.year || '');
+              if (entry) { setGlPop({ entry, rect: gl.getBoundingClientRect() }); e.stopPropagation(); }
+              return;
+            }
+            if (!onKeyPointClick) return;
             const mark = e.target.closest?.('mark.sapere-kp');
             if (mark) onKeyPointClick(Number(mark.dataset.kp), mark);
           } : undefined}
@@ -433,6 +446,7 @@ const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, o
           )}
         </>
       )}
+      {glPop && <GlossaryPopup entry={glPop.entry} rect={glPop.rect} onClose={() => setGlPop(null)} />}
     </div>
   );
 };

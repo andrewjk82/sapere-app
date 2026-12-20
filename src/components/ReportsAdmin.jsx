@@ -1,23 +1,27 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { collection, query, orderBy, getDocs, doc, updateDoc, deleteDoc, getDoc, limit, setDoc, arrayUnion, increment, runTransaction, serverTimestamp } from 'firebase/firestore';
+import { doc, updateDoc, deleteDoc, getDoc, setDoc, arrayUnion, increment, runTransaction, serverTimestamp } from 'firebase/firestore';
+import { useWithMedia, useListWithMedia, mediaRef, deleteMedia } from '../utils/submissionMedia';
 import { db } from '../firebase/config';
 import { useAdminFeed } from '../context/AdminFeedContext';
 import { gradeSubmission } from '../services/gradingService';
 import { upsertRegisteredUserLeaderboard, upsertManualStudentLeaderboard } from '../services/leaderboardService';
 import { useToast } from '../context/ToastContext';
-import { AlertCircle, CheckCircle, ExternalLink, X, BookOpen, Trash2, ClipboardCheck, MessageSquare, ArrowRight, User, Calendar, Award, Wrench, Search, Activity } from 'lucide-react';
+import { AlertCircle, CheckCircle, ExternalLink, X, BookOpen, Trash2, ClipboardCheck, MessageSquare, ArrowRight, User, Calendar, Award, Wrench, Search } from 'lucide-react';
 import QuestionBankModal from './QuestionBankModal';
 import AnnotationModal from './AnnotationModal';
 import MathView from './MathView';
+import SolveTogether from './SolveTogether';
 import InteractiveFractionGrid from './challenge/InteractiveFractionGrid';
 import WorkedSolutionSteps from './challenge/WorkedSolutionSteps';
 import { parseSolutionSteps } from '../utils/solutionSteps';
 import { answersMatch } from '../utils/answerMatching';
 import { resolveCorrectOptionIndex, resolveCorrectOptionText } from '../utils/mcOptionShuffle';
-import TrafficMonitorPanel from './TrafficMonitorPanel';
 import { adminGetQuestion } from '../services/contentLoader';
 import { contentPatch } from '../services/contentApi';
+import { withTimeout } from '../utils/withTimeout';
+import { subscribeReports, resetReports } from '../services/teacherReports';
+import { adjustXp } from '../services/xpService';
 
 // ── Report provenance ────────────────────────────────────────────────────────
 // Students file reports from several places. Only some of them correspond to a
@@ -32,7 +36,8 @@ import { contentPatch } from '../services/contentApi';
 //   secret_note       Secret Note review request / issue   NO (local notebook)
 //   topic_practice    Learning-path topic practice         NO (unscored)
 //   exam_prep         Exam prep practice                   NO (unscored)
-const NON_CREDITABLE_SOURCES = new Set(['secret_note', 'topic_practice', 'exam_prep']);
+//   extra             Extra round (after Daily Challenge)   NO (no per-question record)
+const NON_CREDITABLE_SOURCES = new Set(['secret_note', 'topic_practice', 'exam_prep', 'extra']);
 const isCreditable = (r) => !NON_CREDITABLE_SOURCES.has(r?.source);
 
 /**
@@ -193,6 +198,7 @@ const getReportSource = (r) => {
     case 'review': return { label: 'Challenge Review', bg: '#eff6ff', color: '#1d4ed8' };
     case 'topic_practice': return { label: 'Topic Practice', bg: '#f0fdf4', color: '#15803d' };
     case 'exam_prep': return { label: 'Exam Prep', bg: '#fff7ed', color: '#c2410c' };
+    case 'extra': return { label: 'Extra round', bg: '#fdf4ff', color: '#a21caf' };
     case 'calc': return { label: 'Daily Calculation', bg: '#fffbeb', color: '#b45309' };
     case 'daily': return { label: 'Daily Challenge', bg: '#eef2ff', color: '#4338ca' };
     default:
@@ -221,7 +227,7 @@ const readLiveQuestion = async (qid) => {
   return d ? { ...d } : null;
 };
 
-const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenInBank }) => {
+const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenInBank, studentFilter = null, onClearStudentFilter }) => {
   // A report often snapshots a sub-question's own id; open its parent so the bank finds it.
   const openInBank = async (qid) => {
     if (!qid || !onOpenInBank) return;
@@ -244,11 +250,15 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
   const [reports, setReports] = useState([]);
   // Pending grading items come from the shared AdminFeedContext listener —
   // opening this screen must not add a second grading_queue subscription.
-  const { pendingGrading: gradingQueueRaw } = useAdminFeed();
+  const { pendingGrading: gradingQueueNoMedia } = useAdminFeed();
+  // Photos are read when this page is open (see utils/submissionMedia).
+  const gradingQueueRaw = useListWithMedia('grading_queue', gradingQueueNoMedia);
   const [reportsLoading, setReportsLoading] = useState(true);
+  const [reportsError, setReportsError] = useState('');
   const gradingLoading = false;
   const [editingQuestion, setEditingQuestion] = useState(null);
-  const [previewReport, setPreviewReport] = useState(null);
+  const [previewReportNoMedia, setPreviewReport] = useState(null);
+  const previewReport = useWithMedia('reports', previewReportNoMedia);
   const [previewQuestion, setPreviewQuestion] = useState(null);
   const [previewAttempt, setPreviewAttempt] = useState(null);
   const [previewAttemptLoading, setPreviewAttemptLoading] = useState(false);
@@ -261,7 +271,6 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
   const [aiBusy, setAiBusy] = useState({}); // { [itemId]: true } while re-running AI grading
   // Live question docs for grading-queue items missing subQuestions (keyed by questionId).
   const [gradingLiveQuestions, setGradingLiveQuestions] = useState({});
-  const ADMIN_REPORT_LIMIT = 100;
 
   const formatStudentAnswer = (answer) => {
     if (answer === null || answer === undefined || answer === '') return 'No answer recorded';
@@ -353,14 +362,13 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
     return null;
   };
 
-  // One-shot fetch instead of a permanent onSnapshot subscription.
-  // AdminFeedContext already covers live badge counts and new-item toasts.
-  // We refresh after every mutating action so the list stays accurate.
-  const fetchReports = useCallback(async () => {
-    try {
-      const qReports = query(collection(db, 'reports'), orderBy('createdAt', 'desc'), limit(ADMIN_REPORT_LIMIT));
-      const snapshot = await getDocs(qReports);
-      const rawReports = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+  // Live list (services/teacherReports): changes made here or by students show without refetching.
+  const [reportsTry, setReportsTry] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    let received = false;
+    let rawReports = [];
+    const liveById = {};   // questionId → live question (null while loading or missing)
 
       // Reports save only a lightweight questionData snapshot that omits
       // subQuestions, so multi-part questions showed only the parent prompt.
@@ -373,58 +381,51 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
       // it, and merging that in here would hide the actual (current,
       // correct) options behind stale sub-question labels
       // (2026-08-30: y10-5g-q14).
-      const idsToFetch = [...new Set(
-        rawReports
-          .filter(r => {
-            const qid = r.questionId || r.questionData?.id;
-            const hasSubs = Array.isArray(r.questionData?.subQuestions) && r.questionData.subQuestions.length > 0;
-            const hasOptions = Array.isArray(r.questionData?.options) && r.questionData.options.length > 0;
-            return qid && !hasSubs && !hasOptions;
-          })
-          .map(r => r.questionId || r.questionData?.id)
-      )];
-      const liveById = {};
-      await Promise.all(idsToFetch.map(async (qid) => {
-        try {
-          const d = await readLiveQuestion(qid);
-          if (d) liveById[qid] = d;
-        } catch { /* non-fatal — report still renders its parent prompt */ }
-      }));
-      const enriched = rawReports.map(r => {
-        const qid = r.questionId || r.questionData?.id;
-        const live = qid ? liveById[qid] : null;
-        if (live && Array.isArray(live.subQuestions) && live.subQuestions.length > 0) {
-          return {
-            ...r,
-            questionData: {
-              ...(r.questionData || {}),
-              subQuestions: live.subQuestions,
-              graphData: r.questionData?.graphData ?? live.graphData,
-            },
-          };
-        }
-        return r;
-      });
-      setReports(enriched);
-    } catch (err) {
-      console.error('Reports fetch error:', err);
-    } finally {
+    const needsLive = (r) => !(r.questionData?.subQuestions?.length > 0) && !(r.questionData?.options?.length > 0);
+    const enrich = (r) => {
+      const live = needsLive(r) ? liveById[r.questionId || r.questionData?.id] : null;
+      if (!(live?.subQuestions?.length > 0)) return r;
+      return {
+        ...r,
+        questionData: {
+          ...(r.questionData || {}),
+          subQuestions: live.subQuestions,
+          graphData: r.questionData?.graphData ?? live.graphData,
+        },
+      };
+    };
+    const show = () => { if (!cancelled) setReports(rawReports.map(enrich)); };
+
+    const unsubscribe = subscribeReports(({ docs }) => {
+      received = true;
+      rawReports = docs;
+      // Show the list right away; the details above fill in afterwards, so a slow content download never blocks it.
+      show();
+      setReportsError('');
       setReportsLoading(false);
-    }
-  }, []);
 
-  useEffect(() => {
-    fetchReports();
-  }, [fetchReports]);
+      const ids = [...new Set(docs.filter(needsLive).map((r) => r.questionId || r.questionData?.id))]
+        .filter((qid) => qid && !(qid in liveById));
+      if (!ids.length) return;
+      ids.forEach((qid) => { liveById[qid] = null; });
+      Promise.all(ids.map(async (qid) => {
+        try {
+          liveById[qid] = await withTimeout(readLiveQuestion(qid), 15000);
+        } catch { /* non-fatal — report still renders its parent prompt */ }
+      })).then(show);
+    }, (err) => {
+      if (cancelled || received) return;
+      setReportsError(err?.message === 'timeout' ? 'The reports did not load in time.' : (err?.message || 'The reports could not be loaded.'));
+      setReportsLoading(false);
+    });
+    return () => { cancelled = true; unsubscribe(); };
+  }, [reportsTry]);
 
-  const loading = (viewMode === 'traffic')
-    ? false
-    : (viewMode === 'reports' ? reportsLoading : gradingLoading);
+  const loading = viewMode === 'reports' ? reportsLoading : gradingLoading;
 
   const handleMarkResolved = async (reportId) => {
     try {
       await updateDoc(doc(db, 'reports', reportId), { status: 'resolved' });
-      await fetchReports();
     } catch (err) {
       console.error('Error resolving report:', err);
     }
@@ -574,6 +575,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
     const questionId = report.questionId || report.questionData?.id;
     const fallbackIndex = report.questionIndex ?? null;
     if (!studentId || (!questionId && fallbackIndex == null)) return null;
+    if (report.source === 'extra') return null; // no record of its own: the index would match a different question
 
     const roots = ['users', 'students'];
     const statCollections = ['daily_stats', 'calc_stats'];
@@ -726,7 +728,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
           const displayName = updatedUserData.name || updatedUserData.displayName ||
             (updatedUserData.firstName ? `${updatedUserData.firstName} ${updatedUserData.lastName || ''}`.trim() : '') ||
             report.studentName || 'Student';
-          const avatarUrl = updatedUserData.avatarUrl || updatedUserData.dreamImageUrl ||
+          const avatarUrl = updatedUserData.dreamImageUrl || updatedUserData.avatarUrl ||
             `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(report.studentId)}`;
 
           transaction.set(doc(db, 'leaderboard', leaderboardId), {
@@ -772,37 +774,17 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
     const XP_GRANT = 10;
     const POINTS_GRANT = 10;
 
-    const roots = ['users', 'students'];
-    let userRef = null;
-    let userSnap = null;
-
-    for (const root of roots) {
-      const ref = doc(db, root, studentId);
-      const snap = await getDoc(ref);
-      if (snap.exists()) { userRef = ref; userSnap = snap; break; }
-    }
-
-    if (!userRef || !userSnap) throw new Error('user-not-found');
-
-    await runTransaction(db, async (transaction) => {
-      const snap = await transaction.get(userRef);
-      if (!snap.exists()) throw new Error('user-not-found');
-      const data = snap.data();
-      const newXP = (Number(data.totalXP) || 0) + XP_GRANT;
-      transaction.update(userRef, {
-        totalXP: newXP,
-        points: increment(POINTS_GRANT),
-        updatedAt: restoredAt,
-      });
-      const reportRef = doc(db, 'reports', report.id);
-      transaction.update(reportRef, {
+    // XP and the leaderboard move together (this path used to leave the leaderboard behind).
+    await adjustXp(studentId, XP_GRANT, {
+      extra: { points: increment(POINTS_GRANT) },
+      alsoInTx: (transaction) => transaction.update(doc(db, 'reports', report.id), {
         status: 'resolved',
         creditRestored: true,
         creditRestoredAt: restoredAt,
         creditRestoredDirectly: true,
         restoredPoints: 1,
         restoredXp: XP_GRANT,
-      });
+      }),
     });
   };
 
@@ -900,8 +882,8 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
     if (!confirmed) return;
 
     try {
+      deleteDoc(mediaRef('reports', reportId)).catch(() => {});
       await deleteDoc(doc(db, 'reports', reportId));
-      await fetchReports();
     } catch (err) {
       console.error('Error deleting report:', err);
       alert('Failed to delete report. Please try again.');
@@ -915,8 +897,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
 
     try {
       setIsDeletingAll(true);
-      await Promise.all(reports.map(report => deleteDoc(doc(db, 'reports', report.id))));
-      await fetchReports();
+      await Promise.all(reports.map(report => { deleteMedia('reports', report); return deleteDoc(doc(db, 'reports', report.id)); }));
     } catch (err) {
       console.error('Error deleting reports:', err);
       alert('Failed to delete reports. Please try again.');
@@ -932,7 +913,11 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
       const typedComment = (comments[item.id] || '').trim();
       const feedback = typedComment || item.aiAssessment?.feedback || null;
       const annotation = item.teacherAnnotation || null;
-      await gradeSubmission(item, approved, feedback, annotation);
+      // Never sit on "Grading…" for good (iPad connection stalls): after 25 s say so and free the buttons.
+      await Promise.race([
+        gradeSubmission(item, approved, feedback, annotation),
+        new Promise((_, reject) => { window.setTimeout(() => reject(new Error('The server is slow to answer. Check the connection; if the item is still listed, try again.')), 25000); }),
+      ]);
       setComments(prev => { const next = { ...prev }; delete next[item.id]; return next; });
       showToast(approved ? 'Approved — points awarded.' : 'Rejected.', approved ? 'success' : 'info');
     } catch (err) {
@@ -993,7 +978,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
   };
 
   const renderReportsList = () => {
-    const filtered = reports.filter(r => filterBySearch(r.studentName));
+    const filtered = reports.filter(r => (!studentFilter || r.studentId === studentFilter.id) && filterBySearch(r.studentName));
     return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
       {filtered.length === 0 ? (
@@ -1056,7 +1041,17 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
             <div style={{ background: '#f8fafc', padding: '16px', borderRadius: '12px', color: '#475569', fontStyle: 'italic', fontSize: '1.05rem' }}>"{report.message}"</div>
             {report.questionData && (
               <div style={{ marginTop: '16px', borderTop: '1px solid #f1f5f9', paddingTop: '16px' }}>
-                <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>Reported Question</span>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                  <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>Reported Question</span>
+                  <SolveTogether item={{
+                    questionText: report.questionData.question || report.questionData.text || '',
+                    graphData: report.questionData.graphData,
+                    questionImage: report.questionData.questionImage,
+                    options: report.questionData.options,
+                    // As below: top-level options mean stale subQuestions are ignored.
+                    subQuestions: report.questionData.options?.length ? [] : report.questionData.subQuestions,
+                  }} />
+                </div>
                 <div style={{ margin: '8px 0 0' }}>
                   <MathView content={report.questionData.question || report.questionData.text || 'No question text'} graphData={report.questionData.graphData} style={{ fontWeight: 600, color: '#1e293b' }} />
                 </div>
@@ -1105,7 +1100,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
   };
 
   const renderGradingQueue = () => {
-    const filtered = gradingQueue.filter(item => filterBySearch(item.userName));
+    const filtered = gradingQueue.filter(item => (!studentFilter || item.userId === studentFilter.id) && filterBySearch(item.userName));
     return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
       {filtered.length === 0 ? (
@@ -1142,8 +1137,8 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                 <span style={{ padding: '4px 10px', background: '#e0e7ff', color: '#6366f1', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', display: 'inline-block' }}>
                   {item.requiresManualGrading ? 'Manual Grade Required' : item.type}
                 </span>
-                <span style={{ padding: '4px 10px', background: item.challengeType === 'calc' ? '#fffbeb' : item.challengeType === 'exam_prep' ? '#fff7ed' : '#eef2ff', color: item.challengeType === 'calc' ? '#b45309' : item.challengeType === 'exam_prep' ? '#c2410c' : '#4338ca', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', marginLeft: '6px', display: 'inline-block' }}>
-                  {item.challengeType === 'calc' ? 'Daily Calculation' : item.challengeType === 'exam_prep' ? 'Exam Prep' : 'Daily Challenge'}
+                <span style={{ padding: '4px 10px', background: item.challengeType === 'calc' ? '#fffbeb' : item.challengeType === 'exam_prep' ? '#fff7ed' : item.challengeType === 'curriculum' ? '#ecfdf5' : '#eef2ff', color: item.challengeType === 'calc' ? '#b45309' : item.challengeType === 'exam_prep' ? '#c2410c' : item.challengeType === 'curriculum' ? '#047857' : '#4338ca', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', marginLeft: '6px', display: 'inline-block' }}>
+                  {item.challengeType === 'calc' ? 'Daily Calculation' : item.challengeType === 'exam_prep' ? 'Exam Prep' : item.challengeType === 'curriculum' ? 'Curriculum' : 'Daily Challenge'}
                 </span>
               </div>
             </div>
@@ -1154,7 +1149,10 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                 return (
                   <>
               <div style={{ marginBottom: '24px' }}>
-                <span style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Question</span>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Question</span>
+                  <SolveTogether item={item} />
+                </div>
                 <div style={{ marginTop: '10px', padding: '16px', background: '#f1f5f9', borderRadius: '16px' }}>
                   {(() => {
                     const isSketchQuestion = item.type === 'graph_sketch' || item.type === 'teacher_review' || (item.requiresManualGrading && /(draw|sketch|construct)/i.test(item.questionText || ''));
@@ -1531,6 +1529,16 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
       <div className="app-page__header">
         <div className="app-page__title">
           <h2>Reports & Review</h2>
+          {studentFilter && (
+            <button
+              type="button"
+              onClick={() => onClearStudentFilter?.()}
+              title="Show everyone again"
+              style={{ marginLeft: 12, border: 0, borderRadius: 999, background: '#ede9fe', color: '#5b3fc4', padding: '6px 14px', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}
+            >
+              {studentFilter.name || 'Student'} only ✕
+            </button>
+          )}
         </div>
 
         <div style={{ position: 'relative', marginLeft: 'auto' }}>
@@ -1567,12 +1575,6 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
               </span>
             )}
           </button>
-          <button
-            onClick={() => handleSetViewMode('traffic')}
-            style={{ padding: '10px 20px', borderRadius: '14px', border: 'none', background: viewMode === 'traffic' ? 'white' : 'transparent', color: viewMode === 'traffic' ? '#6366f1' : '#64748b', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: viewMode === 'traffic' ? '0 4px 12px rgba(0,0,0,0.05)' : 'none', transition: 'all 0.2s' }}
-          >
-            <Activity size={18} /> Traffic Live
-          </button>
         </div>
 
         {viewMode === 'reports' && reports.length > 0 && (
@@ -1586,8 +1588,14 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
         )}
       </div>
 
-      <div style={{ padding: '0 24px 40px', maxWidth: (viewMode === 'traffic') ? '1200px' : '900px', transition: 'max-width 0.3s ease' }}>
-        {loading ? (
+      <div style={{ padding: '0 24px 40px', maxWidth: '900px' }}>
+        {viewMode === 'reports' && !loading && reportsError && reports.length === 0 ? (
+          <div style={{ textAlign: 'center', padding: '80px 0' }}>
+            <p style={{ color: '#be123c', fontWeight: 800, marginBottom: 6 }}>{reportsError}</p>
+            <p style={{ color: '#94a3b8', fontWeight: 600, fontSize: '0.85rem', marginBottom: 16 }}>Check the connection, then try again.</p>
+            <button type="button" onClick={() => { resetReports(); setReportsError(''); setReportsLoading(true); setReportsTry((n) => n + 1); }} style={{ height: 40, padding: '0 20px', borderRadius: 12, border: 0, background: '#6366f1', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>Retry</button>
+          </div>
+        ) : loading ? (
           <div style={{ textAlign: 'center', padding: '100px 0' }}>
             <div className="sapere-loader" style={{ margin: '0 auto 20px' }}></div>
             <p style={{ color: '#94a3b8', fontWeight: 700 }}>Loading items...</p>
@@ -1600,10 +1608,8 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
           >
             {viewMode === 'reports' ? (
               renderReportsList()
-            ) : viewMode === 'grading' ? (
-              renderGradingQueue()
             ) : (
-              <TrafficMonitorPanel />
+              renderGradingQueue()
             )}
           </motion.div>
         )}

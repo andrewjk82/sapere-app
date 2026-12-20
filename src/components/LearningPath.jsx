@@ -2,13 +2,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { scanTopicProgress } from '../utils/topicProgressScan';
 import { createPortal } from 'react-dom';
-import { CheckCircle2, Lock, Play, BookMarked, RotateCcw, Trophy, BookOpen, GraduationCap, Network, FileText, ExternalLink, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { PenLine, CheckCircle2, Lock, Play, BookMarked, RotateCcw, Trophy, BookOpen, GraduationCap, Network, FileText, ExternalLink, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { StudyTimerStartButton } from './studyTimer/StudyTimerPill';
 import CurriculumGraph3D from './CurriculumGraph3D';
+import MyNotePad from './MyNotePad';
 import { db } from '../firebase/config';
 import { doc, getDoc, setDoc, serverTimestamp } from 'firebase/firestore';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
+import useStudentSessions from '../hooks/useStudentSessions';
+import { deriveTopicStates, topicStatuses, byChapter } from '../utils/topicProgress';
 import { withTimeout } from '../utils/withTimeout';
 import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { localCache } from '../services/localCacheService';
@@ -19,6 +22,7 @@ import CheatSheetLightbox from './CheatSheetLightbox';
 import ChapterDetailView from './ChapterDetailView';
 import TopicPracticeSession from './TopicPracticeSession';
 import PdfViewer from './PdfViewer';
+import TextbookAnswerSheet from './TextbookAnswerSheet';
 import WorkingOutCanvas from './WorkingOutCanvas';
 import { useCurriculumNote } from '../utils/useCurriculumNote';
 import { noteKeyForTopic } from '../utils/curriculumLocalNotes';
@@ -26,7 +30,7 @@ import { loadLastStudy, saveLastStudy, shortChapterLabel, peekContinueStudy, con
 import { findTopicAfter } from '../utils/lessonTopics';
 import { recordTopicWriting } from '../utils/lessonWriting';
 import './learning-path.css';
-import { useSplitLayout } from '../utils/useSplitLayout';
+import { useSplitLayout, PHONE_MAX_SHORT_SIDE } from '../utils/useSplitLayout';
 import { SplitPanes, SplitLayoutToggle } from './SplitPanes';
 
 const normalizeCurriculumTopics = (chapters) => (Array.isArray(chapters) ? chapters : []).map((chapter) => {
@@ -54,10 +58,13 @@ const normalizeCurriculumTopics = (chapters) => (Array.isArray(chapters) ? chapt
 // Touch device whose screen is tablet-sized (iPhones are under 600pt on the short side).
 const isTabletDevice = () => {
   if (typeof window === 'undefined') return false;
-  const touch = navigator.maxTouchPoints > 0 || window.matchMedia('(pointer: coarse)').matches;
+  const coarse = window.matchMedia('(pointer: coarse)').matches;
+  const touch = navigator.maxTouchPoints > 0 || coarse;
   const short = Math.min(window.screen?.width || 0, window.screen?.height || 0);
   const long = Math.max(window.screen?.width || 0, window.screen?.height || 0);
-  return touch && short >= 600 && long <= 1600;
+  // The size cap only keeps touch laptops out. A finger-first device can be any size: many Android tablets
+  // report a long side over 1600, and were shown the PDF with no notes.
+  return touch && short >= PHONE_MAX_SHORT_SIDE && (coarse || long <= 1600);
 };
 
 const worksheetNavBtn = (enabled) => ({
@@ -76,10 +83,12 @@ const LearningPath = ({ profile }) => {
   const [selectedChapter, setSelectedChapter] = useState(null); // { chapter, state }
   const [selectedTopic, setSelectedTopic] = useState(null);    // { topic, chapter }
   const [showGraph3D, setShowGraph3D] = useState(false);
+  const [showMyNote, setShowMyNote] = useState(false);
   // Where the student last studied (this browser only) — drives the "Continue studying" button.
   const [lastStudy, setLastStudy] = useState(null);
   const pendingResumeRef = useRef(null); // { chapterId } waiting for its track's chapters to load
   const [cheatSheetPreview, setCheatSheetPreview] = useState(null); // { url, title } | null
+  const [answersFor, setAnswersFor] = useState(null); // topic id whose answer key is open over the worksheet
   const [pdfPreview, setPdfPreview] = useState(null); // { raw, url, openUrl, title } | null — topic worksheet
   const curriculumNoteKey = pdfPreview?.noteKey;
   const curriculumCanvasRef = useRef(null);
@@ -238,38 +247,44 @@ const LearningPath = ({ profile }) => {
   }, [availableSubjects, activeSubject]);
 
   // ── Derive each chapter's state and lesson count ──────────────────────
+  // Same "Done" rule as the teacher's Class page and student screen (utils/topicProgress): a topic is done once it was
+  // taught in a lesson, the homework was checked and any mistakes were gone through — or the teacher marked it done.
+  // A chapter is done when all its topics are. (Own practice % still shows on each topic chip; it no longer decides
+  // whether the chapter counts as done.)
+  const lessons = useStudentSessions(user?.uid);
+  const topicStates = useMemo(() => {
+    const allTopics = curriculum.flatMap((chapter) => (Array.isArray(chapter.topics) && chapter.topics.length > 0
+      ? chapter.topics.map((t) => ({ id: t.id, code: t.code || '', title: t.title || '', chapterId: chapter.id, chapterTitle: chapter.title }))
+      : [{ id: chapter.id, code: '', title: chapter.title, chapterId: chapter.id, chapterTitle: chapter.title }]));
+    const derived = lessons ? deriveTopicStates(lessons, new Date().toLocaleDateString('en-CA')) : new Map();
+    return topicStatuses(allTopics, derived, { completed: profile?.completedChapters || [], overrides: profile?.progressOverrides || {} });
+  }, [curriculum, lessons, profile?.completedChapters, profile?.progressOverrides]);
+  const doneTopicIds = useMemo(() => new Set(topicStates.filter((t) => t.state === 'done').map((t) => t.id)), [topicStates]);
+
   const nodes = useMemo(() => {
     const teacherAssigned = profile?.assignedChapters || [];
     const teacherCompleted = profile?.completedChapters || [];
     const noAssignments = teacherAssigned.length === 0 && teacherCompleted.length === 0;
+    const perChapter = byChapter(topicStates);
 
     return curriculum.map((chapter, idx) => {
-      const topicMap = progress[chapter.id] || {};
       const topics = Array.isArray(chapter.topics) ? chapter.topics : [];
-      const lessons = topics.length || chapter.modules || 12;
+      const lessonsCount = topics.length || chapter.modules || 12;
+      const c = perChapter[chapter.id] || { done: 0, total: 0 };
 
-      const isTeacherCompleted = teacherCompleted.includes(chapter.id);
+      const isDone = c.total > 0 && c.done === c.total;
+      const pct = c.total > 0 ? Math.round((c.done / c.total) * 100) : 0;
+
       const isTeacherAssigned = teacherAssigned.includes(chapter.id);
-
-      // Mastered when teacher marked complete OR every topic is at 100%
-      const allTopicsDone = topics.length > 0 && topics.every((t) => (topicMap[t.id] || 0) === 100);
-      const isDone = isTeacherCompleted || allTopicsDone;
-
-      // Overall chapter progress = average of topic progresses
-      const topicPcts = topics.map((t) => topicMap[t.id] || 0);
-      const pct = isTeacherCompleted ? 100 : topics.length > 0
-        ? Math.round(topicPcts.reduce((s, p) => s + p, 0) / topics.length)
-        : 0;
-
       const isCurrent = !isDone && (isTeacherAssigned || (noAssignments && idx === 0));
       const isNext = !isDone && !isCurrent && (isTeacherAssigned || (noAssignments && idx < 3));
 
       return {
-        ...chapter, idx, lessons, pct,
+        ...chapter, idx, lessons: lessonsCount, pct,
         state: isDone ? 'done' : isCurrent ? 'current' : isNext ? 'next' : 'locked',
       };
     });
-  }, [curriculum, progress, profile?.assignedChapters, profile?.completedChapters]);
+  }, [curriculum, topicStates, profile?.assignedChapters, profile?.completedChapters]);
 
   const overview = useMemo(() => {
     const total = nodes.length || 1;
@@ -466,6 +481,7 @@ const LearningPath = ({ profile }) => {
           chapterState={selectedChapter.state}
           lastTopicId={lastStudy && lastStudy.chapterId === selectedChapter.chapter.id ? lastStudy.topicId : ''}
           profile={profile}
+          doneTopicIds={doneTopicIds}
           onBack={() => setSelectedChapter(null)}
           onStartTopic={(topic, chapter) => {
             setSelectedTopic({ topic, chapter });
@@ -486,14 +502,14 @@ const LearningPath = ({ profile }) => {
   const pill = (label, value, sub, { lead = false, icon = null } = {}) => (
     <div style={{
       padding: '18px 20px', borderRadius: '20px', position: 'relative', overflow: 'hidden', minWidth: 0,
-      background: lead ? 'linear-gradient(135deg, #1e1b4b, #312e81)' : 'rgba(255,255,255,0.9)',
+      background: lead ? '#efeaff' : 'rgba(255,255,255,0.9)',
       border: lead ? 'none' : '1px solid rgba(167,139,250,0.18)',
-      boxShadow: lead ? '0 18px 40px rgba(30,27,75,0.25)' : '0 8px 24px rgba(91,33,182,0.05)',
+      boxShadow: '0 8px 24px rgba(91,33,182,0.07)',
     }}>
-      {icon && <div style={{ position: 'absolute', right: '16px', top: '14px', color: lead ? 'rgba(245,208,254,0.55)' : 'rgba(139,92,246,0.32)' }}>{icon}</div>}
-      <div style={{ fontSize: '0.64rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: lead ? 'rgba(255,255,255,0.7)' : '#8b7aa7' }}>{label}</div>
-      <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '2rem', fontWeight: 800, lineHeight: 1.05, marginTop: '4px', color: lead ? '#fff' : '#1e1b4b' }}>{value}</div>
-      <div style={{ fontSize: '0.8rem', fontWeight: 700, marginTop: '6px', color: lead ? 'rgba(255,255,255,0.8)' : '#6d6a85' }}>{sub}</div>
+      {icon && <div style={{ position: 'absolute', right: '16px', top: '14px', color: 'rgba(139,92,246,0.4)' }}>{icon}</div>}
+      <div style={{ fontSize: '0.64rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#8b7aa7' }}>{label}</div>
+      <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '2rem', fontWeight: 800, lineHeight: 1.05, marginTop: '4px', color: '#1e1b4b' }}>{value}</div>
+      <div style={{ fontSize: '0.8rem', fontWeight: 700, marginTop: '6px', color: '#6d6a85' }}>{sub}</div>
     </div>
   );
 
@@ -506,7 +522,7 @@ const LearningPath = ({ profile }) => {
   };
 
   return (
-    <div style={{ maxWidth: '900px', margin: '0 auto' }}>
+    <div style={{ width: '100%' }}>
       {/* Top-left row: year/course track toggle (multi-year or multi-course students) + subject switch */}
       {(tracks.length > 1 || availableSubjects.length > 1) && (
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px', flexWrap: 'wrap' }}>
@@ -585,15 +601,30 @@ const LearningPath = ({ profile }) => {
           style={{
             display: 'inline-flex', alignItems: 'center', gap: '7px',
             padding: '8px 16px', borderRadius: '12px', border: 'none', cursor: 'pointer',
-            background: 'linear-gradient(135deg, #6366f1, #8b5cf6)',
-            color: '#fff', fontSize: '0.82rem', fontWeight: 700,
-            boxShadow: '0 2px 12px rgba(99,102,241,0.35)',
+            background: '#ddd6fe',
+            color: '#4c1d95', fontSize: '0.82rem', fontWeight: 800,
+            boxShadow: 'none',
           }}
         >
           <Network size={15} />
           Journey Map
         </button>
+        <button
+          onClick={() => setShowMyNote(true)}
+          style={{
+            display: 'inline-flex', alignItems: 'center', gap: '7px',
+            padding: '8px 16px', borderRadius: '12px', border: 'none', cursor: 'pointer',
+            background: '#fef3c7',
+            color: '#92400e', fontSize: '0.82rem', fontWeight: 800,
+            boxShadow: 'none',
+          }}
+        >
+          <PenLine size={15} />
+          Note
+        </button>
       </div>
+
+      {showMyNote && <MyNotePad uid={user?.uid} onClose={() => setShowMyNote(false)} />}
 
       {/* 3D Graph overlay — portal to escape Framer Motion stacking context */}
       {showGraph3D && createPortal(
@@ -664,8 +695,8 @@ const LearningPath = ({ profile }) => {
                       padding: '9px 14px', borderRadius: '12px', border: 'none',
                       fontSize: '0.8rem', fontWeight: 800,
                       cursor: n.state === 'locked' ? 'not-allowed' : 'pointer',
-                      background: n.state === 'locked' ? '#f1f5f9' : s.accent,
-                      color: n.state === 'locked' ? '#94a3b8' : '#fff',
+                      background: n.state === 'locked' ? '#f1f5f9' : `color-mix(in srgb, ${s.accent} 24%, #fff)`,
+                      color: n.state === 'locked' ? '#94a3b8' : `color-mix(in srgb, ${s.accent} 80%, #000)`,
                     }}
                   >
                     <s.CtaIcon size={14} /> {s.cta}
@@ -787,14 +818,9 @@ const LearningPath = ({ profile }) => {
       </AnimatePresence>
 
       {pdfPreview && createPortal(
-        <div
-          onClick={() => { saveCurriculumNoteNow(); setPdfPreview(null); }}
-          style={{ position: 'fixed', inset: 0, zIndex: 10000, background: 'rgba(15,23,42,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }}
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            style={{ width: isTablet ? 'min(1500px, 100%)' : 'min(960px, 100%)', height: isTablet ? '94vh' : 'min(90vh, 1100px)', background: '#fff', borderRadius: 20, overflow: 'hidden', display: 'flex', flexDirection: 'column', boxShadow: '0 24px 60px rgba(15,23,42,0.35)' }}
-          >
+        // A full page, like the teacher's lesson screen: nothing of the app shows behind it. Close with the × button.
+        <div style={{ position: 'fixed', inset: 0, zIndex: 10000, background: '#fff', display: 'flex' }}>
+          <div style={{ width: '100%', height: '100%', background: '#fff', overflow: 'hidden', position: 'relative', display: 'flex', flexDirection: 'column' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 16px', borderBottom: '1px solid #e2e8f0' }}>
               <FileText size={18} color="#7c3aed" />
               {worksheetIndex >= 0 && worksheetSequence.length > 1 && (
@@ -808,6 +834,14 @@ const LearningPath = ({ profile }) => {
                   Next <ChevronRight size={18} strokeWidth={3} />
                 </button>
               )}
+              <button
+                type="button"
+                onClick={() => setAnswersFor((cur) => (cur === pdfPreview.topicId ? null : pdfPreview.topicId))}
+                aria-pressed={answersFor === pdfPreview.topicId}
+                style={{ display: 'inline-flex', alignItems: 'center', gap: 5, border: 0, borderRadius: 10, padding: '7px 12px', background: answersFor === pdfPreview.topicId ? '#7c3aed' : '#f5f3ff', color: answersFor === pdfPreview.topicId ? '#fff' : '#6d28d9', fontWeight: 800, fontSize: '0.8rem', cursor: 'pointer', whiteSpace: 'nowrap' }}
+              >
+                <CheckCircle2 size={15} /> Check answer
+              </button>
               <StudyTimerStartButton />
               {isTablet && <SplitLayoutToggle layout={notesLayout} onChange={setLayoutChoice} />}
               <a href={pdfPreview.openUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.8rem', fontWeight: 700, color: '#6d28d9', textDecoration: 'none' }}>
@@ -846,6 +880,9 @@ const LearningPath = ({ profile }) => {
               />
             ) : (
               <PdfViewer src={worksheet.src} loading={worksheet.loading} fallback={worksheet.fallback} storageKey={worksheet.fileId} style={{ flex: 1, minHeight: 0 }} />
+            )}
+            {answersFor === pdfPreview.topicId && (
+              <TextbookAnswerSheet key={pdfPreview.topicId} topicId={pdfPreview.topicId} title={pdfPreview.title} onClose={() => setAnswersFor(null)} />
             )}
           </div>
         </div>,

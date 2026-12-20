@@ -7,7 +7,7 @@ import { useProfile } from '../../context/ProfileContext';
 import { useToast } from '../../context/ToastContext';
 import { randomSubjectColor } from '../../utils/subjectColors';
 import SubjectStopwatch from './SubjectStopwatch';
-import SubjectExamPanel from './SubjectExamPanel';
+import DriveRestoreBanner from './DriveRestoreBanner';
 import StudyNotesPage from './StudyNotesPage';
 import StudyStatsCharts from './StudyStatsCharts';
 import StudyTimeLeaderboard from './StudyTimeLeaderboard';
@@ -28,6 +28,7 @@ const StudyTimerPage = () => {
   const { subject: activeSubject, lastFlush, myTotalSec } = useStudyTimer();
   const [notesRefreshKey, setNotesRefreshKey] = useState(0);
   const [view, setView] = useState('timer'); // 'timer' | 'notes'
+  const [logSubject, setLogSubject] = useState(null); // subject the Study log opens on (set from a subject's notebook)
 
   const subjects = useMemo(() => studySubjectsFor(profile), [profile]);
 
@@ -104,21 +105,23 @@ const StudyTimerPage = () => {
 
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="app-page">
-      <div style={{ marginBottom: 20 }}>
-        <h1 style={{ margin: 0, fontSize: isMobile ? '1.5rem' : '1.9rem', fontWeight: 900, color: '#1e1b4b' }}>Study Planner</h1>
-        <p style={{ margin: '4px 0 0', color: '#64748b', fontWeight: 600, fontSize: '0.85rem' }}>
-          Start the clock, pick a subject, and watch your progress add up.
-        </p>
+      <div className="app-page__header" style={{ marginBottom: 20 }}>
+        <div className="app-page__title">
+          <h2>Study Planner</h2>
+          <p>Start the clock, pick a subject, and watch your progress add up.</p>
+        </div>
       </div>
+
+      {view === 'timer' && <DriveRestoreBanner uid={user?.uid} hasBackup={Boolean(profile?.driveNotesBackup)} />}
 
       {view === 'notes' && (
         <StudyNotesPage
           uid={user?.uid}
           subjects={subjects}
           subjectColors={subjectColors}
-          initialSubject={activeSubject || 'all'}
+          initialSubject={logSubject || activeSubject || 'all'}
           refreshKey={notesRefreshKey}
-          onBack={() => setView('timer')}
+          onBack={() => { setView('timer'); setLogSubject(null); }}
         />
       )}
 
@@ -131,13 +134,9 @@ const StudyTimerPage = () => {
             onAddSubject={handleAddSubject}
             onRemoveSubject={handleRemoveSubject}
             onNotesSaved={() => setNotesRefreshKey((k) => k + 1)}
-          />
-          <SubjectExamPanel
-            subject={activeSubject || subjects[0]}
-            subjectColors={subjectColors}
             examDates={examDates}
             onSetExamDate={handleSetExamDate}
-            onOpenNotes={() => { setView('notes'); window.scrollTo({ top: 0 }); }}
+            onOpenStudyLog={(s) => { setLogSubject(s); setView('notes'); window.scrollTo({ top: 0 }); }}
           />
           <StudyStatsCharts uid={user?.uid} lastFlush={lastFlush} subjectColors={subjectColors} />
         </div>

@@ -1623,6 +1623,49 @@
               "note": "Change equals the amount paid minus the total cost."
             }
           ]
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q2",
+          "type": "mc",
+          "stem": "Write an algebraic expression to match the words: \"Subtract three from the product of two and \\(x\\).\"",
+          "options": [
+            "\\(3 - 2x\\)",
+            "\\(2x - 3\\)",
+            "\\(2(x - 3)\\)",
+            "\\(2 + x - 3\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Product of two and \\(x\\)\" is \\(2x\\). \"Subtract three from \\(A\\)\" means \\(A - 3\\), NOT \\(3 - A\\)!",
+          "keyPoints": [
+            {
+              "text": "Subtract three from",
+              "note": "Subtracting \\(3\\) FROM something puts \\(- 3\\) at the end."
+            },
+            {
+              "text": "product of two and \\(x\\)",
+              "note": "Product means multiplication: \\(2 \\times x = 2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Translate \"the product of two and \\(x\\)\" into algebra.",
+              "work": "\\(2 \\times x = 2x\\)"
+            },
+            {
+              "explain": "Translate \"subtract three from ...\" carefully: we start with \\(2x\\) and take away \\(3\\).",
+              "work": "\\(2x - 3\\)"
+            },
+            {
+              "explain": "Check the order: \\(3 - 2x\\) would mean \"subtract the product of two and \\(x\\) from three\", which is the opposite.",
+              "work": "Correct order is \\(2x - 3\\)."
+            },
+            {
+              "explain": "State the final algebraic expression.",
+              "work": "\\(2x - 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3332,6 +3375,123 @@
               "work": "\\(-8\\div(k+4j)=\\dfrac{-8}{k+4j}\\)"
             }
           ],
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(16 + c \\div 2\\).",
+          "options": [
+            "\\(\\frac{16 + c}{2}\\)",
+            "\\(8 + c\\)",
+            "\\(16 + \\frac{c}{2}\\)",
+            "\\(16 + 2c\\)"
+          ],
+          "answer": 2,
+          "hint": "Follow order of operations (BODMAS): division happens before addition, so only \\(c\\) is divided by \\(2\\), written as \\(\\frac{c}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "16 + c \\div 2",
+              "note": "Division comes before addition, so write \\(c \\div 2\\) as \\(\\frac{c}{2}\\), not \\(\\frac{16 + c}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: division (\\(c \\div 2\\)) must be performed before addition.",
+              "work": "\\(16 + (c \\div 2)\\)"
+            },
+            {
+              "explain": "Write \\(c \\div 2\\) in standard algebraic fraction notation.",
+              "work": "\\(c \\div 2 = \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Combine with the \\(16 +\\) term.",
+              "work": "\\(16 + \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Confirm \\(16\\) and \\(\\frac{c}{2}\\) are unlike terms and cannot be combined further.",
+              "work": "Final answer: \\(16 + \\frac{c}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q2",
+          "type": "mc",
+          "stem": "Which statement correctly explains the difference between \\(a + a\\) and \\(a \\times a\\)?",
+          "options": [
+            "\\(a + a = 2a\\) (adding \\(a\\) to itself gives twice \\(a\\)), whereas \\(a \\times a = a^2\\) (multiplying \\(a\\) by itself gives \\(a\\) squared).",
+            "\\(a + a = a^2\\) whereas \\(a \\times a = 2a\\).",
+            "They are always equal for every value of \\(a\\).",
+            "\\(a + a = 2 + a\\) whereas \\(a \\times a = 2a\\)."
+          ],
+          "answer": 0,
+          "hint": "Test with \\(a = 5\\): \\(5 + 5 = 10 = 2(5)\\), whereas \\(5 \\times 5 = 25 = 5^2\\).",
+          "keyPoints": [
+            {
+              "text": "a + a\\) and \\(a \\times a",
+              "note": "Addition gives \\(2a\\); multiplication gives \\(a^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(a + a\\) by collecting like terms.",
+              "work": "\\(a + a = 2a\\) (double \\(a\\))."
+            },
+            {
+              "explain": "Simplify \\(a \\times a\\) using index notation.",
+              "work": "\\(a \\times a = a^2\\) (\\(a\\) squared)."
+            },
+            {
+              "explain": "Check with a numerical example such as \\(a = 3\\).",
+              "work": "\\(3 + 3 = 6 = 2(3)\\), whereas \\(3 \\times 3 = 9 = 3^2\\)."
+            },
+            {
+              "explain": "State the clear difference.",
+              "work": "\\(a + a = 2a\\) while \\(a \\times a = a^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q1a",
+          "type": "mc",
+          "stem": "Simplify the expression \\(k \\div 5 + m\\).",
+          "options": [
+            "\\(\\dfrac{k}{5} + m\\)",
+            "\\(\\dfrac{k + m}{5}\\)",
+            "\\(5k + m\\)",
+            "\\(\\dfrac{5}{k} + m\\)"
+          ],
+          "answer": 0,
+          "hint": "By order of operations, division happens before addition, so only \\(k\\) is divided by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "k \\div 5 + m",
+              "note": "Write k ÷ 5 as the fraction k/5, then add m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: evaluate the division \\(k \\div 5\\) before adding \\(m\\).",
+              "work": "\\((k \\div 5) + m\\)"
+            },
+            {
+              "explain": "Write the division \\(k \\div 5\\) in algebraic fraction notation.",
+              "work": "\\(k \\div 5 = \\frac{k}{5}\\)"
+            },
+            {
+              "explain": "Add \\(m\\) to the fraction (note that \\(m\\) is not divided by \\(5\\)).",
+              "work": "\\(\\frac{k}{5} + m\\)"
+            },
+            {
+              "explain": "Confirm no further simplification is possible since \\(\\frac{k}{5}\\) and \\(m\\) are unlike terms.",
+              "work": "\\(\\frac{k}{5} + m\\)"
+            }
+          ],
+          "timeLimit": 60,
           "xp": 1
         }
       ]
@@ -5960,6 +6120,519 @@
             "sourcePaper": "Sydney Grammar School Year 7 Mathematics Task 3 (2013)",
             "sourceQuestion": "Algebra Q8"
           }
+        },
+        {
+          "id": "t3-2022-y7-pa-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(2m+m+4m\\).",
+          "options": [
+            "\\(7m\\)",
+            "\\(7m^2\\)",
+            "\\(6m\\)",
+            "\\(8m\\)"
+          ],
+          "answer": 0,
+          "hint": "Only add the coefficients of like terms.",
+          "steps": [
+            {
+              "explain": "All terms contain m.",
+              "work": "\\(2m+m+4m=(2+1+4)m\\)"
+            },
+            {
+              "explain": "Add the coefficients.",
+              "work": "\\(7m\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(-2x-5x+x\\).",
+          "options": [
+            "\\(-6x\\)",
+            "\\(-8x\\)",
+            "\\(6x\\)",
+            "\\(-7x\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the coefficients of x.",
+          "steps": [
+            {
+              "explain": "All terms are like terms in x.",
+              "work": "\\(-2x-5x+x=(-2-5+1)x\\)"
+            },
+            {
+              "explain": "Add the coefficients.",
+              "work": "\\(-6x\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(2\\times m\\times3\\times p\\times5\\).",
+          "options": [
+            "\\(30mp\\)",
+            "\\(10mp\\)",
+            "\\(30m+p\\)",
+            "\\(mp^{30}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numerical factors and write the variables together.",
+          "steps": [
+            {
+              "explain": "Multiply the numerical factors.",
+              "work": "\\(2\\times3\\times5=30\\)"
+            },
+            {
+              "explain": "Write the variables as a product.",
+              "work": "\\(m\\times p=mp\\)"
+            },
+            {
+              "explain": "The simplified product is 30mp.",
+              "work": "\\(30mp\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q12d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given that \\(x=3\\) and \\(y=-2\\), evaluate \\(\\frac{2x}{x+2y}\\).",
+          "options": [
+            "\\(-6\\)",
+            "\\(6\\)",
+            "\\(-2\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute both values carefully and evaluate the denominator before dividing.",
+          "steps": [
+            {
+              "explain": "Substitute x=3 and y=−2.",
+              "work": "\\(\\frac{2x}{x+2y}=\\frac{2(3)}{3+2(-2)}\\)"
+            },
+            {
+              "explain": "Calculate the denominator.",
+              "work": "\\(3+2(-2)=3-4=-1\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\(\\frac6{-1}=-6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pa-q12e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write an algebraic expression for five less than three times a number squared. Use \\(N\\) to represent the number.",
+          "options": [
+            "\\(3N^2-5\\)",
+            "\\(3(N-5)^2\\)",
+            "\\(5-3N^2\\)",
+            "\\(3N-5^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Square the number first, multiply by 3, then subtract 5.",
+          "steps": [
+            {
+              "explain": "A number squared is N².",
+              "work": "\\(N^2\\)"
+            },
+            {
+              "explain": "Three times that quantity is 3N².",
+              "work": "\\(3N^2\\)"
+            },
+            {
+              "explain": "Five less means subtract 5.",
+              "work": "\\(3N^2-5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part A",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q1a",
+          "type": "mc",
+          "stem": "Fully simplify: \\(5a + 2b - 9a + b - 3\\).",
+          "options": [
+            "\\(-4ab - 3\\)",
+            "\\(-4a + 3b - 3\\)",
+            "\\(14a + 3b - 3\\)",
+            "\\(-4a + 2b - 3\\)"
+          ],
+          "answer": 1,
+          "hint": "Collect like terms separately: combine the \\(a\\)-terms (\\(5a - 9a\\)), combine the \\(b\\)-terms (\\(2b + 1b\\)), and keep the constant \\(-3\\).",
+          "keyPoints": [
+            {
+              "text": "5a + 2b - 9a + b - 3",
+              "note": "Collect like terms separately: combine the \\(a\\)-terms (\\(5a - 9a\\)), combine the \\(b\\)-terms (\\(2b + 1b\\)), and keep the constant \\(-3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms together",
+              "work": "\\((5a - 9a) + (2b + b) - 3\\)."
+            },
+            {
+              "explain": "Combine the \\(a\\)-terms",
+              "work": "\\(5a - 9a = -4a\\)."
+            },
+            {
+              "explain": "Combine the \\(b\\)-terms",
+              "work": "Remember \\(b = 1b\\), so \\(2b + 1b = 3b\\)."
+            },
+            {
+              "explain": "Write the simplified expression",
+              "work": "\\(-4a + 3b - 3\\) (unlike terms cannot be combined further)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q1c",
+          "type": "mc",
+          "stem": "Fully simplify: \\(6xy - 2x \\times 4y\\).",
+          "options": [
+            "\\(16xy\\)",
+            "\\(4xy\\)",
+            "\\(6xy - 8xy^2\\)",
+            "\\(-2xy\\)"
+          ],
+          "answer": 3,
+          "hint": "Apply order of operations (BODMAS): multiply \\(2x \\times 4y = 8xy\\) first, then subtract from \\(6xy\\).",
+          "keyPoints": [
+            {
+              "text": "6xy - 2x \\times 4y",
+              "note": "Apply order of operations (BODMAS): multiply \\(2x \\times 4y = 8xy\\) first, then subtract from \\(6xy\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply before subtracting (BODMAS)",
+              "work": "First evaluate \\(2x \\times 4y = 8xy\\)."
+            },
+            {
+              "explain": "Substitute back into the expression",
+              "work": "\\(6xy - 8xy\\)."
+            },
+            {
+              "explain": "Subtract the like terms",
+              "work": "\\((6 - 8)xy = -2xy\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(-2xy\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q1e",
+          "type": "mc",
+          "stem": "Fully simplify: \\(-t^2 - 3t + 5t^2 - t\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(4t^2 - 4t\\)",
+            "\\(6t^2 - 4t\\)",
+            "\\(4t^2 - 2t\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember \\(t^2\\) and \\(t\\) are unlike terms. Combine \\(-t^2 + 5t^2\\) separately from \\(-3t - t\\).",
+          "keyPoints": [
+            {
+              "text": "-t^2 - 3t + 5t^2 - t",
+              "note": "Remember \\(t^2\\) and \\(t\\) are unlike terms. Combine \\(-t^2 + 5t^2\\) separately from \\(-3t - t\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the \\(t^2\\)-terms and the \\(t\\)-terms",
+              "work": "\\((-t^2 + 5t^2) + (-3t - t)\\)."
+            },
+            {
+              "explain": "Combine the \\(t^2\\)-terms",
+              "work": "\\(-1t^2 + 5t^2 = 4t^2\\)."
+            },
+            {
+              "explain": "Combine the \\(t\\)-terms",
+              "work": "\\(-3t - 1t = -4t\\)."
+            },
+            {
+              "explain": "Write the simplified expression",
+              "work": "\\(4t^2 - 4t\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1a",
+          "type": "mc",
+          "stem": "Fully simplify: \\(5x + 2y - 3y - 9x + y\\).",
+          "options": [
+            "\\(4x\\)",
+            "\\(-4x - y\\)",
+            "\\(-4x\\)",
+            "\\(-4x + y\\)"
+          ],
+          "answer": 2,
+          "hint": "Group the \\(x\\)-terms together and the \\(y\\)-terms together: notice that \\(2y - 3y + y = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "5x + 2y - 3y - 9x + y",
+              "note": "Group the \\(x\\)-terms together and the \\(y\\)-terms together: notice that \\(2y - 3y + y = 0\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms",
+              "work": "\\((5x - 9x) + (2y - 3y + y)\\)."
+            },
+            {
+              "explain": "Combine the \\(x\\)-terms",
+              "work": "\\(5x - 9x = -4x\\)."
+            },
+            {
+              "explain": "Combine the \\(y\\)-terms",
+              "work": "\\(2y - 3y + 1y = 0\\)."
+            },
+            {
+              "explain": "Write the simplified result",
+              "work": "\\(-4x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1b",
+          "type": "mc",
+          "stem": "Fully simplify: \\(4b^2 - 7b^3 + 3b^2 - 7b^2\\).",
+          "options": [
+            "\\(-7b^3 + b^2\\)",
+            "\\(-7b^5\\)",
+            "\\(0\\)",
+            "\\(-7b^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Collect all the \\(b^2\\)-terms separately from \\(-7b^3\\): \\(4b^2 + 3b^2 - 7b^2 = 0\\).",
+          "keyPoints": [
+            {
+              "text": "4b^2 - 7b^3 + 3b^2 - 7b^2",
+              "note": "Collect all the \\(b^2\\)-terms separately from \\(-7b^3\\): \\(4b^2 + 3b^2 - 7b^2 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate \\(b^2\\)-terms and \\(b^3\\)-terms",
+              "work": "\\((4b^2 + 3b^2 - 7b^2) - 7b^3\\)."
+            },
+            {
+              "explain": "Combine the \\(b^2\\)-terms",
+              "work": "\\((4 + 3 - 7)b^2 = 0b^2 = 0\\)."
+            },
+            {
+              "explain": "Keep the remaining \\(b^3\\)-term",
+              "work": "Only \\(-7b^3\\) remains."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(-7b^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(7h - 4h\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(3h\\)",
+            "\\(11h\\)",
+            "\\(3h^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(7h\\) and \\(4h\\) are like terms, subtract their coefficients (\\(7 - 4 = 3\\)) and keep the variable \\(h\\).",
+          "keyPoints": [
+            {
+              "text": "7h - 4h",
+              "note": "Like terms have the exact same variable part; subtract coefficients only."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that both terms are like terms (both contain the exact same variable \\(h\\)).",
+              "work": "\\(7h\\) and \\(-4h\\) are like terms."
+            },
+            {
+              "explain": "Subtract the numerical coefficients while keeping \\(h\\).",
+              "work": "\\((7 - 4)h\\)"
+            },
+            {
+              "explain": "Evaluate \\(7 - 4\\).",
+              "work": "\\(3h\\)"
+            },
+            {
+              "explain": "Remember the variable \\(h\\) does not disappear when subtracting like terms.",
+              "work": "Final answer: \\(3h\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q1",
+          "type": "mc",
+          "stem": "Which expression is equal to \\(a + a + b + b\\)?",
+          "options": [
+            "\\(a^2b^2\\)",
+            "\\(a^2 + b^2\\)",
+            "\\(2a + 2b\\)",
+            "\\(2a^2 + 2b^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Collect like terms: \\(a + a = 2a\\) and \\(b + b = 2b\\). Adding like terms changes the coefficient, NOT the exponent!",
+          "keyPoints": [
+            {
+              "text": "a + a + b + b",
+              "note": "Repeated addition uses coefficients (\\(2a\\)), whereas repeated multiplication uses indices (\\(a^2\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms: \\(a\\)-terms together and \\(b\\)-terms together.",
+              "work": "\\((a + a) + (b + b)\\)"
+            },
+            {
+              "explain": "Add the \\(a\\)-terms: \\(1a + 1a = 2a\\).",
+              "work": "\\(a + a = 2a\\)"
+            },
+            {
+              "explain": "Add the \\(b\\)-terms: \\(1b + 1b = 2b\\).",
+              "work": "\\(b + b = 2b\\)"
+            },
+            {
+              "explain": "Combine the unlike terms \\(2a\\) and \\(2b\\) with a plus sign.",
+              "work": "\\(2a + 2b\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q3",
+          "type": "mc",
+          "stem": "Which terms in the list \\(2n,\\ n^2,\\ n,\\ 3mn,\\ -5n\\) are like terms?",
+          "options": [
+            "\\(2n,\\ n,\\) and \\(-5n\\)",
+            "\\(2n,\\ n^2,\\) and \\(n\\)",
+            "\\(2n,\\ n,\\ 3mn,\\) and \\(-5n\\)",
+            "All five terms are like terms"
+          ],
+          "answer": 0,
+          "hint": "Like terms must have the EXACT same pronumerals raised to the EXACT same powers. Here \\(n^2\\) has power \\(2\\) and \\(3mn\\) includes \\(m\\), so neither is like \\(n\\).",
+          "keyPoints": [
+            {
+              "text": "like terms",
+              "note": "Identical variable part and identical exponents — only the number in front may differ."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the variable part of every term in the list.",
+              "work": "\\(2n\\) (variable \\(n\\)), \\(n^2\\) (variable \\(n^2\\)), \\(n\\) (variable \\(n\\)), \\(3mn\\) (variable \\(mn\\)), \\(-5n\\) (variable \\(n\\))."
+            },
+            {
+              "explain": "Eliminate \\(n^2\\) because its exponent on \\(n\\) is \\(2\\), not \\(1\\).",
+              "work": "\\(n^2\\) is unlike \\(n\\)."
+            },
+            {
+              "explain": "Eliminate \\(3mn\\) because it has an extra variable \\(m\\).",
+              "work": "\\(3mn\\) is unlike \\(n\\)."
+            },
+            {
+              "explain": "List the three terms that share the exact variable part \\(n\\).",
+              "work": "\\(2n,\\ n,\\) and \\(-5n\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q4c",
+          "type": "mc",
+          "stem": "Simplify \\(2a + 4a\\).",
+          "options": [
+            "\\(6a\\)",
+            "\\(6a^2\\)",
+            "\\(8a\\)",
+            "\\(6\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the coefficients of the like terms (\\(2 + 4 = 6\\)) and keep the variable \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "2a + 4a",
+              "note": "Add coefficients only: \\((2 + 4)a = 6a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify that \\(2a\\) and \\(4a\\) are like terms.",
+              "work": "Both have the exact same variable \\(a\\)."
+            },
+            {
+              "explain": "Add the coefficients \\(2\\) and \\(4\\).",
+              "work": "\\((2 + 4)a\\)"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "\\(6a\\)"
+            },
+            {
+              "explain": "Remember adding like terms never changes \\(a\\) into \\(a^2\\).",
+              "work": "\\(6a\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7670,6 +8343,289 @@
             "sourcePaper": "Sydney Grammar School Year 7 Mathematics Task 3 (2013)",
             "sourceQuestion": "Algebra Q6"
           }
+        },
+        {
+          "id": "form2hy2022-q2ai",
+          "type": "mc",
+          "stem": "Expand \\(3(2x-9)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(6x-27\\)",
+            "\\(6x-9\\)",
+            "\\(5x-6\\)",
+            "\\(6x+27\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the number outside the bracket by EACH term inside, keeping the signs.",
+          "steps": [
+            {
+              "explain": "Multiply the first term.",
+              "work": "\\(3\\times2x=6x\\)"
+            },
+            {
+              "explain": "Multiply the second term (careful: \\(-9\\) is negative).",
+              "work": "\\(3\\times(-9)=-27\\)"
+            },
+            {
+              "explain": "Write the result.",
+              "work": "\\(3(2x-9)=6x-27\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Expand",
+              "note": "Multiply every term inside the bracket."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "form2hy2022-q2aii",
+          "type": "mc",
+          "stem": "Expand \\(-a(4-a)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(-4a+a^2\\)",
+            "\\(-4a-a^2\\)",
+            "\\(-4+a\\)",
+            "\\(4a-a^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The number outside is \\(-a\\) (a NEGATIVE). Multiply it by each term inside; remember negative × negative = positive.",
+          "steps": [
+            {
+              "explain": "First term.",
+              "work": "\\(-a\\times4=-4a\\)"
+            },
+            {
+              "explain": "Second term: \\(-a\\times(-a)\\): negative × negative is positive.",
+              "work": "\\(-a\\times(-a)=+a^2\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(-a(4-a)=-4a+a^2\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            },
+            {
+              "explain": "Common mistake: getting \\(-a^2\\) by forgetting the double negative.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Expand",
+              "note": "Negative times negative is positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q3a",
+          "type": "mc",
+          "stem": "Expand and simplify fully: \\(a(2a + 4) - 7a\\).",
+          "options": [
+            "\\(2a^2 - 3\\)",
+            "\\(2a^2 - 3a\\)",
+            "\\(2a^2 + 11a\\)",
+            "\\(2a - 3a\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(a\\) into both terms inside the bracket first (\\(a \\times 2a + a \\times 4\\)), then combine the like \\(a\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "a(2a + 4) - 7a",
+              "note": "Multiply \\(a\\) into both terms inside the bracket first (\\(a \\times 2a + a \\times 4\\)), then combine the like \\(a\\)-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket",
+              "work": "\\(a(2a + 4) = a \\times 2a + a \\times 4 = 2a^2 + 4a\\)."
+            },
+            {
+              "explain": "Rewrite the full expression",
+              "work": "\\(2a^2 + 4a - 7a\\)."
+            },
+            {
+              "explain": "Combine the like \\(a\\)-terms",
+              "work": "\\(4a - 7a = -3a\\)."
+            },
+            {
+              "explain": "Write the simplified result",
+              "work": "\\(2a^2 - 3a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q3b",
+          "type": "mc",
+          "stem": "Expand and simplify fully: \\(3(x - 5) - 2(x + 7)\\).",
+          "options": [
+            "\\(x + 2\\)",
+            "\\(5x - 29\\)",
+            "\\(x - 29\\)",
+            "\\(x - 1\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute \\(-2\\) to BOTH terms in \\((x + 7)\\) so \\(-2(x + 7) = -2x - 14\\), then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "3(x - 5) - 2(x + 7)",
+              "note": "Distribute \\(-2\\) to BOTH terms in \\((x + 7)\\) so \\(-2(x + 7) = -2x - 14\\), then collect like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket",
+              "work": "\\(3(x - 5) = 3x - 15\\)."
+            },
+            {
+              "explain": "Expand the second bracket carefully",
+              "work": "\\(-2(x + 7) = -2x - 14\\)."
+            },
+            {
+              "explain": "Group like terms",
+              "work": "\\((3x - 2x) + (-15 - 14)\\)."
+            },
+            {
+              "explain": "Simplify",
+              "work": "\\(x - 29\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q3",
+          "type": "mc",
+          "stem": "Expand and fully simplify: \\(a(6 - a) - 3(2a - 7)\\).",
+          "options": [
+            "\\(-a^2 + 21\\)",
+            "\\(-a^2 - 21\\)",
+            "\\(-a^2 + 12a + 21\\)",
+            "\\(a^2 + 21\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully — note \\(-3 \\times (-7) = +21\\) — and see that \\(6a - 6a = 0\\).",
+          "keyPoints": [
+            {
+              "text": "a(6 - a) - 3(2a - 7)",
+              "note": "Expand both brackets carefully — note \\(-3 \\times (-7) = +21\\) — and see that \\(6a - 6a = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket",
+              "work": "\\(a(6 - a) = 6a - a^2\\)."
+            },
+            {
+              "explain": "Expand the second bracket",
+              "work": "\\(-3(2a - 7) = -6a + 21\\)."
+            },
+            {
+              "explain": "Combine the two expansions",
+              "work": "\\(6a - a^2 - 6a + 21\\)."
+            },
+            {
+              "explain": "Cancel \\(6a - 6a = 0\\)",
+              "work": "\\(-a^2 + 21\\) (equivalently \\(21 - a^2\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q6a",
+          "type": "mc",
+          "stem": "Expand the algebraic expression \\(6(2c - 3d)\\).",
+          "options": [
+            "\\(12c - 3d\\)",
+            "\\(12c - 18d\\)",
+            "\\(8c - 9d\\)",
+            "\\(12c + 18d\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the \\(6\\) outside the bracket by BOTH \\(2c\\) and \\(-3d\\) inside the bracket.",
+          "keyPoints": [
+            {
+              "text": "6(2c - 3d)",
+              "note": "Distributive law: \\(a(b - c) = ab - ac\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(6\\) into each term inside the brackets.",
+              "work": "\\(6 \\times 2c - 6 \\times 3d\\)"
+            },
+            {
+              "explain": "Multiply the first term.",
+              "work": "\\(6 \\times 2c = 12c\\)"
+            },
+            {
+              "explain": "Multiply the second term.",
+              "work": "\\(-6 \\times 3d = -18d\\)"
+            },
+            {
+              "explain": "Combine the two unlike terms.",
+              "work": "\\(12c - 18d\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q6b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(4 - 5d) + 3d - 2\\).",
+          "options": [
+            "\\(10 - 12d\\)",
+            "\\(10 - 18d\\)",
+            "\\(14 - 12d\\)",
+            "\\(10 - 2d\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(3(4 - 5d) = 12 - 15d\\) first, then collect the constant terms (\\(12 - 2\\)) and the \\(d\\)-terms (\\(-15d + 3d\\)).",
+          "keyPoints": [
+            {
+              "text": "3(4 - 5d) + 3d - 2",
+              "note": "Expand the bracket first, then collect like terms carefully with signs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(3(4 - 5d)\\) using the distributive law.",
+              "work": "\\(12 - 15d + 3d - 2\\)"
+            },
+            {
+              "explain": "Group the constant terms together and the \\(d\\)-terms together.",
+              "work": "\\((12 - 2) + (-15d + 3d)\\)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "\\(12 - 2 = 10\\) and \\(-15d + 3d = -12d\\)."
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "\\(10 - 12d\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8987,6 +9943,321 @@
             "sourcePaper": "Sydney Grammar School Year 7 Mathematics Task 3 (2013)",
             "sourceQuestion": "Algebra Q7"
           }
+        },
+        {
+          "id": "form2hy2022-q1bii",
+          "type": "mc",
+          "stem": "Simplify \\(4a\\times3b\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(12ab\\)",
+            "\\(7ab\\)",
+            "\\(12a+b\\)",
+            "\\(43ab\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the NUMBERS together and the LETTERS together (in alphabetical order).",
+          "steps": [
+            {
+              "explain": "Numbers: \\(4\\times3=12\\).",
+              "work": "\\(12\\)"
+            },
+            {
+              "explain": "Letters: \\(a\\times b=ab\\).",
+              "work": "\\(ab\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(4a\\times3b=12ab\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Multiply numbers with numbers and letters with letters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Form II Mathematics Half-Yearly Examination 2022",
+            "school": "Form II Half-Yearly",
+            "grade": "7",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q1b",
+          "type": "mc",
+          "stem": "Fully simplify: \\(5a \\times (-2b) \\times 4a\\).",
+          "options": [
+            "\\(-40ab\\)",
+            "\\(-20a^2b\\)",
+            "\\(-40a^2b\\)",
+            "\\(40a^2b\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the numerical coefficients first (\\(5 \\times (-2) \\times 4\\)), then multiply the pronumerals (\\(a \\times b \\times a = a^2b\\)).",
+          "keyPoints": [
+            {
+              "text": "5a \\times (-2b) \\times 4a",
+              "note": "Multiply the numerical coefficients first (\\(5 \\times (-2) \\times 4\\)), then multiply the pronumerals (\\(a \\times b \\times a = a^2b\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate numbers and pronumerals",
+              "work": "\\((5 \\times (-2) \\times 4) \\times (a \\times a \\times b)\\)."
+            },
+            {
+              "explain": "Multiply the numerical coefficients",
+              "work": "\\(5 \\times (-2) = -10\\), and \\((-10) \\times 4 = -40\\)."
+            },
+            {
+              "explain": "Multiply the pronumerals",
+              "work": "\\(a \\times a \\times b = a^2b\\)."
+            },
+            {
+              "explain": "Combine into one term",
+              "work": "\\(-40a^2b\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q1d",
+          "type": "mc",
+          "stem": "Fully simplify: \\((a^2)(2a^3b)(7b)\\).",
+          "options": [
+            "\\(14a^5b^2\\)",
+            "\\(14a^6b^2\\)",
+            "\\(9a^5b^2\\)",
+            "\\(14a^5b\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients (\\(1 \\times 2 \\times 7\\)) and add the indices on matching bases (\\(a^2 \\times a^3 = a^{2+3}\\) and \\(b^1 \\times b^1 = b^2\\)).",
+          "keyPoints": [
+            {
+              "text": "(a^2)(2a^3b)(7b)",
+              "note": "Multiply the coefficients (\\(1 \\times 2 \\times 7\\)) and add the indices on matching bases (\\(a^2 \\times a^3 = a^{2+3}\\) and \\(b^1 \\times b^1 = b^2\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients",
+              "work": "\\(1 \\times 2 \\times 7 = 14\\)."
+            },
+            {
+              "explain": "Multiply the \\(a\\)-powers by adding indices",
+              "work": "\\(a^2 \\times a^3 = a^{2+3} = a^5\\)."
+            },
+            {
+              "explain": "Multiply the \\(b\\)-powers by adding indices",
+              "work": "\\(b^1 \\times b^1 = b^{1+1} = b^2\\)."
+            },
+            {
+              "explain": "Combine all factors",
+              "work": "\\(14a^5b^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1c",
+          "type": "mc",
+          "stem": "Fully simplify: \\((4x^2y)(2yx)(3xy^3)\\).",
+          "options": [
+            "\\(24x^4y^5\\)",
+            "\\(24x^3y^5\\)",
+            "\\(9x^4y^5\\)",
+            "\\(24x^4y^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients \\(4 \\times 2 \\times 3 = 24\\), add all indices on \\(x\\) (\\(2 + 1 + 1\\)), and add all indices on \\(y\\) (\\(1 + 1 + 3\\)).",
+          "keyPoints": [
+            {
+              "text": "(4x^2y)(2yx)(3xy^3)",
+              "note": "Multiply the coefficients \\(4 \\times 2 \\times 3 = 24\\), add all indices on \\(x\\) (\\(2 + 1 + 1\\)), and add all indices on \\(y\\) (\\(1 + 1 + 3\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients",
+              "work": "\\(4 \\times 2 \\times 3 = 24\\)."
+            },
+            {
+              "explain": "Combine the powers of \\(x\\)",
+              "work": "\\(x^2 \\times x^1 \\times x^1 = x^{2+1+1} = x^4\\)."
+            },
+            {
+              "explain": "Combine the powers of \\(y\\)",
+              "work": "\\(y^1 \\times y^1 \\times y^3 = y^{1+1+3} = y^5\\)."
+            },
+            {
+              "explain": "Write the single simplified term",
+              "work": "\\(24x^4y^5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(2 \\times a \\times 3 \\times b\\).",
+          "options": [
+            "\\(5ab\\)",
+            "\\(6ab\\)",
+            "\\(6a + b\\)",
+            "\\(23ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numbers together (\\(2 \\times 3 = 6\\)) and write the pronumerals next to each other in alphabetical order without multiplication signs.",
+          "keyPoints": [
+            {
+              "text": "2 \\times a \\times 3 \\times b",
+              "note": "Multiply the numerical coefficients first, then omit \\(\\times\\) signs between letters."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numbers together and the pronumerals together (multiplication is commutative).",
+              "work": "\\((2 \\times 3) \\times (a \\times b)\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(2 \\times 3 = 6\\)"
+            },
+            {
+              "explain": "Write the product of the pronumerals in alphabetical order without \\(\\times\\) signs.",
+              "work": "\\(a \\times b = ab\\)"
+            },
+            {
+              "explain": "Combine the coefficient and variables.",
+              "work": "\\(6ab\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q4a",
+          "type": "mc",
+          "stem": "Simplify \\(a \\times b \\times c\\).",
+          "options": [
+            "\\(a + b + c\\)",
+            "\\(abc\\)",
+            "\\(3abc\\)",
+            "\\(a^3\\)"
+          ],
+          "answer": 1,
+          "hint": "In algebraic notation, multiplication signs between different pronumerals are omitted.",
+          "keyPoints": [
+            {
+              "text": "a \\times b \\times c",
+              "note": "Drop the \\(\\times\\) signs and write in alphabetical order."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the convention for writing algebraic products.",
+              "work": "Multiplication signs between variables are omitted."
+            },
+            {
+              "explain": "Check the alphabetical order of the variables \\(a, b, c\\).",
+              "work": "Already in alphabetical order: \\(a, b, c\\)."
+            },
+            {
+              "explain": "Remove the \\(\\times\\) signs.",
+              "work": "\\(abc\\)"
+            },
+            {
+              "explain": "Confirm the implied coefficient is \\(1\\) (not \\(3\\)).",
+              "work": "\\(abc\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q4b",
+          "type": "mc",
+          "stem": "Simplify \\(2 \\times w \\times 3 \\times v \\times v\\).",
+          "options": [
+            "\\(5v^2w\\)",
+            "\\(6v^2w\\)",
+            "\\(6vw\\)",
+            "\\(6v^2w^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numbers (\\(2 \\times 3 = 6\\)), write \\(v \\times v = v^2\\), and combine with \\(w\\).",
+          "keyPoints": [
+            {
+              "text": "2 \\times w \\times 3 \\times v \\times v",
+              "note": "\\(2 \\times 3 = 6\\) and \\(v \\times v = v^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numbers together and the variables together.",
+              "work": "\\((2 \\times 3) \\times (v \\times v) \\times w\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(2 \\times 3 = 6\\)"
+            },
+            {
+              "explain": "Write \\(v \\times v\\) in index notation.",
+              "work": "\\(v \\times v = v^2\\)"
+            },
+            {
+              "explain": "Combine in alphabetical order (\\(6v^2w\\), also equivalent to \\(6wv^2\\)).",
+              "work": "\\(6v^2w\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q1b",
+          "type": "mc",
+          "stem": "Simplify the expression \\(3 \\times m \\times m \\times 3 \\times m \\times m\\).",
+          "options": [
+            "\\(9m^4\\)",
+            "\\(6m^4\\)",
+            "\\(9m^2\\)",
+            "\\(3m^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numbers together (\\(3 \\times 3\\)) and count how many times \\(m\\) is multiplied by itself.",
+          "keyPoints": [
+            {
+              "text": "3 \\times m \\times m \\times 3 \\times m \\times m",
+              "note": "Group numbers together and m factors together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the product so the numbers are grouped together and the pronumerals are grouped together.",
+              "work": "\\((3 \\times 3) \\times (m \\times m \\times m \\times m)\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(3 \\times 3 = 9\\)"
+            },
+            {
+              "explain": "Write \\(m\\) multiplied by itself \\(4\\) times using index notation.",
+              "work": "\\(m \\times m \\times m \\times m = m^4\\)"
+            },
+            {
+              "explain": "Combine the coefficient and power without a multiplication sign.",
+              "work": "\\(9m^4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10995,6 +12266,161 @@
               "note": "Rewrite the fractions with a common denominator to compare the change from one term to the next."
             }
           ]
+        },
+        {
+          "id": "nsbhs19-y7-yr-s7-q1a",
+          "type": "mc",
+          "stem": "The dot patterns below give \\(Y_1 = 6\\), \\(Y_2 = 15\\), and \\(Y_3 = 28\\). What is the value of \\(Y_5\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 130\" width=\"65%\" height=\"auto\" style=\"max-width:494px;display:block;margin:0 auto;\"><rect width=\"380\" height=\"130\" fill=\"#ffffff\"/><circle cx=\"49.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"49.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"36.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"75.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><text x=\"56\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 6</tspan></text><circle cx=\"151.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"138.0\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"190.0\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"138.0\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"190.0\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"125.0\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"203.0\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><text x=\"164\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 15</tspan></text><circle cx=\"278.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"265.5\" cy=\"43.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"330.5\" cy=\"43.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"265.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"330.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"265.5\" cy=\"69.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"330.5\" cy=\"69.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"252.5\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"343.5\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"252.5\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"343.5\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"239.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"356.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><text x=\"298\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 28</tspan></text></svg>"
+          },
+          "options": [
+            "\\(55\\)",
+            "\\(78\\)",
+            "\\(66\\)",
+            "\\(45\\)"
+          ],
+          "answer": 2,
+          "hint": "Notice each shape consists of a central \\((n + 1) \\times (n + 1)\\) white square plus two identical black triangular wings of \\(T_n = 1 + 2 + \\cdots + n\\) dots: \\(Y_n = (n + 1)^2 + 2T_n\\).",
+          "keyPoints": [
+            {
+              "text": "Y_1 = 6",
+              "note": "Notice each shape consists of a central \\((n + 1) \\times (n + 1)\\) white square plus two identical black triangular wings of \\(T_n = 1 + 2 + \\cdots + n\\) dots: \\(Y_n = (n + 1)^2 + 2T_n\\)."
+            },
+            {
+              "text": "Y_2 = 15",
+              "note": "Key step: Write the formula for \\(Y_n\\)."
+            },
+            {
+              "text": "Y_3 = 28",
+              "note": "Key step: Compute \\(T_5\\) and \\((5 + 1)^2\\)."
+            },
+            {
+              "text": "Y_5",
+              "note": "Key step: Calculate \\(Y_5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Decompose each pattern into a square and two triangles",
+              "work": "In \\(Y_n\\), the central blue-framed white dots form an \\((n+1)^2\\) square, and each red wing is the \\(n\\)-th triangular number \\(T_n = 1 + 2 + \\cdots + n\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 130\" width=\"65%\" height=\"auto\" style=\"max-width:494px;display:block;margin:0 auto;\"><rect width=\"380\" height=\"130\" fill=\"#ffffff\"/><rect x=\"43.5\" y=\"43.5\" width=\"25.0\" height=\"25.0\" rx=\"3\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><circle cx=\"49.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"49.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"36.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"75.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><text x=\"56\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 6</tspan></text><rect x=\"145.0\" y=\"37.0\" width=\"38.0\" height=\"38.0\" rx=\"3\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><circle cx=\"151.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"138.0\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"138.0\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"125.0\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"203.0\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><text x=\"164\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 15</tspan></text><rect x=\"272.5\" y=\"30.5\" width=\"51.0\" height=\"51.0\" rx=\"3\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><circle cx=\"278.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"265.5\" cy=\"43.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"330.5\" cy=\"43.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"265.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"330.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"265.5\" cy=\"69.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"330.5\" cy=\"69.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"252.5\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"343.5\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"252.5\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"343.5\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"239.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"356.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><text x=\"298\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 28</tspan></text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for \\(Y_n\\)",
+              "work": "\\(Y_n = (n + 1)^2 + 2T_n\\). Check \\(n = 3\\): \\(4^2 + 2(1 + 2 + 3) = 16 + 12 = 28\\)."
+            },
+            {
+              "explain": "Compute \\(T_5\\) and \\((5 + 1)^2\\)",
+              "work": "\\(T_5 = 1 + 2 + 3 + 4 + 5 = 15\\) and \\((5 + 1)^2 = 6^2 = 36\\)."
+            },
+            {
+              "explain": "Calculate \\(Y_5\\)",
+              "work": "\\(Y_5 = 36 + 2(15) = 36 + 30 = 66\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s7-q1b",
+          "type": "mc",
+          "stem": "For the same dot patterns (\\(Y_1 = 6, Y_2 = 15, Y_3 = 28\\)), what is the value of \\(Y_{50}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 130\" width=\"65%\" height=\"auto\" style=\"max-width:494px;display:block;margin:0 auto;\"><rect width=\"380\" height=\"130\" fill=\"#ffffff\"/><circle cx=\"49.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"49.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"36.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"75.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><text x=\"56\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 6</tspan></text><circle cx=\"151.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"138.0\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"190.0\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"138.0\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"190.0\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"125.0\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"203.0\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><text x=\"164\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 15</tspan></text><circle cx=\"278.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"265.5\" cy=\"43.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"330.5\" cy=\"43.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"265.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"330.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"265.5\" cy=\"69.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"330.5\" cy=\"69.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"252.5\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"343.5\" cy=\"49.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"252.5\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"343.5\" cy=\"62.5\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"239.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><circle cx=\"356.5\" cy=\"56.0\" r=\"3.3\" fill=\"#111827\"/><text x=\"298\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 28</tspan></text></svg>"
+          },
+          "options": [
+            "\\(5050\\)",
+            "\\(2601\\)",
+            "\\(5100\\)",
+            "\\(5151\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(Y_n = (n + 1)^2 + 2T_n\\) where \\(2T_n = n(n + 1)\\), which simplifies cleanly to \\(Y_n = (n + 1)(2n + 1)\\). Substitute \\(n = 50\\).",
+          "keyPoints": [
+            {
+              "text": "Y_{50}",
+              "note": "Use \\(Y_n = (n + 1)^2 + 2T_n\\) where \\(2T_n = n(n + 1)\\), which simplifies cleanly to \\(Y_n = (n + 1)(2n + 1)\\). Substitute \\(n = 50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the geometric decomposition",
+              "work": "\\(Y_n = (n + 1)^2 + 2T_n\\), where \\(T_n = \\frac{n(n + 1)}{2}\\) is the \\(n\\)-th triangular number.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 130\" width=\"65%\" height=\"auto\" style=\"max-width:494px;display:block;margin:0 auto;\"><rect width=\"380\" height=\"130\" fill=\"#ffffff\"/><rect x=\"43.5\" y=\"43.5\" width=\"25.0\" height=\"25.0\" rx=\"3\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><circle cx=\"49.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"49.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"62.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"36.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"75.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><text x=\"56\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 6</tspan></text><rect x=\"145.0\" y=\"37.0\" width=\"38.0\" height=\"38.0\" rx=\"3\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><circle cx=\"151.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"43.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"56.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"151.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"164.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"177.0\" cy=\"69.0\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"138.0\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"138.0\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"125.0\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"203.0\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><text x=\"164\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 15</tspan></text><rect x=\"272.5\" y=\"30.5\" width=\"51.0\" height=\"51.0\" rx=\"3\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><circle cx=\"278.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"36.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"49.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"62.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"278.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"291.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"304.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"317.5\" cy=\"75.5\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.2\"/><circle cx=\"265.5\" cy=\"43.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"330.5\" cy=\"43.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"265.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"330.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"265.5\" cy=\"69.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"330.5\" cy=\"69.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"252.5\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"343.5\" cy=\"49.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"252.5\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"343.5\" cy=\"62.5\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"239.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><circle cx=\"356.5\" cy=\"56.0\" r=\"3.3\" fill=\"#dc2626\"/><text x=\"298\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">Y<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\"> = 28</tspan></text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify \\(2T_n\\) for \\(n = 50\\)",
+              "work": "\\(T_{50} = \\frac{50 \\times 51}{2} = 1275\\), so \\(2T_{50} = 50 \\times 51 = 2550\\)."
+            },
+            {
+              "explain": "Compute the central square \\((50 + 1)^2\\)",
+              "work": "\\(51^2 = 2601\\)."
+            },
+            {
+              "explain": "Add the two parts (or use \\((n+1)(2n+1)\\))",
+              "work": "\\(Y_{50} = 2550 + 2601 = 5151\\). Check: \\((50 + 1)(2 \\times 50 + 1) = 51 \\times 101 = 5151\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s8-q3",
+          "type": "mc",
+          "stem": "The dots below are arranged in triangular numbers \\(T_1, T_2, T_3, T_4, \\ldots\\). How many triangular numbers from \\(T_1\\) up to \\(T_{100}\\) are multiples of \\(3\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"115\" fill=\"#ffffff\"/><circle cx=\"36.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"36\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan></text><circle cx=\"100.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"93.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"107.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan></text><circle cx=\"178.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"171.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"185.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"164.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"178.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"192.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"178\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan></text><circle cx=\"272.0\" cy=\"39.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"258.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"272.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"286.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"251.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"293.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"272\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">4</tspan></text><text x=\"326\" y=\"64\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"16\" fill=\"#111827\">…</text></svg>"
+          },
+          "options": [
+            "\\(33\\)",
+            "\\(67\\)",
+            "\\(66\\)",
+            "\\(60\\)"
+          ],
+          "answer": 2,
+          "hint": "Check the pattern of remainders modulo \\(3\\) for \\(T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15, T_6 = 21, \\ldots\\). In every group of \\(3\\) consecutive triangular numbers, exactly \\(2\\) are multiples of \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "triangular numbers",
+              "note": "Check the pattern of remainders modulo \\(3\\) for \\(T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15, T_6 = 21, \\ldots\\). In every group of \\(3\\) consecutive triangular numbers, exactly \\(2\\) are multiples of \\(3\\)!"
+            },
+            {
+              "text": "multiples of \\(3\\)",
+              "note": "Key step: Prove the repeating 3-term pattern using \\(T_n = \\frac{n(n+1)}{2}\\)."
+            },
+            {
+              "text": "T_{100}",
+              "note": "Key step: Count multiples of \\(3\\) in the \\(33\\) full blocks from \\(T_1\\) to \\(T_{99}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the first several triangular numbers modulo \\(3\\)",
+              "work": "\\(T_1 = 1\\) (no), \\(T_2 = 3\\) (yes), \\(T_3 = 6\\) (yes), \\(T_4 = 10\\) (no), \\(T_5 = 15\\) (yes), \\(T_6 = 21\\) (yes).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"115\" fill=\"#ffffff\"/><circle cx=\"36.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"36\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=1</tspan></text><circle cx=\"100.0\" cy=\"63.7\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"93.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"107.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#16a34a\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=3</tspan></text><circle cx=\"178.0\" cy=\"51.4\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"171.0\" cy=\"63.7\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"185.0\" cy=\"63.7\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"164.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"178.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"192.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><text x=\"178\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#16a34a\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=6</tspan></text><circle cx=\"272.0\" cy=\"39.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"258.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"272.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"286.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"251.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"293.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"272\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">4</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=10</tspan></text><text x=\"326\" y=\"64\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"16\" fill=\"#111827\">…</text></svg>"
+              }
+            },
+            {
+              "explain": "Prove the repeating 3-term pattern using \\(T_n = \\frac{n(n+1)}{2}\\)",
+              "work": "\\(T_n\\) is divisible by \\(3\\) whenever either \\(n\\) or \\(n + 1\\) is a multiple of \\(3\\) — i.e., for \\(n \\equiv 2\\) or \\(0 \\pmod{3}\\). Thus \\(2\\) out of every \\(3\\) terms are multiples of \\(3\\)."
+            },
+            {
+              "explain": "Count multiples of \\(3\\) in the \\(33\\) full blocks from \\(T_1\\) to \\(T_{99}\\)",
+              "work": "\\(99 \\div 3 = 33\\) complete blocks of \\(3\\), giving \\(33 \\times 2 = 66\\) multiples of \\(3\\)."
+            },
+            {
+              "explain": "Check the final term \\(T_{100}\\)",
+              "work": "\\(T_{100} = \\frac{100 \\times 101}{2} = 5050\\), and \\(5 + 0 + 5 + 0 = 10\\) is not divisible by \\(3\\). Thus the exact count is \\(66\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

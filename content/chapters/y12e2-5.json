@@ -110,7 +110,834 @@
       "topicId": "y12e2-5B",
       "code": "5B",
       "title": "The t-Formulae",
-      "questions": []
+      "questions": [
+        {
+          "id": "cranbrook2020e2-q12ci",
+          "type": "mc",
+          "stem": "Let \\(I=\\int_0^{\\frac{\\pi}{2}}\\dfrac{2}{3+5\\cos x}\\,dx\\). Using the substitution \\(t=\\tan\\dfrac{x}{2}\\) show that \\(I=\\int_0^{1}\\dfrac{2}{4-t^2}\\,dt\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\int_0^1\\dfrac{2}{4-t^2}\\,dt\\)",
+            "\\(\\int_0^1\\dfrac{2}{4+t^2}\\,dt\\)",
+            "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac{2}{4-t^2}\\,dt\\)",
+            "\\(\\int_0^1\\dfrac{4}{4-t^2}\\,dt\\)"
+          ],
+          "answer": 0,
+          "hint": "The t-formulae: \\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^2}\\). Substitute into the denominator and the differential, simplify, and change the limits.",
+          "steps": [
+            {
+              "explain": "Substitution rules for \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\qquad dx=\\dfrac{2}{1+t^2}\\,dt\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\;\\Rightarrow\\;t=\\tan0=0;\\qquad x=\\dfrac{\\pi}{2}\\;\\Rightarrow\\;t=\\tan\\dfrac{\\pi}{4}=1\\)"
+            },
+            {
+              "explain": "Simplify the denominator \\(3+5\\cos x\\).",
+              "work": "\\(3+5\\cdot\\dfrac{1-t^2}{1+t^2}=\\dfrac{3(1+t^2)+5(1-t^2)}{1+t^2}=\\dfrac{8-2t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute into the integral and combine.",
+              "work": "\\(I=\\int_0^1\\dfrac{2}{\\left(\\dfrac{8-2t^2}{1+t^2}\\right)}\\times\\dfrac{2}{1+t^2}\\,dt=\\int_0^1\\dfrac{2(1+t^2)}{8-2t^2}\\times\\dfrac{2}{1+t^2}\\,dt\\)"
+            },
+            {
+              "explain": "The factors \\((1+t^2)\\) cancel.",
+              "work": "\\(I=\\int_0^1\\dfrac{4}{8-2t^2}\\,dt=\\int_0^1\\dfrac{2}{4-t^2}\\,dt\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution",
+              "note": "Use the t-formulae and change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2020 Mathematics Extension 2 HSC Trial Examination (Assessment Task 3)",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girr2020-y12e2-q12b",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{\\sin x-\\cos x-1}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\ln\\left|\\tan\\dfrac{x}{2}+1\\right|+C\\)",
+            "\\(2\\ln\\left|\\tan\\dfrac{x}{2}-1\\right|+C\\)",
+            "\\(\\ln\\left|\\tan\\dfrac{x}{2}-1\\right|+C\\)",
+            "\\(\\dfrac{1}{2}\\ln\\left|\\tan\\dfrac{x}{2}-1\\right|+C\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the \\(t\\)-substitution \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\).",
+          "steps": [
+            {
+              "explain": "Let \\(t=\\tan\\dfrac{x}{2}\\). Then \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(dx=\\dfrac{2}{1+t^{2}}dt\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\ \\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Simplify the denominator over \\(1+t^{2}\\). Write \\(1=\\dfrac{1+t^{2}}{1+t^{2}}\\).",
+              "work": "\\(\\sin x-\\cos x-1=\\dfrac{2t-(1-t^{2})-(1+t^{2})}{1+t^{2}}=\\dfrac{2t-2}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Substitute into the integral and cancel the factor \\(1+t^{2}\\).",
+              "work": "\\(\\int\\dfrac{1+t^{2}}{2t-2}\\cdot\\dfrac{2}{1+t^{2}}\\,dt=\\int\\dfrac{2}{2t-2}\\,dt=\\int\\dfrac{1}{t-1}\\,dt\\)"
+            },
+            {
+              "explain": "Integrate and substitute back \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(=\\ln|t-1|+C=\\ln\\left|\\tan\\dfrac{x}{2}-1\\right|+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: using the chain rule, the derivative simplifies to the original integrand (shown below). A factor of one half in front of the logarithm would NOT give the right derivative.",
+              "work": "\\(\\dfrac{d}{dx}\\ln\\left|\\tan\\dfrac{x}{2}-1\\right|=\\dfrac{\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}}{\\tan\\dfrac{x}{2}-1}=\\dfrac{1}{\\sin x-(1+\\cos x)}\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "t-substitution; simplify the denominator carefully."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Girraween High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e2-q13d",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{3+5\\cos x}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\ln3}{4}\\)",
+            "\\(\\dfrac{\\ln3}{2}\\)",
+            "\\(\\dfrac{\\ln3}{8}\\)",
+            "\\(\\dfrac{\\ln2}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(\\dfrac{1}{a+b\\cos x}\\) use the \\(t\\)-substitution \\(t=\\tan\\dfrac{x}{2}\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Change the limits too.",
+          "steps": [
+            {
+              "explain": "Let \\(t=\\tan\\dfrac{x}{2}\\). Then \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Limits: \\(x=0\\Rightarrow t=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": "\\(x:\\ 0\\to\\dfrac{\\pi}{2}\\quad\\Rightarrow\\quad t:\\ 0\\to1\\)"
+            },
+            {
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\displaystyle\\int_{0}^{1}\\dfrac{\\dfrac{2\\,dt}{1+t^{2}}}{3+5\\left(\\dfrac{1-t^{2}}{1+t^{2}}\\right)}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by \\(1+t^{2}\\) to clear the small fractions. Denominator: \\(3(1+t^{2})+5(1-t^{2})=8-2t^{2}\\).",
+              "work": "\\(=\\displaystyle\\int_{0}^{1}\\dfrac{2\\,dt}{8-2t^{2}}=\\displaystyle\\int_{0}^{1}\\dfrac{dt}{4-t^{2}}\\)"
+            },
+            {
+              "explain": "Partial fractions: \\(\\dfrac{1}{4-t^{2}}=\\dfrac{1}{(2-t)(2+t)}=\\dfrac{1}{4}\\left(\\dfrac{1}{2-t}+\\dfrac{1}{2+t}\\right)\\).",
+              "work": "\\(\\displaystyle\\int_{0}^{1}\\dfrac{1}{4}\\left(\\dfrac{1}{2-t}+\\dfrac{1}{2+t}\\right)dt\\)"
+            },
+            {
+              "explain": "Integrate (note \\(\\int\\dfrac{dt}{2-t}=-\\ln|2-t|\\)) and substitute the limits.",
+              "work": "\\(=\\dfrac{1}{4}\\left[-\\ln|2-t|+\\ln|2+t|\\right]_{0}^{1}=\\dfrac{1}{4}\\left[\\ln\\dfrac{2+t}{2-t}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "At \\(t=1\\): \\(\\ln\\dfrac{3}{1}=\\ln3\\). At \\(t=0\\): \\(\\ln1=0\\).",
+              "work": "\\(=\\dfrac{1}{4}(\\ln3-0)=\\dfrac{\\ln3}{4}\\)"
+            },
+            {
+              "explain": "Check size: the integrand rises from \\(\\dfrac{1}{8}\\) to \\(\\dfrac{1}{3}\\) over an interval of length about 1.57, so the answer is about \\(0.2\\times1.57\\approx0.3\\); \\(\\dfrac{\\ln3}{4}\\approx0.275\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{3+5\\cos x}\\)",
+              "note": "t = tan(x/2): cos x = (1 − t²) ÷ (1 + t²)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Year 12 Mathematics Extension 2 Trial HSC Examination",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2021e2-q16b1",
+          "type": "review",
+          "stem": "Let \\(t=\\tan\\dfrac{x}{2}\\). Show that \\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^{2}}\\)",
+          "difficulty": "easy",
+          "answer": "\\(\\begin{aligned}&t=\\tan\\dfrac{x}{2}\\Rightarrow x=2\\tan^{-1}t\\\\ &\\dfrac{dx}{dt}=2\\cdot\\dfrac{1}{1+t^{2}}=\\dfrac{2}{1+t^{2}}\\end{aligned}\\)",
+          "hint": "Make \\(x\\) the subject first: \\(x=2\\tan^{-1}t\\). Then differentiate using \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\).",
+          "steps": [
+            {
+              "explain": "Double both sides and take \\(\\tan^{-1}\\): \\(\\dfrac{x}{2}=\\tan^{-1}t\\).",
+              "work": "\\(x=2\\tan^{-1}t\\)"
+            },
+            {
+              "explain": "Differentiate: \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\), and the constant 2 stays in front.",
+              "work": "\\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^{2}}\\ \\ \\blacksquare\\)"
+            },
+            {
+              "explain": "(Alternatively \\(\\dfrac{dt}{dx}=\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}=\\dfrac{1}{2}(1+t^{2})\\), then flip.) Why not the others: B puts the 2 under \\(t\\); C forgets the factor 2 from \\(\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}\\); D integrates instead of using the inverse-tan derivative.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(x=2\\tan^{-1}t\\); differentiate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2021e2-q16b2",
+          "type": "mc",
+          "stem": "Let \\(t=\\tan\\dfrac{x}{2}\\). Without stating \\(t\\)-results, show that \\(\\dfrac{2\\tan\\dfrac{x}{2}}{1+\\tan^{2}\\dfrac{x}{2}}=\\sin x\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\begin{aligned}&\\dfrac{2\\tan\\dfrac{x}{2}}{1+\\tan^{2}\\dfrac{x}{2}}=\\dfrac{2\\tan\\dfrac{x}{2}}{\\sec^{2}\\dfrac{x}{2}}=2\\tan\\dfrac{x}{2}\\cos^{2}\\dfrac{x}{2}\\\\ &=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}=\\sin x\\end{aligned}\\)",
+            "\\(\\begin{aligned}&\\dfrac{2\\tan\\dfrac{x}{2}}{1+\\tan^{2}\\dfrac{x}{2}}=\\dfrac{2\\tan\\dfrac{x}{2}}{\\sec^{2}\\dfrac{x}{2}}=2\\tan\\dfrac{x}{2}\\sin^{2}\\dfrac{x}{2}\\\\ &=\\dfrac{2\\sin^{3}\\dfrac{x}{2}}{\\cos\\dfrac{x}{2}}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&\\dfrac{2\\tan\\dfrac{x}{2}}{1+\\tan^{2}\\dfrac{x}{2}}=\\dfrac{2\\tan\\dfrac{x}{2}}{\\tan^{2}\\dfrac{x}{2}+1}=\\tan\\dfrac{x}{2}\\\\ &\\ne\\sin x\\end{aligned}\\)",
+            "\\(\\begin{aligned}&\\dfrac{2\\tan\\dfrac{x}{2}}{1+\\tan^{2}\\dfrac{x}{2}}=2\\tan\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\\\ &=2\\sin\\dfrac{x}{2}=\\sin x\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(1+\\tan^{2}\\theta=\\sec^{2}\\theta=\\dfrac{1}{\\cos^{2}\\theta}\\) and \\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\) with \\(\\theta=\\dfrac{x}{2}\\), then the double-angle formula \\(\\sin x=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\).",
+          "steps": [
+            {
+              "explain": "Denominator: \\(1+\\tan^{2}\\dfrac{x}{2}=\\sec^{2}\\dfrac{x}{2}=\\dfrac{1}{\\cos^{2}\\dfrac{x}{2}}\\). Dividing by it multiplies by \\(\\cos^{2}\\dfrac{x}{2}\\).",
+              "work": "\\(\\dfrac{2\\tan\\dfrac{x}{2}}{\\sec^{2}\\dfrac{x}{2}}=2\\tan\\dfrac{x}{2}\\cos^{2}\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Replace \\(\\tan\\dfrac{x}{2}=\\dfrac{\\sin\\dfrac{x}{2}}{\\cos\\dfrac{x}{2}}\\); one \\(\\cos\\dfrac{x}{2}\\) cancels.",
+              "work": "\\(=2\\cdot\\dfrac{\\sin\\dfrac{x}{2}}{\\cos\\dfrac{x}{2}}\\cdot\\cos^{2}\\dfrac{x}{2}=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Double-angle formula \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\) with \\(\\theta=\\dfrac{x}{2}\\).",
+              "work": "\\(=\\sin x\\ \\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\sin^{2}\\) instead of \\(\\cos^{2}\\); C cancels wrongly; D forgets one power of \\(\\cos\\dfrac{x}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Without stating \\(t\\)-results, show that",
+              "note": "\\(1+\\tan^{2}=\\sec^{2}\\); then \\(2\\sin\\theta\\cos\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2021e2-q16b3",
+          "type": "mc",
+          "stem": "Hence, show that \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{1}{1+k\\sin x}\\,dx=\\dfrac{2}{\\sqrt{1-k^{2}}}\\tan^{-1}\\sqrt{\\dfrac{1-k}{1+k}}\\), where \\(0<k<1\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\begin{aligned}&\\sin x=\\dfrac{2t}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}},\\ t:0\\to1\\\\ &\\int_{0}^{1}\\dfrac{2\\,dt}{t^{2}+2kt+1}=\\int_{0}^{1}\\dfrac{2\\,dt}{(t+k)^{2}+(1-k^{2})}=\\dfrac{2}{\\sqrt{1-k^{2}}}\\left[\\tan^{-1}\\dfrac{t+k}{\\sqrt{1-k^{2}}}\\right]_{0}^{1}\\\\ &=\\dfrac{2}{\\sqrt{1-k^{2}}}\\tan^{-1}\\sqrt{\\dfrac{1-k}{1+k}}\\quad\\text{(using }\\tan(A-B)\\text{ on the two arctans)}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&\\sin x=\\dfrac{2t}{1+t^{2}},\\ dx=\\dfrac{dt}{1+t^{2}},\\ t:0\\to1\\\\ &\\int_{0}^{1}\\dfrac{dt}{t^{2}+2kt+1}=\\dfrac{1}{\\sqrt{1-k^{2}}}\\left[\\tan^{-1}\\dfrac{t+k}{\\sqrt{1-k^{2}}}\\right]_{0}^{1}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&\\sin x=\\dfrac{2t}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}},\\ t:0\\to\\infty\\\\ &\\int_{0}^{\\infty}\\dfrac{2\\,dt}{t^{2}+2kt+1}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&\\sin x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\\\ &\\int_{0}^{1}\\dfrac{2\\,dt}{1+t^{2}+k(1-t^{2})}\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\) (parts (i),(ii)). Limits: \\(x=0\\Rightarrow t=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\). Then complete the square in the denominator.",
+          "steps": [
+            {
+              "explain": "Substitute: \\(1+k\\sin x=\\dfrac{1+t^{2}+2kt}{1+t^{2}}\\); multiply by \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\): the \\((1+t^{2})\\) cancels.",
+              "work": "\\(\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{1+k\\sin x}=\\int_{0}^{1}\\dfrac{2\\,dt}{t^{2}+2kt+1}\\)"
+            },
+            {
+              "explain": "Complete the square: \\(t^{2}+2kt+1=(t+k)^{2}+(1-k^{2})\\), where \\(1-k^{2}>0\\) because \\(0<k<1\\). Let \\(s^{2}=1-k^{2}\\).",
+              "work": "\\(=\\int_{0}^{1}\\dfrac{2\\,dt}{(t+k)^{2}+s^{2}}=\\dfrac{2}{s}\\left[\\tan^{-1}\\dfrac{t+k}{s}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(\\dfrac{2}{s}\\left[\\tan^{-1}\\dfrac{1+k}{s}-\\tan^{-1}\\dfrac{k}{s}\\right]\\). Use \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\).",
+              "work": "\\(\\tan(A-B)=\\dfrac{\\dfrac{1+k}{s}-\\dfrac{k}{s}}{1+\\dfrac{k(1+k)}{s^{2}}}=\\dfrac{\\dfrac{1}{s}}{\\dfrac{1-k^{2}+k+k^{2}}{s^{2}}}=\\dfrac{s}{1+k}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{s}{1+k}=\\dfrac{\\sqrt{(1-k)(1+k)}}{1+k}=\\sqrt{\\dfrac{1-k}{1+k}}\\).",
+              "work": "\\(\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{1+k\\sin x}=\\dfrac{2}{\\sqrt{1-k^{2}}}\\tan^{-1}\\sqrt{\\dfrac{1-k}{1+k}}\\ \\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor 2 in \\(dx\\); C uses upper limit \\(\\infty\\) (that is \\(x=\\pi\\)); D uses \\(\\cos x\\) instead of \\(\\sin x\\) in the \\(t\\)-formula.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, show that",
+              "note": "\\(t=\\tan\\dfrac{x}{2}\\); limits \\(0\\to1\\); complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e2-q14d",
+          "type": "mc",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\), or otherwise, find \\(\\displaystyle\\int\\dfrac{dx}{5+3\\cos x}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)+C\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)+C\\)",
+            "\\(\\dfrac{1}{2}\\ln\\left(5+3\\cos x\\right)+C\\)",
+            "\\(\\dfrac{1}{8}\\tan^{-1}\\left(\\tan\\dfrac{x}{2}\\right)+C\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(t\\)-formulae: \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Substitute, combine over a common denominator and simplify to a standard \\(\\tan^{-1}\\) form.",
+          "steps": [
+            {
+              "explain": "Replace \\(\\cos x\\) and \\(dx\\).",
+              "work": "\\(\\int\\dfrac{\\dfrac{2\\,dt}{1+t^{2}}}{5+3\\cdot\\dfrac{1-t^{2}}{1+t^{2}}}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by \\((1+t^{2})\\): the denominator becomes \\(5(1+t^{2})+3(1-t^{2})=8+2t^{2}\\).",
+              "work": "\\(=\\int\\dfrac{2\\,dt}{8+2t^{2}}=\\int\\dfrac{dt}{4+t^{2}}\\)"
+            },
+            {
+              "explain": "Standard integral with \\(a=2\\): \\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{t}{2}\\).",
+              "work": "\\(=\\dfrac{1}{2}\\tan^{-1}\\dfrac{t}{2}+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)+C\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{a}\\); C is a wrong log integral; D uses wrong constants.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\), or otherwise, find",
+              "note": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\), \\(dx=\\dfrac{2dt}{1+t^2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2022-e2-q15a",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to find in simplest exact form the value of \\(\\displaystyle\\int_{0}^{\\frac\\pi2}\\dfrac{1}{3+5\\sin x}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{4}\\ln3\\)",
+            "\\(\\dfrac{1}{2}\\ln3\\)",
+            "\\(\\dfrac{1}{4}\\ln\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{8}\\ln3\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Change the LIMITS too (\\(x=0\\to t=0\\); \\(x=\\dfrac\\pi2\\to t=\\tan\\dfrac\\pi4=1\\)). You will get \\(\\dfrac{2}{(3t+1)(t+3)}\\): use partial fractions.",
+          "steps": [
+            {
+              "explain": "Substitute \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2}{1+t^{2}}dt\\); limits \\(t=0\\) to \\(t=1\\).",
+              "work": "\\(\\int_{0}^{1}\\dfrac{1}{3+\\dfrac{10t}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\)"
+            },
+            {
+              "explain": "Multiply the top and bottom of the big fraction by \\(1+t^{2}\\): the denominator becomes \\(3(1+t^{2})+10t\\).",
+              "work": "\\(=\\int_{0}^{1}\\dfrac{2}{3t^{2}+10t+3}\\,dt=\\int_{0}^{1}\\dfrac{2}{(3t+1)(t+3)}\\,dt\\)"
+            },
+            {
+              "explain": "Partial fractions: \\(\\dfrac{2}{(3t+1)(t+3)}=\\dfrac{A}{3t+1}+\\dfrac{B}{t+3}\\), so \\(2=A(t+3)+B(3t+1)\\). \\(t=-3\\): \\(2=-8B\\), \\(B=-\\dfrac{1}{4}\\). \\(t=-\\dfrac{1}{3}\\): \\(2=\\dfrac83A\\), \\(A=\\dfrac{3}{4}\\).",
+              "work": "\\(\\dfrac{2}{(3t+1)(t+3)}=\\dfrac{3}{4(3t+1)}-\\dfrac{1}{4(t+3)}\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int\\dfrac{3}{4(3t+1)}dt=\\dfrac{1}{4}\\ln(3t+1)\\) and \\(\\int\\dfrac{1}{4(t+3)}dt=\\dfrac{1}{4}\\ln(t+3)\\).",
+              "work": "\\(=\\dfrac{1}{4}\\left[\\ln(3t+1)-\\ln(t+3)\\right]_{0}^{1}=\\dfrac{1}{4}\\left[\\ln\\dfrac{3t+1}{t+3}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "At \\(t=1\\): \\(\\ln\\dfrac{4}{4}=\\ln1=0\\). At \\(t=0\\): \\(\\ln\\dfrac{1}{3}\\).",
+              "work": "\\(=\\dfrac{1}{4}\\left(0-\\ln\\dfrac{1}{3}\\right)=\\dfrac{1}{4}\\ln3\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac{1}{2}\\ln3\\) forgets the \\(\\dfrac{1}{4}\\); \\(\\dfrac{1}{4}\\ln\\dfrac{1}{3}\\) has the wrong sign (the lower limit is subtracted); \\(\\dfrac{1}{8}\\ln3\\) has an arithmetic slip in \\(A\\) and \\(B\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(\\sin x=\\dfrac{2t}{1+t^2}\\); limits \\(0\\to1\\); partial fractions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2022 Trial HSC Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e2-q12c",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac\\pi2}\\dfrac{d\\theta}{2+\\cos\\theta}\\) by using the substitution \\(t=\\tan\\dfrac\\theta2\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi\\sqrt3}{9}\\)",
+            "\\(\\dfrac\\pi9\\)",
+            "\\(\\dfrac{\\pi\\sqrt3}{3}\\)",
+            "\\(\\dfrac{2\\pi}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(t=\\tan\\dfrac\\theta2\\): \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\). Limits: \\(\\theta=0\\to t=0\\); \\(\\theta=\\dfrac\\pi2\\to t=1\\). The result is \\(\\int\\dfrac{2}{t^{2}+3}dt\\), a \\(\\tan^{-1}\\) integral.",
+          "steps": [
+            {
+              "explain": "Substitute: \\(\\dfrac{1}{2+\\dfrac{1-t^{2}}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\).",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{2\\left(1+t^{2}\\right)+1-t^{2}}\\)"
+            },
+            {
+              "explain": "Simplify the denominator: \\(2+2t^{2}+1-t^{2}=t^{2}+3\\).",
+              "work": "\\(=\\int_{0}^{1}\\dfrac{2}{t^{2}+3}\\,dt=\\int_{0}^{1}\\dfrac{2}{t^{2}+\\left(\\sqrt3\\right)^{2}}\\,dt\\)"
+            },
+            {
+              "explain": "Standard integral \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{t}{a}\\) with \\(a=\\sqrt3\\) (times the constant 2).",
+              "work": "\\(=\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{t}{\\sqrt3}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Limits: \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac\\pi6\\) and \\(\\tan^{-1}0=0\\).",
+              "work": "\\(=\\dfrac{2}{\\sqrt3}\\cdot\\dfrac\\pi6=\\dfrac{\\pi}{3\\sqrt3}\\)"
+            },
+            {
+              "explain": "Rationalise: multiply top and bottom by \\(\\sqrt3\\).",
+              "work": "\\(=\\dfrac{\\pi\\sqrt3}{9}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac\\pi9\\) forgets \\(\\sqrt3\\); \\(\\dfrac{\\pi\\sqrt3}{3}\\) and \\(\\dfrac{2\\pi}{3}\\) come from using \\(\\tan^{-1}1=\\dfrac\\pi4\\) or wrong constants.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by using the substitution \\(t=\\tan\\dfrac\\theta2\\)",
+              "note": "\\(\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\); limits \\(0\\to1\\); \\(\\tan^{-1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2021-e2-q11c",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac\\theta2\\) to evaluate \\(\\displaystyle\\int_{0}^{\\frac\\pi2}\\dfrac{d\\theta}{1+\\sin\\theta+\\cos\\theta}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\dfrac{1}{2}\\ln2\\)",
+            "\\(\\ln3\\)",
+            "\\(2\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(t=\\tan\\dfrac\\theta2\\): \\(\\sin\\theta=\\dfrac{2t}{1+t^{2}}\\), \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\). Limits \\(\\theta=0\\to t=0\\); \\(\\theta=\\dfrac\\pi2\\to t=1\\). The denominator should simplify nicely.",
+          "steps": [
+            {
+              "explain": "Substitute everything. Put the denominator over \\(1+t^{2}\\): \\(1+\\dfrac{2t}{1+t^{2}}+\\dfrac{1-t^{2}}{1+t^{2}}=\\dfrac{(1+t^{2})+2t+(1-t^{2})}{1+t^{2}}\\).",
+              "work": "\\(=\\dfrac{2+2t}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "The integrand: \\(\\dfrac{1+t^{2}}{2+2t}\\cdot\\dfrac{2}{1+t^{2}}\\): the \\(1+t^{2}\\) cancels.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2}{2+2t}\\,dt=\\int_{0}^{1}\\dfrac{1}{1+t}\\,dt\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\left[\\ln(1+t)\\right]_{0}^{1}=\\ln2-\\ln1\\)"
+            },
+            {
+              "explain": "Result.",
+              "work": "\\(=\\ln2\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac{1}{2}\\ln2\\) loses the 2 in \\(d\\theta\\); \\(\\ln3\\) uses the wrong limit (\\(t=2\\)); \\(2\\ln2\\) forgets to cancel the 2.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan\\dfrac\\theta2\\)",
+              "note": "\\(\\sin,\\cos\\) in \\(t\\); denominator \\(\\to\\dfrac{2+2t}{1+t^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Extension 2",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2020-e2-q11b",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\left(\\dfrac{x}{2}\\right)\\) to find \\(\\displaystyle\\int\\dfrac{dx}{1+\\cos x-\\sin x}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)",
+            "\\(\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)",
+            "\\(-\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+C\\)",
+            "\\(\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+C\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Put the denominator over \\(1+t^{2}\\); it simplifies to \\(\\dfrac{2-2t}{1+t^{2}}\\). Beware the chain-rule MINUS in \\(\\int\\dfrac{dt}{1-t}\\).",
+          "steps": [
+            {
+              "explain": "Denominator: \\(1+\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{2t}{1+t^{2}}=\\dfrac{(1+t^{2})+(1-t^{2})-2t}{1+t^{2}}\\).",
+              "work": "\\(=\\dfrac{2-2t}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Integrand: \\(\\dfrac{1+t^{2}}{2-2t}\\cdot\\dfrac{2}{1+t^{2}}\\): the \\(1+t^{2}\\) cancels and \\(\\dfrac{2}{2-2t}=\\dfrac{1}{1-t}\\).",
+              "work": "\\(\\int\\dfrac{dt}{1-t}\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\dfrac{d}{dt}(1-t)=-1\\), so \\(\\int\\dfrac{dt}{1-t}=-\\ln|1-t|\\).",
+              "work": "\\(=-\\ln|1-t|+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(=-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)"
+            },
+            {
+              "explain": "Why not the others: B misses the minus from the chain rule; C and D have \\(1+t\\) (the denominator is \\(1-t\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan\\left(\\dfrac{x}{2}\\right)\\) to find",
+              "note": "Denominator \\(\\to\\dfrac{2-2t}{1+t^2}\\); \\(\\int\\dfrac{dt}{1-t}=-\\ln|1-t|\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q13d",
+          "type": "mc",
+          "stem": "The area shown is bounded by the curve \\(y=\\dfrac{1}{1+\\sin x}\\), the \\(x\\)-axis, the \\(y\\)-axis and the line \\(x=a\\). The area is \\(1\\ \\text{unit}^{2}\\) (NOT TO SCALE). By using the substitution \\(t=\\tan\\dfrac{x}{2}\\), find the value of \\(a\\) if the area is \\(1\\) unit\\(^{2}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"202.9\" x2=\"349.8\" y2=\"202.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"354.0,202.9 347.6,205.6 347.6,200.1\" fill=\"#1e293b\"/><line x1=\"63.9\" y1=\"236.0\" x2=\"63.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"63.9,16.0 66.6,22.4 61.2,22.4\" fill=\"#1e293b\"/><text x=\"354.0\" y=\"217.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"73.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"60.9\" y1=\"70.4\" x2=\"66.9\" y2=\"70.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"55.9\" y=\"74.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polygon points=\"63.9,202.9 63.9,70.4 65.4,72.6 66.8,74.7 68.2,76.8 69.7,78.7 71.1,80.7 72.6,82.5 74.0,84.3 75.5,86.1 76.9,87.8 78.3,89.4 79.8,91.0 81.2,92.6 82.7,94.1 84.1,95.5 85.6,96.9 87.0,98.3 88.4,99.6 89.9,100.9 91.3,102.1 92.8,103.3 94.2,104.5 95.7,105.6 97.1,106.8 98.5,107.8 100.0,108.9 101.4,109.9 102.9,110.9 104.3,111.8 105.7,112.7 107.2,113.6 108.6,114.5 110.1,115.4 111.5,116.2 113.0,117.0 114.4,117.8 115.8,118.5 117.3,119.3 118.7,120.0 120.2,120.7 121.6,121.3 123.1,122.0 124.5,122.6 125.9,123.2 127.4,123.8 128.8,124.4 130.3,125.0 131.7,125.5 133.2,126.0 134.6,126.5 136.0,127.0 137.5,127.5 138.9,128.0 140.4,128.4 141.8,128.9 143.3,129.3 144.7,129.7 146.1,130.1 147.6,130.5 149.0,130.8 150.5,131.2 151.9,131.5 153.4,131.9 154.8,132.2 156.2,132.5 157.7,132.8 159.1,133.0 160.6,133.3 162.0,133.6 163.4,133.8 164.9,134.0 166.3,134.3 167.8,134.5 169.2,134.7 170.7,134.9 172.1,135.1 173.5,135.2 175.0,135.4 176.4,135.5 177.9,135.7 179.3,135.8 179.3,202.9\" fill=\"#cbd5e1\" fill-opacity=\"0.85\"/><polyline points=\"63.9,70.4 65.5,72.8 67.1,75.2 68.7,77.4 70.3,79.6 71.9,81.7 73.5,83.7 75.1,85.7 76.7,87.6 78.3,89.4 79.9,91.2 81.5,92.9 83.2,94.5 84.8,96.1 86.4,97.7 88.0,99.2 89.6,100.6 91.2,102.0 92.8,103.3 94.4,104.6 96.0,105.9 97.6,107.1 99.2,108.3 100.8,109.4 102.4,110.5 104.0,111.6 105.6,112.6 107.2,113.6 108.8,114.6 110.4,115.6 112.0,116.5 113.6,117.3 115.2,118.2 116.8,119.0 118.4,119.8 120.0,120.6 121.6,121.3 123.2,122.1 124.8,122.8 126.4,123.4 128.0,124.1 129.6,124.7 131.2,125.3 132.8,125.9 134.4,126.5 136.0,127.0 137.6,127.6 139.2,128.1 140.8,128.6 142.5,129.1 144.1,129.5 145.7,130.0 147.3,130.4 148.9,130.8 150.5,131.2 152.1,131.6 153.7,131.9 155.3,132.3 156.9,132.6 158.5,132.9 160.1,133.2 161.7,133.5 163.3,133.8 164.9,134.0 166.5,134.3 168.1,134.5 169.7,134.8 171.3,135.0 172.9,135.2 174.5,135.3 176.1,135.5 177.7,135.7 179.3,135.8 180.9,135.9 182.5,136.1 184.1,136.2 185.7,136.3 187.3,136.4 188.9,136.4 190.5,136.5 192.1,136.5 193.7,136.6 195.3,136.6 196.9,136.6 198.5,136.6 200.2,136.6 201.8,136.6 203.4,136.6 205.0,136.5 206.6,136.5 208.2,136.4 209.8,136.3 211.4,136.2 213.0,136.1 214.6,136.0 216.2,135.9 217.8,135.7 219.4,135.6 221.0,135.4 222.6,135.3 224.2,135.1 225.8,134.9 227.4,134.7 229.0,134.4 230.6,134.2 232.2,133.9 233.8,133.7 235.4,133.4 237.0,133.1 238.6,132.8 240.2,132.5 241.8,132.1 243.4,131.8 245.0,131.4 246.6,131.0 248.2,130.6 249.8,130.2 251.4,129.8 253.0,129.3 254.6,128.8 256.2,128.4 257.8,127.9 259.5,127.3 261.1,126.8 262.7,126.2 264.3,125.7 265.9,125.1 267.5,124.4 269.1,123.8 270.7,123.1 272.3,122.4 273.9,121.7 275.5,121.0 277.1,120.2 278.7,119.5 280.3,118.6 281.9,117.8 283.5,116.9 285.1,116.1 286.7,115.1 288.3,114.2 289.9,113.2 291.5,112.2 293.1,111.1 294.7,110.0 296.3,108.9 297.9,107.8 299.5,106.6 301.1,105.3 302.7,104.1 304.3,102.7 305.9,101.4 307.5,100.0 309.1,98.5 310.7,97.0 312.3,95.4 313.9,93.8 315.5,92.1 317.2,90.4 318.8,88.6 320.4,86.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"179.3\" y1=\"202.9\" x2=\"179.3\" y2=\"135.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"179.3\" y=\"219.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"123.8\" y=\"155.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">1 unit²</text><text x=\"277.6\" y=\"63.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/(1+sin x)</text></svg>"
+          },
+          "options": [
+            "\\(a=\\dfrac{\\pi}{2}\\)",
+            "\\(a=\\dfrac{\\pi}{4}\\)",
+            "\\(a=\\dfrac{\\pi}{3}\\)",
+            "\\(a=\\pi\\)"
+          ],
+          "answer": 0,
+          "hint": "The \\(t\\)-formulae with \\(t=\\tan\\dfrac x2\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). The integrand simplifies to \\(\\dfrac{2}{(1+t)^{2}}\\). Don't forget to change the limits (\\(x=0\\to t=0\\); \\(x=a\\to t=\\tan\\dfrac a2\\)).",
+          "steps": [
+            {
+              "explain": "Area \\(=\\displaystyle\\int_{0}^{a}\\dfrac{dx}{1+\\sin x}=1\\). Substitute \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(\\dfrac{dt}{dx}=\\dfrac12\\sec^{2}\\dfrac x2=\\dfrac{1+t^{2}}{2}\\), so \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\sin x&=\\dfrac{2t}{1+t^{2}}\\\\ dx&=\\dfrac{2\\,dt}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the denominator: \\(1+\\sin x=1+\\dfrac{2t}{1+t^{2}}=\\dfrac{1+t^{2}+2t}{1+t^{2}}=\\dfrac{(1+t)^{2}}{1+t^{2}}\\).",
+              "work": "\\(\\dfrac{1}{1+\\sin x}=\\dfrac{1+t^{2}}{(1+t)^{2}}\\)"
+            },
+            {
+              "explain": "Multiply by \\(dx\\): the factor \\(1+t^{2}\\) cancels. Limits: \\(x=0\\Rightarrow t=0\\); \\(x=a\\Rightarrow t=T=\\tan\\dfrac a2\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1+t^{2}}{(1+t)^{2}}\\cdot\\dfrac{2\\,dt}{1+t^{2}}&=\\dfrac{2\\,dt}{(1+t)^{2}}\\\\ \\text{Area}&=\\int_{0}^{T}\\dfrac{2}{(1+t)^{2}}dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate \\(2(1+t)^{-2}\\): the antiderivative is \\(-\\dfrac{2}{1+t}\\).",
+              "work": "\\(\\left[-\\dfrac{2}{1+t}\\right]_{0}^{T}=-\\dfrac{2}{1+T}+2\\)"
+            },
+            {
+              "explain": "Set the area equal to \\(1\\) and solve for \\(T\\).",
+              "work": "\\(\\begin{aligned}2-\\dfrac{2}{1+T}&=1\\\\ \\dfrac{2}{1+T}&=1\\\\ 1+T&=2\\Rightarrow T=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(T=\\tan\\dfrac a2=1\\) so \\(\\dfrac a2=\\dfrac\\pi4\\) (the first positive solution; the curve is drawn up to its minimum), hence \\(a=\\dfrac\\pi2\\).",
+              "work": "\\(a=\\dfrac{\\pi}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"202.9\" x2=\"349.8\" y2=\"202.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"354.0,202.9 347.6,205.6 347.6,200.1\" fill=\"#1e293b\"/><line x1=\"63.9\" y1=\"236.0\" x2=\"63.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"63.9,16.0 66.6,22.4 61.2,22.4\" fill=\"#1e293b\"/><text x=\"354.0\" y=\"217.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"73.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"60.9\" y1=\"70.4\" x2=\"66.9\" y2=\"70.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"55.9\" y=\"74.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"60.9\" y1=\"136.6\" x2=\"66.9\" y2=\"136.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"55.9\" y=\"140.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½</text><polygon points=\"63.9,202.9 63.9,70.4 65.6,72.9 67.3,75.4 69.0,77.7 70.6,80.0 72.3,82.2 74.0,84.3 75.7,86.3 77.3,88.3 79.0,90.2 80.7,92.0 82.4,93.8 84.1,95.5 85.7,97.1 87.4,98.7 89.1,100.2 90.8,101.7 92.5,103.1 94.1,104.4 95.8,105.8 97.5,107.0 99.2,108.3 100.8,109.5 102.5,110.6 104.2,111.7 105.9,112.8 107.6,113.9 109.2,114.9 110.9,115.8 112.6,116.8 114.3,117.7 115.9,118.6 117.6,119.4 119.3,120.2 121.0,121.0 122.7,121.8 124.3,122.5 126.0,123.3 127.7,123.9 129.4,124.6 131.1,125.3 132.7,125.9 134.4,126.5 136.1,127.1 137.8,127.6 139.4,128.1 141.1,128.7 142.8,129.2 144.5,129.6 146.2,130.1 147.8,130.5 149.5,131.0 151.2,131.4 152.9,131.7 154.6,132.1 156.2,132.5 157.9,132.8 159.6,133.1 161.3,133.4 162.9,133.7 164.6,134.0 166.3,134.3 168.0,134.5 169.7,134.7 171.3,135.0 173.0,135.2 174.7,135.4 176.4,135.5 178.0,135.7 179.7,135.8 181.4,136.0 183.1,136.1 184.8,136.2 186.4,136.3 188.1,136.4 189.8,136.5 191.5,136.5 193.2,136.6 194.8,136.6 196.5,136.6 198.2,136.6 198.2,202.9\" fill=\"#bbf7d0\" fill-opacity=\"0.85\"/><polyline points=\"63.9,70.4 65.5,72.8 67.1,75.2 68.7,77.4 70.3,79.6 71.9,81.7 73.5,83.7 75.1,85.7 76.7,87.6 78.3,89.4 79.9,91.2 81.5,92.9 83.2,94.5 84.8,96.1 86.4,97.7 88.0,99.2 89.6,100.6 91.2,102.0 92.8,103.3 94.4,104.6 96.0,105.9 97.6,107.1 99.2,108.3 100.8,109.4 102.4,110.5 104.0,111.6 105.6,112.6 107.2,113.6 108.8,114.6 110.4,115.6 112.0,116.5 113.6,117.3 115.2,118.2 116.8,119.0 118.4,119.8 120.0,120.6 121.6,121.3 123.2,122.1 124.8,122.8 126.4,123.4 128.0,124.1 129.6,124.7 131.2,125.3 132.8,125.9 134.4,126.5 136.0,127.0 137.6,127.6 139.2,128.1 140.8,128.6 142.5,129.1 144.1,129.5 145.7,130.0 147.3,130.4 148.9,130.8 150.5,131.2 152.1,131.6 153.7,131.9 155.3,132.3 156.9,132.6 158.5,132.9 160.1,133.2 161.7,133.5 163.3,133.8 164.9,134.0 166.5,134.3 168.1,134.5 169.7,134.8 171.3,135.0 172.9,135.2 174.5,135.3 176.1,135.5 177.7,135.7 179.3,135.8 180.9,135.9 182.5,136.1 184.1,136.2 185.7,136.3 187.3,136.4 188.9,136.4 190.5,136.5 192.1,136.5 193.7,136.6 195.3,136.6 196.9,136.6 198.5,136.6 200.2,136.6 201.8,136.6 203.4,136.6 205.0,136.5 206.6,136.5 208.2,136.4 209.8,136.3 211.4,136.2 213.0,136.1 214.6,136.0 216.2,135.9 217.8,135.7 219.4,135.6 221.0,135.4 222.6,135.3 224.2,135.1 225.8,134.9 227.4,134.7 229.0,134.4 230.6,134.2 232.2,133.9 233.8,133.7 235.4,133.4 237.0,133.1 238.6,132.8 240.2,132.5 241.8,132.1 243.4,131.8 245.0,131.4 246.6,131.0 248.2,130.6 249.8,130.2 251.4,129.8 253.0,129.3 254.6,128.8 256.2,128.4 257.8,127.9 259.5,127.3 261.1,126.8 262.7,126.2 264.3,125.7 265.9,125.1 267.5,124.4 269.1,123.8 270.7,123.1 272.3,122.4 273.9,121.7 275.5,121.0 277.1,120.2 278.7,119.5 280.3,118.6 281.9,117.8 283.5,116.9 285.1,116.1 286.7,115.1 288.3,114.2 289.9,113.2 291.5,112.2 293.1,111.1 294.7,110.0 296.3,108.9 297.9,107.8 299.5,106.6 301.1,105.3 302.7,104.1 304.3,102.7 305.9,101.4 307.5,100.0 309.1,98.5 310.7,97.0 312.3,95.4 313.9,93.8 315.5,92.1 317.2,90.4 318.8,88.6 320.4,86.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"198.2\" y1=\"202.9\" x2=\"198.2\" y2=\"136.6\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"198.2\" y=\"213.9\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"194.2\" y1=\"216.9\" x2=\"202.2\" y2=\"216.9\" stroke=\"#047857\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"198.2\" y=\"228.9\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"123.8\" y=\"155.2\" font-size=\"12.5\" fill=\"#14532d\" font-weight=\"700\" text-anchor=\"middle\">1 unit²</text><text x=\"277.6\" y=\"63.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/(1+sin x)</text><circle cx=\"198.2\" cy=\"136.6\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"206.2\" y=\"128.6\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minimum ½</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: at \\(a=\\dfrac\\pi2\\) the curve is at its minimum \\(\\dfrac12\\) (\\(\\sin\\dfrac\\pi2=1\\)), matching the picture. Why not the others: \\(\\dfrac\\pi4\\) comes from forgetting that \\(a=2\\tan^{-1}T\\) (not \\(\\tan^{-1}T\\)); \\(\\dfrac\\pi3\\) gives an area of only \\(\\approx0.73\\) and \\(\\pi\\) gives an area of \\(2\\) (use \\(\\text{Area}=2-\\dfrac{2}{1+\\tan\\dfrac{a}{2}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By using the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(1+\\sin x=\\dfrac{(1+t)^{2}}{1+t^{2}}\\); the integral becomes \\(\\int\\dfrac{2\\,dt}{(1+t)^{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q7",
+          "type": "mc",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{1}{1+\\sin x}\\,dx\\) after using the substitution \\(t=\\tan\\dfrac{x}{2}\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{1}{1+2t}\\,dt\\)",
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{2}{1+2t}\\,dt\\)",
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{1}{(1+t)^{2}}\\,dt\\)",
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{2}{(1+t)^{2}}\\,dt\\)"
+          ],
+          "answer": 3,
+          "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2}{1+t^{2}}dt\\). Put BOTH into the integral, simplify \\(1+\\sin x\\) over a common denominator, and convert the limits \\(x=0,\\dfrac{\\pi}{2}\\) into \\(t\\).",
+          "steps": [
+            {
+              "explain": "Write down the three \\(t\\)-formula conversions.",
+              "work": "\\(\\begin{aligned}\\sin x&=\\dfrac{2t}{1+t^{2}}\\\\ dx&=\\dfrac{2}{1+t^{2}}\\,dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Limits: \\(x=0\\Rightarrow t=\\tan0=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": "\\(x:0\\to\\dfrac{\\pi}{2}\\ \\Longrightarrow\\ t:0\\to1\\)"
+            },
+            {
+              "explain": "Simplify the denominator: common denominator \\(1+t^{2}\\), and \\(1+t^{2}+2t=(1+t)^{2}\\).",
+              "work": "\\(1+\\sin x=1+\\dfrac{2t}{1+t^{2}}=\\dfrac{1+t^{2}+2t}{1+t^{2}}=\\dfrac{(1+t)^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Assemble the integrand: \\(\\dfrac{1}{1+\\sin x}\\,dx=\\dfrac{1+t^{2}}{(1+t)^{2}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\). The factor \\(1+t^{2}\\) cancels.",
+              "work": "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{1+\\sin x}=\\int_{0}^{1}\\dfrac{2}{(1+t)^{2}}\\,dt\\)"
+            },
+            {
+              "explain": "Why not the others: A/B forget that \\(1+t^{2}+2t\\) is a perfect square (they write \\(1+2t\\)); A/C forget the factor \\(2\\) from \\(dx\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "after using the substitution",
+              "note": "\\(\\sin x=\\dfrac{2t}{1+t^2}\\), \\(dx=\\dfrac{2\\,dt}{1+t^2}\\), limits \\(0\\to1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q12d",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{1}{\\cos x+2\\sin x+3}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\tan^{-1}2-\\dfrac{\\pi}{4}\\)",
+            "\\(\\tan^{-1}3-\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(2\\tan^{-1}2-\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(t\\)-formulae: with \\(t=\\tan\\dfrac x2\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ \\sin x=\\dfrac{2t}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Change the LIMITS too. Then complete the square.",
+          "steps": [
+            {
+              "explain": "Substitution and its derivative. \\(dt=\\dfrac12\\sec^{2}\\dfrac x2\\,dx=\\dfrac12(1+t^{2})\\,dx\\).",
+              "work": "\\(\\begin{aligned}dx&=\\dfrac{2\\,dt}{1+t^{2}}\\\\ \\cos x&=\\dfrac{1-t^{2}}{1+t^{2}},\\quad\\sin x=\\dfrac{2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "New limits: \\(x=0\\Rightarrow t=\\tan0=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "Denominator over \\(1+t^{2}\\).",
+              "work": "\\(\\begin{aligned}\\cos x+2\\sin x+3&=\\dfrac{1-t^{2}+4t+3(1+t^{2})}{1+t^{2}}=\\dfrac{2t^{2}+4t+4}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute: the factor \\(1+t^{2}\\) cancels.",
+              "work": "\\(\\begin{aligned}\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{\\cos x+2\\sin x+3}&=\\int_{0}^{1}\\dfrac{1+t^{2}}{2t^{2}+4t+4}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\int_{0}^{1}\\dfrac{dt}{t^{2}+2t+2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Complete the square: \\(t^{2}+2t+2=(t+1)^{2}+1\\). Standard form \\(\\displaystyle\\int\\dfrac{du}{u^{2}+1}=\\tan^{-1}u\\).",
+              "work": "\\(\\begin{aligned}&=\\Big[\\tan^{-1}(t+1)\\Big]_{0}^{1}=\\tan^{-1}2-\\tan^{-1}1=\\tan^{-1}2-\\dfrac{\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the wrong upper value (\\(\\tan^{-1}3\\)); C takes the upper limit \\(t=\\infty\\) (\\(\\tan\\dfrac{\\pi}{2}\\) instead of \\(\\tan\\dfrac{\\pi}{4}\\)); D forgets that \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\) already contains the factor \\(2\\) and doubles the result.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(t\\)-formulae: also change the limits (\\(t=0\\) to \\(t=1\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "scots2021-ext2-q15c",
+          "type": "mc",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\) find the primitive of \\(\\dfrac{1}{1+\\cos x-\\sin x}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(-\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(-\\dfrac{1}{2}\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(t\\)-formulae: \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Substitute, put the denominator over a common fraction, and expect a lot to cancel.",
+          "steps": [
+            {
+              "explain": "\\(t\\)-formulae for \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}\\cos x&=\\dfrac{1-t^{2}}{1+t^{2}},\\quad\\sin x=\\dfrac{2t}{1+t^{2}},\\quad dx=\\dfrac{2}{1+t^{2}}dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the denominator: put everything over \\(1+t^{2}\\).",
+              "work": "\\(\\begin{aligned}1+\\cos x-\\sin x&=\\dfrac{(1+t^{2})+(1-t^{2})-2t}{1+t^{2}}=\\dfrac{2-2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the integral: dividing by a fraction multiplies by its reciprocal.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dx}{1+\\cos x-\\sin x}&=\\displaystyle\\int\\dfrac{1+t^{2}}{2-2t}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\displaystyle\\int\\dfrac{dt}{1-t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\int\\dfrac{dt}{1-t}=-\\ln|1-t|\\) (the derivative of \\(1-t\\) is \\(-1\\)).",
+              "work": "\\(\\begin{aligned}&=-\\ln|1-t|+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute back \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}&=-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{d}{dx}\\left[-\\ln(1-t)\\right]=\\dfrac{1}{1-t}\\cdot\\dfrac{dt}{dx}\\) with \\(\\dfrac{dt}{dx}=\\dfrac{1+t^{2}}{2}\\); this gives \\(\\dfrac{1+t^{2}}{2(1-t)}=\\dfrac{1}{1+\\cos x-\\sin x}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B misses the minus sign. C has \\(1+t\\) (sign error in the denominator). D has a stray \\(\\dfrac{1}{2}\\) (the 2's cancelled).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(1+\\cos x-\\sin x=\\dfrac{2-2t}{1+t^{2}}\\); the integral collapses to \\(\\displaystyle\\int\\dfrac{dt}{1-t}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
+            "school": "The Scots College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        }
+      ]
     },
     {
       "topicId": "y12e2-5R",

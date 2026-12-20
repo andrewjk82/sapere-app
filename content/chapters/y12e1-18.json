@@ -1,0 +1,1985 @@
+{
+  "chapterId": "y12e1-18",
+  "title": "Chapter 18: Binomial distributions and the central limit theorem",
+  "year": "Year 12",
+  "topics": [
+    {
+      "topicId": "y12e1-18A",
+      "code": "18A",
+      "title": "Binomial probability",
+      "questions": [
+        {
+          "id": "bbhs2020e1-q12a",
+          "type": "multipart",
+          "stem": "Bags of lollipops are supposed to contain 50 lollipops. Production records indicate that 92% of bags contain 50 lollipops. A batch of 15 bags is sampled. If more than 2 bags do not contain exactly 50 lollipops, production is stopped.",
+          "meta": {
+            "source": "Blacktown Boys 2020 3U Trials & Solutions",
+            "school": "Blacktown Boys' High School",
+            "year": 2020,
+            "number": "12(a)"
+          },
+          "parts": [
+            {
+              "id": "bbhs2020e1-q12a-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the probability, correct to four decimal places, that exactly 2 of the 15 bags selected do not contain 50 lollipops.",
+              "hint": "X ~ Bin(15, 0.08); P(X = 2) = C(15,2)(0.08)²(0.92)¹³.",
+              "steps": [
+                {
+                  "explain": "Let \\(X\\) be the number of bags NOT containing 50. Each bag fails with probability \\(1-0.92=0.08\\).",
+                  "work": "\\(X\\sim\\operatorname{Bin}(15,\\ 0.08)\\)"
+                },
+                {
+                  "explain": "Binomial probability.",
+                  "work": "\\(P(X=2)=\\binom{15}{2}(0.08)^2(0.92)^{13}=105\\times0.0064\\times0.33838\\dots\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P(X=2)\\approx0.2273\\)"
+                },
+                {
+                  "explain": "Make sure \\(p=0.08\\) (the 'failure' you are counting), not 0.92."
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys 2020 3U Trials & Solutions",
+                "school": "Blacktown Boys' High School",
+                "year": 2020,
+                "number": "12(a)(i)"
+              },
+              "options": [
+                "\\(0.0064\\)",
+                "\\(0.1130\\)",
+                "\\(0.0315\\)",
+                "\\(0.2273\\)"
+              ],
+              "answer": 3,
+              "keyPoints": [
+                {
+                  "text": "do not contain 50 lollipops",
+                  "note": "Count the bags that fail: p = 1 − 0.92 = 0.08."
+                }
+              ]
+            },
+            {
+              "id": "bbhs2020e1-q12a-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the probability, correct to four decimal places, that production is stopped.",
+              "hint": "Use the complement: 1 − P(X ≤ 2).",
+              "steps": [
+                {
+                  "explain": "Stopped when more than 2 bags fail: \\(P(X\\gt2)=1-P(X\\le2)\\).",
+                  "work": "\\(P(X\\gt2)=1-\\left[P(0)+P(1)+P(2)\\right]\\)"
+                },
+                {
+                  "explain": "Each term.",
+                  "work": "\\(P(0)=0.92^{15}\\approx0.2863,\\quad P(1)=15(0.08)(0.92)^{14}\\approx0.3734,\\quad P(2)\\approx0.2273\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(P(X\\gt2)\\approx1-0.8870=0.1130\\)"
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys 2020 3U Trials & Solutions",
+                "school": "Blacktown Boys' High School",
+                "year": 2020,
+                "number": "12(a)(ii)"
+              },
+              "options": [
+                "\\(0.2273\\)",
+                "\\(0.3403\\)",
+                "\\(0.1130\\)",
+                "\\(0.8870\\)"
+              ],
+              "answer": 2,
+              "keyPoints": [
+                {
+                  "text": "production is stopped",
+                  "note": "'More than 2' = 1 − P(0) − P(1) − P(2)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glenwood2020-e1-q12a1",
+          "type": "review",
+          "stem": "A game is played in which players throw netballs, aiming to get them through the hoop. The players are given two options in how they play the game. Option 1: Players take 2 attempts and win a prize if at least one of the balls goes through. Option 2: Players take 3 attempts and win a prize if at least two of the balls go through. Karen decides to play. The probability that she will get a ball through on any attempt is \\(p\\), where \\(p>0\\). Show that the probability that Karen wins if she takes Option 1 is \\(2p-p^{2}\\).",
+          "difficulty": "medium",
+          "answer": "\\(P(\\text{at least one})=1-P(\\text{none})=1-(1-p)^{2}=1-1+2p-p^{2}=2p-p^{2}\\)",
+          "hint": "\\\"At least one\\\" is easiest with the COMPLEMENT: \\(1-P(\\text{none})\\). The probability of failing one attempt is \\(1-p\\); two independent failures multiply.",
+          "steps": [
+            {
+              "explain": "Complement: winning Option 1 is the opposite of missing BOTH attempts.",
+              "work": "\\(P(\\text{win})=1-P(\\text{both miss})\\)"
+            },
+            {
+              "explain": "Each attempt misses with probability \\(1-p\\); the two attempts are independent, so multiply.",
+              "work": "\\(P(\\text{both miss})=(1-p)(1-p)=(1-p)^{2}\\)"
+            },
+            {
+              "explain": "Subtract from 1 and expand.",
+              "work": "\\(1-(1-p)^{2}=1-\\left(1-2p+p^{2}\\right)=2p-p^{2}\\)"
+            },
+            {
+              "explain": "Alternative check: \\(P(1\\text{ ball})+P(2\\text{ balls})=2p(1-p)+p^{2}=2p-2p^{2}+p^{2}=2p-p^{2}\\) ✓. Why not the others: B adds the probabilities (ignores overlap); C is the chance BOTH go in; D confuses \\(1-p^{2}\\) with \\((1-p)^{2}\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the probability that Karen wins if she takes Option 1 is",
+              "note": "At least one: 1 − P(none)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q12a2",
+          "type": "review",
+          "stem": "A game is played in which players throw netballs, aiming to get them through the hoop. The players are given two options in how they play the game. Option 1: Players take 2 attempts and win a prize if at least one of the balls goes through. Option 2: Players take 3 attempts and win a prize if at least two of the balls go through. Karen decides to play. The probability that she will get a ball through on any attempt is \\(p\\), where \\(p>0\\). Show that the probability that Karen wins if she takes Option 2 is \\(3p^{2}-2p^{3}\\).",
+          "difficulty": "medium",
+          "answer": "\\(P(\\text{exactly 2})+P(\\text{3})=3p^{2}(1-p)+p^{3}=3p^{2}-3p^{3}+p^{3}=3p^{2}-2p^{3}\\)",
+          "hint": "At least 2 of 3 means EXACTLY 2 or EXACTLY 3. Use the binomial: \\(\\binom{3}{r}p^{r}(1-p)^{3-r}\\). Add the two cases.",
+          "steps": [
+            {
+              "explain": "Exactly 2 balls through (and one miss): choose which attempt misses: \\(\\binom{3}{2}=3\\) ways.",
+              "work": "\\(P(2)=\\binom{3}{2}p^{2}(1-p)=3p^{2}(1-p)\\)"
+            },
+            {
+              "explain": "All 3 balls through.",
+              "work": "\\(P(3)=\\binom{3}{3}p^{3}=p^{3}\\)"
+            },
+            {
+              "explain": "Add and expand.",
+              "work": "\\(3p^{2}(1-p)+p^{3}=3p^{2}-3p^{3}+p^{3}=3p^{2}-2p^{3}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the probability that Karen wins if she takes Option 2 is",
+              "note": "At least 2 of 3: exactly 2 plus exactly 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q12a3",
+          "type": "mc",
+          "stem": "A game is played in which players throw netballs, aiming to get them through the hoop. The players are given two options in how they play the game. Option 1: Players take 2 attempts and win a prize if at least one of the balls goes through. Option 2: Players take 3 attempts and win a prize if at least two of the balls go through. Karen decides to play. The probability that she will get a ball through on any attempt is \\(p\\), where \\(p>0\\). Karen has calculated that she is 3 times as likely to win by choosing Option 1 over Option 2. Find the value of \\(p\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(p=\\dfrac{5-\\sqrt{13}}{6}\\approx0.23\\)",
+            "\\(p=\\dfrac{5+\\sqrt{13}}{6}\\approx1.43\\)",
+            "\\(p=\\dfrac{1}{3}\\)",
+            "\\(p=\\dfrac{5-\\sqrt{13}}{3}\\approx0.46\\)"
+          ],
+          "answer": 0,
+          "hint": "Set up \\(P(\\text{Option 1})=3\\times P(\\text{Option 2})\\) with the two results, rearrange to a polynomial, factorise out \\(2p\\), then use the quadratic formula. A probability must satisfy \\(0<p<1\\).",
+          "steps": [
+            {
+              "explain": "Equation: Option 1 is 3 times as likely as Option 2.",
+              "work": "\\(2p-p^{2}=3\\left(3p^{2}-2p^{3}\\right)\\)"
+            },
+            {
+              "explain": "Expand and collect everything on one side.",
+              "work": "\\(2p-p^{2}=9p^{2}-6p^{3}\\ \\Rightarrow\\ 6p^{3}-10p^{2}+2p=0\\)"
+            },
+            {
+              "explain": "Factorise (common factor \\(2p\\)).",
+              "work": "\\(2p\\left(3p^{2}-5p+1\\right)=0\\)"
+            },
+            {
+              "explain": "\\(2p=0\\) gives \\(p=0\\), rejected (\\(p>0\\)). Quadratic formula for \\(3p^{2}-5p+1=0\\).",
+              "work": "\\(p=\\dfrac{5\\pm\\sqrt{25-12}}{6}=\\dfrac{5\\pm\\sqrt{13}}{6}\\)"
+            },
+            {
+              "explain": "A probability must be between 0 and 1: \\(\\dfrac{5+\\sqrt{13}}{6}\\approx1.43\\) is rejected.",
+              "work": "\\(p=\\dfrac{5-\\sqrt{13}}{6}\\approx0.23\\)"
+            },
+            {
+              "explain": "Why not the others: B is the rejected root (\\(>1\\)); C and D do not satisfy the equation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(p\\)",
+              "note": "Factor out 2p; reject p = 0 and p > 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q13a1",
+          "type": "mc",
+          "stem": "On a roulette wheel, there are 18 red numbers, 18 black numbers, and one green number. A ball is dropped onto the spinning wheel and lands on one of the numbers randomly. Each result is independent. A gambler bets that the ball will land on any of the 18 black numbers. Define the gambler's bet as a Bernoulli random variable \\(X\\) and give its mean and variance.",
+          "difficulty": "medium",
+          "options": [
+            "\\(X\\sim\\text{Bernoulli}\\left(\\dfrac{18}{37}\\right)\\): mean \\(\\dfrac{18}{37}\\), variance \\(\\dfrac{342}{1369}\\)",
+            "\\(X\\sim\\text{Bernoulli}\\left(\\dfrac{1}{2}\\right)\\): mean \\(\\dfrac{1}{2}\\), variance \\(\\dfrac{1}{4}\\)",
+            "\\(X\\sim\\text{Bernoulli}\\left(\\dfrac{18}{37}\\right)\\): mean \\(\\dfrac{18}{37}\\), variance \\(\\dfrac{18}{37}\\)",
+            "\\(X\\sim\\text{Bernoulli}\\left(\\dfrac{19}{37}\\right)\\): mean \\(\\dfrac{19}{37}\\), variance \\(\\dfrac{342}{1369}\\)"
+          ],
+          "answer": 0,
+          "hint": "A Bernoulli variable has only two outcomes: success \\(=1\\) with probability \\(p\\), failure \\(=0\\) with probability \\(1-p\\). Mean \\(=p\\); variance \\(=p(1-p)\\). Count the wheel: 37 numbers in total (18 + 18 + 1).",
+          "steps": [
+            {
+              "explain": "Total numbers: \\(18+18+1=37\\). The gambler wins if the ball lands on one of the 18 black numbers.",
+              "work": "\\(p=P(\\text{black})=\\dfrac{18}{37},\\qquad1-p=\\dfrac{19}{37}\\)"
+            },
+            {
+              "explain": "Define \\(X=1\\) if the ball lands on black (win), \\(X=0\\) otherwise (lose).",
+              "work": "\\(X\\sim\\text{Bernoulli}\\left(\\dfrac{18}{37}\\right)\\)"
+            },
+            {
+              "explain": "Mean of a Bernoulli variable is \\(p\\).",
+              "work": "\\(E(X)=p=\\dfrac{18}{37}\\)"
+            },
+            {
+              "explain": "Variance is \\(p(1-p)\\).",
+              "work": "\\(\\text{Var}(X)=\\dfrac{18}{37}\\times\\dfrac{19}{37}=\\dfrac{342}{1369}\\)"
+            },
+            {
+              "explain": "Why not the others: B ignores the green number (uses \\(\\dfrac{1}{2}\\)); C uses \\(\\text{Var}=p\\) (forgets the factor \\(1-p\\)); D uses the losing probability as the mean.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Define the gambler's bet as a Bernoulli random variable",
+              "note": "Bernoulli: mean p, variance p(1 − p)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q13a3",
+          "type": "mc",
+          "stem": "On a roulette wheel, there are 18 red numbers, 18 black numbers, and one green number. A ball is dropped onto the spinning wheel and lands on one of the numbers randomly. Each result is independent. A gambler bets that the ball will land on any of the 18 black numbers. If the gambler makes the same bet five times, what is the probability he will win more times than he loses? Give your answer correct to three decimal places.",
+          "difficulty": "hard",
+          "options": [
+            "\\(0.475\\)",
+            "\\(0.525\\)",
+            "\\(0.791\\)",
+            "\\(0.304\\)"
+          ],
+          "answer": 0,
+          "hint": "In 5 bets, \\\"win more times than he loses\\\" means at least 3 wins (3, 4 or 5 wins out of 5). Use \\(P(Y=r)=\\binom{5}{r}\\left(\\dfrac{18}{37}\\right)^{r}\\left(\\dfrac{19}{37}\\right)^{5-r}\\) and add the three cases.",
+          "steps": [
+            {
+              "explain": "With 5 bets he wins more than he loses when he wins 3, 4 or 5 times (3 wins and 2 losses is already more wins than losses).",
+              "work": "\\(P(Y\\ge3)=P(Y=3)+P(Y=4)+P(Y=5)\\)"
+            },
+            {
+              "explain": "\\(P(Y=3)\\): \\(\\binom{5}{3}=10\\) arrangements.",
+              "work": "\\(10\\left(\\dfrac{18}{37}\\right)^{3}\\left(\\dfrac{19}{37}\\right)^{2}=0.3036\\)"
+            },
+            {
+              "explain": "\\(P(Y=4)\\) and \\(P(Y=5)\\).",
+              "work": "\\(5\\left(\\dfrac{18}{37}\\right)^{4}\\left(\\dfrac{19}{37}\\right)=0.1438,\\qquad\\left(\\dfrac{18}{37}\\right)^{5}=0.0272\\)"
+            },
+            {
+              "explain": "Add the three probabilities.",
+              "work": "\\(0.3036+0.1438+0.0272=0.4747\\ldots\\approx0.475\\)"
+            },
+            {
+              "explain": "Why not the others: \\(0.525\\) is \\(1-0.475\\) (win 0, 1 or 2 times); \\(0.791\\) is \\(P(Y\\ge2)\\) (includes 2 wins, which is fewer wins than losses); \\(0.304\\) is only \\(P(Y=3)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "what is the probability he will win more times than he loses",
+              "note": "At least 3 wins out of 5."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q13c1",
+          "type": "mc",
+          "stem": "On a roulette wheel, there are 18 red numbers, 18 black numbers, and 1 green number. A ball is dropped onto the spinning wheel and lands on one of the numbers randomly. Each result is independent. A gambler bets that the ball will land on any of the black numbers. Define the gambler's bet as a Bernoulli random variable \\(X\\) and give its mean and variance.",
+          "difficulty": "medium",
+          "options": [
+            "\\(X\\sim\\mathrm{Ber}\\left(\\dfrac{18}{37}\\right)\\); mean \\(\\dfrac{18}{37}\\), variance \\(\\dfrac{342}{1369}\\)",
+            "\\(X\\sim\\mathrm{Ber}\\left(\\dfrac{1}{2}\\right)\\); mean \\(\\dfrac{1}{2}\\), variance \\(\\dfrac{1}{4}\\)",
+            "\\(X\\sim\\mathrm{Ber}\\left(\\dfrac{18}{37}\\right)\\); mean \\(\\dfrac{18}{37}\\), variance \\(\\dfrac{18}{37}\\)",
+            "\\(X\\sim\\mathrm{Ber}\\left(\\dfrac{18}{36}\\right)\\); mean \\(\\dfrac{18}{36}\\), variance \\(\\dfrac{9}{37}\\)"
+          ],
+          "answer": 0,
+          "hint": "A Bernoulli variable has only TWO outcomes: 1 (success) with probability \\(p\\), 0 (failure) with probability \\(1-p\\). Its mean is \\(p\\) and its variance is \\(p(1-p)\\). Count the TOTAL number of numbers on the wheel carefully (including the green).",
+          "steps": [
+            {
+              "explain": "Total numbers: \\(18+18+1=37\\). Success = the ball lands on black: 18 of the 37 numbers.",
+              "work": "\\(p=P(\\text{black})=\\dfrac{18}{37}\\)"
+            },
+            {
+              "explain": "Define \\(X=1\\) if black, \\(X=0\\) otherwise: a Bernoulli trial.",
+              "work": "\\(X\\sim\\mathrm{Ber}\\left(\\dfrac{18}{37}\\right)\\ \\ (=\\mathrm{Bin}(1,\\dfrac{18}{37}))\\)"
+            },
+            {
+              "explain": "Mean of a Bernoulli variable: \\(\\mu=p\\).",
+              "work": "\\(\\mu=\\dfrac{18}{37}\\)"
+            },
+            {
+              "explain": "Variance: \\(\\sigma^{2}=p(1-p)=\\dfrac{18}{37}\\times\\dfrac{19}{37}\\).",
+              "work": "\\(\\sigma^{2}=\\dfrac{18\\times19}{37^{2}}=\\dfrac{342}{1369}\\)"
+            },
+            {
+              "explain": "Why not the others: B treats the wheel as a fair coin (ignores the green); C uses variance \\(=p\\) (it is \\(p(1-p)\\)); D uses 36 total numbers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Define the gambler's bet as a Bernoulli random variable \\(X\\) and give its mean and variance.",
+              "note": "\\(p=\\dfrac{18}{37}\\); mean \\(p\\); variance \\(p(1-p)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q13c3",
+          "type": "mc",
+          "stem": "A gambler makes the same bet (probability \\(\\dfrac{18}{37}\\) of winning) five times. What is the probability he will win more times than he loses? Give your answer correct to three decimal places.",
+          "difficulty": "hard",
+          "options": [
+            "\\(0.475\\)",
+            "\\(0.525\\)",
+            "\\(0.243\\)",
+            "\\(0.350\\)"
+          ],
+          "answer": 0,
+          "hint": "Out of 5 bets, he wins MORE times than he loses when he wins at least 3 (since \\(3>2\\)). Use \\(P(W\\ge3)=P(W=3)+P(W=4)+P(W=5)\\) with \\(P(W=r)=\\binom5r\\left(\\dfrac{18}{37}\\right)^{r}\\left(\\dfrac{19}{37}\\right)^{5-r}\\).",
+          "steps": [
+            {
+              "explain": "Wins \\(W\\sim\\mathrm{Bin}\\left(5,\\dfrac{18}{37}\\right)\\). More wins than losses means \\(W>5-W\\), i.e. \\(W\\ge3\\).",
+              "work": "\\(P(W\\ge3)=P(W=3)+P(W=4)+P(W=5)\\)"
+            },
+            {
+              "explain": "Binomial formula for each term.",
+              "work": "\\(=\\binom53\\left(\\dfrac{18}{37}\\right)^{3}\\left(\\dfrac{19}{37}\\right)^{2}+\\binom54\\left(\\dfrac{18}{37}\\right)^{4}\\left(\\dfrac{19}{37}\\right)+\\binom55\\left(\\dfrac{18}{37}\\right)^{5}\\)"
+            },
+            {
+              "explain": "Evaluate each term with a calculator (keep full accuracy): \\(P(W=3)\\approx0.3036\\), \\(P(W=4)\\approx0.1438\\), \\(P(W=5)\\approx0.0272\\).",
+              "work": "\\(P(W\\ge3)\\approx0.3036+0.1438+0.0272=0.4747\\ldots\\approx0.475\\)"
+            },
+            {
+              "explain": "Why not the others: \\(0.525\\) is \\(P(W\\le2)\\) (the opposite event); \\(0.243\\) and \\(0.350\\) use only one or two of the three terms.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the probability he will win more times than he loses?",
+              "note": "\\(W\\ge3\\): add \\(P(3)+P(4)+P(5)\\) of \\(\\mathrm{Bin}(5,\\dfrac{18}{37})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q12f",
+          "type": "mc",
+          "stem": "When a fair coin is tossed, the chance that it will come up heads is exactly 50%. The coin is tossed 100 times. What is the probability that it will NOT come up heads exactly 50 times to the nearest percentage?",
+          "difficulty": "medium",
+          "options": [
+            "\\(92\\%\\)",
+            "\\(8\\%\\)",
+            "\\(50\\%\\)",
+            "\\(95\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the COMPLEMENT: \\(P(\\text{not }50)=1-P(X=50)\\) where \\(X\\sim\\mathrm{Bin}(100,0.5)\\) and \\(P(X=50)=\\binom{100}{50}(0.5)^{100}\\). Many students expect exactly 50 heads to be likely — but it is only about 8%.",
+          "steps": [
+            {
+              "explain": "\\(X\\) = number of heads in 100 tosses: \\(X\\sim\\mathrm{Bin}(100,\\,0.5)\\). \\(P(X=r)=\\binom{100}{r}(0.5)^{r}(0.5)^{100-r}\\).",
+              "work": "\\(P(X=50)=\\binom{100}{50}(0.5)^{100}\\)"
+            },
+            {
+              "explain": "Calculator: \\(\\binom{100}{50}=1.0089\\times10^{29}\\) and \\((0.5)^{100}=7.889\\times10^{-31}\\).",
+              "work": "\\(P(X=50)\\approx0.0796\\approx8\\%\\)"
+            },
+            {
+              "explain": "“NOT exactly 50 heads” is the complement.",
+              "work": "\\(P(X\\ne50)=1-0.0796=0.9204\\approx92\\%\\)"
+            },
+            {
+              "explain": "Why not the others: B (8%) is \\(P(X=50)\\) itself; C assumes the most likely single outcome is likely; D is the chance of being within about 10 of the mean.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the probability that it will NOT come up heads exactly 50 times",
+              "note": "\\(1-\\binom{100}{50}(0.5)^{100}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q1",
+          "type": "mc",
+          "stem": "There are eight questions in a multiple-choice test. Each question has four possible answers, only one of which is correct. What is the probability of answering exactly five questions correctly by chance alone, correct to 3 significant figures?",
+          "difficulty": "easy",
+          "options": [
+            "0.0000153",
+            "0.000412",
+            "0.000977",
+            "0.0231"
+          ],
+          "answer": 3,
+          "hint": "Each guess is an independent trial with \\(P(\\text{correct})=\\dfrac{1}{4}\\). Use \\(P(X=k)=\\binom{n}{k}p^{k}q^{n-k}\\) with \\(n=8,\\ k=5\\). Do not forget the number of ways to choose WHICH five are correct.",
+          "steps": [
+            {
+              "explain": "Identify the distribution: \\(8\\) independent questions, each with success probability \\(p=\\dfrac{1}{4}\\) (one correct answer out of four) and failure probability \\(q=\\dfrac{3}{4}\\). So \\(X\\sim\\text{Bin}\\left(8,\\dfrac{1}{4}\\right)\\), where \\(X\\) is the number of correct answers.",
+              "work": "\\(n=8,\\quad p=\\dfrac{1}{4},\\quad q=\\dfrac{3}{4},\\quad k=5\\)"
+            },
+            {
+              "explain": "Count the arrangements. Any 5 of the 8 questions can be the correct ones; the figure shows one such arrangement (green = correct, red = wrong).",
+              "work": "\\(\\binom{8}{5}=\\dfrac{8!}{5!\\,3!}=56\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 124\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"12\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"29.0\" y=\"52.0\" font-size=\"16\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"29.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"50\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"67.0\" y=\"52.0\" font-size=\"16\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"67.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"88\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"105.0\" y=\"52.0\" font-size=\"16\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"105.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"126\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"143.0\" y=\"52.0\" font-size=\"16\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"143.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"164\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"181.0\" y=\"52.0\" font-size=\"16\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"181.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"202\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"219.0\" y=\"52.0\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✗</text><text x=\"219.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"240\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"257.0\" y=\"52.0\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✗</text><text x=\"257.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"278\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"295.0\" y=\"52.0\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✗</text><text x=\"295.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"12.0\" y=\"92.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\">5 correct  +  3 wrong  (one arrangement shown)</text><text x=\"12.0\" y=\"112.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\">C(8,5) = 56 different arrangements of ✓ and ✗</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the probability of ONE arrangement: five correct (each \\(\\dfrac{1}{4}\\)) and three wrong (each \\(\\dfrac{3}{4}\\)).",
+              "work": "\\(\\left(\\dfrac{1}{4}\\right)^{5}\\left(\\dfrac{3}{4}\\right)^{3}\\)"
+            },
+            {
+              "explain": "Multiply by the number of arrangements and evaluate on the calculator.",
+              "work": "\\(\\begin{aligned}P(X=5)&=\\binom{8}{5}\\left(\\dfrac{1}{4}\\right)^{5}\\left(\\dfrac{3}{4}\\right)^{3}\\\\ &=56\\times\\dfrac{27}{65\\,536}=0.02307\\ldots\\approx0.0231\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A is \\(\\left(\\dfrac{1}{4}\\right)^{8}\\) (all eight correct). B forgets the factor \\(\\binom{8}{5}\\). C is \\(\\left(\\dfrac{1}{4}\\right)^{5}\\) only (ignores the three wrong answers).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly five questions correctly",
+              "note": "'Exactly' \\(\\Rightarrow\\) use \\(P(X=5)=\\binom{8}{5}p^{5}q^{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q12b3",
+          "type": "mc",
+          "stem": "A state-wide housing study found that \\(36\\%\\) of adults in NSW have a mortgage. If a random sample of \\(25\\) adults in NSW is taken, find the probability that the sample proportion is equal to the population proportion. Give your answer correct to four decimal places.",
+          "difficulty": "medium",
+          "options": [
+            "0.1644",
+            "0.3600",
+            "0.0029",
+            "0.0822"
+          ],
+          "answer": 0,
+          "hint": "Sample proportion \\(=\\) population proportion means \\(\\hat{p}=0.36\\), so the NUMBER with a mortgage is \\(X=0.36\\times25=9\\). Now use the binomial formula \\(P(X=9)\\) with \\(n=25,\\ p=0.36\\).",
+          "steps": [
+            {
+              "explain": "Find how many adults give a sample proportion of \\(0.36\\).",
+              "work": "\\(\\hat{p}=\\dfrac{X}{25}=0.36\\Rightarrow X=0.36\\times25=9\\)"
+            },
+            {
+              "explain": "\\(X\\), the number with a mortgage, is binomial: \\(X\\sim\\text{Bin}(25,\\ 0.36)\\) (each adult independently has a mortgage with probability \\(0.36\\)).",
+              "work": "\\(P(X=k)=\\binom{25}{k}(0.36)^{k}(0.64)^{25-k}\\)"
+            },
+            {
+              "explain": "Substitute \\(k=9\\) (the red bar in the figure) and evaluate on the calculator.",
+              "work": "\\(\\begin{aligned}P(X=9)&=\\binom{25}{9}(0.36)^{9}(0.64)^{16}\\\\ &=2\\,042\\,975\\times(1.0155\\times10^{-4})\\times(7.9\\times10^{-4})\\\\ &\\approx0.1644\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"169.8\" x2=\"299.8\" y2=\"169.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,169.8 297.6,172.5 297.6,167.1\" fill=\"#1e293b\"/><line x1=\"47.9\" y1=\"186.0\" x2=\"47.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"47.9,16.0 50.6,22.4 45.1,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"184.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"57.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"47.9\" y1=\"166.8\" x2=\"47.9\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.9\" y=\"185.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"105.6\" y1=\"166.8\" x2=\"105.6\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.6\" y=\"185.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"151.7\" y1=\"166.8\" x2=\"151.7\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"151.7\" y=\"185.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"221.0\" y1=\"166.8\" x2=\"221.0\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"221.0\" y=\"185.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"278.7\" y1=\"166.8\" x2=\"278.7\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"278.7\" y=\"185.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><rect x=\"43.5\" y=\"169.8\" width=\"8.8\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"55.0\" y=\"169.6\" width=\"8.8\" height=\"0.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"66.5\" y=\"168.7\" width=\"8.8\" height=\"1.1\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"78.1\" y=\"165.1\" width=\"8.8\" height=\"4.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"89.6\" y=\"155.2\" width=\"8.8\" height=\"14.6\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"101.2\" y=\"135.2\" width=\"8.8\" height=\"34.6\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"112.7\" y=\"104.9\" width=\"8.8\" height=\"64.9\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"124.3\" y=\"70.8\" width=\"8.8\" height=\"99.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"135.8\" y=\"44.5\" width=\"8.8\" height=\"125.3\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"147.3\" y=\"36.6\" width=\"8.8\" height=\"133.2\" fill=\"#f87171\" stroke=\"#dc2626\" stroke-width=\"1\"/><rect x=\"158.9\" y=\"50.0\" width=\"8.8\" height=\"119.8\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"170.4\" y=\"77.9\" width=\"8.8\" height=\"91.9\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"182.0\" y=\"109.5\" width=\"8.8\" height=\"60.3\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"193.5\" y=\"135.9\" width=\"8.8\" height=\"33.9\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"205.1\" y=\"153.4\" width=\"8.8\" height=\"16.4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"216.6\" y=\"163.1\" width=\"8.8\" height=\"6.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"228.1\" y=\"167.4\" width=\"8.8\" height=\"2.4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"239.7\" y=\"169.1\" width=\"8.8\" height=\"0.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"251.2\" y=\"169.6\" width=\"8.8\" height=\"0.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"262.8\" y=\"169.8\" width=\"8.8\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"274.3\" y=\"169.8\" width=\"8.8\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"165.7\" y=\"24.6\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = 9) = 0.1644</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is just \\(p=0.36\\). C swaps the exponents (\\(0.36^{16}0.64^{9}\\)). D is exactly half of the correct value (a slip with the binomial coefficient).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the probability that the sample proportion is equal to the population proportion",
+              "note": "\\(\\hat p=0.36\\Rightarrow X=9\\); then \\(P(X=9)\\) binomial."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q13d",
+          "type": "mc",
+          "stem": "The probability that the 7:30 a.m. train arrives on time is \\(0.85\\). Find an expression for the probability that the train is on time at least five days during one week",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\binom{7}{5}(0.85)^{5}(0.15)^{2}+\\binom{7}{6}(0.85)^{6}(0.15)+(0.85)^{7}\\)",
+            "\\(\\binom{7}{5}(0.85)^{5}(0.15)^{2}\\)",
+            "\\(\\displaystyle\\sum_{k=0}^{5}\\binom{7}{k}(0.85)^{k}(0.15)^{7-k}\\)",
+            "\\(1-\\left[\\binom{7}{5}(0.85)^{5}(0.15)^{2}+\\binom{7}{6}(0.85)^{6}(0.15)\\right]\\)"
+          ],
+          "answer": 0,
+          "hint": "'At least five' means \\(X\\ge5\\): add the probabilities for \\(X=5,\\ X=6\\) and \\(X=7\\), each from \\(P(X=k)=\\binom{7}{k}p^{k}q^{7-k}\\) with \\(p=0.85,\\ q=0.15\\).",
+          "steps": [
+            {
+              "explain": "Define the variable: \\(X\\) = number of days (out of 7) the train is on time. \\(X\\sim\\text{Bin}(7,\\ 0.85)\\), with \\(p=0.85\\) and \\(q=1-0.85=0.15\\).",
+              "work": "\\(P(X=k)=\\binom{7}{k}(0.85)^{k}(0.15)^{7-k}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 120\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"18\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"37.0\" y=\"53.0\" font-size=\"17\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"37.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><rect x=\"62\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"81.0\" y=\"53.0\" font-size=\"17\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"81.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><rect x=\"106\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"125.0\" y=\"53.0\" font-size=\"17\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"125.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><rect x=\"150\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"169.0\" y=\"53.0\" font-size=\"17\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"169.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><rect x=\"194\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#bbf7d0\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"213.0\" y=\"53.0\" font-size=\"17\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><text x=\"213.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><rect x=\"238\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"257.0\" y=\"53.0\" font-size=\"17\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✗</text><text x=\"257.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><rect x=\"282\" y=\"28\" width=\"38\" height=\"38\" rx=\"7\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"301.0\" y=\"53.0\" font-size=\"17\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✗</text><text x=\"301.0\" y=\"20.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"165.0\" y=\"88.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">exactly 5 on time: C(7,5) = 21 arrangements</text><text x=\"165.0\" y=\"108.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\">at least 5 = exactly 5  +  exactly 6  +  exactly 7</text></svg>"
+              }
+            },
+            {
+              "explain": "'At least five' means \\(5,\\ 6\\) or \\(7\\) days. These are mutually exclusive, so ADD their probabilities.",
+              "work": "\\(P(X\\ge5)=P(X=5)+P(X=6)+P(X=7)\\)"
+            },
+            {
+              "explain": "Write each term.",
+              "work": "\\(\\begin{aligned}P(X=5)&=\\binom{7}{5}(0.85)^{5}(0.15)^{2}\\\\ P(X=6)&=\\binom{7}{6}(0.85)^{6}(0.15)^{1}\\\\ P(X=7)&=\\binom{7}{7}(0.85)^{7}(0.15)^{0}=(0.85)^{7}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the three terms.",
+              "work": "\\(P(X\\ge5)=\\binom{7}{5}(0.85)^{5}(0.15)^{2}+\\binom{7}{6}(0.85)^{6}(0.15)+(0.85)^{7}\\)"
+            },
+            {
+              "explain": "Why not the others: B is exactly 5 days only. C is \\(P(X\\le5)\\) (at MOST five). D subtracts the wrong set (it is \\(1-P(X=5\\text{ or }6)\\), which includes \\(X\\le4\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least five days",
+              "note": "At least 5 \\(\\Rightarrow\\) \\(P(X=5)+P(X=6)+P(X=7)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q11b",
+          "type": "mc",
+          "stem": "In a dice game, success is defined as obtaining a total of \\(9\\) when throwing two dice. Six rounds of the game are played. Find the probability of at least five successes. Give your answer to 3 significant figures.",
+          "difficulty": "medium",
+          "options": [
+            "\\(9.22\\times10^{-5}\\)",
+            "\\(9.03\\times10^{-5}\\)",
+            "\\(1.88\\times10^{-6}\\)",
+            "\\(6.65\\times10^{-4}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find \\(p\\), the probability of success in ONE round (a total of 9 with two dice). Then \\(X\\sim\\text{Bin}(6,p)\\) and 'at least five' means \\(X=5\\) or \\(X=6\\): add the two binomial probabilities.",
+          "steps": [
+            {
+              "explain": "Count the ways to get a total of \\(9\\) from two dice (rows and columns of the table): \\((3,6),\\ (4,5),\\ (5,4),\\ (6,3)\\) — that is \\(4\\) outcomes out of \\(36\\).",
+              "work": "\\(p=\\dfrac{4}{36}=\\dfrac{1}{9},\\qquad q=\\dfrac{8}{9}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 236\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"165.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Sum of the two dice: 9</text><text x=\"48.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"22.0\" y=\"64.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"32\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"86.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"22.0\" y=\"94.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"70\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"124.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"22.0\" y=\"124.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"108\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"124.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3+6</text><text x=\"162.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"22.0\" y=\"154.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"146\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"162.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4+5</text><rect x=\"146\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"200.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"22.0\" y=\"184.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"184\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5+4</text><rect x=\"184\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"238.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"22.0\" y=\"214.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"222\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"238.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6+3</text><rect x=\"222\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"292.0\" y=\"100.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\">4 of 36</text><text x=\"292.0\" y=\"118.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\">outcomes</text></svg>"
+              }
+            },
+            {
+              "explain": "Let \\(X\\) be the number of successes in \\(6\\) rounds: \\(X\\sim\\text{Bin}\\left(6,\\ \\dfrac{1}{9}\\right)\\). 'At least five' means \\(5\\) or \\(6\\) successes — add the two cases.",
+              "work": "\\(P(X\\ge5)=P(X=5)+P(X=6)\\)"
+            },
+            {
+              "explain": "Exactly five successes (one failure): choose which round fails, \\(\\binom{6}{5}=6\\).",
+              "work": "\\(P(X=5)=\\binom{6}{5}\\left(\\dfrac{1}{9}\\right)^{5}\\left(\\dfrac{8}{9}\\right)=\\dfrac{48}{9^{6}}\\)"
+            },
+            {
+              "explain": "Exactly six successes.",
+              "work": "\\(P(X=6)=\\left(\\dfrac{1}{9}\\right)^{6}=\\dfrac{1}{9^{6}}\\)"
+            },
+            {
+              "explain": "Add (common denominator \\(9^{6}=531\\,441\\)) and convert to scientific notation to 3 significant figures.",
+              "work": "\\(\\begin{aligned}P(X\\ge5)&=\\dfrac{48+1}{531\\,441}=\\dfrac{49}{531\\,441}\\\\ &=9.22\\times10^{-5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(P(X=5)\\) only. C is \\(P(X=6)\\) only. D uses \\(p=\\dfrac{1}{6}\\) instead of \\(\\dfrac{1}{9}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least five successes",
+              "note": "At least 5 of 6: \\(P(X=5)+P(X=6)\\) with \\(p=\\dfrac{1}{9}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        }
+      ]
+    },
+    {
+      "topicId": "y12e1-18B",
+      "code": "18B",
+      "title": "Binomial distributions",
+      "questions": [
+        {
+          "id": "bhhs2020e1-q12a",
+          "type": "multipart",
+          "stem": "The following table is the distribution of a random variable \\(X\\) where \\(X\\sim\\operatorname{Bin}(4,p)\\).\n\n| \\(x\\) | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| \\(P(X=x)\\) | 0.2401 | \\(a\\) | \\(b\\) | 0.0756 | 0.0081 |",
+          "meta": {
+            "source": "Baulkham Hills 2020 3U Trials & Solutions",
+            "school": "Baulkham Hills High School",
+            "year": 2020,
+            "number": "12(a)"
+          },
+          "parts": [
+            {
+              "id": "bhhs2020e1-q12a-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Use the known entries in the probability distribution table to calculate the value of \\(p\\).",
+              "hint": "Use P(X = 4) = p⁴.",
+              "steps": [
+                {
+                  "explain": "\\(P(X=4)\\) means all 4 trials succeed.",
+                  "work": "\\(P(X=4)=\\binom44p^4(1-p)^0=p^4=0.0081\\)"
+                },
+                {
+                  "explain": "Take the fourth root.",
+                  "work": "\\(p=\\sqrt[4]{0.0081}=0.3\\)"
+                },
+                {
+                  "explain": "Check with \\(P(X=0)=(0.7)^4=0.2401\\) ✓."
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills 2020 3U Trials & Solutions",
+                "school": "Baulkham Hills High School",
+                "year": 2020,
+                "number": "12(a)(i)"
+              },
+              "options": [
+                "\\(p=0.7\\)",
+                "\\(p=0.0081\\)",
+                "\\(p=0.09\\)",
+                "\\(p=0.3\\)"
+              ],
+              "answer": 3,
+              "keyPoints": [
+                {
+                  "text": "calculate the value of \\(p\\)",
+                  "note": "P(X = 4) = p⁴ = 0.0081."
+                }
+              ]
+            },
+            {
+              "id": "bhhs2020e1-q12a-ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the values of \\(a\\) and \\(b\\)",
+              "hint": "Use P(X = k) = C(4,k) pᵏ(1 − p)^(4−k) with p = 0.3.",
+              "steps": [
+                {
+                  "explain": "\\(a=P(X=1)\\).",
+                  "work": "\\(a=\\binom41(0.3)^1(0.7)^3=4\\times0.3\\times0.343=0.4116\\)"
+                },
+                {
+                  "explain": "\\(b=P(X=2)\\).",
+                  "work": "\\(b=\\binom42(0.3)^2(0.7)^2=6\\times0.09\\times0.49=0.2646\\)"
+                },
+                {
+                  "explain": "Check: the probabilities add to 1.",
+                  "work": "\\(0.2401+0.4116+0.2646+0.0756+0.0081=1\\ \\checkmark\\)"
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills 2020 3U Trials & Solutions",
+                "school": "Baulkham Hills High School",
+                "year": 2020,
+                "number": "12(a)(ii)"
+              },
+              "options": [
+                "\\(a=0.1029,\\ b=0.0441\\)",
+                "\\(a=0.4116,\\ b=0.2744\\)",
+                "\\(a=0.4116,\\ b=0.2646\\)",
+                "\\(a=0.2646,\\ b=0.4116\\)"
+              ],
+              "answer": 2,
+              "keyPoints": [
+                {
+                  "text": "Find the values of \\(a\\) and \\(b\\)",
+                  "note": "a = P(X = 1), b = P(X = 2); don't forget the binomial coefficients 4 and 6."
+                }
+              ]
+            },
+            {
+              "id": "bhhs2020e1-q12a-iii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Calculate \\(\\operatorname{Var}(X)\\).",
+              "hint": "Var(X) = np(1 − p).",
+              "steps": [
+                {
+                  "explain": "For a binomial distribution \\(\\operatorname{Var}(X)=np(1-p)\\).",
+                  "work": "\\(\\operatorname{Var}(X)=4\\times0.3\\times0.7=0.84\\)"
+                },
+                {
+                  "explain": "1.2 is the mean \\(np\\); 0.9165 is the standard deviation \\(\\sqrt{0.84}\\)."
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills 2020 3U Trials & Solutions",
+                "school": "Baulkham Hills High School",
+                "year": 2020,
+                "number": "12(a)(iii)"
+              },
+              "options": [
+                "\\(0.9165\\)",
+                "\\(0.84\\)",
+                "\\(1.2\\)",
+                "\\(0.21\\)"
+              ],
+              "answer": 1,
+              "keyPoints": [
+                {
+                  "text": "\\(\\operatorname{Var}(X)\\)",
+                  "note": "For Bin(n, p): variance = npq."
+                }
+              ]
+            },
+            {
+              "id": "bhhs2020e1-q12a-iv",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find \\(P(X\\ge3)\\).",
+              "hint": "Add P(X = 3) and P(X = 4).",
+              "steps": [
+                {
+                  "explain": "\\(X\\ge3\\) means \\(X=3\\) or \\(X=4\\). Add those entries.",
+                  "work": "\\(P(X\\ge3)=0.0756+0.0081=0.0837\\)"
+                },
+                {
+                  "explain": "0.9163 is \\(P(X\\le2)\\), the complement."
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills 2020 3U Trials & Solutions",
+                "school": "Baulkham Hills High School",
+                "year": 2020,
+                "number": "12(a)(iv)"
+              },
+              "options": [
+                "\\(0.0756\\)",
+                "\\(0.3483\\)",
+                "\\(0.9163\\)",
+                "\\(0.0837\\)"
+              ],
+              "answer": 3,
+              "keyPoints": [
+                {
+                  "text": "\\(P(X\\ge3)\\)",
+                  "note": "'At least 3' means 3 or 4."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chs2020e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The discrete random variable X has a binomial distribution with \\(n\\) independent trials with probability of success \\(p\\). If its mean is 6 and its standard deviation is 2, find the values of \\(n\\) and \\(p\\).",
+          "hint": "np = 6 and np(1 − p) = 2² = 4; divide.",
+          "steps": [
+            {
+              "explain": "For a binomial variable, the mean is \\(np\\) and the variance is \\(np(1-p)\\). Square the given standard deviation to get the variance.",
+              "work": "\\(np=6\\quad(1),\\qquad np(1-p)=\\sigma^2=2^2=4\\quad(2)\\)"
+            },
+            {
+              "explain": "Divide the variance equation by the mean equation to eliminate \\(n\\).",
+              "work": "\\(\\frac{np(1-p)}{np}=\\frac46\\Rightarrow1-p=\\frac23\\Rightarrow p=\\frac13\\)"
+            },
+            {
+              "explain": "Substitute \\(p=\\frac13\\) into the mean equation.",
+              "work": "\\(n\\cdot\\frac13=6\\Rightarrow n=18\\)"
+            },
+            {
+              "explain": "Check both parameters in the original mean and standard-deviation formulas.",
+              "work": "\\(np=18\\cdot\\frac13=6,\\qquad\\sqrt{np(1-p)}=\\sqrt{18\\cdot\\frac13\\cdot\\frac23}=\\sqrt4=2\\)"
+            },
+            {
+              "explain": "Thus the parameters are the pair in option C.",
+              "work": "\\(\\boxed{n=18,\\ p=\\frac13}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah 2020 3U Trials & Solutions",
+            "school": "Caringbah High School",
+            "year": 2020,
+            "number": "11(e)"
+          },
+          "options": [
+            "\\(n=12,\\ p=\\frac12\\)",
+            "\\(n=18,\\ p=\\frac23\\)",
+            "\\(n=18,\\ p=\\frac13\\)",
+            "\\(n=9,\\ p=\\frac23\\)"
+          ],
+          "answer": 2,
+          "keyPoints": [
+            {
+              "text": "standard deviation is 2",
+              "note": "Variance = σ² = 4 = np(1 − p)."
+            }
+          ]
+        },
+        {
+          "id": "glenwood2020-e1-q3",
+          "type": "mc",
+          "stem": "An examination consists of \\(30\\) multiple-choice questions, each question having five possible answers. A student guesses the answer to every question. Let \\(X\\) be the number of correct answers. What is \\(E(X)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(9\\)",
+            "\\(15\\)"
+          ],
+          "answer": 1,
+          "hint": "Guessing makes each question a Bernoulli trial: probability of success \\(p=\\dfrac{1}{5}\\). \\(X\\) counts successes in \\(n=30\\) independent trials: \\(X\\sim\\text{Bin}(30,\\dfrac{1}{5})\\). For a binomial the mean is \\(E(X)=np\\).",
+          "steps": [
+            {
+              "explain": "Each guess is correct with probability 1 out of 5 possible answers.",
+              "work": "\\(p=\\dfrac{1}{5}\\)"
+            },
+            {
+              "explain": "There are \\(n=30\\) independent questions.",
+              "work": "\\(X\\sim\\text{Bin}\\left(30,\\dfrac{1}{5}\\right)\\)"
+            },
+            {
+              "explain": "Mean (expected value) of a binomial: \\(E(X)=np\\).",
+              "work": "\\(E(X)=30\\times\\dfrac{1}{5}=6\\)"
+            },
+            {
+              "explain": "Why not the others: \\(5\\) uses the number of answers; \\(9\\) and \\(15\\) come from \\(np\\) with a wrong \\(p\\) (\\(0.3\\) and \\(0.5\\)). (The variance would be \\(np(1-p)=4.8\\).)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is \\(E(X)\\)",
+              "note": "Binomial mean E(X) = np."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q11d",
+          "type": "mc",
+          "stem": "Weather records suggest that in the town of Mathsville, an average of \\(5\\) days out of \\(30\\) in the month of April will be wet. If \\(X\\) represents the number of wet days in April, such that \\(X\\sim\\text{Bin}\\left(30,\\dfrac{1}{6}\\right)\\), find \\(P(X\\ge2)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(0.97\\)",
+            "\\(0.03\\)",
+            "\\(1.00\\)",
+            "\\(0.07\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(P(X\\ge2)\\) means 2 or more wet days: use the COMPLEMENT \\(1-P(X<2)=1-\\left[P(X=0)+P(X=1)\\right]\\). Use \\(P(X=r)=\\binom{30}{r}\\left(\\dfrac{1}{6}\\right)^{r}\\left(\\dfrac{5}{6}\\right)^{30-r}\\).",
+          "steps": [
+            {
+              "explain": "Complement rule: \\(X\\ge2\\) is the opposite of \\(X=0\\) or \\(X=1\\).",
+              "work": "\\(P(X\\ge2)=1-\\left[P(X=0)+P(X=1)\\right]\\)"
+            },
+            {
+              "explain": "\\(P(X=0)\\): no wet days.",
+              "work": "\\(P(X=0)=\\binom{30}{0}\\left(\\dfrac{1}{6}\\right)^{0}\\left(\\dfrac{5}{6}\\right)^{30}=0.00421\\)"
+            },
+            {
+              "explain": "\\(P(X=1)\\): exactly one wet day.",
+              "work": "\\(P(X=1)=\\binom{30}{1}\\left(\\dfrac{1}{6}\\right)^{1}\\left(\\dfrac{5}{6}\\right)^{29}=30\\times\\dfrac{1}{6}\\times0.005056=0.02528\\)"
+            },
+            {
+              "explain": "Add and subtract from 1.",
+              "work": "\\(P(X\\ge2)=1-(0.00421+0.02528)=1-0.0295=0.97\\)"
+            },
+            {
+              "explain": "Why not the others: \\(0.03\\) is \\(P(X<2)\\); \\(1.00\\) is \\(1-P(X=0)\\) (that is \\(P(X\\ge1)\\)); \\(0.07\\) is \\(P(X=2)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find \\(P(X\\ge2)\\)",
+              "note": "Complement: 1 − P(X = 0) − P(X = 1)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q13a2",
+          "type": "mc",
+          "stem": "On a roulette wheel, there are 18 red numbers, 18 black numbers, and one green number. A ball is dropped onto the spinning wheel and lands on one of the numbers randomly. Each result is independent. A gambler bets that the ball will land on any of the 18 black numbers. If the gambler makes the same bet five times, let the random variable \\(Y\\) be the number of times the gambler wins. Describe the distribution of \\(Y\\), and give its mean and variance.",
+          "difficulty": "medium",
+          "options": [
+            "\\(Y\\sim\\text{Bin}\\left(5,\\dfrac{18}{37}\\right)\\): mean \\(\\dfrac{90}{37}\\), variance \\(\\dfrac{1710}{1369}\\)",
+            "\\(Y\\sim\\text{Bin}\\left(5,\\dfrac{1}{2}\\right)\\): mean \\(\\dfrac{5}{2}\\), variance \\(\\dfrac{5}{4}\\)",
+            "\\(Y\\sim\\text{Bin}\\left(5,\\dfrac{18}{37}\\right)\\): mean \\(\\dfrac{90}{37}\\), variance \\(\\dfrac{90}{37}\\)",
+            "\\(Y\\sim\\text{Bin}\\left(18,\\dfrac{5}{37}\\right)\\): mean \\(\\dfrac{90}{37}\\), variance \\(\\dfrac{1710}{1369}\\)"
+          ],
+          "answer": 0,
+          "hint": "A BINOMIAL distribution counts the number of successes in \\(n\\) independent Bernoulli trials, each with the same probability \\(p\\). Mean \\(=np\\); variance \\(=np(1-p)\\).",
+          "steps": [
+            {
+              "explain": "Five independent bets, each a Bernoulli trial with \\(p=\\dfrac{18}{37}\\) of winning: \\(n=5\\).",
+              "work": "\\(Y\\sim\\text{Bin}\\left(5,\\dfrac{18}{37}\\right)\\)"
+            },
+            {
+              "explain": "Mean \\(=np\\).",
+              "work": "\\(E(Y)=5\\times\\dfrac{18}{37}=\\dfrac{90}{37}\\)"
+            },
+            {
+              "explain": "Variance \\(=np(1-p)\\).",
+              "work": "\\(\\text{Var}(Y)=5\\times\\dfrac{18}{37}\\times\\dfrac{19}{37}=\\dfrac{1710}{1369}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(p=\\dfrac{1}{2}\\) (ignores the green number); C uses \\(\\text{Var}=np\\); D swaps \\(n\\) and the number of black numbers (parameters in the wrong order).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Describe the distribution of \\(Y\\), and give its mean and variance",
+              "note": "Y ~ Bin(n, p): mean np, variance np(1 − p)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q3",
+          "type": "mc",
+          "stem": "An examination consists of 30 multiple-choice questions, each question having five possible answers. A student guesses the answer to every question. Let \\(X\\) be the number of correct answers. What is \\(E(X)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(9\\)",
+            "\\(15\\)"
+          ],
+          "answer": 1,
+          "hint": "Guessing is a binomial situation: \\(n=30\\) independent trials, probability of success \\(p=\\dfrac{1}{5}\\) each. The mean of \\(X\\sim\\mathrm{Bin}(n,p)\\) is \\(E(X)=np\\).",
+          "steps": [
+            {
+              "explain": "Each question: 5 possible answers, one correct, guessed at random, so \\(p=\\dfrac{1}{5}=0.2\\). There are \\(n=30\\) independent questions.",
+              "work": "\\(X\\sim\\mathrm{Bin}\\left(30,\\dfrac{1}{5}\\right)\\)"
+            },
+            {
+              "explain": "For a binomial distribution \\(E(X)=np\\) (the number of trials times the chance of success).",
+              "work": "\\(E(X)=30\\times\\dfrac{1}{5}=6\\)"
+            },
+            {
+              "explain": "Why not the others: A is \\(\\dfrac{30}{6}\\); C is \\(30\\times0.3\\); D is \\(\\dfrac{30}{2}\\) (assuming a 50% chance — that is for 2 answers, not 5).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is \\(E(X)\\)?",
+              "note": "\\(X\\sim\\mathrm{Bin}(30,\\dfrac{1}{5})\\); \\(E(X)=np\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q13c2",
+          "type": "mc",
+          "stem": "A gambler bets that a ball will land on any of the 18 black numbers of a roulette wheel with 37 numbers (18 red, 18 black, 1 green). If the gambler makes the same bet five times, let the random variable \\(Y\\) be the number of times the gambler wins. Describe the distribution of \\(Y\\), and give its mean and variance.",
+          "difficulty": "medium",
+          "options": [
+            "\\(Y\\sim\\mathrm{Bin}\\left(5,\\dfrac{18}{37}\\right)\\); mean \\(\\dfrac{90}{37}\\approx2.43\\), variance \\(\\dfrac{1710}{1369}\\approx1.25\\)",
+            "\\(Y\\sim\\mathrm{Bin}\\left(5,\\dfrac{18}{37}\\right)\\); mean \\(\\dfrac{18}{37}\\), variance \\(\\dfrac{342}{1369}\\)",
+            "\\(Y\\sim\\mathrm{Bin}\\left(18,\\dfrac{5}{37}\\right)\\); mean \\(\\dfrac{90}{37}\\), variance \\(\\dfrac{1710}{1369}\\)",
+            "\\(Y\\sim\\mathrm{Ber}\\left(\\dfrac{18}{37}\\right)\\); mean \\(2.43\\), variance \\(1.25\\)"
+          ],
+          "answer": 0,
+          "hint": "Repeating the SAME independent Bernoulli trial \\(n\\) times and counting successes gives a BINOMIAL distribution \\(\\mathrm{Bin}(n,p)\\). Mean \\(=np\\); variance \\(=np(1-p)\\).",
+          "steps": [
+            {
+              "explain": "Five independent identical bets, each with success probability \\(p=\\dfrac{18}{37}\\): \\(Y\\) counts the wins.",
+              "work": "\\(Y\\sim\\mathrm{Bin}\\left(5,\\dfrac{18}{37}\\right)\\)"
+            },
+            {
+              "explain": "Mean \\(=np\\).",
+              "work": "\\(E(Y)=5\\times\\dfrac{18}{37}=\\dfrac{90}{37}\\approx2.43\\)"
+            },
+            {
+              "explain": "Variance \\(=np(1-p)\\) (5 times the variance of one bet).",
+              "work": "\\(\\mathrm{Var}(Y)=5\\times\\dfrac{18}{37}\\times\\dfrac{19}{37}=\\dfrac{1710}{1369}\\approx1.25\\)"
+            },
+            {
+              "explain": "Why not the others: B gives the mean and variance of ONE bet; C swaps \\(n\\) and \\(p\\); D calls it Bernoulli (that is for a single bet).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Describe the distribution of \\(Y\\), and give its mean and variance.",
+              "note": "\\(\\mathrm{Bin}(n,p)\\): mean \\(np\\), variance \\(np(1-p)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q1",
+          "type": "mc",
+          "stem": "The probability of success in a Bernoulli trial is \\(0.3\\). What is the variance?",
+          "difficulty": "easy",
+          "options": [
+            "0.09",
+            "0.7",
+            "0.3",
+            "0.21"
+          ],
+          "answer": 3,
+          "hint": "A Bernoulli trial has just two outcomes (success \\(=1\\), failure \\(=0\\)). For a Bernoulli trial with success probability \\(p\\): mean \\(=p\\) and variance \\(=pq=p(1-p)\\).",
+          "steps": [
+            {
+              "explain": "Identify \\(p\\) and \\(q\\). Success has probability \\(p=0.3\\), so failure has probability \\(q=1-0.3=0.7\\) (the two bars in the figure add to \\(1\\)).",
+              "work": "\\(p=0.3,\\qquad q=0.7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"36.0\" y1=\"160.8\" x2=\"297.8\" y2=\"160.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"302.0,160.8 295.6,163.5 295.6,158.1\" fill=\"#1e293b\"/><line x1=\"69.7\" y1=\"176.0\" x2=\"69.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"69.7,16.0 72.4,22.4 66.9,22.4\" fill=\"#1e293b\"/><text x=\"302.0\" y=\"175.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"79.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"148.2\" y1=\"157.8\" x2=\"148.2\" y2=\"163.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"148.2\" y=\"176.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"237.9\" y1=\"157.8\" x2=\"237.9\" y2=\"163.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"237.9\" y=\"176.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"66.7\" y1=\"115.2\" x2=\"72.7\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.7\" y=\"119.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><line x1=\"66.7\" y1=\"54.4\" x2=\"72.7\" y2=\"54.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.7\" y=\"58.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.7</text><rect x=\"123.5\" y=\"54.4\" width=\"49.4\" height=\"106.4\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"213.2\" y=\"115.2\" width=\"49.4\" height=\"45.6\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"148.2\" y=\"46.4\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">failure q = 0.7</text><text x=\"237.9\" y=\"107.2\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">success p = 0.3</text></svg>"
+              }
+            },
+            {
+              "explain": "For a Bernoulli trial \\(X\\) (a binomial with \\(n=1\\)), \\(\\operatorname{Var}(X)=npq=pq\\).",
+              "work": "\\(\\operatorname{Var}(X)=pq\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(X)&=0.3\\times0.7=0.21\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the definition: \\(E(X)=0.3\\), \\(E(X^{2})=0^{2}(0.7)+1^{2}(0.3)=0.3\\), so \\(\\operatorname{Var}=E(X^{2})-[E(X)]^{2}=0.3-0.09=0.21\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is \\(p^{2}\\) (\\(0.3^{2}\\)). B is \\(q\\). C is \\(p\\) (the MEAN, not the variance).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the variance?",
+              "note": "Bernoulli: variance \\(=pq=p(1-p)\\), not \\(p\\) or \\(p^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q6",
+          "type": "mc",
+          "stem": "A random variable \\(X\\) is defined by \\(P(X=k)=\\dbinom{15}{k}(0.29)^{k}(0.71)^{15-k}\\) for \\(k=0,1,2,\\ldots,15\\). What is the mean of \\(X\\)?",
+          "difficulty": "easy",
+          "options": [
+            "0.29",
+            "0.71",
+            "4.35",
+            "10.65"
+          ],
+          "answer": 2,
+          "hint": "Recognise the binomial formula \\(\\binom{n}{k}p^{k}q^{n-k}\\): read off \\(n\\) and \\(p\\). The mean of a binomial is \\(np\\).",
+          "steps": [
+            {
+              "explain": "Compare with \\(P(X=k)=\\binom{n}{k}p^{k}q^{n-k}\\): \\(n=15\\), \\(p=0.29\\) (and \\(q=0.71\\)). So \\(X\\sim\\text{Bin}(15,\\ 0.29)\\).",
+              "work": "\\(n=15,\\quad p=0.29,\\quad q=0.71\\)"
+            },
+            {
+              "explain": "The mean (expected value) of a binomial distribution is \\(E(X)=np\\).",
+              "work": "\\(\\begin{aligned}E(X)&=15\\times0.29=4.35\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"173.5\" x2=\"299.8\" y2=\"173.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,173.5 297.6,176.3 297.6,170.8\" fill=\"#1e293b\"/><line x1=\"49.0\" y1=\"186.0\" x2=\"49.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"49.0,16.0 51.7,22.4 46.2,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"188.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"59.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"49.0\" y1=\"170.5\" x2=\"49.0\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"114.1\" y1=\"170.5\" x2=\"114.1\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"114.1\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"123.8\" y1=\"170.5\" x2=\"123.8\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"123.8\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"198.7\" y1=\"170.5\" x2=\"198.7\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"198.7\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"273.5\" y1=\"170.5\" x2=\"273.5\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.5\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><rect x=\"43.3\" y=\"169.9\" width=\"11.4\" height=\"3.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"58.3\" y=\"151.1\" width=\"11.4\" height=\"22.4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"73.2\" y=\"109.4\" width=\"11.4\" height=\"64.1\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"88.2\" y=\"60.1\" width=\"11.4\" height=\"113.5\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"103.2\" y=\"34.5\" width=\"11.4\" height=\"139.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"118.1\" y=\"48.6\" width=\"11.4\" height=\"124.9\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"133.1\" y=\"88.5\" width=\"11.4\" height=\"85.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"148.1\" y=\"128.9\" width=\"11.4\" height=\"44.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"163.1\" y=\"155.3\" width=\"11.4\" height=\"18.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"178.0\" y=\"167.7\" width=\"11.4\" height=\"5.8\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"193.0\" y=\"172.1\" width=\"11.4\" height=\"1.4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"208.0\" y=\"173.3\" width=\"11.4\" height=\"0.3\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"222.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"237.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"252.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"267.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><line x1=\"114.1\" y1=\"173.5\" x2=\"114.1\" y2=\"27.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"120.1\" y=\"33.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean = 4.35</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A is \\(p\\) (the mean of ONE trial). B is \\(q\\). D is \\(nq=15\\times0.71=10.65\\) (the expected number of FAILURES).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the mean of \\(X\\)?",
+              "note": "Binomial: mean \\(=np\\) (variance \\(npq\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q2",
+          "type": "mc",
+          "stem": "An examination consists of \\(30\\) multiple-choice questions, each question having five possible answers. A student guesses the answer to every question. Let \\(X\\) be the number of correct answers. What is \\(E(X)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(9\\)",
+            "\\(15\\)"
+          ],
+          "answer": 1,
+          "hint": "Guessing each question is a Bernoulli trial with success probability \\(p=\\dfrac{1}{5}\\). \\(X\\) is BINOMIAL: \\(X\\sim B(n,p)\\) with mean \\(E(X)=np\\).",
+          "steps": [
+            {
+              "explain": "Identify the distribution: \\(n=30\\) independent questions; each is correct with probability \\(p=\\dfrac15\\) (one right answer out of five).",
+              "work": "\\(X\\sim B\\left(30,\\ \\dfrac15\\right)\\)"
+            },
+            {
+              "explain": "Use \\(E(X)=np\\).",
+              "work": "\\(\\begin{aligned}E(X)&=30\\times\\dfrac15=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (\\(5\\)) is the number of options. C (\\(9\\)) would need \\(p=0.3\\). D (\\(15\\)) is \\(np\\) with \\(p=\\dfrac12\\) (it is not a 50:50 guess).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is \\(E(X)\\)",
+              "note": "Binomial mean \\(E(X)=np\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12ci",
+          "type": "mc",
+          "stem": "The probability that a certain drug cures a disease is \\(0.8\\). The drug is administered to \\(10\\,000\\) patients. Let \\(X\\) be the binomial random variable representing the number of patients cured. Find \\(E(X)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(800\\)",
+            "\\(8000\\)",
+            "\\(2000\\)",
+            "\\(10\\,000\\)"
+          ],
+          "answer": 1,
+          "hint": "For a binomial random variable with \\(n\\) trials and success probability \\(p\\), \\(E(X)=np\\). Here \\(n=10\\,000\\) patients and \\(p=0.8\\).",
+          "steps": [
+            {
+              "explain": "\\(X\\) is binomial: \\(n=\\) <span style=\"color:#2563eb;font-weight:700\">10 000</span> trials (patients), \\(p=\\) <span style=\"color:#047857;font-weight:700\">0.8</span> (cure probability). Write \\(X\\sim B(10\\,000,\\ 0.8)\\).",
+              "work": "\\(\\begin{aligned}X&\\sim B(10\\,000,\\ 0.8)\\end{aligned}\\)"
+            },
+            {
+              "explain": "The expected value of a binomial variable is \\(E(X)=np\\).",
+              "work": "\\(\\begin{aligned}E(X)&=np=10\\,000\\times0.8\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(10\\,000\\times0.8=8000\\). So we expect 8000 of the 10 000 patients to be cured.",
+              "work": "\\(\\begin{aligned}E(X)&=8000\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (800) uses \\(p=0.08\\). C (2000) is \\(n\\times q=10\\,000\\times0.2\\), the expected number NOT cured. D is \\(n\\) itself.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(E(X)\\)",
+              "note": "\\(E(X)=np=10\\,000\\times0.8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12cii",
+          "type": "review",
+          "stem": "The probability that a certain drug cures a disease is \\(0.8\\). The drug is administered to \\(10\\,000\\) patients. Let \\(X\\) be the binomial random variable representing the number of patients cured. Show that \\(X\\) has a standard deviation of \\(40\\).",
+          "difficulty": "easy",
+          "answer": "\\(X\\sim B(10\\,000,\\,0.8)\\), so \\(\\operatorname{Var}(X)=npq=10\\,000\\times0.8\\times0.2=1600\\). Standard deviation \\(=\\sqrt{1600}=40\\).",
+          "hint": "For a binomial variable \\(\\operatorname{Var}(X)=npq\\) with \\(q=1-p\\). Standard deviation is the square root of the variance.",
+          "steps": [
+            {
+              "explain": "For a binomial variable, \\(\\operatorname{Var}(X)=npq\\) where <span style=\"color:#d97706;font-weight:700\">\\(q=1-p=1-0.8=0.2\\)</span>.",
+              "work": "\\(\\begin{aligned}n&=10\\,000,\\ \\ p=0.8,\\ \\ q=0.2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the variance formula. \\(10\\,000\\times0.8=8000\\), and \\(8000\\times0.2=1600\\).",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(X)&=npq=10\\,000\\times0.8\\times0.2=1600\\end{aligned}\\)"
+            },
+            {
+              "explain": "Standard deviation \\(=\\sqrt{\\operatorname{Var}(X)}\\).",
+              "work": "\\(\\begin{aligned}\\sigma&=\\sqrt{1600}=40\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: the standard deviation of \\(X\\) is 40, as required.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "standard deviation of \\(40\\)",
+              "note": "\\(\\sigma=\\sqrt{npq}=\\sqrt{10\\,000\\times0.8\\times0.2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        }
+      ]
+    },
+    {
+      "topicId": "y12e1-18C",
+      "code": "18C",
+      "title": "The central limit theorem",
+      "questions": [
+        {
+          "id": "bhhs2020e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "In a large population, the probability that a person is left-handed is 0.3. Let \\(\\hat{p}\\) be the random variable that represents the sample proportion of left-handed people from a sample size of \\(n\\), drawn from the population.\n\nWhat is the smallest value of \\(n\\) such that the standard deviation of \\(\\hat{p}\\) is less than or equal to 0.07?",
+          "hint": "σ of p̂ is √(p(1 − p)/n); solve √(0.21/n) ≤ 0.07 and round up.",
+          "steps": [
+            {
+              "explain": "The standard deviation of a sample proportion is",
+              "work": "\\(\\sigma_{\\hat p}=\\sqrt{\\frac{p(1-p)}{n}},\\qquad p=0.3,\\ 1-p=0.7\\)"
+            },
+            {
+              "explain": "Set up the inequality.",
+              "work": "\\(\\sqrt{\\frac{0.3\\times0.7}{n}}\\le0.07\\ \\Rightarrow\\ \\frac{0.21}{n}\\le0.0049\\)"
+            },
+            {
+              "explain": "Solve for \\(n\\) (multiplying by positive numbers keeps the direction).",
+              "work": "\\(n\\ge\\frac{0.21}{0.0049}=42.857\\dots\\)"
+            },
+            {
+              "explain": "\\(n\\) must be a whole number, so round UP: the smallest \\(n\\) is 43. (\\(n=42\\) gives \\(\\sigma\\approx0.0707\\gt0.07\\).)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills 2020 3U Trials & Solutions",
+            "school": "Baulkham Hills High School",
+            "year": 2020,
+            "number": "4"
+          },
+          "options": [
+            "\\(n=42\\)",
+            "\\(n=43\\)",
+            "\\(n=61\\)",
+            "\\(n=62\\)"
+          ],
+          "answer": 1,
+          "keyPoints": [
+            {
+              "text": "the standard deviation of",
+              "note": "Use σ = √(pq/n) with p = 0.3, q = 0.7, then round n up."
+            }
+          ]
+        },
+        {
+          "id": "chs2020e1-q12b",
+          "type": "multipart",
+          "stem": "",
+          "meta": {
+            "source": "Caringbah 2020 3U Trials & Solutions",
+            "school": "Caringbah High School",
+            "year": 2020,
+            "number": "12(b)"
+          },
+          "parts": [
+            {
+              "id": "chs2020e1-q12b-i",
+              "type": "review",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Records show that 64% of students at a school travelled to and from school by bus. Samples of 100 students at the school are taken to determine the proportion who travel to and from school by bus. Show that the distribution of such sample proportions has mean 0.64 and standard deviation 0.048.",
+              "hint": "E(p̂) = p and σ = √(p(1 − p)/n).",
+              "steps": [
+                {
+                  "explain": "The number in a sample who travel by bus is binomial, and the sample proportion is that number divided by 100.",
+                  "work": "\\(X\\sim B(100,\\ 0.64),\\qquad\\hat{p}=\\frac{X}{100}\\)"
+                },
+                {
+                  "explain": "Mean of a sample proportion equals \\(p\\).",
+                  "work": "\\(E(\\hat p)=\\frac{np}{n}=p=0.64\\)"
+                },
+                {
+                  "explain": "Standard deviation.",
+                  "work": "\\(\\sigma_{\\hat p}=\\sqrt{\\frac{p(1-p)}{n}}=\\sqrt{\\frac{0.64\\times0.36}{100}}=\\frac{\\sqrt{0.2304}}{10}=\\frac{0.48}{10}=0.048\\)"
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah 2020 3U Trials & Solutions",
+                "school": "Caringbah High School",
+                "year": 2020,
+                "number": "12(b)(i)"
+              },
+              "answer": "X ~ B(100, 0.64), p̂ = X/100. \\(E(\\hat p)=p=0.64\\); \\(\\sigma=\\sqrt{\\frac{p(1-p)}{n}}=\\sqrt{\\frac{0.64\\times0.36}{100}}=\\frac{0.48}{10}=0.048\\).",
+              "manual": true,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use the sample proportion formulas with p = 0.64, n = 100."
+                }
+              ]
+            },
+            {
+              "id": "chs2020e1-q12b-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Use the table (shown below) of \\(P(Z\\lt z)\\), where \\(Z\\) has a standard normal distribution, to estimate the probability that a sample of 100 students will contain at least 58 and at most 64 students who travel to and from school by bus.\n\n| z | 0.00 | 0.01 | 0.02 | 0.03 | 0.04 | 0.05 | 0.06 | 0.07 | 0.08 | 0.09 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 1.1 | 0.8643 | 0.8665 | 0.8686 | 0.8708 | 0.8729 | 0.8749 | 0.8770 | 0.8790 | 0.8810 | 0.8830 |\n| 1.2 | 0.8849 | 0.8869 | 0.8888 | 0.8907 | 0.8925 | 0.8944 | 0.8962 | 0.8980 | 0.8997 | 0.9015 |\n| 1.3 | 0.9032 | 0.9049 | 0.9066 | 0.9082 | 0.9099 | 0.9115 | 0.9131 | 0.9147 | 0.9162 | 0.9177 |",
+              "hint": "Convert 0.58 and 0.64 to z-scores, then use symmetry and the table.",
+              "steps": [
+                {
+                  "explain": "58 to 64 students means a sample proportion from 0.58 to 0.64.",
+                  "work": "\\(P(0.58\\le\\hat p\\le0.64)\\)"
+                },
+                {
+                  "explain": "Convert to \\(z\\)-scores with mean 0.64 and SD 0.048.",
+                  "work": "\\(z=\\frac{0.58-0.64}{0.048}=-1.25,\\qquad z=\\frac{0.64-0.64}{0.048}=0\\)"
+                },
+                {
+                  "explain": "By symmetry of the normal curve, \\(P(-1.25\\le Z\\le0)=P(0\\le Z\\le1.25)\\).",
+                  "work": "\\(P(0\\le Z\\le1.25)=P(Z\\lt1.25)-0.5\\)"
+                },
+                {
+                  "explain": "Read \\(P(Z\\lt1.25)\\) from row 1.2, column 0.05.",
+                  "work": "\\(P(Z\\lt1.25)=0.8944\\ \\Rightarrow\\ 0.8944-0.5=0.3944\\)"
+                }
+              ],
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah 2020 3U Trials & Solutions",
+                "school": "Caringbah High School",
+                "year": 2020,
+                "number": "12(b)(ii)"
+              },
+              "options": [
+                "\\(0.8944\\)",
+                "\\(0.1056\\)",
+                "\\(0.4\\)",
+                "\\(0.3944\\)"
+              ],
+              "answer": 3,
+              "keyPoints": [
+                {
+                  "text": "at least 58 and at most 64",
+                  "note": "Work with proportions 0.58 and 0.64; z = (p̂ − 0.64)/0.048."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hillsgrammar-25-3u-q10",
+          "type": "mc",
+          "stem": "The sample proportion \\(\\hat{p}\\) from a sample size \\(n\\) is calculated, with the experiment repeated a large number of times. It is known that \\(p\\) is very close to \\(0.4\\). It is found that on exactly nineteen times out of every twenty experiments that \\(0.38\\le\\hat{p}\\le0.42\\). What is the best estimate for the value of \\(n\\)?",
+          "difficulty": "hard",
+          "options": [
+            "\\(12\\)",
+            "\\(24\\)",
+            "\\(600\\)",
+            "\\(2400\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(\\hat p\\) is approximately normal with mean \\(p\\) and standard deviation \\(\\sqrt{\\dfrac{p(1-p)}{n}}\\). “19 out of 20” means \\(95\\%\\): about \\(2\\) standard deviations either side of the mean (the 95% rule). So \\(2\\sigma=0.02\\).",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{19}{20}=0.95=95\\%\\): approximately 95% of values lie within 2 standard deviations of the mean (z-scores between \\(-2\\) and \\(2\\) on the reference sheet).",
+              "work": "\\(0.38\\le\\hat p\\le0.42:\\ \\ 0.4\\pm0.02\\ \\Rightarrow\\ 2\\sigma=0.02,\\ \\sigma=0.01\\)"
+            },
+            {
+              "explain": "Standard deviation of the sample proportion: \\(\\sigma=\\sqrt{\\dfrac{p(1-p)}{n}}=\\sqrt{\\dfrac{0.4\\times0.6}{n}}=\\sqrt{\\dfrac{0.24}{n}}\\).",
+              "work": "\\(\\sqrt{\\dfrac{0.24}{n}}=0.01\\)"
+            },
+            {
+              "explain": "Square both sides: \\(\\dfrac{0.24}{n}=0.0001\\).",
+              "work": "\\(\\dfrac{0.24}{n}=0.0001\\ \\Rightarrow\\ n=\\dfrac{0.24}{0.0001}=2400\\)"
+            },
+            {
+              "explain": "Check: \\(\\sigma=\\sqrt{\\dfrac{0.24}{2400}}=\\sqrt{0.0001}=0.01\\) ✓. Why not the others: 12 and 24 would give \\(\\sigma\\) far too large; 600 gives \\(\\sigma=\\sqrt{0.0004}=0.02\\) (that would make 0.02 only ONE standard deviation, about 68%).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the best estimate for the value of \\(n\\)?",
+              "note": "95% \\(\\Rightarrow2\\sigma=0.02\\); \\(\\sigma=\\sqrt{\\dfrac{p(1-p)}{n}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q13d",
+          "type": "mc",
+          "stem": "A bus driver passes through the same set of traffic lights forty times every day. Each time the driver approaches the traffic lights there is a 20% chance that the lights are green. Use the standard normal distribution to approximate the probability that, on a particular day, the lights are green at least twelve times. Answer as percentage correct to one decimal place.",
+          "difficulty": "hard",
+          "options": [
+            "\\(5.7\\%\\)",
+            "\\(94.3\\%\\)",
+            "\\(8.4\\%\\)",
+            "\\(1.2\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(X\\sim\\mathrm{Bin}(40,0.2)\\). Approximate with a normal distribution of the same mean \\(\\mu=np\\) and standard deviation \\(\\sigma=\\sqrt{np(1-p)}\\). Convert \\(X=12\\) to a \\(z\\)-score \\(z=\\dfrac{x-\\mu}{\\sigma}\\), then use the table \\(P(Z<z)\\). “At least 12” is the UPPER tail: \\(1-P(Z<z)\\).",
+          "steps": [
+            {
+              "explain": "Mean and standard deviation of \\(X\\sim\\mathrm{Bin}(40,0.2)\\).",
+              "work": "\\(\\mu=40\\times0.2=8,\\qquad\\sigma=\\sqrt{40\\times0.2\\times0.8}=\\sqrt{6.4}=2.5298\\)"
+            },
+            {
+              "explain": "Standardise \\(x=12\\).",
+              "work": "\\(z=\\dfrac{12-8}{2.5298}=1.581\\approx1.58\\)"
+            },
+            {
+              "explain": "Table value: \\(P(Z<1.58)=0.9429\\) (row 1.50, column 0.08).",
+              "work": "\\(P(Z<1.58)=0.9429\\)"
+            },
+            {
+              "explain": "“At least 12” means \\(X\\ge12\\), the upper tail: \\(1-0.9429\\).",
+              "work": "\\(P(X\\ge12)\\approx1-0.9429=0.0571\\approx5.7\\%\\)"
+            },
+            {
+              "explain": "Why not the others: B (94.3%) is \\(P(Z<1.58)\\) — the LOWER tail; C (8.4%) uses a continuity correction (\\(x=11.5\\)), which is not required here; D uses the wrong \\(\\sigma\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the standard normal distribution to approximate the probability",
+              "note": "\\(\\mu=8\\), \\(\\sigma=\\sqrt{6.4}\\); \\(z=1.58\\); upper tail \\(1-0.9429\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q12b1",
+          "type": "review",
+          "stem": "A state-wide housing study found that \\(36\\%\\) of adults in NSW have a mortgage. A random sample of \\(25\\) adults in NSW is to be taken to determine the proportion of those who have a mortgage. Show that the mean and standard deviation for the distribution of sample proportions of such random samples are \\(0.36\\) and \\(0.096\\) respectively.",
+          "difficulty": "medium",
+          "answer": "Population proportion \\(p=0.36\\), sample size \\(n=25\\). The mean of the sample proportions is \\(\\mu_{\\hat p}=p=0.36\\). The standard deviation is \\(\\sigma_{\\hat p}=\\sqrt{\\dfrac{p(1-p)}{n}}=\\sqrt{\\dfrac{0.36\\times0.64}{25}}=\\dfrac{0.48}{5}=0.096\\).",
+          "hint": "Use the formulas for the distribution of sample proportions: mean \\(p\\) and standard deviation \\(\\sqrt{\\dfrac{p(1-p)}{n}}\\). Here \\(p=0.36\\) and \\(n=25\\).",
+          "steps": [
+            {
+              "explain": "Identify the population proportion \\(p\\) and the sample size \\(n\\).",
+              "work": "\\(p=0.36,\\qquad 1-p=0.64,\\qquad n=25\\)"
+            },
+            {
+              "explain": "The mean of the distribution of sample proportions \\(\\hat{p}\\) equals the population proportion.",
+              "work": "\\(\\mu_{\\hat{p}}=p=0.36\\ \\checkmark\\)"
+            },
+            {
+              "explain": "The standard deviation of the sample proportions is \\(\\sqrt{\\dfrac{p(1-p)}{n}}\\). Substitute the values.",
+              "work": "\\(\\begin{aligned}\\sigma_{\\hat{p}}&=\\sqrt{\\dfrac{0.36\\times0.64}{25}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify: \\(0.36\\times0.64=0.2304=(0.48)^{2}\\) and \\(25=5^{2}\\), so the square root is exact.",
+              "work": "\\(\\begin{aligned}\\sigma_{\\hat{p}}&=\\dfrac{\\sqrt{0.2304}}{\\sqrt{25}}=\\dfrac{0.48}{5}=0.096\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the mean is \\(0.36\\) and the standard deviation is \\(0.096\\), as required.",
+              "work": "\\(\\mu_{\\hat{p}}=0.36,\\qquad\\sigma_{\\hat{p}}=0.096\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the mean and standard deviation",
+              "note": "\\(\\mu_{\\hat p}=p\\), \\(\\sigma_{\\hat p}=\\sqrt{\\dfrac{p(1-p)}{n}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q12b2",
+          "type": "mc",
+          "stem": "A state-wide housing study found that \\(36\\%\\) of adults in NSW have a mortgage. Part of a table of \\(P(Z\\le z)\\) values, where \\(Z\\) is a standard normal variable, is shown. Of a random sample of \\(25\\) adults in NSW, use the table to estimate the probability that at most three will have a mortgage. Give your answer correct to four decimal places.",
+          "difficulty": "hard",
+          "options": [
+            "0.0062",
+            "0.9938",
+            "0.0124",
+            "0.0038"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(\\text{at most three}\\) into a sample PROPORTION \\(\\hat{p}=\\dfrac{3}{25}\\), standardise with \\(z=\\dfrac{\\hat{p}-0.36}{0.096}\\) (mean and SD from part (i)), then use the table. The table only has positive \\(z\\), so use symmetry: \\(P(Z\\le-2.5)=1-P(Z\\le2.5)\\).",
+          "steps": [
+            {
+              "explain": "Turn the count into a proportion: at most \\(3\\) of \\(25\\) means \\(\\hat{p}\\le\\dfrac{3}{25}=0.12\\).",
+              "work": "\\(P(X\\le3)=P\\left(\\hat{p}\\le0.12\\right)\\)"
+            },
+            {
+              "explain": "Standardise using \\(\\mu=0.36\\) and \\(\\sigma=0.096\\) from part (i).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{0.12-0.36}{0.096}=\\dfrac{-0.24}{0.096}=-2.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "The table gives \\(P(Z\\le2.5)\\) (row \\(2.5\\), column \\(+0.00\\)) \\(=0.9938\\). The normal curve is symmetric, so the left tail below \\(-2.5\\) equals the right tail above \\(+2.5\\).",
+              "work": "\\(\\begin{aligned}P(Z\\le-2.5)&=1-P(Z\\le2.5)\\\\ &=1-0.9938=0.0062\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"166.1\" x2=\"307.8\" y2=\"166.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"312.0,166.1 305.6,168.8 305.6,163.4\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"186.0\" x2=\"165.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,16.0 167.7,22.4 162.3,22.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"181.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"175.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"68.5\" y1=\"163.1\" x2=\"68.5\" y2=\"169.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"68.5\" y=\"182.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2.5</text><line x1=\"165.0\" y1=\"163.1\" x2=\"165.0\" y2=\"169.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"182.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><polygon points=\"26.0,166.1 26.0,165.9 27.1,165.9 28.1,165.9 29.2,165.9 30.2,165.8 31.3,165.8 32.4,165.8 33.4,165.8 34.5,165.7 35.6,165.7 36.6,165.7 37.7,165.6 38.7,165.6 39.8,165.5 40.9,165.5 41.9,165.4 43.0,165.3 44.1,165.3 45.1,165.2 46.2,165.1 47.2,165.0 48.3,164.9 49.4,164.8 50.4,164.7 51.5,164.6 52.5,164.5 53.6,164.3 54.7,164.2 55.7,164.0 56.8,163.9 57.9,163.7 58.9,163.5 60.0,163.3 61.0,163.1 62.1,162.9 63.2,162.6 64.2,162.3 65.3,162.1 66.3,161.8 67.4,161.5 68.5,161.1 68.5,166.1\" fill=\"#fecaca\" fill-opacity=\"0.9\"/><polyline points=\"29.9,165.9 31.2,165.8 32.6,165.8 33.9,165.7 35.3,165.7 36.6,165.7 38.0,165.6 39.3,165.5 40.7,165.5 42.0,165.4 43.4,165.3 44.7,165.2 46.1,165.1 47.4,165.0 48.8,164.9 50.1,164.7 51.5,164.6 52.8,164.4 54.2,164.3 55.5,164.1 56.9,163.9 58.2,163.6 59.6,163.4 60.9,163.1 62.3,162.8 63.6,162.5 65.0,162.1 66.3,161.8 67.7,161.4 69.1,160.9 70.4,160.5 71.8,160.0 73.1,159.4 74.5,158.9 75.8,158.2 77.2,157.6 78.5,156.9 79.9,156.1 81.2,155.3 82.6,154.5 83.9,153.6 85.3,152.7 86.6,151.7 88.0,150.6 89.3,149.5 90.7,148.3 92.0,147.1 93.4,145.8 94.7,144.5 96.1,143.1 97.4,141.6 98.8,140.1 100.1,138.5 101.5,136.8 102.8,135.1 104.2,133.3 105.5,131.5 106.9,129.6 108.2,127.6 109.6,125.6 110.9,123.6 112.3,121.4 113.6,119.3 115.0,117.1 116.4,114.8 117.7,112.6 119.1,110.3 120.4,107.9 121.8,105.5 123.1,103.2 124.5,100.8 125.8,98.4 127.2,96.0 128.5,93.6 129.9,91.2 131.2,88.8 132.6,86.4 133.9,84.1 135.3,81.8 136.6,79.6 138.0,77.4 139.3,75.2 140.7,73.1 142.0,71.1 143.4,69.2 144.7,67.3 146.1,65.5 147.4,63.9 148.8,62.3 150.1,60.8 151.5,59.5 152.8,58.2 154.2,57.1 155.5,56.1 156.9,55.2 158.2,54.4 159.6,53.8 160.9,53.3 162.3,53.0 163.6,52.8 165.0,52.7 166.4,52.8 167.7,53.0 169.1,53.3 170.4,53.8 171.8,54.4 173.1,55.2 174.5,56.1 175.8,57.1 177.2,58.2 178.5,59.5 179.9,60.8 181.2,62.3 182.6,63.9 183.9,65.5 185.3,67.3 186.6,69.2 188.0,71.1 189.3,73.1 190.7,75.2 192.0,77.4 193.4,79.6 194.7,81.8 196.1,84.1 197.4,86.4 198.8,88.8 200.1,91.2 201.5,93.6 202.8,96.0 204.2,98.4 205.5,100.8 206.9,103.2 208.2,105.5 209.6,107.9 210.9,110.3 212.3,112.6 213.6,114.8 215.0,117.1 216.4,119.3 217.7,121.4 219.1,123.6 220.4,125.6 221.8,127.6 223.1,129.6 224.5,131.5 225.8,133.3 227.2,135.1 228.5,136.8 229.9,138.5 231.2,140.1 232.6,141.6 233.9,143.1 235.3,144.5 236.6,145.8 238.0,147.1 239.3,148.3 240.7,149.5 242.0,150.6 243.4,151.7 244.7,152.7 246.1,153.6 247.4,154.5 248.8,155.3 250.1,156.1 251.5,156.9 252.8,157.6 254.2,158.2 255.5,158.9 256.9,159.4 258.2,160.0 259.6,160.5 260.9,160.9 262.3,161.4 263.7,161.8 265.0,162.1 266.4,162.5 267.7,162.8 269.1,163.1 270.4,163.4 271.8,163.6 273.1,163.9 274.5,164.1 275.8,164.3 277.2,164.4 278.5,164.6 279.9,164.7 281.2,164.9 282.6,165.0 283.9,165.1 285.3,165.2 286.6,165.3 288.0,165.4 289.3,165.5 290.7,165.5 292.0,165.6 293.4,165.7 294.7,165.7 296.1,165.7 297.4,165.8 298.8,165.8 300.1,165.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"68.5\" y1=\"166.1\" x2=\"68.5\" y2=\"161.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"29.9\" y=\"52.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(Z ≤ −2.5)</text><text x=\"29.9\" y=\"66.6\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= 1 − 0.9938</text><text x=\"29.9\" y=\"80.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= 0.0062</text><line x1=\"49.2\" y1=\"92.2\" x2=\"52.8\" y2=\"153.4\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"53.0,157.6 49.9,151.3 55.4,151.0\" fill=\"#dc2626\"/><text x=\"165.0\" y=\"178.9\" font-size=\"11\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p̂ = 0.36 (centre)</text><text x=\"68.5\" y=\"178.9\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"66.5\" y=\"178.9\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
+            },
+            {
+              "explain": "So the probability that at most three of the \\(25\\) adults have a mortgage is about \\(0.0062\\).",
+              "work": "\\(P(\\text{at most 3})\\approx0.0062\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(P(Z\\le2.5)\\) (forgot symmetry). C doubles the tail (two-tailed). D reads the wrong cell of the table.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at most three will have a mortgage",
+              "note": "Convert to \\(\\hat p=\\dfrac{3}{25}\\), standardise, use symmetry for negative \\(z\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q12b",
+          "type": "mc",
+          "stem": "It is known that \\(80\\%\\) of patients with a certain disease can be cured with a certain drug. What is the probability that amongst \\(150\\) patients with the disease, at most \\(37\\) of them cannot be cured with the drug? You must justify the use of the normal approximation.",
+          "difficulty": "hard",
+          "options": [
+            "0.923",
+            "0.077",
+            "0.937",
+            "0.977"
+          ],
+          "answer": 0,
+          "hint": "'Cannot be cured' has probability \\(p=1-0.8=0.2\\). \\(X\\sim\\text{Bin}(150,\\ 0.2)\\). First CHECK that the normal approximation is OK (\\(np\\) and \\(nq\\) both at least \\(5\\), or \\(\\ge10\\)), then use \\(\\mu=np\\), \\(\\sigma=\\sqrt{npq}\\) and \\(z=\\dfrac{x-\\mu}{\\sigma}\\).",
+          "steps": [
+            {
+              "explain": "Define the variable: \\(X\\) = number of patients NOT cured among \\(150\\). Each is not cured with probability \\(p=1-0.8=0.2\\).",
+              "work": "\\(X\\sim\\text{Bin}(150,\\ 0.2),\\qquad\\text{want }P(X\\le37)\\)"
+            },
+            {
+              "explain": "JUSTIFY the normal approximation: both \\(np\\) and \\(nq\\) must be large (at least \\(5\\) is the usual test; here they are far above it).",
+              "work": "\\(\\begin{aligned}np&=150\\times0.2=30>5\\\\ nq&=150\\times0.8=120>5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find the mean and standard deviation of the approximating normal distribution.",
+              "work": "\\(\\begin{aligned}\\mu&=np=30\\\\ \\sigma&=\\sqrt{npq}=\\sqrt{150\\times0.2\\times0.8}=\\sqrt{24}=4.899\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Standardise \\(x=37\\): \\(z=\\dfrac{x-\\mu}{\\sigma}\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{37-30}{\\sqrt{24}}=\\dfrac{7}{4.899}=1.4289\\ldots\\approx1.43\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the standard normal table / calculator: \\(P(Z\\le1.43)\\) is the blue area in the figure.",
+              "work": "\\(\\begin{aligned}P(X\\le37)&\\approx P(Z\\le1.43)\\approx0.923\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"166.1\" x2=\"307.8\" y2=\"166.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"312.0,166.1 305.6,168.8 305.6,163.4\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"186.0\" x2=\"165.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,16.0 167.7,22.4 162.3,22.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"181.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"175.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"165.0\" y1=\"163.1\" x2=\"165.0\" y2=\"169.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"182.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"220.2\" y1=\"163.1\" x2=\"220.2\" y2=\"169.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"220.2\" y=\"182.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.43</text><polygon points=\"26.0,166.1 26.0,165.9 27.9,165.9 29.9,165.9 31.8,165.8 33.8,165.8 35.7,165.7 37.7,165.6 39.6,165.5 41.5,165.4 43.5,165.3 45.4,165.2 47.4,165.0 49.3,164.8 51.2,164.6 53.2,164.4 55.1,164.1 57.1,163.8 59.0,163.5 61.0,163.1 62.9,162.7 64.8,162.2 66.8,161.6 68.7,161.0 70.7,160.4 72.6,159.6 74.6,158.8 76.5,157.9 78.4,156.9 80.4,155.8 82.3,154.7 84.3,153.4 86.2,152.0 88.1,150.5 90.1,148.8 92.0,147.1 94.0,145.2 95.9,143.2 97.9,141.1 99.8,138.9 101.7,136.5 103.7,134.0 105.6,131.3 107.6,128.6 109.5,125.7 111.5,122.8 113.4,119.7 115.3,116.5 117.3,113.3 119.2,110.0 121.2,106.6 123.1,103.2 125.0,99.7 127.0,96.3 128.9,92.8 130.9,89.4 132.8,86.0 134.8,82.7 136.7,79.4 138.6,76.3 140.6,73.3 142.5,70.4 144.5,67.7 146.4,65.1 148.4,62.8 150.3,60.7 152.2,58.7 154.2,57.1 156.1,55.7 158.1,54.5 160.0,53.7 161.9,53.1 163.9,52.8 165.8,52.7 167.8,53.0 169.7,53.6 171.7,54.4 173.6,55.5 175.5,56.9 177.5,58.5 179.4,60.4 181.4,62.5 183.3,64.8 185.3,67.3 187.2,70.0 189.1,72.9 191.1,75.9 193.0,79.0 195.0,82.2 196.9,85.5 198.9,88.9 200.8,92.3 202.7,95.8 204.7,99.2 206.6,102.7 208.6,106.1 210.5,109.5 212.4,112.8 214.4,116.1 216.3,119.2 218.3,122.3 220.2,125.3 220.2,166.1\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><polyline points=\"29.9,165.9 31.2,165.8 32.6,165.8 33.9,165.7 35.3,165.7 36.6,165.7 38.0,165.6 39.3,165.5 40.7,165.5 42.0,165.4 43.4,165.3 44.7,165.2 46.1,165.1 47.4,165.0 48.8,164.9 50.1,164.7 51.5,164.6 52.8,164.4 54.2,164.3 55.5,164.1 56.9,163.9 58.2,163.6 59.6,163.4 60.9,163.1 62.3,162.8 63.6,162.5 65.0,162.1 66.3,161.8 67.7,161.4 69.1,160.9 70.4,160.5 71.8,160.0 73.1,159.4 74.5,158.9 75.8,158.2 77.2,157.6 78.5,156.9 79.9,156.1 81.2,155.3 82.6,154.5 83.9,153.6 85.3,152.7 86.6,151.7 88.0,150.6 89.3,149.5 90.7,148.3 92.0,147.1 93.4,145.8 94.7,144.5 96.1,143.1 97.4,141.6 98.8,140.1 100.1,138.5 101.5,136.8 102.8,135.1 104.2,133.3 105.5,131.5 106.9,129.6 108.2,127.6 109.6,125.6 110.9,123.6 112.3,121.4 113.6,119.3 115.0,117.1 116.4,114.8 117.7,112.6 119.1,110.3 120.4,107.9 121.8,105.5 123.1,103.2 124.5,100.8 125.8,98.4 127.2,96.0 128.5,93.6 129.9,91.2 131.2,88.8 132.6,86.4 133.9,84.1 135.3,81.8 136.6,79.6 138.0,77.4 139.3,75.2 140.7,73.1 142.0,71.1 143.4,69.2 144.7,67.3 146.1,65.5 147.4,63.9 148.8,62.3 150.1,60.8 151.5,59.5 152.8,58.2 154.2,57.1 155.5,56.1 156.9,55.2 158.2,54.4 159.6,53.8 160.9,53.3 162.3,53.0 163.6,52.8 165.0,52.7 166.4,52.8 167.7,53.0 169.1,53.3 170.4,53.8 171.8,54.4 173.1,55.2 174.5,56.1 175.8,57.1 177.2,58.2 178.5,59.5 179.9,60.8 181.2,62.3 182.6,63.9 183.9,65.5 185.3,67.3 186.6,69.2 188.0,71.1 189.3,73.1 190.7,75.2 192.0,77.4 193.4,79.6 194.7,81.8 196.1,84.1 197.4,86.4 198.8,88.8 200.1,91.2 201.5,93.6 202.8,96.0 204.2,98.4 205.5,100.8 206.9,103.2 208.2,105.5 209.6,107.9 210.9,110.3 212.3,112.6 213.6,114.8 215.0,117.1 216.4,119.3 217.7,121.4 219.1,123.6 220.4,125.6 221.8,127.6 223.1,129.6 224.5,131.5 225.8,133.3 227.2,135.1 228.5,136.8 229.9,138.5 231.2,140.1 232.6,141.6 233.9,143.1 235.3,144.5 236.6,145.8 238.0,147.1 239.3,148.3 240.7,149.5 242.0,150.6 243.4,151.7 244.7,152.7 246.1,153.6 247.4,154.5 248.8,155.3 250.1,156.1 251.5,156.9 252.8,157.6 254.2,158.2 255.5,158.9 256.9,159.4 258.2,160.0 259.6,160.5 260.9,160.9 262.3,161.4 263.7,161.8 265.0,162.1 266.4,162.5 267.7,162.8 269.1,163.1 270.4,163.4 271.8,163.6 273.1,163.9 274.5,164.1 275.8,164.3 277.2,164.4 278.5,164.6 279.9,164.7 281.2,164.9 282.6,165.0 283.9,165.1 285.3,165.2 286.6,165.3 288.0,165.4 289.3,165.5 290.7,165.5 292.0,165.6 293.4,165.7 294.7,165.7 296.1,165.7 297.4,165.8 298.8,165.8 300.1,165.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"220.2\" y1=\"166.1\" x2=\"220.2\" y2=\"125.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"33.7\" y=\"46.7\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(Z ≤ 1.43) ≈ 0.9235</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is the complement \\(P(Z>1.43)\\). C uses a continuity correction (\\(x=37.5\\), \\(z=1.53\\)); the Extension 1 course normally approximates WITHOUT it. D has \\(z=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "You must justify the use of the normal approximation",
+              "note": "Justify: \\(np=30>5\\) and \\(nq=120>5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-e1-q12e",
+          "type": "mc",
+          "stem": "A restaurant knows from past experience that \\(27\\%\\) of customers will order a dessert after the main course. For next week, the restaurant has taken \\(288\\) customer bookings. Determine the probability that less than \\(100\\) will order dessert.",
+          "difficulty": "hard",
+          "options": [
+            "\\(0.998\\)",
+            "\\(0.498\\)",
+            "\\(0.502\\)",
+            "\\(0.002\\)"
+          ],
+          "answer": 0,
+          "hint": "The number ordering dessert is binomial (\\(n=288\\), \\(p=0.27\\)). Because \\(n\\) is large, approximate it with a NORMAL distribution with the same mean and standard deviation, standardise \\(100\\) to a \\(z\\)-score, and read the table (area from \\(0\\) to \\(z\\)).",
+          "steps": [
+            {
+              "explain": "Model: \\(X\\sim\\text{Bin}(288,\\,0.27)\\). Find the mean and standard deviation.",
+              "work": "\\(\\begin{aligned}\\mu&=np=288\\times0.27=77.76\\\\ \\sigma&=\\sqrt{np(1-p)}=\\sqrt{288\\times0.27\\times0.73}=\\sqrt{56.7648}\\approx7.534\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the normal approximation is sensible: \\(np=77.76\\) and \\(n(1-p)=210.24\\) are both large.",
+              "work": ""
+            },
+            {
+              "explain": "Standardise \\(x=100\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{100-77.76}{7.534}=\\dfrac{22.24}{7.534}\\approx2.95\\end{aligned}\\)"
+            },
+            {
+              "explain": "Table: area between \\(0\\) and \\(z=2.95\\) is \\(0.498\\). Add the left half (area \\(0.5\\)).",
+              "work": "\\(\\begin{aligned}P(X<100)&\\approx P(Z<2.95)\\\\ &=0.5+0.498=0.998\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"195.4\" x2=\"343.8\" y2=\"195.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"348.0,195.4 341.6,198.2 341.6,192.7\" fill=\"#1e293b\"/><line x1=\"161.4\" y1=\"216.0\" x2=\"161.4\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"161.4,16.0 164.1,22.4 158.7,22.4\" fill=\"#1e293b\"/><text x=\"348.0\" y=\"210.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"171.4\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"161.4\" y1=\"192.4\" x2=\"161.4\" y2=\"198.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"161.4\" y=\"211.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"271.2\" y1=\"192.4\" x2=\"271.2\" y2=\"198.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"271.2\" y=\"211.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.95</text><polygon points=\"31.2,195.4 31.2,195.1 34.2,195.0 37.2,194.9 40.2,194.8 43.2,194.6 46.2,194.3 49.2,194.0 52.2,193.6 55.2,193.1 58.2,192.5 61.2,191.8 64.2,190.9 67.2,189.9 70.2,188.7 73.2,187.2 76.2,185.5 79.2,183.5 82.2,181.3 85.2,178.7 88.2,175.7 91.2,172.4 94.2,168.7 97.2,164.6 100.2,160.1 103.2,155.2 106.2,150.0 109.2,144.4 112.2,138.4 115.2,132.2 118.2,125.8 121.2,119.2 124.2,112.5 127.2,105.8 130.2,99.3 133.2,92.9 136.2,86.7 139.2,81.0 142.2,75.8 145.2,71.1 148.2,67.0 151.2,63.7 154.2,61.2 157.2,59.5 160.2,58.7 163.2,58.8 166.2,59.8 169.2,61.6 172.2,64.3 175.2,67.7 178.2,71.9 181.2,76.6 184.2,82.0 187.2,87.8 190.2,94.0 193.2,100.4 196.2,107.0 199.2,113.7 202.2,120.4 205.2,126.9 208.2,133.3 211.2,139.5 214.2,145.4 217.2,150.9 220.2,156.1 223.2,160.9 226.2,165.4 229.2,169.4 232.2,173.0 235.2,176.3 238.2,179.1 241.2,181.7 244.2,183.9 247.2,185.8 250.2,187.5 253.2,188.9 256.2,190.1 259.2,191.1 262.2,191.9 265.2,192.6 268.2,193.2 271.2,193.7 271.2,195.4\" fill=\"#2563eb\" fill-opacity=\".18\"/><polygon points=\"161.4,195.4 161.4,58.6 162.8,58.7 164.1,59.0 165.5,59.5 166.9,60.1 168.3,61.0 169.6,62.0 171.0,63.1 172.4,64.5 173.7,66.0 175.1,67.6 176.5,69.5 177.9,71.4 179.2,73.5 180.6,75.7 182.0,78.1 183.3,80.5 184.7,83.0 186.1,85.7 187.5,88.4 188.8,91.2 190.2,94.1 191.6,97.0 193.0,100.0 194.3,103.0 195.7,106.0 197.1,109.0 198.4,112.1 199.8,115.2 201.2,118.2 202.6,121.2 203.9,124.3 205.3,127.2 206.7,130.2 208.0,133.1 209.4,136.0 210.8,138.8 212.2,141.5 213.5,144.2 214.9,146.8 216.3,149.3 217.7,151.8 219.0,154.2 220.4,156.5 221.8,158.8 223.1,160.9 224.5,163.0 225.9,165.0 227.3,166.9 228.6,168.7 230.0,170.4 231.4,172.1 232.7,173.7 234.1,175.2 235.5,176.6 236.9,177.9 238.2,179.2 239.6,180.4 241.0,181.5 242.3,182.6 243.7,183.6 245.1,184.5 246.5,185.4 247.8,186.2 249.2,187.0 250.6,187.7 252.0,188.4 253.3,189.0 254.7,189.5 256.1,190.1 257.4,190.5 258.8,191.0 260.2,191.4 261.6,191.8 262.9,192.1 264.3,192.4 265.7,192.7 267.0,193.0 268.4,193.2 269.8,193.5 271.2,193.7 271.2,195.4\" fill=\"#dc2626\" fill-opacity=\".25\"/><polyline points=\"27.4,195.2 29.3,195.2 31.3,195.1 33.2,195.1 35.1,195.0 37.0,194.9 38.9,194.8 40.8,194.7 42.7,194.6 44.6,194.4 46.5,194.3 48.4,194.1 50.3,193.8 52.2,193.6 54.1,193.3 56.0,192.9 58.0,192.6 59.9,192.1 61.8,191.6 63.7,191.1 65.6,190.5 67.5,189.8 69.4,189.0 71.3,188.1 73.2,187.2 75.1,186.1 77.0,185.0 78.9,183.7 80.8,182.3 82.7,180.8 84.7,179.1 86.6,177.3 88.5,175.4 90.4,173.3 92.3,171.1 94.2,168.7 96.1,166.1 98.0,163.4 99.9,160.5 101.8,157.5 103.7,154.3 105.6,150.9 107.5,147.5 109.4,143.8 111.3,140.1 113.3,136.2 115.2,132.2 117.1,128.2 119.0,124.0 120.9,119.8 122.8,115.6 124.7,111.3 126.6,107.1 128.5,102.9 130.4,98.7 132.3,94.6 134.2,90.6 136.1,86.8 138.0,83.1 140.0,79.6 141.9,76.3 143.8,73.2 145.7,70.3 147.6,67.8 149.5,65.5 151.4,63.5 153.3,61.8 155.2,60.5 157.1,59.5 159.0,58.9 160.9,58.7 162.8,58.8 164.7,59.2 166.7,60.0 168.6,61.2 170.5,62.7 172.4,64.5 174.3,66.6 176.2,69.0 178.1,71.7 180.0,74.7 181.9,77.9 183.8,81.4 185.7,85.0 187.6,88.7 189.5,92.7 191.4,96.7 193.3,100.8 195.3,105.0 197.2,109.3 199.1,113.5 201.0,117.7 202.9,122.0 204.8,126.1 206.7,130.2 208.6,134.3 210.5,138.2 212.4,142.0 214.3,145.7 216.2,149.3 218.1,152.7 220.0,155.9 222.0,159.0 223.9,162.0 225.8,164.8 227.7,167.4 229.6,169.9 231.5,172.2 233.4,174.4 235.3,176.4 237.2,178.3 239.1,180.0 241.0,181.6 242.9,183.0 244.8,184.4 246.7,185.6 248.7,186.7 250.6,187.7 252.5,188.6 254.4,189.4 256.3,190.1 258.2,190.8 260.1,191.4 262.0,191.9 263.9,192.4 265.8,192.8 267.7,193.1 269.6,193.4 271.5,193.7 273.4,194.0 275.3,194.2 277.3,194.4 279.2,194.5 281.1,194.7 283.0,194.8 284.9,194.9 286.8,195.0 288.7,195.0 290.6,195.1 292.5,195.2 294.4,195.2 296.3,195.2 298.2,195.3 300.1,195.3 302.0,195.3 304.0,195.3 305.9,195.4 307.8,195.4 309.7,195.4 311.6,195.4 313.5,195.4 315.4,195.4 317.3,195.4 319.2,195.4 321.1,195.4 323.0,195.4 324.9,195.4 326.8,195.4 328.7,195.4 330.7,195.4 332.6,195.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"271.2\" y1=\"195.4\" x2=\"271.2\" y2=\"193.7\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"200.5\" y=\"161.1\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.498</text><text x=\"122.3\" y=\"161.1\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"299.1\" y=\"154.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(Z < 2.95)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(0.498\\)) is only the table area (it forgets the \\(0.5\\) to the left of the mean). C (\\(0.502\\)) is \\(1-0.498\\), the upper tail with the wrong half. D (\\(0.002\\)) is \\(P(Z>2.95)\\), the opposite tail.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "less than \\(100\\)",
+              "note": "Standardise \\(100\\): \\(z=\\dfrac{100-\\mu}{\\sigma}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2021-e1-q12ciii",
+          "type": "mc",
+          "stem": "The probability that a certain drug cures a disease is \\(0.8\\). The drug is administered to \\(10\\,000\\) patients. Let \\(X\\) be the binomial random variable representing the number of patients cured, with \\(E(X)=8000\\) and standard deviation \\(40\\). Use a normal approximation to find the probability that \\(X\\) is less than \\(8040\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(0.16\\)",
+            "\\(0.34\\)",
+            "\\(0.68\\)",
+            "\\(0.84\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the z-score \\(z=\\dfrac{x-\\mu}{\\sigma}\\) of 8040. Then use the 68–95–99.7 rule: \\(P(Z<1)=0.5+0.34\\).",
+          "steps": [
+            {
+              "explain": "With 10 000 trials the binomial is very close to a normal distribution with <span style=\"color:#047857;font-weight:700\">mean \\(\\mu=8000\\)</span> and <span style=\"color:#2563eb;font-weight:700\">standard deviation \\(\\sigma=40\\)</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Convert 8040 to a z-score: how many standard deviations above the mean is it?",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{8040-8000}{40}=\\dfrac{40}{40}=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "So we need \\(P(Z<1)\\): the whole LEFT half (0.5) plus the part between the mean and one standard deviation above it. By the 68% rule, \\(\\mu\\) to \\(\\mu+\\sigma\\) holds about \\(\\dfrac{68}{2}=34\\%\\).",
+              "work": "\\(\\begin{aligned}P(Z<1)&=0.5+0.34=0.84\\end{aligned}\\)"
+            },
+            {
+              "explain": "Shaded in orange on the bell curve, the area to the left of \\(x=8040\\) is about \\(0.84\\).",
+              "work": "\\(\\begin{aligned}P(X<8040)&\\approx0.84\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"207.0\" x2=\"323.8\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,207.0 321.6,209.7 321.6,204.3\" fill=\"#1e293b\"/><line x1=\"-8401.4\" y1=\"242.0\" x2=\"-8401.4\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"-8401.4,10.0 -8398.7,16.4 -8404.2,16.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"222.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"-8391.4\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"20.0\" y1=\"207.0\" x2=\"323.8\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,207.0 321.6,209.7 321.6,204.3\" fill=\"#1e293b\"/><line x1=\"-8401.4\" y1=\"242.0\" x2=\"-8401.4\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"-8401.4,10.0 -8398.7,16.4 -8404.2,16.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"222.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"-8391.4\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><polygon points=\"41.4,207.0 41.4,205.1 43.6,204.8 45.7,204.4 47.9,204.0 50.0,203.5 52.1,203.0 54.3,202.4 56.4,201.8 58.6,201.1 60.7,200.2 62.9,199.3 65.0,198.3 67.1,197.2 69.3,196.0 71.4,194.6 73.6,193.1 75.7,191.5 77.9,189.7 80.0,187.8 82.1,185.7 84.3,183.4 86.4,180.9 88.6,178.3 90.7,175.5 92.9,172.5 95.0,169.3 97.1,165.9 99.3,162.3 101.4,158.5 103.6,154.5 105.7,150.3 107.9,146.0 110.0,141.5 112.1,136.8 114.3,132.0 116.4,127.1 118.6,122.0 120.7,116.9 122.9,111.7 125.0,106.4 127.1,101.1 129.3,95.8 131.4,90.6 133.6,85.4 135.7,80.3 137.9,75.3 140.0,70.4 142.1,65.7 144.3,61.2 146.4,57.0 148.6,53.0 150.7,49.3 152.9,45.9 155.0,42.8 157.1,40.1 159.3,37.8 161.4,35.9 163.6,34.4 165.7,33.3 167.9,32.7 170.0,32.5 172.1,32.7 174.3,33.3 176.4,34.4 178.6,35.9 180.7,37.8 182.9,40.1 185.0,42.8 187.1,45.9 189.3,49.3 191.4,53.0 193.6,57.0 195.7,61.2 197.9,65.7 200.0,70.4 202.1,75.3 204.3,80.3 206.4,85.4 208.6,90.6 210.7,95.8 212.9,101.1 212.9,207.0\" fill=\"#d97706\" fill-opacity=\"0.45\" stroke=\"none\" stroke-width=\"1.5\"/><polyline points=\"20.0,206.6 21.0,206.6 22.0,206.6 23.0,206.5 24.0,206.5 25.0,206.4 26.0,206.4 27.0,206.3 28.0,206.3 29.0,206.2 30.0,206.2 31.0,206.1 32.0,206.0 33.0,205.9 34.0,205.9 35.0,205.8 36.0,205.7 37.0,205.6 38.0,205.5 39.0,205.4 40.0,205.2 41.0,205.1 42.0,205.0 43.0,204.8 44.0,204.7 45.0,204.5 46.0,204.3 47.0,204.2 48.0,204.0 49.0,203.8 50.0,203.5 51.0,203.3 52.0,203.1 53.0,202.8 54.0,202.5 55.0,202.2 56.0,201.9 57.0,201.6 58.0,201.3 59.0,200.9 60.0,200.5 61.0,200.1 62.0,199.7 63.0,199.3 64.0,198.8 65.0,198.3 66.0,197.8 67.0,197.3 68.0,196.7 69.0,196.1 70.0,195.5 71.0,194.9 72.0,194.2 73.0,193.5 74.0,192.8 75.0,192.0 76.0,191.3 77.0,190.4 78.0,189.6 79.0,188.7 80.0,187.8 81.0,186.8 82.0,185.8 83.0,184.8 84.0,183.7 85.0,182.6 86.0,181.4 87.0,180.2 88.0,179.0 89.0,177.7 90.0,176.4 91.0,175.1 92.0,173.7 93.0,172.3 94.0,170.8 95.0,169.3 96.0,167.7 97.0,166.1 98.0,164.4 99.0,162.7 100.0,161.0 101.0,159.2 102.0,157.4 103.0,155.6 104.0,153.7 105.0,151.7 106.0,149.8 107.0,147.8 108.0,145.7 109.0,143.6 110.0,141.5 111.0,139.3 112.0,137.1 113.0,134.9 114.0,132.7 115.0,130.4 116.0,128.1 117.0,125.8 118.0,123.4 119.0,121.0 120.0,118.6 121.0,116.2 122.0,113.8 123.0,111.3 124.0,108.9 125.0,106.4 126.0,104.0 127.0,101.5 128.0,99.0 129.0,96.6 130.0,94.1 131.0,91.6 132.0,89.2 133.0,86.8 134.0,84.3 135.0,82.0 136.0,79.6 137.0,77.2 138.0,74.9 139.0,72.6 140.0,70.4 141.0,68.2 142.0,66.0 143.0,63.9 144.0,61.8 145.0,59.8 146.0,57.8 147.0,55.9 148.0,54.0 149.0,52.2 150.0,50.5 151.0,48.8 152.0,47.2 153.0,45.7 154.0,44.2 155.0,42.8 156.0,41.5 157.0,40.3 158.0,39.2 159.0,38.1 160.0,37.1 161.0,36.3 162.0,35.5 163.0,34.8 164.0,34.2 165.0,33.6 166.0,33.2 167.0,32.9 168.0,32.7 169.0,32.5 170.0,32.5 171.0,32.5 172.0,32.7 173.0,32.9 174.0,33.2 175.0,33.6 176.0,34.2 177.0,34.8 178.0,35.5 179.0,36.3 180.0,37.1 181.0,38.1 182.0,39.2 183.0,40.3 184.0,41.5 185.0,42.8 186.0,44.2 187.0,45.7 188.0,47.2 189.0,48.8 190.0,50.5 191.0,52.2 192.0,54.0 193.0,55.9 194.0,57.8 195.0,59.8 196.0,61.8 197.0,63.9 198.0,66.0 199.0,68.2 200.0,70.4 201.0,72.6 202.0,74.9 203.0,77.2 204.0,79.6 205.0,82.0 206.0,84.3 207.0,86.8 208.0,89.2 209.0,91.6 210.0,94.1 211.0,96.6 212.0,99.0 213.0,101.5 214.0,104.0 215.0,106.4 216.0,108.9 217.0,111.3 218.0,113.8 219.0,116.2 220.0,118.6 221.0,121.0 222.0,123.4 223.0,125.8 224.0,128.1 225.0,130.4 226.0,132.7 227.0,134.9 228.0,137.1 229.0,139.3 230.0,141.5 231.0,143.6 232.0,145.7 233.0,147.8 234.0,149.8 235.0,151.7 236.0,153.7 237.0,155.6 238.0,157.4 239.0,159.2 240.0,161.0 241.0,162.7 242.0,164.4 243.0,166.1 244.0,167.7 245.0,169.3 246.0,170.8 247.0,172.3 248.0,173.7 249.0,175.1 250.0,176.4 251.0,177.7 252.0,179.0 253.0,180.2 254.0,181.4 255.0,182.6 256.0,183.7 257.0,184.8 258.0,185.8 259.0,186.8 260.0,187.8 261.0,188.7 262.0,189.6 263.0,190.4 264.0,191.3 265.0,192.0 266.0,192.8 267.0,193.5 268.0,194.2 269.0,194.9 270.0,195.5 271.0,196.1 272.0,196.7 273.0,197.3 274.0,197.8 275.0,198.3 276.0,198.8 277.0,199.3 278.0,199.7 279.0,200.1 280.0,200.5 281.0,200.9 282.0,201.3 283.0,201.6 284.0,201.9 285.0,202.2 286.0,202.5 287.0,202.8 288.0,203.1 289.0,203.3 290.0,203.5 291.0,203.8 292.0,204.0 293.0,204.2 294.0,204.3 295.0,204.5 296.0,204.7 297.0,204.8 298.0,205.0 299.0,205.1 300.0,205.2 301.0,205.4 302.0,205.5 303.0,205.6 304.0,205.7 305.0,205.8 306.0,205.9 307.0,205.9 308.0,206.0 309.0,206.1 310.0,206.2 311.0,206.2 312.0,206.3 313.0,206.3 314.0,206.4 315.0,206.4 316.0,206.5 317.0,206.5 318.0,206.6 319.0,206.6 320.0,206.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"127.1\" y1=\"204.0\" x2=\"127.1\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"127.1\" y=\"224.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7960</text><line x1=\"170.0\" y1=\"204.0\" x2=\"170.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"224.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8000</text><line x1=\"212.9\" y1=\"204.0\" x2=\"212.9\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"212.9\" y=\"224.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8040</text><line x1=\"255.7\" y1=\"204.0\" x2=\"255.7\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"255.7\" y=\"224.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8080</text><line x1=\"212.9\" y1=\"207.0\" x2=\"212.9\" y2=\"101.1\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"207.0\" x2=\"170.0\" y2=\"32.5\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"68.2\" y=\"133.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X < 8040)</text><text x=\"68.2\" y=\"149.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≈ 0.84</text><text x=\"314.6\" y=\"40.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean 8000, σ = 40</text><text x=\"314.6\" y=\"56.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8040 is z = 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A (0.16) is the right tail, \\(P(Z>1)\\). B (0.34) is only the slice between the mean and 8040. C (0.68) is the area within one standard deviation on BOTH sides of the mean.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal approximation",
+              "note": "\\(z=\\dfrac{8040-8000}{40}=1\\); \\(P(Z<1)\\approx0.84\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2021 Year 12 Mathematics Extension 1 Alternative HSC Trial Examination",
+            "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        }
+      ]
+    }
+  ]
+}

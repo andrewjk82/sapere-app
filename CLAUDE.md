@@ -114,6 +114,20 @@ skill from the batch (or ask if the requested topic is mostly such skills).
 Pre-2026-07-30 generated questions with other types are grandfathered in —
 only touch them if the user explicitly asks.
 
+## Show that / Prove / Sketch-graph questions stay `review`, not MC (2026-12-03)
+
+Standing rule for every question you add or edit from exam papers, never needs to be repeated. The
+teacher grades these by hand, so do NOT force them into multiple choice:
+
+- "Show that…", "Prove…", "Explain why…", "Verify…" and "Sketch / Draw the graph…" questions → `type: 'review'`.
+  Keep the stem word-for-word (no trailing "Which working is correct?"), put the model answer
+  in `answer` (string), no `options`.
+- Still fill the detailed step-by-step `steps` (with highlighted step figures), `hint` and `keyPoints`.
+  Don't add "Why not the others" steps (there are no options).
+- Everything else stays multiple choice as before.
+- 2026-12-03: all 475 earlier "Show that/Prove" working-choice MCs were converted to `review`
+  (one unresolved one, `y11e1-4c-q16a`, stays `mc`).
+
 ## Corpus-generated geometry/mensuration questions need an SVG diagram (2026-07-30)
 
 Any corpus-generated question involving a shape or solid (composite area,
@@ -245,6 +259,109 @@ one page — so it can be handed to students on its own. Build scripts add it af
   `y7-5.json` is "Chapter 6: An introduction to geometry"; `y7-8.json` is "Chapter 9: Measurement").
   File numbers do not always match — if "ChN" maps to two different files, ask which one before building.
 
+## Never leak the answer in a question's figure (2026-11-04)
+
+A question's own `figure` (stem-level, or a multipart part's `figure`) must show **only what the
+question gives** — never the answer: no intersection points/“Solution: x = …” badges, no completed
+sketch for a “Sketch…” part, no highlighted result. Answer-bearing diagrams belong in
+`steps[].figure`. Red flag: a part's `figure.svg` byte-identical to one of its own `steps[].figure.svg`.
+(Incident: `y11a-4-excel-further-q12i/ii` showed the solved graph above the options.)
+
+## Fractions in questions must be full-size stacked fractions (2026-11-16)
+
+Applies to every question you add or edit — stem, options, hint, model answer, every step. Standing
+rule, never needs to be repeated. (Incident: the whole `ch13ext2` exam set shipped with tiny or slash
+fractions that teachers read as "broken LaTeX".)
+
+- Always `\dfrac{a}{b}`. Never `\tfrac`, never a bare `\frac` outside an exponent/subscript/limit.
+- Never a slash fraction in math: `\pi/4`, `p/q`, `m/(m+n)`, `1/2` → `\dfrac{\pi}{4}` etc.
+- Exponents and integral limits use a stacked `\frac`, never a slash: `e^{\frac{\pi}{3}i}` (not
+  `e^{i\pi/3}`), `2^{\frac{k}{2}}`, `\int_0^{\frac{\pi}{4}}`.
+- Brackets around a fraction are `\left( \right)`, not plain `( )`.
+- No maths as plain text or unicode (`cos4θ`, `3²`, `√5/2`, `22/7`) — wrap in `\( \)`.
+- Before finishing, run `node tools/content/lintQuestion.mjs content/chapters/<file>.json '<id regex>'`
+  — it flags all of the above — and fix every fraction warning on the questions you touched.
+
+## Figures in added questions: vector SVG, clean and faithful (2026-11-17)
+
+Standing rule for EVERY question you add or edit, never needs to be repeated. If the source (PDF, screenshot,
+book page) has a figure, graph, table or diagram, store it as a **vector SVG** (`figure.svg`, `steps[].figure`),
+never a raster image, and make it **clean and good-looking**:
+
+- Reproduce the original exactly (shapes, labels, proportions) by HAND-DRAWING the geometry as SVG (`<line>/<path>/<polyline>/<text>`,
+  graphs plotted from a function). NEVER ship auto-traced/OpenCV-contour output (`fill-rule="evenodd"` ink blobs) or `<image>` — see the 11-18 rule below.
+- Tidy rendering: non-square `viewBox` sized to the content, `width="100%" height="auto"`, `max-width` >= 312px,
+  crisp strokes, no white label boxes sitting on lines, labels never overlapping lines or other labels, no scan noise.
+- Question figure shows only what the question GIVES (never the answer — see the answer-leak rule above).
+- Solution steps get their own highlighted figure (sides/angles/regions in colour, labelled) — never identical to the
+  question figure.
+- Text-only options cannot render figures: put option graphics into ONE labelled A-D figure on the question and keep text options "A"…"D".
+- Check the result by rendering it (Playwright screenshot) before committing.
+
+## Figures from exam papers: faithful clean SVG, angle labels between the segments (2026-11-18)
+
+Applies whenever you add or edit a figure. Standing rule, never needs to be repeated.
+(Incident: `abbotsleigh2024-y11a-q31` bearing figure had 036°/156° labels sitting on the lines and arcs
+that were not between the two segments; `wghs2015-y10`/`abbotsleigh2024` figures were auto-traced blobs.)
+
+- Re-draw the original paper's figure by hand as clean SVG (view the source PDF page). Never ship an
+  auto-traced/vectorised image. Keep the original's layout, labels, tick marks, "NOT TO SCALE".
+- A question's own figure shows only what the paper gives. Answer marks (filled values, angles you
+  derived, highlights) go in `steps[].figure` only. Never reuse the stem figure unchanged as a step figure.
+- Angles: draw an arc between the two segments; put the label **inside that wedge** (on the bisector,
+  radius beyond the arc). Check by code that the label box clears both segments by >1px (assert), then
+  render and look. Bearings: arc clockwise from the north line. Side-length labels sit outside the side
+  (inside the triangle when a north line or arcs occupy the outside).
+- **Trace-ban (2026-11-18, Barker 2023 incident):** the user asked for clean SVG and traced blobs (pixel-noisy axes, dotted curves, ragged text) were shipped anyway.
+  Before committing ANY figure: render it (Playwright), look at it, and run `grep -c 'fill-rule=\\"evenodd' content/chapters/<file>.json` on the file you touched — must be 0
+  for your new ids. Graphs = plot from a function with grid, ticks, axis arrows; geometry = coordinates computed from the real lengths/angles.
+  Applies to question figures, option-graph figures AND step figures. If you cannot hand-draw one, say so — do not trace it.
+- **No label may touch a curve, line, axis, dot or another label (2026-11-18, Q15c graph incident: `A`, `P(x)`, axis ticks sat on curves).**
+  Every label (point names, curve names, tick numbers, side lengths, angles) is placed by a collision check, not by eye: candidate positions around the
+  anchor, pick the first whose bbox is >3px clear of ALL drawn geometry and earlier labels; if none fits, move/shrink the label or enlarge the figure — never
+  accept an overlap. `tools/content/svgplot.py` `plot()` does this for function graphs (`pts`, `tags`); mimic it for geometry. Always include the
+  extra lines you draw (tangents, AB, highlights) as obstacles. Then render and look at every figure before committing.
+- **Vector/arrow labels sit on their own arrow (2026-11-25, `fortst2020-e1-q13dii` incident: `a` floated far from its arrow).**
+  Place each arrow's label at the arrow's midpoint, offset ~10-14px perpendicular to the shaft (on the side away from other
+  lines), never near the head/vertex or another arrow. Check by code: label centre within ~16px of its own shaft and farther
+  from every other shaft; then render and look. Same for side-length/angle/point labels: each label must be visibly attached to the one thing it names.
+- `width="100%"` + `style="max-width:Npx"`, text with a white halo, no label overlapping a line or another label.
+
+## New past paper → record its printed marks too (2026-12-16)
+
+When you add a past paper to the bank, its printed marks go in with it, in the same commit. Standing rule, never needs
+to be repeated; no one has to ask. (The class marking screen scores a paper from these marks.)
+
+1. `npm run content:papers` — the paper must be listed. A new id shape needs one line in `PAPERS` in `tools/content/papers.mjs`.
+2. `npm run content:paper-marks -- <paperId>` — prints the question labels that need a mark.
+   Labels shown as `pa:12` name the section; write them the same way in `--marks`.
+3. Read the marks off the paper itself (right-hand column, "(2 marks)", "[2]"). Open the page and look; do not trust text
+   extraction alone. Include every part on the paper, also parts not added to the bank.
+4. `npm run content:paper-marks -- <paperId> --total <cover total> --marks '{"1":1,"11ai":2,"11b":3}'` — saves only if every
+   bank question has a mark and the sum equals the cover total.
+5. Never guess or split a mark. If it cannot be read, or the bank splits a question the paper marks as one:
+   `npm run content:paper-marks -- <paperId> --skip "reason"`.
+6. Commit `tools/content/paper-marks.json` and `paper-marks-status.json` with the questions. `npm run content:validate` lists any
+   paper still without marks: that list must be empty before you push.
+
+Adding more questions to a paper that already has marks: run `npm run content:paper-marks` again; it reports labels with no mark.
+
+## New group papers → add the file name to the paper library (2026-12-19)
+
+Standing rule, never needs to be repeated. Whenever you create a paper / worksheet / question set the teacher will give a
+group (test papers, "Hard35", "Common Mistakes" sets, ...), add its NAS file name (no extension) in the same task:
+`npm run papers:add -- "<file name>" ...`. That list (`src/data/paperLibrary.js`) feeds the "Give papers" picker on the
+Students-tab group cards, which marks a paper "Given" once it is in any lesson's `papersCovered`. The teacher uploads the file
+to the NAS under exactly that name. Never include solution files.
+
+## Test papers (시험지) — standard Secret Study format (2026-11-22)
+
+When the user asks for a test paper for any year ("Y8 시험지 만들어줘"), follow
+`.agents/skills/sapere-test-paper/SKILL.md` and build with `tools/test-paper/build.py`. Standing
+format, never needs to be repeated: two papers (A = real bank questions, B = a little harder) + answer
+keys, 60 min, 10 MC + 40 written parts, cover page with the Secret Study logo, questions from page 2,
+ruled working space; each paper = questions → detailed worked solutions → one-page quick summary last; no separate student copy (teacher prints the question pages). Only content students have learned, natural wording, every answer re-computed.
+
 ## Question DNA reasoning-blueprint authoring
 
 See the `sapere-question-dna` skill (`.agents/skills/sapere-question-dna/SKILL.md`)
@@ -252,3 +369,9 @@ for the full standing rules on authoring/extending/reviewing the
 reasoning-blueprint layer (DNA-generic warmup pools + question-specific
 pre-steps) — kept as a skill rather than inline here since it only
 applies to that specific workflow.
+
+## Response style
+
+Reply in the most concise form possible. Skip pleasantries, preambles, and recaps of the user's question. No phrases like "I'd be happy to", "Great question", or "Let me explain".
+
+Drop articles and filler words wherever the meaning stays clear. Prefer short declarative sentences. If a tool call is needed, run it first and show only the result. Do not narrate steps.

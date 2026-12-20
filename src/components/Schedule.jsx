@@ -1,21 +1,29 @@
+import { notifyHomework } from '../utils/notifyHomework';
+import { subscribeScheduleSessions } from '../services/teacherSessions';
 import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react';
-import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, X, Save, Check, List, BookOpen } from 'lucide-react';
+import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, RotateCcw, X, Save, Check, List, BookOpen, PenLine } from 'lucide-react';
 import { db } from '../firebase/config';
-import { collection, query, where, onSnapshot, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
+import { collection, query, where, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
+import { makeupAndNotify } from '../services/makeupService';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
 import { normalizeExamEntry, formatExamTime } from '../utils/examCountdown';
-import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { localCache } from '../services/localCacheService';
-import { getCachedSessions, setCachedSessions } from '../utils/sessionsCache';
+import { getCachedSessions } from '../utils/sessionsCache';
+import { subscribeStudentSessions, fetchStudentSessionsRange, sessionWindowStart } from '../services/studentSessionsService';
 import ScheduleLessonModal from './ScheduleLessonModal';
 import LessonTopicPicker from './schedule/LessonTopicPicker';
 import LessonWorkspace from './LessonWorkspace';
+import HomeworkRedo from './homework/HomeworkRedo';
+import { toHistoryRow, topicHomeworkStates } from '../utils/homeworkTopicHistory';
+import { loadOlderHomeworkRows } from '../services/homeworkTopicHistoryService';
+import { mistakesForLesson, MISTAKES_REVIEWED_FIELD } from '../utils/lessonMistakes';
+import { getStudentDisplayYear, getAssignedCurriculumTopics } from '../utils/curriculumTopicOptions';
 import {
-  groupMeta, findPreviousCoveredSession, findNextTopic, splitHomeworkExtra, composeHomework,
+  findPreviousCoveredSession, findNextTopic, splitHomeworkExtra, composeHomework,
 } from '../utils/lessonTopics';
 
 const TIME_OPTIONS = [
@@ -111,7 +119,8 @@ const buildSessionUpdatePayload = (editData) => ({
   notes: editData.notes || '',
   // Covered topics are the homework; the saved text (emails, weekly report)
   // is those topic lines plus the teacher's optional extra note.
-  homework: composeHomework(Array.isArray(editData.learnedTopics) ? editData.learnedTopics : [], editData.homeworkExtra),
+  // A homework the teacher deleted stays deleted when the lesson is saved again (topics would otherwise rebuild it).
+  homework: editData.homeworkDeleted ? '' : composeHomework(Array.isArray(editData.learnedTopics) ? editData.learnedTopics : [], editData.homeworkExtra),
   isHomeworkCompleted: Boolean(editData.isHomeworkCompleted),
   attendance: editData.attendance || '',
   homeworkScore: editData.homeworkScore === '' ? null : Number(editData.homeworkScore),
@@ -135,6 +144,21 @@ const getNextStudentSessionDate = (sessionDocs, studentId, afterDate, dateShiftD
   return nextSession ? addDaysToDateKey(nextSession.date, dateShiftDays) : '';
 };
 
+// On an iPad (or any flaky connection) a Firestore read/write can wait forever for the server. Reads give up after
+// `ms`; a write that is not acknowledged in time stays queued on the device (Firestore keeps it and sends it when the
+// connection returns), so the screen reports it instead of sitting on "Saving..." (2026-11).
+const READ_TIMEOUT_MS = 8000;
+const WRITE_ACK_MS = 10000;
+const readWithin = (promise, ms = READ_TIMEOUT_MS) => Promise.race([
+  promise,
+  new Promise((_, reject) => { setTimeout(() => reject(new Error('read timed out')), ms); }),
+]);
+const QUEUED = Symbol('queued');
+const writeWithin = (promise, ms = WRITE_ACK_MS) => Promise.race([
+  promise,
+  new Promise((resolve) => { setTimeout(() => resolve(QUEUED), ms); }),
+]);
+
 const getDateShiftDays = (fromDateKey, toDateKey) => {
   const fromDate = new Date(`${fromDateKey}T12:00:00`);
   const toDate = new Date(`${toDateKey}T12:00:00`);
@@ -148,85 +172,6 @@ const stripHtml = (value = '') => String(value).replace(/[<>&]/g, (char) => ({
   '&': '&amp;'
 }[char]));
 
-const getStudentDisplayYear = (student = {}) => {
-  const years = Array.isArray(student.assignedYear) ? student.assignedYear : [student.assignedYear || student.year || student.level];
-  return years.find(year => typeof year === 'string' && year.startsWith('Year ')) || 'Year 11';
-};
-
-// Chapters the student's year(s)/course(s) cover, each tagged with its group
-// (one year, or year + course for Years 11–12) so the topic picker can tab by it.
-const getStudentCurriculumChapters = (student = {}) => {
-  const years = Array.isArray(student.assignedYear) ? student.assignedYear : [student.assignedYear || student.year || student.level || 'Year 11'];
-  const courses = Array.isArray(student.assignedCourse) ? student.assignedCourse : [student.assignedCourse || student.course || 'Advanced'];
-  const chapters = [];
-
-  years.forEach((year) => {
-    const yearData = CURRICULUM_DATA[year];
-    if (!yearData) return;
-    if (Array.isArray(yearData)) {
-      yearData.forEach((chapter) => chapters.push({ chapter, meta: groupMeta(year) }));
-      return;
-    }
-    let added = 0;
-    courses.forEach((course) => {
-      if (!Array.isArray(yearData[course])) return;
-      yearData[course].forEach((chapter) => chapters.push({ chapter, meta: groupMeta(year, course) }));
-      added += 1;
-    });
-    if (added === 0) {
-      const [firstCourse, firstChapters] = Object.entries(yearData).find(([, v]) => Array.isArray(v)) || [];
-      if (firstChapters) firstChapters.forEach((chapter) => chapters.push({ chapter, meta: groupMeta(year, firstCourse) }));
-    }
-  });
-
-  const seen = new Set();
-  return chapters.filter(({ chapter }) => {
-    if (!chapter?.id || seen.has(chapter.id)) return false;
-    seen.add(chapter.id);
-    return true;
-  });
-};
-
-const getAssignedCurriculumTopics = (student = {}) => {
-  const assignedIds = new Set(Array.isArray(student.assignedChapters) ? student.assignedChapters : []);
-  const completedIds = new Set(Array.isArray(student.completedChapters) ? student.completedChapters : []);
-  const chapters = getStudentCurriculumChapters(student);
-  const items = [];
-
-  chapters.forEach(({ chapter, meta }) => {
-    if (Array.isArray(chapter.topics) && chapter.topics.length > 0) {
-      chapter.topics.forEach((topic) => {
-        const isAssigned = assignedIds.has(topic.id) || assignedIds.has(chapter.id);
-        const isCompleted = completedIds.has(topic.id) || completedIds.has(chapter.id);
-        if (assignedIds.size > 0 && !isAssigned && !isCompleted) return;
-        items.push({
-          id: topic.id,
-          label: `${topic.code ? `${topic.code} · ` : ''}${topic.group ? `${topic.group}: ` : ''}${topic.title}`,
-          chapterTitle: chapter.title,
-          completed: completedIds.has(topic.id),
-          chapterId: chapter.id,
-          code: topic.code || '',
-          title: `${topic.group ? `${topic.group}: ` : ''}${topic.title}`,
-          ...meta,
-        });
-      });
-      return;
-    }
-    if (assignedIds.size === 0 || assignedIds.has(chapter.id) || completedIds.has(chapter.id)) {
-      items.push({
-        id: chapter.id,
-        label: chapter.title,
-        chapterTitle: chapter.title,
-        completed: completedIds.has(chapter.id),
-        chapterId: chapter.id,
-        title: chapter.title,
-        ...meta,
-      });
-    }
-  });
-
-  return items;
-};
 
 const formatLearnedTopics = (topics = []) => topics
   .map(topic => topic?.label || topic?.title || topic?.id)
@@ -285,6 +230,8 @@ const Schedule = ({ students = [] }) => {
   }, [isAdmin, profile?.studySubjectExamDates]);
   const [selectedSession, setSelectedSession] = useState(null);
   const [lessonSession, setLessonSession] = useState(null);   // the lesson screen (PDF + notes) for this session
+  // "Check the mistake": earlier homework's ✗ / ½ questions, redone together in this lesson.
+  const [mistakeReview, setMistakeReview] = useState(null);   // { item, studentId, studentName }
   // The red "now" line on today's column: moves once a minute.
   const [nowTick, setNowTick] = useState(() => new Date());
   useEffect(() => {
@@ -298,6 +245,10 @@ const Schedule = ({ students = [] }) => {
   const [isSaving, setIsSaving] = useState(false);
   const [currentDate, setCurrentDate] = useState(new Date());
   const gridBodyRef = useRef(null);
+  // Student view: the shared listener covers the last ~90 days + upcoming lessons; weeks the student scrolls back
+  // to before that are read once on demand and merged in (keyed by week start).
+  const studentWindowDocsRef = useRef([]);
+  const olderStudentWeeksRef = useRef(new Map()); // weekStart → sessions[] (null while loading)
   const [slotH, setSlotH] = useState(DEFAULT_SLOT_H);
   const [editData, setEditData] = useState({
     notes: '',
@@ -368,20 +319,11 @@ const Schedule = ({ students = [] }) => {
       if (cancelled || document.visibilityState === 'hidden') return;
 
       if (isAdmin) {
-        const { startDate, endDate } = getAdminScheduleWindow();
-        const q = query(
-          collection(db, 'sessions'),
-          where('date', '>=', startDate),
-          where('date', '<=', endDate)
-        );
-        unsub1 = onSnapshot(q, (snap) => {
-          const docs = sortSessions(snap.docs.map(d => ({ id: d.id, ...d.data() })));
-          setSessions(docs);
+        // Shared with the Class page (services/teacherSessions).
+        unsub1 = subscribeScheduleSessions(({ docs }) => {
+          setSessions(sortSessions([...docs]));
           setLoading(false);
-        }, (err) => {
-          console.error('Firestore error:', err);
-          setLoading(false);
-        });
+        }, () => setLoading(false));
       } else {
         const cached = getCachedSessions(user.uid);
         if (cached?.sessions?.length) {
@@ -389,12 +331,14 @@ const Schedule = ({ students = [] }) => {
           setLoading(false);
         }
 
-        const qId = query(collection(db, 'sessions'), where('studentId', '==', user.uid));
-        unsub1 = onSnapshot(qId, (snap) => {
-          const docs = sortSessions(snap.docs.map(d => ({ id: d.id, ...d.data() })));
-          setSessions(docs);
+        // Shared, date-windowed listener (services/studentSessionsService) — it also refreshes the sessions cache.
+        unsub1 = subscribeStudentSessions(user.uid, (docs) => {
+          studentWindowDocsRef.current = docs;
+          const byId = new Map();
+          olderStudentWeeksRef.current.forEach((week) => (week || []).forEach((d) => byId.set(d.id, d)));
+          docs.forEach((d) => byId.set(d.id, d));
+          setSessions(sortSessions([...byId.values()]));
           setLoading(false);
-          setCachedSessions(user.uid, docs);
         }, (err) => {
           console.error('Firestore session query error:', err);
           setLoading(false);
@@ -419,6 +363,32 @@ const Schedule = ({ students = [] }) => {
       unsub1();
     };
   }, [user?.uid, isAdmin]);
+
+  // From the sessions already loaded (homeworkMarks) — no extra reads.
+  const selectedStudents = useMemo(() => {
+    if (!selectedSession) return [];
+    const list = selectedSession.isGroupedClass
+      ? (selectedSession.groupStudents || []).map((g) => ({ studentId: g.studentId, studentName: g.studentName }))
+      : [{ studentId: selectedSession.studentId, studentName: selectedSession.studentName }];
+    return list.filter((s, i, all) => s.studentId && all.findIndex((o) => o.studentId === s.studentId) === i);
+  }, [selectedSession]);
+  const selectedMistakes = useMemo(() => (
+    isAdmin && selectedSession
+      ? selectedStudents.flatMap(({ studentId, studentName }) => mistakesForLesson(sessions, { studentId, lessonDate: selectedSession.date })
+        .map((item) => ({ item, studentId, studentName })))
+      : []
+  ), [isAdmin, selectedSession, selectedStudents, sessions]);
+
+  // One write, on that homework's own session: the live session listener then hides the button on every device.
+  const markMistakesDone = async ({ item }) => {
+    try {
+      await updateDoc(doc(db, 'sessions', item.sessionId), { [MISTAKES_REVIEWED_FIELD]: new Date().toISOString() });
+      setMistakeReview(null);
+    } catch (err) {
+      console.error(err);
+      showToast('Could not save. Try again.', 'error');
+    }
+  };
 
   // ── Helpers ────────────────────────────────────────────────────────────────
   const handleOpenDetails = (session) => {
@@ -449,6 +419,7 @@ const Schedule = ({ students = [] }) => {
     setEditData({
       notes: session.notes || '',
       homeworkExtra: splitHomeworkExtra(session.homework, Array.isArray(session.learnedTopics) ? session.learnedTopics : []),
+      homeworkDeleted: session.homeworkStatus === 'deleted',
       isHomeworkCompleted: session.isHomeworkCompleted || false,
       attendance: session.attendance || '',
       homeworkScore: session.homeworkScore ?? '',
@@ -478,6 +449,28 @@ const Schedule = ({ students = [] }) => {
     return prev ? findNextTopic(curriculumTopicOptions, prev.learnedTopics, picked) : null;
   }, [selectedSession, sessions, curriculumTopicOptions, editData.learnedTopics]);
 
+  // Topics this student was already given as homework (picker colours). Lessons in the schedule's own window are
+  // live in memory; older ones are read once per student and then kept on the device (homeworkTopicHistoryService).
+  const [olderHwRows, setOlderHwRows] = useState({ studentId: '', rows: [] });
+  const hwStudentId = isAdmin ? (selectedSession?.studentId || '') : '';
+  useEffect(() => {
+    if (!hwStudentId) return undefined;
+    let cancelled = false;
+    const { startDate } = getAdminScheduleWindow();
+    const from = new Date(); from.setDate(from.getDate() - 180);
+    const until = new Date(`${startDate}T12:00:00`); until.setDate(until.getDate() - 1);
+    loadOlderHomeworkRows(hwStudentId, formatDateKey(from), formatDateKey(until))
+      .then((rows) => { if (!cancelled) setOlderHwRows({ studentId: hwStudentId, rows }); })
+      .catch((err) => console.warn('Homework topic history unavailable:', err?.code || err?.message || err));
+    return () => { cancelled = true; };
+  }, [hwStudentId]);
+  const topicHwStates = useMemo(() => {
+    if (!hwStudentId) return {};
+    const older = olderHwRows.studentId === hwStudentId ? olderHwRows.rows : [];
+    const live = sessions.filter((s) => s.studentId === hwStudentId).map(toHistoryRow);
+    return topicHomeworkStates([...older, ...live], { excludeSessionId: selectedSession?.id || '', today: formatDateKey(new Date()) });
+  }, [hwStudentId, olderHwRows, sessions, selectedSession?.id]);
+
   const toggleLearnedTopic = (topic) => {
     setEditData(prev => {
       const current = Array.isArray(prev.learnedTopics) ? prev.learnedTopics : [];
@@ -499,21 +492,35 @@ const Schedule = ({ students = [] }) => {
   const handleSaveDetails = async (choice = 'single') => {
     if (!selectedSession || !isAdmin) return;
     setIsSaving(true);
+    // Firestore calls wait forever when the connection or write quota stalls; never leave the button on "Saving..." for good.
+    const stuckTimer = window.setTimeout(() => {
+      setIsSaving(false);
+      showToast('Still waiting for the server. Check the connection and that the change shows on the lesson, then try again.', 'error');
+    }, 20000);
     try {
       const updatePayload = buildSessionUpdatePayload(editData);
       let homeworkChanged = false;
       let homeworkWasAlreadyAssigned = false;
+      let writeQueued = false;
+      // The sessions already on screen stand in for a read: same documents, no wait on the server.
+      const asDocs = (list) => list.map((item) => ({ id: item.id, ref: doc(db, 'sessions', item.id), data: () => item }));
+      const sendWrite = async (promise) => {
+        const result = await writeWithin(promise);
+        if (result === QUEUED) {
+          writeQueued = true;
+          promise.catch((err) => {
+            console.error('Queued session update failed:', err);
+            showToast('The lesson update could not be saved. Please try again.', 'error');
+          });
+        }
+      };
 
       if (choice === 'single') {
         if (selectedSession.groupId) {
           // A group lesson is stored as one session document per student. Save
           // this lesson instance to every member, while leaving future lessons
           // in the recurring series untouched.
-          const groupQuery = query(
-            collection(db, 'sessions'),
-            where('groupId', '==', selectedSession.groupId)
-          );
-          const groupSnap = await getDocs(groupQuery);
+          const groupSnap = { docs: asDocs(sessions.filter((item) => item.groupId === selectedSession.groupId)) };
           const instanceDocs = groupSnap.docs.filter(
             (sessionDoc) => (sessionDoc.data().date || '') === selectedSession.date
           );
@@ -528,15 +535,15 @@ const Schedule = ({ students = [] }) => {
             homeworkChanged = (selectedSession.homework || '') !== updatePayload.homework;
             homeworkWasAlreadyAssigned = Boolean(selectedSession.homework);
             const studentSnap = selectedSession.studentId
-              ? await getDocs(query(collection(db, 'sessions'), where('studentId', '==', selectedSession.studentId)))
+              ? { docs: asDocs(sessions.filter((item) => item.studentId === selectedSession.studentId)) }
               : null;
             const nextDate = studentSnap
               ? getNextStudentSessionDate(studentSnap.docs, selectedSession.studentId, selectedSession.date)
               : '';
-            await updateDoc(doc(db, 'sessions', selectedSession.id), {
+            await sendWrite(updateDoc(doc(db, 'sessions', selectedSession.id), {
               ...updatePayload,
               homeworkDueDate: updatePayload.homework ? nextDate : '',
-            });
+            }));
           } else {
             const batch = writeBatch(db);
             instanceDocs.forEach((sessionDoc) => batch.update(sessionDoc.ref, {
@@ -545,25 +552,25 @@ const Schedule = ({ students = [] }) => {
                 ? getNextStudentSessionDate(groupSnap.docs, sessionDoc.data().studentId, selectedSession.date)
                 : '',
             }));
-            await batch.commit();
+            await sendWrite(batch.commit());
           }
         } else {
           homeworkChanged = (selectedSession.homework || '') !== updatePayload.homework;
           homeworkWasAlreadyAssigned = Boolean(selectedSession.homework);
           const studentSnap = selectedSession.studentId
-            ? await getDocs(query(collection(db, 'sessions'), where('studentId', '==', selectedSession.studentId)))
+            ? { docs: asDocs(sessions.filter((item) => item.studentId === selectedSession.studentId)) }
             : null;
           const nextDate = studentSnap
             ? getNextStudentSessionDate(studentSnap.docs, selectedSession.studentId, selectedSession.date)
             : '';
-          await updateDoc(doc(db, 'sessions', selectedSession.id), {
+          await sendWrite(updateDoc(doc(db, 'sessions', selectedSession.id), {
             ...updatePayload,
             homeworkDueDate: updatePayload.homework ? nextDate : '',
-          });
+          }));
         }
       } else if (choice === 'series' && selectedSession.groupId) {
         const q = query(collection(db, 'sessions'), where('groupId', '==', selectedSession.groupId));
-        const snap = await getDocs(q);
+        const snap = await readWithin(getDocs(q));
         const futureDocs = snap.docs.filter(d => (d.data().date || '') >= selectedSession.date);
         homeworkChanged = futureDocs.some(
           (sessionDoc) => (sessionDoc.data().homework || '') !== updatePayload.homework
@@ -591,7 +598,7 @@ const Schedule = ({ students = [] }) => {
             updatedAt: updatePayload.updatedAt
           });
         });
-        await batch.commit();
+        await sendWrite(batch.commit());
       }
 
       const recipients = selectedSession.isGroupedClass && Array.isArray(selectedSession.groupStudents)
@@ -609,10 +616,9 @@ const Schedule = ({ students = [] }) => {
         : buildScheduleUpdateHtml(selectedSession, updatePayload);
       // Fire update notifications in the background — don't block the save UI
       // on email delivery (Gmail SMTP can take several seconds per message).
-      Promise.allSettled(recipients.map((recipient) => fetch('/api/send-notif', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      const requests = recipients.map((recipient) => ({
+        name: recipient.studentName || selectedSession.studentName || 'Student',
+        payload: {
           studentId: recipient.studentId,
           email: recipient.studentEmail || recipient.email || '',
           subject: notificationTitle,
@@ -627,23 +633,95 @@ const Schedule = ({ students = [] }) => {
             learnedTopics: updatePayload.learnedTopics,
             homework: homeworkNotification ? updatePayload.homework : undefined,
           }
-        })
-      }))).then((results) => {
-        results
-          .filter(result => result.status === 'rejected')
-          .forEach(result => console.warn('Schedule update notification failed:', result.reason));
-      });
+        }
+      }));
+      if (!homeworkNotification) {
+        Promise.allSettled(requests.map(({ payload }) => fetch('/api/send-notif', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        }))).then((results) => {
+          results
+            .filter(result => result.status === 'rejected')
+            .forEach(result => console.warn('Schedule update notification failed:', result.reason));
+        });
+      }
 
       // The Firestore write is already done — close immediately.
       setSaveChoiceOpen(null);
       setSelectedSession(null);
-      showToast('Changes saved successfully!', 'success');
+      showToast(writeQueued ? 'Saved on this device — it will upload when the connection is back.' : 'Changes saved successfully!', writeQueued ? 'info' : 'success');
+      // After the save toast, so the delivery result is what stays on screen.
+      if (homeworkNotification) notifyHomework(requests, showToast);
     } catch (e) {
       console.error('Failed to update session:', e);
       showToast('Failed to update.', 'error');
     } finally {
+      window.clearTimeout(stuckTimer);
       setIsSaving(false);
     }
+  };
+
+  // ── Add a student to this group lesson: this lesson only, or every week from this date on. ──
+  const [addOpen, setAddOpen] = useState(false);
+  const [addId, setAddId] = useState('');
+  const [addMode, setAddMode] = useState('once');
+  const [addBusy, setAddBusy] = useState(false);
+  const studentLabel = (st) => st?.name || st?.displayName || `${st?.firstName || ''} ${st?.lastName || ''}`.trim() || 'Student';
+  const handleAddStudent = async () => {
+    const st = students.find((x) => x.id === addId);
+    const gid = selectedSession?.groupId;
+    if (!st || !gid) return;
+    setAddBusy(true);
+    try {
+      const snap = await getDocs(query(collection(db, 'sessions'), where('groupId', '==', gid)));
+      const from = selectedSession.date || '';
+      const all = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+      const wanted = all.filter((x) => (addMode === 'weekly' ? (x.date || '') >= from : x.date === from));
+      if (wanted.some((x) => x.studentId === st.id && x.date === from)) { showToast(`${studentLabel(st)} is already in this lesson.`, 'warning'); setAddBusy(false); return; }
+      const name = studentLabel(st);
+      const byDate = new Map();
+      wanted.forEach((x) => { if (!byDate.has(x.date)) byDate.set(x.date, x); });
+      const have = new Set(all.filter((x) => x.studentId === st.id).map((x) => x.date));
+      const ops = [];
+      wanted.forEach((x) => {
+        const names = Array.isArray(x.groupStudentNames) ? x.groupStudentNames : [];
+        if (!names.includes(name)) ops.push((b) => b.update(doc(db, 'sessions', x.id), { groupStudentNames: [...names, name] }));
+      });
+      byDate.forEach((t, date) => {
+        if (have.has(date)) return;
+        const names = Array.isArray(t.groupStudentNames) ? t.groupStudentNames : [];
+        const data = {
+          subject: t.subject || 'Maths', date, startTime: t.startTime || '', endTime: t.endTime || '',
+          groupId: gid, groupType: t.groupType || 'lesson', recurring: Boolean(t.recurring),
+          groupStudentNames: names.includes(name) ? names : [...names, name],
+          studentId: st.id, studentName: name, studentEmail: String(st.email || '').toLowerCase(),
+          notes: '', homework: '', learnedTopics: t.learnedTopics || [],
+          isHomeworkCompleted: false, reminderSent: false, createdAt: new Date().toISOString(),
+        };
+        ops.push((b) => b.set(doc(collection(db, 'sessions')), data));
+      });
+      for (let i = 0; i < ops.length; i += 400) {
+        const b = writeBatch(db);
+        ops.slice(i, i + 400).forEach((fn) => fn(b));
+        await b.commit();
+      }
+      showToast(`${name} added${addMode === 'weekly' ? ' every week' : ' for this lesson'}.`, 'success');
+      setAddOpen(false); setAddId('');
+      setSelectedSession(null);
+    } catch (err) {
+      console.error(err);
+      showToast('Could not add the student.', 'error');
+    } finally { setAddBusy(false); }
+  };
+
+  // ── Make-up: the lesson goes to the Make-up list, leaves the schedule, and the student is told. ──
+  const handleMakeup = (session) => {
+    if (!isAdmin) return;
+    const others = session.groupId
+      ? sessions.filter((x) => x.groupId === session.groupId && x.date === session.date && x.id !== session.id)
+      : [];
+    makeupAndNotify(session, { others, showToast, onRemoved: () => setSelectedSession(null) });
   };
 
   // ── Delete session ─────────────────────────────────────────────────────────
@@ -719,6 +797,31 @@ const Schedule = ({ students = [] }) => {
     if (period === 'am' && h === 12) h = 0;
     return h + m / 60;
   }, []);
+
+  // A student scrolled to a week before the shared listener's window → read just that week, once, and merge it in.
+  const visibleWeekStart = weekDays[0] ? weekDays[0].toLocaleDateString('en-CA') : '';
+  const visibleWeekEnd = weekDays[6] ? weekDays[6].toLocaleDateString('en-CA') : '';
+  useEffect(() => {
+    if (isAdmin || !user?.uid || !visibleWeekStart) return undefined;
+    const older = olderStudentWeeksRef.current;
+    if (visibleWeekStart >= sessionWindowStart() || older.has(visibleWeekStart)) return undefined;
+    older.set(visibleWeekStart, null);
+    fetchStudentSessionsRange(user.uid, visibleWeekStart, visibleWeekEnd)
+      .then((docs) => {
+        older.set(visibleWeekStart, docs);
+        if (docs.length === 0) return;
+        const byId = new Map();
+        older.forEach((week) => (week || []).forEach((d) => byId.set(d.id, d)));
+        studentWindowDocsRef.current.forEach((d) => byId.set(d.id, d));
+        setSessions([...byId.values()].sort((x, y) => (x.date || '').localeCompare(y.date || '')
+          || parseTime(x.startTime) - parseTime(y.startTime)));
+      })
+      .catch((err) => {
+        older.delete(visibleWeekStart);
+        console.warn('[Schedule] older week fetch failed:', err?.code || err);
+      });
+    return undefined;
+  }, [isAdmin, user?.uid, visibleWeekStart, visibleWeekEnd, parseTime]);
 
   const nowStr = formatDateKey(new Date());
   const upcomingSessions = useMemo(() => {
@@ -1112,10 +1215,8 @@ const Schedule = ({ students = [] }) => {
       {/* ── Header ── */}
       <div className="app-page__header" style={{ marginBottom: 0, flexShrink: 0 }}>
         <div className="app-page__title">
-          <p style={{ margin: '0 0 6px', fontSize: '0.75rem', color: '#64748b', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-            {weekRangeLabel}
-          </p>
           <h2>Schedule</h2>
+          <p>{weekRangeLabel}</p>
         </div>
 
         <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: isMobile ? 'wrap' : 'nowrap' }}>
@@ -1235,6 +1336,26 @@ const Schedule = ({ students = [] }) => {
                         <BookOpen size={17} /> Open lesson
                       </button>
                     )}
+                    {isAdmin && selectedMistakes.length > 0 && (
+                      <div style={{ marginTop: 10, display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                        {selectedMistakes.map((m) => {
+                          const count = Object.keys(m.item.marks || {}).length;
+                          const who = selectedMistakes.some((o) => o.studentId !== m.studentId) ? ` · ${m.studentName || ''}` : '';
+                          const when = selectedMistakes.filter((o) => o.studentId === m.studentId).length > 1 ? ` · ${m.item.date}` : '';
+                          return (
+                            <button
+                              key={`${m.studentId}:${m.item.sessionId}`}
+                              type="button"
+                              onClick={() => setMistakeReview(m)}
+                              title={`Homework from ${m.item.date}${m.item.mark ? ` (${m.item.mark})` : ''}`}
+                              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '10px 16px', borderRadius: 12, border: 0, background: '#fef2f2', color: '#b91c1c', fontWeight: 900, fontSize: '0.88rem', cursor: 'pointer', boxShadow: '0 6px 16px rgba(15,23,42,0.18)' }}
+                            >
+                              <PenLine size={17} /> Check the mistake ({count}){who}{when}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
                     
                     {(selectedSession.isGroupedClass || selectedSession.groupStudentNames) && (
                       <div style={{ marginTop: '16px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
@@ -1258,6 +1379,13 @@ const Schedule = ({ students = [] }) => {
                               }}
                             >
                               {s.studentName}
+                              {isAdmin && (
+                                <button type="button" title="Add to Make-up" aria-label={`Add ${s.studentName} to Make-up`}
+                                  onClick={(e) => { e.stopPropagation(); handleMakeup(s); }}
+                                  style={{ marginLeft: '8px', background: 'rgba(255,255,255,0.25)', border: 'none', borderRadius: '8px', color: 'white', padding: '3px 8px', fontSize: '0.7rem', fontWeight: 800, cursor: 'pointer' }}>
+                                  Make-up
+                                </button>
+                              )}
                               {isAdmin && (
                                 <button
                                   onClick={async (e) => {
@@ -1317,6 +1445,44 @@ const Schedule = ({ students = [] }) => {
                             <span key={i} style={{ padding: '6px 12px', background: 'rgba(255,255,255,0.2)', borderRadius: '10px', fontSize: '0.85rem', fontWeight: 700 }}>{name}</span>
                           ))}
                         </div>
+                        {isAdmin && selectedSession.isGroupedClass && selectedSession.groupId && (
+                          addOpen ? (
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', background: 'rgba(255,255,255,0.12)', border: '1px solid rgba(255,255,255,0.25)', borderRadius: '14px', padding: '14px' }}>
+                              <select value={addId} onChange={(e) => setAddId(e.target.value)}
+                                style={{ padding: '10px 12px', borderRadius: '10px', border: 'none', fontWeight: 700, fontSize: '0.9rem', color: '#1e1b4b' }}>
+                                <option value="">Choose a student…</option>
+                                {students
+                                  .filter((st) => !selectedSession.groupStudents.some((g) => g.studentId === st.id))
+                                  .sort((a, b) => studentLabel(a).localeCompare(studentLabel(b)))
+                                  .map((st) => <option key={st.id} value={st.id}>{studentLabel(st)}</option>)}
+                              </select>
+                              <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                                {[['once', 'Just this lesson'], ['weekly', 'Every week']].map(([v, label]) => (
+                                  <button key={v} type="button" onClick={() => setAddMode(v)}
+                                    style={{ padding: '8px 14px', borderRadius: '10px', border: 'none', cursor: 'pointer', fontWeight: 800, fontSize: '0.8rem',
+                                      background: addMode === v ? '#fff' : 'rgba(255,255,255,0.2)', color: addMode === v ? '#4f46e5' : '#fff' }}>
+                                    {label}
+                                  </button>
+                                ))}
+                              </div>
+                              <div style={{ display: 'flex', gap: '8px' }}>
+                                <button type="button" disabled={!addId || addBusy} onClick={handleAddStudent}
+                                  style={{ padding: '9px 16px', borderRadius: '10px', border: 'none', fontWeight: 800, fontSize: '0.85rem', cursor: !addId || addBusy ? 'not-allowed' : 'pointer', background: '#fff', color: '#4f46e5', opacity: !addId || addBusy ? 0.6 : 1 }}>
+                                  {addBusy ? 'Adding…' : 'Add student'}
+                                </button>
+                                <button type="button" onClick={() => { setAddOpen(false); setAddId(''); }}
+                                  style={{ padding: '9px 16px', borderRadius: '10px', border: 'none', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', background: 'rgba(255,255,255,0.2)', color: '#fff' }}>
+                                  Cancel
+                                </button>
+                              </div>
+                            </div>
+                          ) : (
+                            <button type="button" onClick={() => setAddOpen(true)}
+                              style={{ alignSelf: 'flex-start', padding: '8px 14px', borderRadius: '12px', border: '1px dashed rgba(255,255,255,0.6)', background: 'transparent', color: '#fff', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}>
+                              + Add student
+                            </button>
+                          )
+                        )}
                       </div>
                     )}
                   </div>
@@ -1401,6 +1567,7 @@ const Schedule = ({ students = [] }) => {
                       selected={editData.learnedTopics || []}
                       onToggle={toggleLearnedTopic}
                       nextUp={nextUpTopic}
+                      homeworkStates={topicHwStates}
                       emptyText={`No assigned curriculum found${activeStudentProfile ? ` for ${getStudentDisplayYear(activeStudentProfile)}` : ''}.`}
                     />
                   ) : (
@@ -1523,6 +1690,11 @@ const Schedule = ({ students = [] }) => {
                     >
                       <Save size={20} /> {isSaving ? 'Saving...' : 'Save Changes'}
                     </button>
+                    {!selectedSession.isGroupedClass && (
+                      <button type="button" disabled={isSaving} onClick={() => handleMakeup(selectedSession)} style={{ padding: '18px', backgroundColor: '#eef2ff', color: '#4f46e5', borderRadius: '18px', border: 'none', fontWeight: 800, display: 'flex', alignItems: 'center', gap: '6px', cursor: isSaving ? 'not-allowed' : 'pointer' }}>
+                        <RotateCcw size={18} /> Make-up
+                      </button>
+                    )}
                     <button disabled={isSaving} onClick={() => selectedSession.groupId ? setDeleteChoiceOpen(selectedSession) : handleDeleteSession(selectedSession, 'single')} style={{ padding: '18px', backgroundColor: '#fff1f2', color: '#f43f5e', borderRadius: '18px', border: 'none', cursor: isSaving ? 'not-allowed' : 'pointer' }}>
                       <Trash2 size={20} />
                     </button>
@@ -1569,17 +1741,22 @@ const Schedule = ({ students = [] }) => {
                   ? 'Choose whether to update this session for all students in the group or the entire future series.'
                   : 'This is a recurring session. Would you like to update only this instance or the entire future series?'}
               </p>
+              {(buildSessionUpdatePayload(editData).homework || (editData.learnedTopics || []).length > 0) && (
+                <p style={{ margin: '-12px 0 20px', color: '#b45309', background: '#fffbeb', borderRadius: '12px', padding: '10px 12px', fontSize: '0.85rem', lineHeight: 1.4, fontWeight: 700 }}>
+                  Homework and topics are lesson-specific. "All future sessions" would copy them onto every later lesson — usually choose "Only this session".
+                </p>
+              )}
               
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <button 
                   onClick={() => handleSaveDetails('single')}
-                  style={{ width: '100%', backgroundColor: '#f1f5f9', color: '#334155', padding: '16px', borderRadius: '16px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: 'pointer' }}
+                  style={{ width: '100%', backgroundColor: '#6366f1', color: '#fff', padding: '16px', borderRadius: '16px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: 'pointer' }}
                 >
                   {saveChoiceOpen.isGroupedClass ? 'This group session only' : 'Only this session'}
                 </button>
                 <button 
                   onClick={() => handleSaveDetails('series')}
-                  style={{ width: '100%', backgroundColor: '#6366f1', color: '#fff', padding: '16px', borderRadius: '16px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: 'pointer' }}
+                  style={{ width: '100%', backgroundColor: '#f1f5f9', color: '#334155', padding: '16px', borderRadius: '16px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: 'pointer' }}
                 >
                   {saveChoiceOpen.isGroupedClass ? 'This and all future group sessions' : 'This and all future sessions'}
                 </button>
@@ -1663,7 +1840,20 @@ const Schedule = ({ students = [] }) => {
         )}
       </AnimatePresence>
 
-      {lessonSession && <LessonWorkspace session={lessonSession} students={[...Object.values(studentProfileCache), ...students]} onClose={() => setLessonSession(null)} />}
+      {mistakeReview && (
+        <HomeworkRedo
+          item={mistakeReview.item}
+          user={user}
+          teacher={{
+            studentId: mistakeReview.studentId,
+            studentName: mistakeReview.studentName,
+            studentProfile: studentProfileCache[mistakeReview.studentId] || null,
+            onDone: () => markMistakesDone(mistakeReview),
+          }}
+          onClose={() => setMistakeReview(null)}
+        />
+      )}
+      {lessonSession && <LessonWorkspace session={lessonSession} sessions={sessions} students={[...Object.values(studentProfileCache), ...students]} onClose={() => setLessonSession(null)} />}
     </div>
   );
 };

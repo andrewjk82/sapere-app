@@ -10,6 +10,12 @@ service cloud.firestore {
       return request.auth != null;
     }
 
+    // Parent contact details (email + report language) for the weekly parent report.
+    // Admin-only: students must not read or change where their parents' reports go.
+    match /parent_contacts/{uid} {
+      allow read, write: if isAdmin();
+    }
+
     // homework_submissions/{sessionId} as it will be after the current batch:
     // owned by the caller and still 'submitted' (not checked). One access call.
     function ownsOpenSubmissionAfter(sessionId) {
@@ -41,6 +47,11 @@ service cloud.firestore {
     }
 
     // Sessions (lesson sessions)
+    // Teacher's private lesson notes (Class page notepad). Not on the session doc: students can read their sessions.
+    match /class_notes/{noteId} {
+      allow read, write: if isAdmin();
+    }
+
     match /sessions/{sessionId} {
       allow read: if isAdmin()
         || (isSignedIn() && resource.data.tutorId == request.auth.uid)
@@ -72,6 +83,15 @@ service cloud.firestore {
       allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
       allow create: if isSignedIn();
       allow update, delete: if isAdmin();
+      // Photos of the item (src/utils/submissionMedia.js), written in the same batch as the item.
+      match /media/{mediaId} {
+        allow read: if isAdmin() || (isSignedIn() && get(/databases/$(database)/documents/reports/$(reportId)).data.studentId == request.auth.uid);
+        // Only the student who owns the item (written in the same batch), and only photo fields.
+        allow create: if isSignedIn()
+          && getAfter(/databases/$(database)/documents/reports/$(reportId)).data.studentId == request.auth.uid
+          && request.resource.data.keys().hasOnly(['workingOutPages', 'sketchDataUrl', 'workingOut']);
+        allow update, delete: if isAdmin();
+      }
     }
 
     // Grading queue — students submit (create), admin reviews
@@ -79,6 +99,15 @@ service cloud.firestore {
       allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
       allow create: if isSignedIn();
       allow update, delete: if isAdmin();
+      // Photos of the item (src/utils/submissionMedia.js), written in the same batch as the item.
+      match /media/{mediaId} {
+        allow read: if isAdmin() || (isSignedIn() && get(/databases/$(database)/documents/grading_queue/$(queueId)).data.userId == request.auth.uid);
+        // Only the student who owns the item (written in the same batch), and only photo fields.
+        allow create: if isSignedIn()
+          && getAfter(/databases/$(database)/documents/grading_queue/$(queueId)).data.userId == request.auth.uid
+          && request.resource.data.keys().hasOnly(['answerImages', 'answerImage']);
+        allow update, delete: if isAdmin();
+      }
     }
 
     // Textbook answer keys, one doc per curriculum topic (tools/answer-keys/).
@@ -142,6 +171,16 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // Make-up lessons still owed (Class page). Admin-only: names students.
+    match /makeup_classes/{entryId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Waiting list (Class page). Admin-only: names and phone numbers.
+    match /waiting_list/{entryId} {
+      allow read, write: if isAdmin();
+    }
+
     // System config — read for all authenticated, write for admin only
     match /system_config/{docId} {
       allow read: if isSignedIn();
@@ -149,6 +188,23 @@ service cloud.firestore {
     }
 
     // System logs — read for admin only (used in Dashboard sync display)
+    // Teacher "see student's note": the request is the only doc a student listens to; the picture is written by
+    // that student and read by the teacher, then deleted (viewer close / lesson end / hourly retention).
+    match /live_note_requests/{uid} {
+      allow read: if isAdmin() || (isSignedIn() && request.auth.uid == uid);
+      allow write: if isAdmin();
+    }
+    match /live_notes/{uid} {
+      allow read, delete: if isAdmin();
+      allow create, update: if isSignedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['image', 'empty', 'takenAt', 'createdAt'])
+        && request.resource.data.createdAt == request.time
+        && (request.resource.data.image == null
+            || (request.resource.data.image is string
+                && request.resource.data.image.size() < 600000
+                && request.resource.data.image.matches('data:image/jpeg;base64,.*')));
+    }
+
     match /system_logs/{logId} {
       allow read: if isAdmin();
       allow write: if false; // written by server only
@@ -391,10 +447,11 @@ service cloud.firestore {
       allow read, write: if isSignedIn();
     }
 
-    // Traffic tracking logs — anyone can write (append), admin can read
+    // Traffic tracking was removed (2026-11). No client writes any more; the daily
+    // retention cron (Admin SDK, bypasses rules) drains the old docs. An outdated
+    // cached app still trying to log is refused here.
     match /traffic_logs/{logId} {
-      allow create: if true;
-      allow read, update, delete: if isAdmin();
+      allow read, delete: if isAdmin();
     }
   }
 }
