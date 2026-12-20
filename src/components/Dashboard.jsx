@@ -569,8 +569,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         className="app-page"
       >
         {!isAdmin && (
-          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '24px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
-            <span aria-hidden="true" style={{ width: isMobile ? 56 : 128, height: isMobile ? 56 : 128, overflow: 'hidden', borderRadius: isMobile ? '18px' : '28px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
+          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '16px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
+            <span aria-hidden="true" style={{ width: isMobile ? 46 : 68, height: isMobile ? 46 : 68, overflow: 'hidden', borderRadius: isMobile ? '14px' : '18px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
               <Face hero={profile?.avatar} />
             </span>
             <div style={{ minWidth: 0 }}>

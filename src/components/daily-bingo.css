@@ -92,7 +92,7 @@
   .dash-split__side { margin-top: 92px; margin-bottom: 22px; contain: size; }
 }
 
-.bingo-hero { width: 56%; max-width: 96px; }
+.bingo-logo { width: 74%; max-width: 120px; aspect-ratio: 1; object-fit: contain; margin: -6% 0; mix-blend-mode: multiply; }
 
 /* Must-do checklist: left column on wide screens, above the Bingo on narrow ones. */
 .todo { box-sizing: border-box; background: #fff; border: 1px solid #e9e4fb; border-radius: 28px; padding: 18px; box-shadow: 0 15px 35px rgba(122,95,208,.12); }
