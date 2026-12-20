@@ -617,32 +617,21 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               />
               {/* Daily Calculation 메달 진열장 (Auto Mode) */}
               {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
-              {/* Its own button, outside the Next Lesson card: a link nested in a card that moves on hover/press
-                  did nothing when students tapped it. */}
-              {joinLink && (
-                <a
-                  href={joinLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, minHeight: 56, borderRadius: 20, background: '#059669', color: 'white', fontSize: '1.1rem', fontWeight: 900, textDecoration: 'none', boxShadow: '0 12px 28px rgba(5,150,105,0.3)' }}
-                >
-                  <Video size={20} /> Join lesson
-                </a>
-              )}
               {/* Journey Map / Next Lesson / Daily Practice share SIDE_CARD_H (156px) */}
               <div
-                data-press
-                {...liftHover}
+                // With a Join button inside, the card must not move on hover/press: taps on the link were lost.
+                data-press={joinLink ? undefined : true}
+                {...(joinLink ? {} : liftHover)}
                 onClick={studentLessonLink ? goThisLesson : () => nextLesson && setSelectedViewSession(nextLesson)}
-                role={studentLessonLink ? 'button' : undefined}
+                role={studentLessonLink && !joinLink ? 'button' : undefined}
                 tabIndex={studentLessonLink ? 0 : undefined}
                 aria-label={studentLessonLink ? (thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum') : undefined}
                 onKeyDown={studentLessonLink ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goThisLesson(e); } } : undefined}
                 style={{
                   flex: '0 0 auto',
-                  height: 156,
+                  height: joinLink ? 'auto' : 156,
                   minHeight: 156,
-                  maxHeight: 156,
+                  maxHeight: joinLink ? 'none' : 156,
                   boxSizing: 'border-box',
                   background: 'linear-gradient(135deg, #6366f1, #8b5cf6)',
                   borderRadius: '28px',
@@ -666,6 +655,18 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}><Clock size={16} />{nextLesson.date} @ {nextLesson.startTime}</div>
                   </div>
                 ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
+                {joinLink && (
+                  <a
+                    href={joinLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    onKeyDown={(e) => e.stopPropagation()}
+                    style={{ position: 'relative', zIndex: 1, marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, borderRadius: 16, background: '#059669', color: 'white', fontSize: '1rem', fontWeight: 900, textDecoration: 'none' }}
+                  >
+                    <Video size={18} /> Join lesson
+                  </a>
+                )}
               </div>
               {/* Daily Practice week bar chart */}
               <div
