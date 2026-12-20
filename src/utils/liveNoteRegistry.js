@@ -29,7 +29,7 @@ export const currentLiveCanvas = () => {
 // too, and shrunk again until it fits — otherwise the write fails and the teacher gets no picture at all.
 const MAX_W = 1100;
 const MAX_H = 3000;
-const MAX_CHARS = 700_000;
+const MAX_CHARS = 580_000;   // the Firestore rule for live_notes allows < 600000 characters
 
 export const shrinkToJpeg = (dataUrl) => new Promise((resolve, reject) => {
   const img = new Image();

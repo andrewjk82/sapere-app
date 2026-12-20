@@ -36,7 +36,15 @@ export const useLiveNoteResponder = (uid) => {
       if (handled === null) { handled = at; return; }
       if (!at || at === handled) return;
       handled = at;
-      const reply = (fields) => setDoc(doc(db, 'live_notes', uid), { ...fields, requestedAt: at, takenAt: Date.now(), createdAt: serverTimestamp() });
+      const send = (fields) => setDoc(doc(db, 'live_notes', uid), { ...fields, takenAt: Date.now(), createdAt: serverTimestamp() });
+      // `requestedAt` / `failed` need the updated rules; until those are pasted into the console the older field set is
+      // the only one accepted, so retry with it (the teacher's viewer then matches the reply by time instead).
+      const reply = (fields) => send({ ...fields, requestedAt: at }).catch((e) => {
+        if (e?.code !== 'permission-denied') throw e;
+        const plain = { ...fields };
+        delete plain.failed;
+        return send(plain);
+      });
       try {
         const canvas = currentLiveCanvas();
         const png = canvas ? await canvas.getApi()?.exportImage({ force: true }) : null;
