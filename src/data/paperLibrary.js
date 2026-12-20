@@ -87,6 +87,7 @@ export const PAPER_LIBRARY = [
   'Y7_Integer_exam_preparation_2',
   'Y7_Mixed_A',
   'Y7_Mixed_B',
+  'Y10 Ch01 Consumer Arithmetic - 5 Multi-stage',
 ];
 
 /** Same paper whatever the spacing, case, ".pdf" or underscores. */

@@ -353,6 +353,7 @@ group (test papers, "Hard35", "Common Mistakes" sets, ...), add its NAS file nam
 `npm run papers:add -- "<file name>" ...`. That list (`src/data/paperLibrary.js`) feeds the "Give papers" picker on the
 Students-tab group cards, which marks a paper "Given" once it is in any lesson's `papersCovered`. The teacher uploads the file
 to the NAS under exactly that name. Never include solution files.
+The name is exactly the printable-paper file name from the file-name rule above (e.g. `Y9 Ch17 Quadratic Equations - 1 Bank Questions`). Do this for every paper in the set, and tell the user which names were added.
 
 ## Test papers (시험지) — standard Secret Study format (2026-11-22)
 
