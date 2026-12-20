@@ -8,7 +8,6 @@ import { ACCENT, CLOTH, DEFAULT, HAIRC, IRIS, OPT, SKIN, heroConfig } from '../.
 import { balanceOf, isOwned, priceOf } from '../../utils/heroShop';
 import { buyHeroItem } from '../../services/heroShopService';
 import PixelHero from './PixelHero';
-import { FLAME_ITEMS } from './FlameHero';
 
 // The My Hero page: Wardrobe (what the student owns, colours) and Shop (what coins can buy, tried on before buying).
 const GROUPS = {
@@ -42,6 +41,7 @@ export default function HeroPage({ onBack }) {
   const [tab, setTab] = useState('hair');
   const [draft, setDraft] = useState(null);         // null = showing what is saved
   const [trying, setTrying] = useState(null);       // { group, id } tried on in the shop
+  const [guard, setGuard] = useState(false);
   const [busy, setBusy] = useState(false);
 
   const saved = heroConfig(profile?.avatar);
@@ -53,6 +53,17 @@ export default function HeroPage({ onBack }) {
   const tabs = flame ? FLAME_TABS : TABS;
   const current = tabs.find((t) => t[0] === tab) || tabs[0];
   const set = (key, value) => setDraft({ ...look, [key]: value });
+  const selectHero = (id) => {
+    const next = { ...look, species: id };
+    // Keep equipped items and previously saved colours when changing bodies.
+    if (!profile?.avatar && !draft) {
+      if (id === 'flame') next.flameColor = 'purple';
+      if (id === 'aria') Object.assign(next, { hairColor: HAIRC[1], cloth: CLOTH[2] });
+    }
+    setDraft(next);
+    setMode('wardrobe');
+    setTrying(null);
+  };
   const switchMode = (m) => { setMode(m); setTrying(null); };
 
   const run = async (work, done) => {
@@ -86,13 +97,17 @@ export default function HeroPage({ onBack }) {
 
       <div className="hero-modes" role="group" aria-label="Character">
         {OPT.species.map(([id, label]) => (
-          <button key={id} type="button" aria-pressed={look.species === id} className={`hero-mode${look.species === id ? ' is-on' : ''}`} onClick={() => { set('species', id); setMode('wardrobe'); setTrying(null); }}>{label}</button>
+          <button key={id} type="button" aria-pressed={look.species === id} className={`hero-mode${look.species === id ? ' is-on' : ''}`} onClick={() => selectHero(id)}>{label}</button>
         ))}
       </div>
 
       <div className="hero-maker">
         <div className="hero-side">
-          <div className="hero-stage"><PixelHero config={shown} blinking walkPet label="Your hero" /></div>
+          <div className="hero-stage"><PixelHero config={shown} blinking interactive guard={!flame && guard} label="Your hero. Drag or use arrow keys to rotate. Press Home to face forward." /></div>
+          <small className="hero-turn">Drag to rotate · Double-tap for front view</small>
+          {!flame && <button type="button" className="hero-btn" onClick={() => setGuard(!guard)}>
+            {guard ? 'Preview relaxed pose' : 'Preview guard pose'}
+          </button>}
           {trying ? (
             <div className="hero-buy">
               <b>{OPT[trying.group].find((o) => o[0] === trying.id)?.[1]} · {price} coins</b>
@@ -114,7 +129,7 @@ export default function HeroPage({ onBack }) {
           </div>
           {current[2].map((group) => {
             const [label, view] = GROUPS[group];
-            const items = OPT[group].filter(([id]) => !flame || !FLAME_ITEMS[group] || FLAME_ITEMS[group].includes(id)).filter(([id]) => (mode === 'shop' ? !isOwned(profile, group, id) : isOwned(profile, group, id)));
+            const items = OPT[group].filter(([id]) => (mode === 'shop' ? !isOwned(profile, group, id) : isOwned(profile, group, id)));
             return (
               <div key={group}>
                 <div className="hero-label">{label}</div>

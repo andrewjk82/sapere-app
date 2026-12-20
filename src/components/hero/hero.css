@@ -116,3 +116,14 @@ svg.hero-canvas.hero-avatar { border-radius: inherit; }
   .hero-buddy.hero-buddy--flame, .hero-buddy.hero-buddy--flame[class*="is-"] { width: 78px; }
   .fb-stage:has(.hero-buddy--flame) { height: 90px; }
 }
+
+canvas.hero-three { image-rendering: auto; aspect-ratio: 1; }
+.hero-stage:has(.hero-three) { background: radial-gradient(ellipse at 50% 44%, #fff8ee, #e3dcff 64%, #c6bafa); }
+.hero-stage .hero-three { cursor: grab; touch-action: pan-y; }
+.hero-stage .hero-three:active { cursor: grabbing; }
+.hero-turn { color: #634f86; text-align: center; font-size: .76rem; }
+.hero-modes[aria-label="Character"] { flex-wrap: wrap; }
+.hero-modes[aria-label="Character"] .hero-mode { flex: 1; padding-inline: 9px; }
+@media(max-width:620px) {
+  .hero-stage { width: min(68vw, 256px); }
+}

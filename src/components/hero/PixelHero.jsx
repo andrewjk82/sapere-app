@@ -5,7 +5,34 @@ import './hero.css';
 import FlameHero from './FlameHero';
 
 /** One drawing of a hero. `config` = the saved avatar; `mood` overrides the face. */
-export default function PixelHero({ config, mood, view = 'full', blinking = false, walkPet = false, className = '', label }) {
+export default function PixelHero(props) {
+  const { config, mood, view = 'full', blinking, walkPet, interactive, guard, className = '', label } = props;
+  const ref = useRef(null);
+  const [failed, setFailed] = useState(false);
+  const key = JSON.stringify(config || null);
+  useEffect(() => {
+    if (failed) return;
+    let cancelled = false;
+    let detach;
+    const fallback = () => { if (!cancelled) setFailed(true); };
+    import('./three/render.js').then(({ mount }) => {
+      if (cancelled) return;
+      const look = heroConfig(JSON.parse(key));
+      if (mood && mood !== 'idle') Object.assign(look, HERO_MOODS[mood]);
+      detach = mount(ref.current, {
+        look, mood, view, interactive, guard, walkPet, active: blinking || walkPet || interactive,
+      }, fallback);
+    }).catch(fallback);
+    return () => { cancelled = true; detach?.(); };
+  }, [key, mood, view, blinking, walkPet, interactive, guard, failed]);
+
+  if (failed) return <LegacyHero {...props} />;
+  return <canvas key="three" ref={ref} width={160} height={160}
+    className={`hero-canvas hero-three ${className}`} role={label ? 'img' : undefined}
+    aria-label={label} aria-hidden={!label} tabIndex={interactive ? 0 : undefined} />;
+}
+
+function LegacyHero({ config, mood, view = 'full', blinking = false, walkPet = false, className = '', label }) {
   const ref = useRef(null);
   const petRef = useRef(null);
   const [blink, setBlink] = useState(false);
