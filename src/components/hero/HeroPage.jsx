@@ -8,6 +8,7 @@ import { useToast } from '../../context/ToastContext';
 import { ACCENT, CLOTH, DEFAULT, HAIRC, IRIS, OPT, SKIN, heroConfig } from '../../utils/pixelHero';
 import { balanceOf, isOwned, priceOf } from '../../utils/heroShop';
 import { buyHeroItem } from '../../services/heroShopService';
+import { FLAME_ITEMS } from './FlameHero';
 import PixelHero from './PixelHero';
 
 // The My Hero page: Wardrobe (what the student owns, colours) and Shop (what coins can buy, tried on before buying).
@@ -42,6 +43,13 @@ const FLAME_TABS = [
   ['pet', 'Pet', ['pet'], []],
 ];
 
+const CLASSIC_FLAME_TABS = FLAME_TABS.slice(2);
+const THREE_GEAR = {
+  hand: ['pinwheel', 'heartrod', 'sunstick', 'cloverrod', 'skewer'],
+  off: ['pearlorb', 'panda', 'macaron', 'melon', 'camera'],
+  back: ['sunfan', 'leafpair', 'comets', 'bowsilk', 'cloudpack'],
+};
+
 export default function HeroPage({ onBack }) {
   const { user } = useAuth();
   const { profile } = useProfile();
@@ -55,14 +63,17 @@ export default function HeroPage({ onBack }) {
 
   const saved = heroConfig(profile?.avatar);
   const look = draft || saved;
-  const shown = trying ? tryItem(look, trying.group, trying.id) : look;
+  const preview = (key, value) => look.renderMode === 'pixel'
+    ? { ...look, [key]: value }
+    : tryItem(look, key, value);
+  const shown = trying ? preview(trying.group, trying.id) : look;
   const balance = balanceOf(profile);
   const price = trying ? priceOf(trying.group, trying.id) : 0;
   const flame = look.species === 'flame';
-  const tabs = flame ? FLAME_TABS : TABS;
+  const pixel = look.renderMode === 'pixel';
+  const tabs = flame ? (pixel ? CLASSIC_FLAME_TABS : FLAME_TABS) : TABS;
   const current = tabs.find((t) => t[0] === tab) || tabs[0];
-  const withItem = (key, value) => tryItem(look, key, value);
-  const set = (key, value) => setDraft(withItem(key, value));
+  const set = (key, value) => setDraft(preview(key, value));
   const selectHero = (id) => {
     const next = { ...look, species: id };
     // Keep equipped items and previously saved colours when changing bodies.
@@ -112,11 +123,20 @@ export default function HeroPage({ onBack }) {
         ))}
       </div>
 
+      <div className="hero-modes hero-render" role="group" aria-label="Avatar style">
+        {['3d', 'pixel'].map(style => (
+          <button key={style} type="button" disabled={busy} aria-pressed={look.renderMode === style}
+            className={`hero-mode${look.renderMode === style ? ' is-on' : ''}`}
+            onClick={() => { set('renderMode', style); switchMode('wardrobe'); }}>
+            {style === '3d' ? '3D' : 'Pixel'}
+          </button>
+        ))}
+      </div>
       <div className="hero-maker">
         <div className="hero-side">
-          <div className="hero-stage"><PixelHero config={shown} blinking interactive guard={!flame && guard} label="Your hero. Drag or use arrow keys to rotate. Press Home to face forward." /></div>
-          <small className="hero-turn">Drag to rotate · Double-tap for front view</small>
-          {!flame && <button type="button" className="hero-btn" onClick={() => setGuard(!guard)}>
+          <div className="hero-stage"><PixelHero config={shown} blinking interactive={!pixel} guard={!flame && guard} label={pixel ? "Your classic avatar" : "Your hero. Drag or use arrow keys to rotate. Press Home to face forward."} /></div>
+          <small className="hero-turn">{pixel ? 'Classic view · 3D gear stays saved' : 'Drag to rotate · Double-tap for front view'}</small>
+          {!pixel && !flame && <button type="button" className="hero-btn" onClick={() => setGuard(!guard)}>
             {guard ? 'Preview relaxed pose' : 'Preview guard pose'}
           </button>}
           {trying ? (
@@ -129,7 +149,7 @@ export default function HeroPage({ onBack }) {
           ) : mode === 'wardrobe' && (
             <div className="hero-actions">
               <button type="button" className="hero-btn hero-btn--primary" disabled={!draft || busy} onClick={save}>{busy ? 'Saving…' : 'Save my hero'}</button>
-              <button type="button" className="hero-btn" onClick={() => setDraft({ ...DEFAULT, species: look.species })}>Start over</button>
+              <button type="button" className="hero-btn" onClick={() => setDraft({ ...DEFAULT, renderMode: look.renderMode, species: look.species })}>Start over</button>
             </div>
           )}
         </div>
@@ -140,17 +160,21 @@ export default function HeroPage({ onBack }) {
           </div>
           {current[2].map((group) => {
             const [label, view] = GROUPS[group];
-            const items = OPT[group].filter(([id]) => (mode === 'shop' ? !isOwned(profile, group, id) : isOwned(profile, group, id)));
+            const items = OPT[group].filter(([id]) => {
+              if (pixel && flame && FLAME_ITEMS[group] && !FLAME_ITEMS[group].includes(id)) return false;
+              if (pixel && THREE_GEAR[group]?.includes(id)) return false;
+              return isOwned(profile, group, id) === (mode === 'wardrobe');
+            });
             return (
               <div key={group}>
                 <div className="hero-label">{label}</div>
                 {items.length === 0 ? <p className="hero-none">{mode === 'shop' ? 'You own everything here 🎉' : 'Nothing yet. Look in the Shop.'}</p> : (
                   <div className="hero-opts">
                     {items.map(([id, name, cost]) => {
-                      const on = mode === 'shop' ? trying?.group === group && trying?.id === id : look[group] === id && (group !== 'flameColor' || look.flameSkin === 'none');
+                      const on = mode === 'shop' ? trying?.group === group && trying?.id === id : look[group] === id && (pixel || group !== 'flameColor' || look.flameSkin === 'none');
                       return (
                         <button key={id} type="button" className={`hero-opt${on ? ' is-on' : ''}`} aria-pressed={on} onClick={() => (mode === 'shop' ? setTrying({ group, id }) : set(group, id))}>
-                          <PixelHero config={withItem(group, id)} view={view} rear={group === 'back'} />
+                          <PixelHero config={preview(group, id)} view={view} rear={group === 'back'} />
                           {name}
                           {mode === 'shop' && <span className={`hero-price${balance < cost ? ' is-short' : ''}`}>🪙 {cost}</span>}
                         </button>

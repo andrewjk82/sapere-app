@@ -160,3 +160,10 @@ for (const slot of ['hand', 'off', 'back']) {
   const free = OPT[slot].filter(([id]) => id !== 'none' && isOwned({}, slot, id));
   assert(free.length >= 5, slot + ' needs free starter gear');
 }
+
+assert.equal(heroConfig({}).renderMode, '3d');
+assert.equal(heroConfig({ renderMode: 'unknown' }).renderMode, '3d');
+for (const species of ['hero', 'aria', 'flame']) {
+  const classic = heroConfig({ species, renderMode: 'pixel', flameWing: 'mint', pet: 'frog' });
+  assert.deepEqual(heroConfig(heroPack(classic)), classic);
+}

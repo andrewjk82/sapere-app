@@ -30,7 +30,7 @@ var OPT={
   flameColor:[['orange','Orange',0],['blue','Blue',0],['green','Green',0],['purple','Purple',0],['red','Red',0],['pink','Pink',0],['teal','Teal',0],['gold','Gold',0]]
 };
 var MOODS={Happy:{eyes:'color',brows:'soft',mouth:'smile'},Excited:{eyes:'wide',brows:'soft',mouth:'open'},Cool:{eyes:'sleepy',brows:'thick',mouth:'smirk'},Fierce:{eyes:'dot',brows:'angry',mouth:'grin'},Shy:{eyes:'color',brows:'sad',mouth:'flat'},Wow:{eyes:'wide',brows:'soft',mouth:'o'}};
-var DEFAULT={flameHat:'none',flameWing:'none',flameSkin:'none',flameCharm:'none',flameAura:'none',flameBase:'none',skin:SKIN[1],iris:IRIS[0],hairColor:HAIRC[1],cloth:CLOTH[1],accent:ACCENT[0],bg:BGS[0],eyes:'color',brows:'soft',mouth:'smile',hair:'short',ears:'human',head:'none',cls:'student',hand:'none',off:'none',back:'none',face:'none',pet:'none',border:'dark',species:'hero',flameColor:'orange'};
+var DEFAULT={renderMode:'3d',flameHat:'none',flameWing:'none',flameSkin:'none',flameCharm:'none',flameAura:'none',flameBase:'none',skin:SKIN[1],iris:IRIS[0],hairColor:HAIRC[1],cloth:CLOTH[1],accent:ACCENT[0],bg:BGS[0],eyes:'color',brows:'soft',mouth:'smile',hair:'short',ears:'human',head:'none',cls:'student',hand:'none',off:'none',back:'none',face:'none',pet:'none',border:'dark',species:'hero',flameColor:'orange'};
 var state=Object.assign({},DEFAULT),owned={},xp=150,tab='face',pending=null;
 Object.keys(OPT).forEach(function(k){OPT[k].forEach(function(o){if(o[2]===0)owned[k+':'+o[0]]=true;});});
 function save(){try{localStorage.setItem(KEY,JSON.stringify({state:state,owned:owned,xp:xp}));}catch(e){}}
@@ -259,6 +259,12 @@ function compose(s,blink,dy,only){
   if(s.hair==='twintails'){paint(ell(5,11,1.7,1.7),acc,false);paint(ell(27,11,1.7,1.7),acc,false);}
   if(s.hair==='braids'){paint(rect(3,33,3,2),acc,false);paint(rect(27,33,3,2),acc,false);}
   face();
+  if(s.species==='aria'){
+    [-1,1].forEach(function(side){
+      paint(ell(16+side*9,18,1.55,.76),'#f28f98',false);
+      paint(ell(16+side*10,23,1.06,1.3),'#ffce54',false);
+    });
+  }
   var hd=s.head;
   if(hd==='cap'){paint(AND(ell(16,12,12.5,11),rect(0,-20,40,33)),cl);paint(poly([[4,12],[28,12],[30,15],[2,15]]),sh(cl,-20));paint(ell(16,1.5,1.6,1.6),sh(cl,-25),false);}
   if(hd==='headband'){paint(AND(ell(16,15,11.8,10.8),rect(0,8,40,3)),acc);paint(ell(27,10,2.2,2.2),acc);paint(poly([[26,11],[31,15],[29,16],[25,12]]),sh(acc,-15));}
@@ -364,6 +370,10 @@ export const heroConfig = (saved) => {
   Object.keys(DEFAULT).forEach((k) => {
     const v = saved[k];
     if (typeof v !== 'string') return;
+    if (k === 'renderMode') {
+      if (v === 'pixel') out[k] = v;
+      return;
+    }
     if (OPT[k] ? OPT[k].some((o) => o[0] === v) : /^#[0-9a-f]{6}$/i.test(v)) out[k] = v;
   });
   return out;

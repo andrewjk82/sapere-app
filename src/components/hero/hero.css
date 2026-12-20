@@ -125,3 +125,6 @@ canvas.hero-three { image-rendering: auto; aspect-ratio: 1; }
 .hero-modes[aria-label="Character"] { flex-wrap: wrap; }
 .hero-modes[aria-label="Character"] .hero-mode { flex: 1; padding-inline: 9px; }
 .hero-stage .hero-three { max-width: 100%; }
+.hero-render { padding: 4px; background: #e4dbfd; border-radius: 24px; gap: 4px; }
+.hero-render .hero-mode { flex: 1; min-height: 38px; }
+.hero-render .hero-mode:not(.is-on) { background: transparent; color: #483873; }
