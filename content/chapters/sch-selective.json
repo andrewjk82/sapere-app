@@ -142470,6 +142470,2151 @@
               "note": "The only chips that are not salty are the sour ones."
             }
           ]
+        },
+        {
+          "id": "sch-sel-tsn1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A swimming pool sells these tickets.\n\n| Ticket | Price |\n|---|---|\n| Single visit | \\(\\$8\\) |\n| 5-visit pass | \\(\\$36\\) |\n| 10-visit pass | \\(\\$65\\) |\n\nMatteo will visit the pool exactly 13 times this term. What is the lowest price he can pay for all of his visits?",
+          "options": [
+            "\\(\\$89\\)",
+            "\\(\\$96\\)",
+            "\\(\\$101\\)",
+            "\\(\\$104\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the price of one visit with each ticket, then decide how to cover the visits left over.",
+          "steps": [
+            {
+              "explain": "Compare the price of one visit with each ticket.",
+              "work": "<p>Single: \\(\\$8\\). &nbsp; 5-visit pass: \\(36\\div5=7.2\\), so \\(\\$7.20\\). &nbsp; 10-visit pass: \\(65\\div10=6.5\\), so \\(\\$6.50\\). The 10-visit pass is the best value.</p>"
+            },
+            {
+              "explain": "Buy one 10-visit pass and cover the other 3 visits in the cheapest way.",
+              "work": "<p>3 single visits cost \\(3\\times8=24\\), so \\(\\$24\\). A 5-visit pass costs \\(\\$36\\), which is more. Total: \\(65+24=89\\), so <b>\\(\\$89\\)</b>.</p>"
+            },
+            {
+              "explain": "Check the other ways.",
+              "work": "<p>10-visit + 5-visit pass: \\(\\$101\\). Two 5-visit passes + 3 singles: \\(\\$96\\). 13 singles: \\(\\$104\\). Two 10-visit passes: \\(\\$130\\). All cost more than \\(\\$89\\).</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 1,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "exactly 13 times",
+              "note": "One 10-visit pass leaves 3 more visits to pay for."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Every member of the school band must own a music folder.\n\nTia: “Omar is in the band, so he must own a music folder.”\n\nBen: “Lily owns a music folder, so she must be in the band.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Tia only",
+            "Ben only",
+            "Both Tia and Ben",
+            "Neither Tia nor Ben"
+          ],
+          "answer": 0,
+          "hint": "The rule goes from “in the band” to “owns a folder”. Does it also work backwards?",
+          "steps": [
+            {
+              "explain": "Write the rule as an arrow.",
+              "work": "<p>In the band → owns a music folder.</p>"
+            },
+            {
+              "explain": "Test Tia.",
+              "work": "<p>Omar is in the band, so the rule tells us he owns a folder. Tia is <b>correct</b>.</p>"
+            },
+            {
+              "explain": "Test Ben.",
+              "work": "<p>Ben uses the arrow backwards. People outside the band can own a music folder too, so Lily may not be in the band. Ben is <b>not correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 2,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "Every member of the school band",
+              "note": "This is about band members only. It says nothing about other people."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Five friends sit in a row of five seats, numbered 1 to 5 from left to right.\n\n• Mia is in the middle seat.\n• Noah is in seat 1.\n• Ella sits immediately to the right of Mia.\n• Raj does not sit next to Noah.\n• Tom is the fifth friend.\n\nWho sits between Noah and Mia?",
+          "options": [
+            "Ella",
+            "Raj",
+            "Tom",
+            "Nobody, the seat is empty"
+          ],
+          "answer": 2,
+          "hint": "Put in the friends whose seats are certain first.",
+          "steps": [
+            {
+              "explain": "Fill in the certain seats.",
+              "work": "<p>Noah is in seat 1, Mia is in seat 3, and Ella is in seat 4.</p>"
+            },
+            {
+              "explain": "Use the clue about Raj.",
+              "work": "<p>Seats 2 and 5 are left. Seat 2 is next to Noah, so Raj must be in seat 5.</p>"
+            },
+            {
+              "explain": "Finish the row.",
+              "work": "<p>Noah, <b>Tom</b>, Mia, Ella, Raj. Tom sits between Noah and Mia.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 3,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "Raj does not sit next to Noah",
+              "note": "Noah is in seat 1, so Raj cannot be in seat 2."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Some cubes are stacked on a grid. The plan shows the stacks from above. The number in each square tells you how many cubes are in that stack.\n\nWhich picture shows the stacks when they are viewed from the front?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 232\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"126\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">View from above</text><rect x=\"60\" y=\"34\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"82\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">3</text><rect x=\"104\" y=\"34\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"126\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"148\" y=\"34\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"170\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">0</text><rect x=\"60\" y=\"78\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"82\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"104\" y=\"78\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"126\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"148\" y=\"78\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"170\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">2</text><rect x=\"60\" y=\"122\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"82\" y=\"144\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"104\" y=\"122\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"126\" y=\"144\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">0</text><rect x=\"148\" y=\"122\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"170\" y=\"144\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><line x1=\"126\" y1=\"204\" x2=\"126\" y2=\"183\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"126.0,174.0 131.0,183.0 121.0,183.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"126\" y=\"216\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#2563eb\">FRONT</text><rect x=\"270\" y=\"76\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"270\" y=\"52\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"294\" y=\"76\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"318\" y=\"76\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"318\" y=\"52\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"318\" y=\"28\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"306\" y=\"114\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">A</text><rect x=\"390\" y=\"76\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"414\" y=\"76\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"414\" y=\"52\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"438\" y=\"76\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"438\" y=\"52\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"438\" y=\"28\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"426\" y=\"114\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">B</text><rect x=\"270\" y=\"186\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"270\" y=\"162\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"270\" y=\"138\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"294\" y=\"186\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"318\" y=\"186\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"318\" y=\"162\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"306\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">C</text><rect x=\"390\" y=\"186\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"390\" y=\"162\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"390\" y=\"138\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"414\" y=\"186\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"414\" y=\"162\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"438\" y=\"186\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"438\" y=\"162\" width=\"24\" height=\"24\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"426\" y=\"224\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "hint": "From the front, you see only the tallest stack in each column.",
+          "steps": [
+            {
+              "explain": "Look along each column of the plan, from front to back.",
+              "work": "<p>A tall stack hides or stands above the shorter ones in the same column, so only the largest number in each column matters.</p>"
+            },
+            {
+              "explain": "Find the largest number in each column.",
+              "work": "<p>Left: 3, 1, 1 → <b>3</b>. &nbsp; Middle: 1, 1, 0 → <b>1</b>. &nbsp; Right: 0, 2, 1 → <b>2</b>.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"126\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">View from above</text><rect x=\"60\" y=\"34\" width=\"44\" height=\"44\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"82\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">3</text><rect x=\"104\" y=\"34\" width=\"44\" height=\"44\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"126\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"148\" y=\"34\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"170\" y=\"56\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">0</text><rect x=\"60\" y=\"78\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"82\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"104\" y=\"78\" width=\"44\" height=\"44\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"126\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"148\" y=\"78\" width=\"44\" height=\"44\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"170\" y=\"100\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">2</text><rect x=\"60\" y=\"122\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"82\" y=\"144\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><rect x=\"104\" y=\"122\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"126\" y=\"144\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">0</text><rect x=\"148\" y=\"122\" width=\"44\" height=\"44\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"170\" y=\"144\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"16\" fill=\"#1e293b\">1</text><line x1=\"126\" y1=\"204\" x2=\"126\" y2=\"183\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"126.0,174.0 131.0,183.0 121.0,183.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"126\" y=\"216\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#2563eb\">FRONT</text><text x=\"321\" y=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">View from the front</text><rect x=\"270\" y=\"132\" width=\"34\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"270\" y=\"98\" width=\"34\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"270\" y=\"64\" width=\"34\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"287\" y=\"180\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#047857\">3</text><rect x=\"304\" y=\"132\" width=\"34\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"321\" y=\"180\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#047857\">1</text><rect x=\"338\" y=\"132\" width=\"34\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"338\" y=\"98\" width=\"34\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"355\" y=\"180\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#047857\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the heights.",
+              "work": "<p>The front view has heights 3, 1, 2, which is picture <b>C</b>. Picture A is the view from the back, and picture B is the view from the right-hand side.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 4,
+            "category": "Spatial reasoning"
+          },
+          "keyPoints": [
+            {
+              "text": "viewed from the front",
+              "note": "The left side of the plan stays on the left."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "On Monday, 12 children borrowed a book from the class library. On Tuesday, 9 children borrowed a book.\n\nHana: “That means 21 different children borrowed a book on these two days.”\n\nWhich one of the following sentences shows the mistake Hana has made?",
+          "options": [
+            "Some children may have borrowed a book on Wednesday.",
+            "Some children may not have finished reading their books.",
+            "The class library may have more than 21 books.",
+            "Some children may have borrowed a book on both days."
+          ],
+          "answer": 3,
+          "hint": "When is it safe to add two groups together?",
+          "steps": [
+            {
+              "explain": "What did Hana do?",
+              "work": "<p>She added \\(12+9=21\\) and said these were 21 <b>different</b> children.</p>"
+            },
+            {
+              "explain": "When would this be wrong?",
+              "work": "<p>A child who borrowed on Monday <b>and</b> on Tuesday is counted twice. Then there would be fewer than 21 different children.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Wednesday, finishing the books and the size of the library do not change how many different children borrowed on Monday and Tuesday.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 5,
+            "category": "Assumptions and mistakes"
+          },
+          "keyPoints": [
+            {
+              "text": "21 different children",
+              "note": "Could one child be in both groups?"
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A ferry leaves Cove Wharf at 8:10 am and then every 25 minutes after that. The trip to Harbour Point takes 35 minutes.\n\nZoe needs to arrive at Harbour Point no later than 10:30 am. What is the latest ferry she can catch?",
+          "options": [
+            "9:25 am",
+            "9:50 am",
+            "9:55 am",
+            "10:15 am"
+          ],
+          "answer": 1,
+          "hint": "Work backwards from 10:30 am, then check which ferries really run.",
+          "steps": [
+            {
+              "explain": "Work backwards from the arrival time.",
+              "work": "<p>35 minutes before 10:30 am is 9:55 am. Zoe must leave at 9:55 am or earlier.</p>"
+            },
+            {
+              "explain": "List the ferry times.",
+              "work": "<p>8:10, 8:35, 9:00, 9:25, <b>9:50</b>, 10:15, …</p>"
+            },
+            {
+              "explain": "Choose the last one that is early enough.",
+              "work": "<p>The 9:50 am ferry arrives at 10:25 am. No ferry leaves at 9:55 am, and the 10:15 am ferry arrives too late, at 10:50 am.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 6,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "every 25 minutes",
+              "note": "Only some times have a ferry. List them."
+            },
+            {
+              "text": "no later than 10:30 am",
+              "note": "Arriving earlier is fine."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The school canteen should stop selling hot lunches. At the end of each day, the hot food that nobody has bought is thrown away, and this wastes money.\n\nWhich one of these statements, if true, most weakens the above argument?",
+          "options": [
+            "The canteen now cooks a hot lunch only after a student has paid for it.",
+            "The canteen sells sandwiches and fruit as well as hot lunches.",
+            "Some students bring a hot lunch from home.",
+            "The canteen throws away more hot food on Fridays than on Mondays."
+          ],
+          "answer": 0,
+          "hint": "What is the only reason given for stopping hot lunches? Which statement removes that reason?",
+          "steps": [
+            {
+              "explain": "Find the conclusion and the reason.",
+              "work": "<p>Conclusion: stop selling hot lunches. Reason: unsold hot food is thrown away, which wastes money.</p>"
+            },
+            {
+              "explain": "Look for the statement that attacks the reason.",
+              "work": "<p>If each meal is cooked only after it is paid for, <b>no unsold hot food is left to throw away</b>. The reason is gone.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Selling sandwiches and bringing food from home do not change the waste. Throwing away more food on Fridays still means food is wasted.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 7,
+            "category": "Weaken an argument"
+          },
+          "keyPoints": [
+            {
+              "text": "hot food that nobody has bought is thrown away",
+              "note": "This is the reason the argument depends on."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If it rains on sports day, the races are held in the hall.\nIf the races are held in the hall, parents cannot watch.\n\nParents watched the races on sports day this year.\n\nIf the above statements are true, which one of the following must be true?",
+          "options": [
+            "It rained after the races had finished.",
+            "Parents will be able to watch the races next year.",
+            "The races are never held in the hall.",
+            "It did not rain on sports day this year."
+          ],
+          "answer": 3,
+          "hint": "Start from the fact about this year and work backwards.",
+          "steps": [
+            {
+              "explain": "Start with the fact.",
+              "work": "<p>Parents watched this year. Parents cannot watch in the hall, so the races were <b>not in the hall</b>.</p>"
+            },
+            {
+              "explain": "Go back one more step.",
+              "work": "<p>Rain would have moved the races to the hall. They were not in the hall, so it <b>did not rain</b>.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Rain later in the day would still be rain on sports day. We know nothing about next year, and the races may be in the hall in other years.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 8,
+            "category": "Deduction"
+          },
+          "keyPoints": [
+            {
+              "text": "Parents watched the races",
+              "note": "Compare this with the second rule."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a secret code, the word CAT is written as DCW.\n\nThe first letter moves forward 1 place in the alphabet, the second letter moves forward 2 places, and the third letter moves forward 3 places.\n\nHow is the word DOG written in this code?",
+          "options": [
+            "EPH",
+            "EQJ",
+            "GQH",
+            "GRJ"
+          ],
+          "answer": 1,
+          "hint": "Each letter moves a different number of places.",
+          "steps": [
+            {
+              "explain": "Check the rule with CAT.",
+              "work": "<p>C + 1 = D, &nbsp; A + 2 = C, &nbsp; T + 3 = W. This gives DCW, so the rule works.</p>"
+            },
+            {
+              "explain": "Use the rule for DOG.",
+              "work": "<p>D + 1 = <b>E</b>, &nbsp; O + 2 = <b>Q</b>, &nbsp; G + 3 = <b>J</b>. The code is EQJ.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>EPH moves every letter 1 place. GRJ moves every letter 3 places. GQH moves the letters 3, 2, 1 places, which is the wrong order.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 9,
+            "category": "Codes and patterns"
+          },
+          "keyPoints": [
+            {
+              "text": "the second letter moves forward 2 places",
+              "note": "The move grows by 1 with each letter."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A painting can be entered in the art show only if it is no wider than 60 cm and it was finished this year.\n\nPriya: “My painting is 75 cm wide, so I cannot enter it.”\n\nJack: “My painting was finished last year, so I cannot enter it, even though it is only 40 cm wide.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Priya only",
+            "Jack only",
+            "Both Priya and Jack",
+            "Neither Priya nor Jack"
+          ],
+          "answer": 2,
+          "hint": "A painting must pass both tests. Failing one is enough to keep it out.",
+          "steps": [
+            {
+              "explain": "Write down what is needed.",
+              "work": "<p>Both are needed: 60 cm wide or less, <b>and</b> finished this year.</p>"
+            },
+            {
+              "explain": "Test Priya.",
+              "work": "<p>75 cm is wider than 60 cm, so her painting fails the width rule. Priya is <b>correct</b>.</p>"
+            },
+            {
+              "explain": "Test Jack.",
+              "work": "<p>His painting is narrow enough, but it was not finished this year, so it fails the second rule. Jack is <b>correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 10,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "no wider than 60 cm and it was finished this year",
+              "note": "Both parts must be true."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The tile at the top of the picture can be turned around, but it cannot be flipped over.\n\nWhich one of the shapes A, B, C and D cannot be made by turning the tile?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 246\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"230\" y=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Tile</text><rect x=\"217\" y=\"28\" width=\"26\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"243\" y=\"28\" width=\"26\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"191\" y=\"54\" width=\"26\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"217\" y=\"54\" width=\"26\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"217\" y=\"80\" width=\"26\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"10\" y1=\"122\" x2=\"450\" y2=\"122\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" /><rect x=\"20\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"46\" y=\"138\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"46\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"72\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"72\" y=\"190\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"59\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">A</text><rect x=\"134\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"160\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"160\" y=\"190\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"186\" y=\"138\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"186\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"173\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">B</text><rect x=\"248\" y=\"190\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"274\" y=\"138\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"274\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"274\" y=\"190\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"300\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"287\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">C</text><rect x=\"362\" y=\"138\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"362\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"388\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"388\" y=\"190\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"414\" y=\"164\" width=\"26\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"401\" y=\"232\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "hint": "Follow the tile around with your finger. A mirror image can never be reached by turning.",
+          "steps": [
+            {
+              "explain": "Turn the tile a quarter turn at a time.",
+              "work": "<p>A quarter turn gives A, a half turn gives C, and a three-quarter turn gives D.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 590 118\" width=\"100%\" height=\"auto\" style=\"max-width:590px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"44\" y=\"14\" width=\"24\" height=\"24\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"68\" y=\"14\" width=\"24\" height=\"24\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"20\" y=\"38\" width=\"24\" height=\"24\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"44\" y=\"38\" width=\"24\" height=\"24\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"44\" y=\"62\" width=\"24\" height=\"24\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"56\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Tile</text><rect x=\"136\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"160\" y=\"14\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"160\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"184\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"184\" y=\"62\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"172\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">A: quarter turn</text><rect x=\"252\" y=\"62\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"276\" y=\"14\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"276\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"276\" y=\"62\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"300\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"288\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">C: half turn</text><rect x=\"368\" y=\"14\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"368\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"392\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"392\" y=\"62\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"416\" y=\"38\" width=\"24\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"404\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">D: three-quarter</text><rect x=\"484\" y=\"38\" width=\"24\" height=\"24\" fill=\"#fecaca\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"508\" y=\"38\" width=\"24\" height=\"24\" fill=\"#fecaca\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"508\" y=\"62\" width=\"24\" height=\"24\" fill=\"#fecaca\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"532\" y=\"14\" width=\"24\" height=\"24\" fill=\"#fecaca\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"532\" y=\"38\" width=\"24\" height=\"24\" fill=\"#fecaca\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"520\" y=\"104\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">B: flipped</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the shape that is left.",
+              "work": "<p><b>B</b> is a mirror image of the tile. You would have to flip the tile over to make it, and that is not allowed.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 11,
+            "category": "Spatial reasoning"
+          },
+          "keyPoints": [
+            {
+              "text": "cannot be flipped over",
+              "note": "Look for the mirror image."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A shop has 15 cycles on display. Each one is either a bicycle with 2 wheels or a tricycle with 3 wheels. There are 37 wheels altogether.\n\nHow many tricycles are on display?",
+          "options": [
+            "5",
+            "7",
+            "8",
+            "11"
+          ],
+          "answer": 1,
+          "hint": "Imagine that all 15 were bicycles. How many wheels would be missing?",
+          "steps": [
+            {
+              "explain": "Imagine every cycle is a bicycle.",
+              "work": "<p>\\(15\\times2=30\\) wheels.</p>"
+            },
+            {
+              "explain": "Find the extra wheels.",
+              "work": "<p>\\(37-30=7\\) extra wheels. Each tricycle has 1 more wheel than a bicycle, so there are <b>7</b> tricycles.</p>"
+            },
+            {
+              "explain": "Check.",
+              "work": "<p>7 tricycles and 8 bicycles: \\(7\\times3+8\\times2=21+16=37\\) ✓. The answer 8 is the number of bicycles.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 12,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "How many tricycles",
+              "note": "Do not give the number of bicycles."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Grace wore blue socks to three netball games this season, and her team won all three.\n\nGrace: “I need to wear my blue socks on Saturday, because they make our team win.”\n\nWhich one of the following sentences shows the mistake Grace has made?",
+          "options": [
+            "The games may have been won for reasons that have nothing to do with the socks.",
+            "Grace may prefer to wear socks of a different colour.",
+            "The team may play more than one game on Saturday.",
+            "Other players in the team may also own blue socks."
+          ],
+          "answer": 0,
+          "hint": "Two things happened together. Does that prove that one caused the other?",
+          "steps": [
+            {
+              "explain": "Separate the facts from the conclusion.",
+              "work": "<p>Fact: she wore blue socks and the team won. Conclusion: the socks <b>make</b> the team win.</p>"
+            },
+            {
+              "explain": "Look for the gap.",
+              "work": "<p>Two things can happen together without one causing the other. The team may have won because it played well or because the other teams were weaker.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Which colour she prefers, how many games there are and who else owns blue socks do not explain what is wrong with her reasoning.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 13,
+            "category": "Assumptions and mistakes"
+          },
+          "keyPoints": [
+            {
+              "text": "they make our team win",
+              "note": "This is a claim about cause."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Five parcels have different weights.\n\n• The red parcel is heavier than the blue parcel.\n• The white parcel is heavier than the red parcel.\n• The yellow parcel is lighter than the blue parcel.\n• The green parcel is lighter than the yellow parcel.\n\nIf these statements are true, which one of the following must also be true?",
+          "options": [
+            "The red parcel is the heaviest.",
+            "The yellow parcel is the lightest.",
+            "Exactly two parcels are lighter than the blue parcel.",
+            "The green parcel is heavier than the red parcel."
+          ],
+          "answer": 2,
+          "hint": "Write the colours in one line from heaviest to lightest.",
+          "steps": [
+            {
+              "explain": "Join the clues into one line.",
+              "work": "<p>White &gt; red &gt; blue &gt; yellow &gt; green (heaviest to lightest).</p>"
+            },
+            {
+              "explain": "Test the statements.",
+              "work": "<p>Only yellow and green come after blue, so <b>exactly two parcels are lighter than the blue parcel</b>.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>White is the heaviest, green is the lightest, and green is lighter than red.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 14,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "The white parcel is heavier than the red parcel",
+              "note": "So red is not the heaviest."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The council should plant trees along the bike path. This would encourage more people to use the path in summer.\n\nWhich one of these statements, if true, most strengthens the above argument?",
+          "options": [
+            "Young trees need to be watered often for the first two years.",
+            "The bike path is 6 kilometres long and passes two schools.",
+            "Some people like to drive to work all year round.",
+            "In a survey, many people said they avoid the path in summer because it has no shade."
+          ],
+          "answer": 3,
+          "hint": "Why would trees make someone use the path more? Look for the link.",
+          "steps": [
+            {
+              "explain": "Find the conclusion and the reason.",
+              "work": "<p>Conclusion: plant trees along the path. Reason: more people would use it in summer.</p>"
+            },
+            {
+              "explain": "Find the missing link.",
+              "work": "<p>The argument does not say <b>why</b> trees would bring more people. If people stay away because there is no shade, trees would solve that problem.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Watering is a reason against planting trees. The length of the path and people who like driving do not show that trees would help.</p>"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 15,
+            "category": "Strengthen an argument"
+          },
+          "keyPoints": [
+            {
+              "text": "encourage more people to use the path in summer",
+              "note": "Which statement links trees to this?"
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Whenever the flag is flying at the museum, the museum is open. The museum is always closed on Mondays.\n\nZara: “Today is Monday, so the flag is not flying.”\n\nEli: “The flag is not flying, so the museum must be closed.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Zara only",
+            "Eli only",
+            "Both Zara and Eli",
+            "Neither Zara nor Eli"
+          ],
+          "answer": 0,
+          "hint": "Write “flag flying → open”. What follows if the museum is closed? What follows if there is no flag?",
+          "steps": [
+            {
+              "explain": "Write the rules.",
+              "work": "<p>Flag flying → open. &nbsp; Monday → closed.</p>"
+            },
+            {
+              "explain": "Test Zara.",
+              "work": "<p>On Monday the museum is closed. If the flag were flying, the museum would be open, so the flag cannot be flying. Zara is <b>correct</b>.</p>"
+            },
+            {
+              "explain": "Test Eli.",
+              "work": "<p>The rule says nothing about times when the flag is <b>not</b> flying. The museum could be open without the flag. Eli is <b>not correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 16,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "Whenever the flag is flying",
+              "note": "It does not say “only when the flag is flying”."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A quiz has 20 questions. A correct answer scores 5 points, a wrong answer loses 2 points, and a question left blank scores 0.\n\nElla scored 61 points. How many questions did she leave blank?",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "Try numbers of correct answers. The points above 61 must be taken away in 2s.",
+          "steps": [
+            {
+              "explain": "Find the possible numbers of correct answers.",
+              "work": "<p>At least 13 are correct, because \\(12\\times5=60\\) is less than 61. The points above 61 must be an even number, because each wrong answer loses 2.</p>"
+            },
+            {
+              "explain": "Try 13 correct.",
+              "work": "<p>\\(13\\times5=65\\), and \\(65-61=4\\), so there are 2 wrong answers. That uses 15 questions and leaves \\(20-15=5\\) blank. ✓</p>"
+            },
+            {
+              "explain": "Check that nothing else works.",
+              "work": "<p>14 correct is 70, which is 9 too many (odd). 15 correct is 75, which needs 7 wrong, and \\(15+7=22\\) is more than 20 questions. More correct answers need even more wrong ones. So the answer is <b>5</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 17,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "a wrong answer loses 2 points",
+              "note": "So the score is not just a multiple of 5."
+            },
+            {
+              "text": "leave blank",
+              "note": "Correct, wrong and blank must add to 20."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Ivy asked 50 people who were leaving the town swimming pool whether the council should build a second pool. 45 of them said yes.\n\nIvy: “This shows that most people in our town want a second pool.”\n\nWhich one of the following sentences shows the mistake Ivy has made?",
+          "options": [
+            "Ivy did not ask how often each person visits the pool.",
+            "The council may already have decided where to build the second pool.",
+            "The 5 people who said no may change their minds later.",
+            "People who use the pool may be more likely to want a second one than other people in the town."
+          ],
+          "answer": 3,
+          "hint": "Who did she ask? Who is her conclusion about?",
+          "steps": [
+            {
+              "explain": "Compare the two groups.",
+              "work": "<p>She asked <b>people leaving the pool</b>. Her conclusion is about <b>most people in the town</b>.</p>"
+            },
+            {
+              "explain": "Is the first group a fair sample?",
+              "work": "<p>People at the pool like swimming, so they are more likely to want another pool. People who never swim were not asked.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>How often people visit, where the pool would be and a change of mind by 5 people do not deal with the jump from pool users to the whole town.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 18,
+            "category": "Assumptions and mistakes"
+          },
+          "keyPoints": [
+            {
+              "text": "leaving the town swimming pool",
+              "note": "Is this a fair sample of the whole town?"
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Ana, Bo, Cy and Di each learn a different instrument: drums, flute, guitar or violin. Each has a lesson on a different day from Monday to Thursday.\n\n• The violin lesson is on Tuesday.\n• Cy’s lesson is on Thursday.\n• Ana’s lesson is the day before Di’s lesson.\n• Bo learns the drums, and Bo’s lesson is not on Monday.\n• The flute lesson is not on Monday.\n\nWho learns the guitar?",
+          "options": [
+            "Ana",
+            "Bo",
+            "Cy",
+            "Di"
+          ],
+          "answer": 0,
+          "hint": "Work out the days first, then the instruments.",
+          "steps": [
+            {
+              "explain": "Find the days for Ana and Di.",
+              "work": "<p>Cy has Thursday. Ana is the day before Di, so they are Monday–Tuesday or Tuesday–Wednesday. If they were Tuesday–Wednesday, Bo would have Monday, which is not allowed. So Ana is Monday, Di is Tuesday and Bo is Wednesday.</p>"
+            },
+            {
+              "explain": "Add the instruments.",
+              "work": "<p>Tuesday is violin, so Di learns the violin. Bo learns the drums.</p>"
+            },
+            {
+              "explain": "Finish with the flute clue.",
+              "work": "<p>Flute and guitar are left for Ana (Monday) and Cy (Thursday). The flute is not on Monday, so Cy learns the flute and <b>Ana</b> learns the guitar.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 19,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "the day before Di’s lesson",
+              "note": "Immediately before, with no day between."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Most of the students who enter the chess tournament take chess lessons. Every student who has reached the final practised every day.\n\nNina: “Arjun entered the chess tournament, so he must take chess lessons.”\n\nTheo: “Kim practises every day, so she will reach the final.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Nina only",
+            "Theo only",
+            "Both Nina and Theo",
+            "Neither Nina nor Theo"
+          ],
+          "answer": 3,
+          "hint": "“Most” is not “all”. And does a rule about finalists tell you about everyone who practises?",
+          "steps": [
+            {
+              "explain": "Test Nina.",
+              "work": "<p><b>Most</b> entrants take lessons, but some may not. Arjun could be one of those. Nina is <b>not correct</b>.</p>"
+            },
+            {
+              "explain": "Test Theo.",
+              "work": "<p>The rule is: reached the final → practised every day. Theo uses it backwards. Many players may practise every day and still miss the final. Theo is <b>not correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 20,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "Most of the students",
+              "note": "Most does not mean all."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A square piece of paper is folded twice and then two holes are punched through all the layers, as shown.\n\nWhich picture shows the paper when it is opened out again?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 304\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"100\" height=\"100\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"106\" y1=\"80\" x2=\"49\" y2=\"80\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"40.0,80.0 49.0,75.0 49.0,85.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"70\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">1. Fold right over left</text><rect x=\"190\" y=\"30\" width=\"50\" height=\"100\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"190\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"215\" y1=\"118\" x2=\"215\" y2=\"53\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"215.0,44.0 220.0,53.0 210.0,53.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"215\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">2. Fold bottom up</text><rect x=\"345\" y=\"30\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><circle cx=\"358.0\" cy=\"43.0\" r=\"4.0\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"382.0\" cy=\"54.0\" r=\"4.0\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"370\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">3. Punch two holes</text><line x1=\"10\" y1=\"168\" x2=\"450\" y2=\"168\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" /><rect x=\"14\" y=\"184\" width=\"90\" height=\"90\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><circle cx=\"25.7\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"70.7\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"25.7\" cy=\"240.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"70.7\" cy=\"240.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"47.3\" cy=\"205.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"92.3\" cy=\"205.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"47.3\" cy=\"250.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"92.3\" cy=\"250.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"59\" y=\"290\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">A</text><rect x=\"128\" y=\"184\" width=\"90\" height=\"90\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><circle cx=\"139.7\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"206.3\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"139.7\" cy=\"262.3\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"206.3\" cy=\"262.3\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"149.6\" cy=\"217.3\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"196.4\" cy=\"217.3\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"149.6\" cy=\"240.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"196.4\" cy=\"240.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"173\" y=\"290\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">B</text><rect x=\"242\" y=\"184\" width=\"90\" height=\"90\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><circle cx=\"253.7\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"320.3\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"275.3\" cy=\"205.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"298.7\" cy=\"205.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"287\" y=\"290\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">C</text><rect x=\"356\" y=\"184\" width=\"90\" height=\"90\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><circle cx=\"367.7\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"434.3\" cy=\"195.7\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"367.7\" cy=\"262.3\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"434.3\" cy=\"262.3\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"389.3\" cy=\"205.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"412.7\" cy=\"205.6\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"389.3\" cy=\"252.4\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"412.7\" cy=\"252.4\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"401\" y=\"290\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"14\" fill=\"#1e293b\">D</text></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 3,
+          "hint": "Undo the folds one at a time. Each hole is reflected in the fold line.",
+          "steps": [
+            {
+              "explain": "Count the layers.",
+              "work": "<p>Two folds make 4 layers, so each punch makes 4 holes. There must be \\(2\\times4=8\\) holes.</p>"
+            },
+            {
+              "explain": "Unfold in reverse order.",
+              "work": "<p>Open the bottom first: each hole is reflected across the horizontal fold. Then open the right side: every hole is reflected across the vertical fold.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 162\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"16\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><circle cx=\"33.0\" cy=\"29.0\" r=\"4.0\" fill=\"#2563eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"57.0\" cy=\"40.0\" r=\"4.0\" fill=\"#2563eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"60\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Folded</text><rect x=\"160\" y=\"16\" width=\"50\" height=\"100\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"160\" y1=\"66\" x2=\"210\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"173.0\" cy=\"29.0\" r=\"4.0\" fill=\"#2563eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"173.0\" cy=\"103.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"197.0\" cy=\"40.0\" r=\"4.0\" fill=\"#2563eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"197.0\" cy=\"92.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"185\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Unfold the bottom</text><rect x=\"310\" y=\"16\" width=\"100\" height=\"100\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"360\" y1=\"16\" x2=\"360\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"310\" y1=\"66\" x2=\"410\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"323.0\" cy=\"29.0\" r=\"4.0\" fill=\"#2563eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"397.0\" cy=\"29.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"323.0\" cy=\"103.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"397.0\" cy=\"103.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"347.0\" cy=\"40.0\" r=\"4.0\" fill=\"#2563eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"373.0\" cy=\"40.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"347.0\" cy=\"92.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"373.0\" cy=\"92.0\" r=\"4.0\" fill=\"#f97316\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"360\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Unfold the right side</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare with the pictures.",
+              "work": "<p>The holes must make a mirror pattern in both fold lines, with one hole near each corner and the other four closer to the middle line. This is <b>D</b>. In A the holes are slid, not reflected. B has the inner holes in the wrong places. C has only 4 holes.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 21,
+            "category": "Spatial reasoning"
+          },
+          "keyPoints": [
+            {
+              "text": "through all the layers",
+              "note": "Each punch goes through 4 layers."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "To make green paint, 3 parts of blue paint are mixed with 2 parts of yellow paint. The art room has 12 litres of blue paint and 10 litres of yellow paint.\n\nRosa: “We can use all of the paint and make 22 litres of green paint.”\n\nDan: “If we use all of the blue paint, we will have 2 litres of yellow paint left over.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Rosa only",
+            "Dan only",
+            "Both Rosa and Dan",
+            "Neither Rosa nor Dan"
+          ],
+          "answer": 1,
+          "hint": "How much yellow paint goes with 12 litres of blue paint?",
+          "steps": [
+            {
+              "explain": "Find the yellow paint needed.",
+              "work": "<p>12 litres of blue is 3 parts, so 1 part is \\(12\\div3=4\\) litres. Yellow is 2 parts: \\(2\\times4=8\\) litres.</p>"
+            },
+            {
+              "explain": "Test Rosa.",
+              "work": "<p>Only 8 litres of yellow can be used, so at most \\(12+8=20\\) litres can be made. Rosa is <b>not correct</b>.</p>"
+            },
+            {
+              "explain": "Test Dan.",
+              "work": "<p>\\(10-8=2\\) litres of yellow are left. Dan is <b>correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 22,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "3 parts of blue paint are mixed with 2 parts of yellow paint",
+              "note": "The two amounts must stay in the ratio 3 : 2."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "At a climbing wall, every climber under 12 years old must wear a red band. Four climbers are on the wall.\n\n• Ali is 10 years old.\n• Bea is 14 years old.\n• Cam is wearing a red band.\n• Dee is wearing a blue band.\n\nThe manager wants to find out whether the rule is being followed. Whom does the manager need to check?",
+          "options": [
+            "Ali only",
+            "Ali and Cam",
+            "Ali and Dee",
+            "Bea and Cam"
+          ],
+          "answer": 2,
+          "hint": "Who could be breaking the rule? Only a climber under 12 without a red band.",
+          "steps": [
+            {
+              "explain": "What would break the rule?",
+              "work": "<p>A climber who is <b>under 12</b> and is <b>not</b> wearing a red band.</p>"
+            },
+            {
+              "explain": "Check each climber.",
+              "work": "<p>Ali is 10, so the manager must check the band. Dee has no red band, so the manager must check Dee’s age.</p>"
+            },
+            {
+              "explain": "Who can be skipped?",
+              "work": "<p>Bea is 14, so any band is fine. Cam has a red band, so any age is fine: the rule does not say that older climbers cannot wear red. The answer is <b>Ali and Dee</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 23,
+            "category": "Deduction"
+          },
+          "keyPoints": [
+            {
+              "text": "every climber under 12 years old must wear a red band",
+              "note": "It does not stop older climbers from wearing red."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Six teams play in a tournament. Each team plays every other team once. A win scores 3 points, a draw scores 1 point for each team, and a loss scores 0.\n\nAt the end, the points of all six teams add up to 41. How many games were draws?",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "11"
+          ],
+          "answer": 1,
+          "hint": "How many points are shared out in a game that is won? In a game that is drawn?",
+          "steps": [
+            {
+              "explain": "Count the games.",
+              "work": "<p>Each of 6 teams plays 5 others, and each game has 2 teams: \\(6\\times5\\div2=15\\) games.</p>"
+            },
+            {
+              "explain": "Compare the two kinds of game.",
+              "work": "<p>A game with a winner gives out 3 points. A draw gives out \\(1+1=2\\) points, which is 1 fewer.</p>"
+            },
+            {
+              "explain": "Find the draws.",
+              "work": "<p>With no draws the total would be \\(15\\times3=45\\). The real total is 41, which is 4 fewer, so there were <b>4</b> draws. The other 11 games had a winner.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 24,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "1 point for each team",
+              "note": "A draw gives out 2 points altogether."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q25",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "New traffic lights were put up at the crossing on Mill Road last January. Since then, the number of accidents on Mill Road has halved. This shows that the lights have made drivers more careful.\n\nWhich one of these statements, if true, most weakens the above argument?",
+          "options": [
+            "A new highway opened last January, and now half as many cars use Mill Road.",
+            "The lights cost more than the council had planned.",
+            "The number of accidents on Mill Road had stayed the same for five years before the lights.",
+            "Some drivers say that the lights make their trip longer."
+          ],
+          "answer": 0,
+          "hint": "Look for another reason why the number of accidents could have halved.",
+          "steps": [
+            {
+              "explain": "Find the conclusion.",
+              "work": "<p>The argument says the lights <b>caused</b> the drop, by making drivers more careful.</p>"
+            },
+            {
+              "explain": "Look for another cause.",
+              "work": "<p>If half as many cars use the road, we would expect about half as many accidents <b>even if drivers were no more careful</b>. This gives a different explanation.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Cost and longer trips do not matter here. Five steady years before the lights would make the argument <b>stronger</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 25,
+            "category": "Weaken an argument"
+          },
+          "keyPoints": [
+            {
+              "text": "This shows that the lights have made drivers more careful",
+              "note": "Could something else explain the drop?"
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q26",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Six friends sit around a round table with six equally spaced seats.\n\n• Ada sits directly opposite Ben.\n• Cal sits next to Ben.\n• Dev sits directly opposite Cal.\n• Eve does not sit next to Ada.\n• Fay is the sixth friend.\n\nWhich two friends sit next to Ada?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"130\" r=\"62\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"150\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Table</text><circle cx=\"150.0\" cy=\"34.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"233.1\" cy=\"82.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"233.1\" cy=\"178.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"226.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"66.9\" cy=\"178.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"66.9\" cy=\"82.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/></svg>"
+          },
+          "options": [
+            "Cal and Dev",
+            "Cal and Fay",
+            "Dev and Eve",
+            "Dev and Fay"
+          ],
+          "answer": 3,
+          "hint": "Put Ada at the top and Ben at the bottom, then add Cal.",
+          "steps": [
+            {
+              "explain": "Place Ada, Ben, Cal and Dev.",
+              "work": "<p>Put Ada at the top and Ben at the bottom. Cal is next to Ben, so Dev, who is opposite Cal, is next to Ada.</p>"
+            },
+            {
+              "explain": "Place Eve and Fay.",
+              "work": "<p>One empty seat is next to Ada and the other is next to Ben. Eve is not next to Ada, so Eve is next to Ben and Fay is next to Ada.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"130\" r=\"62\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"150\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Table</text><circle cx=\"150.0\" cy=\"34.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"150\" y=\"34\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Ada</text><circle cx=\"233.1\" cy=\"82.0\" r=\"22\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"233.1\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Fay</text><circle cx=\"233.1\" cy=\"178.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"233.1\" y=\"178\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Cal</text><circle cx=\"150.0\" cy=\"226.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"150\" y=\"226\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Ben</text><circle cx=\"66.9\" cy=\"178.0\" r=\"22\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"66.9\" y=\"178\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Eve</text><circle cx=\"66.9\" cy=\"82.0\" r=\"22\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"66.9\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Dev</text></svg>"
+              }
+            },
+            {
+              "explain": "Answer the question.",
+              "work": "<p>Ada sits between <b>Dev and Fay</b>. If Cal is placed on the other side of Ben, the picture is a mirror image and the answer is the same.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 26,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "directly opposite Ben",
+              "note": "There are two seats between them on each side."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q27",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The table shows how many students go to two schools and how many of them walk to school.\n\n| School | Number of students | Students who walk |\n|---|---|---|\n| Hill School | 200 | 40% |\n| Lake School | 400 | 25% |\n\nAmy: “A student at Hill School is more likely to walk than a student at Lake School.”<br><br>Sam: “More students walk to Lake School than to Hill School.”<br><br>If the information above is true, whose reasoning is correct?",
+          "options": [
+            "Amy only",
+            "Sam only",
+            "Both Amy and Sam",
+            "Neither Amy nor Sam"
+          ],
+          "answer": 2,
+          "hint": "One speaker talks about a percentage and the other about a number of students.",
+          "steps": [
+            {
+              "explain": "Test Amy.",
+              "work": "<p>Amy compares percentages. 40% is greater than 25%, so Amy is <b>correct</b>.</p>"
+            },
+            {
+              "explain": "Test Sam.",
+              "work": "<p>Sam compares numbers of students. Hill: \\(40\\%\\) of 200 is 80. Lake: \\(25\\%\\) of 400 is 100. Since 100 is more than 80, Sam is <b>correct</b>.</p>"
+            },
+            {
+              "explain": "Why can both be right?",
+              "work": "<p>Lake School has twice as many students, so a smaller percentage can still be a larger number.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 27,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "Number of students",
+              "note": "The schools are different sizes, so percentages alone do not give the numbers."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Each letter is always replaced by the same digit. The words STOP, POST and SPOT are written in this code, but not in this order:\n\n2537 &nbsp;&nbsp; 3257 &nbsp;&nbsp; 3752\n\nHow is the word TOPS written in the same code?",
+          "options": [
+            "5723",
+            "7253",
+            "7523",
+            "7532"
+          ],
+          "answer": 2,
+          "hint": "Two of the words start with the same letter. Which two codes start with the same digit?",
+          "steps": [
+            {
+              "explain": "Match the first letters.",
+              "work": "<p>STOP and SPOT both start with S. Two codes start with 3, so S = 3. The other code, 2537, must be POST.</p>"
+            },
+            {
+              "explain": "Read the letters from POST.",
+              "work": "<p>P = 2, O = 5, S = 3, T = 7. Check: STOP = 3752 ✓ and SPOT = 3257 ✓.</p>"
+            },
+            {
+              "explain": "Write TOPS.",
+              "work": "<p>T O P S = 7 5 2 3, so the code is <b>7523</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 28,
+            "category": "Codes and patterns"
+          },
+          "keyPoints": [
+            {
+              "text": "but not in this order",
+              "note": "You must work out which code belongs to which word."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q29",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A student cannot go on the camp unless they have returned a permission form by Friday.\n\nRavi: “I returned my permission form on Wednesday, so I am definitely going on the camp.”\n\nWhich one of the following sentences shows the mistake Ravi has made?",
+          "options": [
+            "Returning the form may not be the only thing a student needs to do to go on the camp.",
+            "Ravi may have returned the form later than other students.",
+            "Some students may return the form but decide not to go.",
+            "The teacher may accept some forms after Friday."
+          ],
+          "answer": 0,
+          "hint": "The form is needed. Is it enough?",
+          "steps": [
+            {
+              "explain": "What does the rule say?",
+              "work": "<p>No form by Friday → no camp. The form is <b>necessary</b>.</p>"
+            },
+            {
+              "explain": "What does Ravi think it says?",
+              "work": "<p>Form returned → camp for certain. But there may be other conditions, such as paying for the camp or a limit on places. The form may not be <b>enough</b>.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Being later than others does not matter before Friday. What other students do, or forms handed in after Friday, do not affect Ravi’s claim about himself.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 29,
+            "category": "Assumptions and mistakes"
+          },
+          "keyPoints": [
+            {
+              "text": "cannot go on the camp unless",
+              "note": "This tells you what is needed, not what is enough."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q30",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The net below is folded to make a cube.\n\nWhich letter is on the face opposite R?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 174\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"56\" y=\"12\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"81\" y=\"37\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">P</text><rect x=\"106\" y=\"12\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"131\" y=\"37\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">Q</text><rect x=\"106\" y=\"62\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"131\" y=\"87\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">R</text><rect x=\"156\" y=\"62\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"181\" y=\"87\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">S</text><rect x=\"156\" y=\"112\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"181\" y=\"137\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">T</text><rect x=\"206\" y=\"112\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"231\" y=\"137\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">U</text></svg>"
+          },
+          "options": [
+            "P",
+            "S",
+            "T",
+            "U"
+          ],
+          "answer": 3,
+          "hint": "Faces that share an edge in the net can never be opposite each other.",
+          "steps": [
+            {
+              "explain": "Remove the faces that touch R.",
+              "work": "<p>Q and S share an edge with R in the net, so they are next to R on the cube.</p>"
+            },
+            {
+              "explain": "Fold the rest.",
+              "work": "<p>Q, R and S fold around one corner. P is joined to Q, and folding brings P up against R. T is joined to S, and folding brings T up against R as well.</p>"
+            },
+            {
+              "explain": "Find the face that is left.",
+              "work": "<p>P, Q, S and T all touch R, so the opposite face is <b>U</b>. In a staircase net like this one, opposite faces are three steps apart: P–S, Q–T and R–U.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 174\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"56\" y=\"12\" width=\"50\" height=\"50\" fill=\"#fed7aa\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"81\" y=\"37\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">P</text><rect x=\"106\" y=\"12\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"131\" y=\"37\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">Q</text><rect x=\"106\" y=\"62\" width=\"50\" height=\"50\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"131\" y=\"87\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">R</text><rect x=\"156\" y=\"62\" width=\"50\" height=\"50\" fill=\"#fed7aa\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"181\" y=\"87\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">S</text><rect x=\"156\" y=\"112\" width=\"50\" height=\"50\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"181\" y=\"137\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">T</text><rect x=\"206\" y=\"112\" width=\"50\" height=\"50\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"231\" y=\"137\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" fill=\"#1e293b\">U</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 30,
+            "category": "Spatial reasoning"
+          },
+          "keyPoints": [
+            {
+              "text": "opposite R",
+              "note": "Opposite faces never share an edge."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q31",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A museum sells these tickets.\n\n| Ticket | Price |\n|---|---|\n| Adult | \\(\\$24\\) |\n| Child | \\(\\$15\\) |\n| Family (2 adults and 2 children) | \\(\\$65\\) |\n| Five children | \\(\\$60\\) |\n\nWhat is the lowest price for a group of 3 adults and 7 children?",
+          "options": [
+            "\\(\\$149\\)",
+            "\\(\\$162\\)",
+            "\\(\\$164\\)",
+            "\\(\\$177\\)"
+          ],
+          "answer": 0,
+          "hint": "Which tickets save money? Try to use both of the special tickets.",
+          "steps": [
+            {
+              "explain": "See how much each special ticket saves.",
+              "work": "<p>Family: \\(2\\times24+2\\times15=78\\), so it saves \\(\\$13\\). Five children: \\(5\\times15=75\\), so it saves \\(\\$15\\).</p>"
+            },
+            {
+              "explain": "Use both.",
+              "work": "<p>1 family ticket (2 adults, 2 children) and 1 five-children ticket leave 1 adult: \\(65+60+24=149\\).</p>"
+            },
+            {
+              "explain": "Check the other ways.",
+              "work": "<p>Five-children ticket only: \\(\\$162\\). One family ticket only: \\(\\$164\\). All single tickets: \\(\\$177\\). The lowest price is <b>\\(\\$149\\)</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 31,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "3 adults and 7 children",
+              "note": "2 + 5 = 7 children fits both special tickets exactly."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q32",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "• All the books on the top shelf are novels.\n• No novel can be borrowed for more than two weeks.\n• Some of the blue books are on the top shelf.\n\nIf the above statements are true, which one of the following must also be true?",
+          "options": [
+            "All novels are on the top shelf.",
+            "All of the blue books are novels.",
+            "Books that are not novels can be borrowed for more than two weeks.",
+            "Some of the blue books cannot be borrowed for more than two weeks."
+          ],
+          "answer": 3,
+          "hint": "Follow the blue books on the top shelf through the other two statements.",
+          "steps": [
+            {
+              "explain": "Join the statements.",
+              "work": "<p>Some blue books → top shelf → novels → cannot be borrowed for more than two weeks.</p>"
+            },
+            {
+              "explain": "Read the result.",
+              "work": "<p>So <b>some of the blue books cannot be borrowed for more than two weeks</b>.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Novels may be on other shelves. Blue books on other shelves may not be novels. The rule about two weeks says nothing about books that are not novels.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 32,
+            "category": "Deduction"
+          },
+          "keyPoints": [
+            {
+              "text": "Some of the blue books",
+              "note": "Not all of them."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q33",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Our library should open on Sundays. Many families are too busy to visit on other days, so opening on Sundays would increase the total number of people who use the library.\n\nWhich one of these statements, if true, most strengthens the above argument?",
+          "options": [
+            "When the library in the next town began to open on Sundays, its weekly number of visitors rose by a third.",
+            "The library bought 500 new books this year.",
+            "Most people who would come on Sunday now visit on Saturday.",
+            "The library would need to pay its workers more on Sundays."
+          ],
+          "answer": 0,
+          "hint": "Which statement is evidence that the total would really go up?",
+          "steps": [
+            {
+              "explain": "Find the claim.",
+              "work": "<p>Opening on Sundays would increase the <b>total</b> number of people who use the library.</p>"
+            },
+            {
+              "explain": "Look for evidence.",
+              "work": "<p>A similar library did the same thing and its <b>weekly total</b> went up. This makes the claim more believable.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>New books have nothing to do with Sundays. If people only moved from Saturday to Sunday, the total would not rise, so that weakens the argument. Higher pay is a reason against opening.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 33,
+            "category": "Strengthen an argument"
+          },
+          "keyPoints": [
+            {
+              "text": "increase the total number of people",
+              "note": "Moving the same visitors to a new day is not an increase."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q34",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "To earn a gold badge, a scout must complete at least 10 activities. These must include at least 3 water activities and at least 2 camping activities. Every scout who does this earns the badge. No activity counts as both water and camping.\n\nChloe: “I have completed 12 activities, and 5 of them were water activities. That is enough to be sure of a gold badge.”\n\nFinn: “I have completed 6 water activities and 4 camping activities. That is enough to be sure of a gold badge.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Chloe only",
+            "Finn only",
+            "Both Chloe and Finn",
+            "Neither Chloe nor Finn"
+          ],
+          "answer": 1,
+          "hint": "Check all three conditions for each scout.",
+          "steps": [
+            {
+              "explain": "List the conditions.",
+              "work": "<p>At least 10 activities, at least 3 water, at least 2 camping.</p>"
+            },
+            {
+              "explain": "Test Chloe.",
+              "work": "<p>12 activities ✓ and 5 water ✓, but she does not say that any were camping. She cannot be sure. Chloe is <b>not correct</b>.</p>"
+            },
+            {
+              "explain": "Test Finn.",
+              "work": "<p>\\(6+4=10\\) activities ✓, 6 water ✓, 4 camping ✓. Finn is <b>correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 34,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "at least 2 camping activities",
+              "note": "Does each scout mention this?"
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q35",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Five cars, P, Q, R, S and T, finish a race at different times.\n\n• P finishes before Q.\n• T finishes immediately after P.\n• R finishes after Q.\n• S finishes before R.\n\nIf these statements are true, which one of the sentences below cannot be true?",
+          "options": [
+            "Q finishes third.",
+            "S finishes first.",
+            "S finishes second.",
+            "T finishes third."
+          ],
+          "answer": 2,
+          "hint": "Join P and T into one block, then see where S can go.",
+          "steps": [
+            {
+              "explain": "Build the order without S.",
+              "work": "<p>T is straight after P, then Q, then R: P T Q R.</p>"
+            },
+            {
+              "explain": "Put S in.",
+              "work": "<p>S is before R but cannot go between P and T. The only orders are S P T Q R, &nbsp; P T S Q R &nbsp; and &nbsp; P T Q S R.</p>"
+            },
+            {
+              "explain": "Test the sentences.",
+              "work": "<p>S first and T third happen in the first order, and Q third happens in the last order. S is first, third or fourth, so <b>S finishes second</b> cannot be true.</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 35,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "immediately after P",
+              "note": "Nobody can finish between P and T."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q36",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "31 students each vote for one of three people to be captain. After 22 votes have been counted, Ana has 10 votes, Ben has 7 and Cai has 5.\n\nWhat is the smallest number of the remaining votes that Ana needs to be certain of finishing with more votes than anyone else?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "Imagine the worst case: every remaining vote that Ana does not get goes to Ben.",
+          "steps": [
+            {
+              "explain": "Count the remaining votes.",
+              "work": "<p>\\(31-22=9\\) votes are left.</p>"
+            },
+            {
+              "explain": "Use the worst case.",
+              "work": "<p>Ben is closest to Ana, so imagine that he gets every vote Ana does not get.</p>"
+            },
+            {
+              "explain": "Test small numbers.",
+              "work": "<p>Ana gets 3: Ana \\(10+3=13\\), Ben \\(7+6=13\\). This is a tie, so it is not enough.<br>Ana gets 4: Ana \\(10+4=14\\), Ben \\(7+5=12\\). Ana wins.</p><p>She needs <b>4</b> votes.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 36,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "to be certain",
+              "note": "Think about the worst case for Ana."
+            },
+            {
+              "text": "more votes than anyone else",
+              "note": "A tie is not enough."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q37",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A café gives a customer a free drink only if the customer has a loyalty card and spends more than \\(\\$20\\). Every club member has a loyalty card.\n\nHugo: “Mae has a loyalty card and spent \\(\\$25\\), so she was given a free drink.”\n\nIsla: “Noel is a club member and was not given a free drink, so he cannot have spent more than \\(\\$20\\).”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Hugo only",
+            "Isla only",
+            "Both Hugo and Isla",
+            "Neither Hugo nor Isla"
+          ],
+          "answer": 3,
+          "hint": "“Only if” tells you what is needed. Does it promise a free drink?",
+          "steps": [
+            {
+              "explain": "Read “only if” carefully.",
+              "work": "<p>Free drink → loyalty card <b>and</b> more than \\(\\$20\\). The arrow does not go the other way: the café does not promise a free drink to everyone who has both.</p>"
+            },
+            {
+              "explain": "Test Hugo.",
+              "work": "<p>Mae has both things that are needed, but there may be another condition, such as one free drink a week. Hugo is <b>not correct</b>.</p>"
+            },
+            {
+              "explain": "Test Isla.",
+              "work": "<p>Noel has a card because he is a member. He could have spent more than \\(\\$20\\) and still not been given a drink, for the same reason. Isla is <b>not correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 37,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "only if",
+              "note": "This shows what is needed, not what is enough."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q38",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "One of four children took the last muffin.\n\nAna: “It was Ben or Cara.”\nBen: “It was not me, and it was not Dan.”\nCara: “It was Ana or Dan.”\nDan: “What Ana said is not true.”\n\nExactly one of the four children told the truth. Who took the last muffin?",
+          "options": [
+            "Ana",
+            "Ben",
+            "Cara",
+            "Dan"
+          ],
+          "answer": 1,
+          "hint": "Suppose each child took it in turn, and count how many statements are true.",
+          "steps": [
+            {
+              "explain": "Suppose it was Ana.",
+              "work": "<p>Ana’s statement is false. Ben’s, Cara’s and Dan’s are true. That is 3 true statements ✗.</p>"
+            },
+            {
+              "explain": "Suppose it was Ben.",
+              "work": "<p>Ana’s statement is true. Ben’s, Cara’s and Dan’s are false. That is <b>1 true statement ✓</b>.</p>"
+            },
+            {
+              "explain": "Suppose it was Cara or Dan.",
+              "work": "<p>Cara: Ana’s and Ben’s statements are true, which is 2 ✗. Dan: Cara’s and Dan’s statements are true, which is 2 ✗.</p><p>So <b>Ben</b> took the muffin.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 38,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "Exactly one of the four children told the truth",
+              "note": "Count the true statements in each case."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q39",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A solid block is 5 cubes long, 4 cubes wide and 3 cubes high. The block stands on a table, and its top and all four sides are painted. The base is not painted.\n\nThe block is then taken apart. How many of the small cubes have exactly two painted faces?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 220\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,193.2 54.0,193.2 54.0,159.2 20.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"20.0,159.2 54.0,159.2 54.0,125.2 20.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"20.0,125.2 54.0,125.2 54.0,91.2 20.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"20.0,91.2 54.0,91.2 71.8,75.9 37.9,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"37.9,75.9 71.8,75.9 89.7,60.6 55.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"55.7,60.6 89.7,60.6 107.6,45.3 73.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"73.6,45.3 107.6,45.3 125.4,30.0 91.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,193.2 88.0,193.2 88.0,159.2 54.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,159.2 88.0,159.2 88.0,125.2 54.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,125.2 88.0,125.2 88.0,91.2 54.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,91.2 88.0,91.2 105.8,75.9 71.8,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"71.8,75.9 105.8,75.9 123.7,60.6 89.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"89.7,60.6 123.7,60.6 141.6,45.3 107.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"107.6,45.3 141.6,45.3 159.4,30.0 125.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,193.2 122.0,193.2 122.0,159.2 88.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,159.2 122.0,159.2 122.0,125.2 88.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,125.2 122.0,125.2 122.0,91.2 88.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,91.2 122.0,91.2 139.8,75.9 105.8,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"105.8,75.9 139.8,75.9 157.7,60.6 123.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"123.7,60.6 157.7,60.6 175.6,45.3 141.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"141.6,45.3 175.6,45.3 193.4,30.0 159.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,193.2 156.0,193.2 156.0,159.2 122.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,159.2 156.0,159.2 156.0,125.2 122.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,125.2 156.0,125.2 156.0,91.2 122.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,91.2 156.0,91.2 173.8,75.9 139.8,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"139.8,75.9 173.8,75.9 191.7,60.6 157.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"157.7,60.6 191.7,60.6 209.6,45.3 175.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"175.6,45.3 209.6,45.3 227.4,30.0 193.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,193.2 190.0,193.2 190.0,159.2 156.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,159.2 190.0,159.2 190.0,125.2 156.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,125.2 190.0,125.2 190.0,91.2 156.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,91.2 190.0,91.2 207.8,75.9 173.8,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"173.8,75.9 207.8,75.9 225.7,60.6 191.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"191.7,60.6 225.7,60.6 243.6,45.3 209.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"209.6,45.3 243.6,45.3 261.4,30.0 227.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,193.2 207.8,177.9 207.8,143.9 190.0,159.2\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,159.2 207.8,143.9 207.8,109.9 190.0,125.2\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,125.2 207.8,109.9 207.8,75.9 190.0,91.2\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"207.8,177.9 225.7,162.6 225.7,128.6 207.8,143.9\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"207.8,143.9 225.7,128.6 225.7,94.6 207.8,109.9\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"207.8,109.9 225.7,94.6 225.7,60.6 207.8,75.9\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"225.7,162.6 243.6,147.3 243.6,113.3 225.7,128.6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"225.7,128.6 243.6,113.3 243.6,79.3 225.7,94.6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"225.7,94.6 243.6,79.3 243.6,45.3 225.7,60.6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"243.6,147.3 261.4,132.0 261.4,98.0 243.6,113.3\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"243.6,113.3 261.4,98.0 261.4,64.0 243.6,79.3\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"243.6,79.3 261.4,64.0 261.4,30.0 243.6,45.3\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"146\" y=\"211.2\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Unpainted base underneath</text></svg>"
+          },
+          "options": [
+            "14",
+            "18",
+            "22",
+            "24"
+          ],
+          "answer": 1,
+          "hint": "Deal with the top layer and the lower two layers separately.",
+          "steps": [
+            {
+              "explain": "Look at the top layer.",
+              "work": "<p>The 4 corner cubes have 3 painted faces. The other cubes along the edges have 2 (the top and one side): \\(3+3+2+2=10\\) cubes.</p>"
+            },
+            {
+              "explain": "Look at the two lower layers.",
+              "work": "<p>Here the top of each cube is hidden. Only the 4 corner cubes of each layer have 2 painted faces: \\(2\\times4=8\\) cubes. The bottom corners count too, because their base is not painted.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 220\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,193.2 54.0,193.2 54.0,159.2 20.0,159.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"20.0,159.2 54.0,159.2 54.0,125.2 20.0,125.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"20.0,125.2 54.0,125.2 54.0,91.2 20.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"20.0,91.2 54.0,91.2 71.8,75.9 37.9,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"37.9,75.9 71.8,75.9 89.7,60.6 55.7,60.6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"55.7,60.6 89.7,60.6 107.6,45.3 73.6,45.3\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"73.6,45.3 107.6,45.3 125.4,30.0 91.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,193.2 88.0,193.2 88.0,159.2 54.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,159.2 88.0,159.2 88.0,125.2 54.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,125.2 88.0,125.2 88.0,91.2 54.0,91.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"54.0,91.2 88.0,91.2 105.8,75.9 71.8,75.9\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"71.8,75.9 105.8,75.9 123.7,60.6 89.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"89.7,60.6 123.7,60.6 141.6,45.3 107.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"107.6,45.3 141.6,45.3 159.4,30.0 125.4,30.0\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,193.2 122.0,193.2 122.0,159.2 88.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,159.2 122.0,159.2 122.0,125.2 88.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,125.2 122.0,125.2 122.0,91.2 88.0,91.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"88.0,91.2 122.0,91.2 139.8,75.9 105.8,75.9\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"105.8,75.9 139.8,75.9 157.7,60.6 123.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"123.7,60.6 157.7,60.6 175.6,45.3 141.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"141.6,45.3 175.6,45.3 193.4,30.0 159.4,30.0\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,193.2 156.0,193.2 156.0,159.2 122.0,159.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,159.2 156.0,159.2 156.0,125.2 122.0,125.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,125.2 156.0,125.2 156.0,91.2 122.0,91.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"122.0,91.2 156.0,91.2 173.8,75.9 139.8,75.9\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"139.8,75.9 173.8,75.9 191.7,60.6 157.7,60.6\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"157.7,60.6 191.7,60.6 209.6,45.3 175.6,45.3\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"175.6,45.3 209.6,45.3 227.4,30.0 193.4,30.0\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,193.2 190.0,193.2 190.0,159.2 156.0,159.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,159.2 190.0,159.2 190.0,125.2 156.0,125.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,125.2 190.0,125.2 190.0,91.2 156.0,91.2\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"156.0,91.2 190.0,91.2 207.8,75.9 173.8,75.9\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"173.8,75.9 207.8,75.9 225.7,60.6 191.7,60.6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"191.7,60.6 225.7,60.6 243.6,45.3 209.6,45.3\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"209.6,45.3 243.6,45.3 261.4,30.0 227.4,30.0\" fill=\"#eff6ff\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,193.2 207.8,177.9 207.8,143.9 190.0,159.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,159.2 207.8,143.9 207.8,109.9 190.0,125.2\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,125.2 207.8,109.9 207.8,75.9 190.0,91.2\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"207.8,177.9 225.7,162.6 225.7,128.6 207.8,143.9\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"207.8,143.9 225.7,128.6 225.7,94.6 207.8,109.9\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"207.8,109.9 225.7,94.6 225.7,60.6 207.8,75.9\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"225.7,162.6 243.6,147.3 243.6,113.3 225.7,128.6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"225.7,128.6 243.6,113.3 243.6,79.3 225.7,94.6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"225.7,94.6 243.6,79.3 243.6,45.3 225.7,60.6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"243.6,147.3 261.4,132.0 261.4,98.0 243.6,113.3\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"243.6,113.3 261.4,98.0 261.4,64.0 243.6,79.3\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"243.6,79.3 261.4,64.0 261.4,30.0 243.6,45.3\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"146\" y=\"211.2\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Unpainted base underneath</text></svg>"
+              }
+            },
+            {
+              "explain": "Add.",
+              "work": "<p>\\(10+8=18\\). The answer is <b>18</b>. If you get 14, you forgot the bottom corners. If you get 24, you painted the base as well.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 39,
+            "category": "Spatial reasoning"
+          },
+          "keyPoints": [
+            {
+              "text": "The base is not painted",
+              "note": "This changes the cubes in the bottom layer."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q40",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Last year, 60 bike riders were hurt at Pine Park. 45 of them were wearing a helmet and 15 were not.\n\nMarcus: “This shows that riders at Pine Park who wear a helmet are more likely to be hurt than riders who do not.”\n\nWhich one of the following sentences shows the mistake Marcus has made?",
+          "options": [
+            "He has not thought about whether some riders were hurt more badly than others.",
+            "He has not thought about how many riders were hurt at other parks.",
+            "He has not thought about how many riders at Pine Park wear a helmet altogether.",
+            "He has not thought about whether the helmets were new or old."
+          ],
+          "answer": 2,
+          "hint": "To compare how likely two groups are to be hurt, what else must you know about each group?",
+          "steps": [
+            {
+              "explain": "What does Marcus compare?",
+              "work": "<p>He compares 45 with 15. These are only <b>numbers of riders who were hurt</b>.</p>"
+            },
+            {
+              "explain": "What is missing?",
+              "work": "<p>To find how likely it is, we need the size of each group. Suppose 900 riders wear a helmet and 100 do not.</p>"
+            },
+            {
+              "explain": "See how the conclusion can change.",
+              "work": "<p>With a helmet: \\(45\\) out of \\(900\\) is \\(5\\%\\). Without: \\(15\\) out of \\(100\\) is \\(15\\%\\). Then riders <b>without</b> a helmet are more likely to be hurt. His mistake is ignoring <b>how many riders wear a helmet altogether</b>.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 40,
+            "category": "Assumptions and mistakes"
+          },
+          "keyPoints": [
+            {
+              "text": "more likely to be hurt",
+              "note": "This needs the size of each group, not only the number hurt."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q41",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Mr Lee has one mixer and one oven. The mixer can mix one cake at a time, and the oven can bake one cake at a time. Each cake must be mixed before it is baked.\n\n| Cake | Mixing time | Baking time |\n|---|---|---|\n| Carrot | 10 minutes | 40 minutes |\n| Lemon | 25 minutes | 20 minutes |\n| Plum | 15 minutes | 30 minutes |\n\nWhat is the shortest time in which he can finish all three cakes?",
+          "options": [
+            "90 minutes",
+            "100 minutes",
+            "105 minutes",
+            "140 minutes"
+          ],
+          "answer": 1,
+          "hint": "The oven is the busiest. How soon can it start, and can it then run without stopping?",
+          "steps": [
+            {
+              "explain": "Add the baking times.",
+              "work": "<p>\\(40+20+30=90\\) minutes of baking. The oven must also wait for the first cake to be mixed.</p>"
+            },
+            {
+              "explain": "Choose the first cake.",
+              "work": "<p>The shortest mixing time is 10 minutes (carrot), so no plan can be shorter than \\(10+90=100\\) minutes.</p>"
+            },
+            {
+              "explain": "Show that 100 minutes is possible.",
+              "work": "<p>Mix carrot, then plum, then lemon. Each cake is ready before the oven is free, so the oven never stops. The shortest time is <b>100 minutes</b>.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 150\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"50\" y=\"45\" text-anchor=\"end\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Mixer</text><text x=\"50\" y=\"89\" text-anchor=\"end\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Oven</text><rect x=\"60\" y=\"30\" width=\"32\" height=\"30\" fill=\"#fed7aa\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"76\" y=\"45\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">C</text><rect x=\"92\" y=\"30\" width=\"48\" height=\"30\" fill=\"#e9d5ff\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"116\" y=\"45\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">Plum</text><rect x=\"140\" y=\"30\" width=\"80\" height=\"30\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"180\" y=\"45\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">Lemon</text><rect x=\"92\" y=\"74\" width=\"128\" height=\"30\" fill=\"#fed7aa\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"156\" y=\"89\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">Carrot</text><rect x=\"220\" y=\"74\" width=\"96\" height=\"30\" fill=\"#e9d5ff\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"268\" y=\"89\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">Plum</text><rect x=\"316\" y=\"74\" width=\"64\" height=\"30\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"348\" y=\"89\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">Lemon</text><line x1=\"60\" y1=\"108\" x2=\"60\" y2=\"114\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"60\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">0</text><line x1=\"92\" y1=\"108\" x2=\"92\" y2=\"114\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"92\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">10</text><line x1=\"140\" y1=\"108\" x2=\"140\" y2=\"114\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"140\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">25</text><line x1=\"220\" y1=\"108\" x2=\"220\" y2=\"114\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"220\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">50</text><line x1=\"316\" y1=\"108\" x2=\"316\" y2=\"114\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"316\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">80</text><line x1=\"380\" y1=\"108\" x2=\"380\" y2=\"114\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"380\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">100</text><text x=\"220\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">minutes</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 41,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "one cake at a time",
+              "note": "Two cakes cannot be in the oven together, but one can be mixed while another bakes."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q42",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Five friends are deciding who will go to the beach.\n\n• If Ava goes, then Ben goes.\n• If Ben goes, then Cleo does not go.\n• Either Cleo or Dan goes, but not both.\n• Dan goes only if Eve goes.\n\nEve is not going. Which one of the following must be true?",
+          "options": [
+            "Ava and Cleo are both going.",
+            "Ben is going, but Dan is not.",
+            "Dan is the only one who is going.",
+            "Cleo is going, but Ava is not."
+          ],
+          "answer": 3,
+          "hint": "Start with Eve and use the last rule first.",
+          "steps": [
+            {
+              "explain": "Start with Eve.",
+              "work": "<p>Dan goes only if Eve goes. Eve is not going, so <b>Dan is not going</b>.</p>"
+            },
+            {
+              "explain": "Use the third rule.",
+              "work": "<p>Exactly one of Cleo and Dan goes, so <b>Cleo is going</b>.</p>"
+            },
+            {
+              "explain": "Work back through the first two rules.",
+              "work": "<p>If Ben went, Cleo would not go. Cleo is going, so Ben is not. If Ava went, Ben would go. Ben is not going, so <b>Ava is not going</b>.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 42,
+            "category": "Deduction"
+          },
+          "keyPoints": [
+            {
+              "text": "Dan goes only if Eve goes",
+              "note": "No Eve means no Dan."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q43",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In the city, birds start to sing earlier in the morning than birds in the countryside. A scientist says that this is caused by street lights, and not by traffic noise.\n\nWhich one of these statements, if true, most strengthens the scientist’s argument?",
+          "options": [
+            "In a quiet country village with bright street lights, birds sing as early as they do in the city.",
+            "Parks with street lights are usually beside noisy roads.",
+            "City birds sing more loudly than birds in the countryside.",
+            "Street lights in most cities are turned off at sunrise."
+          ],
+          "answer": 0,
+          "hint": "Look for a case where there is light but no noise.",
+          "steps": [
+            {
+              "explain": "Find the two possible causes.",
+              "work": "<p>The city has both street lights and traffic noise. The scientist says that the <b>lights</b> are the cause.</p>"
+            },
+            {
+              "explain": "Separate the causes.",
+              "work": "<p>The village has lights but <b>no noise</b>, and its birds still sing early. This shows that light can do it without noise, which supports the scientist.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>If lights and noise are found together, we cannot tell which is the cause. How loudly birds sing and when the lights are turned off do not explain the early singing.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 43,
+            "category": "Strengthen an argument"
+          },
+          "keyPoints": [
+            {
+              "text": "street lights, and not by traffic noise",
+              "note": "You need a case that separates the two."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q44",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "On this die, the numbers on opposite faces add up to 7. At the start, 1 is on top, 2 faces the front and 3 faces the right.\n\nThe die is rolled from square to square along the path shown, without sliding. Which number is on top when the die reaches the end?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 170\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"82\" y=\"30\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"144\" y=\"30\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"206\" y=\"30\" width=\"62\" height=\"62\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"20\" y=\"92\" width=\"62\" height=\"62\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"82\" y=\"92\" width=\"62\" height=\"62\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"144\" y=\"92\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"206\" y=\"92\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"73\" y1=\"61\" x2=\"87\" y2=\"61\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"96.0,61.0 87.0,66.0 87.0,56.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"61\" x2=\"149\" y2=\"61\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"158.0,61.0 149.0,66.0 149.0,56.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"175\" y1=\"83\" x2=\"175\" y2=\"97\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"175.0,106.0 170.0,97.0 180.0,97.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"197\" y1=\"123\" x2=\"211\" y2=\"123\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"220.0,123.0 211.0,128.0 211.0,118.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"51\" y=\"61\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">Start</text><text x=\"237\" y=\"123\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"11\" fill=\"#1e293b\">End</text><polygon points=\"320.0,66.0 376.0,66.0 400.0,42.0 344.0,42.0\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"376.0,66.0 400.0,42.0 400.0,98.0 376.0,122.0\" fill=\"#fcd34d\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"320\" y=\"66\" width=\"56\" height=\"56\" fill=\"#fde68a\" stroke=\"#475569\" stroke-width=\"2\" /><text x=\"360\" y=\"54\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" fill=\"#1e293b\">1</text><text x=\"348\" y=\"94\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"19\" fill=\"#1e293b\">2</text><text x=\"388\" y=\"82\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" fill=\"#1e293b\">3</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"12\" fill=\"#1e293b\">Die at the start</text></svg>"
+          },
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "Roll the die one square at a time. Keep track of the top, the front and the right-hand face.",
+          "steps": [
+            {
+              "explain": "Find the hidden faces at the start.",
+              "work": "<p>Bottom = 6 (opposite 1), back = 5 (opposite 2), left = 4 (opposite 3).</p>"
+            },
+            {
+              "explain": "Roll right twice.",
+              "work": "<p>When the die rolls right, the left face comes to the top. First roll: top 4, right 1, left 6. Second roll: top 6, right 4, left 3. The front is still 2 and the back is still 5.</p>"
+            },
+            {
+              "explain": "Roll towards the front, then right.",
+              "work": "<p>When the die rolls towards the front, the back face comes to the top, so the top is 5. The left face is still 3. The last roll right brings the left face to the top, so the number on top is <b>3</b>.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 166\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"82\" y=\"30\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"144\" y=\"30\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"206\" y=\"30\" width=\"62\" height=\"62\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"20\" y=\"92\" width=\"62\" height=\"62\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"82\" y=\"92\" width=\"62\" height=\"62\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"144\" y=\"92\" width=\"62\" height=\"62\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\" /><rect x=\"206\" y=\"92\" width=\"62\" height=\"62\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"2\" /><line x1=\"73\" y1=\"61\" x2=\"87\" y2=\"61\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"96.0,61.0 87.0,66.0 87.0,56.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"61\" x2=\"149\" y2=\"61\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"158.0,61.0 149.0,66.0 149.0,56.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"175\" y1=\"83\" x2=\"175\" y2=\"97\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"175.0,106.0 170.0,97.0 180.0,97.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"197\" y1=\"123\" x2=\"211\" y2=\"123\" stroke=\"#2563eb\" stroke-width=\"2.5\" /><polygon points=\"220.0,123.0 211.0,128.0 211.0,118.0\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"51\" y=\"61\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"20\" fill=\"#1e293b\">1</text><text x=\"113\" y=\"61\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"20\" fill=\"#1e293b\">4</text><text x=\"175\" y=\"61\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"20\" fill=\"#1e293b\">6</text><text x=\"175\" y=\"123\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"20\" fill=\"#1e293b\">5</text><text x=\"237\" y=\"123\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"20\" fill=\"#1e293b\">3</text><text x=\"144\" y=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"13\" fill=\"#1e293b\">Number on top after each roll</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 44,
+            "category": "Spatial reasoning"
+          },
+          "keyPoints": [
+            {
+              "text": "opposite faces add up to 7",
+              "note": "Use this to find the three hidden faces."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q45",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In a class of 30 students, 22 have a pet, 19 play a sport and 24 learn an instrument.\n\nWhat is the smallest possible number of students who do all three?",
+          "options": [
+            "0",
+            "5",
+            "11",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "Count the students who do NOT do each thing.",
+          "steps": [
+            {
+              "explain": "Count who misses out on each thing.",
+              "work": "<p>No pet: \\(30-22=8\\). No sport: \\(30-19=11\\). No instrument: \\(30-24=6\\).</p>"
+            },
+            {
+              "explain": "Make the overlap as small as possible.",
+              "work": "<p>To have as few students as possible doing all three, these must all be different students: \\(8+11+6=25\\) students miss exactly one thing.</p>"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "<p>\\(30-25=5\\). At least <b>5</b> students must do all three. The answer 11 comes from using only pets and sports: \\(22+19-30=11\\).</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 45,
+            "category": "Number problem solving"
+          },
+          "keyPoints": [
+            {
+              "text": "smallest possible number",
+              "note": "Spread out the students who miss something."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q46",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In an old number system, only three symbols are used: ○, △ and □. The first ten numbers are written like this.\n\n| Number | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Symbols | △ | □ | △○ | △△ | △□ | □○ | □△ | □□ | △○○ | △○△ |\n\nWhich number is written as □△○?",
+          "options": [
+            "12",
+            "18",
+            "21",
+            "24"
+          ],
+          "answer": 2,
+          "hint": "Our number system uses ten digits, with places worth 1, 10 and 100. This system has only three digits.",
+          "steps": [
+            {
+              "explain": "Find the value of each symbol.",
+              "work": "<p>△ = 1 and □ = 2. The symbol ○ works like our 0: it holds an empty place.</p>"
+            },
+            {
+              "explain": "Find the value of each place.",
+              "work": "<p>△○ is 3, so the second place from the right is worth 3. △○○ is 9, so the third place is worth 9.</p>"
+            },
+            {
+              "explain": "Work out □△○.",
+              "work": "<p>\\(2\\times9+1\\times3+0=18+3=21\\). The number is <b>21</b>.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 46,
+            "category": "Codes and patterns"
+          },
+          "keyPoints": [
+            {
+              "text": "only three symbols are used",
+              "note": "So the places are worth 1, 3 and 9."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q47",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The 30 students in a class sat a test, and their average mark was 70. The 10 students in the Blue group had an average mark of 82.\n\nAda: “The other 20 students had an average mark of 64.”\n\nBo: “Every student in the Blue group had a higher mark than every student who was not in the Blue group.”\n\nIf the information above is true, whose reasoning is correct?",
+          "options": [
+            "Ada only",
+            "Bo only",
+            "Both Ada and Bo",
+            "Neither Ada nor Bo"
+          ],
+          "answer": 0,
+          "hint": "Use total marks to check Ada. For Bo, remember that an average hides the single marks.",
+          "steps": [
+            {
+              "explain": "Test Ada.",
+              "work": "<p>Whole class: \\(30\\times70=2100\\) marks. Blue group: \\(10\\times82=820\\) marks. The others: \\(2100-820=1280\\), and \\(1280\\div20=64\\). Ada is <b>correct</b>.</p>"
+            },
+            {
+              "explain": "Test Bo.",
+              "work": "<p>An average does not tell us each student’s mark. A student in the Blue group could have 50, and a student outside it could have 95, with the same averages. Bo is <b>not correct</b>.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 47,
+            "category": "Whose reasoning is correct"
+          },
+          "keyPoints": [
+            {
+              "text": "average mark of 82",
+              "note": "Single marks can be far above or below the average."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q48",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Students who go to the school’s Breakfast Club have a better attendance record than other students. The principal says that if every student joined the club, attendance in the whole school would improve.\n\nWhich one of these statements, if true, most weakens the principal’s argument?",
+          "options": [
+            "Some students who do not go to the club have never missed a day of school.",
+            "The club is open on four mornings each week.",
+            "Only students who already have a good attendance record are allowed to join the club.",
+            "Many students say that the club’s food is very good."
+          ],
+          "answer": 2,
+          "hint": "Did the club cause the good attendance, or did the good attendance come first?",
+          "steps": [
+            {
+              "explain": "Find the hidden assumption.",
+              "work": "<p>The principal assumes that the club <b>causes</b> good attendance.</p>"
+            },
+            {
+              "explain": "Find the statement that breaks it.",
+              "work": "<p>If only students with good attendance can join, good attendance came <b>first</b>. The club may not have changed anyone’s attendance, so adding everyone may not help.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>A few students with perfect attendance outside the club do not show that the club has no effect on others. Opening days do not matter here, and good food might even help the argument.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 48,
+            "category": "Weaken an argument"
+          },
+          "keyPoints": [
+            {
+              "text": "if every student joined the club",
+              "note": "This works only if the club causes better attendance."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q49",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Six talks are given one after another at a science fair: Ants, Bees, Caves, Drones, Eels and Frogs.\n\n• Exactly two talks are given between Ants and Caves, and Ants is before Caves.\n• Bees is given immediately after Drones.\n• Frogs is given after Caves.\n• Eels is neither the first nor the last talk.\n\nWhich talk is given third?",
+          "options": [
+            "Ants",
+            "Bees",
+            "Drones",
+            "Eels"
+          ],
+          "answer": 1,
+          "hint": "Try the possible places for Ants and Caves first.",
+          "steps": [
+            {
+              "explain": "List the places for Ants and Caves.",
+              "work": "<p>With two talks between them: 1st and 4th, 2nd and 5th, or 3rd and 6th. Frogs is after Caves, so Caves cannot be 6th.</p>"
+            },
+            {
+              "explain": "Try 2nd and 5th.",
+              "work": "<p>Frogs must be 6th. Drones and Bees need two places together, so they are 3rd and 4th. Eels would then be 1st, which is not allowed ✗.</p>"
+            },
+            {
+              "explain": "Try 1st and 4th.",
+              "work": "<p>Drones and Bees must be 2nd and 3rd, because Frogs needs 5th or 6th. Eels is not last, so Eels is 5th and Frogs is 6th.</p><p>Ants, Drones, <b>Bees</b>, Caves, Eels, Frogs. The third talk is Bees.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 49,
+            "category": "Ordering and logic puzzles"
+          },
+          "keyPoints": [
+            {
+              "text": "immediately after Drones",
+              "note": "These two talks move together as a block."
+            }
+          ]
+        },
+        {
+          "id": "sch-sel-tsn1-q50",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A jar holds 12 marbles. They are red, blue and green, and there is at least one of each colour. There are more red marbles than blue marbles, and more blue marbles than green marbles.\n\nWhich one of these extra facts would let you work out exactly how many marbles there are of each colour?",
+          "options": [
+            "There are 2 green marbles.",
+            "There are 3 blue marbles.",
+            "There are 7 red marbles.",
+            "There are 5 blue marbles."
+          ],
+          "answer": 3,
+          "hint": "For each fact, list all the sets that add to 12. You need a fact that leaves only one.",
+          "steps": [
+            {
+              "explain": "Test “5 blue”.",
+              "work": "<p>Red is at least 6. Red and green add to \\(12-5=7\\), and green is at least 1, so red is 6 and green is 1. There is <b>only one</b> possibility ✓.</p>"
+            },
+            {
+              "explain": "Test the others (red, blue, green).",
+              "work": "<p>2 green: 7, 3, 2 or 6, 4, 2 ✗.<br>3 blue: 8, 3, 1 or 7, 3, 2 ✗.<br>7 red: 7, 4, 1 or 7, 3, 2 ✗.</p>"
+            },
+            {
+              "explain": "Answer the question.",
+              "work": "<p>Only <b>“There are 5 blue marbles”</b> leaves one possibility.</p>"
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 3,
+          "meta": {
+            "source": "Sapere Original · Thinking Skills",
+            "test": "New Set 1",
+            "number": 50,
+            "category": "Deduction"
+          },
+          "keyPoints": [
+            {
+              "text": "exactly how many marbles there are of each colour",
+              "note": "The fact must leave only one possible set."
+            }
+          ]
         }
       ]
     }
