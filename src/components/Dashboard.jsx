@@ -24,6 +24,8 @@ import { TIME_OPTIONS } from '../constants/timeOptions';
 import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
 import { upcomingExams, formatExamDate, formatExamTime } from '../utils/examCountdown';
+import { keyDatesFor } from '../utils/nswKeyDates';
+import { formatDay } from '../utils/examDates';
 import { seedLeaderboardFromExistingData } from '../services/leaderboardService';
 import JourneyMapSnapshot from './JourneyMapSnapshot';
 import MedalShelf from './MedalShelf';
@@ -804,6 +806,19 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
             });
           });
 
+          // NSW test dates for this year level: the next three within 90 days.
+          (profile ? keyDatesFor(profile) : []).filter((e) => e.daysLeft >= 0 && e.daysLeft <= 90).slice(0, 3).forEach((e) => {
+            items.push({
+              key: e.key,
+              color: '#0ea5e9',
+              title: e.title,
+              subtitle: e.end === e.start ? formatDay(e.start) : `${formatDay(e.start, { day: 'numeric', month: 'short' })} – ${formatDay(e.end)}`,
+              todayText: 'Today',
+              dday: e.daysLeft,
+              onClick: () => setActiveTab('Schedule'),
+            });
+          });
+
           if (items.length === 0) return null;
           items.sort((a, b) => a.dday - b.dday);
 
@@ -814,7 +829,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               boxShadow: '0 10px 30px rgba(15,23,42,0.06)', overflow: 'hidden',
             }}>
               <div style={{ padding: '16px 20px 6px', fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#94a3b8' }}>
-                Upcoming exams
+                Upcoming exams &amp; dates
               </div>
               {items.map((item, i) => (
                 <button
@@ -834,7 +849,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#0f172a' }}>{item.title}</div>
                     <div style={{ fontSize: '0.72rem', color: '#64748b', marginTop: '1px' }}>
-                      {item.dday === 0 ? 'Exam is today! Good luck! 🎉' : item.subtitle}
+                      {item.dday === 0 ? (item.todayText || 'Exam is today! Good luck! 🎉') : item.subtitle}
                     </div>
                   </div>
                   <div style={{ fontSize: '1.425rem', fontWeight: 900, color: item.color, flexShrink: 0 }}>

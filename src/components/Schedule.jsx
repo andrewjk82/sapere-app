@@ -11,6 +11,7 @@ import { useProfile } from '../context/ProfileContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
 import { normalizeExamEntry, formatExamTime } from '../utils/examCountdown';
+import { keyDatesFor, keyDatesOn } from '../utils/nswKeyDates';
 import { localCache } from '../services/localCacheService';
 import { getCachedSessions } from '../utils/sessionsCache';
 import { subscribeStudentSessions, fetchStudentSessionsRange, sessionWindowStart } from '../services/studentSessionsService';
@@ -228,6 +229,8 @@ const Schedule = ({ students = [] }) => {
     });
     return map;
   }, [isAdmin, profile?.studySubjectExamDates]);
+  // NSW test dates: the teacher sees all of them, a student the ones for their year.
+  const keyDates = useMemo(() => (isAdmin ? keyDatesFor(null) : profile ? keyDatesFor(profile) : []), [isAdmin, profile]);
   const [selectedSession, setSelectedSession] = useState(null);
   const [lessonSession, setLessonSession] = useState(null);   // the lesson screen (PDF + notes) for this session
   // "Check the mistake": earlier homework's ✗ / ½ questions, redone together in this lesson.
@@ -1149,6 +1152,21 @@ const Schedule = ({ students = [] }) => {
                     );
                   });
                 })()}
+
+                {keyDatesOn(keyDates, dateStr).map((event, i) => (
+                  <div
+                    key={event.key}
+                    title={event.title}
+                    style={{
+                      position: 'absolute', top: `${3 + i * 30}px`, height: '28px', left: '4px', right: '4px',
+                      background: '#eef2ff', border: '1.5px dashed #6366f1', borderRadius: '8px', padding: '1px 5px',
+                      zIndex: 6, overflow: 'hidden', fontSize: '9px', lineHeight: '11.5px', fontWeight: 900, color: '#4338ca',
+                      display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', wordBreak: 'break-word',
+                    }}
+                  >
+                    {event.title}
+                  </div>
+                ))}
 
                 {(examsByDate[dateStr] || []).map(({ subject, entry }) => {
                   const [h, m] = entry.time ? entry.time.split(':').map(Number) : [null, null];
