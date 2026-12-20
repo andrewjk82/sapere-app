@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
 import { doc, getDoc, writeBatch } from 'firebase/firestore';
 import { db } from '../firebase/config';
+import { useAuth } from '../context/AuthContext';
+import { refreshOnlineLinks } from '../utils/onlineLesson';
 import { meetLinkOf } from '../utils/meetLink';
 
 // Teacher field for the Google Meet link of one student, or of every member of a group.
 export default function MeetLinkField({ uids, label }) {
   const key = uids.join(',');
+  const { user } = useAuth();
   const [value, setValue] = useState('');
   const [accounts, setAccounts] = useState(null);
   const [mixed, setMixed] = useState(false);
@@ -37,6 +40,7 @@ export default function MeetLinkField({ uids, label }) {
       setValue(link);
       setMixed(false);
       setStatus(link ? 'Saved' : 'Removed');
+      await refreshOnlineLinks(user?.uid).catch(() => setStatus('Saved, but lessons already online kept the old link. Turn Online off and on.'));
     } catch {
       setStatus('Couldn’t save. Try again.');
     }
