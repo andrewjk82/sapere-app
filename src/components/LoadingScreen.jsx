@@ -1,3 +1,4 @@
+import { freshUrl } from '../utils/cacheBust';
 import { useEffect, useState } from 'react';
 import { clearOwnLocalCache } from '../utils/crashRecovery';
 
@@ -17,10 +18,7 @@ const LoadingScreen = ({ detail = '' }) => {
     return () => { window.clearTimeout(timer); window.clearInterval(tick); };
   }, []);
 
-  const reload = () => {
-    const sep = window.location.search ? '&' : '?';
-    window.location.replace(`${window.location.href.replace(/([?&])_cb=\d+/, '$1').replace(/[?&]$/, '')}${sep}_cb=${Date.now()}`);
-  };
+  const reload = () => window.location.replace(freshUrl());
 
   const fixAndReload = async () => {
     setBusy(true);

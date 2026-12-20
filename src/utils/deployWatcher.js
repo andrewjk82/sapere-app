@@ -1,3 +1,5 @@
+import { freshUrl } from './cacheBust';
+
 // A tab that stays open across a deploy still runs the old build, and the old build's lazy chunks
 // (Curriculum, Schedule, ...) no longer exist on the server: opening a section then fails with
 // "Importing a module script failed" (2026-12-10, teacher iPad). Detect that a newer build is live
@@ -41,6 +43,5 @@ export const startDeployWatcher = () => {
 };
 
 export const reloadForNewDeploy = () => {
-  const sep = window.location.search ? '&' : '?';
-  window.location.replace(`${window.location.href}${sep}_cb=${Date.now()}`);
+  window.location.replace(freshUrl());
 };

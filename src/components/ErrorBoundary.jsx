@@ -1,3 +1,4 @@
+import { freshUrl } from '../utils/cacheBust';
 import React from 'react';
 import {
   isChunkLoadError,
@@ -56,8 +57,7 @@ class ErrorBoundary extends React.Component {
       try {
         sessionStorage.setItem(QUOTA_RELOAD_KEY, String(Date.now()));
         clearOwnLocalCache();
-        const sep = window.location.search ? '&' : '?';
-        window.location.replace(window.location.href + sep + `_cb=${Date.now()}`);
+        window.location.replace(freshUrl());
       } catch { /* sessionStorage unavailable — fall back to manual Reload */ }
     }
   }

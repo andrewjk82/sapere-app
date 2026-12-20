@@ -1,3 +1,5 @@
+import { freshUrl } from './cacheBust';
+
 // Shared detection/recovery logic for known "unrecoverable-looking" crash
 // signatures — used by both ErrorBoundary (render-phase errors) and the
 // global window 'error'/'unhandledrejection' listeners in main.jsx
@@ -123,10 +125,7 @@ export const chunkUrlsInImporter = (importer, base) => {
 // Navigate to this page again with a cache-busting parameter (fresh index.html), after repairing the cache.
 export const reloadWithRepair = (message, extraUrls = []) => {
   const quota = isStorageQuotaError(message);
-  const go = () => {
-    const sep = window.location.search ? '&' : '?';
-    window.location.replace(window.location.href + sep + `_cb=${Date.now()}`);
-  };
+  const go = () => window.location.replace(freshUrl());
   if (quota) {
     clearOwnLocalCache();
     return clearFirestoreIndexedDb().then(go, go);
@@ -166,8 +165,7 @@ export const attemptAutoReload = (message) => {
     try {
       sessionStorage.setItem(QUOTA_RELOAD_KEY, String(Date.now()));
       clearOwnLocalCache();
-      const sep = window.location.search ? '&' : '?';
-      window.location.replace(window.location.href + sep + `_cb=${Date.now()}`);
+      window.location.replace(freshUrl());
       return true;
     } catch { /* sessionStorage unavailable — fall through */ }
   }
