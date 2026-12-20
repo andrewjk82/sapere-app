@@ -16316,6 +16316,712 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "sch-acer-ol1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "An apple and a pear together cost \\(\\$2.30\\). Two apples and three pears cost \\(\\$5.00\\). What is the price of four apples and one pear?",
+          "options": [
+            "\\(\\$6.40\\)",
+            "\\(\\$7.20\\)",
+            "\\(\\$8.00\\)",
+            "\\(\\$8.50\\)"
+          ],
+          "answer": 2,
+          "hint": "Double the first sentence so that it has 2 apples, like the second. Compare the two to find the price of one pear.",
+          "steps": [
+            {
+              "explain": "Write the two facts as bars.",
+              "work": "<p>Let \\(a\\) be an apple and \\(p\\) a pear. <span style=\"color:#2563eb;font-weight:700\">\\(a+p=2.30\\)</span> and <span style=\"color:#d97706;font-weight:700\">\\(2a+3p=5.00\\)</span>.</p><p>Double the first fact: <span style=\"color:#16a34a;font-weight:700\">\\(2a+2p=4.60\\)</span>.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 244\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20.0\" y=\"34.0\" width=\"96.0\" height=\"34.0\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"68.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"116.0\" y=\"34.0\" width=\"48.0\" height=\"34.0\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"140.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"176.0\" y=\"57.0\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $2.30</text><text x=\"20.0\" y=\"26.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 apple + 1 pear</text><rect x=\"20.0\" y=\"96.0\" width=\"96.0\" height=\"34.0\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"68.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"116.0\" y=\"96.0\" width=\"48.0\" height=\"34.0\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"140.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><rect x=\"164.0\" y=\"96.0\" width=\"96.0\" height=\"34.0\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"212.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"260.0\" y=\"96.0\" width=\"48.0\" height=\"34.0\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"284.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"320.0\" y=\"119.0\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $4.60 (double it)</text><text x=\"20.0\" y=\"88.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 apples + 2 pears</text><rect x=\"20.0\" y=\"158.0\" width=\"96.0\" height=\"34.0\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"68.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"116.0\" y=\"158.0\" width=\"48.0\" height=\"34.0\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"140.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><rect x=\"164.0\" y=\"158.0\" width=\"96.0\" height=\"34.0\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"212.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"260.0\" y=\"158.0\" width=\"48.0\" height=\"34.0\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"284.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><rect x=\"308.0\" y=\"158.0\" width=\"48.0\" height=\"34.0\" rx=\"6\" fill=\"#fecaca\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"368.0\" y=\"181.0\" text-anchor=\"start\" fill=\"#d97706\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= $5.00</text><text x=\"20.0\" y=\"150.0\" text-anchor=\"start\" fill=\"#475569\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 apples + 3 pears (given)</text><text x=\"332.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">extra pear</text><text x=\"332.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">$5.00 − $4.60 = $0.40</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare with the second fact to find one pear.",
+              "work": "<p>The second fact has one more pear than the doubled first fact, so one pear costs \\(5.00-4.60=<span style=\"color:#dc2626;font-weight:700\">0.40</span>\\) dollars: \\(p=\\$0.40\\).</p>"
+            },
+            {
+              "explain": "Find one apple.",
+              "work": "<p>\\(a+0.40=2.30\\), so \\(a=2.30-0.40=<span style=\"color:#16a34a;font-weight:700\">1.90</span>\\) dollars.</p>"
+            },
+            {
+              "explain": "Find four apples and one pear.",
+              "work": "<p>\\(4a+p=4\\times1.90+0.40=7.60+0.40=<span style=\"color:#dc2626;font-weight:700\">8.00</span>\\) dollars.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>\\(\\$6.40\\), \\(\\$7.20\\) and \\(\\$8.50\\) do not match \\(4\\times1.90+0.40\\). For example \\(\\$7.20=4\\times1.90-0.40\\) subtracts the pear instead of adding it.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">C</span>.",
+              "work": "<p>\\(\\$8.00\\)</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 1,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "An apple and a pear together cost",
+              "note": "This gives \\(a+p=2.30\\)."
+            },
+            {
+              "text": "Two apples and three pears cost",
+              "note": "This gives \\(2a+3p=5.00\\)."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Four ramen shops sell ramen in either cups or bowls, but not both. Each shop only sells one flavour of ramen they specialise in, either spicy, or chicken flavoured.\n\nShop A sells ramen in the same container as Shop B.\nShop B sells a different flavour of ramen from the other three shops.\nShop C is the only shop which sells ramen in cups.\nShop D sells chicken flavoured ramen in bowls.\n\nWhich of the following statements must be true?",
+          "options": [
+            "Shop B sells ramen in cups",
+            "Shop A sells chicken flavoured ramen",
+            "Shop C sells spicy ramen",
+            "There is only one shop which sells chicken flavoured ramen"
+          ],
+          "answer": 1,
+          "hint": "Use the clues about containers first (who sells cups?), then use the flavour clues one shop at a time.",
+          "steps": [
+            {
+              "explain": "Containers.",
+              "work": "<p>Shop C is the <span style=\"color:#d97706;font-weight:700\">only</span> shop selling cups, so A, B and D all sell <span style=\"color:#2563eb;font-weight:700\">bowls</span>. (This also agrees with \"A is in the same container as B\" and \"D sells in bowls\".)</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 532 140\" width=\"100%\" height=\"auto\" style=\"max-width:532px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"110\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"160.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop A</text><rect x=\"214\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"264.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop B</text><rect x=\"318\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"368.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop C</text><rect x=\"422\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"472.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop D</text><text x=\"10.0\" y=\"70.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Container</text><text x=\"10.0\" y=\"116.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Flavour</text><rect x=\"110\" y=\"48\" width=\"100\" height=\"34\" fill=\"#e8ebf6\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"160.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bowl</text><rect x=\"214\" y=\"48\" width=\"100\" height=\"34\" fill=\"#e8ebf6\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bowl</text><rect x=\"318\" y=\"48\" width=\"100\" height=\"34\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"368.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Cup</text><rect x=\"422\" y=\"48\" width=\"100\" height=\"34\" fill=\"#e8ebf6\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"472.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bowl</text><text x=\"370.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">only C has cups</text></svg>"
+              }
+            },
+            {
+              "explain": "Flavours.",
+              "work": "<p>D is <span style=\"color:#16a34a;font-weight:700\">chicken</span>. B has a different flavour from each of A, C and D, so B is not chicken: B is <span style=\"color:#dc2626;font-weight:700\">spicy</span>.</p><p>A, C and D must each differ from B, so A, C and D are all <span style=\"color:#16a34a;font-weight:700\">chicken</span>.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 532 140\" width=\"100%\" height=\"auto\" style=\"max-width:532px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"110\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"160.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop A</text><rect x=\"214\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"264.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop B</text><rect x=\"318\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"368.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop C</text><rect x=\"422\" y=\"10\" width=\"100\" height=\"34\" fill=\"#3b66c8\"/><text x=\"472.0\" y=\"33\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">Shop D</text><text x=\"10.0\" y=\"70.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Container</text><text x=\"10.0\" y=\"116.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Flavour</text><rect x=\"110\" y=\"48\" width=\"100\" height=\"34\" fill=\"#e8ebf6\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"160.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bowl</text><rect x=\"110\" y=\"94\" width=\"100\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"160.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chicken</text><rect x=\"214\" y=\"48\" width=\"100\" height=\"34\" fill=\"#e8ebf6\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bowl</text><rect x=\"214\" y=\"94\" width=\"100\" height=\"34\" fill=\"#fecaca\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Spicy</text><rect x=\"318\" y=\"48\" width=\"100\" height=\"34\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"368.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Cup</text><rect x=\"318\" y=\"94\" width=\"100\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"368.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chicken</text><rect x=\"422\" y=\"48\" width=\"100\" height=\"34\" fill=\"#e8ebf6\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"472.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bowl</text><rect x=\"422\" y=\"94\" width=\"100\" height=\"34\" fill=\"#bbf7d0\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"472.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chicken</text></svg>"
+              }
+            },
+            {
+              "explain": "Check each statement.",
+              "work": "<p>A: B sells bowls, not cups \\(\\times\\). B: A sells chicken \\(\\checkmark\\). C: C sells chicken, not spicy \\(\\times\\). D: A, C and D all sell chicken, so there are three such shops \\(\\times\\).</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">B</span>.",
+              "work": "<p>Shop A sells chicken flavoured ramen</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 2,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "Shop C is the only shop which sells ramen in cups",
+              "note": "So A, B and D sell bowls."
+            },
+            {
+              "text": "Shop B sells a different flavour of ramen from the other three shops",
+              "note": "B is the odd one out; A, C and D share one flavour."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "It takes 6 builders 12 days to construct one hut.\n\nOn one particular project, 6 builders were constructing a hut. However, after 4 days, 3 builders had to leave.\n\nHow many more days will it take for the remaining builders to finish the hut?",
+          "options": [
+            "12",
+            "16",
+            "18",
+            "20"
+          ],
+          "answer": 1,
+          "hint": "Measure the work in \"builder-days\": 6 builders for 12 days is one hut. How much of this was done in the first 4 days?",
+          "steps": [
+            {
+              "explain": "Work out the whole hut.",
+              "work": "<p>One hut is \\(6\\times12=<span style=\"color:#2563eb;font-weight:700\">72</span>\\) builder-days of work.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 120\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"40\" width=\"140.0\" height=\"38\" fill=\"#bfdbfe\" stroke=\"#475569\" stroke-width=\"1.8\"/><rect x=\"160.0\" y=\"40\" width=\"280.0\" height=\"38\" fill=\"#fde68a\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"90.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"16\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"300.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"16\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48 left</text><text x=\"90.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 × 4 days</text><text x=\"300.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 builders × ? days</text><line x1=\"20.0\" y1=\"22.0\" x2=\"440.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">whole hut = 6 × 12 = 72 units</text></svg>"
+              }
+            },
+            {
+              "explain": "Work done in the first 4 days.",
+              "work": "<p>6 builders worked 4 days: \\(6\\times4=<span style=\"color:#16a34a;font-weight:700\">24</span>\\) builder-days.</p>"
+            },
+            {
+              "explain": "Work still to do.",
+              "work": "<p>\\(72-24=<span style=\"color:#d97706;font-weight:700\">48</span>\\) builder-days.</p>"
+            },
+            {
+              "explain": "Time for 3 builders.",
+              "work": "<p>\\(48\\div3=<span style=\"color:#dc2626;font-weight:700\">16</span>\\) more days.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>12 is the time for the whole hut with 6 builders. If the 3 builders left from the start, the hut would take \\(72\\div3=24\\) days, and 18 or 20 do not match \\(48\\div3\\).</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">B</span>.",
+              "work": "<p>16</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 3,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "after 4 days, 3 builders had to leave",
+              "note": "Only 24 of the 72 builder-days were done before this."
+            },
+            {
+              "text": "How many more days",
+              "note": "Divide the work left by the 3 remaining builders."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The clock shows the time at 1:30pm.\n\nWhat is the angle between the hour hand and minute hand?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"150\" r=\"126\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"3.4\"/><text x=\"201.0\" y=\"67.7\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"238.3\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"252.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"238.3\" y=\"207.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"201.0\" y=\"244.3\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"150.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"99.0\" y=\"244.3\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"61.7\" y=\"207.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"48.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"61.7\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"99.0\" y=\"67.7\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"150.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"150.0\" y1=\"150.0\" x2=\"189.6\" y2=\"110.4\" stroke=\"#1e293b\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"198.1,101.9 193.8,114.6 185.4,106.2\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"150.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,234.0 144.0,222.0 156.0,222.0\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"5\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "100 degrees",
+            "115 degrees",
+            "120 degrees",
+            "135 degrees"
+          ],
+          "answer": 3,
+          "hint": "There are 12 equal spaces on a clock face, so one space is \\(360\\div12=30^\\circ\\). At 1:30 the hour hand is half way between 1 and 2.",
+          "steps": [
+            {
+              "explain": "Angle between neighbouring numbers.",
+              "work": "<p>\\(360^\\circ\\div12=<span style=\"color:#2563eb;font-weight:700\">30^\\circ</span>\\).</p>"
+            },
+            {
+              "explain": "Hour hand to the 2.",
+              "work": "<p>At 1:30 the hour hand is exactly half way between the 1 and the 2, so it is half a space from the 2: \\(30^\\circ\\div2=<span style=\"color:#d97706;font-weight:700\">15^\\circ</span>\\).</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"150\" r=\"126\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"3.4\"/><text x=\"201.0\" y=\"67.7\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"238.3\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"252.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"238.3\" y=\"207.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"201.0\" y=\"244.3\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"150.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"99.0\" y=\"244.3\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"61.7\" y=\"207.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"48.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"61.7\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"99.0\" y=\"67.7\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"150.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#111827\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><path d=\"M150,150 L199.5,100.5 A70,70 0 0 1 210.6,115.0 Z\" fill=\"#d97706\" fill-opacity=\".38\" stroke=\"#d97706\" stroke-width=\"1.5\"/><path d=\"M150,150 L210.6,115.0 A70,70 0 0 1 150.0,220.0 Z\" fill=\"#16a34a\" fill-opacity=\".38\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"189.6\" y2=\"110.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"198.1,101.9 193.8,114.6 185.4,106.2\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"150.0\" y2=\"222.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,234.0 144.0,222.0 156.0,222.0\" fill=\"#2563eb\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"5\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"260.9\" y2=\"86.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"205.5\" y1=\"107.4\" x2=\"254.7\" y2=\"69.6\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"269.8\" y=\"65.1\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15°</text><text x=\"189.8\" y=\"177.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 × 30° = 120°</text></svg>"
+              }
+            },
+            {
+              "explain": "The 2 to the minute hand (on the 6).",
+              "work": "<p>From 2 to 6 there are 4 full spaces: \\(4\\times30^\\circ=<span style=\"color:#16a34a;font-weight:700\">120^\\circ</span>\\).</p>"
+            },
+            {
+              "explain": "Add the two angles.",
+              "work": "<p>\\(15^\\circ+120^\\circ=<span style=\"color:#dc2626;font-weight:700\">135^\\circ</span>\\).</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>\\(120^\\circ\\) forgets the \\(15^\\circ\\) the hour hand has moved past the 1. The numbers 100 and 115 do not match 15 + 120.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">D</span>.",
+              "work": "<p>135 degrees</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 4,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "1:30pm",
+              "note": "The hour hand is half way between 1 and 2; the minute hand points at 6."
+            },
+            {
+              "text": "angle between the hour hand and minute hand",
+              "note": "Add the part of a space to the 2 and the full spaces up to 6."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q5",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A survey is conducted to find out the number of people who like each flavour of ice cream: chocolate, strawberry, vanilla and blueberry. In the Venn diagram, each circle represents a different flavour.\n\nEveryone who likes blueberry ice cream also likes vanilla ice cream.\n\nHalf of those who like strawberry ice cream also like chocolate ice cream.\n\nVanilla ice cream and chocolate ice cream are equally popular.\n\nWhat is the value of the question mark?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"960 70 840 640\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\"><circle cx=\"1245\" cy=\"272\" r=\"195\" fill=\"none\" fill-opacity=\".28\" stroke=\"#70ad47\" stroke-width=\"3\"/><circle cx=\"1507\" cy=\"272\" r=\"195\" fill=\"none\" fill-opacity=\".28\" stroke=\"#70ad47\" stroke-width=\"3\"/><circle cx=\"1380\" cy=\"473\" r=\"195\" fill=\"none\" fill-opacity=\".28\" stroke=\"#70ad47\" stroke-width=\"3\"/><circle cx=\"1124\" cy=\"283\" r=\"74\" fill=\"none\" fill-opacity=\".28\" stroke=\"#70ad47\" stroke-width=\"3\"/><text x=\"1230\" y=\"165\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">\"x\"</text><text x=\"1375\" y=\"243\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">10</text><text x=\"1543\" y=\"248\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">12</text><text x=\"1123\" y=\"290\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">10</text><text x=\"1379\" y=\"348\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">5</text><text x=\"1283\" y=\"390\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">?</text><text x=\"1474\" y=\"395\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">7</text><text x=\"1376\" y=\"530\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">8</text></svg>"
+          },
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "The small circle sits inside a bigger circle: that is blueberry inside vanilla. Then work out which of the other two circles is chocolate and which is strawberry.",
+          "steps": [
+            {
+              "explain": "Name the circles.",
+              "work": "<p>Everyone who likes blueberry also likes vanilla, so the <span style=\"color:#d97706;font-weight:700\">small circle</span> (10) is blueberry and the large circle that contains it is <span style=\"color:#2563eb;font-weight:700\">vanilla</span>.</p><p>The other two circles are strawberry and chocolate. Test the top right circle as strawberry: it has \\(10+5+12+7=34\\) people and only \\(12\\) of them are in the other circle. \\(12\\) is not half of 34, so the top right circle is <span style=\"color:#dc2626;font-weight:700\">chocolate</span>, and the bottom circle is <span style=\"color:#16a34a;font-weight:700\">strawberry</span>.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"960 70 840 680\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\"><circle cx=\"1245\" cy=\"272\" r=\"195\" fill=\"#3b82f6\" fill-opacity=\".28\" stroke=\"#3b82f6\" stroke-width=\"3\"/><circle cx=\"1507\" cy=\"272\" r=\"195\" fill=\"#ef4444\" fill-opacity=\".28\" stroke=\"#ef4444\" stroke-width=\"3\"/><circle cx=\"1380\" cy=\"473\" r=\"195\" fill=\"#16a34a\" fill-opacity=\".28\" stroke=\"#16a34a\" stroke-width=\"3\"/><circle cx=\"1124\" cy=\"283\" r=\"74\" fill=\"#f59e0b\" fill-opacity=\".28\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"1230\" y=\"165\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">\"x\"</text><text x=\"1375\" y=\"243\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">10</text><text x=\"1543\" y=\"248\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">12</text><text x=\"1123\" y=\"290\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">10</text><text x=\"1379\" y=\"348\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">5</text><text x=\"1283\" y=\"390\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">?</text><text x=\"1474\" y=\"395\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">7</text><text x=\"1376\" y=\"530\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">8</text><text x=\"1040\" y=\"100\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#1d4ed8\" font-family=\"system-ui,sans-serif\">vanilla</text><text x=\"1700\" y=\"92\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#b91c1c\" font-family=\"system-ui,sans-serif\">chocolate</text><text x=\"1380\" y=\"720\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#15803d\" font-family=\"system-ui,sans-serif\">strawberry</text><text x=\"1030\" y=\"445\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#b45309\" font-family=\"system-ui,sans-serif\">blueberry</text></svg>"
+              }
+            },
+            {
+              "explain": "Use \"half of strawberry also like chocolate\".",
+              "work": "<p>The strawberry people who also like chocolate are \\(5+7=<span style=\"color:#dc2626;font-weight:700\">12</span>\\).</p><p>That is half of the strawberry people, so strawberry has \\(2\\times12=<span style=\"color:#16a34a;font-weight:700\">24</span>\\) people.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"960 70 840 680\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\"><circle cx=\"1380\" cy=\"473\" r=\"195\" fill=\"#16a34a\" fill-opacity=\".22\" stroke=\"#16a34a\" stroke-width=\"5\"/><circle cx=\"1507\" cy=\"272\" r=\"195\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3\"/><circle cx=\"1245\" cy=\"272\" r=\"195\" fill=\"none\" stroke=\"#70ad47\" stroke-width=\"3\"/><circle cx=\"1124\" cy=\"283\" r=\"74\" fill=\"none\" stroke=\"#70ad47\" stroke-width=\"3\"/><text x=\"1230\" y=\"165\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">\"x\"</text><text x=\"1375\" y=\"243\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">10</text><text x=\"1543\" y=\"248\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">12</text><text x=\"1123\" y=\"290\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#1e293b\" font-family=\"system-ui,sans-serif\">10</text><text x=\"1379\" y=\"348\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#b91c1c\" font-family=\"system-ui,sans-serif\">5</text><text x=\"1283\" y=\"390\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#16a34a\" font-family=\"system-ui,sans-serif\">?</text><text x=\"1474\" y=\"395\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#b91c1c\" font-family=\"system-ui,sans-serif\">7</text><text x=\"1376\" y=\"530\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"600\" fill=\"#16a34a\" font-family=\"system-ui,sans-serif\">8</text><text x=\"1380\" y=\"715\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#15803d\" font-family=\"system-ui,sans-serif\">strawberry: ? + 5 + 7 + 8 = 24</text><text x=\"1600\" y=\"520\" text-anchor=\"start\" font-size=\"26\" font-weight=\"700\" fill=\"#b91c1c\" font-family=\"system-ui,sans-serif\">5 + 7 = 12</text><text x=\"1600\" y=\"552\" text-anchor=\"start\" font-size=\"26\" font-weight=\"700\" fill=\"#b91c1c\" font-family=\"system-ui,sans-serif\">(also chocolate)</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the question mark.",
+              "work": "<p>Strawberry \\(=?+5+7+8\\), so \\(?+20=24\\).</p><p>\\(?=24-20=<span style=\"color:#dc2626;font-weight:700\">4</span>\\).</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>If \\(?=3\\), 5 or 6, strawberry would be 23, 25 or 26. Half of those is not 12 (the number who also like chocolate).</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">B</span>.",
+              "work": "<p>4</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 5,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "Half of those who like strawberry ice cream also like chocolate ice cream",
+              "note": "Use it with the regions 5 and 7 that overlap with the chocolate circle."
+            },
+            {
+              "text": "What is the value of the question mark?",
+              "note": "Find the missing region of the strawberry circle."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the perimeter of the following figure? (All lines intersect at right angles)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,14.0 126.0,14.0 126.0,66.8 214.0,66.8 214.0,161.4 302.0,161.4 302.0,212.0 60.0,212.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#111827\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text transform=\"translate(26,113.0) rotate(-90)\" text-anchor=\"middle\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text><text x=\"191.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11 cm</text></svg>"
+          },
+          "options": [
+            "38 cm",
+            "Almost 30 cm",
+            "42 cm",
+            "Not enough information has been provided."
+          ],
+          "answer": 0,
+          "hint": "Slide every horizontal step up to the top edge and every vertical step across to the right edge. What rectangle do you get?",
+          "steps": [
+            {
+              "explain": "Slide the horizontal steps up.",
+              "work": "<p>The <span style=\"color:#16a34a;font-weight:700\">horizontal edges</span> of the staircase (top, and the lower step edges) together make one full width. Moving them up and down does not change their total length, so they add up to the <span style=\"color:#16a34a;font-weight:700\">11 cm</span> width of the figure.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 236\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"60.0\" y=\"14.0\" width=\"242.0\" height=\"198.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"14.0\" x2=\"126.0\" y2=\"14.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"126.0\" y1=\"66.8\" x2=\"214.0\" y2=\"66.8\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"161.4\" x2=\"302.0\" y2=\"161.4\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"66.8\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"66.8\" x2=\"214.0\" y2=\"161.4\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"302.0\" y1=\"161.4\" x2=\"302.0\" y2=\"212.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"302.0\" y1=\"212.0\" x2=\"60.0\" y2=\"212.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"212.0\" x2=\"60.0\" y2=\"14.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">steps in the top add up to 11 cm</text><text transform=\"translate(48.0,113.0) rotate(-90)\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">steps on the right add up to 8 cm</text><text x=\"181.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11 cm</text><text x=\"332.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Slide the vertical steps across.",
+              "work": "<p>The <span style=\"color:#2563eb;font-weight:700\">vertical edges</span> together make one full height of <span style=\"color:#2563eb;font-weight:700\">8 cm</span> on each side.</p>"
+            },
+            {
+              "explain": "Add all four sides of the bounding rectangle.",
+              "work": "<p>Perimeter \\(=11+8+11+8=<span style=\"color:#dc2626;font-weight:700\">38</span>\\) cm.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>42 cm is what you get by adding extra step lengths that cancel out. \"Almost 30\" and \"not enough information\" are wrong: the two given lengths are enough.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">A</span>.",
+              "work": "<p>38 cm</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 6,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "All lines intersect at right angles",
+              "note": "So every step moves exactly across or exactly up."
+            },
+            {
+              "text": "What is the perimeter",
+              "note": "The perimeter of a staircase shape equals that of its bounding rectangle."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the image, the centre of each circle coincides with a corner of the rectangle.\n\nIf the dimensions of the rectangle are 8 cm \\(\\times\\) 10 cm and the radius of each circle is 2cm, what is the area of the coloured shape?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"70 60 500 350\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\"><rect x=\"150\" y=\"143\" width=\"337\" height=\"184\" fill=\"#ffc000\" stroke=\"#a3b738\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"143\" r=\"66\" fill=\"#ffc000\" stroke=\"#a3b738\" stroke-width=\"1.6\"/><circle cx=\"487\" cy=\"143\" r=\"66\" fill=\"#fff\" stroke=\"#a3b738\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"327\" r=\"66\" fill=\"#fff\" stroke=\"#a3b738\" stroke-width=\"1.6\"/><circle cx=\"487\" cy=\"327\" r=\"66\" fill=\"#fff\" stroke=\"#a3b738\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "20",
+            "40",
+            "80",
+            "160"
+          ],
+          "answer": 2,
+          "hint": "Look at the three white quarter circles cut out of the rectangle. Where do three matching quarter circles appear outside the rectangle?",
+          "steps": [
+            {
+              "explain": "What is added and what is removed?",
+              "work": "<p>Three <span style=\"color:#dc2626;font-weight:700\">quarter circles are cut out</span> of the rectangle (the white circles at the other three corners).</p><p>The top left circle is coloured, so <span style=\"color:#16a34a;font-weight:700\">three quarter circles stick out</span> of the rectangle there.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"70 50 500 380\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-weight=\"600\"><rect x=\"150\" y=\"143\" width=\"337\" height=\"184\" fill=\"#ffc000\" fill-opacity=\".55\" stroke=\"#a3b738\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"143\" r=\"66\" fill=\"#fff\" fill-opacity=\".0\" stroke=\"#a3b738\" stroke-width=\"1.6\"/><path d=\"M150,143 L84,143 A66,66 0 0 1 150,77 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M150,143 L216,143 A66,66 0 0 0 150,77 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M150,143 L84,143 A66,66 0 0 0 150,209 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><path d=\"M487,143 L421,143 A66,66 0 0 0 487,209 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M150,327 L216,327 A66,66 0 0 0 150,261 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M487,327 L421,327 A66,66 0 0 1 487,261 Z\" fill=\"#dc2626\" fill-opacity=\"0.35\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"487\" cy=\"143\" r=\"66\" fill=\"none\" stroke=\"#a3b738\" stroke-width=\"1.4\"/><circle cx=\"150\" cy=\"327\" r=\"66\" fill=\"none\" stroke=\"#a3b738\" stroke-width=\"1.4\"/><circle cx=\"487\" cy=\"327\" r=\"66\" fill=\"none\" stroke=\"#a3b738\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"73.0\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 quarters ADDED</text><text x=\"437.0\" y=\"419.0\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 quarters REMOVED</text><text x=\"318.5\" y=\"235.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">same total</text></svg>"
+              }
+            },
+            {
+              "explain": "They cancel.",
+              "work": "<p>All circles have the same radius 2 cm, so each quarter circle has the same area. Three quarters removed and three quarters added: <span style=\"color:#16a34a;font-weight:700\">no change</span>.</p>"
+            },
+            {
+              "explain": "So the area is the rectangle.",
+              "work": "<p>Area \\(=8\\times10=<span style=\"color:#dc2626;font-weight:700\">80</span>\\ \\text{cm}^2\\).</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>Each circle has area \\(\\pi\\times2^2\\approx12.6\\ \\text{cm}^2\\), so the answer is not a simple multiple like 20 or 40 from circles. 160 is twice the rectangle.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">C</span>.",
+              "work": "<p>80</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 7,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "the centre of each circle coincides with a corner of the rectangle",
+              "note": "Each circle gives one quarter inside the rectangle and three quarters outside."
+            },
+            {
+              "text": "area of the coloured shape",
+              "note": "Three quarters removed equals three quarters added."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The graph depicts Billy’s distance from home on a particular school day. The graph spans from 8am to 4pm.\n\nWhich of the following best explains what Billy was doing on the 2nd part of his journey?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 270\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70\" y=\"20\" width=\"300\" height=\"200\" fill=\"none\" stroke=\"#70ad47\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"104.2\" y2=\"190.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"190.0\" x2=\"119.8\" y2=\"190.6\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.8\" y1=\"190.6\" x2=\"142.0\" y2=\"44.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"311.5\" y2=\"42.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.5\" y1=\"42.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Distance</text><text x=\"30.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from</text><text x=\"30.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">home</text><text x=\"220.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Time</text></svg>"
+          },
+          "options": [
+            "Jogging to school",
+            "Waiting for the bus",
+            "Making his bed",
+            "Sleeping"
+          ],
+          "answer": 1,
+          "hint": "On a distance-from-home graph, a flat line means the distance is not changing. What could Billy be doing while not moving, away from home?",
+          "steps": [
+            {
+              "explain": "Read the graph leg by leg.",
+              "work": "<p>Leg 1: distance increases slowly (walking). Leg 2: <span style=\"color:#dc2626;font-weight:700\">flat</span>. Leg 3: steep rise (fast). Leg 4: long flat. Leg 5: distance falls back to 0.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 270\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70\" y=\"20\" width=\"300\" height=\"200\" fill=\"none\" stroke=\"#70ad47\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"104.2\" y2=\"190.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"190.0\" x2=\"119.8\" y2=\"190.6\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"119.8\" y1=\"190.6\" x2=\"142.0\" y2=\"44.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"311.5\" y2=\"42.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.5\" y1=\"42.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"83.1\" y=\"197.0\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"112.0\" y=\"184.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"118.9\" y=\"121.3\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"226.8\" y=\"37.0\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"350.8\" y=\"135.0\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"30.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Distance</text><text x=\"30.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from</text><text x=\"30.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">home</text><text x=\"220.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Time</text><text x=\"70.0\" y=\"12.0\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">leg 2: the distance stays the same</text></svg>"
+              }
+            },
+            {
+              "explain": "What does the flat leg 2 mean?",
+              "work": "<p>Flat means Billy <span style=\"color:#dc2626;font-weight:700\">did not move</span>: his distance from home stayed the same for a short time.</p>"
+            },
+            {
+              "explain": "Match with the options.",
+              "work": "<p>\"Jogging\" needs movement. \"Making his bed\" and \"sleeping\" happen at home, but Billy is already away from home. <span style=\"color:#16a34a;font-weight:700\">Waiting for the bus</span> fits: he stops, then leg 3 is fast because he is on the bus.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">B</span>.",
+              "work": "<p>Waiting for the bus</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 8,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "on the 2nd part of his journey",
+              "note": "Find the second segment of the line."
+            },
+            {
+              "text": "best explains",
+              "note": "Choose the option that matches a flat line away from home."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph depicts Billy’s distance from home on a particular school day. The graph spans from 8am to 4pm.\n\nBased on the graph, which of the following is most likely to have occurred during schooltime?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 270\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70\" y=\"20\" width=\"300\" height=\"200\" fill=\"none\" stroke=\"#70ad47\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"104.2\" y2=\"190.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"190.0\" x2=\"119.8\" y2=\"190.6\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.8\" y1=\"190.6\" x2=\"142.0\" y2=\"44.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"311.5\" y2=\"42.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.5\" y1=\"42.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Distance</text><text x=\"30.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from</text><text x=\"30.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">home</text><text x=\"220.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Time</text></svg>"
+          },
+          "options": [
+            "Billy had a short excursion to the Sydney Harbour Bridge",
+            "Billy played tips with his friends in the school grounds during lunch and recess",
+            "Billy stayed inside his class, watching a movie during recess and lunch",
+            "Billy and his class had a sport lesson at the next-door stadium"
+          ],
+          "answer": 2,
+          "hint": "Schooltime is the long flat part of the graph. What does flat tell you about Billy’s position, and which options need him to move?",
+          "steps": [
+            {
+              "explain": "Find schooltime on the graph.",
+              "work": "<p>The graph runs from 8 am to 4 pm. Schooltime is the long <span style=\"color:#dc2626;font-weight:700\">flat leg 4</span> (from the morning until about 3 pm).</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 270\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70\" y=\"20\" width=\"300\" height=\"200\" fill=\"none\" stroke=\"#70ad47\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"104.2\" y2=\"190.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"190.0\" x2=\"119.8\" y2=\"190.6\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.8\" y1=\"190.6\" x2=\"142.0\" y2=\"44.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"44.0\" x2=\"311.5\" y2=\"42.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"311.5\" y1=\"42.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#4472c4\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"83.1\" y=\"197.0\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"112.0\" y=\"184.3\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"118.9\" y=\"121.3\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"226.8\" y=\"37.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"350.8\" y=\"135.0\" text-anchor=\"middle\" fill=\"#4472c4\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"30.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Distance</text><text x=\"30.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from</text><text x=\"30.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">home</text><text x=\"220.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Time</text><text x=\"70.0\" y=\"12.0\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">leg 4: flat from 8 am to about 3 pm</text></svg>"
+              }
+            },
+            {
+              "explain": "What does flat mean?",
+              "work": "<p>Flat means Billy was at the <span style=\"color:#dc2626;font-weight:700\">same distance</span> from home the whole time: he did not move away or closer.</p>"
+            },
+            {
+              "explain": "Check each option.",
+              "work": "<p>A and D mean going somewhere else (the bridge, the stadium), so the distance would change. B means running about, which also changes the distance. <span style=\"color:#16a34a;font-weight:700\">C</span> (staying inside the classroom to watch a movie) keeps him in one place.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">C</span>.",
+              "work": "<p>Billy stayed inside his class, watching a movie during recess and lunch</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 9,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "most likely to have occurred during schooltime",
+              "note": "Pick the option that is consistent with a flat graph."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Four people do not eat beef steak. Ten only like medium-rare beef steak, eight like well-done beef steak and six like both medium-rare and well-done beef steak.\n\nHow many people were asked to give their opinion?",
+          "options": [
+            "28",
+            "26",
+            "24",
+            "22"
+          ],
+          "answer": 3,
+          "hint": "Draw two overlapping circles. \"Eight like well-done\" includes the 6 who like both, so how many like only well-done?",
+          "steps": [
+            {
+              "explain": "Draw a Venn diagram.",
+              "work": "<p>Medium-rare only \\(=<span style=\"color:#2563eb;font-weight:700\">10</span>\\). Both \\(=6\\). Well-done only \\(=8-6=<span style=\"color:#d97706;font-weight:700\">2</span>\\) (the 8 well-done people include the 6 who like both). None \\(=<span style=\"color:#dc2626;font-weight:700\">4</span>\\).</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"420\" height=\"190\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"112\" r=\"68\" fill=\"#3b82f6\" fill-opacity=\".25\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"260\" cy=\"112\" r=\"68\" fill=\"#f59e0b\" fill-opacity=\".25\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"120.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"24\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"210.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"24\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"300.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"24\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"390.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"24\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"140.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">medium-rare</text><text x=\"290.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">well-done</text><text x=\"360.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">none</text><text x=\"215.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 + 6 + 2 + 4 = 22</text></svg>"
+              }
+            },
+            {
+              "explain": "Add all regions.",
+              "work": "<p>\\(10+6+2+4=<span style=\"color:#dc2626;font-weight:700\">22</span>\\) people.</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>24 or 26 are what you get by adding 10, 8, 6 and 4 or double counting the 6 who like both. 28 adds the 6 twice again.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">D</span>.",
+              "work": "<p>22</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 10,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "eight like well-done beef steak",
+              "note": "This 8 includes the 6 who like both."
+            },
+            {
+              "text": "How many people were asked",
+              "note": "Add every region, including the 4 who do not eat beef."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Jamie decided to bake cookies using a special recipe. The relative amount of ingredients is represented on the pie chart above.\n\nIf Jamie used 230g of plain flour, what is the total mass of the cookies she baked?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 316\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"8\" y=\"8\" width=\"404\" height=\"300\" fill=\"#fff\" stroke=\"#d1d5db\" stroke-width=\"1.5\"/><text x=\"210.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#595959\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Cookie Recipe</text><path d=\"M210,170 L210.0,60.0 A110,110 0 0 1 318.3,150.9 Z\" fill=\"#4472c4\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M210,170 L318.3,150.9 A110,110 0 0 1 280.7,254.3 Z\" fill=\"#ed7d31\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M210,170 L280.7,254.3 A110,110 0 0 1 139.3,85.7 Z\" fill=\"#a5a5a5\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M210,170 L139.3,85.7 A110,110 0 0 1 210.0,60.0 Z\" fill=\"#ffc000\" stroke=\"#fff\" stroke-width=\"2.4\"/><rect x=\"24\" y=\"284\" width=\"9\" height=\"9\" fill=\"#4472c4\"/><text x=\"38.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Brown Sugar</text><rect x=\"117.0\" y=\"284\" width=\"9\" height=\"9\" fill=\"#ed7d31\"/><text x=\"131.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Butter</text><rect x=\"180.0\" y=\"284\" width=\"9\" height=\"9\" fill=\"#a5a5a5\"/><text x=\"194.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Plain Flour</text><rect x=\"273.0\" y=\"284\" width=\"9\" height=\"9\" fill=\"#ffc000\"/><text x=\"287.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Milk Chocolate Bits</text></svg>"
+          },
+          "options": [
+            "\\(115\\ \\text{g}\\)",
+            "\\(460\\ \\text{g}\\)",
+            "\\(350\\ \\text{g}\\)",
+            "\\(400\\ \\text{g}\\)"
+          ],
+          "answer": 1,
+          "hint": "Look at the size of the plain flour slice. What fraction of the whole pie is it?",
+          "steps": [
+            {
+              "explain": "Read the plain flour slice.",
+              "work": "<p>The grey <span style=\"color:#dc2626;font-weight:700\">plain flour</span> slice is exactly <span style=\"color:#dc2626;font-weight:700\">half</span> of the pie (it is a half circle).</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 316\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"8\" y=\"8\" width=\"404\" height=\"300\" fill=\"#fff\" stroke=\"#d1d5db\" stroke-width=\"1.5\"/><text x=\"210.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#595959\" font-size=\"20\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Cookie Recipe</text><path d=\"M210,170 L210.0,60.0 A110,110 0 0 1 318.3,150.9 Z\" fill=\"#e5e7eb\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M210,170 L318.3,150.9 A110,110 0 0 1 280.7,254.3 Z\" fill=\"#e5e7eb\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M210,170 L280.7,254.3 A110,110 0 0 1 139.3,85.7 Z\" fill=\"#a5a5a5\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M210,170 L139.3,85.7 A110,110 0 0 1 210.0,60.0 Z\" fill=\"#e5e7eb\" stroke=\"#fff\" stroke-width=\"2.4\"/><rect x=\"24\" y=\"284\" width=\"9\" height=\"9\" fill=\"#4472c4\"/><text x=\"38.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Brown Sugar</text><rect x=\"117.0\" y=\"284\" width=\"9\" height=\"9\" fill=\"#ed7d31\"/><text x=\"131.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Butter</text><rect x=\"180.0\" y=\"284\" width=\"9\" height=\"9\" fill=\"#a5a5a5\"/><text x=\"194.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Plain Flour</text><rect x=\"273.0\" y=\"284\" width=\"9\" height=\"9\" fill=\"#ffc000\"/><text x=\"287.0\" y=\"293.0\" text-anchor=\"start\" fill=\"#595959\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Milk Chocolate Bits</text><line x1=\"287.1\" y1=\"261.9\" x2=\"132.9\" y2=\"78.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"162.5\" y=\"211.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"19\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">230 g</text><text x=\"162.5\" y=\"227.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">plain flour</text><text x=\"257.5\" y=\"132.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"19\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">230 g</text><text x=\"257.5\" y=\"148.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">the rest</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the half.",
+              "work": "<p>Half of the total mass is 230 g, so the total is \\(2\\times230=<span style=\"color:#dc2626;font-weight:700\">460</span>\\ \\text{g}\\).</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>\\(115\\ \\text{g}\\) is half of 230, not double. \\(350\\ \\text{g}\\) and \\(400\\ \\text{g}\\) are not twice 230.</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">B</span>.",
+              "work": "<p>\\(460\\ \\text{g}\\)</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 11,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "230g of plain flour",
+              "note": "Plain flour is half of the whole recipe."
+            },
+            {
+              "text": "total mass of the cookies",
+              "note": "Total = 2 \\(\\times\\) the flour."
+            }
+          ]
+        },
+        {
+          "id": "sch-acer-ol1-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Look at the pattern below:\n\nThe pattern continues similarly.\n\nHow many circles would there be in the pattern labelled P10?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 160\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"70.0\" cy=\"100.0\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"218.0\" cy=\"100.0\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"252.0\" cy=\"100.0\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"235.0\" cy=\"70.6\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"396.0\" cy=\"100.0\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"430.0\" cy=\"100.0\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"464.0\" cy=\"100.0\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"413.0\" cy=\"70.6\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"447.0\" cy=\"70.6\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"430.0\" cy=\"41.1\" r=\"17\" fill=\"#fff\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"70.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P1</text><text x=\"235.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P2</text><text x=\"430.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P3</text></svg>"
+          },
+          "options": [
+            "52",
+            "60",
+            "45",
+            "55",
+            "36"
+          ],
+          "answer": 3,
+          "hint": "Count the circles in each row of P3, starting from the bottom. How is the bottom row related to the pattern number?",
+          "steps": [
+            {
+              "explain": "Count the circles row by row in P2 and P3.",
+              "work": "<p>P2 has <span style=\"color:#2563eb;font-weight:700\">2</span> circles in its bottom row and <span style=\"color:#16a34a;font-weight:700\">1</span> above. P3 has <span style=\"color:#2563eb;font-weight:700\">3</span> in the bottom row, <span style=\"color:#16a34a;font-weight:700\">2</span> above that and <span style=\"color:#dc2626;font-weight:700\">1</span> on top.</p><p>The bottom row has the <span style=\"color:#2563eb;font-weight:700\">same number of circles as the pattern number</span>, and each row above has one fewer.</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 165\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"93.0\" cy=\"110.0\" r=\"17\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"127.0\" cy=\"110.0\" r=\"17\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"80.6\" r=\"17\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"356.0\" cy=\"110.0\" r=\"17\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"390.0\" cy=\"110.0\" r=\"17\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"424.0\" cy=\"110.0\" r=\"17\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"373.0\" cy=\"80.6\" r=\"17\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"407.0\" cy=\"80.6\" r=\"17\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"2.2\"/><circle cx=\"390.0\" cy=\"51.1\" r=\"17\" fill=\"#fecaca\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"110.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P2</text><text x=\"390.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P3</text><text x=\"172.0\" y=\"115.0\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"172.0\" y=\"85.6\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"478.0\" y=\"115.0\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"478.0\" y=\"85.6\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"478.0\" y=\"56.1\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"250.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bottom row = pattern number</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the rows of P10.",
+              "work": "<p>The bottom row of P10 has 10 circles, then 9, 8, 7, 6, 5, 4, 3, 2 and 1 on top.</p><p>Total \\(=10+9+8+7+6+5+4+3+2+1\\).</p>",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 175\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"38.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"54.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"70.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"86.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"102.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"118.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"134.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"166.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"182.0\" cy=\"150.0\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"46.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"62.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"78.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"94.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"110.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"126.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"142.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"158.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"174.0\" cy=\"136.1\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"54.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"70.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"86.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"102.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"118.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"134.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"150.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"166.0\" cy=\"122.3\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"62.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"78.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"94.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"110.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"126.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"142.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"158.0\" cy=\"108.4\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"70.0\" cy=\"94.6\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"86.0\" cy=\"94.6\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"102.0\" cy=\"94.6\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"118.0\" cy=\"94.6\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"134.0\" cy=\"94.6\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"150.0\" cy=\"94.6\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"78.0\" cy=\"80.7\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"94.0\" cy=\"80.7\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"110.0\" cy=\"80.7\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"126.0\" cy=\"80.7\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"142.0\" cy=\"80.7\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"86.0\" cy=\"66.9\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"102.0\" cy=\"66.9\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"118.0\" cy=\"66.9\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"134.0\" cy=\"66.9\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"94.0\" cy=\"53.0\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"110.0\" cy=\"53.0\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"126.0\" cy=\"53.0\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"102.0\" cy=\"39.1\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"118.0\" cy=\"39.1\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"110.0\" cy=\"25.3\" r=\"8\" fill=\"#bbf7d0\" stroke=\"#111827\" stroke-width=\"1.6\"/><text x=\"206.0\" y=\"154.0\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"206.0\" y=\"140.1\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"206.0\" y=\"126.3\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"206.0\" y=\"112.4\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"206.0\" y=\"98.6\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"206.0\" y=\"84.7\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"206.0\" y=\"70.9\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"206.0\" y=\"57.0\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"206.0\" y=\"43.1\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"206.0\" y=\"29.3\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"250.0\" y=\"40.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rows from the bottom:</text><text x=\"250.0\" y=\"62.0\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10, 9, 8, 7, 6, 5, 4, 3, 2, 1</text><text x=\"250.0\" y=\"98.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">pair them up:</text><text x=\"250.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#16a34a\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(10+1)+(9+2)+(8+3)+(7+4)+(6+5)</text><text x=\"250.0\" y=\"146.0\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"15\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">= 5 pairs of 11 = 55</text></svg>"
+              }
+            },
+            {
+              "explain": "Add them by pairing.",
+              "work": "<p>Pair the largest with the smallest: \\((10+1)+(9+2)+(8+3)+(7+4)+(6+5)\\).</p><p>That is 5 pairs of 11, so \\(5\\times 11=55\\).</p>"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "<p>45 is the total for P9 (\\(1+2+\\dots+9\\)). 36 is the total for P8. 52 and 60 are not sums of \\(1+2+\\dots+n\\) for any whole \\(n\\) (the sums go 36, 45, 55, 66).</p>"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#16a34a;font-weight:700\">D</span>.",
+              "work": "<p>55</p>"
+            }
+          ],
+          "timeLimit": 90,
+          "xp": 2,
+          "meta": {
+            "source": "Online ACER Practice Test · Mathematics (Set 1, 12 questions)",
+            "test": "Set 1",
+            "number": 12,
+            "category": "maths"
+          },
+          "keyPoints": [
+            {
+              "text": "The pattern continues similarly",
+              "note": "Each new pattern adds a longer bottom row under the previous one."
+            },
+            {
+              "text": "P10",
+              "note": "The bottom row of P10 has 10 circles."
+            }
+          ]
         }
       ]
     },
