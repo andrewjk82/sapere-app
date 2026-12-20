@@ -155,3 +155,8 @@ for (let i = 1; i <= 12; i++) {
   measure(restored);
 }
 console.log('12 Flame Buddy outfits, prices and ownership passed');
+
+for (const slot of ['hand', 'off', 'back']) {
+  const free = OPT[slot].filter(([id]) => id !== 'none' && isOwned({}, slot, id));
+  assert(free.length >= 5, slot + ' needs free starter gear');
+}

@@ -6,7 +6,7 @@ import FlameHero from './FlameHero';
 
 /** One drawing of a hero. `config` = the saved avatar; `mood` overrides the face. */
 export default function PixelHero(props) {
-  const { config, mood, view = 'full', blinking, walkPet, interactive, guard, className = '', label } = props;
+  const { config, mood, rear, view = 'full', blinking, walkPet, interactive, guard, className = '', label } = props;
   const ref = useRef(null);
   const [failed, setFailed] = useState(false);
   const key = JSON.stringify(config || null);
@@ -20,11 +20,11 @@ export default function PixelHero(props) {
       const look = heroConfig(JSON.parse(key));
       if (mood && mood !== 'idle') Object.assign(look, HERO_MOODS[mood]);
       detach = mount(ref.current, {
-        look, mood, view, interactive, guard, walkPet, active: blinking || walkPet || interactive,
+        look, mood, rear, view, interactive, guard, walkPet, active: blinking || walkPet || interactive,
       }, fallback);
     }).catch(fallback);
     return () => { cancelled = true; detach?.(); };
-  }, [key, mood, view, blinking, walkPet, interactive, guard, failed]);
+  }, [key, mood, rear, view, blinking, walkPet, interactive, guard, failed]);
 
   if (failed) return <LegacyHero {...props} />;
   return <canvas key="three" ref={ref} width={160} height={160}

@@ -479,6 +479,43 @@ export function equip({
   const back = joint(flame ? root : body, 'Back', 0, flame ? -0.35 : 0.52, flame ? -0.83 : -0.36);
   if (flame) back.scale.setScalar(1.26);
   const b = l.back;
+  if (['sunfan', 'leafpair', 'comets', 'bowsilk', 'cloudpack'].includes(b)) {
+    sway(back, 'z', 0.055, 1.8);
+    both((s) => {
+      const side = joint(back, 'Panel', s * 0.28, 0, -0.18);
+      sway(side, 'y', s * 0.21, 1.95);
+      if (b === 'leafpair' || b === 'sunfan') {
+        const leaf = b === 'leafpair';
+        for (let j = 0; j < (leaf ? 3 : 5); j++) {
+          const angle = 1.15 - j * (leaf ? 0.66 : 0.39);
+          const feather = joint(side, 'Blade', 0, 0, -j * 0.038);
+          feather.rotation.z = s * angle;
+          ball(feather, leaf ? [green, 0x94df48, 0x19bba0][j] : j % 2 ? 0xff872b : g,
+            s * 0.72, 0, 0, 0.74, leaf ? 0.245 : 0.155, 0.09);
+          if (leaf) box(feather, w, s * 0.69, 0, -0.084, 1.11, 0.022, 0.016);
+        }
+      }
+      if (b === 'comets') {
+        for (let j = 0; j < 3; j++) {
+          const x = s * (1.07 + j * 0.06), y = 1.06 - j * 0.51;
+          tube(side, [blue, pink, w][j], [[0,0,0],[x*0.56,y*0.28,0],[x,y,0]], 0.046);
+          star(side, x, y, -0.03, 0.21);
+        }
+      }
+      if (b === 'bowsilk') {
+        ball(side, red, s * 0.54, 0.29, 0, 0.68, 0.43, 0.18).rotation.z = s * 0.46;
+        box(side, pink, s * 0.19, -0.38, 0, 0.32, 1.09, 0.11).rotation.z = s * 0.52;
+      }
+      if (b === 'cloudpack') {
+        for (let j = 0; j < 3; j++) {
+          ball(side, w, s * j * 0.46, 0.44 - j * 0.14, 0, 0.43 - j * 0.056);
+          ball(side, blue, s * j * 0.46, -0.27 - j * 0.099, 0, 0.081, 0.15, 0.081);
+        }
+      }
+    });
+    ball(back, b === 'bowsilk' ? g : w, 0, 0.099, -0.37, 0.33);
+  }
+
   if (b === 'cape') sway(back, 'x', 0.089, 1.87);
   if (b === 'quiver' || b === 'backpack') sway(back, 'z', 0.024, 2.1);
   if (b === 'rainbow') sway(back, 'z', 0.035, 1.52);
@@ -659,6 +696,64 @@ export function equip({
       flame ? 0.232 : 0.22,
     );
     p.rotation.z = -s * 0.217;
+    if (['pinwheel', 'heartrod', 'sunstick', 'cloverrod', 'skewer'].includes(id)) {
+      sway(p, 'z', 0.073, 2);
+      cone(p, brown, 0, 0.23, 0, 0.037, 0.96, 0.037);
+      const top = joint(p, 'Tip', 0, 0.73, 0);
+      if (id === 'pinwheel') {
+        for (let j = 0; j < 4; j++) {
+          const vane = joint(top, 'Vane', 0, 0, 0);
+          vane.rotation.z = j * Math.PI / 2;
+          box(vane, [pink, g, green, blue][j], 0.083, 0.17, 0, 0.17, 0.33, 0.051).rotation.z = -0.34;
+        }
+        ball(top, w, 0, 0, 0.05, 0.087);
+        motions.push(t => { top.rotation.z = -2.2 * t; });
+      }
+      if (id === 'heartrod') {
+        heart(top, 0, 0, 0, 0.35);
+        motions.push(t => top.scale.setScalar(1 + 0.078 * Math.sin(4*t)));
+      }
+      if (id === 'sunstick') {
+        glow(ring(top, 0xff8424, 0, 0, 0, 0.32, 0.041), 3);
+        star(top, 0, 0, 0, 0.253);
+      }
+      if (id === 'cloverrod') both(x => both(y => ball(top, y > 0 ? green : 0x93d149, x*0.131, y*0.131, 0, 0.158)));
+      if (id === 'skewer') [green,w,pink].forEach((col,j) => ball(top, col, 0, j*0.293-0.36, 0, 0.171));
+    }
+    if (['pearlorb','panda','macaron','melon','camera'].includes(id)) {
+      const prop = joint(p, 'Palm', 0, 0.25, 0.15);
+      sway(prop, 'z', 0.08, 1.92);
+      if (id === 'pearlorb') {
+        glow(ball(prop, 0x47e3db, 0, 0, 0, 0.25), 2.8);
+        ring(prop, g, 0, 0, 0, 0.36, 0.036).rotation.x = 1.23;
+        ball(prop, w, -0.08, 0.1, 0.206, 0.055);
+      }
+      if (id === 'panda') {
+        ball(prop, w, 0, 0, 0, 0.32, 0.28, 0.25);
+        both(d => {
+          ball(prop, k, d*0.224, 0.205, 0, 0.12);
+          ball(prop, k, d*0.129, 0.026, 0.213, 0.079, 0.093, 0.049);
+          ball(prop, w, d*0.12, 0.054, 0.255, 0.022);
+        });
+        ball(prop, k, 0, -0.064, 0.248, 0.038);
+      }
+      if (id === 'macaron') {
+        both(d => ball(prop, pink, 0, d*0.109, 0, 0.32, 0.114, 0.32));
+        cone(prop, w, 0, 0, 0, 0.305, 0.097, 0.305);
+      }
+      if (id === 'melon') {
+        ball(prop, green, 0, 0, 0, 0.31);
+        for(let j=0;j<6;j++) ring(prop, 0x185838, 0,0,0,0.306,0.014).rotation.y = j*Math.PI/6;
+      }
+      if (id === 'camera') {
+        box(prop, blue, 0,0,0,0.64,0.414,0.24);
+        box(prop, red,-0.19,0.236,0,0.12,0.067,0.1);
+        ring(prop, silver,0,0,0.137,0.147,0.035);
+        ball(prop,k,0,0,0.147,0.136,0.136,0.067);
+        glow(box(prop,w,0.228,0.132,0.123,0.12,0.064,0.026),4);
+      }
+    }
+
     // Move rigid tools from the grip; fragile and heavy items travel less.
     const swing = {
       balloon: [0.103, 1.83],

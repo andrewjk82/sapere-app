@@ -150,7 +150,7 @@ export default function HeroPage({ onBack }) {
                       const on = mode === 'shop' ? trying?.group === group && trying?.id === id : look[group] === id && (group !== 'flameColor' || look.flameSkin === 'none');
                       return (
                         <button key={id} type="button" className={`hero-opt${on ? ' is-on' : ''}`} aria-pressed={on} onClick={() => (mode === 'shop' ? setTrying({ group, id }) : set(group, id))}>
-                          <PixelHero config={withItem(group, id)} view={view} />
+                          <PixelHero config={withItem(group, id)} view={view} rear={group === 'back'} />
                           {name}
                           {mode === 'shop' && <span className={`hero-price${balance < cost ? ' is-short' : ''}`}>🪙 {cost}</span>}
                         </button>
