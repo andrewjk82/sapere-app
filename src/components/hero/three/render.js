@@ -49,7 +49,7 @@ export function mount(
   const animate = active && !reduced;
   const context = canvas.getContext('2d');
   const closeup = view === 'head' && look.species !== 'flame';
-  const size = interactive ? 600 : active ? 272 : 160;
+  const size = interactive ? 720 : active ? 272 : 160;
   const start = performance.now();
   function release() {
     queue.delete(draw);
@@ -71,12 +71,18 @@ export function mount(
       model.update(t, win, animate && (walkPet || interactive) && view !== 'head');
       model.root.rotation.y = yaw;
       const tall = look.head !== 'none';
-      const petPadding = look.pet !== 'none' && view !== 'head' && interactive ? 0.29 : 0;
-      const radius =
-        petPadding + (closeup ? (tall ? 1.79 : 1.39) : view === 'head' ? 2.22 : tall ? 2.94 : 2.65);
+      // The wardrobe has no victory jump. Reserve extra room only for wide flight paths.
+      const stage = interactive && view === 'full' && mood !== 'cheer';
+      const flying = ['bee', 'dragon', 'owl', 'unicorn'].includes(look.pet);
+      const normalRadius = stage
+        ? Math.max(tall ? 2.79 : 2.52, flying ? 2.96 : look.pet !== 'none' || look.back !== 'none' ? 2.67 : 0)
+        : (closeup ? (tall ? 1.79 : 1.39) : view === 'head' ? 2.22 : tall ? 2.94 : 2.65)
+          + (interactive && look.pet !== 'none' ? 0.29 : 0);
+      const wide = look.species === 'flame' && look.flameWing && look.flameWing !== 'none';
+      const radius = wide ? Math.max(normalRadius, 2.86) : normalRadius;
       Object.assign(camera, { left: -radius, right: radius, top: radius, bottom: -radius });
       camera.updateProjectionMatrix();
-      const y = closeup ? (tall ? 1.31 : 1.11) : 0.22;
+      const y = stage ? (tall ? 0.39 : 0.12) : closeup ? (tall ? 1.31 : 1.11) : 0.22;
       camera.position.set(0, y + 0.69, 9);
       camera.lookAt(0, y, 0);
       if (renderer.domElement.width !== size) renderer.setSize(size, size, false);

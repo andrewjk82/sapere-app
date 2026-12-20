@@ -1,3 +1,5 @@
+import { flameCollection, tryItem } from '../src/utils/flameCollection.js';
+import { isOwned, priceOf } from '../src/utils/heroShop.js';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { OPT, heroConfig, heroPack } from '../src/utils/pixelHero.js';
@@ -15,6 +17,7 @@ function measure(look) {
     if (!node.geometry) return;
     hash.update(JSON.stringify([node.matrixWorld.elements, node.material.color]));
     hash.update(node.geometry.attributes.position.array);
+    if (node.geometry.attributes.color) hash.update(node.geometry.attributes.color.array);
   });
   const bounds = new Box3().setFromObject(m.root);
   for (const v of [...bounds.min, ...bounds.max]) assert(Number.isFinite(v));
@@ -29,8 +32,8 @@ for (const species of ['hero', 'aria', 'flame']) {
     if (['species', 'border'].includes(group)) continue;
     if (
       species === 'flame'
-        ? !['head', 'face', 'hand', 'off', 'pet', 'back', 'flameColor'].includes(group)
-        : group === 'flameColor'
+        ? !['head', 'face', 'hand', 'off', 'pet', 'back', 'flameSkin', 'flameCharm', 'flameAura', 'flameBase', 'flameHat', 'flameWing', 'flameColor'].includes(group)
+        : group.startsWith('flame')
     )
       continue;
     const seen = new Map();
@@ -124,3 +127,31 @@ for (const [id] of OPT.pet) {
   model.dispose();
 }
 console.log('Pet travel, wing strokes and ghost hem passed');
+
+for (let i = 1; i <= 12; i++) {
+  let outfit = { species: 'flame', head: 'wizard', back: 'angel', pet: 'ghost' };
+  for (const [key, options] of Object.entries(flameCollection)) {
+    const [id, , cost] = options[i];
+    outfit = tryItem(outfit, key, id);
+    assert.equal(priceOf(key, id), cost);
+    assert.equal(isOwned({}, key, id), i <= 2);
+    assert(isOwned({ heroOwned: [key + ':' + id] }, key, id));
+  }
+  const restored = heroConfig(heroPack(outfit));
+  for (const [key, value] of Object.entries(outfit)) assert.equal(restored[key], value);
+  assert.equal(restored.head, 'none');
+  assert.equal(restored.back, 'none');
+  assert.equal(tryItem(restored, 'head', 'wizard').flameHat, 'none');
+  assert.equal(tryItem(restored, 'back', 'angel').flameWing, 'none');
+  const model = createHero(restored);
+  const wings = model.root.children.filter(n => n.name === 'Buddy wing');
+  assert.equal(wings.length, 2);
+  model.update(0);
+  const start = wings[0].rotation.y;
+  model.update(0.9);
+  assert.notEqual(wings[0].rotation.y, start);
+  assert.equal(wings[0].rotation.y, -wings[1].rotation.y);
+  model.dispose();
+  measure(restored);
+}
+console.log('12 Flame Buddy outfits, prices and ownership passed');

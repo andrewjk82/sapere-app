@@ -1,3 +1,4 @@
+import { dressFlame } from './flameCollection.js';
 import * as T from 'three';
 import { equip } from './items.js';
 const palette = {
@@ -35,7 +36,10 @@ const closedHats = new Set([
 export function createHero(look, mood, guard = false) {
   const flame = look.species === 'flame',
     girl = look.species === 'aria';
-  const covered = flame && closedHats.has(look.head);
+  const customHat = flame && look.flameHat && look.flameHat !== 'none';
+  const customWing = flame && look.flameWing && look.flameWing !== 'none';
+  if (customHat || customWing) look = { ...look, ...(customHat && { head: 'none' }), ...(customWing && { back: 'none' }) };
+  const covered = customHat || (flame && closedHats.has(look.head));
   const color = flame ? palette[look.flameColor] : look.cloth;
   const coat =
     {
@@ -1100,6 +1104,7 @@ export function createHero(look, mood, guard = false) {
   }
 
   build();
+  if (flame) dressFlame({ look, root, flames, motions, ball, mesh, joint, tube, white, ink, gold });
   equip({
     motions,
     look,

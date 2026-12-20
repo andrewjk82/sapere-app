@@ -1,4 +1,5 @@
 /* eslint-disable */
+import { flameCollection } from './flameCollection.js';
 // 16-bit "pixel hero" drawn from a small config (no image files): the student's buddy. Ported from the Pixel Hero
 // prototype. draw(canvas, config, view 'full' | 'head', blink, bob).
 function hx(c){c=c.replace('#','');return [parseInt(c.substr(0,2),16),parseInt(c.substr(2,2),16),parseInt(c.substr(4,2),16)];}
@@ -11,6 +12,7 @@ var CLOTH=['#d9452e','#4a7bd6','#2fa764','#8d52d9','#e8a933','#d9577a','#2b2f3a'
 var ACCENT=['#f2c13b','#e8e2f4','#d9452e','#2fa764','#4a7bd6','#2b2f3a'];
 var BGS=['#6fa86b','#cfd8f0','#d5efe0','#f4d9e2','#f3e3b8','#2c2740'];
 var OPT={
+  ...flameCollection,
   eyes:[['color','Bright',0],['dot','Dot',0],['wide','Wide',0],['happy','Happy',0],['sleepy','Sleepy',0],['wink','Wink',40],['star','Starry',75],['heart','Heart eyes',75],['cat','Cat eyes',50]],
   brows:[['soft','Soft',0],['angry','Fierce',0],['sad','Worried',0],['thick','Bold',0],['none','None',0]],
   mouth:[['smile','Smile',0],['grin','Grin',0],['open','Cheer',0],['o','Wow',0],['smirk','Smirk',0],['flat','Calm',0],['tongue','Tongue out',40],['cat','Cat smile',40],['fangs','Fangs',50]],
@@ -28,7 +30,7 @@ var OPT={
   flameColor:[['orange','Orange',0],['blue','Blue',0],['green','Green',0],['purple','Purple',0],['red','Red',0],['pink','Pink',0],['teal','Teal',0],['gold','Gold',0]]
 };
 var MOODS={Happy:{eyes:'color',brows:'soft',mouth:'smile'},Excited:{eyes:'wide',brows:'soft',mouth:'open'},Cool:{eyes:'sleepy',brows:'thick',mouth:'smirk'},Fierce:{eyes:'dot',brows:'angry',mouth:'grin'},Shy:{eyes:'color',brows:'sad',mouth:'flat'},Wow:{eyes:'wide',brows:'soft',mouth:'o'}};
-var DEFAULT={skin:SKIN[1],iris:IRIS[0],hairColor:HAIRC[1],cloth:CLOTH[1],accent:ACCENT[0],bg:BGS[0],eyes:'color',brows:'soft',mouth:'smile',hair:'short',ears:'human',head:'none',cls:'student',hand:'none',off:'none',back:'none',face:'none',pet:'none',border:'dark',species:'hero',flameColor:'orange'};
+var DEFAULT={flameHat:'none',flameWing:'none',flameSkin:'none',flameCharm:'none',flameAura:'none',flameBase:'none',skin:SKIN[1],iris:IRIS[0],hairColor:HAIRC[1],cloth:CLOTH[1],accent:ACCENT[0],bg:BGS[0],eyes:'color',brows:'soft',mouth:'smile',hair:'short',ears:'human',head:'none',cls:'student',hand:'none',off:'none',back:'none',face:'none',pet:'none',border:'dark',species:'hero',flameColor:'orange'};
 var state=Object.assign({},DEFAULT),owned={},xp=150,tab='face',pending=null;
 Object.keys(OPT).forEach(function(k){OPT[k].forEach(function(o){if(o[2]===0)owned[k+':'+o[0]]=true;});});
 function save(){try{localStorage.setItem(KEY,JSON.stringify({state:state,owned:owned,xp:xp}));}catch(e){}}

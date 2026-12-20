@@ -1,0 +1,102 @@
+// Persistent IDs also form the shop's group:id ownership keys.
+const slot = (entries) => [['none', 'None', 0], ...entries];
+export function tryItem(look, key, id) {
+  const next = { ...look, [key]: id };
+  if (look.species === 'flame') {
+    const other = {
+      head: 'flameHat',
+      back: 'flameWing',
+      flameHat: 'head',
+      flameWing: 'back',
+      flameColor: 'flameSkin',
+    }[key];
+    if (other && id !== 'none') next[other] = 'none';
+  }
+  return next;
+}
+export const flameCollection = {
+  flameHat: slot([
+    ['berry', 'Strawberry beret', 0],
+    ['sprout', 'Seedling', 0],
+    ['bunny', 'Bunny bonnet', 95],
+    ['polar', 'Polar bear', 85],
+    ['cosmos', 'Saturn cap', 170],
+    ['oni', 'Ember horns', 145],
+    ['frog', 'Frog prince', 90],
+    ['mage', 'Storm wizard', 155],
+    ['peach', 'Peach bun', 70],
+    ['shark', 'Shark fin', 110],
+    ['tiger', 'Tiger cub', 125],
+    ['cake', 'Party cupcake', 160],
+  ]),
+  flameWing: slot([
+    ['petal', 'Rose petals', 0],
+    ['mint', 'Mint leaves', 0],
+    ['sakura', 'Sakura butterfly', 105],
+    ['ice', 'Ice crystals', 130],
+    ['orbit', 'Star trails', 170],
+    ['inferno', 'Phoenix wings', 160],
+    ['clover', 'Lucky clover', 85],
+    ['volt', 'Thunder blades', 145],
+    ['ribbon', 'Silk bow', 90],
+    ['ocean', 'Ocean fins', 115],
+    ['monarch', 'Monarch', 125],
+    ['rainbow', 'Rainbow plumes', 180],
+  ]),
+  flameSkin: slot([
+    ['sunrise', 'Sunrise', 0],
+    ['lagoon', 'Lagoon', 0],
+    ['blossom', 'Cherry blossom', 65],
+    ['aurora', 'Aurora', 95],
+    ['galaxy', 'Starry night', 150],
+    ['lava', 'Lava flow', 120],
+    ['matcha', 'Matcha cream', 65],
+    ['storm', 'Thunderstorm', 110],
+    ['sorbet', 'Peach sorbet', 70],
+    ['frost', 'Glacier', 100],
+    ['tiger', 'Tiger stripes', 125],
+    ['prism', 'Prism', 180],
+  ]),
+  flameCharm: slot([
+    ['bowtie', 'Bow tie', 0],
+    ['scarf', 'Winter scarf', 0],
+    ['bell', 'Lucky bell', 60],
+    ['heart', 'Heart pendant', 80],
+    ['sailor', 'Sailor collar', 95],
+    ['crystal', 'Moon crystal', 115],
+    ['bloom', 'Daisy chain', 90],
+    ['medal', 'Champion medal', 130],
+    ['pearls', 'Pearl necklace', 85],
+    ['bat', 'Midnight wings', 100],
+    ['compass', 'Explorer compass', 145],
+    ['royal', 'Royal ruff', 165],
+  ]),
+  flameAura: slot([
+    ['bubbles', 'Soap bubbles', 0],
+    ['petals', 'Sakura petals', 0],
+    ['stars', 'Shooting stars', 100],
+    ['snow', 'First snow', 90],
+    ['hearts', 'Heart parade', 85],
+    ['fireflies', 'Fireflies', 80],
+    ['planets', 'Pocket planets', 180],
+    ['bolts', 'Lightning bolts', 150],
+    ['leaves', 'Autumn leaves', 70],
+    ['music', 'Music notes', 125],
+    ['diamonds', 'Diamond dust', 120],
+    ['moons', 'Crescent moons', 140],
+  ]),
+  flameBase: slot([
+    ['puff', 'Cloud nine', 0],
+    ['grass', 'Meadow', 0],
+    ['lotus', 'Lotus pond', 100],
+    ['ice', 'Ice floe', 100],
+    ['moon', 'Lunar landing', 110],
+    ['magma', 'Volcano', 130],
+    ['cake', 'Birthday cake', 95],
+    ['portal', 'Neon portal', 165],
+    ['vinyl', 'Turntable', 130],
+    ['treasure', 'Gold vault', 175],
+    ['reef', 'Coral reef', 110],
+    ['books', 'Book stack', 80],
+  ]),
+};
