@@ -617,6 +617,18 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               />
               {/* Daily Calculation 메달 진열장 (Auto Mode) */}
               {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
+              {/* Its own button, outside the Next Lesson card: a link nested in a card that moves on hover/press
+                  did nothing when students tapped it. */}
+              {joinLink && (
+                <a
+                  href={joinLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, minHeight: 56, borderRadius: 20, background: '#059669', color: 'white', fontSize: '1.1rem', fontWeight: 900, textDecoration: 'none', boxShadow: '0 12px 28px rgba(5,150,105,0.3)' }}
+                >
+                  <Video size={20} /> Join lesson
+                </a>
+              )}
               {/* Journey Map / Next Lesson / Daily Practice share SIDE_CARD_H (156px) */}
               <div
                 data-press
@@ -647,18 +659,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                 }}
               >
                 <div style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.12 }}><Calendar size={120} /></div>
-                {joinLink && (
-                  <a
-                    href={joinLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(e) => e.stopPropagation()}
-                    onKeyDown={(e) => e.stopPropagation()}
-                    style={{ position: 'absolute', top: 12, right: 14, zIndex: 1, display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 36, padding: '0 14px', borderRadius: 999, background: 'white', color: '#4f46e5', fontSize: '0.8rem', fontWeight: 900, textDecoration: 'none' }}
-                  >
-                    <Video size={15} /> Join lesson
-                  </a>
-                )}
                 <label style={{ display: 'block', fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.7)', marginBottom: '4px' }}>Next Lesson</label>
                 {nextLesson ? (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
