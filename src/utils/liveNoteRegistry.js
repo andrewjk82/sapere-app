@@ -25,19 +25,31 @@ export const currentLiveCanvas = () => {
   return list[0] || null;
 };
 
-// A PNG data URL → a smaller JPEG (max 1100px wide), so one look at the note stays well under 300 KB.
-export const shrinkToJpeg = (dataUrl, maxW = 1100, quality = 0.72) => new Promise((resolve, reject) => {
+// A PNG data URL → a JPEG small enough for one Firestore doc (1 MB limit). A long notepad is scaled by height
+// too, and shrunk again until it fits — otherwise the write fails and the teacher gets no picture at all.
+const MAX_W = 1100;
+const MAX_H = 3000;
+const MAX_CHARS = 700_000;
+
+export const shrinkToJpeg = (dataUrl) => new Promise((resolve, reject) => {
   const img = new Image();
   img.onload = () => {
-    const scale = Math.min(1, maxW / img.width);
-    const c = document.createElement('canvas');
-    c.width = Math.round(img.width * scale);
-    c.height = Math.round(img.height * scale);
-    const ctx = c.getContext('2d');
-    ctx.fillStyle = '#fff';
-    ctx.fillRect(0, 0, c.width, c.height);
-    ctx.drawImage(img, 0, 0, c.width, c.height);
-    resolve(c.toDataURL('image/jpeg', quality));
+    let scale = Math.min(1, MAX_W / img.width, MAX_H / img.height);
+    let out = '';
+    for (let tries = 0; tries < 4; tries += 1, scale *= 0.7) {
+      const c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round(img.width * scale));
+      c.height = Math.max(1, Math.round(img.height * scale));
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(0, 0, c.width, c.height);
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+      out = c.toDataURL('image/jpeg', 0.72);
+      c.width = 0; // give the memory back at once (iPad canvas limit)
+      if (out.length <= MAX_CHARS) break;
+    }
+    if (out.length > MAX_CHARS || !out.startsWith('data:image/jpeg')) reject(new Error('note image failed'));
+    else resolve(out);
   };
   img.onerror = () => reject(new Error('note image failed'));
   img.src = dataUrl;
