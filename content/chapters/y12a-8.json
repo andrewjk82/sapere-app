@@ -4064,12 +4064,12 @@
             {
               "id": "y12a-8a-q6ai",
               "type": "review",
-              "stem": "a) i) Consider the sequence 200, 204, 208.08, \\dots. Show that it is a geometric sequence.",
-              "answer": "The ratios of consecutive terms are constant:\n\\( \\frac{204}{200} = 1.02 \\)\n\\( \\frac{208.08}{204} = 1.02 \\)\nSince the common ratio is constant at \\( r = 1.02 \\), it is a geometric sequence.",
+              "stem": "a) i) Consider the sequence \\(200, 204, 208.08, \\dots\\) Show that it is a geometric sequence.",
+              "answer": "The ratios of consecutive terms are constant:\n\\( \\dfrac{204}{200} = 1.02 \\)\n\\( \\dfrac{208.08}{204} = 1.02 \\)\nSince the common ratio is constant at \\( r = 1.02 \\), it is a geometric sequence.",
               "steps": [
                 {
                   "explain": "Calculate consecutive ratios",
-                  "work": "\\frac{204}{200} = 1.02, \\quad \\frac{208.08}{204} = 1.02"
+                  "work": "\\(\\dfrac{204}{200} = 1.02, \\quad \\dfrac{208.08}{204} = 1.02\\)"
                 }
               ],
               "xp": 3
@@ -4077,12 +4077,12 @@
             {
               "id": "y12a-8a-q6aii",
               "type": "short",
-              "stem": "a) ii) Find the common ratio of the sequence.",
+              "stem": "a) ii) Find the common ratio of the sequence \\(200, 204, 208.08, \\dots\\)",
               "answer": "1.02",
               "steps": [
                 {
                   "explain": "State common ratio",
-                  "work": "r = 1.02"
+                  "work": "\\(r = 1.02\\)"
                 }
               ],
               "xp": 2
@@ -4090,16 +4090,16 @@
             {
               "id": "y12a-8a-q6aiiii",
               "type": "short",
-              "stem": "a) iii) Find the 15th term, correct to two decimal places.",
+              "stem": "a) iii) Find the 15th term of the sequence \\(200, 204, 208.08, \\dots\\), correct to two decimal places.",
               "answer": "263.90",
               "steps": [
                 {
                   "explain": "Use term formula",
-                  "work": "T_{15} = 200 \\times 1.02^{14}"
+                  "work": "\\(T_{15} = 200 \\times 1.02^{14}\\)"
                 },
                 {
                   "explain": "Calculate value and round",
-                  "work": "T_{15} \\approx 200 \\times 1.31947879 = 263.8957 \\approx 263.90"
+                  "work": "\\(T_{15} \\approx 200 \\times 1.31947879 = 263.8957 \\approx 263.90\\)"
                 }
               ],
               "xp": 2
@@ -4107,20 +4107,20 @@
             {
               "id": "y12a-8a-q6aiv",
               "type": "short",
-              "stem": "a) iv) Find the sum of the first 15 terms, correct to two decimal places.",
-              "answer": "3458.69",
+              "stem": "a) iv) Find the sum of the first 15 terms of the sequence \\(200, 204, 208.08, \\dots\\), correct to two decimal places.",
+              "answer": "3458.68",
               "steps": [
                 {
                   "explain": "Use geometric sum formula",
-                  "work": "S_{15} = \\frac{200(1.02^{15} - 1)}{1.02 - 1}"
+                  "work": "\\(S_{15} = \\dfrac{200(1.02^{15} - 1)}{1.02 - 1}\\)"
                 },
                 {
                   "explain": "Simplify and calculate",
-                  "work": "S_{15} = \\frac{200(1.34586897 - 1)}{0.02} = 10000 \\times 0.34586897 = 3458.6897"
+                  "work": "\\(S_{15} = \\dfrac{200(1.34586897 - 1)}{0.02} = 10000 \\times 0.34586897 = 3458.6897\\)"
                 },
                 {
                   "explain": "Round to two decimal places",
-                  "work": "3458.69"
+                  "work": "\\(3458.69\\)"
                 }
               ],
               "xp": 2
@@ -4128,12 +4128,12 @@
             {
               "id": "y12a-8a-q6bi",
               "type": "review",
-              "stem": "b) i) The first few terms of a particular series are 1000 + 1200 + 1440 + \\dots. Show that it is a geometric series.",
-              "answer": "The ratios of consecutive terms are constant:\n\\( \\frac{1200}{1000} = 1.2 \\)\n\\( \\frac{1440}{1200} = 1.2 \\)\nHence, it is a geometric series with common ratio \\( r = 1.2 \\).",
+              "stem": "b) i) Consider the series \\(1000 + 1200 + 1440 + \\dots\\) Show that it is a geometric series.",
+              "answer": "The ratios of consecutive terms are constant:\n\\( \\dfrac{1200}{1000} = 1.2 \\)\n\\( \\dfrac{1440}{1200} = 1.2 \\)\nHence, it is a geometric series with common ratio \\( r = 1.2 \\).",
               "steps": [
                 {
                   "explain": "Calculate ratios",
-                  "work": "\\frac{1200}{1000} = 1.2, \\quad \\frac{1440}{1200} = 1.2"
+                  "work": "\\(\\dfrac{1200}{1000} = 1.2, \\quad \\dfrac{1440}{1200} = 1.2\\)"
                 }
               ],
               "xp": 3
@@ -4141,12 +4141,12 @@
             {
               "id": "y12a-8a-q6bii",
               "type": "short",
-              "stem": "b) ii) Find the common ratio.",
+              "stem": "b) ii) Find the common ratio of the series \\(1000 + 1200 + 1440 + \\dots\\)",
               "answer": "1.2",
               "steps": [
                 {
                   "explain": "State common ratio",
-                  "work": "r = 1.2"
+                  "work": "\\(r = 1.2\\)"
                 }
               ],
               "xp": 2
@@ -4154,16 +4154,16 @@
             {
               "id": "y12a-8a-q6biii",
               "type": "short",
-              "stem": "b) iii) What is the sum of the first five terms?",
+              "stem": "b) iii) What is the sum of the first five terms of the series \\(1000 + 1200 + 1440 + \\dots\\)?",
               "answer": "7441.6",
               "steps": [
                 {
                   "explain": "Use GP sum formula",
-                  "work": "S_5 = \\frac{1000(1.2^5 - 1)}{1.2 - 1}"
+                  "work": "\\(S_5 = \\dfrac{1000(1.2^5 - 1)}{1.2 - 1}\\)"
                 },
                 {
                   "explain": "Calculate value",
-                  "work": "S_5 = \\frac{1000(2.48832 - 1)}{0.2} = 5000 \\times 1.48832 = 7441.6"
+                  "work": "\\(S_5 = \\dfrac{1000(2.48832 - 1)}{0.2} = 5000 \\times 1.48832 = 7441.6\\)"
                 }
               ],
               "xp": 2
@@ -4171,16 +4171,16 @@
             {
               "id": "y12a-8a-q6biv",
               "type": "review",
-              "stem": "b) iv) Explain why the series does not have a limiting sum.",
+              "stem": "b) iv) Explain why the series \\(1000 + 1200 + 1440 + \\dots\\) does not have a limiting sum.",
               "answer": "A geometric series has a limiting sum if and only if the absolute value of the common ratio is strictly less than 1. Since \\( r = 1.2 > 1 \\), the terms increase in magnitude, and the series diverges, meaning it has no limiting sum.",
               "steps": [
                 {
                   "explain": "State convergence criteria",
-                  "work": "|r| < 1 \\text{ required for limiting sum}"
+                  "work": "\\(|r| < 1 \\text{ required for limiting sum}\\)"
                 },
                 {
                   "explain": "Compare ratio",
-                  "work": "1.2 > 1 \\implies \\text{no limiting sum}"
+                  "work": "\\(1.2 > 1 \\implies \\text{no limiting sum}\\)"
                 }
               ],
               "xp": 3
@@ -4188,12 +4188,12 @@
             {
               "id": "y12a-8a-q6ci",
               "type": "review",
-              "stem": "c) i) Consider the series 36 + 12 + 4 + \\dots. Show that it is a geometric series.",
-              "answer": "The ratios of consecutive terms are constant:\n\\( \\frac{12}{36} = \\frac{1}{3} \\)\n\\( \\frac{4}{12} = \\frac{1}{3} \\)\nThus, it is a geometric series with common ratio \\( r = \\frac{1}{3} \\).",
+              "stem": "c) i) Consider the series \\(36 + 12 + 4 + \\dots\\) Show that it is a geometric series.",
+              "answer": "The ratios of consecutive terms are constant:\n\\( \\dfrac{12}{36} = \\dfrac{1}{3} \\)\n\\( \\dfrac{4}{12} = \\dfrac{1}{3} \\)\nThus, it is a geometric series with common ratio \\( r = \\dfrac{1}{3} \\).",
               "steps": [
                 {
                   "explain": "Verify consecutive ratios",
-                  "work": "\\frac{12}{36} = \\frac{1}{3}, \\quad \\frac{4}{12} = \\frac{1}{3}"
+                  "work": "\\(\\dfrac{12}{36} = \\dfrac{1}{3}, \\quad \\dfrac{4}{12} = \\dfrac{1}{3}\\)"
                 }
               ],
               "xp": 3
@@ -4201,12 +4201,12 @@
             {
               "id": "y12a-8a-q6cii",
               "type": "short",
-              "stem": "c) ii) Find the common ratio.",
+              "stem": "c) ii) Find the common ratio of the series \\(36 + 12 + 4 + \\dots\\)",
               "answer": "1/3",
               "steps": [
                 {
                   "explain": "State common ratio",
-                  "work": "r = \\frac{1}{3}"
+                  "work": "\\(r = \\dfrac{1}{3}\\)"
                 }
               ],
               "xp": 2
@@ -4214,16 +4214,16 @@
             {
               "id": "y12a-8a-q6ciii",
               "type": "review",
-              "stem": "c) iii) Explain why this geometric series has a limiting sum, and find its value.",
-              "answer": "Since \\( |r| = \\left|\\frac{1}{3}\\right| = \\frac{1}{3} < 1 \\), the series converges and has a limiting sum.\nIts value is \\( S_{\\infty} = \\frac{a}{1-r} = \\frac{36}{1 - \\frac{1}{3}} = \\frac{36}{\\frac{2}{3}} = 54 \\).",
+              "stem": "c) iii) Explain why the geometric series \\(36 + 12 + 4 + \\dots\\) has a limiting sum, and find its value.",
+              "answer": "Since \\( |r| = \\dfrac{1}{3} < 1 \\), the series converges and has a limiting sum.\nIts value is \\( S_{\\infty} = \\dfrac{a}{1-r} = \\dfrac{36}{1 - \\dfrac{1}{3}} = 54 \\).",
               "steps": [
                 {
-                  "explain": "Justify convergence",
-                  "work": "|r| = \\frac{1}{3} < 1"
+                  "explain": "A limiting sum exists because the ratio is between \\(-1\\) and \\(1\\).",
+                  "work": "\\(|r| = \\dfrac{1}{3} < 1\\)"
                 },
                 {
-                  "explain": "Calculate limiting sum",
-                  "work": "S_{\\infty} = \\frac{36}{1 - \\frac{1}{3}} = 54"
+                  "explain": "Use the limiting sum formula.",
+                  "work": "\\(S_{\\infty} = \\dfrac{a}{1-r} = \\dfrac{36}{1 - \\dfrac{1}{3}} = 54\\)"
                 }
               ],
               "xp": 3
@@ -4231,20 +4231,16 @@
             {
               "id": "y12a-8a-q6civ",
               "type": "short",
-              "stem": "c) iv) Find the sum of the first ten terms, correct to three decimal places.",
+              "stem": "c) iv) Find the sum of the first ten terms of the series \\(36 + 12 + 4 + \\dots\\), correct to three decimal places.",
               "answer": "53.999",
               "steps": [
                 {
-                  "explain": "Use GP sum formula for 10 terms",
-                  "work": "S_{10} = \\frac{36(1 - (1/3)^{10})}{1 - 1/3}"
+                  "explain": "Use the GP sum formula with \\(a = 36\\), \\(r = \\dfrac{1}{3}\\) and \\(n = 10\\).",
+                  "work": "\\(S_{10} = \\dfrac{36\\left(1 - \\left(\\dfrac{1}{3}\\right)^{10}\\right)}{1 - \\dfrac{1}{3}}\\)"
                 },
                 {
-                  "explain": "Simplify and calculate",
-                  "work": "S_{10} = 54 \\left(1 - \\frac{1}{59049}\\right) = 54 - \\frac{54}{59049} \\approx 53.99908"
-                },
-                {
-                  "explain": "Round to 3 decimal places",
-                  "work": "53.999"
+                  "explain": "Evaluate, correct to three decimal places.",
+                  "work": "\\(S_{10} = 54\\left(1 - \\dfrac{1}{59049}\\right) \\approx 53.999\\)"
                 }
               ],
               "xp": 2
@@ -4252,16 +4248,16 @@
             {
               "id": "y12a-8a-q6cv",
               "type": "review",
-              "stem": "c) v) Explain why the sum of the first ten terms and the limiting sum are approximately equal.",
+              "stem": "c) v) Explain why the sum of the first ten terms of the series \\(36 + 12 + 4 + \\dots\\) and its limiting sum are approximately equal.",
               "answer": "The sum of the first ten terms is \\( 53.999 \\) (correct to 3 decimal places) and the limiting sum is \\( 54 \\). The difference is only \\( 54 \\times (1/3)^{10} \\approx 0.0009 \\), which is negligible.",
               "steps": [
                 {
                   "explain": "Identify the difference",
-                  "work": "S_{\\infty} - S_{10} = 54 \\times \\left(\\frac{1}{3}\\right)^{10} \\approx 0.000915"
+                  "work": "\\(S_{\\infty} - S_{10} = 54 \\times \\left(\\dfrac{1}{3}\\right)^{10} \\approx 0.000915\\)"
                 },
                 {
                   "explain": "Conclude they are approximately equal",
-                  "work": "53.999 \\approx 54.000"
+                  "work": "\\(53.999 \\approx 54.000\\)"
                 }
               ],
               "xp": 3
@@ -17155,241 +17151,258 @@
           "xp": 1
         },
         {
-          "id": "y12a-8e-q4ai",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWhat does the initial loan amount to after 180 months? Write your answer as a formula.",
-          "options": [
-            "\\( 120000 \\times 1.004^{180} \\)",
-            "\\( 120000 \\times 1.004^{179} \\)",
-            "\\( 120000 \\times 1.004^{181} \\)",
-            "\\( 120000 \\times 1.004^{182} \\)"
-          ],
-          "answer": 0,
-          "solution": "The correct answer is \\(120000*1.004^180\\).",
-          "steps": [
+          "id": "y12a-8e-q4",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.",
+          "parts": [
             {
-              "explain": "Use the compound interest formula with a monthly interest rate of \\( 0.4\\% = 0.004 \\).",
-              "work": "A = P(1+R)^n"
+              "id": "y12a-8e-q4ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) i) What does the initial loan amount to after 180 months? Write your answer as a formula.",
+              "options": [
+                "\\( 120000 \\times 1.004^{180} \\)",
+                "\\( 120000 \\times 1.004^{179} \\)",
+                "\\( 120000 \\times 1.004^{181} \\)",
+                "\\( 120000 \\times 1.004^{182} \\)"
+              ],
+              "answer": 0,
+              "solution": "The correct answer is \\(120000*1.004^180\\).",
+              "steps": [
+                {
+                  "explain": "Use the compound interest formula with a monthly interest rate of \\( 0.4\\% = 0.004 \\).",
+                  "work": "\\(A = P(1+R)^n\\)"
+                },
+                {
+                  "explain": "Substitute \\( P = 120000 \\), \\( R = 0.004 \\), and \\( n = 180 \\) months.",
+                  "work": "\\(A = 120000(1.004)^{180}\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1
             },
             {
-              "explain": "Substitute \\( P = 120000 \\), \\( R = 0.004 \\), and \\( n = 180 \\) months.",
-              "work": "A = 120000(1.004)^{180}"
+              "id": "y12a-8e-q4aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) ii) What does the first repayment grow to by the end of the 180th month?",
+              "options": [
+                "\\( M \\times 1.004^{180} \\)",
+                "\\( M \\times 1.004^{179} \\)",
+                "\\( M \\times 1.004^{178} \\)",
+                "\\( M \\times 1.004^{181} \\)"
+              ],
+              "answer": 1,
+              "solution": "The correct answer is \\(M*1.004^179\\).",
+              "steps": [
+                {
+                  "explain": "The first repayment \\( M \\) is made at the end of the 1st month and accumulates interest for the remaining 179 months.",
+                  "work": "\\(A = M(1+R)^n\\)"
+                },
+                {
+                  "explain": "Substitute \\( R = 0.004 \\) and \\( n = 179 \\).",
+                  "work": "\\(A = M(1.004)^{179}\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1
+            },
+            {
+              "id": "y12a-8e-q4aiii1",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) iii) What does the second repayment grow to by the end of the 180th month?",
+              "options": [
+                "\\( M \\times 1.004^{177} \\)",
+                "\\( M \\times 1.004^{180} \\)",
+                "\\( M \\times 1.004^{179} \\)",
+                "\\( M \\times 1.004^{178} \\)"
+              ],
+              "answer": 3,
+              "solution": "The correct answer is \\(M*1.004^178\\).",
+              "steps": [
+                {
+                  "explain": "The second repayment \\( M \\) is made at the end of the 2nd month and accumulates interest for the remaining 178 months.",
+                  "work": "\\(A = M(1+R)^n\\)"
+                },
+                {
+                  "explain": "Substitute \\( R = 0.004 \\) and \\( n = 178 \\).",
+                  "work": "\\(A = M(1.004)^{178}\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1
+            },
+            {
+              "id": "y12a-8e-q4aiii2",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) iv) What does the last repayment grow to by the end of the 180th month?",
+              "options": [
+                "\\( M \\)",
+                "\\( M \\times 1.004 \\)",
+                "\\( M \\times 0.996 \\)",
+                "\\( \\dfrac{M}{0.004} \\)"
+              ],
+              "answer": 0,
+              "solution": "The correct answer is \\(M\\).",
+              "steps": [
+                {
+                  "explain": "The last repayment \\( M \\) is made at the very end of the 180th month and does not accumulate any interest.",
+                  "work": "\\(A = M(1+R)^0\\)"
+                },
+                {
+                  "explain": "Substitute \\( R = 0.004 \\) and \\( n = 0 \\).",
+                  "work": "\\(A = M(1.004)^0 = M(1) = M\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1
+            },
+            {
+              "id": "y12a-8e-q4aiv",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) v) Hence which expression is \\( A_{180} \\), written using a series?",
+              "answer": 1,
+              "hint": "Balance owing = (loan grown for 180 months) \\(-\\) (sum of all repayments, each grown to the end of month 180).",
+              "steps": [
+                {
+                  "explain": "The loan grows by \\(0.4\\%\\) a month for 180 months.",
+                  "work": "\\(\\text{loan} \\to 120000 \\times 1.004^{180}\\)"
+                },
+                {
+                  "explain": "Each repayment also grows until the end of month 180: the first by 179 months, the second by 178, \\(\\dots\\), the last by 0. Write them from the smallest power up.",
+                  "work": "\\(M + M \\times 1.004 + \\dots + M \\times 1.004^{179} = M(1 + 1.004 + \\dots + 1.004^{179})\\)"
+                },
+                {
+                  "explain": "The repayments reduce the debt, so subtract their total from the grown loan.",
+                  "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
+                },
+                {
+                  "explain": "Why not the others? Adding the repayments increases the debt, the series stops at \\(1.004^{179}\\) (180 terms, not 181), and the loan must be grown too.",
+                  "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1,
+              "options": [
+                "\\( A_{180} = 120000 \\times 1.004^{180} + M(1 + 1.004 + \\dots + 1.004^{179}) \\)",
+                "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\)",
+                "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{180}) \\)",
+                "\\( A_{180} = 120000 - M(1 + 1.004 + \\dots + 1.004^{179}) \\)"
+              ]
+            },
+            {
+              "id": "y12a-8e-q4b",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "b) Show that \\( A_{180} = 120000 \\times 1.004^{180} - 250M(1.004^{180} - 1) \\).",
+              "answer": "The repayments form the series \\(M(1 + 1.004 + \\dots + 1.004^{179})\\), a GP with 180 terms. So \\(A_{180} = 120000 \\times 1.004^{180} - \\dfrac{M(1.004^{180} - 1)}{0.004} = 120000 \\times 1.004^{180} - 250M(1.004^{180} - 1)\\).",
+              "hint": "Write a full structured solution for the teacher to mark.",
+              "steps": [
+                {
+                  "explain": "Start with the series for the amount owing.",
+                  "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
+                },
+                {
+                  "explain": "The bracket is a GP with first term 1, ratio 1.004 and 180 terms.",
+                  "work": "\\(S_{180} = \\dfrac{1.004^{180} - 1}{1.004 - 1} = \\dfrac{1.004^{180} - 1}{0.004}\\)"
+                },
+                {
+                  "explain": "Dividing by 0.004 is the same as multiplying by 250.",
+                  "work": "\\(A_{180} = 120000 \\times 1.004^{180} - 250M(1.004^{180} - 1)\\)"
+                }
+              ],
+              "manual": true,
+              "timeLimit": 240,
+              "xp": 1
+            },
+            {
+              "id": "y12a-8e-q4c",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "c) Explain why the bank puts \\( A_{180} = 0 \\).",
+              "answer": "The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero.",
+              "hint": "Write a full structured solution for the teacher to mark.",
+              "solution": "The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero.",
+              "steps": [
+                {
+                  "explain": "Apply the relevant financial mathematics formula, substituting the given values for principal (P), interest rate (R), number of periods (n), and repayment amount (M) as appropriate.",
+                  "work": "\\(The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero.\\)"
+                },
+                {
+                  "explain": "Final answer: The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero..",
+                  "work": "\\(The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero.\\)"
+                }
+              ],
+              "manual": true,
+              "timeLimit": 240,
+              "xp": 1
+            },
+            {
+              "id": "y12a-8e-q4d",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "d) Hence find \\( M \\), in dollars, correct to the nearest cent.",
+              "options": [
+                "\\(957.01\\)",
+                "\\(927.01\\)",
+                "\\(973.01\\)",
+                "\\(936.50\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(M = \\$936.50\\)",
+              "steps": [
+                {
+                  "explain": "The loan is repaid after 180 months, so put \\(A_{180} = 0\\) into the result of (b).",
+                  "work": "\\(250M(1.004^{180} - 1) = 120000 \\times 1.004^{180}\\)"
+                },
+                {
+                  "explain": "Make \\(M\\) the subject.",
+                  "work": "\\(M = \\dfrac{120000 \\times 1.004^{180}}{250(1.004^{180} - 1)}\\)"
+                },
+                {
+                  "explain": "Evaluate and round to the nearest cent.",
+                  "work": "\\(M \\approx \\$936.50\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1
+            },
+            {
+              "id": "y12a-8e-q4e",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "e) How much will Aria have paid the bank over the period of the loan? Give your answer in dollars, correct to the nearest cent.",
+              "options": [
+                "\\(168570.00\\)",
+                "\\(168681.80\\)",
+                "\\(168616.80\\)",
+                "\\(120000.00\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\$168570.00\\)",
+              "steps": [
+                {
+                  "explain": "Aria makes one repayment each month for 15 years.",
+                  "work": "\\(15 \\times 12 = 180\\) repayments"
+                },
+                {
+                  "explain": "Multiply the monthly repayment from (d) by the number of repayments.",
+                  "work": "\\(180 \\times \\$936.50 = \\$168570.00\\)"
+                }
+              ],
+              "timeLimit": 240,
+              "xp": 1
             }
           ],
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4aii",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the first repayment grows to by the end of the 180th month. (Write your answer as a formula.)",
-          "options": [
-            "\\( M \\times 1.004^{180} \\)",
-            "\\( M \\times 1.004^{179} \\)",
-            "\\( M \\times 1.004^{178} \\)",
-            "\\( M \\times 1.004^{181} \\)"
-          ],
-          "answer": 1,
-          "solution": "The correct answer is \\(M*1.004^179\\).",
-          "steps": [
-            {
-              "explain": "The first repayment \\( M \\) is made at the end of the 1st month and accumulates interest for the remaining 179 months.",
-              "work": "A = M(1+R)^n"
-            },
-            {
-              "explain": "Substitute \\( R = 0.004 \\) and \\( n = 179 \\).",
-              "work": "A = M(1.004)^{179}"
-            }
-          ],
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4aiii1",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the second repayment grows to by the end of the 180th month. (Write your answer as a formula.)",
-          "options": [
-            "\\( M \\times 1.004^{177} \\)",
-            "\\( M \\times 1.004^{180} \\)",
-            "\\( M \\times 1.004^{179} \\)",
-            "\\( M \\times 1.004^{178} \\)"
-          ],
-          "answer": 3,
-          "solution": "The correct answer is \\(M*1.004^178\\).",
-          "steps": [
-            {
-              "explain": "The second repayment \\( M \\) is made at the end of the 2nd month and accumulates interest for the remaining 178 months.",
-              "work": "A = M(1+R)^n"
-            },
-            {
-              "explain": "Substitute \\( R = 0.004 \\) and \\( n = 178 \\).",
-              "work": "A = M(1.004)^{178}"
-            }
-          ],
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4aiii2",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nWrite the amount that the last repayment grows to by the end of the 180th month. (Write your answer as a formula.)",
-          "options": [
-            "\\( M \\)",
-            "\\( M \\times 1.004 \\)",
-            "\\( M \\times 0.996 \\)",
-            "\\( \\dfrac{M}{0.004} \\)"
-          ],
-          "answer": 0,
-          "solution": "The correct answer is \\(M\\).",
-          "steps": [
-            {
-              "explain": "The last repayment \\( M \\) is made at the very end of the 180th month and does not accumulate any interest.",
-              "work": "A = M(1+R)^0"
-            },
-            {
-              "explain": "Substitute \\( R = 0.004 \\) and \\( n = 0 \\).",
-              "work": "A = M(1.004)^0 = M(1) = M"
-            }
-          ],
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4aiv",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\nEach repayment \\( M \\) is paid at the end of a month, for 180 months. The loan grows to \\( 120000 \\times 1.004^{180} \\). The first repayment grows to \\( M \\times 1.004^{179} \\), the second to \\( M \\times 1.004^{178} \\), and so on, down to the last repayment, which is just \\( M \\). The balance owing is the grown loan minus all the grown repayments.\nWhich expression is \\( A_{180} \\), written as a series?",
-          "answer": 1,
-          "hint": "Balance owing = (loan grown for 180 months) \\(-\\) (sum of all repayments, each grown to the end of month 180).",
-          "steps": [
-            {
-              "explain": "The loan grows by \\(0.4\\%\\) a month for 180 months.",
-              "work": "\\(\\text{loan} \\to 120000 \\times 1.004^{180}\\)"
-            },
-            {
-              "explain": "Each repayment also grows until the end of month 180: the first by 179 months, the second by 178, \\(\\dots\\), the last by 0. Write them from the smallest power up.",
-              "work": "\\(M + M \\times 1.004 + \\dots + M \\times 1.004^{179} = M(1 + 1.004 + \\dots + 1.004^{179})\\)"
-            },
-            {
-              "explain": "The repayments reduce the debt, so subtract their total from the grown loan.",
-              "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
-            },
-            {
-              "explain": "Why not the others? Adding the repayments increases the debt, the series stops at \\(1.004^{179}\\) (180 terms, not 181), and the loan must be grown too.",
-              "work": "\\(A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179})\\)"
-            }
-          ],
-          "timeLimit": 240,
-          "xp": 1,
-          "options": [
-            "\\( A_{180} = 120000 \\times 1.004^{180} + M(1 + 1.004 + \\dots + 1.004^{179}) \\)",
-            "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{179}) \\)",
-            "\\( A_{180} = 120000 \\times 1.004^{180} - M(1 + 1.004 + \\dots + 1.004^{180}) \\)",
-            "\\( A_{180} = 120000 - M(1 + 1.004 + \\dots + 1.004^{179}) \\)"
-          ]
-        },
-        {
-          "id": "y12a-8e-q4b",
-          "type": "review",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\n\nFor Aria's loan in Q4.\n\nb) Hence show that \\( A_{180} = 120000 \\times 1.004^{180} - 250 \\times M(1.004^{180} - 1) \\).",
-          "answer": "Using the GP sum formula for the repayment series: \\( M \\times \\frac{1.004^{180} - 1}{1.004 - 1} = M \\times \\frac{1.004^{180} - 1}{0.004} = 250 \\times M(1.004^{180} - 1) \\).\nSubtracting this from the compounded initial loan gives the expression for \\( A_{180} \\).",
-          "hint": "Write a full structured solution for the teacher to mark.",
-          "solution": "Using the GP sum formula for the repayment series: \\( M \\times \\frac{1.004^{180} - 1}{1.004 - 1} = M \\times \\frac{1.004^{180} - 1}{0.004} = 250 \\times M(1.004^{180} - 1) \\).\nSubtracting this from the compounded initial loan gives the expression for \\( A_{180} \\).",
-          "steps": [
-            {
-              "explain": "Apply the relevant financial mathematics formula, substituting the given values for principal (P), interest rate (R), number of periods (n), and repayment amount (M) as appropriate.",
-              "work": "Using the GP sum formula for the repayment series: \\( M \\times \\frac{1.004^{180} - 1}{1.004 - 1} = M \\times \\frac{1.004^{180} - 1}{0.004} = 250 \\times M(1.004^{180} - 1) \\).\nSubtracting this from the compounded initial loan gives the expression for \\( A_{180} \\)."
-            },
-            {
-              "explain": "Final answer: Using the GP sum formula for the repayment series: \\( M \\times \\frac{1.004^{180} - 1}{1.004 - 1} = M \\times \\frac{1.004^{180} - 1}{0.004} = 250 \\times M(1.004^{180} - 1) \\).\nSubtracting this from the compounded initial loan gives the expression for \\( A_{180} \\)..",
-              "work": "Using the GP sum formula for the repayment series: \\( M \\times \\frac{1.004^{180} - 1}{1.004 - 1} = M \\times \\frac{1.004^{180} - 1}{0.004} = 250 \\times M(1.004^{180} - 1) \\).\nSubtracting this from the compounded initial loan gives the expression for \\( A_{180} \\)."
-            }
-          ],
-          "manual": true,
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4c",
-          "type": "review",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\n\nFor Aria's loan in Q4.\n\nc) Explain why the bank puts \\( A_{180} = 0 \\).",
-          "answer": "The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero.",
-          "hint": "Write a full structured solution for the teacher to mark.",
-          "solution": "The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero.",
-          "steps": [
-            {
-              "explain": "Apply the relevant financial mathematics formula, substituting the given values for principal (P), interest rate (R), number of periods (n), and repayment amount (M) as appropriate.",
-              "work": "The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero."
-            },
-            {
-              "explain": "Final answer: The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero..",
-              "work": "The loan is fully repaid at the end of the 15-year term (180 months), so the outstanding balance owing is zero."
-            }
-          ],
-          "manual": true,
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4d",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\n\nFor Aria's loan in Q4.\n\nd) Hence find \\( M \\), correct to the nearest cent.",
-          "options": [
-            "\\(957.01\\)",
-            "\\(927.01\\)",
-            "\\(973.01\\)",
-            "\\(937.01\\)"
-          ],
-          "answer": 3,
-          "solution": "The correct answer is \\(937.01\\).",
-          "steps": [
-            {
-              "explain": "Apply the relevant financial mathematics formula, substituting the given values for principal (P), interest rate (R), number of periods (n), and repayment amount (M) as appropriate.",
-              "work": "\\(937.01\\)"
-            },
-            {
-              "explain": "Final answer: 937.01.",
-              "work": "\\(937.01\\)"
-            }
-          ],
-          "timeLimit": 240,
-          "xp": 1
-        },
-        {
-          "id": "y12a-8e-q4e",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Aria signed a mortgage agreement for \\( \\$120000 \\) with a bank for 15 years at an interest rate of 4.8% pa, compounded monthly (0.4% per month). Let \\( M \\) be the size of each repayment and \\( A_{180} \\) be the owing balance after 180 months.\n\nFor Aria's loan in Q4.\n\ne) How much will Aria have paid the bank over the period of the loan? Give your answer correct to the nearest cent.",
-          "options": [
-            "\\(168661.80\\)",
-            "\\(168681.80\\)",
-            "\\(168616.80\\)",
-            "\\(168651.80\\)"
-          ],
-          "answer": 0,
-          "solution": "The correct answer is \\(168661.80\\).",
-          "steps": [
-            {
-              "explain": "Apply the relevant financial mathematics formula, substituting the given values for principal (P), interest rate (R), number of periods (n), and repayment amount (M) as appropriate.",
-              "work": "\\(168661.80\\)"
-            },
-            {
-              "explain": "Final answer: 168661.80.",
-              "work": "\\(168661.80\\)"
-            }
-          ],
-          "timeLimit": 240,
+          "timeLimit": 600,
+          "xp": 9,
           "alsoIn": [
             "exam:year12ach8e"
-          ],
-          "xp": 1
+          ]
         },
         {
           "id": "y12a-8e-q5",

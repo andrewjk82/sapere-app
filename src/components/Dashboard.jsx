@@ -1,7 +1,8 @@
 import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle, Video } from 'lucide-react';
+import { meetLinkOf } from '../utils/meetLink';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -246,8 +247,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     setActiveTab?.('Curriculum');
   };
 
-  const nextLesson = useMemo(() => {
-    const now = new Date();
+  const lessons = useMemo(() => {
     const getTime = (s) => {
       try {
         if (!s.date || !s.startTime) return 0;
@@ -263,9 +263,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         return new Date(y, m - 1, d, hours, minutes).getTime();
       } catch (e) { return 0; }
     };
-    const sorted = [...studentSessions].sort((a, b) => getTime(a) - getTime(b));
-    return sorted.find(s => getTime(s) > now.getTime());
+    return studentSessions.map((s) => ({ s, at: getTime(s) })).sort((a, b) => a.at - b.at);
   }, [studentSessions]);
+  const nextLesson = useMemo(() => lessons.find((l) => l.at > Date.now())?.s, [lessons]);
+  // Join button: only for a lesson the teacher marked online. It stays up for 3 hours after the start time,
+  // because by then `nextLesson` has already moved on to the following lesson.
+  const joinLink = (() => {
+    const now = Date.now();
+    const live = lessons.find((l) => l.s.online === true && l.s.attendance !== 'cancelled' && l.at <= now && now - l.at < 3 * 60 * 60 * 1000);
+    const lesson = live?.s || (nextLesson?.online === true && nextLesson.attendance !== 'cancelled' ? nextLesson : null);
+    return meetLinkOf(lesson?.meetLink);
+  })();
 
   // Consecutive Daily Practice streak ending today (or yesterday if today
   // is still open). Computed from the Mon→Sun week bars we already load.
@@ -561,8 +569,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         className="app-page"
       >
         {!isAdmin && (
-          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '24px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
-            <span aria-hidden="true" style={{ width: isMobile ? 56 : 128, height: isMobile ? 56 : 128, overflow: 'hidden', borderRadius: isMobile ? '18px' : '28px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
+          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '16px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
+            <span aria-hidden="true" style={{ width: isMobile ? 46 : 68, height: isMobile ? 46 : 68, overflow: 'hidden', borderRadius: isMobile ? '14px' : '18px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
               <Face hero={profile?.avatar} />
             </span>
             <div style={{ minWidth: 0 }}>
@@ -611,18 +619,19 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
               {/* Journey Map / Next Lesson / Daily Practice share SIDE_CARD_H (156px) */}
               <div
-                data-press
-                {...liftHover}
+                // With a Join button inside, the card must not move on hover/press: taps on the link were lost.
+                data-press={joinLink ? undefined : true}
+                {...(joinLink ? {} : liftHover)}
                 onClick={studentLessonLink ? goThisLesson : () => nextLesson && setSelectedViewSession(nextLesson)}
-                role={studentLessonLink ? 'button' : undefined}
+                role={studentLessonLink && !joinLink ? 'button' : undefined}
                 tabIndex={studentLessonLink ? 0 : undefined}
                 aria-label={studentLessonLink ? (thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum') : undefined}
                 onKeyDown={studentLessonLink ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goThisLesson(e); } } : undefined}
                 style={{
                   flex: '0 0 auto',
-                  height: 156,
+                  height: joinLink ? 'auto' : 156,
                   minHeight: 156,
-                  maxHeight: 156,
+                  maxHeight: joinLink ? 'none' : 156,
                   boxSizing: 'border-box',
                   background: 'linear-gradient(135deg, #6366f1, #8b5cf6)',
                   borderRadius: '28px',
@@ -646,6 +655,18 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}><Clock size={16} />{nextLesson.date} @ {nextLesson.startTime}</div>
                   </div>
                 ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
+                {joinLink && (
+                  <a
+                    href={joinLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    onKeyDown={(e) => e.stopPropagation()}
+                    style={{ position: 'relative', zIndex: 1, marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, borderRadius: 16, background: '#059669', color: 'white', fontSize: '1rem', fontWeight: 900, textDecoration: 'none' }}
+                  >
+                    <Video size={18} /> Join lesson
+                  </a>
+                )}
               </div>
               {/* Daily Practice week bar chart */}
               <div

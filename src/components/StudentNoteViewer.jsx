@@ -20,12 +20,13 @@ function NotePane({ student, onViewed, large, onToggleLarge }) {
 
   const ask = useCallback(async () => {
     setError(''); setWaiting(true); askedAt.current = Date.now();
-    try { await requestStudentNote(studentId); viewedRef.current?.(studentId); } catch { setWaiting(false); setError('Could not send the request. Check the connection.'); }
+    try { await requestStudentNote(studentId, askedAt.current); viewedRef.current?.(studentId); } catch { setWaiting(false); setError('Could not send the request. Check the connection.'); }
   }, [studentId]);
 
   useEffect(() => {
     const stop = watchStudentNote(studentId, (data) => {
-      if (data && data.takenAt >= askedAt.current - 5000) { setNote(data); setWaiting(false); setError(''); }
+      // The reply echoes our request time. (An app still on the old version doesn't, so fall back to its clock.)
+      if (data && (data.requestedAt ? data.requestedAt === askedAt.current : data.takenAt >= askedAt.current - 5000)) { setNote(data); setWaiting(false); setError(''); }
     });
     ask();
     return stop;
@@ -53,6 +54,7 @@ function NotePane({ student, onViewed, large, onToggleLarge }) {
       </header>
       <div style={{ padding: 8, background: '#f8fafc', textAlign: 'center', minHeight: 160 }}>
         {error && <p style={{ color: '#b91c1c', fontWeight: 700 }}>{error}</p>}
+        {note?.failed && <p style={{ color: '#b91c1c', fontWeight: 700 }}>The note couldn’t be copied on the student’s device. Ask them to reopen the app.</p>}
         {note?.empty && <p style={{ color: '#64748b', fontWeight: 700 }}>No notepad open right now.</p>}
         {isJpegDataUrl(note?.image) && <img src={note.image} alt={`${student.name || 'Student'}’s note`} onClick={onToggleLarge} style={{ maxWidth: '100%', borderRadius: 8, background: '#fff', cursor: onToggleLarge ? 'pointer' : 'default' }} />}
         {!note && !error && <p style={{ color: '#64748b', fontWeight: 700 }}>Waiting for the screen…</p>}

@@ -9,8 +9,8 @@ import { currentLiveCanvas, shrinkToJpeg } from '../utils/liveNoteRegistry';
 //   live_notes/{uid}          { image, takenAt, ... }   — the picture; the teacher listens only while viewing
 // Both are deleted when the teacher closes the viewer, and the hourly cron deletes any left over after 3 hours.
 
-export const requestStudentNote = (studentId) => (
-  setDoc(doc(db, 'live_note_requests', studentId), { requestedAt: Date.now(), createdAt: serverTimestamp() })
+export const requestStudentNote = (studentId, requestedAt) => (
+  setDoc(doc(db, 'live_note_requests', studentId), { requestedAt, createdAt: serverTimestamp() })
 );
 
 export const watchStudentNote = (studentId, onChange) => (
@@ -28,19 +28,23 @@ export const clearStudentNote = async (studentId) => {
 export const useLiveNoteResponder = (uid) => {
   useEffect(() => {
     if (!uid) return undefined;
-    let handled = Date.now(); // ignore a request that was already waiting before this session opened
-    let first = true;
+    // No clock comparisons: the teacher's and student's clocks may differ. A request that was already there
+    // when the app opened is skipped; every new one (a new requestedAt) is answered.
+    let handled = null;
     const unsub = onSnapshot(doc(db, 'live_note_requests', uid), async (snap) => {
       const at = snap.exists() ? Number(snap.data().requestedAt) : 0;
-      if (first) { first = false; if (at && Date.now() - at > 2 * 60 * 1000) return; }
-      if (!at || at <= handled) return;
+      if (handled === null) { handled = at; return; }
+      if (!at || at === handled) return;
       handled = at;
+      const reply = (fields) => setDoc(doc(db, 'live_notes', uid), { ...fields, requestedAt: at, takenAt: Date.now(), createdAt: serverTimestamp() });
       try {
         const canvas = currentLiveCanvas();
         const png = canvas ? await canvas.getApi()?.exportImage({ force: true }) : null;
         const image = png ? await shrinkToJpeg(png) : null;
-        await setDoc(doc(db, 'live_notes', uid), { image: image || null, empty: !image, takenAt: Date.now(), createdAt: serverTimestamp() });
-      } catch { /* the teacher can press the button again */ }
+        await reply({ image: image || null, empty: !image });
+      } catch {
+        await reply({ image: null, empty: false, failed: true }).catch(() => {});
+      }
     }, () => {});
     return unsub;
   }, [uid]);

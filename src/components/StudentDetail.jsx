@@ -69,6 +69,7 @@ import ChallengeDetailModal from "./studentDetail/ChallengeDetailModal";
 import ExtraRoundsPanel from "./challenge/ExtraRoundsPanel";
 import BasicCalculationPanel from "./studentDetail/BasicCalculationPanel";
 import DailyPracticeSettings from "./studentDetail/DailyPracticeSettings";
+import MeetLinkField from './MeetLinkField';
 import OfflineModeSettings from "./studentDetail/OfflineModeSettings";
 import ChallengeAnalyticsPanel from "./studentDetail/ChallengeAnalyticsPanel";
 import ChallengePerformanceHero from "./studentDetail/ChallengePerformanceHero";
@@ -1912,6 +1913,7 @@ const StudentDetail = ({ studentId, onBack }) => {
         return (
           <div style={{ display: "grid", gap: "24px" }}>
             <QuickSwitches student={student} onUpdateSetting={handleUpdateCurriculumSetting} />
+            {challengeResultsUid && <MeetLinkField key={challengeResultsUid} uids={[challengeResultsUid]} />}
             <OfflineModeSettings student={student} accountUid={challengeResultsUid} onUpdateSetting={handleUpdateCurriculumSetting} />
             {/* DAILY PRACTICE SETTINGS - Accordion Design */}
             <CollapsibleSection

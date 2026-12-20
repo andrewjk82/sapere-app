@@ -4,6 +4,7 @@ import { doc, getDoc, writeBatch, updateDoc, serverTimestamp } from 'firebase/fi
 import { db } from '../firebase/config';
 import useLiveDoc from '../hooks/useLiveDoc';
 import SmsModal from './class/SmsModal';
+import OnlineToggle from './class/OnlineToggle';
 import { useLessonNote, useNoteFlush, saveNoteLocal, deleteNoteLocal, flushNotes } from '../utils/classNotes';
 import { localCache } from '../services/localCacheService';
 import ClassMonthCalendar from './ClassMonthCalendar';
@@ -594,6 +595,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
         <button type="button" className={`cls-pad-btn${padOpen ? ' is-on' : ''}${note.exists ? ' has-notes' : ''}`} onClick={() => setPadOpen((v) => !v)}>
           Notes
         </button>
+        <OnlineToggle unit={unit} teacherUid={user?.uid} />
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setSmsOpen(true)}>Message</button>
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setMakeupOpen(true)}>Make-up</button>
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button>

@@ -4,6 +4,7 @@ import { Users } from 'lucide-react';
 import { doc, serverTimestamp, writeBatch } from 'firebase/firestore';
 import { db } from '../../firebase/config';
 import { subscribeScheduleSessions, subscribeSessionHistory } from '../../services/teacherSessions';
+import MeetLinkField from '../MeetLinkField';
 import { PapersEditor, toUnits, papersOf, shortDate } from '../ClassPage';
 import { PAPER_LIBRARY, paperKey, paperYear } from '../../data/paperLibrary';
 import '../class-page.css';
@@ -163,6 +164,7 @@ function GroupModal({ group, onClose, onSelectStudent }) {
             <button key={m.id} type="button" className="cls-act" onClick={() => { onClose(); onSelectStudent(m.id); }}>{m.name}</button>
           ))}
         </div>
+        <div style={{ marginTop: 12 }}><MeetLinkField uids={group.members.map((m) => m.id)} /></div>
         {lessons && <PaperLibrary past={past} years={group.years} members={group.members} />}
         <p className="cls-modal-label">Papers done{total ? ` · ${total}` : ''}</p>
         {failed ? <p className="cls-muted">Couldn’t load lessons. Close and open this card again.</p>
