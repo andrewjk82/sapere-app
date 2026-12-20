@@ -173,6 +173,92 @@ version/timestamp as the freshness key for chapter/topic question caches** —
 scope any future cache-invalidation signal to the chapter (or narrower) it
 actually belongs to.
 
+## Worksheet / practice-paper PDFs: no repeated questions on one paper (2026-10-30)
+
+When generating a printable paper (e.g. "25 hard questions" for a chapter), **no two
+questions on the same paper may be the same question with only the numbers changed.**
+Standing rule, applies automatically, never needs to be repeated.
+
+- This applies to every version of a paper: the verbatim-from-bank set, the newly authored
+  hard set, and the common-mistakes set.
+- The bank contains many sibling variants (e.g. four Heron's-formula questions that differ only
+  in side lengths, six "stopping distance at v km/h" questions, GoCar/DriveSafe pairs). Do not
+  list these as separate questions. Combine them into one question with (a), (b), … parts, or
+  keep only one of them.
+- If that leaves fewer than the requested number of questions, fill the gap with other
+  **distinct** questions from the same chapter (a different formula, scenario or method).
+  If the chapter genuinely has too few distinct types, say so and group by type (as with Ch 4)
+  rather than padding with repeats.
+- Before delivering, scan the finished paper for near-duplicates (same stem with digits masked).
+
+**Four papers per chapter (from Ch 10 onward, 2026-10-31):** (1) 25 hard questions copied verbatim from
+the bank (MC turned into short answer), (2) 25 new hard questions in varied formats, (3) 25
+common-mistake questions (one target mistake each, with a "Common mistake" line in the answers), and
+(4) 20 new hard questions that each need 2–3 steps of reasoning (answers written as Step 1/2/3). If the
+bank has too few questions for (1) — e.g. Ch 9 has one, Ch 10 has none — say so and, where sensible, build
+(1) from questions of the related chapters instead.
+
+**Paper size from 2026-11-19 (user request, overrides the 25/25/25/20 counts above):** every paper in the
+four-paper set has **35 questions** — verbatim, new hard, common mistakes and multi-step. If the bank cannot
+supply 35 distinct verbatim questions, say so and fill from related chapters or report the shortfall.
+
+**Sub-questions get their own answer space (2026-11-24, user feedback):** every "(a) (b) (c)" sub-question on a
+printable paper must be a separate `parts` entry so it has its own working lines — never leave "(a)…(b)…(c)…" inline
+in one stem with a single answer area. Author new questions with `parts: [{pm, t}]`; the build scripts also run
+`splitparts.js` (scratch helper) to convert any leftover inline "(a) … (b) …" stems into parts, sharing the marks.
+
+**Never print the sub-question text twice (2026-11-24, user feedback):** when a question has `parts`, its stem is only the
+shared lead-in ("Factorise each expression.", "A rectangle has area … and width …") — it must NOT also list "(a) … (b) …".
+The text of each sub-question appears once, as its own part, directly above its own answer lines. Before delivering,
+scan every paper: no stem may contain "(a)" when the question has parts, and no stem with "(a)" may lack parts. The
+build scripts' `splitparts.js` enforces both (it splits inline stems and strips duplicated inline text), but still
+author new questions correctly so the stem reads naturally on its own.
+
+**Variety within a paper (2026-11-24, user feedback on Y9 Ch13 — applies to every newly authored paper):** the
+digits-masked duplicate scan only catches identical stems. Also keep **at most 3 questions of any one problem type**
+per paper (e.g. bearings, elevation/depression, "find a side/angle from a given triangle", slope/ramp/roof word
+problems). Before writing, list the chapter's distinct types and spread the 35 questions across them (aim for 8–12
+types); then count questions per type and rewrite any type with more than 3. For a verbatim-from-bank paper, prefer
+bank questions of under-used types when the bank offers a choice, and say in the delivery note if the bank itself is
+repetitive.
+
+**File names (2026-12-19, user request):** name every paper `Y9 Ch02 Pythagoras and Surds - 1 Bank Questions.pdf` (also `- 2 New Hard`, `- 3 Common Mistakes`, `- 4 Multi-step`): year, zero-padded chapter number, topic name, then the paper number. Never use cryptic names like `Hard35_Verbatim`. `output/rename_y9_files.py` renames older files to this scheme.
+
+**Answer-key sheet (2026-11-22, user request, every paper from now on):** the LAST page of every paper is a single
+one-page "Answer Key" — question numbers and final answers only (no working), in 2 columns, small enough to fit on
+one page — so it can be handed to students on its own. Build scripts add it after "Answers & Worked Solutions".
+
+**Printable-paper wording and layout rules (2026-11-07, after review feedback — apply to every paper, never needs repeating):**
+
+- **Be self-contained: no term or formula a student has not been taught.** If a question uses a concept
+  outside the normal year-level syllabus wording — e.g. *real income / purchasing power*, *real value
+  after inflation*, *effective annual rate*, *annuity-style regular deposits*, *tax effect of
+  depreciation* — add an italic `(Hint: …)` with the formula or method at the end of the stem. This
+  applies to verbatim-from-bank papers too (the hint is the only permitted edit to a verbatim stem,
+  besides the two below). The same applies to papers 2–4 when they use such a term.
+- **Say which interest type is meant.** Every interest question must state *simple* or *compound*
+  (and the compounding period, e.g. annually / quarterly / monthly / daily). If a bank stem does not,
+  append `(Use simple interest.)` or `(Use compound interest, compounded annually.)` — even when the
+  result is identical (e.g. one year).
+- **Minimal, disclosed edits to verbatim stems.** Only allowed: removing MC options, fixing a clear
+  typo (e.g. a stray `2.` inside `\frac`), turning an option-dependent ending such as "equals:" into a
+  question, and the hint/interest-type clarifications above. Mention every edit in the delivery note.
+- **No option-dependent wording left behind.** After removing MC options, rewrite any stem that only
+  makes sense with the options — "which of the following / of the expressions below / of these",
+  "is equal to which…", "Which statement(s) must be true" — into a direct task ("Make x the subject",
+  "Write down all …", "Find …"), or leave the question out. Before delivering, grep every verbatim stem
+  for `which of|following|below|these|options|correct` and read each hit.
+- **Diagrams must never be clipped.** Every figure in the builds is auto-fitted before printing
+  (`getBBox()` → `viewBox` + padding in the build script). Keep that step in any new build script and
+  check a rendered page with a figure before sending.
+- **Figures must be legible at print size.** A wide bank figure (e.g. a 560×300 SVG) must be shown at
+  least ~450 px wide; never cap every figure at a small fixed width (the old `max-width:200px` made the
+  two-square Pythagoras proof diagram unreadable). Use `max-width:480px` (figures keep their natural
+  size when smaller), and look at the rendered page of every figure that contains labels or text.
+- **Chapter numbering.** The app's chapter *title* number is what the user means by "ChN" (e.g.
+  `y7-5.json` is "Chapter 6: An introduction to geometry"; `y7-8.json` is "Chapter 9: Measurement").
+  File numbers do not always match — if "ChN" maps to two different files, ask which one before building.
+
 ## Never leak the answer in a question's figure (2026-11-04)
 
 A question's own `figure` (stem-level, or a multipart part's `figure`) must show **only what the
@@ -267,6 +353,7 @@ group (test papers, "Hard35", "Common Mistakes" sets, ...), add its NAS file nam
 `npm run papers:add -- "<file name>" ...`. That list (`src/data/paperLibrary.js`) feeds the "Give papers" picker on the
 Students-tab group cards, which marks a paper "Given" once it is in any lesson's `papersCovered`. The teacher uploads the file
 to the NAS under exactly that name. Never include solution files.
+The name is exactly the printable-paper file name from the file-name rule above (e.g. `Y9 Ch17 Quadratic Equations - 1 Bank Questions`). Do this for every paper in the set, and tell the user which names were added.
 
 ## Test papers (시험지) — standard Secret Study format (2026-11-22)
 
