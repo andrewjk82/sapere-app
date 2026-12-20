@@ -2783,13 +2783,13 @@
         {
           "id": "abbots2023y10-c4a",
           "type": "mc",
-          "stem": "This is the equation of a circle. \\(x^{2}-8x+y^{2}-4y=16\\). Write in the form \\((x-h)^{2}+(y-k)^{2}=r^{2}\\) by completing the square. Show all working.",
+          "stem": "This is the equation of a circle. \\(x^{2}-8x+y^{2}-4y=16\\). Write in the form \\((x-h)^{2}+(y-k)^{2}=r^{2}\\) by completing the square.",
           "difficulty": "medium",
           "options": [
-            "\\(\\begin{aligned}&(x-4)^{2}+(y-2)^{2}=36\\\\ &\\text{(add }16\\text{ and }4\\text{ to both sides)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&(x-4)^{2}+(y-2)^{2}=16\\\\ &\\text{(forgot to add }16+4\\text{ to the right)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&(x+4)^{2}+(y+2)^{2}=36\\\\ &\\text{(wrong signs in the brackets)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&(x-8)^{2}+(y-4)^{2}=96\\\\ &\\text{(used the full coefficients)}\\end{aligned}\\)"
+            "\\((x-4)^{2}+(y-2)^{2}=36\\)",
+            "\\((x-4)^{2}+(y-2)^{2}=16\\)",
+            "\\((x+4)^{2}+(y+2)^{2}=36\\)",
+            "\\((x-8)^{2}+(y-4)^{2}=96\\)"
           ],
           "answer": 0,
           "hint": "Group the \\(x\\) terms and the \\(y\\) terms. For each, add \\(\\left(\\dfrac{\\text{coefficient}}{2}\\right)^{2}\\) — and add the SAME numbers to the RIGHT side so the equation stays balanced.",
@@ -2809,14 +2809,6 @@
             {
               "explain": "Factorise each perfect square and add the right side \\(16+16+4=36\\).",
               "work": "\\((x-4)^{2}+(y-2)^{2}=36\\)"
-            },
-            {
-              "explain": "Why not the others: B leaves the right side as 16 (the added 16 and 4 were not put on both sides); C reverses the signs; D uses \\(8\\) and \\(4\\) instead of half of them.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
