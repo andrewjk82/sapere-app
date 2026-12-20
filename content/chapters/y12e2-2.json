@@ -6979,16 +6979,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q13b",
-          "type": "mc",
+          "type": "review",
           "stem": "It is known that for all positive real numbers \\(x,\\ y\\), \\(x+y\\ge2\\sqrt{xy}\\). Using this result, or otherwise, show that for all real \\(a\\), \\(|a|\\le\\dfrac{a^{2}+1}{2}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&\\text{Let }x=a^{2},\\ y=1:\\quad a^{2}+1\\ge2\\sqrt{a^{2}\\cdot1}=2|a|\\\\ &\\Rightarrow|a|\\le\\dfrac{a^{2}+1}{2}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Let }x=a,\\ y=1:\\quad a+1\\ge2\\sqrt{a}\\\\ &\\Rightarrow|a|\\le\\dfrac{a^{2}+1}{2}\\ \\text{(not justified)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Let }x=a^{2},\\ y=1:\\quad a^{2}+1\\ge2\\sqrt{a^{2}}=2a\\\\ &\\Rightarrow a\\le\\dfrac{a^{2}+1}{2}\\ \\text{(only for }a\\ge0)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Let }x=a^{2},\\ y=1:\\quad a^{2}+1\\le2|a|\\\\ &\\Rightarrow|a|\\ge\\dfrac{a^{2}+1}{2}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "Let \\(x=a^{2}\\) and \\(y=1\\) (positive when \\(a\\ne0\\)). Then \\(a^{2}+1\\ge2\\sqrt{a^{2}\\times1}=2|a|\\), so \\(|a|\\le\\dfrac{a^{2}+1}{2}\\). For \\(a=0\\): \\(|0|=0\\le\\dfrac{1}{2}\\). Hence \\(|a|\\le\\dfrac{a^{2}+1}{2}\\) for all real \\(a\\).",
           "hint": "Choose \\(x\\) and \\(y\\) so that \\(2\\sqrt{xy}\\) becomes \\(2|a|\\): \\(x=a^{2}\\) and \\(y=1\\) are positive for every real \\(a\\neq0\\). Remember \\(\\sqrt{a^{2}}=|a|\\) (NOT just \\(a\\)), because \\(a\\) may be negative.",
           "steps": [
             {
@@ -7004,11 +6998,7 @@
               "work": "\\(|a|\\le\\dfrac{a^{2}+1}{2}\\ \\ \\blacksquare\\)"
             },
             {
-              "explain": "Case \\(a=0\\) (not covered by \\(x>0\\)): \\(|0|=0\\le\\dfrac{0+1}{2}=\\dfrac{1}{2}\\) ✓. Alternatively: \\(\\dfrac{a^{2}+1}{2}-|a|=\\dfrac{(|a|-1)^{2}}{2}\\ge0\\). Why not the others: B uses the wrong substitution; C writes \\(\\sqrt{a^{2}}=a\\) (false for \\(a<0\\)); D reverses the inequality.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "explain": "Case \\(a=0\\) (not covered by \\(x>0\\)): \\(|0|=0\\le\\dfrac{0+1}{2}=\\dfrac{1}{2}\\) ✓. Alternatively: \\(\\dfrac{a^{2}+1}{2}-|a|=\\dfrac{(|a|-1)^{2}}{2}\\ge0\\).",
               "work": ""
             }
           ],
@@ -7083,16 +7073,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q15a2",
-          "type": "mc",
+          "type": "review",
           "stem": "Hence, or otherwise, show that if \\(c\\) is also a positive real number that is not equal to \\(a\\) or \\(b\\), then \\(2\\left(a^{3}+b^{3}+c^{3}\\right)>a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&a^{3}+b^{3}>ab(a+b),\\ \\ a^{3}+c^{3}>ac(a+c),\\ \\ b^{3}+c^{3}>bc(b+c)\\\\ &\\text{add: }2(a^{3}+b^{3}+c^{3})>a^{2}b+ab^{2}+a^{2}c+ac^{2}+b^{2}c+bc^{2}=a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&a^{3}+b^{3}>ab(a+b),\\ \\ a^{3}+c^{3}>ac(a+c),\\ \\ b^{3}+c^{3}>bc(b+c)\\\\ &\\text{multiply: }(a^{3}+b^{3})(a^{3}+c^{3})(b^{3}+c^{3})>\\ldots\\end{aligned}\\)",
-            "\\(\\begin{aligned}&a^{3}+b^{3}>ab(a+b)\\ \\ \\text{(only this one)}\\\\ &\\Rightarrow2(a^{3}+b^{3}+c^{3})>a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&a^{3}+b^{3}>ab(a+b),\\ \\ a^{3}+c^{3}>ac(a+c),\\ \\ b^{3}+c^{3}>bc(b+c)\\\\ &\\text{add: }(a^{3}+b^{3}+c^{3})>a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "By part (i) applied to each pair: \\(a^{3}+b^{3}>ab(a+b)\\), \\(a^{3}+c^{3}>ac(a+c)\\), \\(b^{3}+c^{3}>bc(b+c)\\). Adding, \\(2\\left(a^{3}+b^{3}+c^{3}\\right)>a^{2}b+ab^{2}+a^{2}c+ac^{2}+b^{2}c+bc^{2}=a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\).",
           "hint": "Apply part (i) to EACH of the three pairs \\((a,b)\\), \\((a,c)\\), \\((b,c)\\) (all different positive numbers), then ADD the three inequalities. Each cube appears in two of the pairs, which produces the factor 2.",
           "steps": [
             {
@@ -7106,14 +7090,6 @@
             {
               "explain": "Expand the right side: \\(a^{2}b+ab^{2}+a^{2}c+ac^{2}+b^{2}c+bc^{2}\\), then group by the squared letter.",
               "work": "\\(=a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B multiplies inequalities (not helpful here); C uses only one inequality (it cannot involve \\(c\\)); D loses the factor 2 on the left (each cube is counted twice).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

@@ -9696,16 +9696,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q15d",
-          "type": "mc",
+          "type": "review",
           "stem": "A unit mass is projected vertically upward under gravity with a speed \\(S\\) metres per second in a medium that exerts a resistance to motion equal to \\(kv\\) newtons, where \\(k\\) is a positive constant and \\(v\\) is the upward velocity of the mass in metres per second. The acceleration due to gravity is \\(g\\ \\mathrm{m\\,s^{-2}}\\), where \\(g>0\\). If the particle reaches its greatest height in time \\(T\\) seconds, show for \\(0\\le t\\le T\\) that \\(v=\\dfrac{g\\left(e^{k(T-t)}-1\\right)}{k}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&\\dot v=-g-kv\\Rightarrow t=-\\int_{S}^{v}\\dfrac{dv}{g+kv}=\\dfrac{1}{k}\\ln\\dfrac{g+kS}{g+kv}\\ \\Rightarrow\\ g+kv=(g+kS)e^{-kt}\\\\ &v=0\\text{ at }t=T:\\ g=(g+kS)e^{-kT}\\Rightarrow g+kv=ge^{kT}e^{-kt}\\Rightarrow v=\\dfrac{g\\left(e^{k(T-t)}-1\\right)}{k}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dot v=g-kv\\Rightarrow t=\\int_{S}^{v}\\dfrac{dv}{g-kv}\\\\ &\\Rightarrow v=\\dfrac{g\\left(1-e^{k(T-t)}\\right)}{k}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dot v=-g-kv\\Rightarrow t=\\int_{S}^{v}\\dfrac{dv}{g+kv}=\\dfrac{1}{k}\\ln\\dfrac{g+kv}{g+kS}\\\\ &\\Rightarrow v=\\dfrac{g\\left(e^{k(T+t)}-1\\right)}{k}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dot v=-g-kv\\Rightarrow t=-\\int_{S}^{v}\\dfrac{dv}{g+kv}=\\dfrac{1}{k}\\ln\\dfrac{g+kS}{g+kv}\\\\ &\\text{(ignores that }v=0\\text{ at }t=T)\\Rightarrow v=Se^{-kt}-\\dfrac{g}{k}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "Moving up, gravity and resistance both act downward, so \\(\\dfrac{dv}{dt}=-(g+kv)\\). Then \\(t=-\\int_{S}^{v}\\dfrac{dv}{g+kv}=\\dfrac{1}{k}\\ln\\dfrac{g+kS}{g+kv}\\), so \\(g+kv=(g+kS)e^{-kt}\\). At the greatest height \\(v=0\\) when \\(t=T\\): \\(g=(g+kS)e^{-kT}\\), so \\(g+kS=ge^{kT}\\). Therefore \\(g+kv=ge^{k(T-t)}\\) and \\(v=\\dfrac{g\\left(e^{k(T-t)}-1\\right)}{k}\\).",
           "hint": "Take UP as positive. Forces on a UNIT mass: gravity \\(-g\\) and resistance \\(-kv\\) (both act DOWN while it rises), so \\(\\dfrac{dv}{dt}=-g-kv\\). Separate variables, then use the condition \\(v=0\\) at \\(t=T\\) (greatest height) to eliminate \\(S\\).",
           "steps": [
             {
@@ -9733,11 +9727,7 @@
               "work": "\\(kv=ge^{k(T-t)}-g\\ \\Rightarrow\\ v=\\dfrac{g\\left(e^{k(T-t)}-1\\right)}{k}\\ \\ \\blacksquare\\)"
             },
             {
-              "explain": "Check: \\(t=T\\Rightarrow v=\\dfrac{g(1-1)}{k}=0\\) ✓; \\(t=0\\Rightarrow v=S\\) by (2) ✓. Why not the others: B uses \\(+g\\) (gravity acts DOWN); C has \\(T+t\\) and the log inverted; D never uses \\(v=0\\) at \\(t=T\\), so \\(S\\) remains and \\(T\\) is not in the answer.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "explain": "Check: \\(t=T\\Rightarrow v=\\dfrac{g(1-1)}{k}=0\\) ✓; \\(t=0\\Rightarrow v=S\\) by (2) ✓.",
               "work": ""
             }
           ],

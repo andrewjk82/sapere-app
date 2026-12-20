@@ -22969,139 +22969,159 @@
           "id": "y10-2f-q19a",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(x\\) in exact form in the given right-angled triangle.",
+          "stem": "A right-angled triangle has shorter sides \\(\\sqrt{6}\\) and \\(4\\). Its hypotenuse is \\(x\\). Find the value of \\(x\\) in exact form.",
           "options": [
             "\\(2\\sqrt{6}\\)",
             "\\(\\sqrt{22}\\)",
-            "\\(-\\sqrt{22}\\)",
-            "\\(\\frac{5\\sqrt{22}}{2}\\)"
+            "\\(\\sqrt{10}\\)",
+            "\\(4+\\sqrt{6}\\)"
           ],
           "answer": 1,
-          "hint": "Simplify the expression using the properties of surds.",
-          "solution": "The correct answer is \\(\\sqrt{22}\\).",
+          "hint": "The hypotenuse is opposite the right angle. Use Pythagoras: \\(x^2 = a^2 + b^2\\).",
           "steps": [
             {
-              "explain": "Apply Pythagoras theorem: \\(x^2 = a^2 + b^2\\).",
-              "work": "\\( x^2 = (\\\\sqrt{6})^2 + (4)^2 = 6 + 16 = 22 \\)"
+              "explain": "The hypotenuse is opposite the right angle, so use Pythagoras with the two shorter sides.",
+              "work": "\\(x^2 = (\\sqrt{6})^2 + 4^2 = 6 + 16 = 22\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 186.35076278220095,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"186.35076278220095\" y1=\"235\" x2=\"70\" y2=\"45.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M118.7,255.6 L121.0,254.9 L123.8,261.7 L127.2,247.7 L138.5,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(129.20,261.00) scale(0.01700,-0.01700)\" d=\"M373 601Q351 623 311 626Q241 626 194 566Q147 501 147 364L148 360L156 373Q197 433 267 433Q313 433 348 414Q386 392 416 348Q446 304 454 253Q456 241 456 210V192Q456 169 451 149Q439 90 389 38Q346 -7 293 -18Q277 -22 253 -22Q234 -22 219 -19Q127 -1 84.50 89.50Q42 180 42 313Q42 421 80 502Q118 583 186 628Q240 666 303 666Q361 666 396.50 635Q432 604 432 550Q432 525 417.50 510Q403 495 379 495Q355 495 340.50 509Q326 523 326 548Q326 593 373 601ZM329 361Q301 397 257 397Q220 397 197 374Q148 325 148 216Q148 127 160 93Q170 63 194 42Q218 21 251 21Q302 21 329 59Q344 80 348 109Q352 138 352 193V209V225Q352 282 348 311Q344 340 329 361Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path transform=\"translate(146.37,135.56) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#dc2626\"/></svg>"
+              }
             },
             {
-              "explain": "Take the positive square root.",
-              "work": "\\( x = \\\\sqrt{22} \\)"
+              "explain": "Take the positive square root (a length cannot be negative).",
+              "work": "\\(x = \\sqrt{22}\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Find the value of \\(x\\) in exact form in the given right-angled triangle",
+              "text": "Find the value of \\(x\\)",
               "note": "Choose the relevant geometry formula first. Keep exact surd form, simplify products, and combine like surds only at the end."
             }
-          ]
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 186.35076278220095,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M118.7,255.6 L121.0,254.9 L123.8,261.7 L127.2,247.7 L138.5,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(129.20,261.00) scale(0.01700,-0.01700)\" d=\"M373 601Q351 623 311 626Q241 626 194 566Q147 501 147 364L148 360L156 373Q197 433 267 433Q313 433 348 414Q386 392 416 348Q446 304 454 253Q456 241 456 210V192Q456 169 451 149Q439 90 389 38Q346 -7 293 -18Q277 -22 253 -22Q234 -22 219 -19Q127 -1 84.50 89.50Q42 180 42 313Q42 421 80 502Q118 583 186 628Q240 666 303 666Q361 666 396.50 635Q432 604 432 550Q432 525 417.50 510Q403 495 379 495Q355 495 340.50 509Q326 523 326 548Q326 593 373 601ZM329 361Q301 397 257 397Q220 397 197 374Q148 325 148 216Q148 127 160 93Q170 63 194 42Q218 21 251 21Q302 21 329 59Q344 80 348 109Q352 138 352 193V209V225Q352 282 348 311Q344 340 329 361Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path transform=\"translate(146.37,135.56) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#1e293b\"/></svg>"
+          }
         },
         {
           "id": "y10-2f-q19b",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(x\\) in simplest surd form in the given right-angled triangle.",
+          "stem": "A right-angled triangle has shorter sides \\(\\sqrt{3}\\) and \\(\\sqrt{51}\\). Its hypotenuse is \\(x\\). Find the value of \\(x\\) in simplest surd form.",
           "options": [
             "\\(6\\sqrt{2}\\)",
             "\\(3\\sqrt{6}\\)",
-            "\\(-3\\sqrt{6}\\)",
-            "\\(\\frac{9\\sqrt{6}}{2}\\)"
+            "\\(4\\sqrt{3}\\)",
+            "\\(\\sqrt{3}+\\sqrt{51}\\)"
           ],
           "answer": 1,
-          "hint": "Simplify the expression using the properties of surds.",
-          "solution": "The correct answer is \\(3\\sqrt{6}\\).",
+          "hint": "Simplify the surd: take out the largest square factor.",
           "steps": [
             {
-              "explain": "Apply Pythagoras theorem: \\(x^2 = a^2 + b^2\\).",
-              "work": "\\( x^2 = (\\\\sqrt{3})^2 + (\\\\sqrt{51})^2 = 3 + 51 = 54 \\)"
+              "explain": "The hypotenuse is opposite the right angle, so use Pythagoras with the two shorter sides.",
+              "work": "\\(x^2 = (\\sqrt{3})^2 + (\\sqrt{51})^2 = 3 + 51 = 54\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 140,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"140\" y1=\"235\" x2=\"70\" y2=\"45.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M95.5,255.6 L97.9,254.9 L100.6,261.7 L104.0,247.7 L115.4,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(106.02,261.00) scale(0.01700,-0.01700)\" d=\"M127 463Q100 463 84.50 480Q69 497 69 524Q69 581 114 619.50Q159 658 218 665H233Q296 665 344 643Q410 610 427 549Q430 539 430 522Q430 463 393.50 416.50Q357 370 302 350Q297 348 302 347Q304 346 312 344Q373 327 415 280.50Q457 234 457 175Q457 123 430.50 80Q404 37 363 13Q307 -22 238 -22Q172 -22 121 6Q70 34 52 81Q42 102 42 130Q42 158 60.50 175.50Q79 193 105 193Q133 193 151 175Q169 157 169 130Q169 107 156 90Q143 73 121 68L114 66Q168 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 360 169 363Q172 366 174 366Q202 366 232 371Q276 377 299 420.50Q322 464 322 525Q322 590 287 612Q266 626 240 626Q190 626 152 599Q148 597 143 592.50Q138 588 135 584L132 580Q135 579 139 578Q159 576 172.50 559Q186 542 186 520Q186 496 169.50 479.50Q153 463 127 463Z\" fill=\"#1e293b\"/><path d=\"M28.5,139.6 L30.8,138.9 L33.6,145.7 L37.0,131.7 L56.9,131.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(39.00,145.00) scale(0.01700,-0.01700)\" d=\"M107 214Q131 214 147.50 197.50Q164 181 164 156Q164 133 147 117Q130 101 109 101H102L105 96Q120 64 151 43Q182 22 224 22Q295 22 326 82Q345 119 345 210Q345 313 318 349Q292 382 254 382Q176 382 136 314Q132 307 128.50 305.50Q125 304 114 304Q97 304 95 310Q93 314 93 485Q93 515 92.50 556Q92 597 92 608Q92 664 98 664Q100 666 102 666L120 660Q185 634 253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q329 538 205 538Q174 538 149 544L139 546V374Q196 420 256 420Q275 420 297 415Q364 398 406.50 339Q449 280 449 201Q449 110 385.50 44Q322 -22 229 -22Q166 -22 122 13Q103 25 89 46Q50 93 50 154Q50 182 66 198Q82 214 107 214Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M416 0Q399 3 257 3Q117 3 100 0H88V46H114Q172 46 189 49Q197 50 213 61V578Q211 578 205 575Q159 557 102 556H83V602H102Q186 605 242 640Q260 650 273 663Q275 666 285 666Q295 666 302 660V361L303 61Q318 46 368 46H401H427V0Z\" fill=\"#1e293b\"/><path transform=\"translate(124.90,139.09) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#dc2626\"/></svg>"
+              }
             },
             {
-              "explain": "Simplify \\(\\sqrt{54} = \\sqrt{9 \\times 6} = 3\\sqrt{6}\\).",
-              "work": "\\( x = 3\\\\sqrt{6} \\)"
+              "explain": "Take the positive square root (a length cannot be negative) and simplify.",
+              "work": "\\(x = \\sqrt{54} = \\sqrt{9 \\times 6} = 3\\sqrt{6}\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Find the value of \\(x\\) in simplest surd form in the given right-angled triangle",
+              "text": "Find the value of \\(x\\)",
               "note": "Choose the relevant geometry formula first. Keep exact surd form, simplify products, and combine like surds only at the end."
             }
-          ]
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 140,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M95.5,255.6 L97.9,254.9 L100.6,261.7 L104.0,247.7 L115.4,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(106.02,261.00) scale(0.01700,-0.01700)\" d=\"M127 463Q100 463 84.50 480Q69 497 69 524Q69 581 114 619.50Q159 658 218 665H233Q296 665 344 643Q410 610 427 549Q430 539 430 522Q430 463 393.50 416.50Q357 370 302 350Q297 348 302 347Q304 346 312 344Q373 327 415 280.50Q457 234 457 175Q457 123 430.50 80Q404 37 363 13Q307 -22 238 -22Q172 -22 121 6Q70 34 52 81Q42 102 42 130Q42 158 60.50 175.50Q79 193 105 193Q133 193 151 175Q169 157 169 130Q169 107 156 90Q143 73 121 68L114 66Q168 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 360 169 363Q172 366 174 366Q202 366 232 371Q276 377 299 420.50Q322 464 322 525Q322 590 287 612Q266 626 240 626Q190 626 152 599Q148 597 143 592.50Q138 588 135 584L132 580Q135 579 139 578Q159 576 172.50 559Q186 542 186 520Q186 496 169.50 479.50Q153 463 127 463Z\" fill=\"#1e293b\"/><path d=\"M28.5,139.6 L30.8,138.9 L33.6,145.7 L37.0,131.7 L56.9,131.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(39.00,145.00) scale(0.01700,-0.01700)\" d=\"M107 214Q131 214 147.50 197.50Q164 181 164 156Q164 133 147 117Q130 101 109 101H102L105 96Q120 64 151 43Q182 22 224 22Q295 22 326 82Q345 119 345 210Q345 313 318 349Q292 382 254 382Q176 382 136 314Q132 307 128.50 305.50Q125 304 114 304Q97 304 95 310Q93 314 93 485Q93 515 92.50 556Q92 597 92 608Q92 664 98 664Q100 666 102 666L120 660Q185 634 253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q329 538 205 538Q174 538 149 544L139 546V374Q196 420 256 420Q275 420 297 415Q364 398 406.50 339Q449 280 449 201Q449 110 385.50 44Q322 -22 229 -22Q166 -22 122 13Q103 25 89 46Q50 93 50 154Q50 182 66 198Q82 214 107 214Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M416 0Q399 3 257 3Q117 3 100 0H88V46H114Q172 46 189 49Q197 50 213 61V578Q211 578 205 575Q159 557 102 556H83V602H102Q186 605 242 640Q260 650 273 663Q275 666 285 666Q295 666 302 660V361L303 61Q318 46 368 46H401H427V0Z\" fill=\"#1e293b\"/><path transform=\"translate(124.90,139.09) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#1e293b\"/></svg>"
+          }
         },
         {
           "id": "y10-2f-q19c",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(x\\) in exact form in the given right-angled triangle.",
+          "stem": "A right-angled triangle has shorter sides \\(6\\) and \\(7\\). Its hypotenuse is \\(x\\). Find the value of \\(x\\) in exact form.",
           "options": [
             "\\(\\sqrt{87}\\)",
-            "\\(\\frac{5\\sqrt{85}}{2}\\)",
+            "\\(13\\)",
             "\\(\\sqrt{85}\\)",
-            "\\(-\\sqrt{85}\\)"
+            "\\(\\sqrt{13}\\)"
           ],
           "answer": 2,
-          "hint": "Simplify the expression using the properties of surds.",
-          "solution": "The correct answer is \\(\\sqrt{85}\\).",
+          "hint": "The hypotenuse is opposite the right angle. Use Pythagoras: \\(x^2 = a^2 + b^2\\).",
           "steps": [
             {
-              "explain": "Apply Pythagoras theorem: \\(x^2 = a^2 + b^2\\).",
-              "work": "\\( x^2 = (6)^2 + (7)^2 = 36 + 49 = 85 \\)"
+              "explain": "The hypotenuse is opposite the right angle, so use Pythagoras with the two shorter sides.",
+              "work": "\\(x^2 = 6^2 + 7^2 = 36 + 49 = 85\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 232.85714285714286,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"232.85714285714286\" y1=\"235\" x2=\"70\" y2=\"45.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path transform=\"translate(147.18,261.00) scale(0.01700,-0.01700)\" d=\"M373 601Q351 623 311 626Q241 626 194 566Q147 501 147 364L148 360L156 373Q197 433 267 433Q313 433 348 414Q386 392 416 348Q446 304 454 253Q456 241 456 210V192Q456 169 451 149Q439 90 389 38Q346 -7 293 -18Q277 -22 253 -22Q234 -22 219 -19Q127 -1 84.50 89.50Q42 180 42 313Q42 421 80 502Q118 583 186 628Q240 666 303 666Q361 666 396.50 635Q432 604 432 550Q432 525 417.50 510Q403 495 379 495Q355 495 340.50 509Q326 523 326 548Q326 593 373 601ZM329 361Q301 397 257 397Q220 397 197 374Q148 325 148 216Q148 127 160 93Q170 63 194 42Q218 21 251 21Q302 21 329 59Q344 80 348 109Q352 138 352 193V209V225Q352 282 348 311Q344 340 329 361Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M55 458Q56 460 72 567L88 674Q88 676 108 676H128V672Q128 662 143 655Q158 648 195.50 646Q233 644 364 644H485V605L417 512Q402 491 383 465.50Q364 440 354 426Q344 412 342 409Q290 328 280 192Q276 151 275 80Q275 66 274.50 51.50Q274 37 274 28V19Q270 2 254.50 -10Q239 -22 221 -22Q197 -22 182.50 -5.50Q168 11 168 40Q168 55 172 97Q187 232 265 368Q285 400 349 489L395 552H302Q128 552 119 546Q115 544 108 524Q102 504 98 477Q96 460 95 458V455H55Z\" fill=\"#1e293b\"/><path transform=\"translate(167.75,132.98) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#dc2626\"/></svg>"
+              }
             },
             {
-              "explain": "Take the positive square root.",
-              "work": "\\( x = \\\\sqrt{85} \\)"
+              "explain": "Take the positive square root (a length cannot be negative).",
+              "work": "\\(x = \\sqrt{85}\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Find the value of \\(x\\) in exact form in the given right-angled triangle",
+              "text": "Find the value of \\(x\\)",
               "note": "Choose the relevant geometry formula first. Keep exact surd form, simplify products, and combine like surds only at the end."
             }
-          ]
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 232.85714285714286,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path transform=\"translate(147.18,261.00) scale(0.01700,-0.01700)\" d=\"M373 601Q351 623 311 626Q241 626 194 566Q147 501 147 364L148 360L156 373Q197 433 267 433Q313 433 348 414Q386 392 416 348Q446 304 454 253Q456 241 456 210V192Q456 169 451 149Q439 90 389 38Q346 -7 293 -18Q277 -22 253 -22Q234 -22 219 -19Q127 -1 84.50 89.50Q42 180 42 313Q42 421 80 502Q118 583 186 628Q240 666 303 666Q361 666 396.50 635Q432 604 432 550Q432 525 417.50 510Q403 495 379 495Q355 495 340.50 509Q326 523 326 548Q326 593 373 601ZM329 361Q301 397 257 397Q220 397 197 374Q148 325 148 216Q148 127 160 93Q170 63 194 42Q218 21 251 21Q302 21 329 59Q344 80 348 109Q352 138 352 193V209V225Q352 282 348 311Q344 340 329 361Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M55 458Q56 460 72 567L88 674Q88 676 108 676H128V672Q128 662 143 655Q158 648 195.50 646Q233 644 364 644H485V605L417 512Q402 491 383 465.50Q364 440 354 426Q344 412 342 409Q290 328 280 192Q276 151 275 80Q275 66 274.50 51.50Q274 37 274 28V19Q270 2 254.50 -10Q239 -22 221 -22Q197 -22 182.50 -5.50Q168 11 168 40Q168 55 172 97Q187 232 265 368Q285 400 349 489L395 552H302Q128 552 119 546Q115 544 108 524Q102 504 98 477Q96 460 95 458V455H55Z\" fill=\"#1e293b\"/><path transform=\"translate(167.75,132.98) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#1e293b\"/></svg>"
+          }
         },
         {
           "id": "y10-2f-q19d",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(x\\) in simplest surd form in the given right-angled triangle.",
+          "stem": "A right-angled triangle has shorter sides \\(\\sqrt{14}\\) and \\(\\sqrt{42}\\). Its hypotenuse is \\(x\\). Find the value of \\(x\\) in simplest surd form.",
           "options": [
             "\\(2\\sqrt{14}\\)",
             "\\(8\\)",
-            "\\(-2\\sqrt{14}\\)",
-            "\\(\\frac{7\\sqrt{14}}{2}\\)"
+            "\\(2\\sqrt{7}\\)",
+            "\\(\\sqrt{14}+\\sqrt{42}\\)"
           ],
           "answer": 0,
-          "hint": "Simplify the expression using the properties of surds.",
-          "solution": "The correct answer is \\(2\\sqrt{14}\\).",
+          "hint": "Simplify the surd: take out the largest square factor.",
           "steps": [
             {
-              "explain": "Apply Pythagoras theorem: \\(x^2 = a^2 + b^2\\).",
-              "work": "\\( x^2 = (\\\\sqrt{14})^2 + (\\\\sqrt{42})^2 = 14 + 42 = 56 \\)"
+              "explain": "The hypotenuse is opposite the right angle, so use Pythagoras with the two shorter sides.",
+              "work": "\\(x^2 = (\\sqrt{14})^2 + (\\sqrt{42})^2 = 14 + 42 = 56\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 179.6965511460289,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"179.6965511460289\" y1=\"235\" x2=\"70\" y2=\"45.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M111.1,255.6 L113.5,254.9 L116.2,261.7 L119.6,247.7 L139.5,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(121.62,261.00) scale(0.01700,-0.01700)\" d=\"M416 0Q399 3 257 3Q117 3 100 0H88V46H114Q172 46 189 49Q197 50 213 61V578Q211 578 205 575Q159 557 102 556H83V602H102Q186 605 242 640Q260 650 273 663Q275 666 285 666Q295 666 302 660V361L303 61Q318 46 368 46H401H427V0Z\" fill=\"#1e293b\"/><path transform=\"translate(130.12,261.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path d=\"M28.5,139.6 L30.8,138.9 L33.6,145.7 L37.0,131.7 L56.9,131.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(39.00,145.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M110 429Q82 429 66 447Q50 465 50 491Q50 563 104.50 614.50Q159 666 235 666Q321 666 377.50 619.50Q434 573 447 498Q449 480 449 465Q449 407 414 356Q386 314 301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q389 98 395 118Q399 129 409 186V189H449V186L421 3V0H50V19Q50 39 52 42Q53 44 136 137Q245 258 276 297Q343 388 343 464Q343 530 308.50 574.50Q274 619 212 619Q154 619 118 567Q116 563 112 556Q109 551 109 550Q109 549 114 549Q139 549 154.50 531Q170 513 170 489Q170 464 153.50 446.50Q137 429 110 429Z\" fill=\"#1e293b\"/><path transform=\"translate(143.31,136.00) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#dc2626\"/></svg>"
+              }
             },
             {
-              "explain": "Simplify \\(\\sqrt{56} = \\sqrt{4 \\times 14} = 2\\sqrt{14}\\).",
-              "work": "\\( x = 2\\\\sqrt{14} \\)"
+              "explain": "Take the positive square root (a length cannot be negative) and simplify.",
+              "work": "\\(x = \\sqrt{56} = \\sqrt{4 \\times 14} = 2\\sqrt{14}\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Find the value of \\(x\\) in simplest surd form in the given right-angled triangle",
+              "text": "Find the value of \\(x\\)",
               "note": "Choose the relevant geometry formula first. Keep exact surd form, simplify products, and combine like surds only at the end."
             }
-          ]
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 179.6965511460289,235 70,45.0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M111.1,255.6 L113.5,254.9 L116.2,261.7 L119.6,247.7 L139.5,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(121.62,261.00) scale(0.01700,-0.01700)\" d=\"M416 0Q399 3 257 3Q117 3 100 0H88V46H114Q172 46 189 49Q197 50 213 61V578Q211 578 205 575Q159 557 102 556H83V602H102Q186 605 242 640Q260 650 273 663Q275 666 285 666Q295 666 302 660V361L303 61Q318 46 368 46H401H427V0Z\" fill=\"#1e293b\"/><path transform=\"translate(130.12,261.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path d=\"M28.5,139.6 L30.8,138.9 L33.6,145.7 L37.0,131.7 L56.9,131.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(39.00,145.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path transform=\"translate(47.50,145.00) scale(0.01700,-0.01700)\" d=\"M110 429Q82 429 66 447Q50 465 50 491Q50 563 104.50 614.50Q159 666 235 666Q321 666 377.50 619.50Q434 573 447 498Q449 480 449 465Q449 407 414 356Q386 314 301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q389 98 395 118Q399 129 409 186V189H449V186L421 3V0H50V19Q50 39 52 42Q53 44 136 137Q245 258 276 297Q343 388 343 464Q343 530 308.50 574.50Q274 619 212 619Q154 619 118 567Q116 563 112 556Q109 551 109 550Q109 549 114 549Q139 549 154.50 531Q170 513 170 489Q170 464 153.50 446.50Q137 429 110 429Z\" fill=\"#1e293b\"/><path transform=\"translate(143.31,136.00) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#1e293b\"/></svg>"
+          }
         },
         {
           "id": "y10-2f-q19e",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(x\\) in simplest form in the given right-angled triangle if the area is 14.",
+          "stem": "A right-angled triangle has perpendicular sides \\(4+\\sqrt{2}\\) (the base) and \\(x\\) (the height). Its area is \\(14\\). Find the value of \\(x\\) in simplest form.",
           "options": [
             "\\(3\\sqrt{5}\\)",
             "\\(0\\)",
@@ -23109,59 +23129,63 @@
             "\\(8-2\\sqrt{2}\\)"
           ],
           "answer": 3,
-          "hint": "Simplify the expression using the properties of surds.",
-          "solution": "The correct answer is \\(8-2\\sqrt{2}\\).",
+          "hint": "Area of a triangle \\(= \\dfrac{1}{2} \\times \\text{base} \\times \\text{height}\\). Then rationalise the denominator.",
           "steps": [
             {
-              "explain": "Use the area formula: \\(A = \\frac{1}{2} \\times \\text{base} \\times x = 14\\). The base is \\((4+\\sqrt{2})\\).",
-              "work": "\\( \\\\frac{1}{2}(4+\\\\sqrt{2}) \\\\cdot x = 14 \\\\implies x = \\\\frac{28}{4+\\\\sqrt{2}} \\)"
+              "explain": "Use the area formula with base \\(4+\\sqrt{2}\\) and height \\(x\\).",
+              "work": "\\(\\dfrac{1}{2}(4+\\sqrt{2})\\,x = 14 \\ \\Rightarrow\\ x = \\dfrac{28}{4+\\sqrt{2}}\\)"
             },
             {
-              "explain": "Rationalise using conjugate \\((4-\\sqrt{2})\\).",
-              "work": "\\( x = \\\\frac{28(4-\\\\sqrt{2})}{16-2} = \\\\frac{28(4-\\\\sqrt{2})}{14} = 2(4-\\\\sqrt{2}) = 8-2\\\\sqrt{2} \\)"
+              "explain": "Rationalise by multiplying top and bottom by the conjugate \\(4-\\sqrt{2}\\).",
+              "work": "\\(x = \\dfrac{28(4-\\sqrt{2})}{16-2} = \\dfrac{28(4-\\sqrt{2})}{14} = 2(4-\\sqrt{2}) = 8-2\\sqrt{2}\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Find the value of \\(x\\) in simplest form in the given right-angled triangle if the area is 14",
+              "text": "Find the value of \\(x\\)",
               "note": "Choose the relevant geometry formula first. Keep exact surd form, simplify products, and combine like surds only at the end."
             }
-          ]
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><polygon points=\"70,235 260.0,235 70,129.72155218233314\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M82,235 L82,223 L70,223\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><path transform=\"translate(140.88,261.00) scale(0.01700,-0.01700)\" d=\"M462 0Q448 3 333 3Q213 3 199 0H190V46H221Q264 47 274 51Q282 53 286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379.50 66Q380 59 385 54Q393 47 442 46H471V0ZM293 211V545L74 212L183 211Z\" fill=\"#1e293b\"/><path transform=\"translate(153.12,261.00) scale(0.01700,-0.01700)\" d=\"M70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250Q722 238 707 230H409V-68Q402 -82 389 -82Q376 -82 369 -68V230H70Q56 237 56 250Q56 263 70 270Z\" fill=\"#1e293b\"/><path d=\"M170.1,255.6 L172.5,254.9 L175.2,261.7 L178.6,247.7 L190.0,247.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(180.62,261.00) scale(0.01700,-0.01700)\" d=\"M110 429Q82 429 66 447Q50 465 50 491Q50 563 104.50 614.50Q159 666 235 666Q321 666 377.50 619.50Q434 573 447 498Q449 480 449 465Q449 407 414 356Q386 314 301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q389 98 395 118Q399 129 409 186V189H449V186L421 3V0H50V19Q50 39 52 42Q53 44 136 137Q245 258 276 297Q343 388 343 464Q343 530 308.50 574.50Q274 619 212 619Q154 619 118 567Q116 563 112 556Q109 551 109 550Q109 549 114 549Q139 549 154.50 531Q170 513 170 489Q170 464 153.50 446.50Q137 429 110 429Z\" fill=\"#1e293b\"/><path transform=\"translate(46.28,187.36) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#1e293b\"/></svg>"
+          }
         },
         {
           "id": "y10-2f-q19f",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(x\\) in simplest form in the given rectangle if the area is 15.",
+          "stem": "A rectangle has length \\(x\\) and width \\(2\\sqrt{3}+\\sqrt{5}\\). Its area is \\(15\\). Find the value of \\(x\\) in simplest form.",
           "options": [
-            "\\(\\frac{30\\sqrt{3}-15\\sqrt{5}}{7}\\)",
+            "\\(\\dfrac{30\\sqrt{3}-15\\sqrt{5}}{7}\\)",
             "\\(3\\sqrt{5}\\)",
             "\\(0\\)",
             "\\(\\sqrt{5}\\)"
           ],
           "answer": 0,
-          "hint": "Simplify the expression using the properties of surds.",
-          "solution": "The correct answer is \\(\\frac{30\\sqrt{3}-15\\sqrt{5}}{7}\\).",
+          "hint": "Area \\(=\\) length \\(\\times\\) width. Then rationalise the denominator using the conjugate.",
           "steps": [
             {
-              "explain": "Area = length × width = 15. Width is \\((2\\sqrt{3}+\\sqrt{5})\\). So \\(x = \\frac{15}{2\\sqrt{3}+\\sqrt{5}}\\).",
-              "work": "\\( x = \\\\frac{15}{2\\\\sqrt{3}+\\\\sqrt{5}} \\)"
+              "explain": "Area \\(=\\) length \\(\\times\\) width, so divide the area by the width.",
+              "work": "\\(x = \\dfrac{15}{2\\sqrt{3}+\\sqrt{5}}\\)"
             },
             {
-              "explain": "Rationalise using conjugate \\((2\\sqrt{3}-\\sqrt{5})\\).",
-              "work": "\\( x = \\\\frac{15(2\\\\sqrt{3}-\\\\sqrt{5})}{(2\\\\sqrt{3})^2-(\\\\sqrt{5})^2} = \\\\frac{15(2\\\\sqrt{3}-\\\\sqrt{5})}{12-5} = \\\\frac{30\\\\sqrt{3}-15\\\\sqrt{5}}{7} \\)"
+              "explain": "Rationalise by multiplying top and bottom by the conjugate \\(2\\sqrt{3}-\\sqrt{5}\\).",
+              "work": "\\(x = \\dfrac{15(2\\sqrt{3}-\\sqrt{5})}{(2\\sqrt{3})^2-(\\sqrt{5})^2} = \\dfrac{15(2\\sqrt{3}-\\sqrt{5})}{12-5} = \\dfrac{30\\sqrt{3}-15\\sqrt{5}}{7}\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Find the value of \\(x\\) in simplest form in the given rectangle if the area is 15",
+              "text": "Find the value of \\(x\\)",
               "note": "Choose the relevant geometry formula first. Keep exact surd form, simplify products, and combine like surds only at the end."
             }
-          ]
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto\"><rect x=\"110\" y=\"40\" width=\"190\" height=\"120\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#475569\" stroke-width=\"2\"/><path transform=\"translate(200.14,28.00) scale(0.01700,-0.01700)\" d=\"M58 278Q52 284 52 289Q56 316 83 358Q130 429 201 440Q215 442 222 442Q257 442 286.50 424Q316 406 329 379Q342 396 345 400Q382 442 430 442Q471 442 496.50 418.50Q522 395 522 361Q522 330 504.50 309Q487 288 458 288Q439 288 427 299Q415 310 415 328Q415 374 465 391Q465 392 454 398Q444 404 425 404Q412 404 406 402Q368 386 350 336Q347 328 321 224.50Q295 121 293 108Q290 93 290 78Q290 54 304 40Q318 26 341 26Q383 26 417 61.50Q451 97 463 140Q466 150 469 151.50Q472 153 485 153Q504 153 504 145Q504 144 502 134Q485 72 432 26Q385 -11 333 -11Q263 -11 227 52Q198 7 153 -8Q144 -10 127 -10Q69 -10 45 31Q35 48 35 71Q35 101 53 122Q71 143 99 143Q142 143 142 101Q142 64 107 47Q105 46 102 44.50Q99 43 97 42Q95 41 94 41L91 40Q91 37 106 31Q118 26 132 26Q168 26 194 71Q205 89 233 201Q239 224 246 252Q253 280 256.50 295Q260 310 261 313Q266 340 266 352Q266 376 253 390Q240 404 217 404Q172 404 139 369.50Q106 335 93 290Q91 281 88.50 279.50Q86 278 72 278Z\" fill=\"#1e293b\"/><path transform=\"translate(28.71,105.00) scale(0.01700,-0.01700)\" d=\"M110 429Q82 429 66 447Q50 465 50 491Q50 563 104.50 614.50Q159 666 235 666Q321 666 377.50 619.50Q434 573 447 498Q449 480 449 465Q449 407 414 356Q386 314 301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q389 98 395 118Q399 129 409 186V189H449V186L421 3V0H50V19Q50 39 52 42Q53 44 136 137Q245 258 276 297Q343 388 343 464Q343 530 308.50 574.50Q274 619 212 619Q154 619 118 567Q116 563 112 556Q109 551 109 550Q109 549 114 549Q139 549 154.50 531Q170 513 170 489Q170 464 153.50 446.50Q137 429 110 429Z\" fill=\"#1e293b\"/><path d=\"M37.2,99.6 L39.6,98.9 L42.3,105.7 L45.7,91.7 L57.1,91.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(47.75,105.00) scale(0.01700,-0.01700)\" d=\"M127 463Q100 463 84.50 480Q69 497 69 524Q69 581 114 619.50Q159 658 218 665H233Q296 665 344 643Q410 610 427 549Q430 539 430 522Q430 463 393.50 416.50Q357 370 302 350Q297 348 302 347Q304 346 312 344Q373 327 415 280.50Q457 234 457 175Q457 123 430.50 80Q404 37 363 13Q307 -22 238 -22Q172 -22 121 6Q70 34 52 81Q42 102 42 130Q42 158 60.50 175.50Q79 193 105 193Q133 193 151 175Q169 157 169 130Q169 107 156 90Q143 73 121 68L114 66Q168 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 360 169 363Q172 366 174 366Q202 366 232 371Q276 377 299 420.50Q322 464 322 525Q322 590 287 612Q266 626 240 626Q190 626 152 599Q148 597 143 592.50Q138 588 135 584L132 580Q135 579 139 578Q159 576 172.50 559Q186 542 186 520Q186 496 169.50 479.50Q153 463 127 463Z\" fill=\"#1e293b\"/><path transform=\"translate(60.84,105.00) scale(0.01700,-0.01700)\" d=\"M70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250Q722 238 707 230H409V-68Q402 -82 389 -82Q376 -82 369 -68V230H70Q56 237 56 250Q56 263 70 270Z\" fill=\"#1e293b\"/><path d=\"M77.8,99.6 L80.2,98.9 L82.9,105.7 L86.3,91.7 L97.7,91.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.27\" stroke-linejoin=\"miter\"/><path transform=\"translate(88.35,105.00) scale(0.01700,-0.01700)\" d=\"M107 214Q131 214 147.50 197.50Q164 181 164 156Q164 133 147 117Q130 101 109 101H102L105 96Q120 64 151 43Q182 22 224 22Q295 22 326 82Q345 119 345 210Q345 313 318 349Q292 382 254 382Q176 382 136 314Q132 307 128.50 305.50Q125 304 114 304Q97 304 95 310Q93 314 93 485Q93 515 92.50 556Q92 597 92 608Q92 664 98 664Q100 666 102 666L120 660Q185 634 253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q329 538 205 538Q174 538 149 544L139 546V374Q196 420 256 420Q275 420 297 415Q364 398 406.50 339Q449 280 449 201Q449 110 385.50 44Q322 -22 229 -22Q166 -22 122 13Q103 25 89 46Q50 93 50 154Q50 182 66 198Q82 214 107 214Z\" fill=\"#1e293b\"/></svg>"
+          }
         },
         {
           "id": "y10-2f-q20ai",
