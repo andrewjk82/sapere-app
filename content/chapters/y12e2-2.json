@@ -11699,90 +11699,106 @@
           }
         },
         {
-          "id": "northsydneygirls2020-e2-q15ai",
-          "type": "review",
-          "stem": "Use mathematical induction to prove that \\(\\dfrac{1}{n!}<\\dfrac{1}{e^{n}}\\) for \\(n\\ge6,\\ n\\in\\mathbb{Z}^{+}\\).",
+          "id": "northsydneygirls2020-e2-q15a",
+          "type": "multipart",
           "difficulty": "medium",
-          "answer": "Base case \\(n=6\\): \\(\\dfrac{1}{6!}=\\dfrac1{720}\\approx0.0014<\\dfrac{1}{e^{6}}\\approx0.0025\\) ✓. Assume \\(\\dfrac1{k!}<\\dfrac1{e^{k}}\\) for some \\(k\\ge6\\). Then \\(\\dfrac{1}{(k+1)!}=\\dfrac{1}{k+1}\\cdot\\dfrac{1}{k!}<\\dfrac{1}{k+1}\\cdot\\dfrac1{e^{k}}<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac1{e^{k+1}}\\), because \\(k+1\\ge7>e\\) gives \\(\\dfrac1{k+1}<\\dfrac1e\\). By induction the inequality holds for all \\(n\\ge6\\).",
-          "hint": "Start the induction at \\(n=6\\) (not \\(1\\)). In the step, split \\((k+1)!=(k+1)\\cdot k!\\), apply the assumption, then compare \\(\\dfrac{1}{k+1}\\) with \\(\\dfrac1e\\) (note \\(e\\approx2.718\\) and \\(k+1\\ge7\\)).",
-          "steps": [
+          "stem": "Answer both parts.",
+          "parts": [
             {
-              "explain": "BASE CASE \\(n=6\\).",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{6!}=\\dfrac{1}{720}\\approx0.0014\\\\ \\text{RHS}&=\\dfrac{1}{e^{6}}\\approx0.0025\\\\ \\text{LHS}&<\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+              "id": "northsydneygirls2020-e2-q15ai",
+              "type": "review",
+              "stem": "(i) Use mathematical induction to prove that \\(\\dfrac{1}{n!}<\\dfrac{1}{e^{n}}\\) for \\(n\\ge6,\\ n\\in\\mathbb{Z}^{+}\\).",
+              "difficulty": "medium",
+              "answer": "Base case \\(n=6\\): \\(\\dfrac{1}{6!}=\\dfrac1{720}\\approx0.0014<\\dfrac{1}{e^{6}}\\approx0.0025\\) ✓. Assume \\(\\dfrac1{k!}<\\dfrac1{e^{k}}\\) for some \\(k\\ge6\\). Then \\(\\dfrac{1}{(k+1)!}=\\dfrac{1}{k+1}\\cdot\\dfrac{1}{k!}<\\dfrac{1}{k+1}\\cdot\\dfrac1{e^{k}}<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac1{e^{k+1}}\\), because \\(k+1\\ge7>e\\) gives \\(\\dfrac1{k+1}<\\dfrac1e\\). By induction the inequality holds for all \\(n\\ge6\\).",
+              "hint": "Start the induction at \\(n=6\\) (not \\(1\\)). In the step, split \\((k+1)!=(k+1)\\cdot k!\\), apply the assumption, then compare \\(\\dfrac{1}{k+1}\\) with \\(\\dfrac1e\\) (note \\(e\\approx2.718\\) and \\(k+1\\ge7\\)).",
+              "steps": [
+                {
+                  "explain": "BASE CASE \\(n=6\\).",
+                  "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{6!}=\\dfrac{1}{720}\\approx0.0014\\\\ \\text{RHS}&=\\dfrac{1}{e^{6}}\\approx0.0025\\\\ \\text{LHS}&<\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+                },
+                {
+                  "explain": "ASSUME true for \\(n=k\\), \\(k\\ge6\\).",
+                  "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{e^{k}}\\)"
+                },
+                {
+                  "explain": "PROVE for \\(n=k+1\\): show \\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{e^{k+1}}\\). Use \\((k+1)!=(k+1)\\,k!\\).",
+                  "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)!}&=\\dfrac{1}{(k+1)}\\cdot\\dfrac{1}{k!}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Use the assumption \\(\\dfrac{1}{k!}<\\dfrac1{e^{k}}\\) (multiplying by the positive \\(\\dfrac1{k+1}\\) keeps the inequality).",
+                  "work": "\\(\\begin{aligned}&<\\dfrac{1}{k+1}\\cdot\\dfrac{1}{e^{k}}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Since \\(k\\ge6\\), \\(k+1\\ge7>e\\), so \\(\\dfrac{1}{k+1}<\\dfrac{1}{e}\\).",
+                  "work": "\\(\\begin{aligned}&<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac{1}{e^{k+1}}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "CONCLUSION: true for \\(n=6\\); true for \\(n=k\\Rightarrow\\) true for \\(n=k+1\\). By induction, \\(\\dfrac1{n!}<\\dfrac1{e^{n}}\\) for all integers \\(n\\ge6\\). \\(\\blacksquare\\)",
+                  "work": ""
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Use mathematical induction",
+                  "note": "Base case \\(n=6\\); in the step use \\((k+1)!=(k+1)k!\\) and \\(k+1>e\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "origin": "teacher"
+              }
             },
             {
-              "explain": "ASSUME true for \\(n=k\\), \\(k\\ge6\\).",
-              "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{e^{k}}\\)"
-            },
-            {
-              "explain": "PROVE for \\(n=k+1\\): show \\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{e^{k+1}}\\). Use \\((k+1)!=(k+1)\\,k!\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)!}&=\\dfrac{1}{(k+1)}\\cdot\\dfrac{1}{k!}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Use the assumption \\(\\dfrac{1}{k!}<\\dfrac1{e^{k}}\\) (multiplying by the positive \\(\\dfrac1{k+1}\\) keeps the inequality).",
-              "work": "\\(\\begin{aligned}&<\\dfrac{1}{k+1}\\cdot\\dfrac{1}{e^{k}}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Since \\(k\\ge6\\), \\(k+1\\ge7>e\\), so \\(\\dfrac{1}{k+1}<\\dfrac{1}{e}\\).",
-              "work": "\\(\\begin{aligned}&<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac{1}{e^{k+1}}\\end{aligned}\\)"
-            },
-            {
-              "explain": "CONCLUSION: true for \\(n=6\\); true for \\(n=k\\Rightarrow\\) true for \\(n=k+1\\). By induction, \\(\\dfrac1{n!}<\\dfrac1{e^{n}}\\) for all integers \\(n\\ge6\\). \\(\\blacksquare\\)",
-              "work": ""
+              "id": "northsydneygirls2020-e2-q15aii",
+              "type": "review",
+              "stem": "(ii) Hence or otherwise show that \\(\\dfrac{1}{6!}+\\dfrac{1}{7!}+\\dfrac{1}{8!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\).",
+              "difficulty": "medium",
+              "answer": "By (i), \\(\\dfrac1{6!}<\\dfrac1{e^{6}},\\ \\dfrac1{7!}<\\dfrac1{e^{7}},\\ \\dfrac1{8!}<\\dfrac1{e^{8}},\\ldots\\) Adding: \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\cdots\\). The right side is a geometric series with \\(a=\\dfrac1{e^{6}}\\), \\(r=\\dfrac1e\\), \\(|r|<1\\), so \\(S_\\infty=\\dfrac{e^{-6}}{1-e^{-1}}=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac1{e^{6}-e^{5}}\\).",
+              "hint": "Write out the inequality from (i) for \\(n=6,7,8,\\ldots\\) and ADD them. The right-hand side is a GEOMETRIC series: find \\(a\\) and \\(r\\), check \\(|r|<1\\), then use \\(S_\\infty=\\dfrac{a}{1-r}\\).",
+              "steps": [
+                {
+                  "explain": "Apply (i) for each \\(n\\ge6\\).",
+                  "work": "\\(\\begin{aligned}\\dfrac1{6!}&<\\dfrac1{e^{6}}\\\\ \\dfrac1{7!}&<\\dfrac1{e^{7}}\\\\ \\dfrac1{8!}&<\\dfrac1{e^{8}}\\ \\ \\ldots\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Add all of them.",
+                  "work": "\\(\\dfrac1{6!}+\\dfrac1{7!}+\\dfrac1{8!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\dfrac1{e^{8}}+\\cdots\\)"
+                },
+                {
+                  "explain": "The right side is geometric: first term \\(a=\\dfrac1{e^{6}}\\), ratio \\(r=\\dfrac{1}{e}\\). Since \\(0<\\dfrac1e<1\\), the sum to infinity exists.",
+                  "work": "\\(S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{\\dfrac{1}{e^{6}}}{1-\\dfrac1e}\\)"
+                },
+                {
+                  "explain": "Simplify: \\(1-\\dfrac1e=\\dfrac{e-1}{e}\\), and dividing by it means multiplying by \\(\\dfrac{e}{e-1}\\).",
+                  "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac{1}{e^{6}-e^{5}}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Therefore \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\). \\(\\blacksquare\\)",
+                  "work": ""
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence or otherwise",
+                  "note": "Add the inequalities of (i); the RHS is a geometric series \\(a=e^{-6},\\ r=e^{-1}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "origin": "teacher"
+              }
             }
           ],
-          "keyPoints": [
-            {
-              "text": "Use mathematical induction",
-              "note": "Base case \\(n=6\\); in the step use \\((k+1)!=(k+1)k!\\) and \\(k+1>e\\)."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
-            "school": "North Sydney Girls High School",
-            "grade": "12",
-            "origin": "teacher"
-          }
-        },
-        {
-          "id": "northsydneygirls2020-e2-q15aii",
-          "type": "review",
-          "stem": "Hence or otherwise show that \\(\\dfrac{1}{6!}+\\dfrac{1}{7!}+\\dfrac{1}{8!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\).",
-          "difficulty": "medium",
-          "answer": "By (i), \\(\\dfrac1{6!}<\\dfrac1{e^{6}},\\ \\dfrac1{7!}<\\dfrac1{e^{7}},\\ \\dfrac1{8!}<\\dfrac1{e^{8}},\\ldots\\) Adding: \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\cdots\\). The right side is a geometric series with \\(a=\\dfrac1{e^{6}}\\), \\(r=\\dfrac1e\\), \\(|r|<1\\), so \\(S_\\infty=\\dfrac{e^{-6}}{1-e^{-1}}=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac1{e^{6}-e^{5}}\\).",
-          "hint": "Write out the inequality from (i) for \\(n=6,7,8,\\ldots\\) and ADD them. The right-hand side is a GEOMETRIC series: find \\(a\\) and \\(r\\), check \\(|r|<1\\), then use \\(S_\\infty=\\dfrac{a}{1-r}\\).",
-          "steps": [
-            {
-              "explain": "Apply (i) for each \\(n\\ge6\\).",
-              "work": "\\(\\begin{aligned}\\dfrac1{6!}&<\\dfrac1{e^{6}}\\\\ \\dfrac1{7!}&<\\dfrac1{e^{7}}\\\\ \\dfrac1{8!}&<\\dfrac1{e^{8}}\\ \\ \\ldots\\end{aligned}\\)"
-            },
-            {
-              "explain": "Add all of them.",
-              "work": "\\(\\dfrac1{6!}+\\dfrac1{7!}+\\dfrac1{8!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\dfrac1{e^{8}}+\\cdots\\)"
-            },
-            {
-              "explain": "The right side is geometric: first term \\(a=\\dfrac1{e^{6}}\\), ratio \\(r=\\dfrac{1}{e}\\). Since \\(0<\\dfrac1e<1\\), the sum to infinity exists.",
-              "work": "\\(S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{\\dfrac{1}{e^{6}}}{1-\\dfrac1e}\\)"
-            },
-            {
-              "explain": "Simplify: \\(1-\\dfrac1e=\\dfrac{e-1}{e}\\), and dividing by it means multiplying by \\(\\dfrac{e}{e-1}\\).",
-              "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac{1}{e^{6}-e^{5}}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Therefore \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\). \\(\\blacksquare\\)",
-              "work": ""
-            }
-          ],
-          "keyPoints": [
-            {
-              "text": "Hence or otherwise",
-              "note": "Add the inequalities of (i); the RHS is a geometric series \\(a=e^{-6},\\ r=e^{-1}\\)."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
+          "timeLimit": 120,
+          "xp": 2,
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
