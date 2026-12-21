@@ -3206,6 +3206,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q6",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Three candidates are running for election. There are 202 people who vote. The winner is the person who gets the most votes. What is the minimum number of votes needed for someone to win the election?",
+          "hint": "Share the votes out as evenly as possible between three people. If one candidate has to be strictly ahead of both others, how many votes does that candidate need at the very least?",
+          "steps": [
+            {
+              "explain": "The winner needs strictly more votes than each of the other two. The fewest votes that can win happens when the other votes are spread as evenly as possible, so that neither rival gets many.",
+              "work": "\\(202\\div3=67\\text{ remainder }1\\)"
+            },
+            {
+              "explain": "Test 67 votes. The other two candidates would share \\(202-67=135\\) votes. By the pigeonhole principle one of them gets at least \\(\\left\\lceil\\dfrac{135}{2}\\right\\rceil=68\\) votes, which beats 67.",
+              "work": "\\(135=67+68\\ \\Rightarrow\\ \\text{someone has }68>67\\)\n\\(\\text{So 67 votes cannot win.}\\)"
+            },
+            {
+              "explain": "Test 68 votes. The other two share \\(202-68=134\\) votes, which can be split \\(67+67\\). Then the winner is strictly ahead of both.",
+              "work": "\\(68+67+67=202\\)\n\\(68>67\\ \\text{ and }\\ 68>67\\ \\checkmark\\)"
+            },
+            {
+              "explain": "So the minimum is \\(68\\).",
+              "work": "\\(\\text{minimum}=68\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(101\\) and B \\(102\\) are about half of the 202 votes. That would guarantee a win against anyone, but it is not the minimum.\nC \\(67\\) is \\(\\lfloor202\\div3\\rfloor\\), but as shown, 67 votes can always be beaten."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "6"
+          },
+          "keyPoints": [
+            {
+              "text": "minimum number of votes",
+              "note": "Find the smallest number that can still win. Check one below it fails and that number works."
+            }
+          ],
+          "options": [
+            "101",
+            "102",
+            "67",
+            "68"
+          ],
+          "answer": 3,
+          "solution": "68"
         }
       ]
     },
@@ -5305,6 +5355,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q8",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A team of 7 is to be selected from 10 people and then sat around a circular table.\nIn how many ways can this be done?",
+          "hint": "There are two separate jobs: choose which 7 people, then arrange those 7 around a circle. Count each job, then multiply. Remember: arrangements in a circle have no fixed starting seat.",
+          "steps": [
+            {
+              "explain": "Job 1: choose the 7 team members from 10 (order does not matter).",
+              "work": "\\({}^{10}C_7=\\dfrac{10!}{7!\\,3!}\\)"
+            },
+            {
+              "explain": "Job 2: seat 7 people around a circular table. Rotating everyone one place gives the same arrangement, so fix one person and arrange the other 6.",
+              "work": "\\((7-1)!=6!\\)"
+            },
+            {
+              "explain": "Multiply the two jobs (multiplication principle).",
+              "work": "\\(\\text{total}=\\dfrac{10!}{7!\\,3!}\\times6!\\)"
+            },
+            {
+              "explain": "Simplify using \\(7!=7\\times6!\\).",
+              "work": "\\(\\dfrac{10!}{7\\times6!\\times3!}\\times6!\\)\n\\(=\\dfrac{10!}{7\\times3!}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A multiplies by \\(7!\\): that counts seatings in a line (every rotation counted as different).\nB divides by \\(5!\\) for no reason.\nD is only the number of ways to choose the team: the circular seating is missing."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "8"
+          },
+          "keyPoints": [
+            {
+              "text": "circular table",
+              "note": "Arrangements of \\(n\\) objects in a circle: \\((n-1)!\\) (rotations are the same)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{10!}{7!\\,3!}\\times7!\\)",
+            "\\(\\dfrac{10!}{7!\\,3!}\\times\\dfrac{1}{5!}\\)",
+            "\\(\\dfrac{10!}{7\\times3!}\\)",
+            "\\(\\dfrac{10!}{7!\\,3!}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{10!}{7\\times3!}\\)"
+        },
+        {
+          "id": "knox2021-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) Find the value of \\(n\\) if \\({}^nC_2+{}^nC_1+{}^nC_0=172\\).",
+          "hint": "Write each term using the formula \\({}^nC_r=\\dfrac{n!}{r!\\,(n-r)!}\\): \\({}^nC_2\\) simplifies to a quadratic in \\(n\\), and \\({}^nC_1\\) and \\({}^nC_0\\) are very simple. Then solve the quadratic.",
+          "steps": [
+            {
+              "explain": "Write the three terms in simple form.",
+              "work": "\\({}^nC_2=\\dfrac{n!}{2!\\,(n-2)!}=\\dfrac{n(n-1)}{2}\\)\n\\({}^nC_1=n\\)\n\\({}^nC_0=1\\)"
+            },
+            {
+              "explain": "Put them in the equation.",
+              "work": "\\(\\dfrac{n(n-1)}{2}+n+1=172\\)"
+            },
+            {
+              "explain": "Multiply every term by 2 to clear the fraction.",
+              "work": "\\(n(n-1)+2n+2=344\\)\n\\(n^2-n+2n+2=344\\)\n\\(n^2+n-342=0\\)"
+            },
+            {
+              "explain": "Factorise: find two numbers with product \\(-342\\) and sum \\(1\\). Since \\(342=18\\times19\\), the numbers are \\(19\\) and \\(-18\\).",
+              "work": "\\((n+19)(n-18)=0\\)\n\\(n=-19\\quad\\text{or}\\quad n=18\\)"
+            },
+            {
+              "explain": "Reject \\(n=-19\\) because \\(n\\) must be a non-negative whole number (it is the number of objects in a selection). Check \\(n=18\\).",
+              "work": "\\(n=18:\\ \\dfrac{18\\times17}{2}+18+1=153+18+1=172\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(17\\): \\(\\dfrac{17\\times16}{2}+17+1=136+18=154\\ne172\\).\nC \\(19\\) is the size of the negative root \\(n=-19\\) with its sign dropped: \\(\\dfrac{19\\times18}{2}+19+1=171+20=191\\).\nD \\(20\\): \\(\\dfrac{20\\times19}{2}+20+1=190+21=211\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "14a"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the value of",
+              "note": "Use \\({}^nC_2=\\dfrac{n(n-1)}{2}\\), \\({}^nC_1=n\\) and \\({}^nC_0=1\\), then solve the quadratic."
+            }
+          ],
+          "options": [
+            "18",
+            "17",
+            "19",
+            "20"
+          ],
+          "answer": 0,
+          "solution": "18"
         }
       ]
     },

@@ -1616,6 +1616,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q14b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) Let \\(f(x)=\\dfrac{1}{\\sin^{-1}x}\\).\n\nFind \\(f'(x)\\) and the largest possible domain for which \\(f'(x)\\) is defined.",
+          "hint": "Write \\(f\\) as a power, \\(\\left(\\sin^{-1}x\\right)^{-1}\\), and use the chain rule. For the domain, list what makes the derivative undefined: a zero denominator and a number outside the domain of \\(\\sin^{-1}\\).",
+          "steps": [
+            {
+              "explain": "Write the function as a negative power so that the chain rule applies.",
+              "work": "\\(f(x)=\\left(\\sin^{-1}x\\right)^{-1}\\)"
+            },
+            {
+              "explain": "Differentiate with the chain rule: bring down the power \\(-1\\), reduce it by one, then multiply by the derivative of the inside, \\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\).",
+              "work": "\\(f'(x)=-1\\times\\left(\\sin^{-1}x\\right)^{-2}\\times\\dfrac{1}{\\sqrt{1-x^2}}\\)\n\\(f'(x)=-\\dfrac{1}{\\left(\\sin^{-1}x\\right)^2\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Find the domain. List every condition for \\(f'(x)\\) to exist.",
+              "work": "\\(\\text{(1) }\\sin^{-1}x\\text{ is defined only for }-1\\le x\\le1\\)\n\\(\\text{(2) }\\sqrt{1-x^2}\\ne0\\ \\Rightarrow\\ x\\ne\\pm1\\ \\ (\\text{and we need }1-x^2>0)\\)\n\\(\\text{(3) }\\sin^{-1}x\\ne0\\ \\Rightarrow\\ x\\ne0\\)"
+            },
+            {
+              "explain": "Combine the conditions: remove \\(x=\\pm1\\) from \\([-1,1]\\) (conditions 1 and 2), and also remove \\(x=0\\) (condition 3).",
+              "work": "\\(-1<x<0\\quad\\text{or}\\quad0<x<1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B keeps \\(x=0\\) in the domain, but \\(\\sin^{-1}0=0\\) makes the denominator zero.\nC has the derivative with the wrong sign (the power \\(-1\\) brings down a minus).\nD forgot to square \\(\\sin^{-1}x\\): the chain rule makes \\(-1\\) into \\(-2\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "14b"
+          },
+          "keyPoints": [
+            {
+              "text": "largest possible domain",
+              "note": "Exclude every \\(x\\) where the derivative has a zero denominator: \\(x=0\\) (from \\(\\sin^{-1}x=0\\)) and \\(x=\\pm1\\)."
+            }
+          ],
+          "options": [
+            "\\(f'(x)=-\\dfrac{1}{\\left(\\sin^{-1}x\\right)^2\\sqrt{1-x^2}},\\quad -1<x<0\\ \\text{or}\\ 0<x<1\\)",
+            "\\(f'(x)=-\\dfrac{1}{\\left(\\sin^{-1}x\\right)^2\\sqrt{1-x^2}},\\quad -1<x<1\\)",
+            "\\(f'(x)=\\dfrac{1}{\\left(\\sin^{-1}x\\right)^2\\sqrt{1-x^2}},\\quad -1<x<0\\ \\text{or}\\ 0<x<1\\)",
+            "\\(f'(x)=-\\dfrac{1}{\\sin^{-1}x\\,\\sqrt{1-x^2}},\\quad -1<x<0\\ \\text{or}\\ 0<x<1\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(f'(x)=-\\dfrac{1}{\\left(\\sin^{-1}x\\right)^2\\sqrt{1-x^2}},\\quad -1<x<0\\ \\text{or}\\ 0<x<1\\)"
         }
       ]
     },
@@ -2955,6 +3005,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following is a primitive of \\(\\dfrac{4}{\\sqrt{1-4x^2}}\\)?",
+          "hint": "Compare the denominator with the standard form \\(\\sqrt{1-u^2}\\). What is \\(u\\) here? Then differentiate each option to check which one gives back \\(\\dfrac{4}{\\sqrt{1-4x^2}}\\).",
+          "steps": [
+            {
+              "explain": "Recognise the standard integral \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{1-u^2}}=\\sin^{-1}u+C\\). Since \\(4x^2=(2x)^2\\), the substitution is \\(u=2x\\).",
+              "work": "\\(u=2x\\)\n\\(\\dfrac{du}{dx}=2\\ \\Rightarrow\\ dx=\\dfrac{du}{2}\\)"
+            },
+            {
+              "explain": "Replace everything in the integral.",
+              "work": "\\(\\int\\dfrac{4}{\\sqrt{1-4x^2}}\\,dx=\\int\\dfrac{4}{\\sqrt{1-u^2}}\\cdot\\dfrac{du}{2}\\)\n\\(=2\\int\\dfrac{du}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "Integrate and substitute back \\(u=2x\\).",
+              "work": "\\(=2\\sin^{-1}u+C\\)\n\\(=2\\sin^{-1}(2x)+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: the chain rule gives an extra factor \\(2\\) from \\(2x\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left[2\\sin^{-1}(2x)\\right]=2\\times\\dfrac{2}{\\sqrt{1-(2x)^2}}=\\dfrac{4}{\\sqrt{1-4x^2}}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C use \\(\\dfrac{x}{2}\\), which belongs to \\(\\dfrac{1}{\\sqrt{4-x^2}}\\), not to \\(\\sqrt{1-4x^2}\\).\nD has the right argument but misses the factor 2: its derivative is \\(\\dfrac{2}{\\sqrt{1-4x^2}}\\), only half of what we need."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "4"
+          },
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "A primitive is an antiderivative. You can always check your answer by differentiating it."
+            }
+          ],
+          "options": [
+            "\\(2\\sin^{-1}(2x)+C\\)",
+            "\\(2\\sin^{-1}\\left(\\dfrac{x}{2}\\right)+C\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{x}{2}\\right)+C\\)",
+            "\\(\\sin^{-1}(2x)+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(2\\sin^{-1}(2x)+C\\)"
+        },
+        {
+          "id": "knox2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) Use the substitution \\(u=3+e^x\\) to find the exact value of \\(\\displaystyle\\int_0^{\\ln6}\\dfrac{e^x}{\\sqrt{3+e^x}}\\,dx\\).",
+          "hint": "Differentiate \\(u=3+e^x\\) to get \\(du\\), and change BOTH limits to values of \\(u\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution. The derivative of \\(e^x\\) is \\(e^x\\).",
+              "work": "\\(u=3+e^x\\)\n\\(\\dfrac{du}{dx}=e^x\\ \\Rightarrow\\ du=e^x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits by substituting them into \\(u=3+e^x\\). Remember \\(e^{\\ln6}=6\\) and \\(e^0=1\\).",
+              "work": "\\(x=0:\\ u=3+e^0=3+1=4\\)\n\\(x=\\ln6:\\ u=3+e^{\\ln6}=3+6=9\\)"
+            },
+            {
+              "explain": "Rewrite the integral entirely in terms of \\(u\\): \\(e^x\\,dx\\) becomes \\(du\\) and the denominator becomes \\(\\sqrt{u}=u^{\\frac{1}{2}}\\).",
+              "work": "\\(\\int_0^{\\ln6}\\dfrac{e^x}{\\sqrt{3+e^x}}\\,dx=\\int_4^9\\dfrac{du}{\\sqrt{u}}=\\int_4^9u^{-\\frac{1}{2}}\\,du\\)"
+            },
+            {
+              "explain": "Integrate with the power rule: add 1 to the power, divide by the new power.",
+              "work": "\\(\\int u^{-\\frac{1}{2}}\\,du=u^{\\frac{1}{2}}\\div\\dfrac{1}{2}=2u^{\\frac{1}{2}}=2\\sqrt{u}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\left[2\\sqrt{u}\\right]_4^9=2\\sqrt9-2\\sqrt4\\)\n\\(=2(3)-2(2)=6-4\\)\n\\(=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(1\\) and C \\(4\\) come from using the old limits (\\(0\\) and \\(\\ln6\\)) or from a wrong power: \\(\\sqrt{u}\\) without the factor 2 gives \\(3-2=1\\).\nD \\(\\dfrac{5}{2}\\) does not come from any correct step."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "13b"
+          },
+          "keyPoints": [
+            {
+              "text": "Use the substitution",
+              "note": "When you substitute, change the limits too: \\(x=0\\to u=4\\), \\(x=\\ln6\\to u=9\\)."
+            }
+          ],
+          "options": [
+            "2",
+            "1",
+            "4",
+            "\\(\\dfrac{5}{2}\\)"
+          ],
+          "answer": 0,
+          "solution": "2"
         }
       ]
     },
@@ -5509,6 +5663,102 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which expression would be the correct answer to \\(\\displaystyle\\int\\sin(5x)\\sin(3x)\\,dx\\)?",
+          "hint": "You cannot integrate a product of two sines directly. Turn the product into a sum or difference with a product-to-sum identity first.",
+          "steps": [
+            {
+              "explain": "Use the product-to-sum identity \\(\\sin A\\sin B=\\dfrac{1}{2}\\left[\\cos(A-B)-\\cos(A+B)\\right]\\) with \\(A=5x\\) and \\(B=3x\\).",
+              "work": "\\(\\sin5x\\sin3x=\\dfrac{1}{2}\\left[\\cos(5x-3x)-\\cos(5x+3x)\\right]\\)\n\\(=\\dfrac{1}{2}\\cos2x-\\dfrac{1}{2}\\cos8x\\)"
+            },
+            {
+              "explain": "Integrate each term. For \\(\\int\\cos(kx)\\,dx\\) the answer is \\(\\dfrac{1}{k}\\sin(kx)\\).",
+              "work": "\\(\\int\\dfrac{1}{2}\\cos2x\\,dx=\\dfrac{1}{2}\\times\\dfrac{1}{2}\\sin2x=\\dfrac{1}{4}\\sin2x\\)\n\\(\\int\\dfrac{1}{2}\\cos8x\\,dx=\\dfrac{1}{2}\\times\\dfrac{1}{8}\\sin8x=\\dfrac{1}{16}\\sin8x\\)"
+            },
+            {
+              "explain": "Put the pieces together, keeping the minus sign between them.",
+              "work": "\\(\\int\\sin5x\\sin3x\\,dx=\\dfrac{1}{4}\\sin2x-\\dfrac{1}{16}\\sin8x+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B have cosines: the integral of a cosine is a sine.\nC has a plus sign between the terms; the identity gives \\(\\cos(A-B)-\\cos(A+B)\\), a difference."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "7"
+          },
+          "keyPoints": [
+            {
+              "text": "correct answer",
+              "note": "Use \\(\\sin A\\sin B=\\dfrac{1}{2}\\left[\\cos(A-B)-\\cos(A+B)\\right]\\), then integrate each cosine to a sine."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{4}\\cos(2x)+\\dfrac{1}{16}\\cos(8x)+C\\)",
+            "\\(\\dfrac{1}{4}\\cos(2x)-\\dfrac{1}{16}\\cos(8x)+C\\)",
+            "\\(\\dfrac{1}{4}\\sin(2x)+\\dfrac{1}{16}\\sin(8x)+C\\)",
+            "\\(\\dfrac{1}{4}\\sin(2x)-\\dfrac{1}{16}\\sin(8x)+C\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\dfrac{1}{4}\\sin(2x)-\\dfrac{1}{16}\\sin(8x)+C\\)"
+        },
+        {
+          "id": "knox2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c) Evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^22x\\,dx\\).",
+          "hint": "You cannot integrate \\(\\cos^2 2x\\) directly. Use the double-angle identity \\(\\cos^2A=\\dfrac{1+\\cos2A}{2}\\) with \\(A=2x\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the integrand with \\(\\cos^2A=\\dfrac{1+\\cos2A}{2}\\) where \\(A=2x\\) (so \\(2A=4x\\)).",
+              "work": "\\(\\cos^22x=\\dfrac{1+\\cos4x}{2}=\\dfrac{1}{2}+\\dfrac{1}{2}\\cos4x\\)"
+            },
+            {
+              "explain": "Integrate. The integral of \\(\\cos4x\\) is \\(\\dfrac{1}{4}\\sin4x\\).",
+              "work": "\\(\\int\\left(\\dfrac{1}{2}+\\dfrac{1}{2}\\cos4x\\right)dx=\\dfrac{x}{2}+\\dfrac{1}{2}\\times\\dfrac{1}{4}\\sin4x\\)\n\\(=\\dfrac{x}{2}+\\dfrac{\\sin4x}{8}\\)"
+            },
+            {
+              "explain": "Substitute the limits \\(\\dfrac{\\pi}{2}\\) and \\(0\\).",
+              "work": "\\(\\left[\\dfrac{x}{2}+\\dfrac{\\sin4x}{8}\\right]_0^{\\frac{\\pi}{2}}=\\left(\\dfrac{\\pi}{4}+\\dfrac{\\sin2\\pi}{8}\\right)-\\left(0+\\dfrac{\\sin0}{8}\\right)\\)"
+            },
+            {
+              "explain": "Use \\(\\sin2\\pi=0\\) and \\(\\sin0=0\\).",
+              "work": "\\(=\\dfrac{\\pi}{4}+0-0\\)\n\\(=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(\\dfrac{\\pi}{2}\\) forgets the factor \\(\\dfrac{1}{2}\\) in the identity.\nC \\(\\dfrac{\\pi}{8}\\) divides by 2 twice (it also halves the upper limit).\nD \\(\\dfrac{1}{2}\\) has no \\(\\pi\\): the term \\(\\dfrac{x}{2}\\) always contributes \\(\\dfrac{\\pi}{4}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "12c"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Use \\(\\cos^2A=\\dfrac{1+\\cos2A}{2}\\) first, then integrate and substitute the limits."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\dfrac{\\pi}{8}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{\\pi}{4}\\)"
         }
       ]
     }

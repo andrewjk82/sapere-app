@@ -338,6 +338,51 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q14ci",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c)(i) By considering the expansion of \\((1+x)^{2n}\\) show that\n\n\\(\\binom{2n}{1}+2\\binom{2n}{2}+3\\binom{2n}{3}+\\cdots+2n\\binom{2n}{2n}=n\\times2^{2n}\\).",
+          "hint": "Start with the binomial expansion of \\((1+x)^{2n}\\). The factors \\(1,2,3,\\ldots,2n\\) in front of the terms look like the powers coming down after differentiating. Then choose \\(x\\) to turn \\(x^{r-1}\\) into 1.",
+          "steps": [
+            {
+              "explain": "Write the binomial expansion of \\((1+x)^{2n}\\).",
+              "work": "\\((1+x)^{2n}=\\binom{2n}{0}+\\binom{2n}{1}x+\\binom{2n}{2}x^2+\\binom{2n}{3}x^3+\\cdots+\\binom{2n}{2n}x^{2n}\\)"
+            },
+            {
+              "explain": "Differentiate both sides with respect to \\(x\\). On the left use the chain rule; on the right each term \\(\\binom{2n}{r}x^r\\) becomes \\(r\\binom{2n}{r}x^{r-1}\\) (the constant term disappears).",
+              "work": "\\(2n(1+x)^{2n-1}=\\binom{2n}{1}+2\\binom{2n}{2}x+3\\binom{2n}{3}x^2+\\cdots+2n\\binom{2n}{2n}x^{2n-1}\\)"
+            },
+            {
+              "explain": "Put \\(x=1\\) so that every power of \\(x\\) equals 1 and the right-hand side is the required sum.",
+              "work": "\\(2n(1+1)^{2n-1}=\\binom{2n}{1}+2\\binom{2n}{2}+3\\binom{2n}{3}+\\cdots+2n\\binom{2n}{2n}\\)"
+            },
+            {
+              "explain": "Simplify the left-hand side using \\(2^{2n-1}=\\dfrac{2^{2n}}{2}\\).",
+              "work": "\\(2n\\times2^{2n-1}=2n\\times\\dfrac{2^{2n}}{2}\\)\n\\(=n\\times2^{2n}\\)"
+            },
+            {
+              "explain": "Conclusion: the sum on the right equals \\(n\\times2^{2n}\\), as required.",
+              "work": "\\(\\binom{2n}{1}+2\\binom{2n}{2}+3\\binom{2n}{3}+\\cdots+2n\\binom{2n}{2n}=n\\times2^{2n}\\ \\checkmark\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "14ci"
+          },
+          "keyPoints": [
+            {
+              "text": "By considering the expansion",
+              "note": "Differentiate the expansion of \\((1+x)^{2n}\\), then substitute \\(x=1\\)."
+            }
+          ],
+          "answer": "Differentiate \\((1+x)^{2n}=\\sum_{r=0}^{2n}\\binom{2n}{r}x^r\\) to get \\(2n(1+x)^{2n-1}=\\sum_{r=1}^{2n}r\\binom{2n}{r}x^{r-1}\\), then put \\(x=1\\): \\(2n\\times2^{2n-1}=n\\times2^{2n}\\).",
+          "solution": "Differentiate \\((1+x)^{2n}=\\sum_{r=0}^{2n}\\binom{2n}{r}x^r\\) to get \\(2n(1+x)^{2n-1}=\\sum_{r=1}^{2n}r\\binom{2n}{r}x^{r-1}\\), then put \\(x=1\\): \\(2n\\times2^{2n-1}=n\\times2^{2n}\\).",
+          "manual": true
         }
       ]
     }

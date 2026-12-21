@@ -4615,6 +4615,118 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) By letting \\(t=\\tan\\dfrac{x}{2}\\), solve \\(4\\sin x-3\\cos x=3,\\ \\text{for }0\\le x\\le2\\pi\\).",
+          "hint": "Replace \\(\\sin x\\) and \\(\\cos x\\) with the \\(t\\)-formulas \\(\\sin x=\\dfrac{2t}{1+t^2}\\) and \\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\). The substitution is not defined at \\(x=\\pi\\), so test that value by hand at the end.",
+          "steps": [
+            {
+              "explain": "Write the equation using \\(t\\). Use \\(\\sin x=\\dfrac{2t}{1+t^2}\\) and \\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\).",
+              "work": "\\(4\\times\\dfrac{2t}{1+t^2}-3\\times\\dfrac{1-t^2}{1+t^2}=3\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(1+t^2\\) (never zero) to clear the fractions.",
+              "work": "\\(8t-3(1-t^2)=3(1+t^2)\\)"
+            },
+            {
+              "explain": "Expand and simplify. The \\(t^2\\) terms cancel, leaving a linear equation.",
+              "work": "\\(8t-3+3t^2=3+3t^2\\)\n\\(8t=6\\)\n\\(t=\\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "Convert back. \\(t=\\tan\\dfrac{x}{2}\\), so \\(x=2\\tan^{-1}\\dfrac{3}{4}\\). Since \\(0\\le x\\le2\\pi\\) means \\(0\\le\\dfrac{x}{2}\\le\\pi\\) and \\(\\tan\\dfrac{x}{2}=\\dfrac{3}{4}>0\\) only in the first quadrant, there is one value.",
+              "work": "\\(\\dfrac{x}{2}=\\tan^{-1}\\dfrac{3}{4}\\approx0.6435\\)\n\\(x\\approx1.287\\approx1.29\\)"
+            },
+            {
+              "explain": "Check \\(x=\\pi\\) separately. At \\(x=\\pi\\) the value \\(\\tan\\dfrac{x}{2}\\) is undefined, so the substitution would have lost this solution if it works.",
+              "work": "\\(4\\sin\\pi-3\\cos\\pi=4(0)-3(-1)=3\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Both are solutions. Check \\(x=0\\) and \\(x=2\\pi\\) too: \\(4\\sin0-3\\cos0=-3\\ne3\\). So the full solution set is \\(x\\approx1.29\\) and \\(x=\\pi\\).",
+              "work": "\\(x=2\\tan^{-1}\\dfrac{3}{4}\\approx1.29,\\qquad x=\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B misses \\(x=\\pi\\) (lost when \\(t\\) is used).\nC forgets the doubling: \\(\\tan^{-1}\\dfrac{3}{4}\\) is \\(\\dfrac{x}{2}\\), not \\(x\\).\nD has \\(x=2\\pi\\): at \\(2\\pi\\) the left side is \\(-3\\), not \\(3\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "11d"
+          },
+          "keyPoints": [
+            {
+              "text": "By letting",
+              "note": "The \\(t\\)-substitution can miss \\(x=\\pi\\) (where \\(\\tan\\dfrac{x}{2}\\) is undefined): always test it."
+            }
+          ],
+          "options": [
+            "\\(x\\approx1.29\\ \\text{and}\\ x=\\pi\\)",
+            "\\(x\\approx1.29\\ \\text{only}\\)",
+            "\\(x\\approx0.64\\ \\text{and}\\ x=\\pi\\)",
+            "\\(x\\approx1.29\\ \\text{and}\\ x=2\\pi\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x\\approx1.29\\ \\text{and}\\ x=\\pi\\)"
+        },
+        {
+          "id": "knox2021-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(e) Solve \\(2\\sin^22x-1=0,\\ \\text{over the domain }[0,\\pi]\\).",
+          "hint": "Rearrange to get \\(\\sin^22x\\) by itself. Remember there is a positive AND a negative square root. Then note that \\(2x\\) runs from \\(0\\) to \\(2\\pi\\) when \\(x\\) runs from \\(0\\) to \\(\\pi\\).",
+          "steps": [
+            {
+              "explain": "Isolate \\(\\sin^22x\\) and take square roots (both signs).",
+              "work": "\\(2\\sin^22x=1\\)\n\\(\\sin^22x=\\dfrac{1}{2}\\)\n\\(\\sin2x=\\pm\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Change the domain. If \\(0\\le x\\le\\pi\\) then \\(0\\le2x\\le2\\pi\\): we need all angles \\(2x\\) in one full turn.",
+              "work": "\\(0\\le2x\\le2\\pi\\)"
+            },
+            {
+              "explain": "Solve \\(\\sin2x=\\pm\\dfrac{1}{\\sqrt2}\\). The reference angle is \\(\\dfrac{\\pi}{4}\\), and the sine has magnitude \\(\\dfrac{1}{\\sqrt2}\\) in all four quadrants.",
+              "work": "\\(2x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Divide every angle by 2 to get \\(x\\).",
+              "work": "\\(x=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8},\\ \\dfrac{7\\pi}{8}\\)"
+            },
+            {
+              "explain": "Check with another route: \\(2\\sin^22x-1=-\\cos4x\\), so the equation is \\(\\cos4x=0\\), giving \\(4x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2},\\dfrac{7\\pi}{2}\\), the same four values of \\(x\\) after dividing by 4.",
+              "work": "\\(4x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2},\\ \\dfrac{5\\pi}{2},\\ \\dfrac{7\\pi}{2}\\ \\Rightarrow\\ x=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8},\\ \\dfrac{7\\pi}{8}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B solves \\(\\sin2x=\\dfrac{1}{\\sqrt2}\\) but gives \\(x\\) the values of \\(2x\\) (not divided by 2) and uses only two angles.\nC uses only the positive root and the first two quadrants for \\(2x\\).\nD divides by 4 instead of by 2."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "11e"
+          },
+          "keyPoints": [
+            {
+              "text": "over the domain",
+              "note": "If \\(x\\) is in \\([0,\\pi]\\) then \\(2x\\) is in \\([0,2\\pi]\\): list all the angles in that range."
+            }
+          ],
+          "options": [
+            "\\(x=\\dfrac{\\pi}{8},\\dfrac{3\\pi}{8},\\dfrac{5\\pi}{8},\\dfrac{7\\pi}{8}\\)",
+            "\\(x=\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\dfrac{\\pi}{8},\\dfrac{3\\pi}{8}\\)",
+            "\\(x=\\dfrac{\\pi}{16},\\dfrac{3\\pi}{16},\\dfrac{5\\pi}{16},\\dfrac{7\\pi}{16}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=\\dfrac{\\pi}{8},\\dfrac{3\\pi}{8},\\dfrac{5\\pi}{8},\\dfrac{7\\pi}{8}\\)"
         }
       ]
     },

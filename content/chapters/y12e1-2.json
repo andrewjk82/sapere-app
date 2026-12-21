@@ -1553,6 +1553,63 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) Use mathematical induction to prove that \\(n^3+2n\\) is divisible by 3, for all positive integers \\(n\\).",
+          "hint": "Follow the three induction parts: base case, assumption for \\(n=k\\) (write it as \\(k^3+2k=3m\\)), and then show that the expression for \\(n=k+1\\) can be written as \\((k^3+2k)\\) plus something clearly divisible by 3.",
+          "steps": [
+            {
+              "explain": "State what we are proving. Let \\(P(n)\\) be the statement “\\(n^3+2n\\) is divisible by 3”.",
+              "work": "\\(P(n):\\ n^3+2n=3\\times(\\text{an integer})\\)"
+            },
+            {
+              "explain": "Step 1 (base case): test \\(n=1\\), the smallest positive integer.",
+              "work": "\\(1^3+2(1)=1+2=3\\)\n\\(3=3\\times1\\ \\Rightarrow\\ P(1)\\text{ is true}\\)"
+            },
+            {
+              "explain": "Step 2 (assumption): suppose \\(P(k)\\) is true for some positive integer \\(k\\). That means \\(k^3+2k\\) is a multiple of 3, so there is an integer \\(m\\) with:",
+              "work": "\\(k^3+2k=3m\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Step 3 (what must be proved): show that \\(P(k+1)\\) is true, i.e. that \\((k+1)^3+2(k+1)\\) is divisible by 3. Expand using \\((k+1)^3=k^3+3k^2+3k+1\\).",
+              "work": "\\((k+1)^3+2(k+1)=k^3+3k^2+3k+1+2k+2\\)\n\\(=k^3+3k^2+5k+3\\)"
+            },
+            {
+              "explain": "Rearrange so that the assumed expression \\(k^3+2k\\) appears: split \\(5k=2k+3k\\).",
+              "work": "\\(=(k^3+2k)+3k^2+3k+3\\)"
+            },
+            {
+              "explain": "Use the assumption \\((\\ast)\\) to replace \\(k^3+2k\\) by \\(3m\\), then take out the common factor 3.",
+              "work": "\\(=3m+3k^2+3k+3\\)\n\\(=3\\left(m+k^2+k+1\\right)\\)"
+            },
+            {
+              "explain": "Since \\(m\\) and \\(k\\) are integers, \\(m+k^2+k+1\\) is an integer, so the expression is 3 times an integer: divisible by 3. Hence \\(P(k)\\Rightarrow P(k+1)\\).",
+              "work": "\\((k+1)^3+2(k+1)=3\\times(\\text{integer})\\)"
+            },
+            {
+              "explain": "Conclusion: \\(P(1)\\) is true, and whenever \\(P(k)\\) is true so is \\(P(k+1)\\). By the principle of mathematical induction, \\(n^3+2n\\) is divisible by 3 for all positive integers \\(n\\).",
+              "work": "\\(P(1)\\ \\text{true},\\ P(k)\\Rightarrow P(k+1)\\ \\Rightarrow\\ P(n)\\ \\text{true for all }n\\ge1\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "12a"
+          },
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Write all three parts: base case, assumption \\(P(k)\\), and the proof of \\(P(k+1)\\) using the assumption."
+            }
+          ],
+          "answer": "Proved by induction: true for \\(n=1\\) (\\(1+2=3\\)); if \\(k^3+2k=3m\\) then \\((k+1)^3+2(k+1)=3(m+k^2+k+1)\\), which is divisible by 3; so it is true for all positive integers \\(n\\).",
+          "solution": "Proved by induction: true for \\(n=1\\) (\\(1+2=3\\)); if \\(k^3+2k=3m\\) then \\((k+1)^3+2(k+1)=3(m+k^2+k+1)\\), which is divisible by 3; so it is true for all positive integers \\(n\\).",
+          "manual": true
         }
       ]
     }

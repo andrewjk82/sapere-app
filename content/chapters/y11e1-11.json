@@ -3108,6 +3108,138 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q11ai",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Let \\(P(x)=2x^3+11x^2+12x-9\\).\n\n(a)(i) Show that \\(P(-3)=0\\).",
+          "hint": "Put \\(x=-3\\) into \\(P(x)\\) and work out each term separately. Watch the signs: \\((-3)^3\\) is negative and \\((-3)^2\\) is positive.",
+          "steps": [
+            {
+              "explain": "Write the polynomial and replace every \\(x\\) by \\((-3)\\), keeping the brackets so that the signs are handled correctly.",
+              "work": "\\(P(-3)=2(-3)^3+11(-3)^2+12(-3)-9\\)"
+            },
+            {
+              "explain": "Evaluate each power first: \\((-3)^3=-27\\) (an odd power keeps the minus sign) and \\((-3)^2=9\\) (an even power is positive).",
+              "work": "\\(2(-3)^3=2\\times(-27)=-54\\)\n\\(11(-3)^2=11\\times9=99\\)\n\\(12(-3)=-36\\)"
+            },
+            {
+              "explain": "Add all the terms together, including the constant \\(-9\\).",
+              "work": "\\(P(-3)=-54+99-36-9\\)\n\\(=45-36-9\\)\n\\(=9-9\\)\n\\(=0\\)"
+            },
+            {
+              "explain": "Since \\(P(-3)=0\\), \\(x=-3\\) is a root of \\(P(x)\\) and \\((x+3)\\) is a factor (factor theorem). This is what we had to show.",
+              "work": "\\(P(-3)=0\\ \\checkmark\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "11ai"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Substitute the value and simplify to exactly \\(0\\): show every line of the arithmetic."
+            }
+          ],
+          "answer": "Substituting \\(x=-3\\) into \\(P(x)\\) and evaluating every term gives \\(P(-3)=0\\), so \\(x=-3\\) is a root.",
+          "solution": "Substituting \\(x=-3\\) into \\(P(x)\\) and evaluating every term gives \\(P(-3)=0\\), so \\(x=-3\\) is a root.",
+          "manual": true
+        },
+        {
+          "id": "knox2021-e1-q11aii",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Let \\(P(x)=2x^3+11x^2+12x-9\\).\n\n(a)(ii) Show that \\(P'(-3)=0\\).",
+          "hint": "First differentiate \\(P(x)\\) term by term using the power rule, then substitute \\(x=-3\\).",
+          "steps": [
+            {
+              "explain": "Differentiate each term with the power rule \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\). The constant \\(-9\\) differentiates to \\(0\\).",
+              "work": "\\(P'(x)=3\\times2x^2+2\\times11x+12\\)\n\\(P'(x)=6x^2+22x+12\\)"
+            },
+            {
+              "explain": "Substitute \\(x=-3\\) and evaluate: \\((-3)^2=9\\).",
+              "work": "\\(P'(-3)=6(-3)^2+22(-3)+12\\)\n\\(=6\\times9-66+12\\)\n\\(=54-66+12\\)"
+            },
+            {
+              "explain": "Add the numbers.",
+              "work": "\\(=-12+12\\)\n\\(=0\\)"
+            },
+            {
+              "explain": "So \\(P'(-3)=0\\). Together with \\(P(-3)=0\\) this means the graph of \\(P\\) touches the \\(x\\)-axis at \\(x=-3\\): it is a double root (repeated factor \\((x+3)^2\\)).",
+              "work": "\\(P(-3)=0\\ \\text{ and }\\ P'(-3)=0\\ \\Rightarrow\\ x=-3\\text{ is a double root}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "11aii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Show the derivative first, then the substitution, line by line."
+            }
+          ],
+          "answer": "Differentiating gives \\(P'(x)=6x^2+22x+12\\), and \\(P'(-3)=54-66+12=0\\).",
+          "solution": "Differentiating gives \\(P'(x)=6x^2+22x+12\\), and \\(P'(-3)=54-66+12=0\\).",
+          "manual": true
+        },
+        {
+          "id": "knox2021-e1-q11aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Let \\(P(x)=2x^3+11x^2+12x-9\\). It has been shown that \\(P(-3)=0\\) and \\(P'(-3)=0\\).\n\n(a)(iii) Write \\(2x^3+11x^2+12x-9\\) as the product of 3 linear factors.",
+          "hint": "Because \\(P(-3)=0\\) and \\(P'(-3)=0\\), the factor \\((x+3)\\) appears twice. The leading coefficient and constant term of \\(P\\) tell you the last factor.",
+          "steps": [
+            {
+              "explain": "A polynomial with \\(P(a)=0\\) and \\(P'(a)=0\\) has \\((x-a)^2\\) as a factor. Here \\(a=-3\\), so \\((x+3)^2\\) divides \\(P(x)\\).",
+              "work": "\\(P(x)=(x+3)^2(ax+b)\\)"
+            },
+            {
+              "explain": "Find \\(a\\) and \\(b\\). The leading term of \\(P\\) is \\(2x^3\\), and \\((x+3)^2(ax+b)\\) has leading term \\(ax^3\\), so \\(a=2\\). The constant term is \\(-9\\) and \\((x+3)^2(ax+b)\\) has constant term \\(9b\\).",
+              "work": "\\(a=2\\)\n\\(9b=-9\\ \\Rightarrow\\ b=-1\\)"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "\\(P(x)=(x+3)^2(2x-1)=(x+3)(x+3)(2x-1)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\((x+3)^2=x^2+6x+9\\), then multiply by \\((2x-1)\\).",
+              "work": "\\((x^2+6x+9)(2x-1)=2x^3-x^2+12x^2-6x+18x-9\\)\n\\(=2x^3+11x^2+12x-9\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C have \\((2x+1)\\): the last factor would give a constant term \\(+9\\), not \\(-9\\).\nC also uses \\((x-3)^2\\): the double root must be at \\(x=-3\\).\nD has three different roots: it does not contain the repeated factor \\((x+3)^2\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "11aiii"
+          },
+          "keyPoints": [
+            {
+              "text": "product of 3 linear factors",
+              "note": "A double root gives the same linear factor twice: \\((x+3)(x+3)\\) and one more factor."
+            }
+          ],
+          "options": [
+            "\\((x+3)^2(2x-1)\\)",
+            "\\((x+3)^2(2x+1)\\)",
+            "\\((x-3)^2(2x+1)\\)",
+            "\\((x+3)(x-1)(2x+9)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\((x+3)^2(2x-1)\\)"
         }
       ]
     },
@@ -5493,6 +5625,144 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-e1-q12ei",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(e) The roots of \\(x^3-2x^2+5x+1=0\\) are \\(\\alpha,\\ \\beta\\) and \\(\\gamma\\). Find the value of\n\n(i) \\(5\\alpha+5\\beta+5\\gamma\\).",
+          "hint": "Take out the common factor 5, then use the formula for the sum of the roots of a cubic: \\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}\\).",
+          "steps": [
+            {
+              "explain": "For the cubic \\(ax^3+bx^2+cx+d=0\\) the sums and products of the roots are given by the coefficients. Here \\(a=1,\\ b=-2,\\ c=5,\\ d=1\\).",
+              "work": "\\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}=-\\dfrac{-2}{1}=2\\)\n\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=\\dfrac{c}{a}=\\dfrac{5}{1}=5\\)\n\\(\\alpha\\beta\\gamma=-\\dfrac{d}{a}=-\\dfrac{1}{1}=-1\\)"
+            },
+            {
+              "explain": "Factorise the expression, then use the sum of the roots.",
+              "work": "\\(5\\alpha+5\\beta+5\\gamma=5(\\alpha+\\beta+\\gamma)\\)\n\\(=5\\times2\\)\n\\(=10\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(-10\\) uses \\(\\alpha+\\beta+\\gamma=-2\\): it forgets that \\(b=-2\\) gives \\(-\\dfrac{b}{a}=+2\\).\nC \\(5\\) is \\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha\\) (it is not what the question asks).\nD \\(-2\\) is the value of part (ii)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "12ei"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the value of",
+              "note": "Sum of roots \\(=-\\dfrac{b}{a}\\), sum of pairs \\(=\\dfrac{c}{a}\\), product \\(=-\\dfrac{d}{a}\\)."
+            }
+          ],
+          "options": [
+            "10",
+            "-10",
+            "5",
+            "-2"
+          ],
+          "answer": 0,
+          "solution": "10"
+        },
+        {
+          "id": "knox2021-e1-q12eii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(e) The roots of \\(x^3-2x^2+5x+1=0\\) are \\(\\alpha,\\ \\beta\\) and \\(\\gamma\\). Find the value of\n\n(ii) \\(\\alpha^2\\beta\\gamma+\\alpha\\beta^2\\gamma+\\alpha\\beta\\gamma^2\\).",
+          "hint": "Every term contains the product \\(\\alpha\\beta\\gamma\\). Factorise it out and see what is left.",
+          "steps": [
+            {
+              "explain": "The sums and products of the roots (from the coefficients).",
+              "work": "\\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}=-\\dfrac{-2}{1}=2\\)\n\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=\\dfrac{c}{a}=\\dfrac{5}{1}=5\\)\n\\(\\alpha\\beta\\gamma=-\\dfrac{d}{a}=-\\dfrac{1}{1}=-1\\)"
+            },
+            {
+              "explain": "Factorise \\(\\alpha\\beta\\gamma\\) out of each term: \\(\\alpha^2\\beta\\gamma=\\alpha\\beta\\gamma\\times\\alpha\\), and so on.",
+              "work": "\\(\\alpha^2\\beta\\gamma+\\alpha\\beta^2\\gamma+\\alpha\\beta\\gamma^2=\\alpha\\beta\\gamma(\\alpha+\\beta+\\gamma)\\)"
+            },
+            {
+              "explain": "Substitute the known values.",
+              "work": "\\(=(-1)\\times2\\)\n\\(=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(2\\) has the wrong sign: \\(\\alpha\\beta\\gamma=-1\\), not \\(1\\).\nC \\(-5\\) uses \\(-1\\times5\\) (the sum of pairs instead of the sum of roots).\nD \\(1\\) is \\(-(-1)\\): it ignores the factor \\(\\alpha+\\beta+\\gamma=2\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "12eii"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the value of",
+              "note": "Factorise \\(\\alpha\\beta\\gamma\\) out of every term."
+            }
+          ],
+          "options": [
+            "-2",
+            "2",
+            "-5",
+            "1"
+          ],
+          "answer": 0,
+          "solution": "-2"
+        },
+        {
+          "id": "knox2021-e1-q12eiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(e) The roots of \\(x^3-2x^2+5x+1=0\\) are \\(\\alpha,\\ \\beta\\) and \\(\\gamma\\). Find the value of\n\n(iii) \\(\\alpha^2+\\beta^2+\\gamma^2\\).",
+          "hint": "Use the identity \\((\\alpha+\\beta+\\gamma)^2=\\alpha^2+\\beta^2+\\gamma^2+2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)\\) and rearrange it for \\(\\alpha^2+\\beta^2+\\gamma^2\\).",
+          "steps": [
+            {
+              "explain": "The sums and products of the roots (from the coefficients).",
+              "work": "\\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}=-\\dfrac{-2}{1}=2\\)\n\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=\\dfrac{c}{a}=\\dfrac{5}{1}=5\\)\n\\(\\alpha\\beta\\gamma=-\\dfrac{d}{a}=-\\dfrac{1}{1}=-1\\)"
+            },
+            {
+              "explain": "Expand \\((\\alpha+\\beta+\\gamma)^2\\): it contains each square once and each product of two roots twice. Rearrange to isolate the sum of squares.",
+              "work": "\\((\\alpha+\\beta+\\gamma)^2=\\alpha^2+\\beta^2+\\gamma^2+2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)\\)\n\\(\\alpha^2+\\beta^2+\\gamma^2=(\\alpha+\\beta+\\gamma)^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)\\)"
+            },
+            {
+              "explain": "Substitute \\(\\alpha+\\beta+\\gamma=2\\) and \\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=5\\).",
+              "work": "\\(\\alpha^2+\\beta^2+\\gamma^2=2^2-2\\times5\\)\n\\(=4-10\\)\n\\(=-6\\)"
+            },
+            {
+              "explain": "A sum of squares of real numbers cannot be negative, so the value \\(-6\\) tells us the cubic has non-real roots (one real root and two complex conjugates). This is fine: the question only asks for the value.",
+              "work": "\\(\\alpha^2+\\beta^2+\\gamma^2=-6\\quad(\\text{not all roots are real})\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(6\\) has the wrong sign (it comes from \\(2\\times5-4\\)).\nC \\(14\\) is \\(4+10\\): the \\(-2(\\ldots)\\) was added instead of subtracted.\nD \\(-1\\) is \\(\\alpha\\beta\\gamma\\): a different quantity."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "number": "12eiii"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the value of",
+              "note": "Sum of squares \\(=(\\text{sum})^2-2(\\text{sum of pairs})\\)."
+            }
+          ],
+          "options": [
+            "-6",
+            "6",
+            "14",
+            "-1"
+          ],
+          "answer": 0,
+          "solution": "-6"
         }
       ]
     }
