@@ -15153,31 +15153,26 @@
           "id": "y9-11f-q8a",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\), and \\(D(7, -3)\\). Answer the following sub-questions.\na) Find the coordinates of \\(M\\), the midpoint of \\(AB\\).",
+          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\) and \\(D(7, -3)\\). Find the coordinates of \\(M\\), the midpoint of \\(AB\\).",
           "options": [
             "\\((4, 5)\\)",
-            "\\((4, 5) + 1\\)",
-            "\\(\\dfrac{12}{5}\\)",
-            "\\(\\dfrac{13}{6}\\)"
+            "\\((8, 10)\\)",
+            "\\((2, 2)\\)",
+            "\\((5, 4)\\)"
           ],
           "answer": 0,
-          "solution": "The correct answer is \\((4, 5)\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for The equation of a line using the gradient and a point: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(M = \\left(\\frac{2+6}{2}, \\frac{3+7}{2}\\right) = (4, 5)\\)"
+              "explain": "The midpoint averages the coordinates of the two endpoints: add the \\(x\\)-values and halve, add the \\(y\\)-values and halve.",
+              "work": "\\(M=\\left(\\dfrac{x_A+x_B}{2},\\dfrac{y_A+y_B}{2}\\right)\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Substitute \\(A(2, 3)\\) and \\(B(6, 7)\\).",
+              "work": "\\(M=\\left(\\dfrac{2+6}{2},\\dfrac{3+7}{2}\\right)\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\((4, 5)\\)"
-            },
-            {
-              "explain": "Final answer: (4, 5). Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\((4, 5)\\)"
+              "explain": "Simplify. Forgetting to halve gives \\((8, 10)\\); subtracting instead of adding gives \\((2, 2)\\).",
+              "work": "\\(M=(4, 5)\\)"
             }
           ],
           "timeLimit": 90,
@@ -15187,31 +15182,26 @@
           "id": "y9-11f-q8b",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\), and \\(D(7, -3)\\). Answer the following sub-questions.\nb) Find the coordinates of \\(N\\), the midpoint of \\(CD\\).",
+          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\) and \\(D(7, -3)\\). Find the coordinates of \\(N\\), the midpoint of \\(CD\\).",
           "options": [
             "\\((8, -1)\\)",
-            "\\((8, -1) + 1\\)",
-            "\\(\\dfrac{12}{5}\\)",
-            "\\(\\dfrac{13}{6}\\)"
+            "\\((16, -2)\\)",
+            "\\((1, 2)\\)",
+            "\\((-1, 8)\\)"
           ],
           "answer": 0,
-          "solution": "The correct answer is \\((8, -1)\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for The equation of a line using the gradient and a point: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(N = \\left(\\frac{9+7}{2}, \\frac{1-3}{2}\\right) = (8, -1)\\)"
+              "explain": "Average the coordinates of \\(C(9, 1)\\) and \\(D(7, -3)\\).",
+              "work": "\\(N=\\left(\\dfrac{9+7}{2},\\dfrac{1+(-3)}{2}\\right)\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Simplify each coordinate, keeping the sign of the negative \\(y\\)-value.",
+              "work": "\\(N=\\left(\\dfrac{16}{2},\\dfrac{-2}{2}\\right)=(8, -1)\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\((8, -1)\\)"
-            },
-            {
-              "explain": "Final answer: (8, -1). Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\((8, -1)\\)"
+              "explain": "Check: \\(N\\) lies between \\(C\\) and \\(D\\) (\\(x\\) between 7 and 9, \\(y\\) between \\(-3\\) and 1). \\((16, -2)\\) forgets to halve.",
+              "work": "\\(N=(8, -1)\\)"
             }
           ],
           "timeLimit": 90,
@@ -15221,31 +15211,26 @@
           "id": "y9-11f-q8c",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\), and \\(D(7, -3)\\). Answer the following sub-questions.\nc) Find the gradient of \\(MN\\).",
+          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\) and \\(D(7, -3)\\). \\(M\\) is the midpoint of \\(AB\\) and \\(N\\) is the midpoint of \\(CD\\). Find the gradient of \\(MN\\).",
           "options": [
-            "\\(-0.5\\)",
-            "\\(-1.5\\)",
-            "\\(-2.5\\)",
-            "\\(1.5\\)"
+            "\\(-\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(-\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{2}{3}\\)"
           ],
-          "answer": 1,
-          "solution": "The correct answer is \\(-1.5\\).",
+          "answer": 0,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for The equation of a line using the gradient and a point: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(m = \\frac{-1 - 5}{8 - 4} = -1.5\\)"
+              "explain": "Find both midpoints first.",
+              "work": "\\(M=\\left(\\dfrac{2+6}{2},\\dfrac{3+7}{2}\\right)=(4, 5),\\quad N=\\left(\\dfrac{9+7}{2},\\dfrac{1-3}{2}\\right)=(8, -1)\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Gradient is rise over run: \\(\\dfrac{y_N-y_M}{x_N-x_M}\\).",
+              "work": "\\(m=\\dfrac{-1-5}{8-4}\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(-1.5\\)"
-            },
-            {
-              "explain": "Final answer: -1.5. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(-1.5\\)"
+              "explain": "Simplify. Inverting rise and run gives \\(-\\dfrac{2}{3}\\); a sign slip gives \\(\\dfrac{3}{2}\\). The line goes down to the right, so the gradient is negative.",
+              "work": "\\(m=\\dfrac{-6}{4}=-\\dfrac{3}{2}\\)"
             }
           ],
           "timeLimit": 90,
@@ -15255,31 +15240,30 @@
           "id": "y9-11f-q8d",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\), and \\(D(7, -3)\\). Answer the following sub-questions.\nd) Find the equation of the line \\(MN\\).",
+          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\) and \\(D(7, -3)\\). \\(M\\) is the midpoint of \\(AB\\) and \\(N\\) is the midpoint of \\(CD\\). Find the equation of the line \\(MN\\).",
           "options": [
-            "\\(\\dfrac{13}{6}\\)",
-            "\\(y = -3/2x + 11\\)",
-            "\\(y = -3/2x + 11 + 1\\)",
-            "\\(y = -3/3x + 11\\)"
+            "\\(y=-\\dfrac{3}{2}x+11\\)",
+            "\\(y=-\\dfrac{3}{2}x+5\\)",
+            "\\(y=\\dfrac{3}{2}x-1\\)",
+            "\\(y=-\\dfrac{2}{3}x+\\dfrac{23}{3}\\)"
           ],
-          "answer": 1,
-          "solution": "The correct answer is \\(y = -3/2x + 11\\).",
+          "answer": 0,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for The equation of a line using the gradient and a point: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(y - 5 = -\\frac{3}{2}(x - 4) \\implies y = -\\frac{3}{2}x + 11\\)"
+              "explain": "Find \\(M\\) and \\(N\\), then the gradient.",
+              "work": "\\(M(4, 5),\\ N(8, -1),\\ m=\\dfrac{-1-5}{8-4}=-\\dfrac{3}{2}\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Use point-gradient form with \\(M(4, 5)\\).",
+              "work": "\\(y-5=-\\dfrac{3}{2}(x-4)\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(y = -3/2x + 11\\)"
+              "explain": "Expand and make \\(y\\) the subject.",
+              "work": "\\(y-5=-\\dfrac{3}{2}x+6 \\implies y=-\\dfrac{3}{2}x+11\\)"
             },
             {
-              "explain": "Final answer: y = -3/2x + 11. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(y = -3/2x + 11\\)"
+              "explain": "Check with \\(N(8, -1)\\): \\(-\\dfrac{3}{2}(8)+11=-1\\). Using \\(5\\) as the intercept would ignore the \\(+6\\) from expanding.",
+              "work": "\\(y=-\\dfrac{3}{2}x+11\\)"
             }
           ],
           "timeLimit": 90,
@@ -15289,31 +15273,26 @@
           "id": "y9-11f-q8e",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\), and \\(D(7, -3)\\). Answer the following sub-questions.\ne) Find the coordinates of \\(P\\), the midpoint of \\(AC\\).",
+          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\) and \\(D(7, -3)\\). Find the coordinates of \\(P\\), the midpoint of \\(AC\\).",
           "options": [
             "\\((5.5, 2)\\)",
-            "\\((5.5, 2) + 1\\)",
-            "\\((5.5, 3)\\)",
-            "\\(\\dfrac{13}{6}\\)"
+            "\\((11, 4)\\)",
+            "\\((3.5, -1)\\)",
+            "\\((2, 5.5)\\)"
           ],
           "answer": 0,
-          "solution": "The correct answer is \\((5.5, 2)\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for The equation of a line using the gradient and a point: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(P = \\left(\\frac{2+9}{2}, \\frac{3+1}{2}\\right) = (5.5, 2)\\)"
+              "explain": "Average the coordinates of \\(A(2, 3)\\) and \\(C(9, 1)\\).",
+              "work": "\\(P=\\left(\\dfrac{2+9}{2},\\dfrac{3+1}{2}\\right)\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Simplify each coordinate.",
+              "work": "\\(P=\\left(\\dfrac{11}{2},\\dfrac{4}{2}\\right)=(5.5, 2)\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\((5.5, 2)\\)"
-            },
-            {
-              "explain": "Final answer: (5.5, 2). Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\((5.5, 2)\\)"
+              "explain": "Not halving gives \\((11, 4)\\); subtracting gives \\((3.5, -1)\\); swapping \\(x\\) and \\(y\\) gives \\((2, 5.5)\\).",
+              "work": "\\(P=(5.5, 2)\\)"
             }
           ],
           "timeLimit": 90,
@@ -15323,31 +15302,30 @@
           "id": "y9-11f-q8f",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\), and \\(D(7, -3)\\). Answer the following sub-questions.\nf) Find the equation of the line that passes through \\(P\\) with gradient 3.",
+          "stem": "The quadrilateral \\(ABCD\\) has vertices \\(A(2, 3)\\), \\(B(6, 7)\\), \\(C(9, 1)\\) and \\(D(7, -3)\\). \\(P\\) is the midpoint of \\(AC\\). Find the equation of the line through \\(P\\) with gradient \\(3\\).",
           "options": [
-            "\\(\\dfrac{12}{5}\\)",
-            "\\(\\dfrac{13}{6}\\)",
-            "\\(y = 3x - 14.5\\)",
-            "\\(y = 3x - 14.5 + 1\\)"
+            "\\(y=3x-14.5\\)",
+            "\\(y=3x-16.5\\)",
+            "\\(y=3x+18.5\\)",
+            "\\(y=3x+2\\)"
           ],
-          "answer": 2,
-          "solution": "The correct answer is \\(y = 3x - 14.5\\).",
+          "answer": 0,
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for The equation of a line using the gradient and a point: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "\\(y - 2 = 3(x - 5.5) \\implies y = 3x - 14.5\\)"
+              "explain": "Find \\(P\\), the midpoint of \\(A(2, 3)\\) and \\(C(9, 1)\\).",
+              "work": "\\(P=\\left(\\dfrac{2+9}{2},\\dfrac{3+1}{2}\\right)=(5.5, 2)\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Use point-gradient form with \\(m=3\\) through \\(P(5.5, 2)\\).",
+              "work": "\\(y-2=3(x-5.5)\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(y = 3x - 14.5\\)"
+              "explain": "Expand, then move the \\(-2\\) across: \\(-16.5+2=-14.5\\). Forgetting the \\(+2\\) gives \\(-16.5\\).",
+              "work": "\\(y=3x-16.5+2=3x-14.5\\)"
             },
             {
-              "explain": "Final answer: y = 3x - 14.5. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(y = 3x - 14.5\\)"
+              "explain": "Check: \\(3(5.5)-14.5=2\\), so the line passes through \\(P\\).",
+              "work": "\\(y=3x-14.5\\)"
             }
           ],
           "timeLimit": 90,
@@ -15917,15 +15895,15 @@
               "steps": [
                 {
                   "explain": "State the midpoint formula.",
-                  "work": "M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)"
+                  "work": "\\(M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute the coordinates of $A(2, 3)$ and $B(6, 7)$.",
-                  "work": "M = \\left(\\frac{2 + 6}{2}, \\frac{3 + 7}{2}\\right)"
+                  "explain": "Substitute the coordinates of \\(A(2, 3)\\) and \\(B(6, 7)\\).",
+                  "work": "\\(M = \\left(\\dfrac{2 + 6}{2}, \\dfrac{3 + 7}{2}\\right)\\)"
                 },
                 {
                   "explain": "Simplify to find the coordinates.",
-                  "work": "M = \\left(\\frac{8}{2}, \\frac{10}{2}\\right) \\\\ M = (4, 5)"
+                  "work": "\\(M = \\left(\\dfrac{8}{2}, \\dfrac{10}{2}\\right) \\;\\Rightarrow\\; M = (4, 5)\\)"
                 }
               ],
               "xp": 2
@@ -15944,15 +15922,15 @@
               "steps": [
                 {
                   "explain": "State the midpoint formula.",
-                  "work": "N = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)"
+                  "work": "\\(N = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute the coordinates of $C(9, 1)$ and $D(7, -3)$.",
-                  "work": "N = \\left(\\frac{9 + 7}{2}, \\frac{1 + (-3)}{2}\\right)"
+                  "explain": "Substitute the coordinates of \\(C(9, 1)\\) and \\(D(7, -3)\\).",
+                  "work": "\\(N = \\left(\\dfrac{9 + 7}{2}, \\dfrac{1 + (-3)}{2}\\right)\\)"
                 },
                 {
                   "explain": "Simplify to find the coordinates.",
-                  "work": "N = \\left(\\frac{16}{2}, \\frac{-2}{2}\\right) \\\\ N = (8, -1)"
+                  "work": "\\(N = \\left(\\dfrac{16}{2}, \\dfrac{-2}{2}\\right) \\;\\Rightarrow\\; N = (8, -1)\\)"
                 }
               ],
               "xp": 2
@@ -15971,15 +15949,15 @@
               "steps": [
                 {
                   "explain": "State the gradient formula.",
-                  "work": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+                  "work": "\\(m = \\dfrac{y_2 - y_1}{x_2 - x_1}\\)"
                 },
                 {
-                  "explain": "Substitute the coordinates of $M(4, 5)$ and $N(8, -1)$.",
-                  "work": "m = \\frac{-1 - 5}{8 - 4}"
+                  "explain": "Substitute the coordinates of \\(M(4, 5)\\) and \\(N(8, -1)\\).",
+                  "work": "\\(m = \\dfrac{-1 - 5}{8 - 4}\\)"
                 },
                 {
                   "explain": "Simplify to find the gradient.",
-                  "work": "m = \\frac{-6}{4} = -1.5"
+                  "work": "\\(m = \\dfrac{-6}{4} = -1.5\\)"
                 }
               ],
               "xp": 2
@@ -15989,24 +15967,24 @@
               "type": "mc",
               "stem": "d) Find the equation of the line \\(MN\\).",
               "options": [
-                "\\(y = -\\frac{1}{2}x + 7\\)",
-                "\\(y = \\frac{3}{2}x + 5\\)",
+                "\\(y = -\\dfrac{1}{2}x + 7\\)",
+                "\\(y = \\dfrac{3}{2}x + 5\\)",
                 "\\(y = -2x + 9\\)",
-                "\\(y = -\\frac{3}{2}x + 11\\)"
+                "\\(y = -\\dfrac{3}{2}x + 11\\)"
               ],
               "answer": 3,
               "steps": [
                 {
                   "explain": "State the point-gradient formula.",
-                  "work": "y - y_1 = m(x - x_1)"
+                  "work": "\\(y - y_1 = m(x - x_1)\\)"
                 },
                 {
-                  "explain": "Substitute $m = -\\frac{3}{2}$ and the coordinates of point $M(4, 5)$.",
-                  "work": "y - 5 = -\\frac{3}{2}(x - 4)"
+                  "explain": "Substitute \\(m = -\\dfrac{3}{2}\\) and the coordinates of point \\(M(4, 5)\\).",
+                  "work": "\\(y - 5 = -\\dfrac{3}{2}(x - 4)\\)"
                 },
                 {
                   "explain": "Expand and rearrange.",
-                  "work": "y - 5 = -\\frac{3}{2}x + 6 \\\\ y = -\\frac{3}{2}x + 11"
+                  "work": "\\(y - 5 = -\\dfrac{3}{2}x + 6 \\;\\Rightarrow\\; y = -\\dfrac{3}{2}x + 11\\)"
                 }
               ],
               "xp": 2
@@ -16025,15 +16003,15 @@
               "steps": [
                 {
                   "explain": "State the midpoint formula.",
-                  "work": "P = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)"
+                  "work": "\\(P = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute the coordinates of $A(2, 3)$ and $C(9, 1)$.",
-                  "work": "P = \\left(\\frac{2 + 9}{2}, \\frac{3 + 1}{2}\\right)"
+                  "explain": "Substitute the coordinates of \\(A(2, 3)\\) and \\(C(9, 1)\\).",
+                  "work": "\\(P = \\left(\\dfrac{2 + 9}{2}, \\dfrac{3 + 1}{2}\\right)\\)"
                 },
                 {
                   "explain": "Simplify to find the coordinates.",
-                  "work": "P = \\left(\\frac{11}{2}, \\frac{4}{2}\\right) \\\\ P = (5.5, 2)"
+                  "work": "\\(P = \\left(\\dfrac{11}{2}, \\dfrac{4}{2}\\right) \\;\\Rightarrow\\; P = (5.5, 2)\\)"
                 }
               ],
               "xp": 2
@@ -16052,15 +16030,15 @@
               "steps": [
                 {
                   "explain": "State the point-gradient formula.",
-                  "work": "y - y_1 = m(x - x_1)"
+                  "work": "\\(y - y_1 = m(x - x_1)\\)"
                 },
                 {
-                  "explain": "Substitute $m = 3$ and the coordinates of point $P(5.5, 2)$.",
-                  "work": "y - 2 = 3(x - 5.5)"
+                  "explain": "Substitute \\(m = 3\\) and the coordinates of point \\(P(5.5, 2)\\).",
+                  "work": "\\(y - 2 = 3(x - 5.5)\\)"
                 },
                 {
                   "explain": "Expand and rearrange.",
-                  "work": "y - 2 = 3x - 16.5 \\\\ y = 3x - 14.5"
+                  "work": "\\(y - 2 = 3x - 16.5 \\;\\Rightarrow\\; y = 3x - 14.5\\)"
                 }
               ],
               "xp": 2

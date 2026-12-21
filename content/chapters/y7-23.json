@@ -6595,21 +6595,25 @@
           "stem": "Simplify \\(-v+3u+v+6u\\) by collecting like terms.",
           "difficulty": "easy",
           "options": [
-            "\\(9 u\\)",
-            "\\(9 u + 1\\)",
-            "\\(9 u - 1\\)",
-            "\\(- 9 u\\)"
+            "\\(9u\\)",
+            "\\(9u+2v\\)",
+            "\\(9u-2v\\)",
+            "\\(9uv\\)"
           ],
           "answer": 0,
           "hint": "Group the terms with matching variable parts, then add their coefficients.",
           "steps": [
             {
-              "explain": "Group terms that have identical variables and powers.",
-              "work": "\\((9 u)\\)"
+              "explain": "Like terms have exactly the same letter part. Here the \\(v\\) terms are \\(-v\\) and \\(+v\\), and the \\(u\\) terms are \\(3u\\) and \\(6u\\).",
+              "work": "\\(-v+3u+v+6u=(3u+6u)+(-v+v)\\)"
             },
             {
-              "explain": "Add the coefficients in each group and keep unlike terms separate.",
-              "work": "\\(9 u\\)"
+              "explain": "Add the coefficients of each group. \\(-v+v=0\\), because \\(-1+1=0\\).",
+              "work": "\\(3u+6u=9u,\\quad -v+v=0\\)"
+            },
+            {
+              "explain": "Combine. A common slip is to treat \\(-v+v\\) as \\(-2v\\) or \\(+2v\\); unlike terms such as \\(u\\) and \\(v\\) can never be multiplied together into \\(uv\\).",
+              "work": "\\(9u+0=9u\\)"
             }
           ],
           "timeLimit": 60,
