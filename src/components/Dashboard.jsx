@@ -25,6 +25,7 @@ import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
 import { upcomingExams, formatExamDate, formatExamTime } from '../utils/examCountdown';
 import { keyDatesFor } from '../utils/nswKeyDates';
+import TestScoresChart from './TestScoresChart';
 import { formatDay } from '../utils/examDates';
 import { seedLeaderboardFromExistingData } from '../services/leaderboardService';
 import JourneyMapSnapshot from './JourneyMapSnapshot';
@@ -861,6 +862,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
             </div>
           );
         })()}
+
+        {!isAdmin && <TestScoresChart scores={profile?.testScores} />}
 
         {isAdmin && (
           <AdminDashboard
