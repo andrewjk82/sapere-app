@@ -3900,6 +3900,125 @@
           "answer": "Let \\(x=2\\tan\\theta\\): \\(dx=2\\sec^2\\theta\\,d\\theta\\), \\(x^2+4=4\\sec^2\\theta\\), limits \\(0\\to\\dfrac{\\pi}{4}\\). The integrand becomes \\(\\dfrac{2\\sec^2\\theta}{128\\sec^7\\theta}=\\dfrac{1}{64}\\cos^5\\theta\\).",
           "solution": "Let \\(x=2\\tan\\theta\\): \\(dx=2\\sec^2\\theta\\,d\\theta\\), \\(x^2+4=4\\sec^2\\theta\\), limits \\(0\\to\\dfrac{\\pi}{4}\\). The integrand becomes \\(\\dfrac{2\\sec^2\\theta}{128\\sec^7\\theta}=\\dfrac{1}{64}\\cos^5\\theta\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Which of the following is a primitive of \\(\\dfrac{\\sec^2x}{\\tan^3x}\\)?",
+          "hint": "Notice that \\(\\sec^2x\\) is the derivative of \\(\\tan x\\). Let \\(u=\\tan x\\) and rewrite the whole integral in terms of \\(u\\).",
+          "steps": [
+            {
+              "explain": "A primitive is another word for the indefinite integral, so we need \\(\\int\\dfrac{\\sec^2x}{\\tan^3x}\\,dx\\). The top is the derivative of \\(\\tan x\\), which is a sign to substitute \\(u=\\tan x\\).",
+              "work": "\\(u=\\tan x\\ \\Rightarrow\\ \\dfrac{du}{dx}=\\sec^2x\\ \\Rightarrow\\ du=\\sec^2x\\,dx\\)"
+            },
+            {
+              "explain": "Replace \\(\\tan x\\) by \\(u\\) and \\(\\sec^2x\\,dx\\) by \\(du\\).",
+              "work": "\\(\\int\\dfrac{\\sec^2x}{\\tan^3x}\\,dx=\\int\\dfrac{1}{u^3}\\,du=\\int u^{-3}\\,du\\)"
+            },
+            {
+              "explain": "Integrate by adding 1 to the power and dividing by the new power: \\(\\int u^{n}\\,du=\\dfrac{u^{n+1}}{n+1}\\) with \\(n=-3\\).",
+              "work": "\\(\\int u^{-3}\\,du=\\dfrac{u^{-2}}{-2}+C=-\\dfrac{1}{2u^{2}}+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=\\tan x\\).",
+              "work": "\\(-\\dfrac{1}{2\\tan^2x}+C\\)"
+            },
+            {
+              "explain": "Use \\(\\dfrac{1}{\\tan x}=\\cot x\\) to match the options.",
+              "work": "\\(-\\dfrac{1}{2\\tan^2x}=-\\dfrac{1}{2}\\left(\\dfrac{1}{\\tan x}\\right)^2=-\\dfrac{1}{2}\\cot^2x\\)"
+            },
+            {
+              "explain": "Check by differentiating \\(-\\dfrac{1}{2}\\cot^2x\\) (chain rule, and \\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\)). The result must be the original integrand.",
+              "work": "\\(\\dfrac{d}{dx}\\left(-\\dfrac{1}{2}\\cot^2x\\right)=-\\cot x\\cdot(-\\csc^2x)=\\cot x\\csc^2x\\)\n\\(=\\dfrac{\\cos x}{\\sin x}\\cdot\\dfrac{1}{\\sin^2x}=\\dfrac{\\cos x}{\\sin^3x}=\\dfrac{\\sec^2x}{\\tan^3x}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has the wrong sign: \\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}\\cot^2x\\right)=-\\dfrac{\\cos x}{\\sin^3x}\\).\nC and D have the power \\(\\cot^4x\\), but \\(\\int u^{-3}\\,du\\) gives \\(u^{-2}\\), which is \\(\\cot^2x\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "2"
+          },
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "A primitive is an antiderivative: you can always check it by differentiating."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{2}\\cot^2x\\)",
+            "\\(-\\dfrac{1}{2}\\cot^2x\\)",
+            "\\(\\dfrac{1}{4}\\cot^4x\\)",
+            "\\(-\\dfrac{1}{4}\\cot^4x\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(-\\dfrac{1}{2}\\cot^2x\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) Evaluate \\(\\int_0^3 u\\sqrt{u+1}\\,du\\).",
+          "hint": "Let \\(w=u+1\\) so the square root becomes \\(\\sqrt{w}\\) and \\(u\\) becomes \\(w-1\\). Change the limits too. Then expand and integrate powers of \\(w\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(w=u+1\\) (so \\(u=w-1\\) and \\(dw=du\\)). Change the limits: when \\(u=0\\), \\(w=1\\); when \\(u=3\\), \\(w=4\\).",
+              "work": "\\(w=u+1,\\quad u=w-1,\\quad du=dw\\)\n\\(u=0\\Rightarrow w=1,\\qquad u=3\\Rightarrow w=4\\)"
+            },
+            {
+              "explain": "Rewrite the integral in terms of \\(w\\).",
+              "work": "\\(\\int_0^3u\\sqrt{u+1}\\,du=\\int_1^4(w-1)\\sqrt{w}\\,dw\\)"
+            },
+            {
+              "explain": "Expand: \\(\\sqrt{w}=w^{\\frac{1}{2}}\\), so \\((w-1)w^{\\frac{1}{2}}=w^{\\frac{3}{2}}-w^{\\frac{1}{2}}\\).",
+              "work": "\\(=\\int_1^4\\left(w^{\\frac{3}{2}}-w^{\\frac{1}{2}}\\right)dw\\)"
+            },
+            {
+              "explain": "Integrate each power (add 1 to the power, divide by the new power).",
+              "work": "\\(=\\left[\\dfrac{2}{5}w^{\\frac{5}{2}}-\\dfrac{2}{3}w^{\\frac{3}{2}}\\right]_1^4\\)"
+            },
+            {
+              "explain": "Substitute the limits. Note \\(4^{\frac{5}{2}}=32\\) and \\(4^{\frac{3}{2}}=8\\).",
+              "work": "\\(\\text{upper }(w=4):\\ \\dfrac{2}{5}(32)-\\dfrac{2}{3}(8)=\\dfrac{64}{5}-\\dfrac{16}{3}\\)\n\\(\\text{lower }(w=1):\\ \\dfrac{2}{5}-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Subtract (upper minus lower) using a common denominator of 15.",
+              "work": "\\(\\left(\\dfrac{64}{5}-\\dfrac{16}{3}\\right)-\\left(\\dfrac{2}{5}-\\dfrac{2}{3}\\right)=\\dfrac{62}{5}-\\dfrac{14}{3}\\)\n\\(=\\dfrac{186}{15}-\\dfrac{70}{15}=\\dfrac{116}{15}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"175.0\" x2=\"279.4\" y2=\"175.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,175.0 278.0,177.8 278.0,172.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"40.0\" y2=\"19.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,14.0 42.8,21.0 37.2,21.0\" fill=\"#475569\"/><polygon points=\"40.0,175.0 40.0,175.0 43.6,174.1 47.2,173.2 50.8,172.3 54.4,171.3 58.0,170.2 61.6,169.2 65.2,168.1 68.8,167.0 72.4,165.8 76.0,164.6 79.6,163.4 83.2,162.1 86.8,160.8 90.4,159.5 94.0,158.1 97.6,156.8 101.2,155.3 104.8,153.9 108.4,152.4 112.0,151.0 115.6,149.4 119.2,147.9 122.8,146.3 126.4,144.7 130.0,143.1 133.6,141.5 137.2,139.8 140.8,138.1 144.4,136.4 148.0,134.7 151.6,132.9 155.2,131.1 158.8,129.3 162.4,127.5 166.0,125.7 169.6,123.8 173.2,121.9 176.8,120.0 180.4,118.1 184.0,116.1 187.6,114.1 191.2,112.1 194.8,110.1 198.4,108.1 202.0,106.0 205.6,104.0 209.2,101.9 212.8,99.8 216.4,97.6 220.0,95.5 223.6,93.3 227.2,91.1 230.8,88.9 234.4,86.7 238.0,84.5 241.6,82.2 245.2,79.9 248.8,77.6 252.4,75.3 256.0,73.0 256.0,175.0\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"40.0,175.0 42.7,174.4 45.4,173.7 48.1,173.0 50.8,172.3 53.5,171.5 56.2,170.8 58.9,170.0 61.6,169.2 64.3,168.4 67.0,167.5 69.7,166.7 72.4,165.8 75.1,164.9 77.8,164.0 80.5,163.0 83.2,162.1 85.9,161.1 88.6,160.1 91.3,159.1 94.0,158.1 96.7,157.1 99.4,156.1 102.1,155.0 104.8,153.9 107.5,152.8 110.2,151.7 112.9,150.6 115.6,149.4 118.3,148.3 121.0,147.1 123.7,145.9 126.4,144.7 129.1,143.5 131.8,142.3 134.5,141.1 137.2,139.8 139.9,138.6 142.6,137.3 145.3,136.0 148.0,134.7 150.7,133.4 153.4,132.0 156.1,130.7 158.8,129.3 161.5,128.0 164.2,126.6 166.9,125.2 169.6,123.8 172.3,122.4 175.0,121.0 177.7,119.5 180.4,118.1 183.1,116.6 185.8,115.1 188.5,113.6 191.2,112.1 193.9,110.6 196.6,109.1 199.3,107.6 202.0,106.0 204.7,104.5 207.4,102.9 210.1,101.4 212.8,99.8 215.5,98.2 218.2,96.6 220.9,94.9 223.6,93.3 226.3,91.7 229.0,90.0 231.7,88.4 234.4,86.7 237.1,85.0 239.8,83.3 242.5,81.6 245.2,79.9 247.9,78.2 250.6,76.5 253.3,74.7 256.0,73.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"175.0\" x2=\"112.0\" y2=\"179.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"184.0\" y1=\"175.0\" x2=\"184.0\" y2=\"179.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"256.0\" y1=\"175.0\" x2=\"256.0\" y2=\"179.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"256.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"252.0\" y=\"65.0\" text-anchor=\"end\" fill=\"#2563eb\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = u√(u+1)</text><text x=\"176.8\" y=\"163.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 116/15</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(\\dfrac{62}{5}\\)) is only the first pair of terms; the \\(\\dfrac{14}{3}\\) was not subtracted.\nC (\\(\\dfrac{58}{15}\\)) is half of the correct answer (a missing factor of 2).\nD (\\(\\dfrac{14}{3}\\)) is the second pair of terms alone."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "13b"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Substitute w = u + 1, change the limits, expand, then integrate."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{116}{15}\\)",
+            "\\(\\dfrac{62}{5}\\)",
+            "\\(\\dfrac{58}{15}\\)",
+            "\\(\\dfrac{14}{3}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{116}{15}\\)"
         }
       ]
     },
@@ -6296,6 +6415,168 @@
           "answer": "Right side: \\(\\dfrac{1}{2a}\\left(\\dfrac{(a-b)+(a+b)}{(a+b)(a-b)}\\right)=\\dfrac{1}{2a}\\cdot\\dfrac{2a}{a^2-b^2}=\\dfrac{1}{a^2-b^2}\\) = left side.",
           "solution": "Right side: \\(\\dfrac{1}{2a}\\left(\\dfrac{(a-b)+(a+b)}{(a+b)(a-b)}\\right)=\\dfrac{1}{2a}\\cdot\\dfrac{2a}{a^2-b^2}=\\dfrac{1}{a^2-b^2}\\) = left side.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "If \\(\\dfrac{5}{(2x+1)(2-x)}=\\dfrac{A}{2x+1}+\\dfrac{B}{2-x}\\), then \\(A\\) and \\(B\\) have values of:",
+          "hint": "Multiply both sides by \\((2x+1)(2-x)\\) to clear the denominators. Then choose values of \\(x\\) that make one bracket zero, so one letter disappears.",
+          "steps": [
+            {
+              "explain": "Multiply both sides by the common denominator \\((2x+1)(2-x)\\). Each fraction loses its denominator.",
+              "work": "\\(5=A(2-x)+B(2x+1)\\)"
+            },
+            {
+              "explain": "Put \\(x=2\\) (this makes \\(2-x=0\\), so the \\(A\\) term disappears) to find \\(B\\).",
+              "work": "\\(5=A(0)+B(2\\cdot2+1)=5B\\)\n\\(B=1\\)"
+            },
+            {
+              "explain": "Put \\(x=-\\dfrac{1}{2}\\) (this makes \\(2x+1=0\\), so the \\(B\\) term disappears) to find \\(A\\).",
+              "work": "\\(5=A\\left(2+\\dfrac{1}{2}\\right)+B(0)=\\dfrac{5}{2}A\\)\n\\(A=2\\)"
+            },
+            {
+              "explain": "Check with another value, for example \\(x=0\\): the left side \\(5\\) must equal \\(2A+B\\).",
+              "work": "\\(2A+B=2(2)+1=5\\ \\checkmark\\)"
+            },
+            {
+              "explain": "So \\(A=2\\) and \\(B=1\\), which is option D.",
+              "work": "\\(\\dfrac{5}{(2x+1)(2-x)}=\\dfrac{2}{2x+1}+\\dfrac{1}{2-x}\\)"
+            },
+            {
+              "explain": "Why not the other options? Test them in \\(2A+B=5\\) (from \\(x=0\\)).",
+              "work": "A: \\(2(-1)+2=0\\neq5\\).   B: \\(2(1)+(-2)=0\\neq5\\).   C: \\(2(2)+(-1)=3\\neq5\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "6"
+          },
+          "keyPoints": [
+            {
+              "text": "values of",
+              "note": "Clear the denominators first, then substitute the values of x that make one bracket zero."
+            }
+          ],
+          "options": [
+            "\\(A=-1,\\ B=2\\)",
+            "\\(A=1,\\ B=-2\\)",
+            "\\(A=2,\\ B=-1\\)",
+            "\\(A=2,\\ B=1\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(A=2,\\ B=1\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q12ai",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a)(i) Find the numbers \\(A,B\\) and \\(C\\) such that:\n\n\\(\\dfrac{1-x}{(1+x)(1+x^2)}\\equiv\\dfrac{A}{1+x}+\\dfrac{Bx+C}{1+x^2}\\).",
+          "hint": "Multiply both sides by \\((1+x)(1+x^2)\\). Put \\(x=-1\\) to find \\(A\\) straight away, then compare coefficients (or use other values of \\(x\\)) to find \\(B\\) and \\(C\\).",
+          "steps": [
+            {
+              "explain": "Multiply both sides of the identity by the common denominator \\((1+x)(1+x^2)\\) to clear every fraction.",
+              "work": "\\(1-x\\equiv A\\left(1+x^2\\right)+(Bx+C)(1+x)\\)"
+            },
+            {
+              "explain": "Put \\(x=-1\\): the bracket \\((1+x)\\) becomes zero, so the \\(B\\) and \\(C\\) terms disappear.",
+              "work": "\\(1-(-1)=A\\left(1+1\\right)+0\\)\n\\(2=2A\\ \\Rightarrow\\ A=1\\)"
+            },
+            {
+              "explain": "Put \\(x=0\\) (this makes the \\(Bx\\) term vanish) and use \\(A=1\\).",
+              "work": "\\(1-0=A(1)+C(1)\\)\n\\(1=1+C\\ \\Rightarrow\\ C=0\\)"
+            },
+            {
+              "explain": "Put \\(x=1\\) and use \\(A=1\\), \\(C=0\\) to find \\(B\\).",
+              "work": "\\(1-1=A(2)+(B+0)(2)\\)\n\\(0=2+2B\\ \\Rightarrow\\ B=-1\\)"
+            },
+            {
+              "explain": "Check by comparing the \\(x^2\\) coefficients after expanding: the right side is \\(A+Ax^2+Bx+Bx^2+C+Cx\\), whose \\(x^2\\) coefficient is \\(A+B=1-1=0\\) (the left side has no \\(x^2\\) term).",
+              "work": "\\(A+B=0\\ \\checkmark\\)\n\\(\\text{Constants: }A+C=1+0=1\\ \\checkmark\\qquad x:\\ B+C=-1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "So \\(A=1,\\ B=-1,\\ C=0\\). Why not the other options? B has \\(B=1\\): then \\(A+B=2\\neq0\\).",
+              "work": "C has \\(C=1\\): then \\(A+C=2\\neq1\\).\nD has \\(A=2\\): the \\(x=-1\\) equation gives \\(2A=2\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "12ai"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the numbers",
+              "note": "Clear the denominators, then substitute x values that remove letters."
+            }
+          ],
+          "options": [
+            "\\(A=1,\\ B=-1,\\ C=0\\)",
+            "\\(A=1,\\ B=1,\\ C=0\\)",
+            "\\(A=1,\\ B=-1,\\ C=1\\)",
+            "\\(A=2,\\ B=-2,\\ C=0\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(A=1,\\ B=-1,\\ C=0\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q12aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a)(ii) It has been found that \\(\\dfrac{1-x}{(1+x)(1+x^2)}\\equiv\\dfrac{1}{1+x}-\\dfrac{x}{1+x^2}\\). Hence find the exact value of \\(\\int_0^1\\dfrac{1-x}{(1+x)(1+x^2)}\\,dx\\).",
+          "hint": "Integrate the two simpler fractions separately. The first is a log. For \\(\\dfrac{x}{1+x^2}\\) notice the top is half the derivative of the bottom (\\(\\dfrac{d}{dx}(1+x^2)=2x\\)).",
+          "steps": [
+            {
+              "explain": "Replace the integrand using the identity.",
+              "work": "\\(\\int_0^1\\dfrac{1-x}{(1+x)(1+x^2)}\\,dx=\\int_0^1\\dfrac{1}{1+x}\\,dx-\\int_0^1\\dfrac{x}{1+x^2}\\,dx\\)"
+            },
+            {
+              "explain": "First integral: \\(\\int\\dfrac{1}{1+x}\\,dx=\\ln|1+x|\\).",
+              "work": "\\(\\int_0^1\\dfrac{1}{1+x}\\,dx=\\Big[\\ln(1+x)\\Big]_0^1=\\ln2-\\ln1=\\ln2\\)"
+            },
+            {
+              "explain": "Second integral: write \\(\\dfrac{x}{1+x^2}=\\dfrac{1}{2}\\cdot\\dfrac{2x}{1+x^2}\\), where the top is the derivative of the bottom, so it integrates to \\(\\dfrac{1}{2}\\ln\\left(1+x^2\\right)\\).",
+              "work": "\\(\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\dfrac{1}{2}\\Big[\\ln\\left(1+x^2\\right)\\Big]_0^1=\\dfrac{1}{2}(\\ln2-\\ln1)=\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "Subtract the second from the first.",
+              "work": "\\(\\ln2-\\dfrac{1}{2}\\ln2=\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "So the exact value is \\(\\dfrac{1}{2}\\ln2\\) (also written \\(\\ln\\sqrt{2}\\)).",
+              "work": "\\(\\int_0^1\\dfrac{1-x}{(1+x)(1+x^2)}\\,dx=\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(\\ln2\\)) forgets the factor \\(\\dfrac{1}{2}\\) in the second integral.\nC (\\(\\dfrac{3}{2}\\ln2\\)) adds the second integral instead of subtracting it.\nD uses \\(\\tan^{-1}x\\), which is the integral of \\(\\dfrac{1}{1+x^2}\\), not of \\(\\dfrac{x}{1+x^2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "12aii"
+          },
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Split into two integrals and integrate each."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln 2\\)",
+            "\\(\\ln 2\\)",
+            "\\(\\dfrac{3}{2}\\ln 2\\)",
+            "\\(\\ln 2-\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{1}{2}\\ln 2\\)"
         }
       ]
     },
@@ -8006,6 +8287,67 @@
           ],
           "answer": 1,
           "solution": "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) Find \\(\\int\\dfrac{dx}{\\sqrt{6+4x-x^2}}\\).",
+          "hint": "A quadratic under a square root is a sign to complete the square. Rewrite \\(6+4x-x^2\\) as a number minus a perfect square, then use the standard integral for \\(\\dfrac{1}{\\sqrt{a^2-u^2}}\\).",
+          "steps": [
+            {
+              "explain": "The expression under the root is a quadratic with a negative \\(x^2\\). Complete the square: first take out the minus sign, then halve the coefficient of \\(x\\).",
+              "work": "\\(6+4x-x^2=-\\left(x^2-4x-6\\right)\\)\n\\(x^2-4x=(x-2)^2-4\\)"
+            },
+            {
+              "explain": "Substitute the completed square back and simplify.",
+              "work": "\\(6+4x-x^2=-\\left[(x-2)^2-4-6\\right]\\)\n\\(=-\\left[(x-2)^2-10\\right]=10-(x-2)^2\\)"
+            },
+            {
+              "explain": "Now the integral has the form \\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}\\) with \\(a=\\sqrt{10}\\) and \\(u=x-2\\). Because \\(du=dx\\) we can integrate straight away. (The triangle shows why: with \\(u=\\sqrt{10}\\sin\\theta\\) the third side is \\(\\sqrt{10-u^2}\\).)",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{10-(x-2)^2}}=\\int\\dfrac{du}{\\sqrt{10-u^2}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 206\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,170.0 250.0,170.0 250.0,60.0\" fill=\"#2563eb\" fill-opacity=\"0.1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"250.0,170.0 239.0,170.0 239.0,159.0 250.0,159.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M50.0,170.0 L86.0,170.0 A36,36 0 0 0 81.5,152.7 Z\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M86.0,170.0 A36,36 0 0 0 81.5,152.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"102.3\" y=\"160.6\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"15\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"50.0\" y1=\"170.0\" x2=\"250.0\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√10</text><line x1=\"250.0\" y1=\"170.0\" x2=\"250.0\" y2=\"60.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"274.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text><line x1=\"50.0\" y1=\"170.0\" x2=\"250.0\" y2=\"170.0\" stroke=\"#7c3aed\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(10 − u²)</text><text x=\"150.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u = √10 sin θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the standard integral \\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\left(\\dfrac{u}{a}\\right)+C\\) with \\(a=\\sqrt{10}\\).",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{10-u^2}}=\\sin^{-1}\\left(\\dfrac{u}{\\sqrt{10}}\\right)+C\\)"
+            },
+            {
+              "explain": "Put \\(u=x-2\\) back in.",
+              "work": "\\(\\sin^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\sin^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)=\\dfrac{1}{\\sqrt{10}}\\cdot\\dfrac{1}{\\sqrt{1-\\dfrac{(x-2)^2}{10}}}\\).",
+              "work": "\\(=\\dfrac{1}{\\sqrt{10}}\\cdot\\dfrac{\\sqrt{10}}{\\sqrt{10-(x-2)^2}}=\\dfrac{1}{\\sqrt{6+4x-x^2}}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B divides by \\(10\\) instead of \\(\\sqrt{10}\\): the standard form has \\(a\\), and \\(a=\\sqrt{10}\\).\nC has \\(x+2\\): completing the square gave \\((x-2)^2\\), so \\(u=x-2\\).\nD uses \\(\\tan^{-1}\\), which is the answer to \\(\\int\\dfrac{du}{a^2+u^2}\\) (a plus sign), not to a square root."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11a"
+          },
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Complete the square, then match a standard integral."
+            }
+          ],
+          "options": [
+            "\\(\\sin^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)+C\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{x-2}{10}\\right)+C\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{x+2}{\\sqrt{10}}\\right)+C\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\sin^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)+C\\)"
         }
       ]
     },
@@ -10966,6 +11308,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) Find \\(\\int\\cos^5x\\,dx\\).",
+          "hint": "Odd power of cosine: save one \\(\\cos x\\) for \\(du\\), and turn the other \\(\\cos^4x\\) into sines with \\(\\cos^2x=1-\\sin^2x\\). Then let \\(u=\\sin x\\).",
+          "steps": [
+            {
+              "explain": "The power of cosine is odd (5), so split off one factor of \\(\\cos x\\). The remaining even power \\(\\cos^4x=(\\cos^2x)^2\\) can be written using sines.",
+              "work": "\\(\\cos^5x=\\cos^4x\\cdot\\cos x=\\left(\\cos^2x\\right)^2\\cos x\\)"
+            },
+            {
+              "explain": "Use the identity \\(\\cos^2x=1-\\sin^2x\\).",
+              "work": "\\(\\cos^5x=\\left(1-\\sin^2x\\right)^2\\cos x\\)"
+            },
+            {
+              "explain": "Expand the square: \\((1-s)^2=1-2s+s^2\\) with \\(s=\\sin^2x\\).",
+              "work": "\\(\\left(1-\\sin^2x\\right)^2=1-2\\sin^2x+\\sin^4x\\)\n\\(\\int\\cos^5x\\,dx=\\int\\left(1-2\\sin^2x+\\sin^4x\\right)\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Substitute \\(u=\\sin x\\), so \\(du=\\cos x\\,dx\\) (this uses the saved factor).",
+              "work": "\\(\\int\\left(1-2u^2+u^4\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term: add 1 to the power and divide by it.",
+              "work": "\\(=u-\\dfrac{2}{3}u^3+\\dfrac{1}{5}u^5+C\\)"
+            },
+            {
+              "explain": "Put \\(u=\\sin x\\) back.",
+              "work": "\\(\\int\\cos^5x\\,dx=\\sin x-\\dfrac{2}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(+\\dfrac{2}{3}\\sin^3x\\): the middle term of \\(\\left(1-u^2\\right)^2\\) is \\(-2u^2\\) (minus).\nC treats \\(\\cos^5x\\) as a simple power: \\(\\int\\cos^nx\\,dx\\) is not \\(\\dfrac{\\cos^{n+1}x}{n+1}\\) (the derivative of \\(\\cos^6x\\) has an extra \\(-\\sin x\\)).\nD has the middle coefficient \\(\\dfrac{1}{3}\\): that comes from the wrong expansion \\((1-u^2)^2=1-u^2+u^4\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "14b"
+          },
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Odd power: save one factor, use the Pythagorean identity, then substitute u."
+            }
+          ],
+          "options": [
+            "\\(\\sin x-\\dfrac{2}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)",
+            "\\(\\sin x+\\dfrac{2}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)",
+            "\\(\\dfrac{1}{6}\\cos^6x+C\\)",
+            "\\(\\sin x-\\dfrac{1}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\sin x-\\dfrac{2}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)"
         }
       ]
     },
@@ -14585,6 +14985,251 @@
           "answer": "Find \\(I_1\\), then \\(I_3\\), then \\(I_5\\) with the reduction formula: \\(I_1=\\dfrac{1}{\\sqrt{2}}\\), \\(I_3=\\dfrac{5}{6}\\cdot\\dfrac{1}{\\sqrt{2}}\\), \\(I_5=\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}\\). So the integral is \\(\\dfrac{1}{64}\\cdot\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}=\\dfrac{43}{3840}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
           "solution": "Find \\(I_1\\), then \\(I_3\\), then \\(I_5\\) with the reduction formula: \\(I_1=\\dfrac{1}{\\sqrt{2}}\\), \\(I_3=\\dfrac{5}{6}\\cdot\\dfrac{1}{\\sqrt{2}}\\), \\(I_5=\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}\\). So the integral is \\(\\dfrac{1}{64}\\cdot\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}=\\dfrac{43}{3840}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q14di",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) Let \\(I_n=\\int_1^e x^3(\\ln x)^n\\,dx\\), where \\(n\\) is an integer \\(n\\ge0\\).\n\n(i) Show that \\(I_n=\\dfrac{e^4}{4}-\\dfrac{n}{4}I_{n-1}\\).",
+          "hint": "Integrate by parts. Choose \\(u=(\\ln x)^n\\) because differentiating it lowers the power of \\(\\ln x\\) by one, and \\(dv=x^3\\,dx\\) because it is easy to integrate.",
+          "steps": [
+            {
+              "explain": "Integration by parts is \\(\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=(\\ln x)^n\\) (it gets simpler when differentiated) and \\(dv=x^3\\,dx\\).",
+              "work": "\\(u=(\\ln x)^n\\ \\Rightarrow\\ du=n(\\ln x)^{n-1}\\cdot\\dfrac{1}{x}\\,dx\\)\n\\(dv=x^3\\,dx\\ \\Rightarrow\\ v=\\dfrac{x^4}{4}\\)"
+            },
+            {
+              "explain": "Substitute into the formula, keeping the limits 1 and \\(e\\) on the first part.",
+              "work": "\\(I_n=\\left[\\dfrac{x^4}{4}(\\ln x)^n\\right]_1^e-\\int_1^e\\dfrac{x^4}{4}\\cdot n(\\ln x)^{n-1}\\cdot\\dfrac{1}{x}\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the first part. At \\(x=e\\): \\(\\ln e=1\\), so it is \\(\\dfrac{e^4}{4}\\times1^n=\\dfrac{e^4}{4}\\). At \\(x=1\\): \\(\\ln1=0\\), so it is \\(0^n=0\\) (for \\(n\\ge1\\)).",
+              "work": "\\(\\left[\\dfrac{x^4}{4}(\\ln x)^n\\right]_1^e=\\dfrac{e^4}{4}-0=\\dfrac{e^4}{4}\\)"
+            },
+            {
+              "explain": "Simplify the integral: \\(\\dfrac{x^4}{4}\\cdot\\dfrac{1}{x}=\\dfrac{x^3}{4}\\), and take the constant \\(\\dfrac{n}{4}\\) outside.",
+              "work": "\\(\\int_1^e\\dfrac{x^4}{4}\\cdot n(\\ln x)^{n-1}\\cdot\\dfrac{1}{x}\\,dx=\\dfrac{n}{4}\\int_1^ex^3(\\ln x)^{n-1}\\,dx\\)"
+            },
+            {
+              "explain": "The remaining integral is exactly \\(I_{n-1}\\) (same integrand, one lower power).",
+              "work": "\\(\\dfrac{n}{4}\\int_1^ex^3(\\ln x)^{n-1}\\,dx=\\dfrac{n}{4}I_{n-1}\\)"
+            },
+            {
+              "explain": "Put the pieces together.",
+              "work": "\\(I_n=\\dfrac{e^4}{4}-\\dfrac{n}{4}I_{n-1}\\quad\\text{as required.}\\)\n(The formula links \\(I_n\\) to \\(I_{n-1}\\), so it is used for \\(n\\ge1\\).)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "14di"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Integration by parts with \\(u=(\\ln x)^n\\) and \\(dv=x^3\\,dx\\)."
+            }
+          ],
+          "answer": "Integrate by parts with \\(u=(\\ln x)^n\\) and \\(dv=x^3\\,dx\\). Then \\(I_n=\\left[\\dfrac{x^4}{4}(\\ln x)^n\\right]_1^e-\\int_1^e\\dfrac{x^4}{4}\\cdot\\dfrac{n(\\ln x)^{n-1}}{x}\\,dx=\\dfrac{e^4}{4}-\\dfrac{n}{4}I_{n-1}\\) (for \\(n\\ge1\\)).",
+          "solution": "Integrate by parts with \\(u=(\\ln x)^n\\) and \\(dv=x^3\\,dx\\). Then \\(I_n=\\left[\\dfrac{x^4}{4}(\\ln x)^n\\right]_1^e-\\int_1^e\\dfrac{x^4}{4}\\cdot\\dfrac{n(\\ln x)^{n-1}}{x}\\,dx=\\dfrac{e^4}{4}-\\dfrac{n}{4}I_{n-1}\\) (for \\(n\\ge1\\)).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q14dii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d)(ii) It has been shown that \\(I_n=\\dfrac{e^4}{4}-\\dfrac{n}{4}I_{n-1}\\), where \\(I_n=\\int_1^e x^3(\\ln x)^n\\,dx\\). Show that \\(I_2=\\dfrac{5e^4}{32}-\\dfrac{1}{32}\\).",
+          "hint": "Use the recurrence twice: \\(I_2\\) needs \\(I_1\\), and \\(I_1\\) needs \\(I_0\\). Find \\(I_0\\) directly, because \\((\\ln x)^0=1\\).",
+          "steps": [
+            {
+              "explain": "The formula gives \\(I_2\\) in terms of \\(I_1\\) (put \\(n=2\\)), and \\(I_1\\) in terms of \\(I_0\\) (put \\(n=1\\)). So start from the bottom: find \\(I_0\\).",
+              "work": "\\(I_2=\\dfrac{e^4}{4}-\\dfrac{2}{4}I_1,\\qquad I_1=\\dfrac{e^4}{4}-\\dfrac{1}{4}I_0\\)"
+            },
+            {
+              "explain": "Find \\(I_0\\): the integrand is \\(x^3(\\ln x)^0=x^3\\) (anything to the power 0 is 1).",
+              "work": "\\(I_0=\\int_1^ex^3\\,dx=\\left[\\dfrac{x^4}{4}\\right]_1^e=\\dfrac{e^4}{4}-\\dfrac{1}{4}=\\dfrac{e^4-1}{4}\\)"
+            },
+            {
+              "explain": "Find \\(I_1\\) using the recurrence with \\(n=1\\).",
+              "work": "\\(I_1=\\dfrac{e^4}{4}-\\dfrac{1}{4}\\cdot\\dfrac{e^4-1}{4}=\\dfrac{e^4}{4}-\\dfrac{e^4-1}{16}\\)\n\\(=\\dfrac{4e^4}{16}-\\dfrac{e^4-1}{16}=\\dfrac{3e^4+1}{16}\\)"
+            },
+            {
+              "explain": "Find \\(I_2\\) using the recurrence with \\(n=2\\) (the coefficient \\(\\dfrac{2}{4}=\\dfrac{1}{2}\\)).",
+              "work": "\\(I_2=\\dfrac{e^4}{4}-\\dfrac{1}{2}I_1=\\dfrac{e^4}{4}-\\dfrac{1}{2}\\cdot\\dfrac{3e^4+1}{16}=\\dfrac{e^4}{4}-\\dfrac{3e^4+1}{32}\\)"
+            },
+            {
+              "explain": "Common denominator 32: \\(\\dfrac{e^4}{4}=\\dfrac{8e^4}{32}\\).",
+              "work": "\\(I_2=\\dfrac{8e^4}{32}-\\dfrac{3e^4+1}{32}=\\dfrac{8e^4-3e^4-1}{32}=\\dfrac{5e^4-1}{32}\\)"
+            },
+            {
+              "explain": "Split the fraction to match the required form.",
+              "work": "\\(I_2=\\dfrac{5e^4}{32}-\\dfrac{1}{32}\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "14dii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use the recurrence twice, starting from I_0."
+            }
+          ],
+          "answer": "\\(I_0=\\dfrac{e^4-1}{4}\\), \\(I_1=\\dfrac{e^4}{4}-\\dfrac{1}{4}I_0=\\dfrac{3e^4+1}{16}\\), \\(I_2=\\dfrac{e^4}{4}-\\dfrac{1}{2}I_1=\\dfrac{5e^4-1}{32}=\\dfrac{5e^4}{32}-\\dfrac{1}{32}\\).",
+          "solution": "\\(I_0=\\dfrac{e^4-1}{4}\\), \\(I_1=\\dfrac{e^4}{4}-\\dfrac{1}{4}I_0=\\dfrac{3e^4+1}{16}\\), \\(I_2=\\dfrac{e^4}{4}-\\dfrac{1}{2}I_1=\\dfrac{5e^4-1}{32}=\\dfrac{5e^4}{32}-\\dfrac{1}{32}\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q16ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c) The function \\(F(p)\\) is defined as \\(F(p)=\\lim_{t\\to\\infty}\\int_0^t x^{p-1}e^{-x}\\,dx\\), for \\(p>0\\).\n\n(i) Show that \\(F(1)=1\\).",
+          "hint": "Put \\(p=1\\) into the definition; then \\(x^{p-1}=x^0=1\\). Integrate \\(e^{-x}\\) from 0 to \\(t\\), then let \\(t\\to\\infty\\).",
+          "steps": [
+            {
+              "explain": "Replace \\(p\\) by 1 in the definition. Since \\(x^{1-1}=x^0=1\\) the integrand becomes just \\(e^{-x}\\).",
+              "work": "\\(F(1)=\\lim_{t\\to\\infty}\\int_0^tx^{0}e^{-x}\\,dx=\\lim_{t\\to\\infty}\\int_0^te^{-x}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate: the integral of \\(e^{-x}\\) is \\(-e^{-x}\\).",
+              "work": "\\(\\int_0^te^{-x}\\,dx=\\left[-e^{-x}\\right]_0^t\\)"
+            },
+            {
+              "explain": "Substitute the limits (upper minus lower).",
+              "work": "\\(\\left[-e^{-x}\\right]_0^t=-e^{-t}-\\left(-e^{0}\\right)=1-e^{-t}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"150.0\" x2=\"284.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"290.0,150.0 283.0,152.8 283.0,147.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"172.0\" x2=\"40.0\" y2=\"25.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,20.0 42.8,27.0 37.2,27.0\" fill=\"#475569\"/><polygon points=\"40.0,150.0 40.0,50.0 43.7,57.1 47.3,63.6 51.0,69.7 54.7,75.4 58.3,80.7 62.0,85.6 65.7,90.2 69.3,94.4 73.0,98.3 76.7,102.0 80.3,105.4 84.0,108.5 87.7,111.5 91.3,114.2 95.0,116.7 98.7,119.1 102.3,121.3 106.0,123.3 109.7,125.2 113.3,126.9 117.0,128.6 120.7,130.1 124.3,131.5 128.0,132.8 131.7,134.0 135.3,135.1 139.0,136.2 142.7,137.2 146.3,138.1 150.0,138.9 153.7,139.7 157.3,140.4 161.0,141.1 164.7,141.7 168.3,142.3 172.0,142.9 175.7,143.4 179.3,143.8 183.0,144.3 186.7,144.7 190.3,145.1 194.0,145.4 197.7,145.7 201.3,146.0 205.0,146.3 208.7,146.6 212.3,146.8 216.0,147.0 219.7,147.2 223.3,147.4 227.0,147.6 230.7,147.8 234.3,147.9 238.0,148.1 241.7,148.2 245.3,148.4 249.0,148.5 252.7,148.6 256.3,148.7 260.0,148.8 260.0,150.0\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"40.0,50.0 43.1,55.9 46.1,61.5 49.2,66.8 52.2,71.7 55.3,76.4 58.4,80.8 61.4,84.9 64.5,88.7 67.6,92.4 70.6,95.8 73.7,99.0 76.8,102.0 79.8,104.9 82.9,107.6 85.9,110.1 89.0,112.5 92.1,114.7 95.1,116.8 98.2,118.8 101.2,120.6 104.3,122.4 107.4,124.0 110.4,125.6 113.5,127.0 116.6,128.4 119.6,129.7 122.7,130.9 125.8,132.0 128.8,133.1 131.9,134.1 134.9,135.0 138.0,135.9 141.1,136.8 144.1,137.5 147.2,138.3 150.2,139.0 153.3,139.6 156.4,140.2 159.4,140.8 162.5,141.4 165.6,141.9 168.6,142.4 171.7,142.8 174.8,143.2 177.8,143.6 180.9,144.0 183.9,144.4 187.0,144.7 190.1,145.0 193.1,145.3 196.2,145.6 199.2,145.9 202.3,146.1 205.4,146.3 208.4,146.6 211.5,146.8 214.6,147.0 217.6,147.1 220.7,147.3 223.8,147.5 226.8,147.6 229.9,147.8 232.9,147.9 236.0,148.0 239.1,148.1 242.1,148.2 245.2,148.3 248.3,148.4 251.3,148.5 254.4,148.6 257.4,148.7 260.5,148.8 263.6,148.9 266.6,148.9 269.7,149.0 272.8,149.0 275.8,149.1 278.9,149.2 281.9,149.2 285.0,149.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"150.0\" x2=\"260.0\" y2=\"148.8\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"34.0\" y=\"54.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"135.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 1 − e⁻ᵗ → 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the limit. As \\(t\\to\\infty\\), \\(e^{-t}\\) gets closer and closer to 0 (the shaded area is \\(1-e^{-t}\\) and approaches 1).",
+              "work": "\\(F(1)=\\lim_{t\\to\\infty}\\left(1-e^{-t}\\right)=1-0=1\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "16ci"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Put \\(p=1\\), integrate \\(e^{-x}\\), then take the limit."
+            }
+          ],
+          "answer": "Put \\(p=1\\): \\(F(1)=\\lim_{t\\to\\infty}\\int_0^te^{-x}\\,dx=\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_0^t=\\lim_{t\\to\\infty}\\left(1-e^{-t}\\right)=1\\) since \\(e^{-t}\\to0\\).",
+          "solution": "Put \\(p=1\\): \\(F(1)=\\lim_{t\\to\\infty}\\int_0^te^{-x}\\,dx=\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_0^t=\\lim_{t\\to\\infty}\\left(1-e^{-t}\\right)=1\\) since \\(e^{-t}\\to0\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q16cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c)(ii) The function \\(F(p)\\) is defined as \\(F(p)=\\lim_{t\\to\\infty}\\int_0^t x^{p-1}e^{-x}\\,dx\\), for \\(p>0\\). Use integration by parts to show \\(F(p+1)=pF(p)\\).",
+          "hint": "Write \\(F(p+1)\\) by replacing \\(p\\) by \\(p+1\\) in the definition. Integrate by parts with \\(u=x^p\\) (it gets simpler when differentiated) and \\(dv=e^{-x}dx\\).",
+          "steps": [
+            {
+              "explain": "From the definition, replace \\(p\\) by \\(p+1\\): the power becomes \\(x^{(p+1)-1}=x^p\\).",
+              "work": "\\(F(p+1)=\\lim_{t\\to\\infty}\\int_0^tx^pe^{-x}\\,dx\\)"
+            },
+            {
+              "explain": "Integration by parts: \\(\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=x^p\\) and \\(dv=e^{-x}dx\\).",
+              "work": "\\(u=x^p\\ \\Rightarrow\\ du=px^{p-1}\\,dx\\)\n\\(dv=e^{-x}dx\\ \\Rightarrow\\ v=-e^{-x}\\)"
+            },
+            {
+              "explain": "Substitute into the formula, keeping the limits 0 and \\(t\\).",
+              "work": "\\(\\int_0^tx^pe^{-x}\\,dx=\\left[-x^pe^{-x}\\right]_0^t-\\int_0^t\\left(-e^{-x}\\right)px^{p-1}\\,dx\\)\n\\(=\\left[-x^pe^{-x}\\right]_0^t+p\\int_0^tx^{p-1}e^{-x}\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the boundary term. At \\(x=0\\) it is \\(-0^p\\cdot1=0\\) (because \\(p>0\\)). At \\(x=t\\) it is \\(-t^pe^{-t}\\).",
+              "work": "\\(\\left[-x^pe^{-x}\\right]_0^t=-t^pe^{-t}-0=-t^pe^{-t}\\)"
+            },
+            {
+              "explain": "Take the limit as \\(t\\to\\infty\\). The exponential \\(e^{-t}\\) shrinks to 0 faster than any power \\(t^p\\) grows, so \\(t^pe^{-t}\\to0\\). The remaining integral becomes \\(pF(p)\\) by the definition of \\(F\\).",
+              "work": "\\(\\lim_{t\\to\\infty}t^pe^{-t}=0\\)\n\\(F(p+1)=\\lim_{t\\to\\infty}\\left(-t^pe^{-t}\\right)+p\\lim_{t\\to\\infty}\\int_0^tx^{p-1}e^{-x}\\,dx=0+pF(p)\\)"
+            },
+            {
+              "explain": "So the result is shown.",
+              "work": "\\(F(p+1)=pF(p)\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "16cii"
+          },
+          "keyPoints": [
+            {
+              "text": "integration by parts",
+              "note": "\\(u=x^p\\), \\(dv=e^{-x}dx\\). The boundary term disappears in the limit."
+            }
+          ],
+          "answer": "From the definition \\(F(p+1)=\\lim_{t\\to\\infty}\\int_0^tx^pe^{-x}\\,dx\\). With \\(u=x^p\\), \\(dv=e^{-x}dx\\): \\(\\int_0^tx^pe^{-x}dx=\\left[-x^pe^{-x}\\right]_0^t+p\\int_0^tx^{p-1}e^{-x}dx\\). The boundary term \\(-t^pe^{-t}\\) tends to 0 as \\(t\\to\\infty\\) and equals 0 at \\(x=0\\) (since \\(p>0\\)). Hence \\(F(p+1)=pF(p)\\).",
+          "solution": "From the definition \\(F(p+1)=\\lim_{t\\to\\infty}\\int_0^tx^pe^{-x}\\,dx\\). With \\(u=x^p\\), \\(dv=e^{-x}dx\\): \\(\\int_0^tx^pe^{-x}dx=\\left[-x^pe^{-x}\\right]_0^t+p\\int_0^tx^{p-1}e^{-x}dx\\). The boundary term \\(-t^pe^{-t}\\) tends to 0 as \\(t\\to\\infty\\) and equals 0 at \\(x=0\\) (since \\(p>0\\)). Hence \\(F(p+1)=pF(p)\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q16ciii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c)(iii) It has been shown that \\(F(1)=1\\) and \\(F(p+1)=pF(p)\\). Hence find \\(F(n)\\) for integers \\(n\\ge1\\).",
+          "hint": "Use \\(F(p+1)=pF(p)\\) with \\(p=1,2,3,\\ldots\\) to find \\(F(2)\\), \\(F(3)\\), \\(F(4)\\) one after another, then spot the pattern and compare with factorials.",
+          "steps": [
+            {
+              "explain": "Start with the known value and apply the recurrence \\(F(p+1)=pF(p)\\) with \\(p=1\\).",
+              "work": "\\(F(1)=1\\)\n\\(F(2)=1\\times F(1)=1\\times1=1\\)"
+            },
+            {
+              "explain": "Now \\(p=2\\) and \\(p=3\\).",
+              "work": "\\(F(3)=2\\times F(2)=2\\times1=2\\)\n\\(F(4)=3\\times F(3)=3\\times2=6\\)"
+            },
+            {
+              "explain": "Continue with \\(p=4\\).",
+              "work": "\\(F(5)=4\\times F(4)=4\\times6=24\\)"
+            },
+            {
+              "explain": "Compare with factorials: \\(0!=1,\\ 1!=1,\\ 2!=2,\\ 3!=6,\\ 4!=24\\). The values are \\(F(1),F(2),F(3),F(4),F(5)=1,1,2,6,24\\): each is the factorial of one less than \\(n\\).",
+              "work": "\\(F(1)=0!,\\quad F(2)=1!,\\quad F(3)=2!,\\quad F(4)=3!,\\quad F(5)=4!\\)"
+            },
+            {
+              "explain": "State the pattern and check it holds for the next step: if \\(F(n)=(n-1)!\\), then the recurrence with \\(p=n\\) gives the next term.",
+              "work": "\\(F(n+1)=n\\,F(n)=n\\,(n-1)!=n!\\)\n\\(F(n)=(n-1)!\\quad\\text{for integers }n\\ge1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(n!\\)) is one step ahead: \\(F(1)=1\\) but \\(1!=1\\) and \\(F(2)=1\\) but \\(2!=2\\).\nC (\\(n\\)): \\(F(3)=2\\) not 3.\nD (\\((n+1)!\\)): \\(F(1)=1\\) but \\(2!=2\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "16ciii"
+          },
+          "keyPoints": [
+            {
+              "text": "Hence find",
+              "note": "Use F(p+1) = pF(p) repeatedly, starting from F(1) = 1."
+            }
+          ],
+          "options": [
+            "\\((n-1)!\\)",
+            "\\(n!\\)",
+            "\\(n\\)",
+            "\\((n+1)!\\)"
+          ],
+          "answer": 0,
+          "solution": "\\((n-1)!\\)"
         }
       ]
     },
@@ -16480,6 +17125,73 @@
           ],
           "answer": 0,
           "solution": "\\(\\lim_{\\varepsilon\\to0}\\left(\\int_{-a}^{\\varepsilon}\\dfrac{dx}{f(x)}+\\int_{\\varepsilon}^{a}\\dfrac{dx}{f(x)}\\right)=0\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Without evaluating the integrals, which one of the following integrals is greater than zero?",
+          "hint": "Decide for each integrand whether it is odd or even, because the limits are symmetric. Odd functions integrate to zero over \\([-a,a]\\). An even function is positive or negative according to its sign.",
+          "steps": [
+            {
+              "explain": "All four integrals have limits \\(-a\\) to \\(a\\). Recall: if \\(f(-x)=-f(x)\\) (odd) the integral over \\([-a,a]\\) is \\(0\\); if \\(f(-x)=f(x)\\) (even) it is \\(2\\int_0^a f(x)\\,dx\\).",
+              "work": "\\(f\\ \\text{odd}\\Rightarrow\\int_{-a}^{a}f(x)\\,dx=0\\)\n\\(f\\ \\text{even}\\Rightarrow\\int_{-a}^{a}f(x)\\,dx=2\\int_{0}^{a}f(x)\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"279.4\" y2=\"100.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,100.0 278.0,102.8 278.0,97.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"175.0\" x2=\"150.0\" y2=\"21.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.8,23.0 147.2,23.0\" fill=\"#475569\"/><polygon points=\"150.0,100.0 150.0,100.0 153.0,100.0 156.0,100.0 159.0,99.9 162.0,99.9 165.0,99.7 168.0,99.5 171.0,99.2 174.0,98.8 177.0,98.3 180.0,97.7 183.0,96.9 186.0,96.0 189.0,95.0 192.0,93.7 195.0,92.2 198.0,90.6 201.0,88.7 204.0,86.6 207.0,84.2 210.0,81.6 213.0,78.7 216.0,75.5 219.0,72.1 222.0,68.3 225.0,64.1 228.0,59.6 231.0,54.8 234.0,49.6 237.0,44.0 240.0,38.0 240.0,100.0\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,100.0 60.0,162.0 63.0,156.0 66.0,150.4 69.0,145.2 72.0,140.4 75.0,135.9 78.0,131.7 81.0,127.9 84.0,124.5 87.0,121.3 90.0,118.4 93.0,115.8 96.0,113.4 99.0,111.3 102.0,109.4 105.0,107.8 108.0,106.3 111.0,105.0 114.0,104.0 117.0,103.1 120.0,102.3 123.0,101.7 126.0,101.2 129.0,100.8 132.0,100.5 135.0,100.3 138.0,100.1 141.0,100.1 144.0,100.0 147.0,100.0 150.0,100.0 150.0,100.0\" fill=\"#dc2626\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"60.0,162.0 63.0,156.0 66.0,150.4 69.0,145.2 72.0,140.4 75.0,135.9 78.0,131.7 81.0,127.9 84.0,124.5 87.0,121.3 90.0,118.4 93.0,115.8 96.0,113.4 99.0,111.3 102.0,109.4 105.0,107.8 108.0,106.3 111.0,105.0 114.0,104.0 117.0,103.1 120.0,102.3 123.0,101.7 126.0,101.2 129.0,100.8 132.0,100.5 135.0,100.3 138.0,100.1 141.0,100.1 144.0,100.0 147.0,100.0 150.0,100.0 153.0,100.0 156.0,100.0 159.0,99.9 162.0,99.9 165.0,99.7 168.0,99.5 171.0,99.2 174.0,98.8 177.0,98.3 180.0,97.7 183.0,96.9 186.0,96.0 189.0,95.0 192.0,93.7 195.0,92.2 198.0,90.6 201.0,88.7 204.0,86.6 207.0,84.2 210.0,81.6 213.0,78.7 216.0,75.5 219.0,72.1 222.0,68.3 225.0,64.1 228.0,59.6 231.0,54.8 234.0,49.6 237.0,44.0 240.0,38.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+ area</text><text x=\"106.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">− area</text><text x=\"150.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">odd function: left area cancels right area</text></svg>"
+              }
+            },
+            {
+              "explain": "Option A: \\(1+\\cos x\\) is even (cosine is even) and \\(x^3\\) is odd, so the quotient of an even and an odd function is odd.",
+              "work": "\\(f(-x)=\\dfrac{1+\\cos(-x)}{(-x)^3}=\\dfrac{1+\\cos x}{-x^3}=-f(x)\\ \\Rightarrow\\ \\text{odd, integral}=0\\)"
+            },
+            {
+              "explain": "Option B: \\(x^5\\) is odd and \\(\\sin^{-1}\\) is an odd function, so the composite is odd.",
+              "work": "\\(f(-x)=\\sin^{-1}\\left((-x)^5\\right)=\\sin^{-1}\\left(-x^5\\right)=-\\sin^{-1}\\left(x^5\\right)=-f(x)\\ \\Rightarrow\\ \\text{odd, integral}=0\\)"
+            },
+            {
+              "explain": "Option C: \\(\\tan^3x\\) is odd (tangent is odd and cubing keeps the sign) and \\(x^5\\) is odd, so the quotient of two odd functions is even.",
+              "work": "\\(f(-x)=\\dfrac{\\tan^3(-x)}{(-x)^5}=\\dfrac{-\\tan^3x}{-x^5}=f(x)\\ \\Rightarrow\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Now decide the sign of the even function on \\(\\left(0,\\dfrac{\\pi}{4}\\right]\\). There \\(\\tan x>0\\) and \\(x>0\\), so \\(\\tan^3x>0\\) and \\(x^5>0\\): the integrand is positive everywhere. Positive curve on both sides means a positive area.",
+              "work": "\\(\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx=2\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 206\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"150.0\" x2=\"279.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,150.0 278.0,152.8 278.0,147.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"175.0\" x2=\"150.0\" y2=\"19.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,14.0 152.8,21.0 147.2,21.0\" fill=\"#475569\"/><polygon points=\"195.0,150.0 195.0,22.1 196.2,28.1 197.4,33.6 198.6,38.8 199.9,43.5 201.1,47.9 202.3,52.1 203.5,55.9 204.7,59.4 205.9,62.8 207.1,65.9 208.3,68.8 209.6,71.6 210.8,74.1 212.0,76.5 213.2,78.8 214.4,81.0 215.6,83.0 216.8,84.9 218.1,86.7 219.3,88.4 220.5,90.0 221.7,91.5 222.9,92.9 224.1,94.3 225.3,95.6 226.6,96.8 227.8,97.9 229.0,99.0 230.2,100.1 231.4,101.1 232.6,102.0 233.8,102.9 235.0,103.7 236.3,104.5 237.5,105.3 238.7,106.0 239.9,106.7 241.1,107.4 242.3,108.0 243.5,108.6 244.8,109.1 246.0,109.6 247.2,110.1 248.4,110.6 249.6,111.0 250.8,111.4 252.0,111.8 253.2,112.2 254.5,112.5 255.7,112.8 256.9,113.1 258.1,113.4 259.3,113.7 260.5,113.9 261.7,114.1 263.0,114.3 264.2,114.5 265.4,114.6 266.6,114.8 267.8,114.9 267.8,150.0\" fill=\"#16a34a\" fill-opacity=\"0.28\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"195.0,22.1 196.2,28.1 197.4,33.6 198.6,38.8 199.9,43.5 201.1,47.9 202.3,52.1 203.5,55.9 204.7,59.4 205.9,62.8 207.1,65.9 208.3,68.8 209.6,71.6 210.8,74.1 212.0,76.5 213.2,78.8 214.4,81.0 215.6,83.0 216.8,84.9 218.1,86.7 219.3,88.4 220.5,90.0 221.7,91.5 222.9,92.9 224.1,94.3 225.3,95.6 226.6,96.8 227.8,97.9 229.0,99.0 230.2,100.1 231.4,101.1 232.6,102.0 233.8,102.9 235.0,103.7 236.3,104.5 237.5,105.3 238.7,106.0 239.9,106.7 241.1,107.4 242.3,108.0 243.5,108.6 244.8,109.1 246.0,109.6 247.2,110.1 248.4,110.6 249.6,111.0 250.8,111.4 252.0,111.8 253.2,112.2 254.5,112.5 255.7,112.8 256.9,113.1 258.1,113.4 259.3,113.7 260.5,113.9 261.7,114.1 263.0,114.3 264.2,114.5 265.4,114.6 266.6,114.8 267.8,114.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"105.0,150.0 105.0,22.1 103.8,28.1 102.6,33.6 101.4,38.8 100.1,43.5 98.9,47.9 97.7,52.1 96.5,55.9 95.3,59.4 94.1,62.8 92.9,65.9 91.7,68.8 90.4,71.6 89.2,74.1 88.0,76.5 86.8,78.8 85.6,81.0 84.4,83.0 83.2,84.9 81.9,86.7 80.7,88.4 79.5,90.0 78.3,91.5 77.1,92.9 75.9,94.3 74.7,95.6 73.4,96.8 72.2,97.9 71.0,99.0 69.8,100.1 68.6,101.1 67.4,102.0 66.2,102.9 65.0,103.7 63.7,104.5 62.5,105.3 61.3,106.0 60.1,106.7 58.9,107.4 57.7,108.0 56.5,108.6 55.2,109.1 54.0,109.6 52.8,110.1 51.6,110.6 50.4,111.0 49.2,111.4 48.0,111.8 46.8,112.2 45.5,112.5 44.3,112.8 43.1,113.1 41.9,113.4 40.7,113.7 39.5,113.9 38.3,114.1 37.0,114.3 35.8,114.5 34.6,114.6 33.4,114.8 32.2,114.9 32.2,150.0\" fill=\"#16a34a\" fill-opacity=\"0.28\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"105.0,22.1 103.8,28.1 102.6,33.6 101.4,38.8 100.1,43.5 98.9,47.9 97.7,52.1 96.5,55.9 95.3,59.4 94.1,62.8 92.9,65.9 91.7,68.8 90.4,71.6 89.2,74.1 88.0,76.5 86.8,78.8 85.6,81.0 84.4,83.0 83.2,84.9 81.9,86.7 80.7,88.4 79.5,90.0 78.3,91.5 77.1,92.9 75.9,94.3 74.7,95.6 73.4,96.8 72.2,97.9 71.0,99.0 69.8,100.1 68.6,101.1 67.4,102.0 66.2,102.9 65.0,103.7 63.7,104.5 62.5,105.3 61.3,106.0 60.1,106.7 58.9,107.4 57.7,108.0 56.5,108.6 55.2,109.1 54.0,109.6 52.8,110.1 51.6,110.6 50.4,111.0 49.2,111.4 48.0,111.8 46.8,112.2 45.5,112.5 44.3,112.8 43.1,113.1 41.9,113.4 40.7,113.7 39.5,113.9 38.3,114.1 37.0,114.3 35.8,114.5 34.6,114.6 33.4,114.8 32.2,114.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"161.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"268.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"263.1\" y1=\"164.0\" x2=\"272.9\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"21.1\" y=\"168.1\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"36.9\" y=\"161.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"36.9\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"32.0\" y1=\"164.0\" x2=\"41.9\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"150.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">even and positive on both sides</text></svg>"
+              }
+            },
+            {
+              "explain": "Option D: \\(x^2-4\\) and \\(e^{-x^2}\\) are both even, so the product is even. On \\([-1,1]\\) we have \\(x^2\\le1\\), so \\(x^2-4<0\\) while \\(e^{-x^2}>0\\): the integrand is negative everywhere and the integral is negative.",
+              "work": "\\(\\left(x^2-4\\right)e^{-x^2}<0\\ \\text{on }[-1,1]\\ \\Rightarrow\\ \\int_{-1}^{1}<0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 158\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"58.0\" x2=\"279.4\" y2=\"58.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,58.0 278.0,60.8 278.0,55.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"150.0\" y2=\"19.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,14.0 152.8,21.0 147.2,21.0\" fill=\"#475569\"/><polygon points=\"40.0,58.0 40.0,76.8 43.7,78.5 47.3,80.3 51.0,82.1 54.7,84.1 58.3,86.1 62.0,88.1 65.7,90.2 69.3,92.4 73.0,94.6 76.7,96.8 80.3,99.0 84.0,101.2 87.7,103.4 91.3,105.5 95.0,107.6 98.7,109.7 102.3,111.7 106.0,113.6 109.7,115.4 113.3,117.2 117.0,118.7 120.7,120.2 124.3,121.5 128.0,122.7 131.7,123.7 135.3,124.5 139.0,125.2 142.7,125.6 146.3,125.9 150.0,126.0 153.7,125.9 157.3,125.6 161.0,125.2 164.7,124.5 168.3,123.7 172.0,122.7 175.7,121.5 179.3,120.2 183.0,118.7 186.7,117.2 190.3,115.4 194.0,113.6 197.7,111.7 201.3,109.7 205.0,107.6 208.7,105.5 212.3,103.4 216.0,101.2 219.7,99.0 223.3,96.8 227.0,94.6 230.7,92.4 234.3,90.2 238.0,88.1 241.7,86.1 245.3,84.1 249.0,82.1 252.7,80.3 256.3,78.5 260.0,76.8 260.0,58.0\" fill=\"#dc2626\" fill-opacity=\"0.28\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"40.0,76.8 42.8,78.0 45.5,79.4 48.2,80.7 51.0,82.1 53.8,83.6 56.5,85.1 59.2,86.6 62.0,88.1 64.8,89.7 67.5,91.3 70.2,92.9 73.0,94.6 75.8,96.2 78.5,97.9 81.2,99.5 84.0,101.2 86.8,102.8 89.5,104.4 92.2,106.1 95.0,107.6 97.8,109.2 100.5,110.7 103.2,112.2 106.0,113.6 108.8,115.0 111.5,116.3 114.2,117.6 117.0,118.7 119.8,119.9 122.5,120.9 125.2,121.8 128.0,122.7 130.8,123.4 133.5,124.1 136.2,124.7 139.0,125.2 141.8,125.5 144.5,125.8 147.2,125.9 150.0,126.0 152.8,125.9 155.5,125.8 158.2,125.5 161.0,125.2 163.8,124.7 166.5,124.1 169.2,123.4 172.0,122.7 174.8,121.8 177.5,120.9 180.2,119.9 183.0,118.7 185.8,117.6 188.5,116.3 191.2,115.0 194.0,113.6 196.8,112.2 199.5,110.7 202.2,109.2 205.0,107.6 207.8,106.1 210.5,104.4 213.2,102.8 216.0,101.2 218.8,99.5 221.5,97.9 224.2,96.2 227.0,94.6 229.8,92.9 232.5,91.3 235.2,89.7 238.0,88.1 240.8,86.6 243.5,85.1 246.2,83.6 249.0,82.1 251.8,80.7 254.5,79.4 257.2,78.0 260.0,76.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"40.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"150.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">even and negative on [−1, 1]: x² − 4 < 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Summary: A and B are exactly zero, C is positive, D is negative. Only C is greater than zero. (The paper intends this symmetry argument; it does not ask you to evaluate or to worry about points where the integrand is not defined.)",
+              "work": "\\(A=0,\\quad B=0,\\quad C>0,\\quad D<0\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "10"
+          },
+          "keyPoints": [
+            {
+              "text": "greater than zero",
+              "note": "Test odd or even first, then check the sign."
+            }
+          ],
+          "options": [
+            "\\(\\int_{-\\dfrac{\\pi}{4}}^{\\dfrac{\\pi}{4}}\\dfrac{1+\\cos x}{x^3}\\,dx\\)",
+            "\\(\\int_{-\\dfrac{\\pi}{3}}^{\\dfrac{\\pi}{3}}\\sin^{-1}\\left(x^5\\right)\\,dx\\)",
+            "\\(\\int_{-\\dfrac{\\pi}{4}}^{\\dfrac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx\\)",
+            "\\(\\int_{-1}^{1}\\left(x^2-4\\right)e^{-x^2}\\,dx\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\int_{-\\dfrac{\\pi}{4}}^{\\dfrac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx\\)"
         }
       ]
     },

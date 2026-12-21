@@ -2407,6 +2407,159 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A lawyer for a person under investigation for a bank robbery states\n\n\"If my client was not in the suburb at the time of the robbery, the robber cannot be my client.\"\n\nWhich of the following statements is logically equivalent to the statement made by the lawyer?",
+          "hint": "Write the lawyer's sentence as \\(P\\Rightarrow Q\\). A statement is logically equivalent to its contrapositive \\(\\text{not }Q\\Rightarrow\\text{not }P\\) (swap and negate both parts).",
+          "steps": [
+            {
+              "explain": "Name the two simple statements. Let \\(S\\): 'my client was in the suburb at the time of the robbery' and \\(R\\): 'my client is the robber'.",
+              "work": "\\(\\text{not }S:\\ \\text{client was not in the suburb}\\)\n\\(\\text{not }R:\\ \\text{client is not the robber}\\)"
+            },
+            {
+              "explain": "Write the lawyer's statement in symbols. 'The robber cannot be my client' means 'my client is not the robber'.",
+              "work": "\\(\\text{not }S\\ \\Rightarrow\\ \\text{not }R\\)\n(if the client was not in the suburb, then the client is not the robber)"
+            },
+            {
+              "explain": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\text{not }Q\\Rightarrow\\text{not }P\\): swap the two parts and negate both. Here \\(P=\\text{not }S\\) and \\(Q=\\text{not }R\\).",
+              "work": "\\(\\text{not }(\\text{not }R)\\ \\Rightarrow\\ \\text{not }(\\text{not }S)\\)\n\\(R\\ \\Rightarrow\\ S\\)"
+            },
+            {
+              "explain": "Translate back into words: 'if my client was the robber, then my client was in the suburb'. A statement and its contrapositive are always logically equivalent, so this is option B.",
+              "work": "\\(R\\Rightarrow S:\\ \\text{if my client was the robber, then my client was in the suburb}\\)"
+            },
+            {
+              "explain": "Why not the other options? Write each one in symbols and compare.",
+              "work": "A: \\(S\\Rightarrow R\\) is not the contrapositive (it is the converse of B).\nC: \\(\\text{not }R\\Rightarrow\\text{not }S\\) is the converse of the lawyer's statement, not equivalent.\nD: \\(\\text{not }R\\Rightarrow S\\) does not match any rearrangement of the lawyer's statement."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "3"
+          },
+          "keyPoints": [
+            {
+              "text": "logically equivalent",
+              "note": "Equivalent statements always have the same truth value. The contrapositive is the equivalent one."
+            }
+          ],
+          "options": [
+            "If my client was in the suburb, then he was the robber.",
+            "If my client was the robber, then my client was in the suburb.",
+            "If my client was not the robber, then he was not in the suburb.",
+            "If my client was not the robber, then my client was in the suburb."
+          ],
+          "answer": 1,
+          "solution": "If my client was the robber, then my client was in the suburb."
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "The negation of '\\(P\\) and not \\(Q\\)' is:",
+          "hint": "Use De Morgan's laws: the negation of 'A and B' is 'not A or not B'. Remember that not-not \\(Q\\) is just \\(Q\\).",
+          "steps": [
+            {
+              "explain": "Write the statement in symbols: \\(P\\ \\text{and not }Q\\).",
+              "work": "\\(P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "De Morgan: the negation of 'A and B' is 'not A or not B'. Apply it with \\(A=P\\) and \\(B=\\text{not }Q\\).",
+              "work": "\\(\\neg(P\\wedge\\neg Q)=\\neg P\\ \\vee\\ \\neg(\\neg Q)\\)"
+            },
+            {
+              "explain": "A double negative cancels.",
+              "work": "\\(\\neg(\\neg Q)=Q\\)\n\\(\\neg(P\\wedge\\neg Q)=\\neg P\\vee Q\\)"
+            },
+            {
+              "explain": "Read the result in words: 'not \\(P\\) or \\(Q\\)', which is the same as '\\(Q\\) or not \\(P\\)' (order does not matter for 'or'). That is option B.",
+              "work": "\\(\\text{not }P\\ \\text{or}\\ Q=Q\\ \\text{or not }P\\)"
+            },
+            {
+              "explain": "Why not the other options? Use a truth table. The negation must be true exactly when 'P and not Q' is false.",
+              "work": "Row P true, Q true: 'P and not Q' is false, so the negation is TRUE. A ('not Q or not P') is false, so A fails.\nRow P false, Q true: 'P and not Q' is false, so the negation is TRUE. D ('not Q and not P') is false, so D fails.\nRow P false, Q false: 'P and not Q' is false, so the negation is TRUE. C ('Q and not P') is false, so C fails.\nB ('Q or not P') is true in all three of these rows and false in the row P true, Q false, which is the only row where 'P and not Q' is true. So B is the negation."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "8"
+          },
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "Negate with De Morgan: change 'and' to 'or' and negate each part."
+            }
+          ],
+          "options": [
+            "'not \\(Q\\) or not \\(P\\)'.",
+            "'\\(Q\\) or not \\(P\\)'.",
+            "'\\(Q\\) and not \\(P\\)'.",
+            "'not \\(Q\\) and not \\(P\\)'."
+          ],
+          "answer": 1,
+          "solution": "'\\(Q\\) or not \\(P\\)'."
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(d) Consider the statement: \\(\\forall x\\in\\mathbb{R},\\ \\exists y\\in\\mathbb{R}\\ \\text{such that}\\ x^2+y^2=2\\).\n\nIs the statement true or false? Justify your answer.",
+          "hint": "'For all x there exists y' means every single real \\(x\\) must have a partner \\(y\\). One \\(x\\) with no partner is enough to make the statement false. Try a large value of \\(x\\).",
+          "steps": [
+            {
+              "explain": "Read the statement in words: for every real number \\(x\\), we can find a real number \\(y\\) so that \\(x^2+y^2=2\\). Solving for \\(y\\) gives \\(y^2=2-x^2\\).",
+              "work": "\\(y^2=2-x^2\\)"
+            },
+            {
+              "explain": "A real \\(y\\) exists only when \\(y^2\\) is not negative, that is \\(2-x^2\\ge0\\), so \\(|x|\\le\\sqrt{2}\\). The circle \\(x^2+y^2=2\\) only covers \\(x\\)-values between \\(-\\sqrt{2}\\) and \\(\\sqrt{2}\\).",
+              "work": "\\(2-x^2\\ge0\\ \\Leftrightarrow\\ -\\sqrt{2}\\le x\\le\\sqrt{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 218\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"110.0\" x2=\"284.4\" y2=\"110.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"290.0,110.0 283.0,112.8 283.0,107.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"200.0\" x2=\"100.0\" y2=\"25.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"100.0,20.0 102.8,27.0 97.2,27.0\" fill=\"#475569\"/><text x=\"282.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"116.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"100\" cy=\"110\" r=\"45.3\" fill=\"#2563eb\" fill-opacity=\".1\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"164.0\" y1=\"193.2\" x2=\"164.0\" y2=\"26.8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"33.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 2</text><text x=\"62.3\" y=\"66.3\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x² + y² = 2</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">the vertical line x = 2 never meets the circle</text></svg>"
+              }
+            },
+            {
+              "explain": "To show that a 'for all' statement is false we need one counter-example. Take \\(x=2\\), which is outside that interval (the red line).",
+              "work": "\\(x=2:\\quad 2^2+y^2=2\\ \\Rightarrow\\ y^2=-2\\)"
+            },
+            {
+              "explain": "There is no real number whose square is \\(-2\\), so there is no real \\(y\\) for \\(x=2\\). The statement is false.",
+              "work": "\\(\\text{counter-example: }x=2\\ \\Rightarrow\\ \\text{the statement is FALSE}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C say 'True': B fails when \\(2-x^2<0\\) (for example \\(x=2\\)), and C shows only one example, which cannot prove a 'for all' statement.\nD says 'False' with a wrong reason: \\(y\\) does not have to equal \\(x\\) (for \\(x=0\\) take \\(y=\\sqrt{2}\\))."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11d"
+          },
+          "keyPoints": [
+            {
+              "text": "true or false",
+              "note": "A 'for all' statement is false if you can find one counter-example."
+            }
+          ],
+          "options": [
+            "False. For example, if \\(x=2\\) then \\(y^2=2-4=-2\\), which has no real solution for \\(y\\).",
+            "True. For every \\(x\\) choose \\(y=\\sqrt{2-x^2}\\).",
+            "True. For example \\(x=1\\) and \\(y=1\\) work.",
+            "False. Because \\(y\\) must always equal \\(x\\)."
+          ],
+          "answer": 0,
+          "solution": "False. For example, if \\(x=2\\) then \\(y^2=2-4=-2\\), which has no real solution for \\(y\\)."
         }
       ]
     },
@@ -5943,6 +6096,112 @@
           ],
           "answer": "Assume \\(k^{k+1}>(k+1)^k\\) and suppose, for contradiction, that \\((k+1)^{k+2}\\le(k+2)^{k+1}\\). Multiplying: \\([k(k+2)]^{k+1}>[(k+1)^2]^{k+1}\\), so \\(k(k+2)>(k+1)^2\\), i.e. \\(0>1\\). Contradiction, so \\((k+1)^{k+2}>(k+2)^{k+1}\\).",
           "solution": "Assume \\(k^{k+1}>(k+1)^k\\) and suppose, for contradiction, that \\((k+1)^{k+2}\\le(k+2)^{k+1}\\). Multiplying: \\([k(k+2)]^{k+1}>[(k+1)^2]^{k+1}\\), so \\(k(k+2)>(k+1)^2\\), i.e. \\(0>1\\). Contradiction, so \\((k+1)^{k+2}>(k+2)^{k+1}\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(d) Prove by contradiction that if \\(n\\) is a positive integer then \\(\\sqrt{8n+6}\\) is always irrational.",
+          "hint": "Suppose the opposite: that the square root is a fraction in lowest terms \\(\\dfrac{p}{q}\\). Square both sides and show that both \\(p\\) and \\(q\\) are even; that clashes with 'lowest terms'.",
+          "steps": [
+            {
+              "explain": "State the assumption (the opposite of what we want to prove). Assume \\(\\sqrt{8n+6}\\) is rational, so it equals a fraction in lowest terms with integers \\(p\\) and \\(q\\).",
+              "work": "\\(\\sqrt{8n+6}=\\dfrac{p}{q}\\)\n\\(p,\\ q\\in\\mathbb{Z},\\ q\\neq0,\\ \\text{and }p,\\ q\\text{ have no common factor (HCF}=1)\\)"
+            },
+            {
+              "explain": "Square both sides and clear the fraction.",
+              "work": "\\(8n+6=\\dfrac{p^2}{q^2}\\)\n\\(p^2=q^2(8n+6)=2q^2(4n+3)\\)"
+            },
+            {
+              "explain": "The right side has a factor 2, so \\(p^2\\) is even. A square is even only if the number itself is even, so \\(p\\) is even. Write \\(p=2k\\) for an integer \\(k\\).",
+              "work": "\\(p^2\\ \\text{even}\\ \\Rightarrow\\ p\\ \\text{even},\\ \\ p=2k\\)"
+            },
+            {
+              "explain": "Substitute \\(p=2k\\) into the equation and simplify.",
+              "work": "\\((2k)^2=2q^2(4n+3)\\)\n\\(4k^2=2q^2(4n+3)\\)\n\\(2k^2=q^2(4n+3)\\)"
+            },
+            {
+              "explain": "The left side \\(2k^2\\) is even. The factor \\(4n+3\\) is odd (even + odd). An even number equals \\(q^2\\) times an odd number only if \\(q^2\\) is even, so \\(q\\) is even too.",
+              "work": "\\(\\text{odd}\\times q^2=\\text{even}\\ \\Rightarrow\\ q^2\\ \\text{even}\\ \\Rightarrow\\ q\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Now \\(p\\) and \\(q\\) are both even, so they share the factor 2. This contradicts our assumption that the fraction was in lowest terms.",
+              "work": "\\(p=2k,\\ q=2m\\ \\Rightarrow\\ \\text{HCF}\\ge2\\quad\\text{(contradiction)}\\)"
+            },
+            {
+              "explain": "Conclusion: the assumption is false, so \\(\\sqrt{8n+6}\\) is irrational for every positive integer \\(n\\).",
+              "work": "\\(\\therefore\\ \\sqrt{8n+6}\\ \\text{is irrational}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "12d"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove by contradiction",
+              "note": "Assume the opposite, write the root as p over q in lowest terms, and reach a contradiction."
+            }
+          ],
+          "answer": "Assume \\(\\sqrt{8n+6}=\\dfrac{p}{q}\\) with \\(p,q\\) integers, \\(q\\neq0\\), no common factor. Then \\(p^2=2q^2(4n+3)\\), so \\(p\\) is even, \\(p=2k\\). Then \\(2k^2=q^2(4n+3)\\): since \\(4n+3\\) is odd, \\(q^2\\) is even, so \\(q\\) is even. Both even contradicts no common factor. So \\(\\sqrt{8n+6}\\) is irrational.",
+          "solution": "Assume \\(\\sqrt{8n+6}=\\dfrac{p}{q}\\) with \\(p,q\\) integers, \\(q\\neq0\\), no common factor. Then \\(p^2=2q^2(4n+3)\\), so \\(p\\) is even, \\(p=2k\\). Then \\(2k^2=q^2(4n+3)\\): since \\(4n+3\\) is odd, \\(q^2\\) is even, so \\(q\\) is even. Both even contradicts no common factor. So \\(\\sqrt{8n+6}\\) is irrational.",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q13d",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) Use contrapositive proof to prove that if \\(x^2\\left(y^2-4y\\right)\\) is odd then the integers \\(x\\) and \\(y\\) are odd.",
+          "hint": "Write the opposite of the conclusion ('\\(x\\) and \\(y\\) are odd'), swap and negate. 'Not (x odd and y odd)' means 'x is even OR y is even'. Then prove that expression is even in each case.",
+          "steps": [
+            {
+              "explain": "State what we are proving: 'if P then Q' where \\(P:\\ x^2(y^2-4y)\\) is odd and \\(Q:\\ x\\) and \\(y\\) are both odd. The contrapositive is 'if not \\(Q\\) then not \\(P\\)'.",
+              "work": "\\(P\\Rightarrow Q\\ \\ \\text{is equivalent to}\\ \\ \\text{not }Q\\Rightarrow\\text{not }P\\)"
+            },
+            {
+              "explain": "Find 'not \\(Q\\)'. The negation of 'x and y are both odd' is 'x is even or y is even' (at least one is even; careful: it is 'or', not 'and'). An integer that is not odd is even. 'Not \\(P\\)' is '\\(x^2(y^2-4y)\\) is even'.",
+              "work": "\\(\\text{Contrapositive: if }x\\text{ is even or }y\\text{ is even, then }x^2\\left(y^2-4y\\right)\\text{ is even.}\\)"
+            },
+            {
+              "explain": "Prove it by splitting into the two cases. Case 1: \\(x\\) is even. Write \\(x=2m\\) for an integer \\(m\\).",
+              "work": "\\(x^2\\left(y^2-4y\\right)=(2m)^2\\left(y^2-4y\\right)=4m^2\\left(y^2-4y\\right)\\)\n\\(=2\\times\\left[2m^2\\left(y^2-4y\\right)\\right]=2N,\\quad N\\in\\mathbb{Z}\\)"
+            },
+            {
+              "explain": "The bracket \\(2m^2(y^2-4y)\\) is an integer (integers are closed under multiplication and subtraction), so the product is \\(2\\) times an integer: even.",
+              "work": "\\(\\text{Case 1: }x\\text{ even}\\ \\Rightarrow\\ x^2(y^2-4y)\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Case 2: \\(y\\) is even. Write \\(y=2k\\). First factorise \\(y^2-4y=y(y-4)\\): it contains the factor \\(y\\).",
+              "work": "\\(y^2-4y=(2k)^2-4(2k)=4k^2-8k=2\\left(2k^2-4k\\right)\\)"
+            },
+            {
+              "explain": "So \\(y^2-4y\\) is even, and \\(x^2\\) times an even number is even.",
+              "work": "\\(x^2\\left(y^2-4y\\right)=x^2\\times2\\left(2k^2-4k\\right)=2\\left[x^2\\left(2k^2-4k\\right)\\right]=2M,\\quad M\\in\\mathbb{Z}\\)\n\\(\\text{Case 2: }y\\text{ even}\\ \\Rightarrow\\ x^2(y^2-4y)\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Both cases give an even number. So the contrapositive is true, and a statement is equivalent to its contrapositive. Therefore: if \\(x^2(y^2-4y)\\) is odd then \\(x\\) and \\(y\\) are odd.",
+              "work": "\\(\\text{not }Q\\Rightarrow\\text{not }P\\ \\text{proved}\\ \\ \\therefore\\ \\ P\\Rightarrow Q\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "13d"
+          },
+          "keyPoints": [
+            {
+              "text": "contrapositive proof",
+              "note": "Contrapositive: swap and negate. 'x and y odd' becomes 'x or y even'."
+            }
+          ],
+          "answer": "Contrapositive: if \\(x\\) or \\(y\\) is even then \\(x^2\\left(y^2-4y\\right)\\) is even. If \\(x\\) is even, \\(x^2\\) is even so the product is even. If \\(y\\) is even, \\(y^2-4y=y(y-4)\\) is even so the product is even. So the contrapositive is true and the original statement is true.",
+          "solution": "Contrapositive: if \\(x\\) or \\(y\\) is even then \\(x^2\\left(y^2-4y\\right)\\) is even. If \\(x\\) is even, \\(x^2\\) is even so the product is even. If \\(y\\) is even, \\(y^2-4y=y(y-4)\\) is even so the product is even. So the contrapositive is true and the original statement is true.",
           "manual": true
         }
       ]
@@ -9485,6 +9744,96 @@
           "answer": "Show that \\(x^{\\frac{5}{2}}+1-x^2-x^{\\frac{1}{2}}=(\\sqrt{x}-1)(x^2-1)\\). For \\(0\\le x<1\\) both brackets are negative, for \\(x=1\\) the product is 0, for \\(x>1\\) both are positive. In every case the product is \\(\\ge0\\), so the inequality holds.",
           "solution": "Show that \\(x^{\\frac{5}{2}}+1-x^2-x^{\\frac{1}{2}}=(\\sqrt{x}-1)(x^2-1)\\). For \\(0\\le x<1\\) both brackets are negative, for \\(x=1\\) the product is 0, for \\(x>1\\) both are positive. In every case the product is \\(\\ge0\\), so the inequality holds.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q16bi",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) Recall that \\(x+\\dfrac{1}{x}\\ge2\\) for any real number \\(x>0\\). (DO NOT PROVE THIS RESULT)\n\n(i) Prove that \\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\) for any real numbers \\(a>0,\\ b>0,\\ c>0\\).",
+          "hint": "Multiply out the two brackets. The result has 9 terms: three 1s and six fractions. Group the six fractions into three pairs that look like \\(x+\\dfrac{1}{x}\\).",
+          "steps": [
+            {
+              "explain": "Multiply every term of the first bracket by every term of the second bracket (9 products).",
+              "work": "\\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)=a\\cdot\\dfrac{1}{a}+a\\cdot\\dfrac{1}{b}+a\\cdot\\dfrac{1}{c}+b\\cdot\\dfrac{1}{a}+b\\cdot\\dfrac{1}{b}+b\\cdot\\dfrac{1}{c}+c\\cdot\\dfrac{1}{a}+c\\cdot\\dfrac{1}{b}+c\\cdot\\dfrac{1}{c}\\)"
+            },
+            {
+              "explain": "Simplify. Each term like \\(a\\cdot\\dfrac{1}{a}\\) is 1, so the three diagonal terms add to 3.",
+              "work": "\\(=3+\\dfrac{a}{b}+\\dfrac{a}{c}+\\dfrac{b}{a}+\\dfrac{b}{c}+\\dfrac{c}{a}+\\dfrac{c}{b}\\)"
+            },
+            {
+              "explain": "Group the six fractions into three pairs, each pair being a number and its reciprocal.",
+              "work": "\\(=3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\)"
+            },
+            {
+              "explain": "Because \\(a,b,c>0\\), each ratio is a positive number. Apply the recalled result \\(x+\\dfrac{1}{x}\\ge2\\) three times: with \\(x=\\dfrac{a}{b}\\), \\(x=\\dfrac{a}{c}\\) and \\(x=\\dfrac{b}{c}\\).",
+              "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2,\\qquad\\dfrac{a}{c}+\\dfrac{c}{a}\\ge2,\\qquad\\dfrac{b}{c}+\\dfrac{c}{b}\\ge2\\)"
+            },
+            {
+              "explain": "Add the three inequalities to the 3.",
+              "work": "\\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge3+2+2+2=9\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "16bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Expand, then group the six fractions into three pairs x + 1/x."
+            }
+          ],
+          "answer": "Expanding gives \\(3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\). Each bracket is of the form \\(x+\\dfrac{1}{x}\\ge2\\), so the total is at least \\(3+2+2+2=9\\).",
+          "solution": "Expanding gives \\(3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\). Each bracket is of the form \\(x+\\dfrac{1}{x}\\ge2\\), so the total is at least \\(3+2+2+2=9\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q16bii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b)(ii) It has been proved that \\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\) for \\(a,b,c>0\\). Hence prove that \\(\\left(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\right)\\ge\\dfrac{3}{2}\\) for any real numbers \\(a>0,\\ b>0,\\ c>0\\).",
+          "hint": "Rewrite each fraction \\(\\dfrac{a}{b+c}\\) by adding and subtracting 1 so that \\(a+b+c\\) appears on top. Then apply part (i) to the three numbers \\(b+c\\), \\(c+a\\), \\(a+b\\).",
+          "steps": [
+            {
+              "explain": "Let \\(S=a+b+c\\). Each numerator can be written using \\(S\\): for example \\(a=S-(b+c)\\). So split each fraction.",
+              "work": "\\(\\dfrac{a}{b+c}=\\dfrac{S-(b+c)}{b+c}=\\dfrac{S}{b+c}-1\\)\n\\(\\dfrac{b}{c+a}=\\dfrac{S}{c+a}-1,\\qquad\\dfrac{c}{a+b}=\\dfrac{S}{a+b}-1\\)"
+            },
+            {
+              "explain": "Add the three results. The three \\(-1\\) terms add to \\(-3\\).",
+              "work": "\\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}=S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)-3\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Apply part (i) to the three positive numbers \\(x=b+c\\), \\(y=c+a\\) and \\(z=a+b\\). Their sum is \\((b+c)+(c+a)+(a+b)=2(a+b+c)=2S\\).",
+              "work": "\\((x+y+z)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\right)\\ge9\\)\n\\(2S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge9\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge\\dfrac{9}{2}\\)"
+            },
+            {
+              "explain": "Put this into \\((\\ast)\\).",
+              "work": "\\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac{9}{2}-3\\)\n\\(=\\dfrac{3}{2}\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "16bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Hence prove",
+              "note": "Write each fraction as S/(b+c) minus 1, then apply part (i) to b+c, c+a, a+b."
+            }
+          ],
+          "answer": "Let \\(S=a+b+c\\). Then \\(\\dfrac{a}{b+c}=\\dfrac{S}{b+c}-1\\) etc., so the sum is \\(S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)-3\\). Apply (i) to the three positive numbers \\(b+c,\\ c+a,\\ a+b\\) (their sum is \\(2S\\)): \\(2S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge9\\). So the sum is at least \\(\\dfrac{9}{2}-3=\\dfrac{3}{2}\\).",
+          "solution": "Let \\(S=a+b+c\\). Then \\(\\dfrac{a}{b+c}=\\dfrac{S}{b+c}-1\\) etc., so the sum is \\(S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)-3\\). Apply (i) to the three positive numbers \\(b+c,\\ c+a,\\ a+b\\) (their sum is \\(2S\\)): \\(2S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge9\\). So the sum is at least \\(\\dfrac{9}{2}-3=\\dfrac{3}{2}\\).",
+          "manual": true
         }
       ]
     },
@@ -12511,6 +12860,169 @@
           ],
           "answer": "Test: \\(n=1:\\ 1>2\\) false; \\(n=2:\\ 8>9\\) false; \\(n=3:\\ 81>64\\) true. Smallest value is \\(n=3\\). By induction: true for \\(n=3\\); if true for \\(n=k\\) (\\(k\\ge3\\)) then true for \\(n=k+1\\) by part (i). So true for all \\(n\\ge3\\).",
           "solution": "Test: \\(n=1:\\ 1>2\\) false; \\(n=2:\\ 8>9\\) false; \\(n=3:\\ 81>64\\) true. Smallest value is \\(n=3\\). By induction: true for \\(n=3\\); if true for \\(n=k\\) (\\(k\\ge3\\)) then true for \\(n=k+1\\) by part (i). So true for all \\(n\\ge3\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q14a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) Prove by induction that \\(\\sum_{r=1}^{n}\\dfrac{r}{(r+1)!}=1-\\dfrac{1}{(n+1)!}\\) for integers \\(n\\ge1\\).",
+          "hint": "In the inductive step, add the next term \\(\\dfrac{k+1}{(k+2)!}\\) to the assumed sum. To combine, rewrite \\(\\dfrac{1}{(k+1)!}\\) over \\((k+2)!\\) using \\((k+2)!=(k+2)(k+1)!\\).",
+          "steps": [
+            {
+              "explain": "Let \\(P(n)\\) be the statement \\(\\displaystyle\\sum_{r=1}^{n}\\dfrac{r}{(r+1)!}=1-\\dfrac{1}{(n+1)!}\\). Step 1 is the base case: test \\(n=1\\) (the sum has just one term, \\(r=1\\)).",
+              "work": "\\(\\text{LHS}=\\dfrac{1}{(1+1)!}=\\dfrac{1}{2!}=\\dfrac{1}{2}\\)\n\\(\\text{RHS}=1-\\dfrac{1}{(1+1)!}=1-\\dfrac{1}{2}=\\dfrac{1}{2}\\)\n\\(\\text{LHS}=\\text{RHS}\\ \\Rightarrow\\ P(1)\\ \\text{is true}\\)"
+            },
+            {
+              "explain": "Step 2 is the assumption. Assume \\(P(k)\\) is true for some integer \\(k\\ge1\\).",
+              "work": "\\(\\sum_{r=1}^{k}\\dfrac{r}{(r+1)!}=1-\\dfrac{1}{(k+1)!}\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Step 3 is the inductive step. Write down what we must prove: the same statement with \\(n=k+1\\) (replace every \\(n\\) by \\(k+1\\)).",
+              "work": "\\(\\text{Prove: }\\ \\sum_{r=1}^{k+1}\\dfrac{r}{(r+1)!}=1-\\dfrac{1}{(k+2)!}\\)"
+            },
+            {
+              "explain": "Split off the last term of the sum (the term \\(r=k+1\\)), and replace the rest using the assumption \\((\\ast)\\).",
+              "work": "\\(\\text{LHS}=\\sum_{r=1}^{k}\\dfrac{r}{(r+1)!}+\\dfrac{k+1}{(k+2)!}\\)\n\\(=\\left[1-\\dfrac{1}{(k+1)!}\\right]+\\dfrac{k+1}{(k+2)!}\\quad\\text{(by the assumption)}\\)"
+            },
+            {
+              "explain": "To combine the fractions, give \\(\\dfrac{1}{(k+1)!}\\) the denominator \\((k+2)!\\). Since \\((k+2)!=(k+2)\\times(k+1)!\\), multiply the top and bottom by \\(k+2\\).",
+              "work": "\\(\\dfrac{1}{(k+1)!}=\\dfrac{k+2}{(k+2)(k+1)!}=\\dfrac{k+2}{(k+2)!}\\)"
+            },
+            {
+              "explain": "Substitute and combine.",
+              "work": "\\(\\text{LHS}=1-\\dfrac{k+2}{(k+2)!}+\\dfrac{k+1}{(k+2)!}\\)\n\\(=1-\\dfrac{(k+2)-(k+1)}{(k+2)!}=1-\\dfrac{1}{(k+2)!}=\\text{RHS}\\)"
+            },
+            {
+              "explain": "Step 4 is the conclusion. The statement is true for \\(n=1\\), and whenever it is true for \\(n=k\\) it is true for \\(n=k+1\\). By mathematical induction it is true for all integers \\(n\\ge1\\).",
+              "work": "\\(P(1)\\ \\text{true},\\quad P(k)\\Rightarrow P(k+1)\\ \\ \\therefore\\ P(n)\\ \\text{true for all }n\\ge1\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "14a"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove by induction",
+              "note": "Four steps: base case, assume P(k), prove P(k+1), conclude."
+            }
+          ],
+          "answer": "Base case \\(n=1\\): LHS \\(=\\dfrac{1}{2!}=\\dfrac{1}{2}\\), RHS \\(=1-\\dfrac{1}{2!}=\\dfrac{1}{2}\\). Assume true for \\(n=k\\). For \\(n=k+1\\): LHS \\(=1-\\dfrac{1}{(k+1)!}+\\dfrac{k+1}{(k+2)!}=1-\\dfrac{(k+2)-(k+1)}{(k+2)!}=1-\\dfrac{1}{(k+2)!}\\) = RHS. So true for all \\(n\\ge1\\) by induction.",
+          "solution": "Base case \\(n=1\\): LHS \\(=\\dfrac{1}{2!}=\\dfrac{1}{2}\\), RHS \\(=1-\\dfrac{1}{2!}=\\dfrac{1}{2}\\). Assume true for \\(n=k\\). For \\(n=k+1\\): LHS \\(=1-\\dfrac{1}{(k+1)!}+\\dfrac{k+1}{(k+2)!}=1-\\dfrac{(k+2)-(k+1)}{(k+2)!}=1-\\dfrac{1}{(k+2)!}\\) = RHS. So true for all \\(n\\ge1\\) by induction.",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q15a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) A sequence is given by the recurrence relation\n\n\\(u_1=7,\\ \\ u_{n+1}=2u_n+3\\ \\text{ for }n\\ge1\\).\n\nProve by induction that the general formula for the sequence is \\(u_n=5\\left(2^n\\right)-3\\).",
+          "hint": "In the inductive step start from the recurrence \\(u_{k+1}=2u_k+3\\), replace \\(u_k\\) by the assumed formula, and aim for \\(5\\left(2^{k+1}\\right)-3\\).",
+          "steps": [
+            {
+              "explain": "Let \\(P(n)\\) be the statement \\(u_n=5\\left(2^n\\right)-3\\). Step 1, the base case: test \\(n=1\\) and compare with the given \\(u_1=7\\).",
+              "work": "\\(5\\left(2^1\\right)-3=10-3=7=u_1\\)\n\\(\\Rightarrow\\ P(1)\\ \\text{is true}\\)"
+            },
+            {
+              "explain": "Step 2, the assumption: assume \\(P(k)\\) is true for some integer \\(k\\ge1\\).",
+              "work": "\\(u_k=5\\left(2^k\\right)-3\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Step 3, the inductive step. We must prove \\(P(k+1)\\): that \\(u_{k+1}=5\\left(2^{k+1}\\right)-3\\).",
+              "work": "\\(\\text{Prove: }\\ u_{k+1}=5\\left(2^{k+1}\\right)-3\\)"
+            },
+            {
+              "explain": "Start from the recurrence relation (it is given for every \\(n\\ge1\\)) with \\(n=k\\).",
+              "work": "\\(u_{k+1}=2u_k+3\\)"
+            },
+            {
+              "explain": "Replace \\(u_k\\) using the assumption \\((\\ast)\\) and expand the bracket.",
+              "work": "\\(u_{k+1}=2\\left[5\\left(2^k\\right)-3\\right]+3\\)\n\\(=10\\left(2^k\\right)-6+3\\)"
+            },
+            {
+              "explain": "Rewrite \\(10\\left(2^k\\right)=5\\times2\\times2^k=5\\left(2^{k+1}\\right)\\) and simplify the constants \\(-6+3=-3\\).",
+              "work": "\\(u_{k+1}=5\\left(2^{k+1}\\right)-3=\\text{RHS}\\)"
+            },
+            {
+              "explain": "Step 4, the conclusion: \\(P(1)\\) is true, and \\(P(k)\\) true implies \\(P(k+1)\\) true. By mathematical induction \\(u_n=5\\left(2^n\\right)-3\\) for all integers \\(n\\ge1\\).",
+              "work": "\\(P(1)\\ \\text{true},\\quad P(k)\\Rightarrow P(k+1)\\ \\ \\therefore\\ u_n=5\\left(2^n\\right)-3\\ \\text{for all }n\\ge1\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "15a"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove by induction",
+              "note": "Base case, assume \\(P(k)\\), use the recurrence to reach \\(P(k+1)\\), conclude."
+            }
+          ],
+          "answer": "Base case \\(n=1\\): \\(5(2)-3=7=u_1\\). Assume \\(u_k=5\\left(2^k\\right)-3\\). Then \\(u_{k+1}=2u_k+3=2\\left(5\\cdot2^k-3\\right)+3=5\\cdot2^{k+1}-3\\). True for all \\(n\\ge1\\) by induction.",
+          "solution": "Base case \\(n=1\\): \\(5(2)-3=7=u_1\\). Assume \\(u_k=5\\left(2^k\\right)-3\\). Then \\(u_{k+1}=2u_k+3=2\\left(5\\cdot2^k-3\\right)+3=5\\cdot2^{k+1}-3\\). True for all \\(n\\ge1\\) by induction.",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q16a",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(a) Use mathematical induction to prove that \\(4^{n+1}+6^n\\) is divisible by 10 when \\(n\\) is even.",
+          "hint": "Because \\(n\\) is even, put \\(n=2k\\) and induct on \\(k\\). In the inductive step \\(k\\to k+1\\) the exponents go up by 2, so multiply by \\(4^2=16\\) and \\(6^2=36\\). Then write \\(36=16+20\\) to bring back the assumption.",
+          "steps": [
+            {
+              "explain": "'Even' means \\(n=2k\\) for a positive integer \\(k\\) (note \\(n=0\\) gives \\(4+1=5\\), not divisible by 10, so we take even \\(n\\ge2\\)). Let \\(P(k)\\) be: \\(4^{2k+1}+6^{2k}\\) is divisible by 10. Step 1, the base case \\(k=1\\) (\\(n=2\\)).",
+              "work": "\\(4^{2(1)+1}+6^{2(1)}=4^3+6^2=64+36=100=10\\times10\\)\n\\(\\Rightarrow\\ P(1)\\ \\text{is true}\\)"
+            },
+            {
+              "explain": "Step 2, the assumption: assume \\(P(m)\\) for some integer \\(m\\ge1\\): there is an integer \\(M\\) with",
+              "work": "\\(4^{2m+1}+6^{2m}=10M\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Step 3, the inductive step. Write what must be proved: \\(P(m+1)\\) means replace \\(m\\) by \\(m+1\\) in the exponents.",
+              "work": "\\(\\text{Prove: }\\ 4^{2(m+1)+1}+6^{2(m+1)}=4^{2m+3}+6^{2m+2}\\ \\text{is divisible by }10\\)"
+            },
+            {
+              "explain": "Split each power so that the expression from \\((\\ast)\\) appears: \\(4^{2m+3}=4^2\\times4^{2m+1}=16\\times4^{2m+1}\\) and \\(6^{2m+2}=6^2\\times6^{2m}=36\\times6^{2m}\\).",
+              "work": "\\(4^{2m+3}+6^{2m+2}=16\\times4^{2m+1}+36\\times6^{2m}\\)"
+            },
+            {
+              "explain": "Write \\(36=16+20\\) so that we can take out \\(16\\) as a common factor of the pair that matches \\((\\ast)\\).",
+              "work": "\\(=16\\times4^{2m+1}+(16+20)\\times6^{2m}\\)\n\\(=16\\left(4^{2m+1}+6^{2m}\\right)+20\\times6^{2m}\\)"
+            },
+            {
+              "explain": "Replace the bracket using the assumption \\((\\ast)\\).",
+              "work": "\\(=16\\times10M+20\\times6^{2m}\\)\n\\(=10\\left(16M+2\\times6^{2m}\\right)\\)"
+            },
+            {
+              "explain": "The bracket \\(16M+2\\times6^{2m}\\) is an integer, so the whole expression is 10 times an integer: it is divisible by 10. So \\(P(m)\\) true implies \\(P(m+1)\\) true.",
+              "work": "\\(P(m)\\Rightarrow P(m+1)\\)"
+            },
+            {
+              "explain": "Step 4, the conclusion: \\(P(1)\\) is true and \\(P(m)\\Rightarrow P(m+1)\\). By mathematical induction \\(4^{n+1}+6^n\\) is divisible by 10 for all even positive integers \\(n\\).",
+              "work": "\\(4^{n+1}+6^n\\ \\text{is divisible by }10\\ \\text{for all even }n\\ge2\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "16a"
+          },
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "For even \\(n\\), write \\(n=2k\\). The step from \\(k\\) to \\(k+1\\) multiplies by \\(4^2\\) and \\(6^2\\)."
+            }
+          ],
+          "answer": "For even \\(n\\) write \\(n=2k\\), \\(k\\ge1\\). Base \\(k=1\\): \\(4^3+6^2=64+36=100\\). Assume \\(4^{2k+1}+6^{2k}=10M\\). Then \\(4^{2k+3}+6^{2k+2}=16\\times4^{2k+1}+36\\times6^{2k}=16\\left(4^{2k+1}+6^{2k}\\right)+20\\times6^{2k}=10\\left(16M+2\\times6^{2k}\\right)\\), divisible by 10. By induction true for all positive even \\(n\\).",
+          "solution": "For even \\(n\\) write \\(n=2k\\), \\(k\\ge1\\). Base \\(k=1\\): \\(4^3+6^2=64+36=100\\). Assume \\(4^{2k+1}+6^{2k}=10M\\). Then \\(4^{2k+3}+6^{2k+2}=16\\times4^{2k+1}+36\\times6^{2k}=16\\left(4^{2k+1}+6^{2k}\\right)+20\\times6^{2k}=10\\left(16M+2\\times6^{2k}\\right)\\), divisible by 10. By induction true for all positive even \\(n\\).",
           "manual": true
         }
       ]

@@ -986,6 +986,67 @@
           ],
           "answer": 0,
           "solution": "\\(\\ln\\left|1+\\tan\\dfrac{\\theta}{2}\\right|+C\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11e",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(e) Use the substitution \\(t=\\tan\\dfrac{x}{2}\\), to find \\(\\int\\dfrac{1}{1+\\cos x-\\sin x}\\,dx\\).",
+          "hint": "Replace \\(\\sin x\\), \\(\\cos x\\) and \\(dx\\) with the \\(t\\)-formulae, put everything over \\(1+t^2\\), simplify, then integrate in \\(t\\).",
+          "steps": [
+            {
+              "explain": "The \\(t\\)-formulae come from the right triangle with angle \\(x\\): sides \\(2t\\), \\(1-t^2\\) and hypotenuse \\(1+t^2\\). Differentiate \\(t=\\tan\\dfrac{x}{2}\\) to get \\(dx\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\qquad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)\n\\(dt=\\dfrac{1}{2}\\sec^2\\dfrac{x}{2}\\,dx=\\dfrac{1+t^2}{2}\\,dx\\ \\Rightarrow\\ dx=\\dfrac{2}{1+t^2}\\,dt\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 206\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,170.0 270.0,170.0 270.0,40.0\" fill=\"#2563eb\" fill-opacity=\"0.1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"270.0,170.0 259.0,170.0 259.0,159.0 270.0,159.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M40.0,170.0 L80.0,170.0 A40,40 0 0 0 74.8,150.3 Z\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M80.0,170.0 A40,40 0 0 0 74.8,150.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"98.0\" y=\"158.7\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"15\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"40.0\" y1=\"170.0\" x2=\"270.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + t²</text><line x1=\"270.0\" y1=\"170.0\" x2=\"270.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"296.0\" y=\"112.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2t</text><line x1=\"40.0\" y1=\"170.0\" x2=\"270.0\" y2=\"170.0\" stroke=\"#7c3aed\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"155.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − t²</text><text x=\"155.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = tan(x/2):  sin x = 2t/(1+t²),  cos x = (1−t²)/(1+t²)</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify the denominator \\(1+\\cos x-\\sin x\\) by writing every term over \\(1+t^2\\).",
+              "work": "\\(1+\\cos x-\\sin x=\\dfrac{1+t^2}{1+t^2}+\\dfrac{1-t^2}{1+t^2}-\\dfrac{2t}{1+t^2}\\)\n\\(=\\dfrac{(1+t^2)+(1-t^2)-2t}{1+t^2}=\\dfrac{2-2t}{1+t^2}\\)"
+            },
+            {
+              "explain": "Replace the integrand and \\(dx\\). Dividing by a fraction means multiplying by its reciprocal.",
+              "work": "\\(\\int\\dfrac{1}{1+\\cos x-\\sin x}\\,dx=\\int\\dfrac{1+t^2}{2-2t}\\cdot\\dfrac{2}{1+t^2}\\,dt\\)"
+            },
+            {
+              "explain": "Cancel the common factors \\(1+t^2\\) and \\(2\\) (top and bottom).",
+              "work": "\\(=\\int\\dfrac{2}{2-2t}\\,dt=\\int\\dfrac{1}{1-t}\\,dt\\)"
+            },
+            {
+              "explain": "Integrate. The derivative of \\(1-t\\) is \\(-1\\), so the integral of \\(\\dfrac{1}{1-t}\\) is \\(-\\ln|1-t|\\).",
+              "work": "\\(\\int\\dfrac{1}{1-t}\\,dt=-\\ln|1-t|+C\\)"
+            },
+            {
+              "explain": "Replace \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the wrong sign: \\(\\dfrac{d}{dt}\\ln|1-t|=\\dfrac{-1}{1-t}\\).\nC has \\(1+t\\): the denominator became \\(2-2t\\), so the factor is \\(1-t\\).\nD has an extra factor 2: the 2 in \\(dx\\) cancels with the 2 in \\(2-2t\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11e"
+          },
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Use sin x, cos x and dx in terms of t, then simplify before integrating."
+            }
+          ],
+          "options": [
+            "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)",
+            "\\(\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)",
+            "\\(-\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+C\\)",
+            "\\(-2\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)"
         }
       ]
     },

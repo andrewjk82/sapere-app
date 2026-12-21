@@ -117,6 +117,7 @@ export const PAPERS = [
   ['scots2021-ext2', 'The Scots College', 2021, 12, 'Trial', E2],
   ['shore2022-ext2', 'Shore School', 2022, 12, 'Trial', E2],
   ['smithshill2021-ext2', 'Smiths Hill High School', 2021, 12, 'Trial', E2],
+  ['stgeorgegirls2020-ext2', 'St George Girls High School', 2020, 12, 'Trial', E2],
   ['y12adv-task1', 'School not recorded', null, 12, 'Task 1', A],
   // Year 11
   ['abbotsleigh2024-y11a', 'Abbotsleigh', 2024, 11, 'Task 3', A],

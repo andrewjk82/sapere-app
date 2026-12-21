@@ -7536,6 +7536,228 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "In modular-argument form, the complex number \\(i-1\\) is:",
+          "hint": "Write \\(i-1\\) as \\(-1+i\\) and plot it. The modulus is its distance from the origin. For the argument, find which quadrant it is in first, then the angle measured from the positive real axis.",
+          "steps": [
+            {
+              "explain": "Write the number in the form \\(x+iy\\) and read off the real and imaginary parts: \\(i-1=-1+i\\). The real part is \\(-1\\) and the imaginary part is \\(1\\). Plot the point \\((-1,\\ 1)\\) on the Argand diagram.",
+              "work": "\\(i-1=-1+1\\,i\\)\n\\(\\text{Re}=-1,\\qquad \\text{Im}=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"269.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"275.0,150.0 268.0,152.8 268.0,147.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"212.0\" x2=\"150.0\" y2=\"37.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,32.0 152.8,39.0 147.2,39.0\" fill=\"#475569\"/><text x=\"267.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"78.0\" y1=\"78.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"78.0\" y1=\"78.0\" x2=\"150.0\" y2=\"78.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"78.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"83.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"150.0\" x2=\"83.1\" y2=\"83.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"78.0,78.0 86.9,81.8 81.8,86.9\" fill=\"#2563eb\"/><line x1=\"74.0\" y1=\"74.0\" x2=\"82.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"82.0\" x2=\"82.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"70.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i</text><text x=\"142.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the modulus. It is the length of the arrow from \\(O\\) to the point (the red arrow), found with Pythagoras.",
+              "work": "\\(r=|{-1}+i|=\\sqrt{(-1)^2+1^2}\\)\n\\(=\\sqrt{1+1}=\\sqrt{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"269.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"275.0,150.0 268.0,152.8 268.0,147.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"212.0\" x2=\"150.0\" y2=\"37.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,32.0 152.8,39.0 147.2,39.0\" fill=\"#475569\"/><text x=\"267.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"78.0\" y1=\"78.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"78.0\" y1=\"78.0\" x2=\"150.0\" y2=\"78.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"78.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"83.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"150.0\" x2=\"83.1\" y2=\"83.1\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"78.0,78.0 86.9,81.8 81.8,86.9\" fill=\"#dc2626\"/><text x=\"134.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><line x1=\"74.0\" y1=\"74.0\" x2=\"82.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"82.0\" x2=\"82.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"70.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i</text><text x=\"142.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the argument. The point \\((-1,\\ 1)\\) is in the second quadrant (left of the imaginary axis, above the real axis). First find the acute reference angle (blue) between the arrow and the negative real axis.",
+              "work": "\\(\\alpha=\\tan^{-1}\\left|\\dfrac{\\text{Im}}{\\text{Re}}\\right|=\\tan^{-1}\\left(\\dfrac{1}{1}\\right)=\\dfrac{\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"269.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"275.0,150.0 268.0,152.8 268.0,147.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"212.0\" x2=\"150.0\" y2=\"37.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,32.0 152.8,39.0 147.2,39.0\" fill=\"#475569\"/><text x=\"267.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"78.0\" y1=\"78.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"78.0\" y1=\"78.0\" x2=\"150.0\" y2=\"78.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"78.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"83.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"150.0\" x2=\"83.1\" y2=\"83.1\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"78.0,78.0 86.9,81.8 81.8,86.9\" fill=\"#dc2626\"/><text x=\"134.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><path d=\"M150.0,150.0 L128.0,150.0 A22,22 0 0 1 134.4,134.4 Z\" fill=\"#2563eb\" fill-opacity=\"0.4\" stroke=\"none\"/><path d=\"M128.0,150.0 A22,22 0 0 1 134.4,134.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"100.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"100.0\" y=\"146.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"94.6\" y1=\"134.0\" x2=\"105.4\" y2=\"134.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><path d=\"M150.0,150.0 L182.0,150.0 A32,32 0 0 0 127.4,127.4 Z\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M182.0,150.0 A32,32 0 0 0 127.4,127.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"212.0\" y=\"119.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"212.0\" y=\"134.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"203.8\" y1=\"122.0\" x2=\"220.2\" y2=\"122.0\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><line x1=\"74.0\" y1=\"74.0\" x2=\"82.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"82.0\" x2=\"82.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"70.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i</text><text x=\"142.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "In the second quadrant the argument is measured from the positive real axis (green arc), so subtract the reference angle from \\(\\pi\\).",
+              "work": "\\(\\arg(i-1)=\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Put the modulus and the argument together in modulus-argument form \\(r\\,\\text{cis}\\,\\theta\\).",
+              "work": "\\(i-1=\\sqrt{2}\\,\\text{cis}\\left(\\dfrac{3\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has argument \\(-\\dfrac{\\pi}{4}\\), which is the fourth quadrant: that is the number \\(1-i\\), not \\(i-1\\).\nC and D have modulus 2, but \\(|i-1|=\\sqrt{2}\\) (since \\(2^2=4\\neq2\\)).\nB has modulus \\(\\sqrt{2}\\) and argument \\(\\dfrac{3\\pi}{4}\\): both match."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "1"
+          },
+          "keyPoints": [
+            {
+              "text": "modular-argument form",
+              "note": "Modulus first (Pythagoras), then the argument from the correct quadrant."
+            }
+          ],
+          "options": [
+            "\\(\\sqrt{2}\\,\\text{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(\\sqrt{2}\\,\\text{cis}\\left(\\dfrac{3\\pi}{4}\\right)\\)",
+            "\\(2\\,\\text{cis}\\left(-\\dfrac{5\\pi}{4}\\right)\\)",
+            "\\(2\\,\\text{cis}\\left(\\dfrac{3\\pi}{4}\\right)\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\sqrt{2}\\,\\text{cis}\\left(\\dfrac{3\\pi}{4}\\right)\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(b)(i) Write \\(1+i\\sqrt{3}\\) in modulus argument form.",
+          "hint": "Find the modulus with Pythagoras. For the argument, use \\(\\tan\\theta=\\dfrac{\\text{Im}}{\\text{Re}}\\) and check the quadrant.",
+          "steps": [
+            {
+              "explain": "Read the real and imaginary parts: \\(1+i\\sqrt{3}\\) has real part \\(1\\) and imaginary part \\(\\sqrt{3}\\). Plot it: it sits in the first quadrant, and the triangle below has legs \\(1\\) and \\(\\sqrt{3}\\).",
+              "work": "\\(\\text{Re}=1,\\qquad\\text{Im}=\\sqrt{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 218\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"170.0\" x2=\"269.4\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"275.0,170.0 268.0,172.8 268.0,167.2\" fill=\"#475569\"/><line x1=\"60.0\" y1=\"206.0\" x2=\"60.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"60.0,10.0 62.8,17.0 57.2,17.0\" fill=\"#475569\"/><text x=\"267.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"76.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"146.0\" y1=\"21.0\" x2=\"146.0\" y2=\"170.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"146.0\" y2=\"170.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"142.0\" y2=\"28.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"146.0,21.0 144.5,31.7 137.5,27.7\" fill=\"#dc2626\"/><text x=\"154.0\" y=\"95.5\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"103.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"90.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M60.0,170.0 L94.0,170.0 A34,34 0 0 0 77.0,140.6 Z\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M94.0,170.0 A34,34 0 0 0 77.0,140.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"110.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"110.0\" y=\"159.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"104.8\" y1=\"148.0\" x2=\"115.2\" y2=\"148.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"17.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"25.0\" x2=\"150.0\" y2=\"17.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"156.0\" y=\"15.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + i√3</text><text x=\"52.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Modulus (the red hypotenuse): Pythagoras.",
+              "work": "\\(r=\\sqrt{1^2+\\left(\\sqrt{3}\\right)^2}=\\sqrt{1+3}=\\sqrt{4}=2\\)"
+            },
+            {
+              "explain": "Argument (the blue angle at \\(O\\)): opposite over adjacent, using the green leg over the purple leg. The point is in the first quadrant, so the angle is the acute angle itself.",
+              "work": "\\(\\tan\\theta=\\dfrac{\\sqrt{3}}{1}=\\sqrt{3}\\ \\Rightarrow\\ \\theta=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Write it as \\(r\\,\\text{cis}\\,\\theta\\).",
+              "work": "\\(1+i\\sqrt{3}=2\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}\\) and \\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(2\\left(\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\right)=1+i\\sqrt{3}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has argument \\(\\dfrac{\\pi}{6}\\) (\\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt{3}}\\), the legs swapped).\nC has modulus \\(\\sqrt{2}\\) and D has modulus 4 (\\(r^2=4\\) is the square of the modulus, not the modulus)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11bi"
+          },
+          "keyPoints": [
+            {
+              "text": "modulus argument form",
+              "note": "Modulus: Pythagoras. Argument: arctan of imaginary over real."
+            }
+          ],
+          "options": [
+            "\\(2\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(2\\,\\text{cis}\\left(\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(\\sqrt{2}\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(4\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(2\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(c) Rewrite \\(e^{1+\\frac{i\\pi}{6}}\\) in\n\n(i) Polar form",
+          "hint": "Split the power: \\(e^{a+b}=e^a\\cdot e^b\\). The real part of the exponent gives the modulus; the imaginary part gives the argument.",
+          "steps": [
+            {
+              "explain": "Split the exponent into its real part \\(1\\) and its imaginary part \\(\\dfrac{i\\pi}{6}\\) using \\(e^{a+b}=e^ae^b\\).",
+              "work": "\\(e^{1+\\frac{i\\pi}{6}}=e^{1}\\cdot e^{\\frac{i\\pi}{6}}\\)"
+            },
+            {
+              "explain": "The factor \\(e^1=e\\) is a positive real number: it is the modulus (the red arrow, length \\(e\\approx2.72\\)). The factor \\(e^{\\frac{i\\pi}{6}}\\) has modulus 1 and argument \\(\\dfrac{\\pi}{6}\\) (the blue angle).",
+              "work": "\\(e^{\\frac{i\\pi}{6}}=\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}=\\text{cis}\\dfrac{\\pi}{6}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"160.0\" x2=\"279.4\" y2=\"160.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,160.0 278.0,162.8 278.0,157.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"182.0\" x2=\"50.0\" y2=\"37.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,32.0 52.8,39.0 47.2,39.0\" fill=\"#475569\"/><text x=\"277.0\" y=\"177.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"66.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"120.6\" y1=\"119.2\" x2=\"120.6\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"113.7\" y2=\"123.2\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.6,119.2 114.0,127.7 110.0,120.8\" fill=\"#dc2626\"/><text x=\"73.3\" y=\"127.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><path d=\"M50.0,160.0 L88.0,160.0 A38,38 0 0 0 82.9,141.0 Z\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M88.0,160.0 A38,38 0 0 0 82.9,141.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"108.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"108.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"103.1\" y1=\"149.0\" x2=\"112.9\" y2=\"149.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><line x1=\"116.6\" y1=\"115.2\" x2=\"124.6\" y2=\"123.2\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.6\" y1=\"123.2\" x2=\"124.6\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"130.6\" y=\"111.2\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"141.2\" y=\"103.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.9\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1+i</text><text x=\"171.0\" y=\"96.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.094\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"171.0\" y=\"111.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.094\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"165.8\" y1=\"99.5\" x2=\"176.2\" y2=\"99.5\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"42.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the two factors to get the polar form.",
+              "work": "\\(e^{1+\\frac{i\\pi}{6}}=e\\,\\text{cis}\\left(\\dfrac{\\pi}{6}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets the factor \\(e\\) (the modulus would be 1).\nC has the argument \\(\\dfrac{7\\pi}{6}\\), which points the opposite way.\nD mixes up modulus and argument."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11ci"
+          },
+          "keyPoints": [
+            {
+              "text": "Polar form",
+              "note": "Modulus = e raised to the real part. Argument = the imaginary part of the exponent."
+            }
+          ],
+          "options": [
+            "\\(e\\,\\text{cis}\\left(\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(\\text{cis}\\left(\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(e\\,\\text{cis}\\left(\\dfrac{7\\pi}{6}\\right)\\)",
+            "\\(\\dfrac{\\pi}{6}\\,\\text{cis}(e)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(e\\,\\text{cis}\\left(\\dfrac{\\pi}{6}\\right)\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11cii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(c) Rewrite \\(e^{1+\\frac{i\\pi}{6}}\\) in\n\n(ii) Cartesian form",
+          "hint": "Start from the polar form \\(e\\,\\text{cis}\\dfrac{\\pi}{6}\\), expand \\(\\text{cis}\\) into cosine and sine, and use the exact values for \\(30^\\circ\\).",
+          "steps": [
+            {
+              "explain": "Polar form from part (i).",
+              "work": "\\(e^{1+\\frac{i\\pi}{6}}=e\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)"
+            },
+            {
+              "explain": "Write the exact values. In the triangle, the real part is the horizontal leg and the imaginary part is the vertical leg.",
+              "work": "\\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2},\\qquad\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"160.0\" x2=\"279.4\" y2=\"160.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,160.0 278.0,162.8 278.0,157.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"182.0\" x2=\"50.0\" y2=\"37.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,32.0 52.8,39.0 47.2,39.0\" fill=\"#475569\"/><text x=\"277.0\" y=\"177.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"66.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"120.6\" y1=\"119.2\" x2=\"120.6\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"113.7\" y2=\"123.2\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.6,119.2 114.0,127.7 110.0,120.8\" fill=\"#dc2626\"/><text x=\"73.3\" y=\"127.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><path d=\"M50.0,160.0 L88.0,160.0 A38,38 0 0 0 82.9,141.0 Z\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M88.0,160.0 A38,38 0 0 0 82.9,141.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"108.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"108.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"103.1\" y1=\"149.0\" x2=\"112.9\" y2=\"149.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"115.1\" y=\"179.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"115.1\" y=\"194.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"106.9\" y1=\"182.0\" x2=\"123.3\" y2=\"182.0\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"127.3\" y=\"186.8\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"137.1\" y=\"136.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"137.1\" y=\"152.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"131.6\" y1=\"139.6\" x2=\"142.5\" y2=\"139.6\" stroke=\"#7c3aed\" stroke-width=\"1.2\"/><line x1=\"116.6\" y1=\"115.2\" x2=\"124.6\" y2=\"123.2\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"116.6\" y1=\"123.2\" x2=\"124.6\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"130.6\" y=\"111.2\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"141.2\" y=\"103.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.9\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1+i</text><text x=\"171.0\" y=\"96.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.094\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"171.0\" y=\"111.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.094\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"165.8\" y1=\"99.5\" x2=\"176.2\" y2=\"99.5\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"42.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply out the brackets: each part is multiplied by \\(e\\).",
+              "work": "\\(e\\cdot\\dfrac{\\sqrt{3}}{2}=\\dfrac{\\sqrt{3}\\,e}{2}\\quad(\\text{real part})\\)\n\\(e\\cdot\\dfrac{1}{2}=\\dfrac{e}{2}\\quad(\\text{imaginary part})\\)"
+            },
+            {
+              "explain": "Write in the form \\(x+iy\\).",
+              "work": "\\(e^{1+\\frac{i\\pi}{6}}=\\dfrac{\\sqrt{3}\\,e}{2}+\\dfrac{e}{2}\\,i\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B swaps the real and imaginary parts (that is the number for \\(\\dfrac{\\pi}{3}\\)).\nC forgets to multiply by \\(e\\).\nD uses the angle itself as the imaginary part."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11cii"
+          },
+          "keyPoints": [
+            {
+              "text": "Cartesian form",
+              "note": "Real part = \\(r\\cos\\theta\\), imaginary part = \\(r\\sin\\theta\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\sqrt{3}\\,e}{2}+\\dfrac{e}{2}\\,i\\)",
+            "\\(\\dfrac{e}{2}+\\dfrac{\\sqrt{3}\\,e}{2}\\,i\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}+\\dfrac{1}{2}\\,i\\)",
+            "\\(e+\\dfrac{\\pi}{6}\\,i\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{\\sqrt{3}\\,e}{2}+\\dfrac{e}{2}\\,i\\)"
         }
       ]
     },
@@ -13451,6 +13673,131 @@
           "answer": "The curve is a circle with centre \\((1,0)\\) and radius 1, with the origin removed (the equation needs \\(z\\neq0\\)). Equation: \\((x-1)^2+y^2=1\\).",
           "solution": "The curve is a circle with centre \\((1,0)\\) and radius 1, with the origin removed (the equation needs \\(z\\neq0\\)). Equation: \\((x-1)^2+y^2=1\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q13ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c)(i) For a complex number \\(z\\), shade the region of the Argand Plane where the inequalities\n\n\\(|z+1+i|\\le1\\) and \\(-\\dfrac{\\pi}{4}\\le\\arg(z+1+i)\\le\\dfrac{\\pi}{4}\\) hold simultaneously.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"115.0\" x2=\"274.4\" y2=\"115.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,115.0 273.0,117.8 273.0,112.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"220.0\" x2=\"150.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,10.0 152.8,17.0 147.2,17.0\" fill=\"#475569\"/><text x=\"272.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"140.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+          },
+          "hint": "Rewrite both inequalities so they look like \\(|z-z_0|\\) and \\(\\arg(z-z_0)\\) with the same \\(z_0\\). Then say what each one means about the position of \\(z\\) relative to that point \\(z_0\\).",
+          "steps": [
+            {
+              "explain": "Rewrite \\(z+1+i\\) as \\(z-(-1-i)\\). Then both conditions are about the same point \\(z_0=-1-i\\): the number \\(-1-i\\) is plotted at \\((-1,-1)\\).",
+              "work": "\\(z+1+i=z-(-1-i)\\)\n\\(z_0=-1-i\\ \\ \\text{(the point }(-1,-1)\\text{)}\\)"
+            },
+            {
+              "explain": "Modulus: \\(|z-z_0|\\le1\\) means the distance from \\(z\\) to \\(z_0\\) is at most 1: all points inside or on the circle with centre \\((-1,-1)\\) and radius 1 (the blue circle). The equal sign means the circle itself is included (draw it solid).",
+              "work": "\\(|z-(-1-i)|\\le1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 225\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"282.4\" y2=\"100.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"288.0,100.0 281.0,102.8 281.0,97.2\" fill=\"#475569\"/><line x1=\"170.0\" y1=\"212.0\" x2=\"170.0\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 172.8,25.0 167.2,25.0\" fill=\"#475569\"/><text x=\"280.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"186.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"180.0\" y=\"116.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"118.0\" cy=\"152.0\" r=\"52\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"118.0\" cy=\"152.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"110.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 − i</text><line x1=\"118.0\" y1=\"152.0\" x2=\"165.8\" y2=\"104.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"118.0\" y1=\"152.0\" x2=\"165.8\" y2=\"199.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"118.0\" y1=\"152.0\" x2=\"185.6\" y2=\"152.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"147.6\" y=\"87.2\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"147.6\" y=\"101.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"142.4\" y1=\"90.2\" x2=\"152.8\" y2=\"90.2\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"131.0\" y=\"212.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"147.6\" y=\"204.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"147.6\" y=\"219.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"142.4\" y1=\"207.8\" x2=\"152.8\" y2=\"207.8\" stroke=\"#dc2626\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Argument: \\(\\arg(z-z_0)\\) is the angle of the arrow from \\(z_0\\) to \\(z\\), measured from the direction of the positive real axis. The inequality \\(-\\dfrac{\\pi}{4}\\le\\arg(z-z_0)\\le\\dfrac{\\pi}{4}\\) keeps arrows between \\(-45^\\circ\\) and \\(+45^\\circ\\) (the two red dashed rays drawn from the centre). The rays themselves are included.",
+              "work": "\\(-\\dfrac{\\pi}{4}\\le\\arg\\left(z-(-1-i)\\right)\\le\\dfrac{\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 225\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"282.4\" y2=\"100.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"288.0,100.0 281.0,102.8 281.0,97.2\" fill=\"#475569\"/><line x1=\"170.0\" y1=\"212.0\" x2=\"170.0\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 172.8,25.0 167.2,25.0\" fill=\"#475569\"/><text x=\"280.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"186.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"180.0\" y=\"116.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"118.0\" cy=\"152.0\" r=\"52\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"118.0\" cy=\"152.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"110.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 − i</text><line x1=\"118.0\" y1=\"152.0\" x2=\"165.8\" y2=\"104.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"118.0\" y1=\"152.0\" x2=\"165.8\" y2=\"199.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"118.0\" y1=\"152.0\" x2=\"185.6\" y2=\"152.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"147.6\" y=\"87.2\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"147.6\" y=\"101.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"142.4\" y1=\"90.2\" x2=\"152.8\" y2=\"90.2\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"131.0\" y=\"212.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"147.6\" y=\"204.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"147.6\" y=\"219.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"142.4\" y1=\"207.8\" x2=\"152.8\" y2=\"207.8\" stroke=\"#dc2626\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Both conditions must hold at once, so keep the part of the disc that is between the two rays. That is a slice of the circle (a sector) on the right of the centre, shown in green. The centre itself has no argument (the zero arrow has no direction), so mark it as an open circle.",
+              "work": "\\(\\text{region}=\\text{sector, centre }(-1,-1),\\ \\text{radius }1,\\ -45^\\circ\\le\\theta\\le45^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 225\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"282.4\" y2=\"100.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"288.0,100.0 281.0,102.8 281.0,97.2\" fill=\"#475569\"/><line x1=\"170.0\" y1=\"212.0\" x2=\"170.0\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 172.8,25.0 167.2,25.0\" fill=\"#475569\"/><text x=\"280.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"186.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"180.0\" y=\"116.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M118.0,152.0 L154.8,115.2 A52,52 0 0 1 154.8,188.8 Z\" fill=\"#16a34a\" fill-opacity=\".35\" stroke=\"none\"/><circle cx=\"118.0\" cy=\"152.0\" r=\"52\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"118.0\" cy=\"152.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"110.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 − i</text><line x1=\"118.0\" y1=\"152.0\" x2=\"154.8\" y2=\"115.2\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"118.0\" y1=\"152.0\" x2=\"154.8\" y2=\"188.8\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"118.0\" y1=\"152.0\" x2=\"185.6\" y2=\"152.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"147.6\" y=\"87.2\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"147.6\" y=\"101.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"142.4\" y1=\"90.2\" x2=\"152.8\" y2=\"90.2\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"131.0\" y=\"212.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"147.6\" y=\"204.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"147.6\" y=\"219.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"142.4\" y1=\"207.8\" x2=\"152.8\" y2=\"207.8\" stroke=\"#dc2626\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Summary of the drawing: draw the arc and the two radii at \\(\\pm45^\\circ\\) as solid lines (the equals signs mean they are included), put an open circle at the centre \\((-1,-1)\\), and shade between the radii inside the circle.",
+              "work": "\\(|z+1+i|\\le1\\ \\cap\\ -\\dfrac{\\pi}{4}\\le\\arg(z+1+i)\\le\\dfrac{\\pi}{4}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "13ci"
+          },
+          "keyPoints": [
+            {
+              "text": "shade the region",
+              "note": "Both inequalities are measured from the same centre -1 - i."
+            },
+            {
+              "text": "hold simultaneously",
+              "note": "The region must satisfy both conditions: an intersection."
+            }
+          ],
+          "answer": "The region is the sector of the closed disc with centre \\(-1-i\\) and radius 1 between the rays making angles \\(-\\dfrac{\\pi}{4}\\) and \\(\\dfrac{\\pi}{4}\\) with the positive real direction at the centre: the part of the disc to the right of the centre, bounded by two radii at \\(45^\\circ\\) above and below the horizontal and the arc. The boundary lines and arc are solid, and the centre \\(-1-i\\) is excluded (open circle).",
+          "solution": "The region is the sector of the closed disc with centre \\(-1-i\\) and radius 1 between the rays making angles \\(-\\dfrac{\\pi}{4}\\) and \\(\\dfrac{\\pi}{4}\\) with the positive real direction at the centre: the part of the disc to the right of the centre, bounded by two radii at \\(45^\\circ\\) above and below the horizontal and the arc. The boundary lines and arc are solid, and the centre \\(-1-i\\) is excluded (open circle).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q13cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c)(ii) The complex number \\(z\\) satisfies \\(|z+1+i|=1\\). What is the smallest distance that \\(z\\) can be from the real number \\(-2\\) on an Argand diagram?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"115.0\" x2=\"274.4\" y2=\"115.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,115.0 273.0,117.8 273.0,112.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"220.0\" x2=\"150.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,10.0 152.8,17.0 147.2,17.0\" fill=\"#475569\"/><text x=\"272.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"140.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+          },
+          "hint": "The equation \\(|z+1+i|=1\\) is a circle. Find its centre and radius, then find the distance from the centre to the point \\(-2\\) and see whether that point is outside or inside the circle.",
+          "steps": [
+            {
+              "explain": "Rewrite \\(|z+1+i|=1\\) as \\(|z-(-1-i)|=1\\): the points \\(z\\) at distance 1 from \\(-1-i\\), which is a circle with centre \\(C(-1,-1)\\) and radius 1.",
+              "work": "\\(|z-(-1-i)|=1:\\ \\text{centre }C(-1,-1),\\ \\text{radius }1\\)"
+            },
+            {
+              "explain": "The real number \\(-2\\) is the point \\((-2,0)\\) on the real axis. Find its distance from the centre \\(C\\) with Pythagoras (horizontal difference \\(1\\), vertical difference \\(1\\)).",
+              "work": "\\(CZ=\\sqrt{(-2-(-1))^2+(0-(-1))^2}=\\sqrt{1+1}=\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Compare with the radius: \\(\\sqrt{2}\\approx1.41>1\\), so the point \\(-2\\) is outside the circle (the black dot is not on the blue circle).",
+              "work": "\\(CZ=\\sqrt{2}>1=\\text{radius}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 244\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"66.0\" x2=\"324.4\" y2=\"66.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,66.0 323.0,68.8 323.0,63.2\" fill=\"#475569\"/><line x1=\"230.0\" y1=\"216.0\" x2=\"230.0\" y2=\"13.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"230.0,8.0 232.8,15.0 227.2,15.0\" fill=\"#475569\"/><text x=\"322.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"246.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"160.0\" cy=\"136.0\" r=\"70\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"160.0\" y1=\"136.0\" x2=\"110.5\" y2=\"86.5\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"110.5\" y1=\"86.5\" x2=\"90.0\" y2=\"66.0\" stroke=\"#16a34a\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"136.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"110.5\" cy=\"86.5\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"90.0\" cy=\"66.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"170.0\" y=\"160.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 − i</text><text x=\"90.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"153.3\" y=\"105.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"84.5\" y=\"112.5\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2 − 1</text><text x=\"190.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">distance from the centre to −2 is √2</text></svg>"
+              }
+            },
+            {
+              "explain": "For a point outside a circle, the nearest point of the circle is on the straight line to the centre. Along this line, travel \\(\\sqrt{2}\\) from \\(C\\) to \\(-2\\); the first 1 unit of it is inside the circle (the radius), so the remaining part (green) is outside.",
+              "work": "\\(\\text{smallest distance}=CZ-\\text{radius}=\\sqrt{2}-1\\)"
+            },
+            {
+              "explain": "So the smallest possible distance is \\(\\sqrt{2}-1\\approx0.41\\).",
+              "work": "\\(\\sqrt{2}-1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(1\\)) is the radius, not the distance to \\(-2\\).\nC (\\(\\sqrt{2}\\)) is the distance from the centre to \\(-2\\), not from the circle.\nD (\\(\\sqrt{2}+1\\)) is the largest distance from the circle to \\(-2\\) (the far side of the circle)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "13cii"
+          },
+          "keyPoints": [
+            {
+              "text": "smallest distance",
+              "note": "Distance to the centre, minus the radius."
+            },
+            {
+              "text": "Argand diagram",
+              "note": "Read a circle's centre and radius from |z - z0| = r."
+            }
+          ],
+          "options": [
+            "\\(\\sqrt{2}-1\\)",
+            "\\(1\\)",
+            "\\(\\sqrt{2}\\)",
+            "\\(\\sqrt{2}+1\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\sqrt{2}-1\\)"
         }
       ]
     },

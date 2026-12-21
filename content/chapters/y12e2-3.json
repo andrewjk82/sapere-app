@@ -3746,6 +3746,116 @@
           ],
           "answer": 1,
           "solution": "\\(1\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(b)(ii) It is known that \\(1+i\\sqrt{3}=2\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\). Find the value of \\(\\left(1+i\\sqrt{3}\\right)^6\\).",
+          "hint": "Use de Moivre's theorem: \\((r\\,\\text{cis}\\,\\theta)^n=r^n\\,\\text{cis}(n\\theta)\\). The modulus is raised to the power, and the argument is multiplied.",
+          "steps": [
+            {
+              "explain": "Start from the modulus-argument form of the number.",
+              "work": "\\(\\left(1+i\\sqrt{3}\\right)^6=\\left[2\\,\\text{cis}\\left(\\dfrac{\\pi}{3}\\right)\\right]^6\\)"
+            },
+            {
+              "explain": "Apply de Moivre's theorem: raise the modulus to the power 6 and multiply the argument by 6.",
+              "work": "\\(=2^6\\,\\text{cis}\\left(6\\times\\dfrac{\\pi}{3}\\right)\\)\n\\(=64\\,\\text{cis}(2\\pi)\\)"
+            },
+            {
+              "explain": "The argument \\(2\\pi\\) is one full turn, so the direction is back on the positive real axis. Six turns of \\(60^\\circ\\) make exactly one full circle.",
+              "work": "\\(\\text{cis}(2\\pi)=\\cos2\\pi+i\\sin2\\pi=1+0i=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 262\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"128.0\" x2=\"274.4\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,128.0 273.0,130.8 273.0,125.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"243.0\" x2=\"150.0\" y2=\"18.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,13.0 152.8,20.0 147.2,20.0\" fill=\"#475569\"/><text x=\"272.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"128\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"227.6\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"234.0,128.0 226.0,131.2 226.0,124.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"188.8\" y2=\"60.8\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"192.0,55.3 190.8,63.8 185.2,60.6\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"111.2\" y2=\"60.8\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"108.0,55.3 114.8,60.6 109.2,63.8\" fill=\"#16a34a\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"72.4\" y2=\"128.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"66.0,128.0 74.0,124.8 74.0,131.2\" fill=\"#d97706\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"111.2\" y2=\"195.2\" stroke=\"#7c3aed\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"108.0,200.7 109.2,192.2 114.8,195.4\" fill=\"#7c3aed\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"188.8\" y2=\"195.2\" stroke=\"#0f766e\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"192.0,200.7 185.2,195.4 190.8,192.2\" fill=\"#0f766e\"/><text x=\"242.0\" y=\"122.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 0 or 6</text><text x=\"202.0\" y=\"47.3\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 1</text><text x=\"98.0\" y=\"47.3\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 2</text><text x=\"58.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 3</text><text x=\"98.0\" y=\"216.7\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 4</text><text x=\"202.0\" y=\"216.7\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(\\left(1+i\\sqrt{3}\\right)^6=64\\times1=64\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(-64\\)) would need an argument of \\(\\pi\\), but \\(6\\times\\dfrac{\\pi}{3}=2\\pi\\).\nC (\\(64i\\)) would need an argument of \\(\\dfrac{\\pi}{2}\\).\nD (\\(32\\)) has the wrong modulus: \\(2^6=64\\), not \\(2^5\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the value",
+              "note": "Raise the modulus to the power and multiply the argument by the power."
+            }
+          ],
+          "options": [
+            "\\(64\\)",
+            "\\(-64\\)",
+            "\\(64i\\)",
+            "\\(32\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(64\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q11biii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b)(iii) Is it possible for \\(\\left(1+i\\sqrt{3}\\right)^n\\), where \\(n\\) is an integer, to be purely imaginary? Give reasons for your answer.",
+          "hint": "Write \\(\\left(1+i\\sqrt{3}\\right)^n=2^n\\,\\text{cis}\\dfrac{n\\pi}{3}\\). A purely imaginary number lies on the imaginary axis: its real part is zero, so \\(\\cos\\dfrac{n\\pi}{3}\\) must be zero. Ask which angles do that and whether \\(n\\) can be a whole number.",
+          "steps": [
+            {
+              "explain": "Use de Moivre's theorem on \\(1+i\\sqrt{3}=2\\,\\text{cis}\\dfrac{\\pi}{3}\\) (from part (i)).",
+              "work": "\\(\\left(1+i\\sqrt{3}\\right)^n=2^n\\,\\text{cis}\\left(\\dfrac{n\\pi}{3}\\right)=2^n\\left(\\cos\\dfrac{n\\pi}{3}+i\\sin\\dfrac{n\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "'Purely imaginary' means real part \\(0\\) and imaginary part not \\(0\\). Since \\(2^n\\) is never zero, we need \\(\\cos\\dfrac{n\\pi}{3}=0\\). Cosine is zero at \\(\\dfrac{\\pi}{2}\\), \\(\\dfrac{3\\pi}{2}\\), and so on: that is the red line (the imaginary axis).",
+              "work": "\\(\\cos\\dfrac{n\\pi}{3}=0\\ \\Leftrightarrow\\ \\dfrac{n\\pi}{3}=\\dfrac{\\pi}{2}+k\\pi,\\quad k\\in\\mathbb{Z}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 262\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"128.0\" x2=\"274.4\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,128.0 273.0,130.8 273.0,125.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"243.0\" x2=\"150.0\" y2=\"18.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,13.0 152.8,20.0 147.2,20.0\" fill=\"#475569\"/><text x=\"272.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"128\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"227.6\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"234.0,128.0 226.0,131.2 226.0,124.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"188.8\" y2=\"60.8\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"192.0,55.3 190.8,63.8 185.2,60.6\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"111.2\" y2=\"60.8\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"108.0,55.3 114.8,60.6 109.2,63.8\" fill=\"#16a34a\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"72.4\" y2=\"128.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"66.0,128.0 74.0,124.8 74.0,131.2\" fill=\"#d97706\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"111.2\" y2=\"195.2\" stroke=\"#7c3aed\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"108.0,200.7 109.2,192.2 114.8,195.4\" fill=\"#7c3aed\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"188.8\" y2=\"195.2\" stroke=\"#0f766e\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"192.0,200.7 185.2,195.4 190.8,192.2\" fill=\"#0f766e\"/><line x1=\"150.0\" y1=\"32.0\" x2=\"150.0\" y2=\"224.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"242.0\" y=\"122.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 0 or 6</text><text x=\"202.0\" y=\"47.3\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 1</text><text x=\"98.0\" y=\"47.3\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 2</text><text x=\"58.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 3</text><text x=\"98.0\" y=\"216.7\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 4</text><text x=\"202.0\" y=\"216.7\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(n\\): divide through by \\(\\pi\\) and multiply by 3.",
+              "work": "\\(\\dfrac{n}{3}=\\dfrac{1}{2}+k\\)\n\\(n=\\dfrac{3}{2}+3k=\\dfrac{3(2k+1)}{2}\\)"
+            },
+            {
+              "explain": "Because \\(2k+1\\) is odd, \\(\\dfrac{3(2k+1)}{2}\\) is half of an odd number, which is never a whole number. So there is no integer \\(n\\) that works.",
+              "work": "\\(k=0:\\ n=1.5,\\quad k=1:\\ n=4.5,\\quad k=-1:\\ n=-1.5\\ \\ \\text{(none are integers)}\\)"
+            },
+            {
+              "explain": "Check by listing the first values of \\(n\\): the argument \\(\\dfrac{n\\pi}{3}\\) moves in steps of \\(60^\\circ\\) through \\(0^\\circ,60^\\circ,120^\\circ,180^\\circ,240^\\circ,300^\\circ\\) and repeats. It never lands on \\(90^\\circ\\) or \\(270^\\circ\\).",
+              "work": "\\(n=0,1,2,3,4,5\\ \\Rightarrow\\ \\text{angle}=0^\\circ,60^\\circ,120^\\circ,180^\\circ,240^\\circ,300^\\circ\\)"
+            },
+            {
+              "explain": "Conclusion: No, it is not possible. Why not the other options?",
+              "work": "B: \\(\\text{cis}\\,\\pi=-1\\) is real (it has real part \\(-1\\)), so \\(n=3\\) gives \\(-8\\), a real number.\nC: \\(\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}\\neq0\\), so \\((1+i\\sqrt{3})^2=-2+2i\\sqrt{3}\\) has a real part.\nD gives the right answer 'No' but the reason is not valid: the modulus being non-zero does not decide whether the real part is zero."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "11biii"
+          },
+          "keyPoints": [
+            {
+              "text": "purely imaginary",
+              "note": "A purely imaginary number has real part 0 and imaginary part not 0."
+            }
+          ],
+          "options": [
+            "No, because for it to be purely imaginary we need \\(\\dfrac{n\\pi}{3}=\\dfrac{\\pi}{2}+k\\pi\\) for some integer \\(k\\), which gives \\(n=\\dfrac{3}{2}+3k\\), never an integer.",
+            "Yes, when \\(n=3\\), because \\(\\text{cis}\\,\\pi=-1\\) has no real part.",
+            "Yes, when \\(n=2\\), because \\(\\text{cis}\\dfrac{2\\pi}{3}\\) has no real part.",
+            "No, because the modulus \\(2^n\\) is never zero."
+          ],
+          "answer": 0,
+          "solution": "No, because for it to be purely imaginary we need \\(\\dfrac{n\\pi}{3}=\\dfrac{\\pi}{2}+k\\pi\\) for some integer \\(k\\), which gives \\(n=\\dfrac{3}{2}+3k\\), never an integer."
         }
       ]
     },
@@ -7060,6 +7170,166 @@
           ],
           "answer": 0,
           "solution": "\\(\\cos\\dfrac{\\pi}{9},\\ \\cos\\dfrac{5\\pi}{9},\\ \\cos\\dfrac{7\\pi}{9}\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q15bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) (i) Use De Moivre's Theorem to express \\(\\cos5\\theta\\) and \\(\\sin5\\theta\\) in terms of powers of \\(\\sin\\theta\\) and \\(\\cos\\theta\\).",
+          "hint": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^5=\\cos5\\theta+i\\sin5\\theta\\). Expand the left side with the binomial theorem (coefficients \\(1,5,10,10,5,1\\)), remember \\(i^2=-1\\), then match the real and the imaginary parts.",
+          "steps": [
+            {
+              "explain": "De Moivre's Theorem says \\((\\cos\\theta+i\\sin\\theta)^n=\\cos n\\theta+i\\sin n\\theta\\). With \\(n=5\\), the right side is exactly the pair we are asked about. Write \\(c=\\cos\\theta\\) and \\(s=\\sin\\theta\\) to shorten the working.",
+              "work": "\\((c+is)^5=\\cos5\\theta+i\\sin5\\theta\\)"
+            },
+            {
+              "explain": "Expand \\((c+is)^5\\) with the binomial theorem. The coefficients are row 5 of Pascal's triangle: \\(1,\\ 5,\\ 10,\\ 10,\\ 5,\\ 1\\).",
+              "work": "\\((c+is)^5=c^5+5c^4(is)+10c^3(is)^2+10c^2(is)^3+5c(is)^4+(is)^5\\)"
+            },
+            {
+              "explain": "Work out the powers of \\(i\\): \\(i^2=-1\\), \\(i^3=-i\\), \\(i^4=1\\), \\(i^5=i\\).",
+              "work": "\\(=c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
+            },
+            {
+              "explain": "Collect the real terms (no \\(i\\)) and the imaginary terms (those with \\(i\\)).",
+              "work": "\\(\\text{real: }\\ c^5-10c^3s^2+5cs^4\\)\n\\(\\text{imaginary: }\\ 5c^4s-10c^2s^3+s^5\\)"
+            },
+            {
+              "explain": "Two complex numbers are equal when their real parts are equal and their imaginary parts are equal.",
+              "work": "\\(\\cos5\\theta=\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta\\)\n\\(\\sin5\\theta=5\\cos^4\\theta\\sin\\theta-10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has all plus signs: it forgets \\(i^2=-1\\) and \\(i^3=-i\\) (the terms with \\(s^2\\) and \\(s^3\\) must be negative).\nC has the coefficients 5 and 10 swapped: the middle terms come from \\(\\binom{5}{2}=10\\) and \\(\\binom{5}{4}=5\\).\nD swaps the roles: the real part (cosine) has the terms with an even power of \\(s\\) (\\(s^0,s^2,s^4\\)), the imaginary part (sine) has odd powers."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "15bi"
+          },
+          "keyPoints": [
+            {
+              "text": "De Moivre's Theorem",
+              "note": "Expand \\((\\cos\\theta+i\\sin\\theta)^5\\), then compare real and imaginary parts."
+            }
+          ],
+          "options": [
+            "\\(\\begin{aligned}\\cos5\\theta&=\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta\\\\ \\sin5\\theta&=5\\cos^4\\theta\\sin\\theta-10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\end{aligned}\\)",
+            "\\(\\begin{aligned}\\cos5\\theta&=\\cos^5\\theta+10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta\\\\ \\sin5\\theta&=5\\cos^4\\theta\\sin\\theta+10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\end{aligned}\\)",
+            "\\(\\begin{aligned}\\cos5\\theta&=\\cos^5\\theta-5\\cos^3\\theta\\sin^2\\theta+10\\cos\\theta\\sin^4\\theta\\\\ \\sin5\\theta&=5\\cos^4\\theta\\sin\\theta-5\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\end{aligned}\\)",
+            "\\(\\begin{aligned}\\cos5\\theta&=5\\cos^4\\theta\\sin\\theta-10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\\\ \\sin5\\theta&=\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\begin{aligned}\\cos5\\theta&=\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta\\\\ \\sin5\\theta&=5\\cos^4\\theta\\sin\\theta-10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\end{aligned}\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q15bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b)(ii) It has been shown that \\(\\cos5\\theta=\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta\\) and \\(\\sin5\\theta=5\\cos^4\\theta\\sin\\theta-10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta\\). Write an expression for \\(\\tan5\\theta\\) in terms of \\(t\\), where \\(t=\\tan\\theta\\).",
+          "hint": "Write \\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\). Divide the top and the bottom by \\(\\cos^5\\theta\\) so that every \\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\) becomes \\(t\\).",
+          "steps": [
+            {
+              "explain": "Use \\(\\tan A=\\dfrac{\\sin A}{\\cos A}\\) with \\(A=5\\theta\\) and put in the two results.",
+              "work": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}=\\dfrac{5\\cos^4\\theta\\sin\\theta-10\\cos^2\\theta\\sin^3\\theta+\\sin^5\\theta}{\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta}\\)"
+            },
+            {
+              "explain": "Every term has total degree 5 in sine and cosine, so divide the top and the bottom by \\(\\cos^5\\theta\\) (this does not change the fraction).",
+              "work": "\\(\\tan5\\theta=\\dfrac{\\dfrac{5\\cos^4\\theta\\sin\\theta}{\\cos^5\\theta}-\\dfrac{10\\cos^2\\theta\\sin^3\\theta}{\\cos^5\\theta}+\\dfrac{\\sin^5\\theta}{\\cos^5\\theta}}{\\dfrac{\\cos^5\\theta}{\\cos^5\\theta}-\\dfrac{10\\cos^3\\theta\\sin^2\\theta}{\\cos^5\\theta}+\\dfrac{5\\cos\\theta\\sin^4\\theta}{\\cos^5\\theta}}\\)"
+            },
+            {
+              "explain": "Simplify each term. Each ratio becomes a power of \\(\\dfrac{\\sin\\theta}{\\cos\\theta}=t\\).",
+              "work": "\\(\\text{top: }\\ 5\\dfrac{\\sin\\theta}{\\cos\\theta}-10\\dfrac{\\sin^3\\theta}{\\cos^3\\theta}+\\dfrac{\\sin^5\\theta}{\\cos^5\\theta}=5t-10t^3+t^5\\)\n\\(\\text{bottom: }\\ 1-10\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}+5\\dfrac{\\sin^4\\theta}{\\cos^4\\theta}=1-10t^2+5t^4\\)"
+            },
+            {
+              "explain": "Write the result, then reorder the terms by descending power to match the option.",
+              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4}=\\dfrac{t^5-10t^3+5t}{5t^4-10t^2+1}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the reciprocal: it is \\(\\cot5\\theta\\).\nC has all plus signs (it forgets the negative terms from \\(i^2=-1\\) in part (i)).\nD has the coefficients of the bottom swapped: it should be \\(5t^4\\) and \\(-10t^2\\) (the bottom comes from \\(\\cos5\\theta\\), which has \\(5\\cos\\theta\\sin^4\\theta\\))."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "15bii"
+          },
+          "keyPoints": [
+            {
+              "text": "in terms of",
+              "note": "Divide numerator and denominator by \\(\\cos^5\\theta\\) so everything becomes powers of \\(t\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{t^5-10t^3+5t}{5t^4-10t^2+1}\\)",
+            "\\(\\dfrac{5t^4-10t^2+1}{t^5-10t^3+5t}\\)",
+            "\\(\\dfrac{t^5+10t^3+5t}{5t^4+10t^2+1}\\)",
+            "\\(\\dfrac{t^5-10t^3+5t}{10t^4-5t^2+1}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{t^5-10t^3+5t}{5t^4-10t^2+1}\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q15biii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b)(iii) It has been shown that \\(\\tan5\\theta=\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4}\\), where \\(t=\\tan\\theta\\). By solving \\(\\tan5\\theta=0\\), deduce that:\n\n\\(\\tan\\dfrac{\\pi}{5}\\tan\\dfrac{2\\pi}{5}\\tan\\dfrac{3\\pi}{5}\\tan\\dfrac{4\\pi}{5}=5\\).",
+          "hint": "A fraction is zero when its top is zero. Set the numerator of \\(\\tan5\\theta\\) to zero and factorise. Then find which angles \\(\\theta\\) solve \\(\\tan5\\theta=0\\) and use the product of the roots of the quartic.",
+          "steps": [
+            {
+              "explain": "A fraction equals zero only when its numerator is zero (and the denominator is not zero). Set the numerator equal to zero.",
+              "work": "\\(\\tan5\\theta=0\\ \\Rightarrow\\ 5t-10t^3+t^5=0\\)\n\\(t\\left(t^4-10t^2+5\\right)=0\\)"
+            },
+            {
+              "explain": "So either \\(t=0\\) (that is \\(\\theta=0\\)) or \\(t\\) is a root of the quartic \\(t^4-10t^2+5=0\\). Next find which angles solve \\(\\tan5\\theta=0\\) directly.",
+              "work": "\\(t=0\\quad\\text{or}\\quad t^4-10t^2+5=0\\)"
+            },
+            {
+              "explain": "The tangent is zero at whole numbers of half-turns: \\(5\\theta=k\\pi\\). So \\(\\theta=\\dfrac{k\\pi}{5}\\). The graph of \\(y=\\tan5\\theta\\) crosses zero at these red points. The values \\(k=1,2,3,4\\) give four angles between \\(0\\) and \\(\\pi\\).",
+              "work": "\\(\\tan5\\theta=0\\ \\Leftrightarrow\\ 5\\theta=k\\pi\\ \\Leftrightarrow\\ \\theta=\\dfrac{\\pi}{5},\\ \\dfrac{2\\pi}{5},\\ \\dfrac{3\\pi}{5},\\ \\dfrac{4\\pi}{5}\\ \\ (k=1,2,3,4)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 206\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"95.0\" x2=\"294.4\" y2=\"95.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,95.0 293.0,97.8 293.0,92.2\" fill=\"#475569\"/><line x1=\"30.0\" y1=\"175.0\" x2=\"30.0\" y2=\"21.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"30.0,16.0 32.8,23.0 27.2,23.0\" fill=\"#475569\"/><polyline points=\"30.0,95.0 30.4,94.5 30.7,93.9 31.1,93.4 31.4,92.9 31.8,92.3 32.1,91.8 32.5,91.3 32.8,90.7 33.2,90.2 33.5,89.6 33.9,89.1 34.2,88.5 34.6,87.9 34.9,87.4 35.3,86.8 35.6,86.2 36.0,85.6 36.3,85.0 36.7,84.3 37.0,83.7 37.4,83.0 37.7,82.4 38.1,81.7 38.4,81.0 38.8,80.3 39.1,79.5 39.5,78.8 39.8,78.0 40.2,77.2 40.5,76.4 40.9,75.5 41.2,74.6 41.6,73.7 41.9,72.7 42.3,71.7 42.6,70.7 43.0,69.6 43.3,68.4 43.7,67.2 44.0,65.9 44.4,64.6 44.7,63.2 45.1,61.7 45.4,60.1 45.8,58.4 46.1,56.6 46.5,54.6 46.8,52.5 47.2,50.2 47.5,47.8 47.9,45.1 48.2,42.1 48.6,38.9 48.9,35.3 49.3,31.3 49.6,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"60.4,163.3 61.1,154.7 61.8,147.9 62.5,142.2 63.2,137.5 63.9,133.4 64.6,129.9 65.3,126.8 66.0,124.1 66.7,121.6 67.4,119.3 68.1,117.3 68.8,115.4 69.5,113.6 70.2,112.0 70.9,110.5 71.6,109.0 72.3,107.6 73.0,106.3 73.7,105.0 74.4,103.8 75.1,102.6 75.8,101.5 76.5,100.4 77.2,99.3 77.9,98.2 78.6,97.1 79.3,96.1 80.0,95.0 80.7,93.9 81.4,92.9 82.1,91.8 82.8,90.7 83.5,89.6 84.2,88.5 84.9,87.4 85.6,86.2 86.3,85.0 87.0,83.7 87.7,82.4 88.4,81.0 89.1,79.5 89.8,78.0 90.5,76.4 91.2,74.6 91.9,72.7 92.6,70.7 93.3,68.4 94.0,65.9 94.7,63.2 95.4,60.1 96.1,56.6 96.8,52.5 97.5,47.8 98.2,42.1 98.9,35.3 99.6,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110.4,163.3 111.1,154.7 111.8,147.9 112.5,142.2 113.2,137.5 113.9,133.4 114.6,129.9 115.3,126.8 116.0,124.1 116.7,121.6 117.4,119.3 118.1,117.3 118.8,115.4 119.5,113.6 120.2,112.0 120.9,110.5 121.6,109.0 122.3,107.6 123.0,106.3 123.7,105.0 124.4,103.8 125.1,102.6 125.8,101.5 126.5,100.4 127.2,99.3 127.9,98.2 128.6,97.1 129.3,96.1 130.0,95.0 130.7,93.9 131.4,92.9 132.1,91.8 132.8,90.7 133.5,89.6 134.2,88.5 134.9,87.4 135.6,86.2 136.3,85.0 137.0,83.7 137.7,82.4 138.4,81.0 139.1,79.5 139.8,78.0 140.5,76.4 141.2,74.6 141.9,72.7 142.6,70.7 143.3,68.4 144.0,65.9 144.7,63.2 145.4,60.1 146.1,56.6 146.8,52.5 147.5,47.8 148.2,42.1 148.9,35.3 149.6,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"160.4,163.3 161.1,154.7 161.8,147.9 162.5,142.2 163.2,137.5 163.9,133.4 164.6,129.9 165.3,126.8 166.0,124.1 166.7,121.6 167.4,119.3 168.1,117.3 168.8,115.4 169.5,113.6 170.2,112.0 170.9,110.5 171.6,109.0 172.3,107.6 173.0,106.3 173.7,105.0 174.4,103.8 175.1,102.6 175.8,101.5 176.5,100.4 177.2,99.3 177.9,98.2 178.6,97.1 179.3,96.1 180.0,95.0 180.7,93.9 181.4,92.9 182.1,91.8 182.8,90.7 183.5,89.6 184.2,88.5 184.9,87.4 185.6,86.2 186.3,85.0 187.0,83.7 187.7,82.4 188.4,81.0 189.1,79.5 189.8,78.0 190.5,76.4 191.2,74.6 191.9,72.7 192.6,70.7 193.3,68.4 194.0,65.9 194.7,63.2 195.4,60.1 196.1,56.6 196.8,52.5 197.5,47.8 198.2,42.1 198.9,35.3 199.6,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"210.4,163.3 211.1,154.7 211.8,147.9 212.5,142.2 213.2,137.5 213.9,133.4 214.6,129.9 215.3,126.8 216.0,124.1 216.7,121.6 217.4,119.3 218.1,117.3 218.8,115.4 219.5,113.6 220.2,112.0 220.9,110.5 221.6,109.0 222.3,107.6 223.0,106.3 223.7,105.0 224.4,103.8 225.1,102.6 225.8,101.5 226.5,100.4 227.2,99.3 227.9,98.2 228.6,97.1 229.3,96.1 230.0,95.0 230.7,93.9 231.4,92.9 232.1,91.8 232.8,90.7 233.5,89.6 234.2,88.5 234.9,87.4 235.6,86.2 236.3,85.0 237.0,83.7 237.7,82.4 238.4,81.0 239.1,79.5 239.8,78.0 240.5,76.4 241.2,74.6 241.9,72.7 242.6,70.7 243.3,68.4 244.0,65.9 244.7,63.2 245.4,60.1 246.1,56.6 246.8,52.5 247.5,47.8 248.2,42.1 248.9,35.3 249.6,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"260.4,163.3 260.7,158.7 261.1,154.7 261.4,151.1 261.8,147.9 262.1,144.9 262.5,142.2 262.8,139.8 263.2,137.5 263.5,135.4 263.9,133.4 264.2,131.6 264.6,129.9 264.9,128.3 265.3,126.8 265.6,125.4 266.0,124.1 266.3,122.8 266.7,121.6 267.0,120.4 267.4,119.3 267.7,118.3 268.1,117.3 268.4,116.3 268.8,115.4 269.1,114.5 269.5,113.6 269.8,112.8 270.2,112.0 270.5,111.2 270.9,110.5 271.2,109.7 271.6,109.0 271.9,108.3 272.3,107.6 272.6,107.0 273.0,106.3 273.3,105.7 273.7,105.0 274.0,104.4 274.4,103.8 274.7,103.2 275.1,102.6 275.4,102.1 275.8,101.5 276.1,100.9 276.5,100.4 276.8,99.8 277.2,99.3 277.5,98.7 277.9,98.2 278.2,97.7 278.6,97.1 278.9,96.6 279.3,96.1 279.6,95.5 280.0,95.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"95.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"93.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"93.0\" y=\"120.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"88.2\" y1=\"110.0\" x2=\"97.8\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><circle cx=\"130.0\" cy=\"95.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"143.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"143.0\" y=\"120.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"135.9\" y1=\"110.0\" x2=\"150.1\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><circle cx=\"180.0\" cy=\"95.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"193.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"193.0\" y=\"120.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"185.9\" y1=\"110.0\" x2=\"200.1\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><circle cx=\"230.0\" cy=\"95.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"243.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4π</text><text x=\"243.0\" y=\"120.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"235.9\" y1=\"110.0\" x2=\"250.1\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"150.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = tan 5θ crosses 0 at the four red points</text></svg>"
+              }
+            },
+            {
+              "explain": "For these four angles \\(t=\\tan\\theta\\) is non-zero. Is it a root of the quartic? When \\(\\tan5\\theta=0\\) we have \\(\\sin5\\theta=0\\) and \\(\\cos5\\theta=\\pm1\\), so the denominator is non-zero and the numerator must be zero: \\(t\\) satisfies \\(t(t^4-10t^2+5)=0\\) with \\(t\\neq0\\).",
+              "work": "\\(t=\\tan\\dfrac{k\\pi}{5}\\neq0\\ \\Rightarrow\\ t^4-10t^2+5=0\\)"
+            },
+            {
+              "explain": "Are the four values different? Use \\(\\tan(\\pi-x)=-\\tan x\\): \\(\\tan\\dfrac{3\\pi}{5}=-\\tan\\dfrac{2\\pi}{5}\\) and \\(\\tan\\dfrac{4\\pi}{5}=-\\tan\\dfrac{\\pi}{5}\\). The four values are \\(\\pm\\tan\\dfrac{\\pi}{5}\\) and \\(\\pm\\tan\\dfrac{2\\pi}{5}\\), and \\(\\tan\\dfrac{\\pi}{5}\\neq\\tan\\dfrac{2\\pi}{5}\\) (tangent is increasing on \\(\\left(0,\\dfrac{\\pi}{2}\\right)\\)). So they are four different roots.",
+              "work": "\\(\\tan\\dfrac{\\pi}{5},\\ \\ \\tan\\dfrac{2\\pi}{5},\\ \\ -\\tan\\dfrac{2\\pi}{5},\\ \\ -\\tan\\dfrac{\\pi}{5}\\quad\\text{(four different values)}\\)"
+            },
+            {
+              "explain": "A quartic has at most four roots, so these four values are all of its roots. For a polynomial \\(t^4+a_3t^3+a_2t^2+a_1t+a_0\\) the product of the four roots equals \\(a_0\\) (even degree, leading coefficient 1). Here \\(a_0=5\\).",
+              "work": "\\(t^4+0t^3-10t^2+0t+5=0\\ \\Rightarrow\\ \\text{product of roots}=5\\)"
+            },
+            {
+              "explain": "Therefore the product of the four tangents is 5.",
+              "work": "\\(\\tan\\dfrac{\\pi}{5}\\times\\tan\\dfrac{2\\pi}{5}\\times\\tan\\dfrac{3\\pi}{5}\\times\\tan\\dfrac{4\\pi}{5}=5\\quad\\text{as required.}\\)\nCheck: \\(\\tan\\dfrac{\\pi}{5}\\tan\\dfrac{2\\pi}{5}\\approx0.7265\\times3.0777=2.236=\\sqrt{5}\\), and \\((\\sqrt{5})^2=5\\) because the other two are the negatives."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "15biii"
+          },
+          "keyPoints": [
+            {
+              "text": "By solving",
+              "note": "Set the numerator of \\(\\tan5\\theta\\) to zero, then use the product of the roots of the quartic."
+            }
+          ],
+          "answer": "When \\(\\tan5\\theta=0\\) the numerator is zero: \\(t(t^4-10t^2+5)=0\\). The solutions \\(\\theta=\\dfrac{\\pi}{5},\\dfrac{2\\pi}{5},\\dfrac{3\\pi}{5},\\dfrac{4\\pi}{5}\\) give four different non-zero values of \\(t\\), so they are the four roots of \\(t^4-10t^2+5=0\\). The product of the roots of \\(t^4+0t^3-10t^2+0t+5=0\\) is \\(\\dfrac{5}{1}=5\\).",
+          "solution": "When \\(\\tan5\\theta=0\\) the numerator is zero: \\(t(t^4-10t^2+5)=0\\). The solutions \\(\\theta=\\dfrac{\\pi}{5},\\dfrac{2\\pi}{5},\\dfrac{3\\pi}{5},\\dfrac{4\\pi}{5}\\) give four different non-zero values of \\(t\\), so they are the four roots of \\(t^4-10t^2+5=0\\). The product of the roots of \\(t^4+0t^3-10t^2+0t+5=0\\) is \\(\\dfrac{5}{1}=5\\).",
+          "manual": true
         }
       ]
     },
@@ -10512,6 +10782,126 @@
           "answer": "The roots are \\(2i\\), \\(\\sqrt{3}-i\\) and \\(-\\sqrt{3}-i\\), i.e. \\(2\\text{cis}\\dfrac{\\pi}{2},\\ 2\\text{cis}\\left(-\\dfrac{\\pi}{6}\\right),\\ 2\\text{cis}\\left(-\\dfrac{5\\pi}{6}\\right)\\). On the Argand diagram they lie on the circle \\(|z|=2\\), equally spaced (\\(120^\\circ\\) apart).",
           "solution": "The roots are \\(2i\\), \\(\\sqrt{3}-i\\) and \\(-\\sqrt{3}-i\\), i.e. \\(2\\text{cis}\\dfrac{\\pi}{2},\\ 2\\text{cis}\\left(-\\dfrac{\\pi}{6}\\right),\\ 2\\text{cis}\\left(-\\dfrac{5\\pi}{6}\\right)\\). On the Argand diagram they lie on the circle \\(|z|=2\\), equally spaced (\\(120^\\circ\\) apart).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following is equivalent to \\(\\sqrt{i^{3}}\\)?",
+          "hint": "Simplify \\(i^3\\) first. Then ask: which option, when you square it, gives that number? (Square it by doubling its argument.)",
+          "steps": [
+            {
+              "explain": "Simplify the number under the square root using \\(i^2=-1\\).",
+              "work": "\\(i^3=i^2\\cdot i=-i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"125.0\" x2=\"269.4\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.0,127.8 268.0,122.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"225.0\" x2=\"150.0\" y2=\"25.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,20.0 152.8,27.0 147.2,27.0\" fill=\"#475569\"/><text x=\"267.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"125\" r=\"78\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"146.0\" y1=\"199.0\" x2=\"154.0\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"207.0\" x2=\"154.0\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"218.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−i</text><text x=\"160.0\" y=\"44.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><line x1=\"146.0\" y1=\"43.0\" x2=\"154.0\" y2=\"51.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"51.0\" x2=\"154.0\" y2=\"43.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"195.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,203.0 146.4,194.0 153.6,194.0\" fill=\"#2563eb\"/><text x=\"194.0\" y=\"181.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i³ = −i</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(-i\\) in exponential form. It is on the unit circle (modulus 1) pointing straight down, so its argument is \\(\\dfrac{3\\pi}{2}\\) (or \\(-\\dfrac{\\pi}{2}\\)).",
+              "work": "\\(-i=e^{\\frac{3\\pi i}{2}}\\)"
+            },
+            {
+              "explain": "Take the square root: the modulus stays 1 and the argument is halved. Adding a full turn \\(2\\pi\\) to \\(\\dfrac{3\\pi}{2}\\) first gives the second root.",
+              "work": "\\(\\sqrt{e^{\\frac{3\\pi i}{2}}}=e^{\\frac{3\\pi i}{4}}\\)\n\\(\\text{(other root: }e^{\\frac{7\\pi i}{4}}=e^{-\\frac{i\\pi}{4}}\\text{)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"125.0\" x2=\"269.4\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.0,127.8 268.0,122.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"225.0\" x2=\"150.0\" y2=\"25.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,20.0 152.8,27.0 147.2,27.0\" fill=\"#475569\"/><text x=\"267.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"125\" r=\"78\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"146.0\" y1=\"199.0\" x2=\"154.0\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"207.0\" x2=\"154.0\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"218.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−i</text><text x=\"160.0\" y=\"44.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><line x1=\"150.0\" y1=\"125.0\" x2=\"100.5\" y2=\"75.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"94.8,69.8 104.7,74.1 99.1,79.7\" fill=\"#16a34a\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"200.1\" y2=\"175.1\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"205.2,180.2 196.2,176.3 201.3,171.2\" fill=\"#d97706\"/><text x=\"54.8\" y=\"61.8\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"78.4\" y=\"46.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.833599999999999\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3iπ</text><text x=\"78.4\" y=\"61.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.833599999999999\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"66.9\" y1=\"49.4\" x2=\"89.8\" y2=\"49.4\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"213.2\" y=\"190.2\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"223.7\" y=\"182.8\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.9\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"243.4\" y=\"175.5\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.094\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">iπ</text><text x=\"243.4\" y=\"190.1\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.094\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"235.1\" y1=\"178.5\" x2=\"251.7\" y2=\"178.5\" stroke=\"#d97706\" stroke-width=\"1.2\"/><path d=\"M150.0,125.0 L184.0,125.0 A34,34 0 0 0 126.0,101.0 Z\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M184.0,125.0 A34,34 0 0 0 126.0,101.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"164.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"164.0\" y=\"90.7\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"156.2\" y1=\"79.0\" x2=\"171.8\" y2=\"79.0\" stroke=\"#16a34a\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "The root with argument \\(\\dfrac{3\\pi}{4}\\) (green arrow) is option C.",
+              "work": "\\(\\sqrt{i^3}=e^{\\frac{3i\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Why not the other options? Square each one (double the argument) and see whether you get \\(-i\\), which has argument \\(\\dfrac{3\\pi}{2}\\).",
+              "work": "A: \\(\\left(e^{\\frac{i\\pi}{4}}\\right)^2=e^{\\frac{i\\pi}{2}}=i\\) (not \\(-i\\)).\nB: \\(\\left(e^{\\frac{i\\pi}{2}}\\right)^2=e^{i\\pi}=-1\\).\nC: \\(\\left(e^{\\frac{3i\\pi}{4}}\\right)^2=e^{\\frac{3i\\pi}{2}}=-i\\) \\(\\checkmark\\)\nD: \\(\\left(e^{-\\frac{i\\pi}{2}}\\right)^2=e^{-i\\pi}=-1\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "5"
+          },
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Square each option: the right one gives back the number under the root."
+            }
+          ],
+          "options": [
+            "\\(e^{\\frac{i\\pi}{4}}\\)",
+            "\\(e^{\\frac{i\\pi}{2}}\\)",
+            "\\(e^{\\frac{3i\\pi}{4}}\\)",
+            "\\(e^{-\\frac{i\\pi}{2}}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(e^{\\frac{3i\\pi}{4}}\\)"
+        },
+        {
+          "id": "stgeorgegirls2020-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The equation \\(z^5=1\\) has roots \\(1,\\ \\omega,\\ \\omega^2,\\ \\omega^3,\\ \\omega^4\\) where \\(\\omega=e^{\\frac{2\\pi}{5}i}\\).\n\nWhat is the value of \\((1-\\omega)(1-\\omega^2)(1-\\omega^3)(1-\\omega^4)\\)?",
+          "hint": "Factorise \\(z^5-1\\) in two ways: once using the fact that \\(z=1\\) is a root, and once using all five roots. Then equate the factors and put \\(z=1\\).",
+          "steps": [
+            {
+              "explain": "The five roots of \\(z^5=1\\) are evenly spaced around the unit circle, \\(72^\\circ\\) apart. Because they are all roots, \\(z^5-1\\) can be written as a product of five factors.",
+              "work": "\\(z^5-1=(z-1)(z-\\omega)(z-\\omega^2)(z-\\omega^3)(z-\\omega^4)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 276\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"128.0\" x2=\"274.4\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,128.0 273.0,130.8 273.0,125.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"240.0\" x2=\"150.0\" y2=\"21.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.8,23.0 147.2,23.0\" fill=\"#475569\"/><text x=\"272.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"128\" r=\"88\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><polygon points=\"238.0,128.0 177.2,44.3 78.8,76.3 78.8,179.7 177.2,211.7\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><circle cx=\"238.0\" cy=\"128.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"177.2\" cy=\"44.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"78.8\" cy=\"76.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"78.8\" cy=\"179.7\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"177.2\" cy=\"211.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"252.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"187.2\" y=\"36.3\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"68.8\" y=\"68.3\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><text x=\"68.8\" y=\"196.7\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><text x=\"187.2\" y=\"228.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><text x=\"150.0\" y=\"266.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">five points 72° apart on the unit circle</text></svg>"
+              }
+            },
+            {
+              "explain": "The sum of a geometric series gives a second factorisation: \\(z=1\\) is a root, so \\((z-1)\\) is a factor. Check by multiplying out.",
+              "work": "\\(z^5-1=(z-1)(z^4+z^3+z^2+z+1)\\)"
+            },
+            {
+              "explain": "Both lines factorise the same polynomial, so cancel the common factor \\((z-1)\\) (valid for \\(z\\neq1\\)).",
+              "work": "\\(z^4+z^3+z^2+z+1=(z-\\omega)(z-\\omega^2)(z-\\omega^3)(z-\\omega^4)\\)"
+            },
+            {
+              "explain": "The identity holds for every \\(z\\) (it is true as polynomials), so we may now put \\(z=1\\).",
+              "work": "\\(1^4+1^3+1^2+1+1=(1-\\omega)(1-\\omega^2)(1-\\omega^3)(1-\\omega^4)\\)"
+            },
+            {
+              "explain": "Evaluate the left side. Each term is 1 and there are five of them.",
+              "work": "\\((1-\\omega)(1-\\omega^2)(1-\\omega^3)(1-\\omega^4)=5\\)"
+            },
+            {
+              "explain": "Geometrically, the four factors are the lengths of the four chords from the point \\(1\\) to the other four roots, and their product is 5.",
+              "work": "\\(|1-\\omega|\\cdot|1-\\omega^2|\\cdot|1-\\omega^3|\\cdot|1-\\omega^4|=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 276\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"128.0\" x2=\"274.4\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,128.0 273.0,130.8 273.0,125.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"240.0\" x2=\"150.0\" y2=\"21.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.8,23.0 147.2,23.0\" fill=\"#475569\"/><text x=\"272.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"166.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"128\" r=\"88\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><polygon points=\"238.0,128.0 177.2,44.3 78.8,76.3 78.8,179.7 177.2,211.7\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><line x1=\"238.0\" y1=\"128.0\" x2=\"177.2\" y2=\"44.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"128.0\" x2=\"78.8\" y2=\"76.3\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"128.0\" x2=\"78.8\" y2=\"179.7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"128.0\" x2=\"177.2\" y2=\"211.7\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"238.0\" cy=\"128.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"177.2\" cy=\"44.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"78.8\" cy=\"76.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"78.8\" cy=\"179.7\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"177.2\" cy=\"211.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"252.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"187.2\" y=\"36.3\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"68.8\" y=\"68.3\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><text x=\"68.8\" y=\"196.7\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><text x=\"187.2\" y=\"228.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><text x=\"150.0\" y=\"266.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">five points 72° apart on the unit circle</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options? The product must be exactly \\(5\\): every factor is non-zero, and the equality above gives positive 5. The options \\(-5\\), \\(-4\\) and \\(4\\) come from sign slips or from using \\(z^4+z^3+z^2+z\\) (which would give 4).",
+              "work": "\\(\\text{Left side at }z=1:\\ 1+1+1+1+1=5\\ \\ (\\text{not }4,\\ -4\\ \\text{or}\\ -5)\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "number": "7"
+          },
+          "keyPoints": [
+            {
+              "text": "roots",
+              "note": "The roots of \\(z^n=1\\) are evenly spaced around the unit circle."
+            }
+          ],
+          "options": [
+            "\\(-5\\)",
+            "\\(-4\\)",
+            "\\(4\\)",
+            "\\(5\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(5\\)"
         }
       ]
     },
