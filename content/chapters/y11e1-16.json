@@ -7550,6 +7550,173 @@
           ],
           "answer": 0,
           "solution": "\\(y=2\\cos3x+1\\)"
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q11c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Solve the equation \\(\\cos x-\\sin x=1\\), where \\(0\\le x\\le2\\pi\\).",
+          "hint": "Write the left side as a single cosine \\(R\\cos(x+\\alpha)\\) (find \\(R\\) and \\(\\alpha\\) from the coefficients 1 and \\(-1\\)), or use the \\(t=\\tan\\dfrac{x}{2}\\) substitution. Take care to list ALL solutions in \\([0,2\\pi]\\).",
+          "steps": [
+            {
+              "explain": "Write \\(\\cos x-\\sin x\\) in the form \\(R\\cos(x+\\alpha)\\). Expand: \\(R\\cos(x+\\alpha)=R\\cos\\alpha\\cos x-R\\sin\\alpha\\sin x\\). Match the coefficients.",
+              "work": "\\(R\\cos\\alpha=1\\)\n\\(R\\sin\\alpha=1\\)"
+            },
+            {
+              "explain": "Find \\(R\\) and \\(\\alpha\\).",
+              "work": "\\(R=\\sqrt{1^2+1^2}=\\sqrt{2}\\)\n\\(\\tan\\alpha=\\dfrac{1}{1}=1\\Rightarrow\\alpha=\\dfrac{\\pi}{4}\\)\n\\(\\cos x-\\sin x=\\sqrt{2}\\cos\\left(x+\\dfrac{\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "Solve \\(\\sqrt{2}\\cos\\left(x+\\dfrac{\\pi}{4}\\right)=1\\), so \\(\\cos\\left(x+\\dfrac{\\pi}{4}\\right)=\\dfrac{1}{\\sqrt{2}}\\).",
+              "work": "\\(x+\\dfrac{\\pi}{4}\\in\\left[\\dfrac{\\pi}{4},\\ \\dfrac{9\\pi}{4}\\right]\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 190\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.0\" y1=\"118.0\" x2=\"377.6\" y2=\"118.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"383.2,118.0 376.2,120.8 376.2,115.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"203.0\" x2=\"40.0\" y2=\"43.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,38.0 42.8,45.0 37.2,45.0\" fill=\"#475569\"/><text x=\"379.2\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"51.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"121.7\" y1=\"115.0\" x2=\"121.7\" y2=\"121.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"121.7\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"121.7\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"116.9\" y1=\"142.0\" x2=\"126.5\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"203.4\" y1=\"115.0\" x2=\"203.4\" y2=\"121.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"203.4\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"285.0\" y1=\"115.0\" x2=\"285.0\" y2=\"121.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"285.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"285.0\" y=\"152.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"277.9\" y1=\"142.0\" x2=\"292.1\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"366.7\" y1=\"115.0\" x2=\"366.7\" y2=\"121.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"366.7\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"40.0\" y1=\"68.0\" x2=\"366.7\" y2=\"68.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"34.0\" y=\"72.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polyline points=\"40.0,68.0 41.1,69.1 42.2,70.1 43.3,71.2 44.4,72.4 45.4,73.5 46.5,74.7 47.6,75.8 48.7,77.0 49.8,78.3 50.9,79.5 52.0,80.7 53.1,82.0 54.2,83.3 55.2,84.6 56.3,85.9 57.4,87.2 58.5,88.6 59.6,89.9 60.7,91.3 61.8,92.7 62.9,94.0 64.0,95.4 65.0,96.9 66.1,98.3 67.2,99.7 68.3,101.1 69.4,102.6 70.5,104.0 71.6,105.5 72.7,106.9 73.8,108.4 74.9,109.9 75.9,111.3 77.0,112.8 78.1,114.3 79.2,115.8 80.3,117.3 81.4,118.7 82.5,120.2 83.6,121.7 84.7,123.2 85.7,124.7 86.8,126.1 87.9,127.6 89.0,129.1 90.1,130.5 91.2,132.0 92.3,133.4 93.4,134.9 94.5,136.3 95.5,137.7 96.6,139.1 97.7,140.6 98.8,142.0 99.9,143.3 101.0,144.7 102.1,146.1 103.2,147.4 104.3,148.8 105.3,150.1 106.4,151.4 107.5,152.7 108.6,154.0 109.7,155.3 110.8,156.5 111.9,157.7 113.0,159.0 114.1,160.2 115.1,161.3 116.2,162.5 117.3,163.6 118.4,164.8 119.5,165.9 120.6,166.9 121.7,168.0 122.8,169.0 123.9,170.0 124.9,171.0 126.0,172.0 127.1,173.0 128.2,173.9 129.3,174.8 130.4,175.6 131.5,176.5 132.6,177.3 133.7,178.1 134.8,178.9 135.8,179.6 136.9,180.3 138.0,181.0 139.1,181.7 140.2,182.3 141.3,182.9 142.4,183.5 143.5,184.0 144.6,184.5 145.6,185.0 146.7,185.5 147.8,185.9 148.9,186.3 150.0,186.7 151.1,187.0 152.2,187.3 153.3,187.6 154.4,187.8 155.4,188.1 156.5,188.2 157.6,188.4 158.7,188.5 159.8,188.6 160.9,188.7 162.0,188.7 163.1,188.7 164.2,188.7 165.2,188.6 166.3,188.5 167.4,188.4 168.5,188.2 169.6,188.1 170.7,187.8 171.8,187.6 172.9,187.3 174.0,187.0 175.0,186.7 176.1,186.3 177.2,185.9 178.3,185.5 179.4,185.0 180.5,184.5 181.6,184.0 182.7,183.5 183.8,182.9 184.8,182.3 185.9,181.7 187.0,181.0 188.1,180.3 189.2,179.6 190.3,178.9 191.4,178.1 192.5,177.3 193.6,176.5 194.7,175.6 195.7,174.8 196.8,173.9 197.9,173.0 199.0,172.0 200.1,171.0 201.2,170.0 202.3,169.0 203.4,168.0 204.5,166.9 205.5,165.9 206.6,164.8 207.7,163.6 208.8,162.5 209.9,161.3 211.0,160.2 212.1,159.0 213.2,157.7 214.3,156.5 215.3,155.3 216.4,154.0 217.5,152.7 218.6,151.4 219.7,150.1 220.8,148.8 221.9,147.4 223.0,146.1 224.1,144.7 225.1,143.3 226.2,142.0 227.3,140.6 228.4,139.1 229.5,137.7 230.6,136.3 231.7,134.9 232.8,133.4 233.9,132.0 234.9,130.5 236.0,129.1 237.1,127.6 238.2,126.1 239.3,124.7 240.4,123.2 241.5,121.7 242.6,120.2 243.7,118.7 244.7,117.3 245.8,115.8 246.9,114.3 248.0,112.8 249.1,111.3 250.2,109.9 251.3,108.4 252.4,106.9 253.5,105.5 254.5,104.0 255.6,102.6 256.7,101.1 257.8,99.7 258.9,98.3 260.0,96.9 261.1,95.4 262.2,94.0 263.3,92.7 264.4,91.3 265.4,89.9 266.5,88.6 267.6,87.2 268.7,85.9 269.8,84.6 270.9,83.3 272.0,82.0 273.1,80.7 274.2,79.5 275.2,78.3 276.3,77.0 277.4,75.8 278.5,74.7 279.6,73.5 280.7,72.4 281.8,71.2 282.9,70.1 284.0,69.1 285.0,68.0 286.1,67.0 287.2,66.0 288.3,65.0 289.4,64.0 290.5,63.0 291.6,62.1 292.7,61.2 293.8,60.4 294.8,59.5 295.9,58.7 297.0,57.9 298.1,57.1 299.2,56.4 300.3,55.7 301.4,55.0 302.5,54.3 303.6,53.7 304.6,53.1 305.7,52.5 306.8,52.0 307.9,51.5 309.0,51.0 310.1,50.5 311.2,50.1 312.3,49.7 313.4,49.3 314.4,49.0 315.5,48.7 316.6,48.4 317.7,48.2 318.8,47.9 319.9,47.8 321.0,47.6 322.1,47.5 323.2,47.4 324.3,47.3 325.3,47.3 326.4,47.3 327.5,47.3 328.6,47.4 329.7,47.5 330.8,47.6 331.9,47.8 333.0,47.9 334.1,48.2 335.1,48.4 336.2,48.7 337.3,49.0 338.4,49.3 339.5,49.7 340.6,50.1 341.7,50.5 342.8,51.0 343.9,51.5 344.9,52.0 346.0,52.5 347.1,53.1 348.2,53.7 349.3,54.3 350.4,55.0 351.5,55.7 352.6,56.4 353.7,57.1 354.7,57.9 355.8,58.7 356.9,59.5 358.0,60.4 359.1,61.2 360.2,62.1 361.3,63.0 362.4,64.0 363.5,65.0 364.5,66.0 365.6,67.0 366.7,68.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"68.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"285.0\" cy=\"68.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"366.7\" cy=\"68.0\" r=\"5\" fill=\"#dc2626\"/></svg>"
+              }
+            },
+            {
+              "explain": "The cosine equals \\(\\dfrac{1}{\\sqrt{2}}\\) at \\(\\dfrac{\\pi}{4}\\), \\(\\dfrac{7\\pi}{4}\\) and \\(\\dfrac{9\\pi}{4}\\) in that interval.",
+              "work": "\\(x+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
+            },
+            {
+              "explain": "Subtract \\(\\dfrac{\\pi}{4}\\) from each.",
+              "work": "\\(x=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)"
+            },
+            {
+              "explain": "Check \\(x=\\dfrac{3\\pi}{2}\\): \\(\\cos\\dfrac{3\\pi}{2}-\\sin\\dfrac{3\\pi}{2}=0-(-1)=1\\) ✓; \\(x=0\\): \\(1-0=1\\) ✓; \\(x=2\\pi\\): \\(1-0=1\\) ✓.",
+              "work": "\\(x=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B misses \\(x=\\dfrac{3\\pi}{2}\\) (the second solution of the cosine).\nC gives only that one solution and misses both ends.\nD lists \\(x=\\dfrac{\\pi}{2}\\): \\(\\cos\\dfrac{\\pi}{2}-\\sin\\dfrac{\\pi}{2}=-1\\ne1\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve the equation",
+              "note": "Auxiliary angle: \\(a\\cos x+b\\sin x=R\\cos(x\\mp\\alpha)\\)."
+            }
+          ],
+          "options": [
+            "\\(x=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)",
+            "\\(x=0,\\ 2\\pi\\)",
+            "\\(x=\\dfrac{3\\pi}{2}\\)",
+            "\\(x=0,\\ \\dfrac{\\pi}{2},\\ 2\\pi\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)",
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "11c"
+          }
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle is moving in a straight line such that its displacement (\\(x\\) metres) from a fixed point \\(O\\) after \\(t\\) seconds is given by \\(x=\\cos2t+\\sqrt{3}\\sin2t\\).",
+          "parts": [
+            {
+              "id": "newcastlegrammar2020-e1-q12a-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "What is the maximum distance of the particle from \\(O\\)?",
+              "hint": "Write \\(\\cos2t+\\sqrt{3}\\sin2t\\) as a single cosine \\(R\\cos(2t-\\alpha)\\). The maximum distance is the largest value of \\(|x|\\), that is \\(R\\).",
+              "steps": [
+                {
+                  "explain": "Write the displacement as one cosine: \\(a\\cos\\theta+b\\sin\\theta=R\\cos(\\theta-\\alpha)\\) with \\(R=\\sqrt{a^2+b^2}\\). Here \\(a=1\\), \\(b=\\sqrt{3}\\) and \\(\\theta=2t\\).",
+                  "work": "\\(R\\cos\\alpha=1\\)\n\\(R\\sin\\alpha=\\sqrt{3}\\)"
+                },
+                {
+                  "explain": "Find \\(R\\) and \\(\\alpha\\).",
+                  "work": "\\(R=\\sqrt{1^2+(\\sqrt{3})^2}=\\sqrt{4}=2\\)\n\\(\\tan\\alpha=\\sqrt{3}\\Rightarrow\\alpha=\\dfrac{\\pi}{3}\\)\n\\(x=2\\cos\\left(2t-\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "A cosine oscillates between \\(-R\\) and \\(R\\), so the maximum distance from \\(O\\) is \\(R=2\\) metres. It happens when \\(2t-\\dfrac{\\pi}{3}=0\\), that is \\(t=\\dfrac{\\pi}{6}\\) s.",
+                  "work": "\\(-2\\le x\\le2\\)\n\\(\\text{maximum distance}=2\\ \\text{m}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"16.2\" y1=\"92.0\" x2=\"347.9\" y2=\"92.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"353.5,92.0 346.5,94.8 346.5,89.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"190.8\" x2=\"40.0\" y2=\"-1.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,-6.8 42.8,0.2 37.2,0.2\" fill=\"#475569\"/><text x=\"349.5\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"51.0\" y=\"2.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"37.0\" y1=\"168.0\" x2=\"43.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"172.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"37.0\" y1=\"16.0\" x2=\"43.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"40.0,54.0 41.0,52.6 42.0,51.2 43.0,49.9 44.1,48.5 45.1,47.2 46.1,45.9 47.1,44.6 48.1,43.4 49.1,42.1 50.1,40.9 51.1,39.7 52.2,38.6 53.2,37.4 54.2,36.3 55.2,35.2 56.2,34.2 57.2,33.1 58.2,32.1 59.3,31.1 60.3,30.2 61.3,29.2 62.3,28.3 63.3,27.5 64.3,26.6 65.3,25.8 66.3,25.0 67.4,24.3 68.4,23.6 69.4,22.9 70.4,22.2 71.4,21.6 72.4,21.0 73.4,20.4 74.5,19.9 75.5,19.4 76.5,18.9 77.5,18.5 78.5,18.1 79.5,17.8 80.5,17.4 81.5,17.1 82.6,16.9 83.6,16.6 84.6,16.4 85.6,16.3 86.6,16.2 87.6,16.1 88.6,16.0 89.7,16.0 90.7,16.0 91.7,16.1 92.7,16.1 93.7,16.3 94.7,16.4 95.7,16.6 96.7,16.8 97.8,17.1 98.8,17.4 99.8,17.7 100.8,18.1 101.8,18.4 102.8,18.9 103.8,19.3 104.9,19.8 105.9,20.3 106.9,20.9 107.9,21.5 108.9,22.1 109.9,22.8 110.9,23.4 111.9,24.2 113.0,24.9 114.0,25.7 115.0,26.5 116.0,27.3 117.0,28.2 118.0,29.1 119.0,30.0 120.1,31.0 121.1,31.9 122.1,32.9 123.1,34.0 124.1,35.0 125.1,36.1 126.1,37.2 127.1,38.4 128.2,39.5 129.2,40.7 130.2,41.9 131.2,43.2 132.2,44.4 133.2,45.7 134.2,47.0 135.3,48.3 136.3,49.6 137.3,51.0 138.3,52.4 139.3,53.8 140.3,55.2 141.3,56.6 142.3,58.0 143.4,59.5 144.4,61.0 145.4,62.5 146.4,64.0 147.4,65.5 148.4,67.0 149.4,68.5 150.5,70.1 151.5,71.6 152.5,73.2 153.5,74.8 154.5,76.4 155.5,77.9 156.5,79.5 157.5,81.1 158.6,82.8 159.6,84.4 160.6,86.0 161.6,87.6 162.6,89.2 163.6,90.8 164.6,92.5 165.7,94.1 166.7,95.7 167.7,97.3 168.7,98.9 169.7,100.5 170.7,102.2 171.7,103.8 172.7,105.4 173.8,107.0 174.8,108.5 175.8,110.1 176.8,111.7 177.8,113.2 178.8,114.8 179.8,116.3 180.9,117.9 181.9,119.4 182.9,120.9 183.9,122.4 184.9,123.9 185.9,125.3 186.9,126.8 187.9,128.2 189.0,129.6 190.0,131.0 191.0,132.4 192.0,133.8 193.0,135.1 194.0,136.4 195.0,137.8 196.1,139.0 197.1,140.3 198.1,141.5 199.1,142.8 200.1,144.0 201.1,145.1 202.1,146.3 203.1,147.4 204.2,148.5 205.2,149.6 206.2,150.6 207.2,151.6 208.2,152.6 209.2,153.6 210.2,154.5 211.3,155.4 212.3,156.3 213.3,157.2 214.3,158.0 215.3,158.8 216.3,159.5 217.3,160.3 218.3,161.0 219.4,161.6 220.4,162.3 221.4,162.9 222.4,163.4 223.4,164.0 224.4,164.5 225.4,164.9 226.5,165.4 227.5,165.8 228.5,166.2 229.5,166.5 230.5,166.8 231.5,167.1 232.5,167.3 233.5,167.5 234.6,167.7 235.6,167.8 236.6,167.9 237.6,168.0 238.6,168.0 239.6,168.0 240.6,168.0 241.7,167.9 242.7,167.8 243.7,167.6 244.7,167.4 245.7,167.2 246.7,167.0 247.7,166.7 248.7,166.4 249.8,166.0 250.8,165.7 251.8,165.2 252.8,164.8 253.8,164.3 254.8,163.8 255.8,163.3 256.9,162.7 257.9,162.1 258.9,161.4 259.9,160.7 260.9,160.0 261.9,159.3 262.9,158.5 263.9,157.7 265.0,156.9 266.0,156.0 267.0,155.2 268.0,154.2 269.0,153.3 270.0,152.3 271.0,151.3 272.1,150.3 273.1,149.2 274.1,148.2 275.1,147.1 276.1,145.9 277.1,144.8 278.1,143.6 279.1,142.4 280.2,141.2 281.2,139.9 282.2,138.7 283.2,137.4 284.2,136.1 285.2,134.7 286.2,133.4 287.3,132.0 288.3,130.6 289.3,129.2 290.3,127.8 291.3,126.3 292.3,124.9 293.3,123.4 294.3,121.9 295.4,120.4 296.4,118.9 297.4,117.4 298.4,115.9 299.4,114.3 300.4,112.8 301.4,111.2 302.5,109.6 303.5,108.1 304.5,106.5 305.5,104.9 306.5,103.3 307.5,101.7 308.5,100.1 309.5,98.4 310.6,96.8 311.6,95.2 312.6,93.6 313.6,92.0 314.6,90.3 315.6,88.7 316.6,87.1 317.7,85.5 318.7,83.9 319.7,82.3 320.7,80.7 321.7,79.1 322.7,77.5 323.7,75.9 324.7,74.3 325.8,72.7 326.8,71.2 327.8,69.6 328.8,68.1 329.8,66.5 330.8,65.0 331.8,63.5 332.9,62.0 333.9,60.5 334.9,59.1 335.9,57.6 336.9,56.2 337.9,54.7 338.9,53.3 339.9,51.9 341.0,50.6 342.0,49.2 343.0,47.9 344.0,46.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"16.0\" x2=\"89.7\" y2=\"16.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"89.7\" y1=\"16.0\" x2=\"89.7\" y2=\"92.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"89.7\" cy=\"16.0\" r=\"5\" fill=\"#d97706\"/><text x=\"101.7\" y=\"12.1\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = </text><text x=\"135.4\" y=\"5.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"135.4\" y=\"19.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"130.5\" y1=\"8.0\" x2=\"140.4\" y2=\"8.0\" stroke=\"#d97706\" stroke-width=\"1.2\"/><circle cx=\"164.4\" cy=\"92.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"166.4\" y=\"113.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><text x=\"166.4\" y=\"126.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"159.3\" y1=\"116.0\" x2=\"173.5\" y2=\"116.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(1\\) is the coefficient of \\(\\cos2t\\) only.\nB \\(1+\\sqrt{3}\\) adds the coefficients: the two waves do not peak together, so the amplitude is \\(\\sqrt{a^2+b^2}\\), not \\(a+b\\).\nD \\(4\\) is \\(R^2\\): the square root was forgotten."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "maximum distance",
+                  "note": "Amplitude of \\(a\\cos\\theta+b\\sin\\theta\\) is \\(\\sqrt{a^2+b^2}\\)."
+                }
+              ],
+              "options": [
+                "\\(1\\text{ m}\\)",
+                "\\(1+\\sqrt{3}\\text{ m}\\)",
+                "\\(2\\text{ m}\\)",
+                "\\(4\\text{ m}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(2\\text{ m}\\)"
+            },
+            {
+              "id": "newcastlegrammar2020-e1-q12a-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "When is the particle first at the origin?",
+              "hint": "The particle is at the origin when \\(x=0\\). Use the single-cosine form from part (i) and find the first positive time the cosine is zero.",
+              "steps": [
+                {
+                  "explain": "At the origin \\(x=0\\). Use \\(x=2\\cos\\left(2t-\\dfrac{\\pi}{3}\\right)\\) from part (i).",
+                  "work": "\\(2\\cos\\left(2t-\\dfrac{\\pi}{3}\\right)=0\\)\n\\(\\cos\\left(2t-\\dfrac{\\pi}{3}\\right)=0\\)"
+                },
+                {
+                  "explain": "Cosine is zero at \\(\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2},\\dots\\). For \\(t\\ge0\\) the angle \\(2t-\\dfrac{\\pi}{3}\\) starts at \\(-\\dfrac{\\pi}{3}\\), so the first zero is at \\(+\\dfrac{\\pi}{2}\\) (the angle \\(-\\dfrac{\\pi}{2}\\) would need a negative \\(t\\)).",
+                  "work": "\\(2t-\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"16.2\" y1=\"92.0\" x2=\"347.9\" y2=\"92.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"353.5,92.0 346.5,94.8 346.5,89.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"190.8\" x2=\"40.0\" y2=\"-1.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,-6.8 42.8,0.2 37.2,0.2\" fill=\"#475569\"/><text x=\"349.5\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"51.0\" y=\"2.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"37.0\" y1=\"168.0\" x2=\"43.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"172.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"37.0\" y1=\"16.0\" x2=\"43.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"40.0,54.0 41.0,52.6 42.0,51.2 43.0,49.9 44.1,48.5 45.1,47.2 46.1,45.9 47.1,44.6 48.1,43.4 49.1,42.1 50.1,40.9 51.1,39.7 52.2,38.6 53.2,37.4 54.2,36.3 55.2,35.2 56.2,34.2 57.2,33.1 58.2,32.1 59.3,31.1 60.3,30.2 61.3,29.2 62.3,28.3 63.3,27.5 64.3,26.6 65.3,25.8 66.3,25.0 67.4,24.3 68.4,23.6 69.4,22.9 70.4,22.2 71.4,21.6 72.4,21.0 73.4,20.4 74.5,19.9 75.5,19.4 76.5,18.9 77.5,18.5 78.5,18.1 79.5,17.8 80.5,17.4 81.5,17.1 82.6,16.9 83.6,16.6 84.6,16.4 85.6,16.3 86.6,16.2 87.6,16.1 88.6,16.0 89.7,16.0 90.7,16.0 91.7,16.1 92.7,16.1 93.7,16.3 94.7,16.4 95.7,16.6 96.7,16.8 97.8,17.1 98.8,17.4 99.8,17.7 100.8,18.1 101.8,18.4 102.8,18.9 103.8,19.3 104.9,19.8 105.9,20.3 106.9,20.9 107.9,21.5 108.9,22.1 109.9,22.8 110.9,23.4 111.9,24.2 113.0,24.9 114.0,25.7 115.0,26.5 116.0,27.3 117.0,28.2 118.0,29.1 119.0,30.0 120.1,31.0 121.1,31.9 122.1,32.9 123.1,34.0 124.1,35.0 125.1,36.1 126.1,37.2 127.1,38.4 128.2,39.5 129.2,40.7 130.2,41.9 131.2,43.2 132.2,44.4 133.2,45.7 134.2,47.0 135.3,48.3 136.3,49.6 137.3,51.0 138.3,52.4 139.3,53.8 140.3,55.2 141.3,56.6 142.3,58.0 143.4,59.5 144.4,61.0 145.4,62.5 146.4,64.0 147.4,65.5 148.4,67.0 149.4,68.5 150.5,70.1 151.5,71.6 152.5,73.2 153.5,74.8 154.5,76.4 155.5,77.9 156.5,79.5 157.5,81.1 158.6,82.8 159.6,84.4 160.6,86.0 161.6,87.6 162.6,89.2 163.6,90.8 164.6,92.5 165.7,94.1 166.7,95.7 167.7,97.3 168.7,98.9 169.7,100.5 170.7,102.2 171.7,103.8 172.7,105.4 173.8,107.0 174.8,108.5 175.8,110.1 176.8,111.7 177.8,113.2 178.8,114.8 179.8,116.3 180.9,117.9 181.9,119.4 182.9,120.9 183.9,122.4 184.9,123.9 185.9,125.3 186.9,126.8 187.9,128.2 189.0,129.6 190.0,131.0 191.0,132.4 192.0,133.8 193.0,135.1 194.0,136.4 195.0,137.8 196.1,139.0 197.1,140.3 198.1,141.5 199.1,142.8 200.1,144.0 201.1,145.1 202.1,146.3 203.1,147.4 204.2,148.5 205.2,149.6 206.2,150.6 207.2,151.6 208.2,152.6 209.2,153.6 210.2,154.5 211.3,155.4 212.3,156.3 213.3,157.2 214.3,158.0 215.3,158.8 216.3,159.5 217.3,160.3 218.3,161.0 219.4,161.6 220.4,162.3 221.4,162.9 222.4,163.4 223.4,164.0 224.4,164.5 225.4,164.9 226.5,165.4 227.5,165.8 228.5,166.2 229.5,166.5 230.5,166.8 231.5,167.1 232.5,167.3 233.5,167.5 234.6,167.7 235.6,167.8 236.6,167.9 237.6,168.0 238.6,168.0 239.6,168.0 240.6,168.0 241.7,167.9 242.7,167.8 243.7,167.6 244.7,167.4 245.7,167.2 246.7,167.0 247.7,166.7 248.7,166.4 249.8,166.0 250.8,165.7 251.8,165.2 252.8,164.8 253.8,164.3 254.8,163.8 255.8,163.3 256.9,162.7 257.9,162.1 258.9,161.4 259.9,160.7 260.9,160.0 261.9,159.3 262.9,158.5 263.9,157.7 265.0,156.9 266.0,156.0 267.0,155.2 268.0,154.2 269.0,153.3 270.0,152.3 271.0,151.3 272.1,150.3 273.1,149.2 274.1,148.2 275.1,147.1 276.1,145.9 277.1,144.8 278.1,143.6 279.1,142.4 280.2,141.2 281.2,139.9 282.2,138.7 283.2,137.4 284.2,136.1 285.2,134.7 286.2,133.4 287.3,132.0 288.3,130.6 289.3,129.2 290.3,127.8 291.3,126.3 292.3,124.9 293.3,123.4 294.3,121.9 295.4,120.4 296.4,118.9 297.4,117.4 298.4,115.9 299.4,114.3 300.4,112.8 301.4,111.2 302.5,109.6 303.5,108.1 304.5,106.5 305.5,104.9 306.5,103.3 307.5,101.7 308.5,100.1 309.5,98.4 310.6,96.8 311.6,95.2 312.6,93.6 313.6,92.0 314.6,90.3 315.6,88.7 316.6,87.1 317.7,85.5 318.7,83.9 319.7,82.3 320.7,80.7 321.7,79.1 322.7,77.5 323.7,75.9 324.7,74.3 325.8,72.7 326.8,71.2 327.8,69.6 328.8,68.1 329.8,66.5 330.8,65.0 331.8,63.5 332.9,62.0 333.9,60.5 334.9,59.1 335.9,57.6 336.9,56.2 337.9,54.7 338.9,53.3 339.9,51.9 341.0,50.6 342.0,49.2 343.0,47.9 344.0,46.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"16.0\" x2=\"89.7\" y2=\"16.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"89.7\" y1=\"16.0\" x2=\"89.7\" y2=\"92.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"89.7\" cy=\"16.0\" r=\"5\" fill=\"#d97706\"/><text x=\"101.7\" y=\"12.1\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = </text><text x=\"135.4\" y=\"5.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"135.4\" y=\"19.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"130.5\" y1=\"8.0\" x2=\"140.4\" y2=\"8.0\" stroke=\"#d97706\" stroke-width=\"1.2\"/><circle cx=\"164.4\" cy=\"92.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"166.4\" y=\"113.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><text x=\"166.4\" y=\"126.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"159.3\" y1=\"116.0\" x2=\"173.5\" y2=\"116.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for \\(t\\).",
+                  "work": "\\(2t=\\dfrac{\\pi}{2}+\\dfrac{\\pi}{3}=\\dfrac{3\\pi}{6}+\\dfrac{2\\pi}{6}=\\dfrac{5\\pi}{6}\\)\n\\(t=\\dfrac{5\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Check: \\(x\\left(\\dfrac{5\\pi}{12}\\right)=\\cos\\dfrac{5\\pi}{6}+\\sqrt{3}\\sin\\dfrac{5\\pi}{6}=-\\dfrac{\\sqrt{3}}{2}+\\sqrt{3}\\times\\dfrac{1}{2}=0\\) ✓.",
+                  "work": "\\(t=\\dfrac{5\\pi}{12}\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(\\dfrac{\\pi}{12}\\) and B \\(\\dfrac{\\pi}{6}\\) come from taking the angle \\(-\\dfrac{\\pi}{2}\\) or a sign slip: at \\(t=\\dfrac{\\pi}{6}\\) the particle is at its MAXIMUM (2 m).\nC \\(\\dfrac{5\\pi}{6}\\) forgot to divide by 2: that is the value of \\(2t\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "first at the origin",
+                  "note": "Origin means \\(x=0\\): solve \\(\\cos(2t-\\alpha)=0\\) for the smallest positive \\(t\\)."
+                }
+              ],
+              "options": [
+                "\\(t=\\dfrac{\\pi}{12}\\text{ s}\\)",
+                "\\(t=\\dfrac{\\pi}{6}\\text{ s}\\)",
+                "\\(t=\\dfrac{5\\pi}{6}\\text{ s}\\)",
+                "\\(t=\\dfrac{5\\pi}{12}\\text{ s}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(t=\\dfrac{5\\pi}{12}\\text{ s}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "12a"
+          }
         }
       ]
     }

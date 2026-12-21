@@ -104,6 +104,7 @@ export const PAPERS = [
   ['moriah2021', 'Moriah College', 2021, 12, 'Trial', A],
   ['moriah2021-e1', 'Moriah College', 2021, 12, 'Trial', E1],
   ['moriah2023-e2', 'Moriah College', 2023, 12, 'Trial', E2],
+  ['newcastlegrammar2020-e1', 'Newcastle Grammar School', 2020, 12, 'Trial', E1],
   ['newington2024-adv', 'Newington College', 2024, 12, 'Trial', A],
   ['newington2025-e2', 'Newington College', 2025, 12, 'Trial', E2],
   ['normanhurst2020-adv', 'Normanhurst Boys High School', 2020, 12, 'Trial', A],

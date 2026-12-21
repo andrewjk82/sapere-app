@@ -1203,6 +1203,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Given \\((x-2)\\) is a factor of \\(x^3-8x^2+21x-A\\), which of the following is the value of \\(A\\)?",
+          "hint": "If \\((x-2)\\) is a factor, then \\(x=2\\) is a root. What does the factor theorem say happens when you substitute that root into the polynomial?",
+          "steps": [
+            {
+              "explain": "Use the factor theorem: if \\((x-2)\\) is a factor of \\(P(x)\\), then \\(P(2)=0\\).",
+              "work": "\\(P(x)=x^3-8x^2+21x-A\\)\n\\(P(2)=0\\)"
+            },
+            {
+              "explain": "Substitute \\(x=2\\) into every term. Work out \\(2^3=8\\) and \\(2^2=4\\) first.",
+              "work": "\\(P(2)=2^3-8(2)^2+21(2)-A\\)\n\\(=8-8(4)+42-A\\)\n\\(=8-32+42-A\\)"
+            },
+            {
+              "explain": "Add the numbers.",
+              "work": "\\(8-32=-24\\)\n\\(-24+42=18\\)\n\\(P(2)=18-A\\)"
+            },
+            {
+              "explain": "Set \\(P(2)=0\\) and solve for \\(A\\).",
+              "work": "\\(18-A=0\\)\n\\(A=18\\)"
+            },
+            {
+              "explain": "Check: \\(x^3-8x^2+21x-18\\) divided by \\((x-2)\\) gives \\(x^2-6x+9\\) with no remainder (\\((x-2)(x^2-6x+9)=x^3-8x^2+21x-18\\)).",
+              "work": "\\((x-2)(x^2-6x+9)=x^3-6x^2+9x-2x^2+12x-18=x^3-8x^2+21x-18\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(-82\\) and B \\(-2\\) come from sign slips in \\(8-32+42\\) (for example \\(8-32-42=-66\\)).\nC \\(2\\) is the value of \\(x\\) (the root), not of \\(A\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "factor of",
+              "note": "If \\((x-a)\\) is a factor, then \\(P(a)=0\\)."
+            }
+          ],
+          "options": [
+            "\\(A=-82\\)",
+            "\\(A=-2\\)",
+            "\\(A=2\\)",
+            "\\(A=18\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(A=18\\)",
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "1"
+          }
         }
       ]
     },

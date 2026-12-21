@@ -1668,6 +1668,58 @@
             "school": "Moriah College",
             "number": "13a"
           }
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "\\(PQRS\\) is a trapezium where \\(\\overrightarrow{PS}=\\vec{p}\\), \\(\\overrightarrow{SR}=\\vec{s}\\) and \\(\\overrightarrow{PQ}=2\\overrightarrow{SR}\\). Which of the following is equivalent to \\(\\overrightarrow{QS}\\)?",
+          "hint": "Write \\(\\overrightarrow{QS}\\) as a journey along known vectors: go from \\(Q\\) back to \\(P\\), then from \\(P\\) to \\(S\\). Check the DIRECTION of each piece.",
+          "steps": [
+            {
+              "explain": "Make a journey from \\(Q\\) to \\(S\\) using the vectors we know. Go from \\(Q\\) back to \\(P\\), then from \\(P\\) to \\(S\\).",
+              "work": "\\(\\overrightarrow{QS}=\\overrightarrow{QP}+\\overrightarrow{PS}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,160.0 280.0,160.0 215.0,40.0 95.0,40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"40.0\" cy=\"160.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"280.0\" cy=\"160.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"294.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"215.0\" cy=\"40.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"227.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"95.0\" cy=\"40.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Express each piece. \\(\\overrightarrow{PS}=\\vec{p}\\) is given. \\(\\overrightarrow{QP}\\) is the reverse of \\(\\overrightarrow{PQ}\\), and \\(\\overrightarrow{PQ}=2\\overrightarrow{SR}=2\\vec{s}\\) (\\(PQ\\) is parallel to \\(SR\\) and twice as long).",
+              "work": "\\(\\overrightarrow{PQ}=2\\vec{s}\\)\n\\(\\overrightarrow{QP}=-\\overrightarrow{PQ}=-2\\vec{s}\\)"
+            },
+            {
+              "explain": "Add the two pieces.",
+              "work": "\\(\\overrightarrow{QS}=-2\\vec{s}+\\vec{p}=\\vec{p}-2\\vec{s}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,160.0 280.0,160.0 215.0,40.0 95.0,40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"92.0\" y2=\"46.5\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"95.0,40.0 94.5,49.7 88.0,46.7\" fill=\"#2563eb\"/><line x1=\"95.0\" y1=\"40.0\" x2=\"207.8\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,40.0 206.0,43.6 206.0,36.4\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"272.8\" y2=\"160.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"280.0,160.0 271.0,163.6 271.0,156.4\" fill=\"#d97706\"/><line x1=\"280.0\" y1=\"160.0\" x2=\"101.7\" y2=\"44.4\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"95.0,40.0 105.6,42.1 101.2,48.8\" fill=\"#dc2626\"/><text x=\"53.5\" y=\"104.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"155.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">s</text><text x=\"160.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2s</text><text x=\"213.5\" y=\"94.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QS</text><circle cx=\"40.0\" cy=\"160.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"280.0\" cy=\"160.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"294.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"215.0\" cy=\"40.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"227.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"95.0\" cy=\"40.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(2\\vec{s}+\\vec{p}\\) uses \\(\\overrightarrow{PQ}\\) instead of \\(\\overrightarrow{QP}\\): the direction is reversed.\nB \\(2\\vec{s}-\\vec{p}\\) is \\(\\overrightarrow{SQ}\\) (the vector from \\(S\\) to \\(Q\\)), the opposite of \\(\\overrightarrow{QS}\\).\nD \\(-\\vec{p}-2\\vec{s}\\) reverses the sign of \\(\\vec{p}\\) as well."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Reversing a vector changes its sign: \\(\\overrightarrow{QP}=-\\overrightarrow{PQ}\\)."
+            }
+          ],
+          "options": [
+            "\\(2\\vec{s}+\\vec{p}\\)",
+            "\\(2\\vec{s}-\\vec{p}\\)",
+            "\\(\\vec{p}-2\\vec{s}\\)",
+            "\\(-\\vec{p}-2\\vec{s}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\vec{p}-2\\vec{s}\\)",
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "3"
+          }
         }
       ]
     },
@@ -2989,6 +3041,144 @@
             "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
             "school": "Moriah College",
             "number": "2"
+          }
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q11d",
+          "type": "multipart",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "The column (position) vector notation of 4 vectors is shown below.\n\n\\(\\overrightarrow{OP}=\\begin{pmatrix}-8\\\\ -8\\end{pmatrix},\\ \\overrightarrow{OQ}=\\begin{pmatrix}3\\\\ 6\\end{pmatrix},\\ \\overrightarrow{OR}=\\begin{pmatrix}1\\\\ 5\\end{pmatrix},\\ \\overrightarrow{OS}=\\begin{pmatrix}-5\\\\ 7\\end{pmatrix}\\)\n\nFind the column (position) vector notation of:",
+          "parts": [
+            {
+              "id": "newcastlegrammar2020-e1-q11d-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "\\(\\overrightarrow{PQ}\\)",
+              "hint": "\\(\\overrightarrow{PQ}\\) goes from \\(P\\) to \\(Q\\): 'end minus start'. Subtract the \\(x\\)-coordinates and the \\(y\\)-coordinates separately.",
+              "steps": [
+                {
+                  "explain": "Use \\(\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}\\) (end point minus start point).",
+                  "work": "\\(\\overrightarrow{PQ}=\\begin{pmatrix}3\\\\ 6\\end{pmatrix}-\\begin{pmatrix}-8\\\\ -8\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 350\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"120.0\" x2=\"260.6\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"266.2,120.0 259.2,122.8 259.2,117.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"340.0\" x2=\"150.0\" y2=\"13.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,7.5 152.8,14.5 147.2,14.5\" fill=\"#475569\"/><text x=\"262.2\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"161.0\" y=\"16.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"50.0\" y1=\"117.0\" x2=\"50.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-8</text><line x1=\"147.0\" y1=\"220.0\" x2=\"153.0\" y2=\"220.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"224.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-8</text><line x1=\"100.0\" y1=\"117.0\" x2=\"100.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"147.0\" y1=\"170.0\" x2=\"153.0\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"200.0\" y1=\"117.0\" x2=\"200.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"70.0\" x2=\"153.0\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"74.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"250.0\" y1=\"117.0\" x2=\"250.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"147.0\" y1=\"20.0\" x2=\"153.0\" y2=\"20.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"24.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"147.0\" y1=\"270.0\" x2=\"153.0\" y2=\"270.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"274.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-12</text><line x1=\"147.0\" y1=\"320.0\" x2=\"153.0\" y2=\"320.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"324.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-16</text><line x1=\"50.0\" y1=\"220.0\" x2=\"182.6\" y2=\"51.3\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"187.5,45.0 184.5,55.3 178.2,50.4\" fill=\"#dc2626\"/><circle cx=\"50.0\" cy=\"220.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"187.5\" cy=\"45.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"199.5\" y=\"43.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"162.5\" cy=\"57.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"178.5\" y=\"75.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"87.5\" cy=\"32.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"75.5\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract each component. Subtracting a negative adds.",
+                  "work": "\\(x:\\ 3-(-8)=11\\)\n\\(y:\\ 6-(-8)=14\\)\n\\(\\overrightarrow{PQ}=\\begin{pmatrix}11\\\\ 14\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(\\begin{pmatrix}-5\\\\ -2\\end{pmatrix}\\) is \\(\\overrightarrow{OP}+\\overrightarrow{OQ}\\) (added instead of subtracted).\nB is \\(\\overrightarrow{QP}\\): 'start minus end' reverses the direction.\nD swaps the components."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "\\(\\overrightarrow{PQ}\\)",
+                  "note": "End minus start: \\(\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}\\)."
+                }
+              ],
+              "options": [
+                "\\(\\begin{pmatrix}-5\\\\ -2\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-11\\\\ -14\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}11\\\\ 14\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}14\\\\ 11\\end{pmatrix}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\begin{pmatrix}11\\\\ 14\\end{pmatrix}\\)"
+            },
+            {
+              "id": "newcastlegrammar2020-e1-q11d-ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "\\(\\overrightarrow{RS}\\)",
+              "hint": "Same method: end point minus start point, with \\(S\\) as the end and \\(R\\) as the start.",
+              "steps": [
+                {
+                  "explain": "Use \\(\\overrightarrow{RS}=\\overrightarrow{OS}-\\overrightarrow{OR}\\).",
+                  "work": "\\(\\overrightarrow{RS}=\\begin{pmatrix}-5\\\\ 7\\end{pmatrix}-\\begin{pmatrix}1\\\\ 5\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 350\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"120.0\" x2=\"260.6\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"266.2,120.0 259.2,122.8 259.2,117.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"340.0\" x2=\"150.0\" y2=\"13.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,7.5 152.8,14.5 147.2,14.5\" fill=\"#475569\"/><text x=\"262.2\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"161.0\" y=\"16.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"50.0\" y1=\"117.0\" x2=\"50.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-8</text><line x1=\"147.0\" y1=\"220.0\" x2=\"153.0\" y2=\"220.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"224.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-8</text><line x1=\"100.0\" y1=\"117.0\" x2=\"100.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"147.0\" y1=\"170.0\" x2=\"153.0\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"200.0\" y1=\"117.0\" x2=\"200.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"70.0\" x2=\"153.0\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"74.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"250.0\" y1=\"117.0\" x2=\"250.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"147.0\" y1=\"20.0\" x2=\"153.0\" y2=\"20.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"24.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"147.0\" y1=\"270.0\" x2=\"153.0\" y2=\"270.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"274.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-12</text><line x1=\"147.0\" y1=\"320.0\" x2=\"153.0\" y2=\"320.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"324.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-16</text><line x1=\"162.5\" y1=\"57.5\" x2=\"95.1\" y2=\"35.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"87.5,32.5 98.3,31.9 95.7,39.5\" fill=\"#16a34a\"/><circle cx=\"50.0\" cy=\"220.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"187.5\" cy=\"45.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"199.5\" y=\"43.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"162.5\" cy=\"57.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"178.5\" y=\"75.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"87.5\" cy=\"32.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"75.5\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract each component.",
+                  "work": "\\(x:\\ -5-1=-6\\)\n\\(y:\\ 7-5=2\\)\n\\(\\overrightarrow{RS}=\\begin{pmatrix}-6\\\\ 2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(\\begin{pmatrix}6\\\\ -2\\end{pmatrix}\\) is \\(\\overrightarrow{SR}\\): the direction is reversed.\nC \\(\\begin{pmatrix}-4\\\\ 12\\end{pmatrix}\\) is \\(\\overrightarrow{OR}+\\overrightarrow{OS}\\): added instead of subtracted.\nD has the wrong sign on the second component."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "\\(\\overrightarrow{RS}\\)",
+                  "note": "End minus start: \\(\\overrightarrow{RS}=\\overrightarrow{OS}-\\overrightarrow{OR}\\)."
+                }
+              ],
+              "options": [
+                "\\(\\begin{pmatrix}6\\\\ -2\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-6\\\\ 2\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-4\\\\ 12\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-6\\\\ -2\\end{pmatrix}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\begin{pmatrix}-6\\\\ 2\\end{pmatrix}\\)"
+            },
+            {
+              "id": "newcastlegrammar2020-e1-q11d-iii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "\\(-\\overrightarrow{PQ}-\\overrightarrow{RS}\\)",
+              "hint": "Use the two vectors you found in (i) and (ii). Negate each (change both signs) and then add the components.",
+              "steps": [
+                {
+                  "explain": "Use the results from parts (i) and (ii).",
+                  "work": "\\(\\overrightarrow{PQ}=\\begin{pmatrix}11\\\\ 14\\end{pmatrix}\\)\n\\(\\overrightarrow{RS}=\\begin{pmatrix}-6\\\\ 2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Write the expression with column vectors. The minus sign changes the sign of BOTH components of each vector.",
+                  "work": "\\(-\\overrightarrow{PQ}-\\overrightarrow{RS}=-\\begin{pmatrix}11\\\\ 14\\end{pmatrix}-\\begin{pmatrix}-6\\\\ 2\\end{pmatrix}\\)\n\\(=\\begin{pmatrix}-11\\\\ -14\\end{pmatrix}+\\begin{pmatrix}6\\\\ -2\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 350\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"120.0\" x2=\"260.6\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"266.2,120.0 259.2,122.8 259.2,117.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"340.0\" x2=\"150.0\" y2=\"13.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,7.5 152.8,14.5 147.2,14.5\" fill=\"#475569\"/><text x=\"262.2\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"161.0\" y=\"16.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"50.0\" y1=\"117.0\" x2=\"50.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-8</text><line x1=\"147.0\" y1=\"220.0\" x2=\"153.0\" y2=\"220.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"224.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-8</text><line x1=\"100.0\" y1=\"117.0\" x2=\"100.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"147.0\" y1=\"170.0\" x2=\"153.0\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"200.0\" y1=\"117.0\" x2=\"200.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"70.0\" x2=\"153.0\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"74.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"250.0\" y1=\"117.0\" x2=\"250.0\" y2=\"123.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"147.0\" y1=\"20.0\" x2=\"153.0\" y2=\"20.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"24.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"147.0\" y1=\"270.0\" x2=\"153.0\" y2=\"270.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"274.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-12</text><line x1=\"147.0\" y1=\"320.0\" x2=\"153.0\" y2=\"320.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144.0\" y=\"324.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-16</text><line x1=\"150.0\" y1=\"120.0\" x2=\"89.9\" y2=\"312.4\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"87.5,320.0 86.7,309.3 94.3,311.6\" fill=\"#7c3aed\"/><circle cx=\"87.5\" cy=\"320.0\" r=\"0\" fill=\"#1e293b\"/><circle cx=\"50.0\" cy=\"220.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"187.5\" cy=\"45.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"199.5\" y=\"43.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"162.5\" cy=\"57.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"178.5\" y=\"75.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"87.5\" cy=\"32.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"75.5\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add the components.",
+                  "work": "\\(x:\\ -11+6=-5\\)\n\\(y:\\ -14+(-2)=-16\\)\n\\(\\begin{pmatrix}-5\\\\ -16\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A is \\(\\overrightarrow{PQ}-\\overrightarrow{RS}\\): only the first vector was negated incorrectly.\nB is \\(-\\overrightarrow{PQ}+\\overrightarrow{RS}\\): the sign on \\(\\overrightarrow{RS}\\) was not changed.\nC is \\(\\overrightarrow{PQ}+\\overrightarrow{RS}\\): both minus signs were ignored."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "\\(-\\overrightarrow{PQ}-\\overrightarrow{RS}\\)",
+                  "note": "Negate both components of each vector before adding."
+                }
+              ],
+              "options": [
+                "\\(\\begin{pmatrix}17\\\\ 12\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-17\\\\ -12\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}5\\\\ 16\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-5\\\\ -16\\end{pmatrix}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\begin{pmatrix}-5\\\\ -16\\end{pmatrix}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "11d"
           }
         }
       ]
@@ -5427,6 +5617,64 @@
             "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
             "school": "Moriah College",
             "number": "11b"
+          }
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "\\(ABCD\\) is a rhombus with \\(\\overrightarrow{AB}=\\vec{a}\\) and \\(\\overrightarrow{AD}=\\vec{d}\\). Use vector methods to prove that the diagonals of the rhombus are perpendicular to each other.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 225\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,185.0 165.0,149.0 226.0,34.0 101.0,70.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"226.0\" y2=\"34.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"101.0\" y1=\"70.0\" x2=\"165.0\" y2=\"149.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"185.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"165.0\" cy=\"149.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"177.0\" y=\"161.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"226.0\" cy=\"34.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"238.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"101.0\" cy=\"70.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"89.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "hint": "Write each diagonal (\\(AC\\) and \\(DB\\)) as a sum or difference of \\(\\vec{a}\\) and \\(\\vec{d}\\). Perpendicular vectors have dot product zero, and all four sides of a rhombus are equal.",
+          "steps": [
+            {
+              "explain": "Write the diagonal \\(AC\\) as a journey: \\(A\\) to \\(B\\) to \\(C\\). In a rhombus \\(\\overrightarrow{BC}=\\overrightarrow{AD}=\\vec{d}\\) (opposite sides are equal and parallel).",
+              "work": "\\(\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=\\vec{a}+\\vec{d}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 225\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,185.0 165.0,149.0 226.0,34.0 101.0,70.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"158.1\" y2=\"151.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,149.0 157.3,155.0 155.4,148.0\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"97.6\" y2=\"76.4\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"101.0,70.0 100.0,79.6 93.6,76.3\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"219.8\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"226.0,34.0 220.8,43.4 215.7,37.2\" fill=\"#dc2626\"/><line x1=\"101.0\" y1=\"70.0\" x2=\"160.0\" y2=\"142.8\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,149.0 155.6,143.7 161.8,138.7\" fill=\"#d97706\"/><text x=\"104.5\" y=\"189.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"56.5\" y=\"131.5\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"162.3\" y=\"117.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AC</text><text x=\"130.9\" y=\"128.6\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">DB</text><circle cx=\"40.0\" cy=\"185.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"165.0\" cy=\"149.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"177.0\" y=\"161.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"226.0\" cy=\"34.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"238.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"101.0\" cy=\"70.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"89.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the diagonal \\(DB\\) as a journey: \\(D\\) to \\(A\\) to \\(B\\).",
+              "work": "\\(\\overrightarrow{DB}=\\overrightarrow{DA}+\\overrightarrow{AB}=-\\vec{d}+\\vec{a}=\\vec{a}-\\vec{d}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 225\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,185.0 165.0,149.0 226.0,34.0 101.0,70.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"158.1\" y2=\"151.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,149.0 157.3,155.0 155.4,148.0\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"97.6\" y2=\"76.4\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"101.0,70.0 100.0,79.6 93.6,76.3\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"219.8\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"226.0,34.0 220.8,43.4 215.7,37.2\" fill=\"#dc2626\"/><line x1=\"101.0\" y1=\"70.0\" x2=\"160.0\" y2=\"142.8\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,149.0 155.6,143.7 161.8,138.7\" fill=\"#d97706\"/><text x=\"104.5\" y=\"189.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"56.5\" y=\"131.5\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"162.3\" y=\"117.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AC</text><text x=\"130.9\" y=\"128.6\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">DB</text><circle cx=\"40.0\" cy=\"185.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"165.0\" cy=\"149.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"177.0\" y=\"161.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"226.0\" cy=\"34.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"238.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"101.0\" cy=\"70.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"89.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Two vectors are perpendicular if their dot product is zero. Take the dot product of the diagonals and expand like a difference of two squares.",
+              "work": "\\(\\overrightarrow{AC}\\cdot\\overrightarrow{DB}=(\\vec{a}+\\vec{d})\\cdot(\\vec{a}-\\vec{d})\\)\n\\(=\\vec{a}\\cdot\\vec{a}-\\vec{a}\\cdot\\vec{d}+\\vec{d}\\cdot\\vec{a}-\\vec{d}\\cdot\\vec{d}\\)"
+            },
+            {
+              "explain": "Simplify. \\(\\vec{a}\\cdot\\vec{d}=\\vec{d}\\cdot\\vec{a}\\), so the middle terms cancel. And \\(\\vec{a}\\cdot\\vec{a}=|\\vec{a}|^2\\).",
+              "work": "\\(=|\\vec{a}|^2-|\\vec{d}|^2\\)"
+            },
+            {
+              "explain": "All sides of a rhombus are equal, so \\(|\\vec{a}|=|\\vec{d}|\\) (the lengths \\(AB\\) and \\(AD\\)).",
+              "work": "\\(|\\vec{a}|^2-|\\vec{d}|^2=0\\)\n\\(\\overrightarrow{AC}\\cdot\\overrightarrow{DB}=0\\)"
+            },
+            {
+              "explain": "The dot product is zero and neither diagonal is the zero vector, so the diagonals are perpendicular. \\(\\blacksquare\\)",
+              "work": "\\(AC\\perp DB\\)"
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "prove",
+              "note": "Perpendicular means dot product zero; rhombus means \\(|\\vec{a}|=|\\vec{d}|\\)."
+            }
+          ],
+          "answer": "\\(\\overrightarrow{AC}\\cdot\\overrightarrow{DB}=(\\vec{a}+\\vec{d})\\cdot(\\vec{a}-\\vec{d})=|\\vec{a}|^2-|\\vec{d}|^2=0\\) since \\(|\\vec{a}|=|\\vec{d}|\\), so the diagonals are perpendicular.",
+          "solution": "\\(\\overrightarrow{AC}\\cdot\\overrightarrow{DB}=(\\vec{a}+\\vec{d})\\cdot(\\vec{a}-\\vec{d})=|\\vec{a}|^2-|\\vec{d}|^2=0\\) since \\(|\\vec{a}|=|\\vec{d}|\\), so the diagonals are perpendicular.",
+          "manual": true,
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "13b"
           }
         }
       ]

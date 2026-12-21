@@ -927,6 +927,102 @@
           ],
           "answer": 1,
           "solution": "6"
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q13d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A multiple-choice test contains ten questions. Each question has four choices for the correct answer. Only one of the choices is correct.",
+          "parts": [
+            {
+              "id": "newcastlegrammar2020-e1-q13d-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "What is the probability of getting \\(70\\\\%\\) correct with random guessing?",
+              "hint": "Getting \\(70\\\\%\\) of 10 questions means exactly 7 correct. This is a binomial situation: \\(n=10\\), and the probability of guessing right is \\(p=\\dfrac{1}{4}\\).",
+              "steps": [
+                {
+                  "explain": "Identify the binomial: \\(n=10\\) questions, \\(p=\\dfrac{1}{4}\\) (one correct choice out of four) and \\(q=\\dfrac{3}{4}\\). \\(70\\\\%\\) of 10 is 7 correct answers.",
+                  "work": "\\(X\\sim\\text{Bin}\\left(10,\\dfrac{1}{4}\\right)\\)\n\\(P(X=7)\\)"
+                },
+                {
+                  "explain": "Apply the binomial formula \\(P(X=k)={}^nC_k\\\\,p^kq^{n-k}\\).",
+                  "work": "\\(P(X=7)={}^{10}C_7\\left(\\dfrac{1}{4}\\right)^7\\left(\\dfrac{3}{4}\\right)^3\\)"
+                },
+                {
+                  "explain": "Calculate: \\({}^{10}C_7=120\\), \\(\\left(\\dfrac{1}{4}\\right)^7\\left(\\dfrac{3}{4}\\right)^3=\\dfrac{27}{4^{10}}\\).",
+                  "work": "\\(=120\\times\\dfrac{27}{1048576}=\\dfrac{3240}{1048576}=\\dfrac{405}{131072}\\approx0.0031\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B \\(0.2503\\) swaps the probabilities (\\(\\left(\\dfrac{3}{4}\\right)^7\\left(\\dfrac{1}{4}\\right)^3\\)): that is \\(P(X=3)\\).\nC \\(0.7\\) is the percentage, not the probability.\nD leaves out the \\({}^{10}C_7=120\\) (the number of ways to choose which 7 are correct)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "random guessing",
+                  "note": "Binomial: \\(P(X=k)={}^nC_k\\\\,p^kq^{n-k}\\) with \\(p=\\dfrac{1}{4}\\)."
+                }
+              ],
+              "options": [
+                "\\(0.0031\\)",
+                "\\(0.2503\\)",
+                "\\(0.7\\)",
+                "\\(\\dfrac{27}{1048576}\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(0.0031\\)"
+            },
+            {
+              "id": "newcastlegrammar2020-e1-q13d-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What is the probability of getting at most \\(70\\\\%\\) correct with random guessing?",
+              "hint": "'At most 70%' means \\(X\\le7\\). Use the complement: \\(P(X\\le7)=1-P(X\\ge8)\\), so only three probabilities (\\(X=8,9,10\\)) are needed.",
+              "steps": [
+                {
+                  "explain": "'At most 7 correct' is \\(X\\le7\\). That is 8 outcomes (\\(0\\) to \\(7\\)), so use the complement: \\(P(X\\le7)=1-\\left[P(8)+P(9)+P(10)\\right]\\).",
+                  "work": "\\(P(X\\le7)=1-P(X\\ge8)\\)"
+                },
+                {
+                  "explain": "Calculate each with the formula (denominator \\(4^{10}=1048576\\)).",
+                  "work": "\\(P(X=8)={}^{10}C_8\\left(\\dfrac{1}{4}\\right)^8\\left(\\dfrac{3}{4}\\right)^2=\\dfrac{45\\times9}{1048576}=\\dfrac{405}{1048576}\\)\n\\(P(X=9)={}^{10}C_9\\left(\\dfrac{1}{4}\\right)^9\\left(\\dfrac{3}{4}\\right)=\\dfrac{10\\times3}{1048576}=\\dfrac{30}{1048576}\\)\n\\(P(X=10)=\\left(\\dfrac{1}{4}\\right)^{10}=\\dfrac{1}{1048576}\\)"
+                },
+                {
+                  "explain": "Add and subtract from 1.",
+                  "work": "\\(P(X\\ge8)=\\dfrac{405+30+1}{1048576}=\\dfrac{436}{1048576}\\approx0.000416\\)\n\\(P(X\\le7)=1-0.000416=0.9996\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(0.0004\\) is \\(P(X\\ge8)\\) (the opposite tail).\nB \\(0.9969\\) is \\(1-P(X=7)\\): it removes only one outcome.\nD \\(0.0031\\) is \\(P(X=7)\\) from part (i)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "at most",
+                  "note": "'At most' means less than or equal: use the complement \\(1-P(X\\ge8)\\)."
+                }
+              ],
+              "options": [
+                "\\(0.0004\\)",
+                "\\(0.9969\\)",
+                "\\(0.9996\\)",
+                "\\(0.0031\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(0.9996\\)"
+            }
+          ],
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "13d"
+          }
         }
       ]
     },
@@ -2014,6 +2110,56 @@
             "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
             "school": "Moriah College",
             "number": "12b"
+          }
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q13e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A binomial random variable \\(X\\) has a mean of \\(15\\) and a variance of \\(10\\). What are the parameters \\(n\\) and \\(p\\)?",
+          "hint": "For a binomial: mean \\(\\mu=np\\) and variance \\(\\sigma^2=npq\\) where \\(q=1-p\\). Divide the variance by the mean to get \\(q\\).",
+          "steps": [
+            {
+              "explain": "Write the two binomial formulas and substitute the given values.",
+              "work": "\\(np=15\\)\n\\(npq=10\\)"
+            },
+            {
+              "explain": "Divide the second equation by the first: the \\(np\\) cancels and leaves \\(q\\).",
+              "work": "\\(q=\\dfrac{npq}{np}=\\dfrac{10}{15}=\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Find \\(p\\) from \\(p+q=1\\).",
+              "work": "\\(p=1-\\dfrac{2}{3}=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Find \\(n\\) from \\(np=15\\).",
+              "work": "\\(n\\times\\dfrac{1}{3}=15\\)\n\\(n=45\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "C \\(p=\\dfrac{2}{3}\\) is \\(q\\): the two probabilities were mixed up.\nA and D do not satisfy \\(np=15\\) and \\(npq=10\\) together (for A, \\(npq=30\\times\\dfrac{1}{2}\\times\\dfrac{1}{2}=7.5\\))."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Binomial: mean \\(np\\), variance \\(npq\\)."
+            }
+          ],
+          "options": [
+            "\\(n=30,\\ p=\\dfrac{1}{2}\\)",
+            "\\(n=45,\\ p=\\dfrac{1}{3}\\)",
+            "\\(n=45,\\ p=\\dfrac{2}{3}\\)",
+            "\\(n=15,\\ p=\\dfrac{2}{3}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(n=45,\\ p=\\dfrac{1}{3}\\)",
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "13e"
           }
         }
       ]

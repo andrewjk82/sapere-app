@@ -3198,6 +3198,115 @@
           ],
           "answer": 0,
           "solution": "No: the ball would have landed about 381 m away, short of the green (400 m to 450 m)"
+        },
+        {
+          "id": "newcastlegrammar2020-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A golfer hits a golf ball from a point \\(O\\) with speed \\(V\\text{ ms}^{-1}\\) at an angle \\(\\theta^{\\circ}\\) above the horizontal, where \\(0<\\theta<\\dfrac{\\pi}{2}\\). The ball just passes over a \\(2.25\\) m high tree after \\(1.5\\) seconds. The tree is \\(60\\) metres away from the point from which the ball was hit. Assume \\(g=10\\text{ ms}^{-1}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 235\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"185.0\" x2=\"383.6\" y2=\"185.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"390.0,185.0 382.0,188.2 382.0,181.8\" fill=\"#475569\"/><line x1=\"60.0\" y1=\"185.0\" x2=\"60.0\" y2=\"21.4\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"60.0,15.0 63.2,23.0 56.8,23.0\" fill=\"#475569\"/><text x=\"386.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"48.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"60.0,185.0 63.1,180.3 66.2,175.7 69.3,171.3 72.4,166.9 75.5,162.6 78.6,158.4 81.7,154.3 84.8,150.3 87.9,146.3 91.0,142.5 94.1,138.8 97.2,135.2 100.3,131.6 103.4,128.2 106.5,124.8 109.6,121.6 112.7,118.4 115.8,115.3 118.9,112.4 122.0,109.5 125.1,106.7 128.2,104.0 131.3,101.4 134.4,98.9 137.5,96.5 140.6,94.2 143.7,92.0 146.8,89.8 149.9,87.8 153.0,85.9 156.1,84.0 159.2,82.3 162.3,80.6 165.4,79.1 168.5,77.6 171.6,76.3 174.7,75.0 177.8,73.8 180.9,72.7 184.0,71.7 187.1,70.8 190.2,70.0 193.3,69.3 196.4,68.7 199.5,68.2 202.6,67.8 205.7,67.4 208.8,67.2 211.9,67.0 215.0,67.0 218.1,67.0 221.2,67.2 224.3,67.4 227.4,67.8 230.5,68.2 233.6,68.7 236.7,69.3 239.8,70.0 242.9,70.8 246.0,71.7 249.1,72.7 252.2,73.8 255.3,75.0 258.4,76.3 261.5,77.6 264.6,79.1 267.7,80.6 270.8,82.3 273.9,84.0 277.0,85.9 280.1,87.8 283.2,89.8 286.3,92.0 289.4,94.2 292.5,96.5 295.6,98.9 298.7,101.4 301.8,104.0 304.9,106.7 308.0,109.5 311.1,112.4 314.2,115.3 317.3,118.4 320.4,121.6 323.5,124.8 326.6,128.2 329.7,131.6 332.8,135.2 335.9,138.8 339.0,142.5 342.1,146.3 345.2,150.3 348.3,154.3 351.4,158.4 354.5,162.6 357.6,166.9 360.7,171.3 363.8,175.7 366.9,180.3 370.0,185.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"271\" y=\"155\" width=\"8\" height=\"30\" fill=\"#78716c\"/><ellipse cx=\"275\" cy=\"139\" rx=\"22\" ry=\"19\" fill=\"#d1d5db\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><circle cx=\"275.0\" cy=\"84.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"309.0\" y1=\"185.0\" x2=\"309.0\" y2=\"84.7\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"309.0\" y1=\"167.0\" x2=\"309.0\" y2=\"181.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"309.0,185.0 307.0,180.0 311.0,180.0\" fill=\"#475569\"/><text x=\"315.0\" y=\"165.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.25 m</text><text x=\"283.0\" y=\"70.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 1.5 sec</text><line x1=\"60.0\" y1=\"211.0\" x2=\"275.0\" y2=\"211.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"211.0\" x2=\"64.8\" y2=\"211.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,211.0 66.0,208.6 66.0,213.4\" fill=\"#475569\"/><line x1=\"231.0\" y1=\"211.0\" x2=\"270.2\" y2=\"211.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"275.0,211.0 269.0,213.4 269.0,208.6\" fill=\"#475569\"/><text x=\"167.5\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 m</text><line x1=\"60.0\" y1=\"185.0\" x2=\"96.0\" y2=\"133.6\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"100.2,127.7 97.9,137.1 92.0,133.0\" fill=\"#dc2626\"/><text x=\"92.2\" y=\"123.7\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><path d=\"M94,185 A34,34 0 0 0 79.5,157.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"100.0\" y=\"169.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"405.0\" y=\"115.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "newcastlegrammar2020-e1-q14c-i",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What is the angle of projection of the golf ball to the nearest minute? Assume the horizontal and vertical displacements of the golf ball are given by the vector \\(\\vec{r}(t)=(Vt\\cos\\theta)\\,\\vec{i}+(-5t^2+Vt\\sin\\theta)\\,\\vec{j}\\).",
+              "hint": "At \\(t=1.5\\) the ball is at the tree: horizontal distance \\(60\\) and height \\(2.25\\). Make two equations from the two components of \\(\\vec{r}(t)\\). Find \\(V\\cos\\theta\\) and \\(V\\sin\\theta\\), then divide to get \\(\\tan\\theta\\).",
+              "steps": [
+                {
+                  "explain": "At \\(t=1.5\\) s the ball is directly above the tree: \\(x=60\\) and \\(y=2.25\\). Substitute into the horizontal component of \\(\\vec{r}(t)\\).",
+                  "work": "\\(Vt\\cos\\theta=60\\)\n\\(V(1.5)\\cos\\theta=60\\)\n\\(V\\cos\\theta=40\\)"
+                },
+                {
+                  "explain": "Substitute into the vertical component: \\(-5t^2+Vt\\sin\\theta=2.25\\) with \\(t=1.5\\).",
+                  "work": "\\(-5(1.5)^2+V(1.5)\\sin\\theta=2.25\\)\n\\(-11.25+1.5V\\sin\\theta=2.25\\)\n\\(1.5V\\sin\\theta=13.5\\)\n\\(V\\sin\\theta=9\\)"
+                },
+                {
+                  "explain": "Divide the two equations: \\(\\dfrac{V\\sin\\theta}{V\\cos\\theta}=\\tan\\theta\\) (the \\(V\\) cancels).",
+                  "work": "\\(\\tan\\theta=\\dfrac{9}{40}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"165.0\" x2=\"148.8\" y2=\"165.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"156.0,165.0 147.0,168.6 147.0,161.4\" fill=\"#2563eb\"/><line x1=\"156.0\" y1=\"165.0\" x2=\"156.0\" y2=\"146.1\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"156.0,138.9 159.6,147.9 152.4,147.9\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"165.0\" x2=\"148.2\" y2=\"140.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"156.0,138.9 147.1,145.0 145.4,137.2\" fill=\"#dc2626\"/><text x=\"98.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V cos θ = 40</text><text x=\"166.0\" y=\"151.9\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V sin θ = 9</text><text x=\"86.4\" y=\"125.1\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><path d=\"M76,165 A36,36 0 0 0 75.1,157.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"96.0\" y=\"157.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the inverse tangent and convert the decimal part of the degree to minutes (multiply by 60).",
+                  "work": "\\(\\theta=\\tan^{-1}\\left(\\dfrac{9}{40}\\right)=12.68\\ldots^{\\circ}\\)\n\\(0.68\\times60=40.9\\approx41'\\)\n\\(\\theta=12^{\\circ}41'\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(77^{\\circ}19'\\) is \\(\\tan^{-1}\\dfrac{40}{9}\\): the ratio was inverted (it is \\(90^{\\circ}-12^{\\circ}41'\\)).\nB \\(14^{\\circ}2'\\) is \\(\\tan^{-1}\\dfrac{1}{4}\\) (a slip in the arithmetic).\nC \\(11^{\\circ}19'\\) is \\(\\tan^{-1}\\dfrac{1}{5}\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "angle of projection",
+                  "note": "Two components at \\(t=1.5\\): \\(V\\cos\\theta=40\\) and \\(V\\sin\\theta=9\\)."
+                }
+              ],
+              "options": [
+                "\\(77^{\\circ}19'\\)",
+                "\\(14^{\\circ}2'\\)",
+                "\\(11^{\\circ}19'\\)",
+                "\\(12^{\\circ}41'\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(12^{\\circ}41'\\)"
+            },
+            {
+              "id": "newcastlegrammar2020-e1-q14c-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "What is the initial speed (\\(V\\text{ ms}^{-1}\\)) of the golf ball, correct to the nearest whole number?",
+              "hint": "You know both components from part (i): \\(V\\cos\\theta=40\\) and \\(V\\sin\\theta=9\\). The speed is the length of the velocity vector with these components.",
+              "steps": [
+                {
+                  "explain": "Use the two component equations from part (i).",
+                  "work": "\\(V\\cos\\theta=40\\)\n\\(V\\sin\\theta=9\\)"
+                },
+                {
+                  "explain": "Square and add: \\(\\cos^2\\theta+\\sin^2\\theta=1\\) makes the angle disappear.",
+                  "work": "\\(V^2\\cos^2\\theta+V^2\\sin^2\\theta=40^2+9^2\\)\n\\(V^2(\\cos^2\\theta+\\sin^2\\theta)=1600+81\\)\n\\(V^2=1681\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(V=\\sqrt{1681}=41\\)\n\\(V=41\\ \\text{ms}^{-1}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"165.0\" x2=\"148.8\" y2=\"165.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"156.0,165.0 147.0,168.6 147.0,161.4\" fill=\"#2563eb\"/><line x1=\"156.0\" y1=\"165.0\" x2=\"156.0\" y2=\"146.1\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"156.0,138.9 159.6,147.9 152.4,147.9\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"165.0\" x2=\"148.2\" y2=\"140.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"156.0,138.9 147.1,145.0 145.4,137.2\" fill=\"#dc2626\"/><text x=\"98.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V cos θ = 40</text><text x=\"166.0\" y=\"151.9\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V sin θ = 9</text><text x=\"86.4\" y=\"125.1\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><path d=\"M76,165 A36,36 0 0 0 75.1,157.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"96.0\" y=\"157.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(40\\) is only the horizontal component.\nD \\(49\\) adds the components (\\(40+9\\)) instead of using Pythagoras."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "initial speed",
+                  "note": "Speed = \\(\\sqrt{(V\\cos\\theta)^2+(V\\sin\\theta)^2}\\)."
+                }
+              ],
+              "options": [
+                "\\(40\\)",
+                "\\(41\\)",
+                "\\(42\\)",
+                "\\(49\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(41\\)"
+            }
+          ],
+          "meta": {
+            "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Newcastle Grammar School",
+            "number": "14c"
+          }
         }
       ]
     },
