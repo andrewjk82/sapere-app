@@ -98,6 +98,7 @@ export const PAPERS = [
   ['manly2020-e2', 'NBSC Manly Campus', 2020, 12, 'Trial', E2],
   ['manly2020-e1', 'NBSC Manly Campus', 2020, 12, 'Trial', E1],
   ['manly2027-a1', 'NBSC Manly Campus', 2027, 12, 'Assessment 1', A],
+  ['merewether2020-e1', 'Merewether High School', 2020, 12, 'Trial', E1],
   ['merewether2025', 'Merewether High School', 2025, 12, 'Trial', A],
   ['merewether2025-e2', 'Merewether High School', 2025, 12, 'Trial', E2],
   ['moriah2021', 'Moriah College', 2021, 12, 'Trial', A],

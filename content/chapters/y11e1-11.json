@@ -5857,6 +5857,56 @@
           ],
           "answer": 0,
           "solution": "-6"
+        },
+        {
+          "id": "merewether2020-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The polynomial \\(x^3-3x^2+4x-1=0\\) has roots \\(\\alpha,\\ \\beta\\) and \\(\\delta\\). Find the value of \\((\\alpha+1)(\\beta+1)(\\delta+1)\\).",
+          "hint": "Do not try to find the roots. Expand the product, then use the sum and product of the roots from the coefficients of the cubic. Or: the polynomial equals \\((x-\\alpha)(x-\\beta)(x-\\delta)\\), so try a clever value of \\(x\\).",
+          "steps": [
+            {
+              "explain": "Read the coefficients from \\(ax^3+bx^2+cx+d\\) with \\(a=1,\\\\ b=-3,\\\\ c=4,\\\\ d=-1\\) and use the sums and products of roots.",
+              "work": "\\(\\alpha+\\beta+\\delta=-\\dfrac{b}{a}=3\\)\n\\(\\alpha\\beta+\\alpha\\delta+\\beta\\delta=\\dfrac{c}{a}=4\\)\n\\(\\alpha\\beta\\delta=-\\dfrac{d}{a}=1\\)"
+            },
+            {
+              "explain": "Expand \\((\\alpha+1)(\\beta+1)(\\delta+1)\\).",
+              "work": "\\((\\alpha+1)(\\beta+1)(\\delta+1)=\\alpha\\beta\\delta+(\\alpha\\beta+\\alpha\\delta+\\beta\\delta)+(\\alpha+\\beta+\\delta)+1\\)"
+            },
+            {
+              "explain": "Substitute the three values.",
+              "work": "\\(=1+4+3+1\\)\n\\(=9\\)"
+            },
+            {
+              "explain": "Check with another method: \\(P(x)=(x-\\alpha)(x-\\beta)(x-\\delta)\\), so \\(P(-1)=(-1-\\alpha)(-1-\\beta)(-1-\\delta)=-(\\alpha+1)(\\beta+1)(\\delta+1)\\).",
+              "work": "\\(P(-1)=(-1)^3-3(-1)^2+4(-1)-1=-1-3-4-1=-9\\)\n\\((\\alpha+1)(\\beta+1)(\\delta+1)=-P(-1)=9\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(8\\): the \\(+1\\) term of the expansion was left out.\nC \\(1\\) is only the product \\(\\alpha\\beta\\delta\\).\nD \\(0\\) would need \\(x=-1\\) to be a root, but \\(P(-1)=-9\\ne0\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "10"
+          },
+          "keyPoints": [
+            {
+              "text": "roots",
+              "note": "Use sum \\(-\\dfrac{b}{a}\\), pairs \\(\\dfrac{c}{a}\\), product \\(-\\dfrac{d}{a}\\)."
+            }
+          ],
+          "options": [
+            "9",
+            "8",
+            "1",
+            "0"
+          ],
+          "answer": 0,
+          "solution": "9"
         }
       ]
     }

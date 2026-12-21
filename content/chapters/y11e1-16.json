@@ -1697,6 +1697,51 @@
           "answer": "\\(\\cos3x=\\cos(2x+x)=\\cos2x\\cos x-\\sin2x\\sin x\\)\n\\(=(2\\cos^2x-1)\\cos x-2\\sin x\\cos x\\cdot\\sin x=2\\cos^3x-\\cos x-2\\cos x(1-\\cos^2x)\\)\n\\(=2\\cos^3x-\\cos x-2\\cos x+2\\cos^3x=4\\cos^3x-3\\cos x\\)",
           "solution": "\\(\\cos3x=\\cos(2x+x)=\\cos2x\\cos x-\\sin2x\\sin x\\)\n\\(=(2\\cos^2x-1)\\cos x-2\\sin x\\cos x\\cdot\\sin x=2\\cos^3x-\\cos x-2\\cos x(1-\\cos^2x)\\)\n\\(=2\\cos^3x-\\cos x-2\\cos x+2\\cos^3x=4\\cos^3x-3\\cos x\\)",
           "manual": true
+        },
+        {
+          "id": "merewether2020-e1-q11bi",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) (i) Prove the trigonometric identity \\(\\tan3\\theta=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\).",
+          "hint": "Write \\(3\\theta=\\theta+2\\theta\\) and use the compound-angle formula for tangent. Then replace \\(\\tan2\\theta\\) with the double-angle formula and simplify the 'fraction of fractions' by multiplying the top and bottom by \\(1-\\tan^2\\theta\\).",
+          "steps": [
+            {
+              "explain": "Split the angle: \\(3\\theta=\\theta+2\\theta\\) so we can use the compound-angle formula \\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\).",
+              "work": "\\(\\tan3\\theta=\\tan(\\theta+2\\theta)=\\dfrac{\\tan\\theta+\\tan2\\theta}{1-\\tan\\theta\\tan2\\theta}\\)"
+            },
+            {
+              "explain": "Replace \\(\\tan2\\theta\\) by the double-angle formula \\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}\\).",
+              "work": "\\(\\tan3\\theta=\\dfrac{\\tan\\theta+\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}{1-\\tan\\theta\\cdot\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}\\)"
+            },
+            {
+              "explain": "Clear the small fractions: multiply the top AND the bottom by \\(1-\\tan^2\\theta\\) (this does not change the value).",
+              "work": "\\(=\\dfrac{\\tan\\theta\\,(1-\\tan^2\\theta)+2\\tan\\theta}{1\\cdot(1-\\tan^2\\theta)-2\\tan^2\\theta}\\)"
+            },
+            {
+              "explain": "Expand the top and the bottom.",
+              "work": "\\(\\text{top}=\\tan\\theta-\\tan^3\\theta+2\\tan\\theta=3\\tan\\theta-\\tan^3\\theta\\)\n\\(\\text{bottom}=1-\\tan^2\\theta-2\\tan^2\\theta=1-3\\tan^2\\theta\\)"
+            },
+            {
+              "explain": "Put the two parts together.",
+              "work": "\\(\\tan3\\theta=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\ \\ \\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "11bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Start from the left side \\(\\tan3\\theta\\) and use \\(3\\theta=\\theta+2\\theta\\)."
+            }
+          ],
+          "answer": "\\(\\tan3\\theta=\\tan(\\theta+2\\theta)=\\dfrac{\\tan\\theta+\\tan2\\theta}{1-\\tan\\theta\\tan2\\theta}=\\dfrac{\\tan\\theta+\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}{1-\\tan\\theta\\cdot\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}\\)\nMultiply top and bottom by \\(1-\\tan^2\\theta\\): \\(=\\dfrac{\\tan\\theta(1-\\tan^2\\theta)+2\\tan\\theta}{(1-\\tan^2\\theta)-2\\tan^2\\theta}=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\).",
+          "solution": "\\(\\tan3\\theta=\\tan(\\theta+2\\theta)=\\dfrac{\\tan\\theta+\\tan2\\theta}{1-\\tan\\theta\\tan2\\theta}=\\dfrac{\\tan\\theta+\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}{1-\\tan\\theta\\cdot\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}\\)\nMultiply top and bottom by \\(1-\\tan^2\\theta\\): \\(=\\dfrac{\\tan\\theta(1-\\tan^2\\theta)+2\\tan\\theta}{(1-\\tan^2\\theta)-2\\tan^2\\theta}=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\).",
+          "manual": true
         }
       ]
     },
@@ -4895,6 +4940,122 @@
           ],
           "answer": 0,
           "solution": "\\(x=\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2},\\ \\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{2\\pi}{3},\\ \\pm\\dfrac{4\\pi}{3},\\ \\pm\\dfrac{5\\pi}{3}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q11bii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) (ii) It has been shown that \\(\\tan3\\theta=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\). Hence, find expressions for the exact values of the solutions to the equation \\(3x-x^3=1-3x^2\\).",
+          "hint": "Let \\(x=\\tan\\theta\\). The left side \\(3x-x^3\\) and the denominator \\(1-3x^2\\) look like the identity. Divide both sides by \\(1-3x^2\\) to turn the equation into \\(\\tan3\\theta=\\text{a number}\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=\\tan\\theta\\) and divide both sides by \\(1-3x^2\\) (it is not zero for the solutions: \\(1-3x^2=0\\) would need \\(x=\\pm\\dfrac{1}{\\sqrt{3}}\\), which does not satisfy \\(3x-x^3=0\\)).",
+              "work": "\\(3x-x^3=1-3x^2\\ \\Rightarrow\\ \\dfrac{3x-x^3}{1-3x^2}=1\\)\n\\(\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}=1\\)"
+            },
+            {
+              "explain": "Use the identity from part (i): the left side is \\(\\tan3\\theta\\).",
+              "work": "\\(\\tan3\\theta=1\\)"
+            },
+            {
+              "explain": "Solve the tangent equation. \\(\\tan\\dfrac{\\pi}{4}=1\\) and tangent repeats every \\(\\pi\\).",
+              "work": "\\(3\\theta=\\dfrac{\\pi}{4}+n\\pi\\)\n\\(\\theta=\\dfrac{\\pi}{12}+\\dfrac{n\\pi}{3}\\)"
+            },
+            {
+              "explain": "List the values of \\(\\theta\\) that give DIFFERENT values of \\(\\tan\\theta\\) (tangent repeats every \\(\\pi\\), so use \\(n=0,1,2\\)).",
+              "work": "\\(n=0:\\ \\theta=\\dfrac{\\pi}{12}\\)\n\\(n=1:\\ \\theta=\\dfrac{\\pi}{12}+\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{12}\\)\n\\(n=2:\\ \\theta=\\dfrac{\\pi}{12}+\\dfrac{2\\pi}{3}=\\dfrac{9\\pi}{12}=\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Because \\(x=\\tan\\theta\\), the three solutions are the tangents of these angles. A cubic equation has at most three roots, so these are all of them.",
+              "work": "\\(x=\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12},\\ \\tan\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Check with the exact values \\(\\tan\\dfrac{\\pi}{12}=2-\\sqrt{3}\\), \\(\\tan\\dfrac{5\\pi}{12}=2+\\sqrt{3}\\) and \\(\\tan\\dfrac{3\\pi}{4}=-1\\). The equation is \\(x^3-3x^2-3x+1=0\\), which factorises as \\((x+1)(x^2-4x+1)=0\\), giving \\(x=-1\\) and \\(x=2\\pm\\sqrt{3}\\) ✓.",
+              "work": "\\((x+1)(x^2-4x+1)=x^3-3x^2-3x+1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has only one solution: using \\(\\theta=\\dfrac{\\pi}{12}+n\\pi\\) forgets that \\(3\\theta\\) repeats every \\(\\pi\\), so \\(\\theta\\) repeats every \\(\\dfrac{\\pi}{3}\\).\nC forgets to take the tangent: the solutions are values of \\(x=\\tan\\theta\\), not the angles.\nD comes from \\(\\tan3\\theta=-1\\) (a sign error): it would solve \\(3x-x^3=-(1-3x^2)\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "11bii"
+          },
+          "keyPoints": [
+            {
+              "text": "exact values",
+              "note": "Let \\(x=\\tan\\theta\\), reduce to \\(\\tan3\\theta=1\\), then list \\(\\theta=\\dfrac{\\pi}{12}+\\dfrac{n\\pi}{3}\\)."
+            }
+          ],
+          "options": [
+            "\\(x=\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12},\\ \\tan\\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\tan\\dfrac{\\pi}{12}\\)",
+            "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\tan\\dfrac{\\pi}{4},\\ \\tan\\dfrac{7\\pi}{12},\\ \\tan\\dfrac{11\\pi}{12}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12},\\ \\tan\\dfrac{3\\pi}{4}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q13d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) Find the two possible acute values of \\(\\tan\\dfrac{\\theta}{2}\\), given \\(2\\sin\\theta-\\cos\\theta-2=0\\).",
+          "hint": "Use the \\(t\\)-formulae: let \\(t=\\tan\\dfrac{\\theta}{2}\\). Then \\(\\sin\\theta=\\dfrac{2t}{1+t^2}\\) and \\(\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\). Multiply through by \\(1+t^2\\) to get a quadratic.",
+          "steps": [
+            {
+              "explain": "Let \\(t=\\tan\\dfrac{\\theta}{2}\\) and write \\(\\sin\\theta\\) and \\(\\cos\\theta\\) using the \\(t\\)-formulae.",
+              "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\qquad\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute into \\(2\\sin\\theta-\\cos\\theta-2=0\\).",
+              "work": "\\(2\\times\\dfrac{2t}{1+t^2}-\\dfrac{1-t^2}{1+t^2}-2=0\\)"
+            },
+            {
+              "explain": "Multiply every term by \\(1+t^2\\) to clear the denominators (it is never 0).",
+              "work": "\\(4t-(1-t^2)-2(1+t^2)=0\\)"
+            },
+            {
+              "explain": "Expand the brackets carefully; the minus signs change the signs inside.",
+              "work": "\\(4t-1+t^2-2-2t^2=0\\)\n\\(-t^2+4t-3=0\\)"
+            },
+            {
+              "explain": "Multiply by \\(-1\\) and factorise: two numbers with product \\(3\\) and sum \\(-4\\) are \\(-1\\) and \\(-3\\).",
+              "work": "\\(t^2-4t+3=0\\)\n\\((t-1)(t-3)=0\\)\n\\(t=1\\ \\text{or}\\ t=3\\)"
+            },
+            {
+              "explain": "Check the two values give acute angles: \\(\\tan\\dfrac{\\theta}{2}=1\\) gives \\(\\dfrac{\\theta}{2}=45^{\\circ}\\) and \\(\\tan\\dfrac{\\theta}{2}=3\\) gives \\(\\dfrac{\\theta}{2}\\approx71.6^{\\circ}\\). Test one: \\(\\theta=90^{\\circ}\\): \\(2(1)-0-2=0\\) ✓.",
+              "work": "\\(\\theta=90^{\\circ}:\\ 2\\sin90^{\\circ}-\\cos90^{\\circ}-2=2-0-2=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C replace a root by its reciprocal: factors \\((t-1)(t-3)\\) give roots \\(1\\) and \\(3\\), not \\(\\dfrac{1}{2}\\) or \\(\\dfrac{1}{3}\\).\nD \\(t=2\\) does not satisfy \\(t^2-4t+3=0\\): \\(4-8+3=-1\\ne0\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "13d"
+          },
+          "keyPoints": [
+            {
+              "text": "acute values",
+              "note": "Let \\(t=\\tan\\dfrac{\\theta}{2}\\) and use the \\(t\\)-formulae for \\(\\sin\\theta\\) and \\(\\cos\\theta\\)."
+            }
+          ],
+          "options": [
+            "\\(1\\) and \\(3\\)",
+            "\\(1\\) and \\(\\dfrac{1}{2}\\)",
+            "\\(3\\) and \\(\\dfrac{1}{3}\\)",
+            "\\(1\\) and \\(2\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(1\\) and \\(3\\)"
         }
       ]
     },
@@ -7156,6 +7317,116 @@
           ],
           "answer": 0,
           "solution": "\\(x=\\dfrac{2\\pi}{3},\\ -\\dfrac{4\\pi}{3}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The expression for \\(y=\\cos x-\\sqrt{3}\\sin x\\) in the form \\(R\\cos(x+\\alpha)\\) is:",
+          "hint": "Expand \\(R\\cos(x+\\alpha)\\) using the compound-angle formula, then compare the coefficients of \\(\\cos x\\) and \\(\\sin x\\) on both sides to get \\(R\\cos\\alpha\\) and \\(R\\sin\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Expand \\(R\\cos(x+\\alpha)\\) with \\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\).",
+              "work": "\\(R\\cos(x+\\alpha)=R\\cos\\alpha\\,\\cos x-R\\sin\\alpha\\,\\sin x\\)"
+            },
+            {
+              "explain": "Compare the coefficients with \\(\\cos x-\\sqrt{3}\\sin x\\).",
+              "work": "\\(R\\cos\\alpha=1\\qquad(1)\\)\n\\(R\\sin\\alpha=\\sqrt{3}\\qquad(2)\\)"
+            },
+            {
+              "explain": "Find \\(R\\) by squaring and adding.",
+              "work": "\\(R^2=1^2+\\left(\\sqrt{3}\\right)^2=1+3=4\\)\n\\(R=2\\)"
+            },
+            {
+              "explain": "Find \\(\\alpha\\) by dividing (2) by (1). Both \\(R\\cos\\alpha\\) and \\(R\\sin\\alpha\\) are positive, so \\(\\alpha\\) is in the first quadrant (the triangle).",
+              "work": "\\(\\tan\\alpha=\\dfrac{\\sqrt{3}}{1}=\\sqrt{3}\\)\n\\(\\alpha=\\dfrac{\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 210\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"31.6\" y1=\"170.0\" x2=\"198.8\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"204.4,170.0 197.4,172.8 197.4,167.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"195.6\" x2=\"70.0\" y2=\"28.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,22.8 72.8,29.8 67.2,29.8\" fill=\"#475569\"/><text x=\"200.4\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"81.0\" y=\"31.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"70.0\" y1=\"170.0\" x2=\"130.4\" y2=\"65.4\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"134.0,59.1 132.6,68.7 126.4,65.1\" fill=\"#dc2626\"/><line x1=\"134.0\" y1=\"170.0\" x2=\"134.0\" y2=\"59.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"59.1\" x2=\"134.0\" y2=\"59.1\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M70.0,170.0 L100.0,170.0 A30,30 0 0 0 85.0,144.0 Z\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M100.0,170.0 A30,30 0 0 0 85.0,144.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"102.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"148.0\" y=\"112.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"89.6\" y=\"102.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = 2</text><text x=\"128.3\" y=\"162.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the answer and check at \\(x=0\\): left side \\(=1\\); right side \\(2\\cos\\dfrac{\\pi}{3}=2\\times\\dfrac{1}{2}=1\\) ✓.",
+              "work": "\\(\\cos x-\\sqrt{3}\\sin x=2\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use \\(\\alpha=\\dfrac{\\pi}{6}\\), which would need \\(\\tan\\alpha=\\dfrac{1}{\\sqrt{3}}\\) (the coefficients swapped).\nB and D have \\(R=1\\): the length \\(\\sqrt{1+3}\\) is 2, not 1."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "5"
+          },
+          "keyPoints": [
+            {
+              "text": "in the form",
+              "note": "Match \\(R\\cos\\alpha\\) with the coefficient of \\(\\cos x\\) and \\(R\\sin\\alpha\\) with minus the coefficient of \\(\\sin x\\)."
+            }
+          ],
+          "options": [
+            "\\(2\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(2\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(2\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)"
+        },
+        {
+          "id": "merewether2020-e1-q13c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) Write an equation of a trigonometric function that has every one of the following four features:\n• Is continuous for all values of \\(x\\).\n• The range is \\(-1\\le y\\le3\\).\n• The period is \\(\\dfrac{2\\pi}{3}\\).\n• At the point \\(\\left(\\dfrac{\\pi}{3},-1\\right)\\), the gradient of the function is zero.",
+          "hint": "A cosine (or sine) graph \\(y=a\\cos(nx)+d\\) has amplitude \\(a\\), centre line \\(y=d\\) and period \\(\\dfrac{2\\pi}{n}\\). Use the range for \\(a\\) and \\(d\\), the period for \\(n\\), then test the point.",
+          "steps": [
+            {
+              "explain": "Use the RANGE. The graph goes from \\(-1\\) to \\(3\\): the centre line is the middle, and the amplitude is half the distance.",
+              "work": "\\(d=\\dfrac{3+(-1)}{2}=1\\)\n\\(a=\\dfrac{3-(-1)}{2}=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 236\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"17.8\" y1=\"140.0\" x2=\"327.6\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"333.2,140.0 326.2,142.8 326.2,137.2\" fill=\"#475569\"/><line x1=\"52.0\" y1=\"200.0\" x2=\"52.0\" y2=\"16.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"52.0,11.0 54.8,18.0 49.2,18.0\" fill=\"#475569\"/><text x=\"329.2\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"52.0\" y1=\"50.0\" x2=\"306.6\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"52.0\" y1=\"170.0\" x2=\"306.6\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"49.0\" y1=\"170.0\" x2=\"55.0\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"174.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-1</text><line x1=\"49.0\" y1=\"110.0\" x2=\"55.0\" y2=\"110.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"114.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"49.0\" y1=\"50.0\" x2=\"55.0\" y2=\"50.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"54.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polyline points=\"52.0,50.0 52.8,50.0 53.6,50.1 54.5,50.3 55.3,50.5 56.1,50.8 56.9,51.1 57.7,51.5 58.6,52.0 59.4,52.5 60.2,53.1 61.0,53.8 61.9,54.5 62.7,55.2 63.5,56.1 64.3,57.0 65.1,57.9 66.0,58.9 66.8,59.9 67.6,61.0 68.4,62.2 69.2,63.4 70.1,64.6 70.9,65.9 71.7,67.3 72.5,68.6 73.4,70.1 74.2,71.6 75.0,73.1 75.8,74.6 76.6,76.2 77.5,77.8 78.3,79.5 79.1,81.2 79.9,82.9 80.7,84.6 81.6,86.4 82.4,88.2 83.2,90.0 84.0,91.9 84.8,93.8 85.7,95.6 86.5,97.5 87.3,99.4 88.1,101.4 89.0,103.3 89.8,105.2 90.6,107.2 91.4,109.1 92.2,111.1 93.1,113.0 93.9,114.9 94.7,116.9 95.5,118.8 96.3,120.7 97.2,122.6 98.0,124.5 98.8,126.4 99.6,128.3 100.5,130.1 101.3,131.9 102.1,133.7 102.9,135.5 103.7,137.2 104.6,139.0 105.4,140.7 106.2,142.3 107.0,143.9 107.8,145.5 108.7,147.1 109.5,148.6 110.3,150.0 111.1,151.5 111.9,152.9 112.8,154.2 113.6,155.5 114.4,156.7 115.2,157.9 116.1,159.1 116.9,160.2 117.7,161.2 118.5,162.2 119.3,163.1 120.2,164.0 121.0,164.8 121.8,165.6 122.6,166.3 123.4,166.9 124.3,167.5 125.1,168.0 125.9,168.5 126.7,168.9 127.6,169.2 128.4,169.5 129.2,169.7 130.0,169.9 130.8,170.0 131.7,170.0 132.5,170.0 133.3,169.9 134.1,169.7 134.9,169.5 135.8,169.2 136.6,168.8 137.4,168.4 138.2,168.0 139.0,167.4 139.9,166.8 140.7,166.2 141.5,165.5 142.3,164.7 143.2,163.9 144.0,163.0 144.8,162.0 145.6,161.0 146.4,160.0 147.3,158.9 148.1,157.7 148.9,156.5 149.7,155.3 150.5,154.0 151.4,152.6 152.2,151.2 153.0,149.8 153.8,148.3 154.7,146.8 155.5,145.3 156.3,143.7 157.1,142.0 157.9,140.4 158.8,138.7 159.6,137.0 160.4,135.2 161.2,133.4 162.0,131.6 162.9,129.8 163.7,128.0 164.5,126.1 165.3,124.2 166.1,122.3 167.0,120.4 167.8,118.5 168.6,116.5 169.4,114.6 170.3,112.7 171.1,110.7 171.9,108.8 172.7,106.8 173.5,104.9 174.4,103.0 175.2,101.0 176.0,99.1 176.8,97.2 177.6,95.3 178.5,93.4 179.3,91.6 180.1,89.7 180.9,87.9 181.8,86.1 182.6,84.3 183.4,82.6 184.2,80.9 185.0,79.2 185.9,77.6 186.7,75.9 187.5,74.3 188.3,72.8 189.1,71.3 190.0,69.8 190.8,68.4 191.6,67.0 192.4,65.7 193.2,64.4 194.1,63.2 194.9,62.0 195.7,60.8 196.5,59.7 197.4,58.7 198.2,57.7 199.0,56.8 199.8,55.9 200.6,55.1 201.5,54.4 202.3,53.7 203.1,53.0 203.9,52.4 204.7,51.9 205.6,51.5 206.4,51.1 207.2,50.7 208.0,50.5 208.8,50.3 209.7,50.1 210.5,50.0 211.3,50.0 212.1,50.0 213.0,50.1 213.8,50.3 214.6,50.5 215.4,50.8 216.2,51.2 217.1,51.6 217.9,52.1 218.7,52.6 219.5,53.2 220.3,53.9 221.2,54.6 222.0,55.4 222.8,56.2 223.6,57.1 224.5,58.1 225.3,59.1 226.1,60.1 226.9,61.2 227.7,62.4 228.6,63.6 229.4,64.8 230.2,66.1 231.0,67.5 231.8,68.9 232.7,70.3 233.5,71.8 234.3,73.3 235.1,74.9 235.9,76.5 236.8,78.1 237.6,79.8 238.4,81.5 239.2,83.2 240.1,84.9 240.9,86.7 241.7,88.5 242.5,90.4 243.3,92.2 244.2,94.1 245.0,96.0 245.8,97.9 246.6,99.8 247.4,101.7 248.3,103.6 249.1,105.6 249.9,107.5 250.7,109.4 251.6,111.4 252.4,113.3 253.2,115.3 254.0,117.2 254.8,119.1 255.7,121.0 256.5,123.0 257.3,124.8 258.1,126.7 258.9,128.6 259.8,130.4 260.6,132.2 261.4,134.0 262.2,135.8 263.0,137.5 263.9,139.3 264.7,140.9 265.5,142.6 266.3,144.2 267.2,145.8 268.0,147.3 268.8,148.8 269.6,150.3 270.4,151.7 271.3,153.1 272.1,154.4 272.9,155.7 273.7,156.9 274.5,158.1 275.4,159.3 276.2,160.3 277.0,161.4 277.8,162.4 278.7,163.3 279.5,164.1 280.3,165.0 281.1,165.7 281.9,166.4 282.8,167.0 283.6,167.6 284.4,168.1 285.2,168.6 286.0,169.0 286.9,169.3 287.7,169.6 288.5,169.8 289.3,169.9 290.1,170.0 291.0,170.0 291.8,170.0 292.6,169.8 293.4,169.7 294.3,169.4 295.1,169.1 295.9,168.8 296.7,168.3 297.5,167.9 298.4,167.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"131.6\" y1=\"140.0\" x2=\"131.6\" y2=\"144.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"131.6\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"131.6\" y=\"170.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"126.4\" y1=\"159.0\" x2=\"136.8\" y2=\"159.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"211.2\" y1=\"140.0\" x2=\"211.2\" y2=\"144.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"211.2\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"211.2\" y=\"170.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"203.4\" y1=\"159.0\" x2=\"218.9\" y2=\"159.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"290.8\" y1=\"140.0\" x2=\"290.8\" y2=\"144.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"290.8\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><circle cx=\"131.6\" cy=\"170.0\" r=\"5.4\" fill=\"#dc2626\"/><text x=\"139.6\" y=\"204.1\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(</text><text x=\"155.4\" y=\"197.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"155.4\" y=\"211.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"150.4\" y1=\"200.0\" x2=\"160.3\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"164.3\" y=\"204.1\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">, −1)</text><line x1=\"101.6\" y1=\"170.0\" x2=\"161.6\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"52.0\" cy=\"50.0\" r=\"4.4\" fill=\"#16a34a\"/><text x=\"312.9\" y=\"54.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3</text><text x=\"312.9\" y=\"174.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><line x1=\"52.0\" y1=\"29.0\" x2=\"211.2\" y2=\"29.0\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"32.0\" x2=\"52.0\" y2=\"26.0\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"211.2\" y1=\"32.0\" x2=\"211.2\" y2=\"26.0\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"98.5\" y=\"18.1\" text-anchor=\"start\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">period </text><text x=\"156.4\" y=\"11.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"156.4\" y=\"25.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"149.1\" y1=\"14.0\" x2=\"163.7\" y2=\"14.0\" stroke=\"#7c3aed\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Use the PERIOD \\(\\dfrac{2\\pi}{3}\\): period \\(=\\dfrac{2\\pi}{n}\\), so \\(n=3\\).",
+              "work": "\\(\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{3}\\Rightarrow n=3\\)"
+            },
+            {
+              "explain": "Use the point \\(\\left(\\dfrac{\\pi}{3},-1\\right)\\): it is a MINIMUM (the lowest value is \\(-1\\) and the gradient is zero). A cosine graph \\(2\\cos3x+1\\) starts at its maximum at \\(x=0\\), has half a period of \\(\\dfrac{\\pi}{3}\\), so it is at its minimum at \\(x=\\dfrac{\\pi}{3}\\) ✓. So choose cosine with no shift.",
+              "work": "\\(y=2\\cos3x+1\\)"
+            },
+            {
+              "explain": "Check all four features. Continuous everywhere ✓. Range: \\(-2\\le2\\cos3x\\le2\\) so \\(-1\\le y\\le3\\) ✓. Period \\(\\dfrac{2\\pi}{3}\\) ✓. At \\(x=\\dfrac{\\pi}{3}\\): \\(y=2\\cos\\pi+1=-1\\) ✓ and \\(\\dfrac{dy}{dx}=-6\\sin3x=-6\\sin\\pi=0\\) ✓.",
+              "work": "\\(y\\left(\\dfrac{\\pi}{3}\\right)=2\\cos\\pi+1=-1\\)\n\\(y'\\left(\\dfrac{\\pi}{3}\\right)=-6\\sin\\pi=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(2\\cos3x-1\\) has range \\(-3\\le y\\le1\\): the centre line is wrong.\nC \\(2\\sin3x+1\\) has \\(y\\left(\\dfrac{\\pi}{3}\\right)=2\\sin\\pi+1=1\\ne-1\\): the point is not on the curve.\nD has period \\(2\\pi\\div\\dfrac{2}{3}=3\\pi\\), not \\(\\dfrac{2\\pi}{3}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "13c"
+          },
+          "keyPoints": [
+            {
+              "text": "period",
+              "note": "Period \\(=\\dfrac{2\\pi}{n}\\) gives \\(n=3\\); range gives \\(a=2\\), \\(d=1\\)."
+            }
+          ],
+          "options": [
+            "\\(y=2\\cos3x+1\\)",
+            "\\(y=2\\cos3x-1\\)",
+            "\\(y=2\\sin3x+1\\)",
+            "\\(y=2\\cos\\dfrac{2x}{3}+1\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(y=2\\cos3x+1\\)"
         }
       ]
     }

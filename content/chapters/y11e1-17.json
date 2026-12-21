@@ -3366,6 +3366,56 @@
           ],
           "answer": 3,
           "solution": "\\(\\dfrac{15!}{9!\\,6}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Given there are 365 days in a non-leap year, what is the minimum number of people needed to guarantee that at least two people have the same birthday?",
+          "hint": "Think of the 365 days as 365 'boxes' and the people as objects placed in them. What is the largest group in which everyone can have a DIFFERENT birthday? One more person than that forces a repeat.",
+          "steps": [
+            {
+              "explain": "Use the pigeonhole principle: if more objects than boxes are placed in boxes, at least one box has two objects. Here the boxes are the 365 days of the year.",
+              "work": "\\(\\text{boxes}=365\\ \\text{days}\\)"
+            },
+            {
+              "explain": "Find the largest group that can avoid a shared birthday: each person takes a different day, so at most 365 people can all have different birthdays.",
+              "work": "\\(\\text{largest group with all different birthdays}=365\\)"
+            },
+            {
+              "explain": "Add one more person. That person must use a day that is already taken, so two people share a birthday.",
+              "work": "\\(365+1=366\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(183\\) is about half of 365: 183 people can easily all have different birthdays.\nB \\(365\\): 365 people can still have 365 different birthdays (one for each day), so this does not GUARANTEE a repeat.\nD \\(367\\) would also work, but it is not the MINIMUM number: 366 is enough."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "1"
+          },
+          "keyPoints": [
+            {
+              "text": "minimum number",
+              "note": "Largest group with no match, plus one."
+            },
+            {
+              "text": "guarantee",
+              "note": "Pigeonhole principle: more people than days forces a shared day."
+            }
+          ],
+          "options": [
+            "183",
+            "365",
+            "366",
+            "367"
+          ],
+          "answer": 2,
+          "solution": "366"
         }
       ]
     },
@@ -5569,6 +5619,52 @@
           ],
           "answer": 0,
           "solution": "18"
+        },
+        {
+          "id": "merewether2020-e1-q7",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A jury of 12 people is to be chosen from a group of 12 males and 18 females. How many possible jury combinations could be formed if the final jury had at least 9 male members?",
+          "hint": "'At least 9 males' means 9, 10, 11 or 12 males. Count each case separately (choose the males, then fill the other seats with females) and add the four totals.",
+          "steps": [
+            {
+              "explain": "List the cases. The jury has 12 people, so if there are \\(m\\) males there are \\(12-m\\) females.",
+              "work": "\\(9\\text{ M},3\\text{ F}\\qquad10\\text{ M},2\\text{ F}\\qquad11\\text{ M},1\\text{ F}\\qquad12\\text{ M},0\\text{ F}\\)"
+            },
+            {
+              "explain": "For each case, choose the males from the 12 males and the females from the 18 females, then multiply (a jury is an unordered selection).",
+              "work": "\\(9\\text{ M}:\\ {}^{12}C_9\\times{}^{18}C_3=220\\times816=179\\,520\\)\n\\(10\\text{ M}:\\ {}^{12}C_{10}\\times{}^{18}C_2=66\\times153=10\\,098\\)\n\\(11\\text{ M}:\\ {}^{12}C_{11}\\times{}^{18}C_1=12\\times18=216\\)\n\\(12\\text{ M}:\\ {}^{12}C_{12}\\times{}^{18}C_0=1\\times1=1\\)"
+            },
+            {
+              "explain": "The cases cannot happen together, so ADD the four totals.",
+              "work": "\\(179\\,520+10\\,098+216+1=189\\,835\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "C \\(1287\\) is smaller than the number of juries with EXACTLY 9 males (\\(179\\\\,520\\)), so it cannot be 'at least 9'.\nA and D are not equal to the sum of the four cases."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "7"
+          },
+          "keyPoints": [
+            {
+              "text": "at least 9 male",
+              "note": "At least 9 = 9 or 10 or 11 or 12: add four separate cases."
+            }
+          ],
+          "options": [
+            "13 613 040",
+            "189 835",
+            "1287",
+            "13 984 880"
+          ],
+          "answer": 1,
+          "solution": "189 835"
         }
       ]
     },

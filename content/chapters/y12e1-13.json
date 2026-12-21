@@ -1724,6 +1724,63 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{4\\sqrt{3}}{3}\\ \\text{cm s}^{-1}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A 150cm tall person is walking away from a 10m lamp post at 2m/s.\nHow fast is the person's shadow changing?",
+          "hint": "Draw the lamp, the person and the shadow. Two similar triangles link the distance from the lamp \\(x\\) to the shadow length \\(l\\). Write one equation, differentiate with respect to time, and use \\(\\dfrac{dx}{dt}=2\\).",
+          "steps": [
+            {
+              "explain": "Convert to metres: the person is \\(150\\text{ cm}=1.5\\text{ m}\\) tall. Let \\(x\\) be the distance from the lamp post to the person and \\(l\\) the length of the shadow. Given: \\(\\dfrac{dx}{dt}=2\\ \\text{ms}^{-1}\\). Wanted: \\(\\dfrac{dl}{dt}\\).",
+              "work": "\\(\\dfrac{dx}{dt}=2,\\qquad\\dfrac{dl}{dt}=?\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 206\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"170.0\" x2=\"390.0\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"40.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"105.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 m</text><circle cx=\"40.0\" cy=\"40.0\" r=\"5\" fill=\"#d97706\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"138.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"158.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5 m</text><line x1=\"40.0\" y1=\"40.0\" x2=\"212.4\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"170.0\" y1=\"184.0\" x2=\"212.4\" y2=\"184.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"191.2\" y=\"202.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l (shadow)</text><line x1=\"40.0\" y1=\"184.0\" x2=\"170.0\" y2=\"184.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x (distance)</text><text x=\"174.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">person</text></svg>"
+              }
+            },
+            {
+              "explain": "The small triangle (person and shadow) is similar to the big triangle (lamp post and the shadow plus the distance). So the height-to-base ratios are equal.",
+              "work": "\\(\\dfrac{1.5}{l}=\\dfrac{10}{x+l}\\)"
+            },
+            {
+              "explain": "Cross-multiply and solve for \\(l\\) in terms of \\(x\\).",
+              "work": "\\(1.5(x+l)=10l\\)\n\\(1.5x+1.5l=10l\\)\n\\(1.5x=8.5l\\)\n\\(l=\\dfrac{1.5}{8.5}x=\\dfrac{3}{17}x\\)"
+            },
+            {
+              "explain": "Differentiate with respect to time (the constant \\(\\dfrac{3}{17}\\) stays).",
+              "work": "\\(\\dfrac{dl}{dt}=\\dfrac{3}{17}\\times\\dfrac{dx}{dt}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\dfrac{dx}{dt}=2\\).",
+              "work": "\\(\\dfrac{dl}{dt}=\\dfrac{3}{17}\\times2=\\dfrac{6}{17}\\ \\text{ms}^{-1}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(\\dfrac{3}{17}\\) forgets to multiply by the walking speed 2.\nC \\(\\dfrac{40}{17}\\) is larger than the walking speed: the shadow cannot grow faster than the person walks away (the shadow length is a fraction \\(\\dfrac{3}{17}\\) of the distance).\nD \\(2\\) is the speed of the person (\\(\\dfrac{dx}{dt}\\)), not the rate at which the shadow length changes."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "9"
+          },
+          "keyPoints": [
+            {
+              "text": "How fast",
+              "note": "A rate means a derivative: find \\(\\dfrac{dl}{dt}\\) using \\(\\dfrac{dl}{dt}=\\dfrac{dl}{dx}\\times\\dfrac{dx}{dt}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{3}{17}\\ \\text{ms}^{-1}\\)",
+            "\\(\\dfrac{6}{17}\\ \\text{ms}^{-1}\\)",
+            "\\(\\dfrac{40}{17}\\ \\text{ms}^{-1}\\)",
+            "\\(2\\ \\text{ms}^{-1}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{6}{17}\\ \\text{ms}^{-1}\\)"
         }
       ]
     },
@@ -3547,6 +3604,63 @@
           ],
           "answer": 0,
           "solution": "\\(2+\\dfrac{2\\pi}{3}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q11c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) A curved funnel has a shape formed by rotating part of the parabola \\(y=2\\sqrt{x}\\) about the \\(y\\)-axis, where \\(x\\) and \\(y\\) are given in cm. The funnel is 4cm deep. Find the exact volume of liquid which the funnel will hold if it is sealed at the bottom.",
+          "hint": "The funnel is turned about the \\(y\\)-axis, so slice it into thin discs of thickness \\(dy\\): the volume is \\(V=\\pi\\int x^2\\,dy\\). Rewrite the curve with \\(x\\) as the subject first.",
+          "steps": [
+            {
+              "explain": "The solid is made by rotating about the \\(y\\)-axis, so use the formula for rotation about the \\(y\\)-axis with thin discs.",
+              "work": "\\(V=\\pi\\int_{y_1}^{y_2}x^2\\,dy\\)"
+            },
+            {
+              "explain": "Make \\(x\\) the subject. Square both sides of \\(y=2\\sqrt{x}\\).",
+              "work": "\\(y^2=4x\\)\n\\(x=\\dfrac{y^2}{4}\\)\n\\(x^2=\\dfrac{y^4}{16}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 252\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"33.6\" y1=\"190.0\" x2=\"392.8\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"398.4,190.0 391.4,192.8 391.4,187.2\" fill=\"#475569\"/><line x1=\"200.0\" y1=\"209.2\" x2=\"200.0\" y2=\"29.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,23.6 202.8,30.6 197.2,30.6\" fill=\"#475569\"/><text x=\"394.4\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"211.0\" y=\"32.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"197.0\" y1=\"158.0\" x2=\"203.0\" y2=\"158.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"197.0\" y1=\"126.0\" x2=\"203.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"130.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"197.0\" y1=\"94.0\" x2=\"203.0\" y2=\"94.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"98.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polyline points=\"200.0,190.0 200.1,186.8 200.3,183.6 200.7,180.4 201.3,177.2 202.0,174.0 202.9,170.8 203.9,167.6 205.1,164.4 206.5,161.2 208.0,158.0 209.7,154.8 211.5,151.6 213.5,148.4 215.7,145.2 218.0,142.0 220.5,138.8 223.1,135.6 225.9,132.4 228.9,129.2 232.0,126.0 235.3,122.8 238.7,119.6 242.3,116.4 246.1,113.2 250.0,110.0 254.1,106.8 258.3,103.6 262.7,100.4 267.3,97.2 272.0,94.0 276.9,90.8 281.9,87.6 287.1,84.4 292.5,81.2 298.0,78.0 303.7,74.8 309.5,71.6 315.5,68.4 321.7,65.2 328.0,62.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><polyline points=\"200.0,190.0 199.9,186.8 199.7,183.6 199.3,180.4 198.7,177.2 198.0,174.0 197.1,170.8 196.1,167.6 194.9,164.4 193.5,161.2 192.0,158.0 190.3,154.8 188.5,151.6 186.5,148.4 184.3,145.2 182.0,142.0 179.5,138.8 176.9,135.6 174.1,132.4 171.1,129.2 168.0,126.0 164.7,122.8 161.3,119.6 157.7,116.4 153.9,113.2 150.0,110.0 145.9,106.8 141.7,103.6 137.3,100.4 132.7,97.2 128.0,94.0 123.1,90.8 118.1,87.6 112.9,84.4 107.5,81.2 102.0,78.0 96.3,74.8 90.5,71.6 84.5,68.4 78.3,65.2 72.0,62.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><ellipse cx=\"200.0\" cy=\"62.0\" rx=\"128.0\" ry=\"12\" fill=\"#2563eb\" fill-opacity=\".08\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"339.2\" y=\"66.4\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 2√x</text><line x1=\"52.8\" y1=\"190.0\" x2=\"52.8\" y2=\"62.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"47.8\" y=\"130.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 cm</text><ellipse cx=\"200.0\" cy=\"113.2\" rx=\"46.1\" ry=\"5\" fill=\"#dc2626\" fill-opacity=\".25\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"200.0\" y1=\"113.2\" x2=\"246.1\" y2=\"113.2\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"260.1\" y=\"117.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">radius x = y²/4</text></svg>"
+              }
+            },
+            {
+              "explain": "State the limits: the funnel is 4 cm deep, so \\(y\\) runs from 0 (the bottom) to 4 (the top).",
+              "work": "\\(V=\\pi\\int_0^4\\dfrac{y^4}{16}\\,dy=\\dfrac{\\pi}{16}\\int_0^4y^4\\,dy\\)"
+            },
+            {
+              "explain": "Integrate: add 1 to the power and divide by the new power.",
+              "work": "\\(V=\\dfrac{\\pi}{16}\\left[\\dfrac{y^5}{5}\\right]_0^4\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(=\\dfrac{\\pi}{16}\\left(\\dfrac{4^5}{5}-0\\right)=\\dfrac{\\pi}{16}\\times\\dfrac{1024}{5}\\)\n\\(=\\dfrac{64\\pi}{5}\\ \\text{cm}^3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(\\dfrac{16\\pi}{3}\\) integrates \\(x=\\dfrac{y^2}{4}\\) without squaring (it is \\(\\pi\\int_0^4\\dfrac{y^2}{4}dy\\)).\nC \\(\\dfrac{256\\pi}{5}\\) uses \\(\\dfrac{1}{4}\\) instead of \\(\\dfrac{1}{16}\\) (forgetting to square the 4).\nD \\(\\dfrac{1024\\pi}{5}\\) forgets the factor \\(\\dfrac{1}{16}\\) completely."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "11c"
+          },
+          "keyPoints": [
+            {
+              "text": "exact volume",
+              "note": "Rotation about the \\(y\\)-axis: \\(V=\\pi\\int x^2\\,dy\\) with \\(x^2=\\dfrac{y^4}{16}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{64\\pi}{5}\\ \\text{cm}^3\\)",
+            "\\(\\dfrac{16\\pi}{3}\\ \\text{cm}^3\\)",
+            "\\(\\dfrac{256\\pi}{5}\\ \\text{cm}^3\\)",
+            "\\(\\dfrac{1024\\pi}{5}\\ \\text{cm}^3\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{64\\pi}{5}\\ \\text{cm}^3\\)"
         }
       ]
     }

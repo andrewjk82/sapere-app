@@ -1936,6 +1936,63 @@
           ],
           "answer": 0,
           "solution": "\\(x=1,\\ y=\\dfrac{\\sqrt{3}}{2}\\)"
+        },
+        {
+          "id": "merewether2020-e1-q8",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The expression \\(\\cos\\left[\\sin^{-1}\\dfrac{x}{2}+\\sin^{-1}\\dfrac{1}{y}\\right]\\) simplifies to:",
+          "hint": "Give the two inverse sines names, say \\(A\\) and \\(B\\). Then the expression is \\(\\cos(A+B)\\). Use the compound-angle formula and find the missing sides with right-angled triangles.",
+          "steps": [
+            {
+              "explain": "Let \\(A=\\sin^{-1}\\dfrac{x}{2}\\) and \\(B=\\sin^{-1}\\dfrac{1}{y}\\). Then \\(\\sin A=\\dfrac{x}{2}\\) and \\(\\sin B=\\dfrac{1}{y}\\). The expression is \\(\\cos(A+B)\\).",
+              "work": "\\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\)"
+            },
+            {
+              "explain": "Draw a right-angled triangle for each angle. Opposite side and hypotenuse come from the sine; the third side comes from Pythagoras.",
+              "work": "\\(\\text{Triangle for }A:\\ \\text{opposite }x,\\ \\text{hypotenuse }2,\\ \\text{adjacent }\\sqrt{4-x^2}\\)\n\\(\\text{Triangle for }B:\\ \\text{opposite }1,\\ \\text{hypotenuse }y,\\ \\text{adjacent }\\sqrt{y^2-1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 206\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,150.0 150.0,150.0 150.0,80.0\" fill=\"#2563eb\" fill-opacity=\"0.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"150.0,150.0 140.0,150.0 140.0,140.0 150.0,140.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M30.0,150.0 L54.0,150.0 A24,24 0 0 0 50.7,137.9 Z\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M54.0,150.0 A24,24 0 0 0 50.7,137.9\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"64.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"164.0\" y=\"119.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"90.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(4 − x²)</text><text x=\"80.0\" y=\"105.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"95.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sin A = x/2</text><polygon points=\"230.0,150.0 360.0,150.0 360.0,105.0\" fill=\"#7c3aed\" fill-opacity=\"0.1\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"360.0,150.0 350.0,150.0 350.0,140.0 360.0,140.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M230.0,150.0 L260.0,150.0 A30,30 0 0 0 258.3,140.2 Z\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M260.0,150.0 A30,30 0 0 0 258.3,140.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"274.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"370.0\" y=\"131.5\" text-anchor=\"start\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"295.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(y² − 1)</text><text x=\"287.0\" y=\"117.5\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"300.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sin B = 1/y</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the cosines from the triangles (adjacent over hypotenuse).",
+              "work": "\\(\\cos A=\\dfrac{\\sqrt{4-x^2}}{2}\\)\n\\(\\cos B=\\dfrac{\\sqrt{y^2-1}}{y}\\)"
+            },
+            {
+              "explain": "Substitute into the formula.",
+              "work": "\\(\\cos(A+B)=\\dfrac{\\sqrt{4-x^2}}{2}\\times\\dfrac{\\sqrt{y^2-1}}{y}-\\dfrac{x}{2}\\times\\dfrac{1}{y}\\)"
+            },
+            {
+              "explain": "Combine over the common denominator \\(2y\\) and put the two square roots together.",
+              "work": "\\(=\\dfrac{\\sqrt{4-x^2}\\,\\sqrt{y^2-1}}{2y}-\\dfrac{x}{2y}\\)\n\\(=\\dfrac{\\sqrt{(4-x^2)(y^2-1)}-x}{2y}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(+2x\\) and denominator \\(y\\): the second term of \\(\\cos(A+B)\\) is \\(-\\sin A\\sin B\\) (minus, with denominator \\(2y\\)).\nC and D have the same square root, since \\((x^2-4)(1-y^2)=(4-x^2)(y^2-1)\\), but the other terms and denominators are wrong: \\(\\sin A\\sin B=\\dfrac{x}{2y}\\), not \\(\\dfrac{xy}{2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1",
+            "school": "Merewether High School",
+            "number": "8"
+          },
+          "keyPoints": [
+            {
+              "text": "simplifies",
+              "note": "Use \\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\) with triangles for \\(A\\) and \\(B\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\sqrt{(4-x^2)(y^2-1)}-x}{2y}\\)",
+            "\\(\\dfrac{\\sqrt{(4-x^2)(y^2-1)}+2x}{y}\\)",
+            "\\(\\dfrac{\\sqrt{(x^2-4)(1-y^2)}-xy}{2}\\)",
+            "\\(\\dfrac{\\sqrt{(x^2-4)(1-y^2)}+2y}{x}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{\\sqrt{(4-x^2)(y^2-1)}-x}{2y}\\)"
         }
       ]
     }
