@@ -165,6 +165,52 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2020-ext2-q12ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(a) Evaluate the following integrals:\n\n(i) \\(\\displaystyle\\int_0^3\\dfrac{9}{9+x^2}\\,dx\\)",
+          "hint": "This is the standard form \\(\\displaystyle\\int\\dfrac{a}{a^2+x^2}\\,dx=\\tan^{-1}\\dfrac{x}{a}\\) after pulling out a constant. Here \\(a^2=9\\) so \\(a=3\\).",
+          "steps": [
+            {
+              "explain": "Take the constant 9 outside the integral. The remaining integral is a standard one.",
+              "work": "\\(\\int_0^3\\dfrac{9}{9+x^2}\\,dx=9\\int_0^3\\dfrac{1}{3^2+x^2}\\,dx\\)"
+            },
+            {
+              "explain": "Use the standard result \\(\\displaystyle\\int\\dfrac{1}{a^2+x^2}\\,dx=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\) with \\(a=3\\).",
+              "work": "\\(=9\\left[\\dfrac{1}{3}\\tan^{-1}\\dfrac{x}{3}\\right]_0^3=3\\left[\\tan^{-1}\\dfrac{x}{3}\\right]_0^3\\)"
+            },
+            {
+              "explain": "Substitute the limits (upper minus lower).",
+              "work": "\\(=3\\left(\\tan^{-1}1-\\tan^{-1}0\\right)\\)\n\\(=3\\left(\\dfrac{\\pi}{4}-0\\right)=\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(\\dfrac{\\pi}{4}\\): the factor 3 (from \\(9\\times\\dfrac{1}{3}\\)) was forgotten.\nC, \\(\\dfrac{9\\pi}{4}\\): the \\(\\dfrac{1}{a}\\) in the standard integral was forgotten.\nD, \\(\\dfrac{3\\pi}{2}\\): the value \\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\) was replaced by \\(\\dfrac{\\pi}{2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "12ai"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate the following integrals",
+              "note": "Use the standard integral of 1/(a² + x²): (1/a) tan⁻¹(x/a)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{3\\pi}{4}\\)",
+            "\\(\\dfrac{9\\pi}{4}\\)",
+            "\\(\\dfrac{3\\pi}{2}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{3\\pi}{4}\\)"
         }
       ]
     },
@@ -4019,6 +4065,391 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{116}{15}\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{\\sin x\\cos x}{5+\\sin x}\\,dx\\) ?",
+          "hint": "Let \\(u=5+\\sin x\\) so that \\(du=\\cos x\\,dx\\). The \\(\\sin x\\) on the top becomes \\(u-5\\). Then split the fraction.",
+          "steps": [
+            {
+              "explain": "The factor \\(\\cos x\\,dx\\) is the derivative of the bottom part, so substitute the denominator. Also write \\(\\sin x\\) in terms of \\(u\\).",
+              "work": "\\(u=5+\\sin x\\ \\Rightarrow\\ \\sin x=u-5\\)\n\\(du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Replace everything in the integral.",
+              "work": "\\(\\int\\dfrac{\\sin x\\cos x}{5+\\sin x}\\,dx=\\int\\dfrac{u-5}{u}\\,du\\)"
+            },
+            {
+              "explain": "Split the fraction into two terms.",
+              "work": "\\(\\int\\dfrac{u-5}{u}\\,du=\\int\\left(1-\\dfrac{5}{u}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term: \\(\\int1\\,du=u\\) and \\(\\int\\dfrac{5}{u}\\,du=5\\ln|u|\\).",
+              "work": "\\(=u-5\\ln|u|+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=5+\\sin x\\).",
+              "work": "\\(=5+\\sin x-5\\ln\\left|5+\\sin x\\right|+C\\)"
+            },
+            {
+              "explain": "The constant 5 can be absorbed into the arbitrary constant: \\(5+C\\) is just another constant \\(C'\\).",
+              "work": "\\(=\\sin x-5\\ln\\left|5+\\sin x\\right|+C'\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B miss the term \\(\\sin x\\) (they come from forgetting that the numerator is \\(u-5\\), not just 1).\nC has the wrong sign on \\(\\sin x\\): the integral of \\(1\\) is \\(+u\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "5"
+          },
+          "keyPoints": [
+            {
+              "text": "expression for",
+              "note": "Substitute \\(u=5+\\sin x\\), write \\(\\sin x=u-5\\), then split the fraction \\(\\dfrac{u-5}{u}\\)."
+            }
+          ],
+          "options": [
+            "\\(-5\\ln\\left|5+\\sin x\\right|+C\\)",
+            "\\(5\\ln\\left|5+\\sin x\\right|+C\\)",
+            "\\(-\\sin x-5\\ln\\left|5+\\sin x\\right|+C\\)",
+            "\\(\\sin x-5\\ln\\left|5+\\sin x\\right|+C\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\sin x-5\\ln\\left|5+\\sin x\\right|+C\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "A student used a substitution in order to solve the definite integral \\(\\displaystyle\\int_0^1\\dfrac{e^x}{\\left(1+e^x\\right)^2}\\,dx\\).\nWhich of the following shows the new integral, after the substitution is complete?",
+          "hint": "The substitution that works is \\(u=e^x\\). For a definite integral you must also change the limits: put the old limits into \\(u=e^x\\).",
+          "steps": [
+            {
+              "explain": "The numerator \\(e^x\\,dx\\) is the derivative of \\(e^x\\), so let \\(u=e^x\\).",
+              "work": "\\(u=e^x\\ \\Rightarrow\\ \\dfrac{du}{dx}=e^x\\ \\Rightarrow\\ du=e^x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits using \\(u=e^x\\): the limits for \\(x\\) no longer apply once we write the integral in terms of \\(u\\).",
+              "work": "\\(x=0\\ \\Rightarrow\\ u=e^0=1\\)\n\\(x=1\\ \\Rightarrow\\ u=e^1=e\\)"
+            },
+            {
+              "explain": "Replace the integrand. The top \\(e^x\\,dx\\) becomes \\(du\\) and the bottom \\((1+e^x)^2\\) becomes \\((1+u)^2\\).",
+              "work": "\\(\\int_0^1\\dfrac{e^x}{(1+e^x)^2}\\,dx=\\int_1^e\\dfrac{1}{(1+u)^2}\\,du\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B have a \\(u\\) on the top: the numerator is only \\(e^x\\,dx=du\\), so nothing is left on top except 1.\nB and C keep the limits 0 and 1: those are the limits for \\(x\\), not for \\(u\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "7"
+          },
+          "keyPoints": [
+            {
+              "text": "new integral",
+              "note": "Substitute \\(u=e^x\\). Change the limits as well: \\(0\\to1\\) and \\(1\\to e\\)."
+            }
+          ],
+          "options": [
+            "\\(\\displaystyle\\int_1^e\\dfrac{u}{(1+u)^2}\\,du\\)",
+            "\\(\\displaystyle\\int_0^1\\dfrac{u}{(1+u)^2}\\,du\\)",
+            "\\(\\displaystyle\\int_0^1\\dfrac{1}{(1+u)^2}\\,du\\)",
+            "\\(\\displaystyle\\int_1^e\\dfrac{1}{(1+u)^2}\\,du\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\displaystyle\\int_1^e\\dfrac{1}{(1+u)^2}\\,du\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q12aii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(a) Evaluate the following integrals:\n\n(ii) \\(\\displaystyle\\int_1^2\\dfrac{1}{x+\\sqrt{x}}\\,dx\\)",
+          "hint": "Let \\(u=\\sqrt{x}\\) so that \\(x=u^2\\) and \\(dx=2u\\,du\\). Factorise the denominator and cancel a \\(u\\). Change the limits too.",
+          "steps": [
+            {
+              "explain": "Substitute \\(u=\\sqrt{x}\\). Then \\(x=u^2\\) and \\(\\dfrac{dx}{du}=2u\\).",
+              "work": "\\(x=u^2,\\qquad dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Change the limits: put the old limits into \\(u=\\sqrt{x}\\).",
+              "work": "\\(x=1\\ \\Rightarrow\\ u=1\\)\n\\(x=2\\ \\Rightarrow\\ u=\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Rewrite the integrand: the denominator is \\(u^2+u=u(u+1)\\).",
+              "work": "\\(\\int_1^2\\dfrac{1}{x+\\sqrt{x}}\\,dx=\\int_1^{\\sqrt{2}}\\dfrac{2u}{u^2+u}\\,du=\\int_1^{\\sqrt{2}}\\dfrac{2u}{u(u+1)}\\,du\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(u\\).",
+              "work": "\\(=\\int_1^{\\sqrt{2}}\\dfrac{2}{u+1}\\,du\\)"
+            },
+            {
+              "explain": "Integrate: the integral of \\(\\dfrac{1}{u+1}\\) is \\(\\ln|u+1|\\).",
+              "work": "\\(=\\left[2\\ln(u+1)\\right]_1^{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Substitute the limits and use the log law \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(=2\\ln\\left(\\sqrt{2}+1\\right)-2\\ln2\\)\n\\(=2\\ln\\left(\\dfrac{1+\\sqrt{2}}{2}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B misses the factor 2 (it comes from \\(dx=2u\\,du\\)).\nC forgets to subtract the lower limit \\(2\\ln2\\).\nD has the subtraction the wrong way round: it is the negative of the answer."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "12aii"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate the following integrals",
+              "note": "Substitute \\(u=\\sqrt{x}\\) (so \\(dx=2u\\,du\\)); the denominator factorises as \\(u(u+1)\\). Change the limits."
+            }
+          ],
+          "options": [
+            "\\(2\\ln\\left(\\dfrac{1+\\sqrt{2}}{2}\\right)\\)",
+            "\\(\\ln\\left(\\dfrac{1+\\sqrt{2}}{2}\\right)\\)",
+            "\\(2\\ln\\left(1+\\sqrt{2}\\right)\\)",
+            "\\(2\\ln2-2\\ln\\left(1+\\sqrt{2}\\right)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(2\\ln\\left(\\dfrac{1+\\sqrt{2}}{2}\\right)\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q12aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) Evaluate the following integrals:\n\n(iii) \\(\\displaystyle\\int_2^5\\dfrac{1+x}{\\sqrt{x-1}}\\,dx\\)",
+          "hint": "Let \\(u=x-1\\) (the expression under the root). Then \\(1+x=u+2\\). Split the fraction into powers of \\(u\\) and integrate. Do not forget to change the limits.",
+          "steps": [
+            {
+              "explain": "Substitute \\(u=x-1\\) so \\(x=u+1\\) and \\(dx=du\\). Express the numerator \\(1+x\\) in terms of \\(u\\).",
+              "work": "\\(u=x-1,\\qquad 1+x=1+(u+1)=u+2,\\qquad dx=du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=2\\ \\Rightarrow\\ u=1\\)\n\\(x=5\\ \\Rightarrow\\ u=4\\)"
+            },
+            {
+              "explain": "Rewrite the integral and split the fraction into powers of \\(u\\).",
+              "work": "\\(\\int_2^5\\dfrac{1+x}{\\sqrt{x-1}}\\,dx=\\int_1^4\\dfrac{u+2}{u^{\\frac{1}{2}}}\\,du=\\int_1^4\\left(u^{\\frac{1}{2}}+2u^{-\\frac{1}{2}}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term: add 1 to the power and divide by the new power.",
+              "work": "\\(=\\left[\\dfrac{2}{3}u^{\\frac{3}{2}}+4u^{\\frac{1}{2}}\\right]_1^4\\)"
+            },
+            {
+              "explain": "Substitute the upper limit 4 and the lower limit 1.",
+              "work": "\\(\\text{upper: }\\dfrac{2}{3}(8)+4(2)=\\dfrac{16}{3}+8=\\dfrac{40}{3}\\)\n\\(\\text{lower: }\\dfrac{2}{3}(1)+4(1)=\\dfrac{2}{3}+4=\\dfrac{14}{3}\\)"
+            },
+            {
+              "explain": "Subtract: upper minus lower.",
+              "work": "\\(\\dfrac{40}{3}-\\dfrac{14}{3}=\\dfrac{26}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(\\dfrac{40}{3}\\): only the upper limit was used (the lower limit was forgotten).\nB, \\(\\dfrac{13}{3}\\): half of the correct value: the \\(2\\) in \\(2u^{-\\frac{1}{2}}\\) was divided instead of the antiderivative being found.\nD, 8: the first term \\(\\dfrac{2}{3}u^{\\frac{3}{2}}\\) was missed or the limits were not changed."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "12aiii"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate the following integrals",
+              "note": "Let u = x − 1, so the numerator 1 + x becomes u + 2, then split into powers of u."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{40}{3}\\)",
+            "\\(\\dfrac{13}{3}\\)",
+            "\\(\\dfrac{26}{3}\\)",
+            "\\(8\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{26}{3}\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q12bii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) Find the primitive for the following real functions:\n\n(ii) \\(\\left(9-x^2\\right)^{\\frac{1}{2}}\\)",
+          "hint": "A square root of the form \\(\\sqrt{a^2-x^2}\\) suggests the substitution \\(x=a\\sin\\theta\\). Here \\(a=3\\). The integral becomes a multiple of \\(\\cos^2\\theta\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=3\\sin\\theta\\). Then \\(dx=3\\cos\\theta\\,d\\theta\\) and \\(9-x^2=9-9\\sin^2\\theta=9\\cos^2\\theta\\).",
+              "work": "\\(x=3\\sin\\theta,\\qquad dx=3\\cos\\theta\\,d\\theta\\)\n\\(\\sqrt{9-x^2}=\\sqrt{9\\cos^2\\theta}=3\\cos\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,170.0 240.0,170.0 240.0,50.0\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"240.0,170.0 228.0,170.0 228.0,158.0 240.0,158.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"240.0\" y2=\"50.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"240.0\" y1=\"170.0\" x2=\"240.0\" y2=\"50.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"256.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"40.0\" y1=\"170.0\" x2=\"240.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(9 − x²)</text><path d=\"M40.0,170.0 L74.0,170.0 A34,34 0 0 0 69.2,152.5 Z\" fill=\"#dc2626\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M74.0,170.0 A34,34 0 0 0 69.2,152.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"90.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Replace everything in the integral.",
+              "work": "\\(\\int\\sqrt{9-x^2}\\,dx=\\int3\\cos\\theta\\cdot3\\cos\\theta\\,d\\theta=9\\int\\cos^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use the double angle identity \\(\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}{2}\\) and integrate.",
+              "work": "\\(9\\int\\dfrac{1+\\cos2\\theta}{2}\\,d\\theta=\\dfrac{9}{2}\\left(\\theta+\\dfrac{\\sin2\\theta}{2}\\right)+C\\)"
+            },
+            {
+              "explain": "Write \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\) so that we can use the triangle.",
+              "work": "\\(=\\dfrac{9}{2}\\theta+\\dfrac{9}{2}\\sin\\theta\\cos\\theta+C\\)"
+            },
+            {
+              "explain": "Go back to \\(x\\) using the triangle (purple: hypotenuse 3, green: opposite \\(x\\), orange: adjacent \\(\\sqrt{9-x^2}\\)). The triangle gives \\(\\sin\\theta=\\dfrac{x}{3}\\) and \\(\\cos\\theta=\\dfrac{\\sqrt{9-x^2}}{3}\\).",
+              "work": "\\(\\theta=\\sin^{-1}\\dfrac{x}{3}\\)\n\\(\\dfrac{9}{2}\\sin\\theta\\cos\\theta=\\dfrac{9}{2}\\cdot\\dfrac{x}{3}\\cdot\\dfrac{\\sqrt{9-x^2}}{3}=\\dfrac{x}{2}\\sqrt{9-x^2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,170.0 240.0,170.0 240.0,50.0\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"240.0,170.0 228.0,170.0 228.0,158.0 240.0,158.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"240.0\" y2=\"50.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"240.0\" y1=\"170.0\" x2=\"240.0\" y2=\"50.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"256.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"40.0\" y1=\"170.0\" x2=\"240.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(9 − x²)</text><path d=\"M40.0,170.0 L74.0,170.0 A34,34 0 0 0 69.2,152.5 Z\" fill=\"#dc2626\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M74.0,170.0 A34,34 0 0 0 69.2,152.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"90.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine the two terms.",
+              "work": "\\(\\int\\sqrt{9-x^2}\\,dx=\\dfrac{9}{2}\\sin^{-1}\\dfrac{x}{3}+\\dfrac{x}{2}\\sqrt{9-x^2}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has a minus sign on the second term: \\(\\sin\\theta\\cos\\theta\\) is added.\nC has 3 instead of \\(\\dfrac{9}{2}\\) in front of the inverse sine: \\(9\\times\\dfrac{1}{2}\\) gives \\(\\dfrac{9}{2}\\).\nD uses the power rule on \\((9-x^2)^{\\frac{1}{2}}\\) and forgets the inner function \\(9-x^2\\) (it does not work for a non-linear inside)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "12bii"
+          },
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Substitute \\(x=3\\sin\\theta\\); then \\(9-x^2=9\\cos^2\\theta\\) and \\(dx=3\\cos\\theta\\,d\\theta\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{9}{2}\\sin^{-1}\\dfrac{x}{3}+\\dfrac{x}{2}\\sqrt{9-x^2}+C\\)",
+            "\\(\\dfrac{9}{2}\\sin^{-1}\\dfrac{x}{3}-\\dfrac{x}{2}\\sqrt{9-x^2}+C\\)",
+            "\\(3\\sin^{-1}\\dfrac{x}{3}+\\dfrac{x}{2}\\sqrt{9-x^2}+C\\)",
+            "\\(\\dfrac{2}{3}\\left(9-x^2\\right)^{\\frac{3}{2}}+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{9}{2}\\sin^{-1}\\dfrac{x}{3}+\\dfrac{x}{2}\\sqrt{9-x^2}+C\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q14di",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) Consider the integral \\(I=\\displaystyle\\int_1^{\\sqrt{3}}\\dfrac{dx}{x\\left(1+x^2\\right)}\\).\n\n(i) Using an appropriate substitution, show that \\(I=\\displaystyle\\int_a^b\\dfrac{du}{\\tan u}\\), stating the values for \\(a\\) and \\(b\\).",
+          "hint": "The factor \\(1+x^2\\) in the denominator is the sign for \\(x=\\tan u\\): the identity \\(1+\\tan^2u=\\sec^2u\\) removes it.",
+          "steps": [
+            {
+              "explain": "The denominator contains \\(1+x^2\\). The identity \\(1+\\tan^2u=\\sec^2u\\) suggests the substitution \\(x=\\tan u\\). Find \\(dx\\).",
+              "work": "\\(x=\\tan u\\ \\Rightarrow\\ \\dfrac{dx}{du}=\\sec^2u\\ \\Rightarrow\\ dx=\\sec^2u\\,du\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,160.0 210.0,160.0 210.0,50.0\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"210.0,160.0 198.0,160.0 198.0,148.0 210.0,148.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"210.0\" y2=\"160.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"210.0\" y1=\"160.0\" x2=\"210.0\" y2=\"50.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"40.0\" y1=\"160.0\" x2=\"210.0\" y2=\"50.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"119.0\" y=\"93.0\" text-anchor=\"end\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(1 + x²)</text><path d=\"M40.0,160.0 L76.0,160.0 A36,36 0 0 0 70.2,140.4 Z\" fill=\"#dc2626\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M76.0,160.0 A36,36 0 0 0 70.2,140.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"94.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text></svg>"
+              }
+            },
+            {
+              "explain": "Change the limits by solving \\(\\tan u=x\\) for the two values of \\(x\\).",
+              "work": "\\(x=1\\ \\Rightarrow\\ \\tan u=1\\ \\Rightarrow\\ u=\\dfrac{\\pi}{4}\\)\n\\(x=\\sqrt{3}\\ \\Rightarrow\\ \\tan u=\\sqrt{3}\\ \\Rightarrow\\ u=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Replace \\(x\\), \\(dx\\) and the limits in the integral.",
+              "work": "\\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{\\sec^2u}{\\tan u\\left(1+\\tan^2u\\right)}\\,du\\)"
+            },
+            {
+              "explain": "Use \\(1+\\tan^2u=\\sec^2u\\) in the denominator.",
+              "work": "\\(=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{\\sec^2u}{\\tan u\\,\\sec^2u}\\,du\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(\\sec^2u\\) (top and bottom).",
+              "work": "\\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{1}{\\tan u}\\,du\\)"
+            },
+            {
+              "explain": "Read off the limits.",
+              "work": "\\(a=\\dfrac{\\pi}{4},\\qquad b=\\dfrac{\\pi}{3}\\)\nas required."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "14di"
+          },
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Use x = tan u so that 1 + x² = sec²u, and change the limits."
+            }
+          ],
+          "answer": "Substitute \\(x=\\tan u\\). Then \\(a=\\dfrac{\\pi}{4}\\) and \\(b=\\dfrac{\\pi}{3}\\), and \\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{du}{\\tan u}\\).",
+          "solution": "Substitute \\(x=\\tan u\\). Then \\(a=\\dfrac{\\pi}{4}\\) and \\(b=\\dfrac{\\pi}{3}\\), and \\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{du}{\\tan u}\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q14dii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) Consider the integral \\(I=\\displaystyle\\int_1^{\\sqrt{3}}\\dfrac{dx}{x\\left(1+x^2\\right)}\\).\n\n(ii) Hence show that \\(I=\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\).",
+          "hint": "Use part (i): \\(\\dfrac{1}{\\tan u}=\\cot u=\\dfrac{\\cos u}{\\sin u}\\), which is of the form \\(\\dfrac{f'}{f}\\). Then use the log laws to turn \\(\\ln\\dfrac{\\sqrt{3}}{\\sqrt{2}}\\) into \\(\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\).",
+          "steps": [
+            {
+              "explain": "From part (i), \\(I\\) is an integral in \\(u\\). Write \\(\\dfrac{1}{\\tan u}\\) as \\(\\cot u=\\dfrac{\\cos u}{\\sin u}\\).",
+              "work": "\\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{1}{\\tan u}\\,du=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{\\cos u}{\\sin u}\\,du\\)"
+            },
+            {
+              "explain": "The top \\(\\cos u\\) is the derivative of the bottom \\(\\sin u\\), so use \\(\\displaystyle\\int\\dfrac{f'(u)}{f(u)}\\,du=\\ln|f(u)|\\). The sine is positive between \\(\\dfrac{\\pi}{4}\\) and \\(\\dfrac{\\pi}{3}\\) so we can drop the absolute value.",
+              "work": "\\(I=\\left[\\ln\\sin u\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Substitute the limits (upper minus lower) using the exact values \\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}\\) and \\(\\sin\\dfrac{\\pi}{4}=\\dfrac{\\sqrt{2}}{2}\\).",
+              "work": "\\(I=\\ln\\dfrac{\\sqrt{3}}{2}-\\ln\\dfrac{\\sqrt{2}}{2}\\)"
+            },
+            {
+              "explain": "Combine with the log law \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\). The 2s cancel.",
+              "work": "\\(I=\\ln\\left(\\dfrac{\\sqrt{3}}{2}\\div\\dfrac{\\sqrt{2}}{2}\\right)=\\ln\\dfrac{\\sqrt{3}}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Write the square root as a power \\(\\dfrac{\\sqrt{3}}{\\sqrt{2}}=\\left(\\dfrac{3}{2}\\right)^{\\frac{1}{2}}\\) and bring the power out in front of the log: \\(\\ln a^n=n\\ln a\\).",
+              "work": "\\(I=\\ln\\left(\\dfrac{3}{2}\\right)^{\\frac{1}{2}}=\\dfrac{1}{2}\\ln\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Use \\(\\ln\\dfrac{a}{b}=\\ln a-\\ln b\\) once more.",
+              "work": "\\(I=\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "14dii"
+          },
+          "keyPoints": [
+            {
+              "text": "Hence show",
+              "note": "Use part (i): 1/tan u = cos u / sin u, integrate to ln sin u, then use the log laws."
+            }
+          ],
+          "answer": "From (i), \\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\cot u\\,du=\\left[\\ln\\sin u\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}=\\ln\\dfrac{\\sqrt{3}}{2}-\\ln\\dfrac{\\sqrt{2}}{2}=\\ln\\sqrt{\\dfrac{3}{2}}=\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\).",
+          "solution": "From (i), \\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\cot u\\,du=\\left[\\ln\\sin u\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}=\\ln\\dfrac{\\sqrt{3}}{2}-\\ln\\dfrac{\\sqrt{2}}{2}=\\ln\\sqrt{\\dfrac{3}{2}}=\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\).",
+          "manual": true
         }
       ]
     },
@@ -6577,6 +7008,68 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{1}{2}\\ln 2\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q12c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) Find \\(\\displaystyle\\int\\dfrac{13-4x}{(2x+1)^2(x+3)}\\,dx\\).\n\nYou may use \\(\\dfrac{13-4x}{(2x+1)^2(x+3)}=\\dfrac{6}{(2x+1)^2}+\\dfrac{A}{(2x+1)}+\\dfrac{B}{(x+3)}\\) (Do NOT prove this.)",
+          "hint": "First find the constants \\(A\\) and \\(B\\) by multiplying both sides by the denominator and substituting convenient values of \\(x\\). Then integrate each fraction (for \\(\\dfrac{1}{2x+1}\\) remember the factor \\(\\dfrac{1}{2}\\) from the inner \\(2x\\)).",
+          "steps": [
+            {
+              "explain": "Multiply both sides of the given identity by \\((2x+1)^2(x+3)\\) to clear all the fractions.",
+              "work": "\\(13-4x=6(x+3)+A(2x+1)(x+3)+B(2x+1)^2\\)"
+            },
+            {
+              "explain": "Find \\(B\\) by substituting \\(x=-3\\) (this makes the \\((x+3)\\) terms vanish).",
+              "work": "\\(13+12=0+0+B(-5)^2\\ \\Rightarrow\\ 25=25B\\ \\Rightarrow\\ B=1\\)"
+            },
+            {
+              "explain": "Find \\(A\\) by comparing the coefficients of \\(x^2\\) on both sides. The left side has no \\(x^2\\) term, the right side has \\(2A\\) (from \\(A(2x+1)(x+3)\\)) and \\(4B\\) (from \\(B(2x+1)^2\\)).",
+              "work": "\\(0=2A+4B\\ \\Rightarrow\\ 0=2A+4\\ \\Rightarrow\\ A=-2\\)"
+            },
+            {
+              "explain": "Check with another value, \\(x=-\\dfrac{1}{2}\\): the \\(A\\) and \\(B\\) terms involving \\((2x+1)\\) vanish, leaving the \\(6(x+3)\\) term.",
+              "work": "\\(13+2=6\\left(\\dfrac{5}{2}\\right)\\ \\Rightarrow\\ 15=15\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Write the integrand with the values found.",
+              "work": "\\(\\int\\dfrac{13-4x}{(2x+1)^2(x+3)}\\,dx=\\int\\left[\\dfrac{6}{(2x+1)^2}-\\dfrac{2}{2x+1}+\\dfrac{1}{x+3}\\right]dx\\)"
+            },
+            {
+              "explain": "Integrate each term. Use \\(\\displaystyle\\int\\dfrac{1}{(ax+b)^n}\\,dx\\) with the factor \\(\\dfrac{1}{a}\\) because the inside is \\(2x+1\\) (derivative 2).",
+              "work": "\\(\\int\\dfrac{6}{(2x+1)^2}\\,dx=6\\times\\dfrac{(2x+1)^{-1}}{-1\\times2}=-\\dfrac{3}{2x+1}\\)\n\\(\\int\\dfrac{-2}{2x+1}\\,dx=-2\\times\\dfrac{1}{2}\\ln|2x+1|=-\\ln|2x+1|\\)\n\\(\\int\\dfrac{1}{x+3}\\,dx=\\ln|x+3|\\)"
+            },
+            {
+              "explain": "Add the three results and combine the logarithms with \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(=-\\dfrac{3}{2x+1}-\\ln|2x+1|+\\ln|x+3|+C=-\\dfrac{3}{2x+1}+\\ln\\left|\\dfrac{x+3}{2x+1}\\right|+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(\\ln|(x+3)(2x+1)|\\): the log of \\(2x+1\\) must be subtracted because \\(A=-2\\) is negative.\nC has a wrong sign on the first term: \\(\\int6(2x+1)^{-2}dx\\) is \\(-\\dfrac{3}{2x+1}\\).\nD has \\(-2\\ln|2x+1|\\): it forgets the factor \\(\\dfrac{1}{2}\\) from the inner function \\(2x+1\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "12c"
+          },
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Find A and B first (\\(x=-3\\) gives B, the \\(x^2\\) coefficient gives A), then integrate each term."
+            }
+          ],
+          "options": [
+            "\\(-\\dfrac{3}{2x+1}+\\ln\\left|\\dfrac{x+3}{2x+1}\\right|+C\\)",
+            "\\(-\\dfrac{3}{2x+1}+\\ln\\left|(x+3)(2x+1)\\right|+C\\)",
+            "\\(\\dfrac{3}{2x+1}+\\ln\\left|\\dfrac{x+3}{2x+1}\\right|+C\\)",
+            "\\(-\\dfrac{3}{2x+1}+\\ln|x+3|-2\\ln|2x+1|+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(-\\dfrac{3}{2x+1}+\\ln\\left|\\dfrac{x+3}{2x+1}\\right|+C\\)"
         }
       ]
     },
@@ -10407,6 +10900,122 @@
           ],
           "answer": 1,
           "solution": "\\(\\dfrac{1}{2}e^x(\\sin x-\\cos x)+C\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q12bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) Find the primitive for the following real functions:\n\n(i) \\(x\\ln x\\)",
+          "hint": "Use integration by parts. Choose \\(u=\\ln x\\) (it becomes simpler when differentiated) and \\(dv=x\\,dx\\).",
+          "steps": [
+            {
+              "explain": "Write the integration by parts formula and choose the parts. Pick \\(u=\\ln x\\) because its derivative \\(\\dfrac{1}{x}\\) is simpler.",
+              "work": "\\(\\int u\\,dv=uv-\\int v\\,du\\)\n\\(u=\\ln x\\ \\Rightarrow\\ du=\\dfrac{1}{x}\\,dx\\)\n\\(dv=x\\,dx\\ \\Rightarrow\\ v=\\dfrac{x^2}{2}\\)"
+            },
+            {
+              "explain": "Substitute into the formula.",
+              "work": "\\(\\int x\\ln x\\,dx=\\dfrac{x^2}{2}\\ln x-\\int\\dfrac{x^2}{2}\\cdot\\dfrac{1}{x}\\,dx\\)"
+            },
+            {
+              "explain": "Simplify the integrand: \\(\\dfrac{x^2}{2}\\cdot\\dfrac{1}{x}=\\dfrac{x}{2}\\).",
+              "work": "\\(=\\dfrac{x^2}{2}\\ln x-\\int\\dfrac{x}{2}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate the remaining term.",
+              "work": "\\(=\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating (product rule on the first term).",
+              "work": "\\(\\dfrac{d}{dx}\\left[\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}\\right]=x\\ln x+\\dfrac{x^2}{2}\\cdot\\dfrac{1}{x}-\\dfrac{x}{2}=x\\ln x\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(\\dfrac{x^2}{2}\\) in the second term: the integral of \\(\\dfrac{x}{2}\\) is \\(\\dfrac{x^2}{4}\\), not \\(\\dfrac{x^2}{2}\\).\nC has the wrong sign on the second term (by parts subtracts it).\nD integrates \\(\\dfrac{x}{2}\\) incorrectly as \\(\\dfrac{x}{2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "12bi"
+          },
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Integration by parts with u = ln x and dv = x dx."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}+C\\)",
+            "\\(\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{2}+C\\)",
+            "\\(\\dfrac{x^2}{2}\\ln x+\\dfrac{x^2}{4}+C\\)",
+            "\\(\\dfrac{x^2}{2}\\ln x-\\dfrac{x}{2}+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{x^2}{2}\\ln x-\\dfrac{x^2}{4}+C\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q14a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(a) Integrate \\(e^{2\\sqrt{x+1}}\\) with respect to \\(x\\).",
+          "hint": "The square root inside the exponent is awkward. Substitute \\(u=\\sqrt{x+1}\\) so that the exponent becomes \\(2u\\). You then get a product \\(u\\,e^{2u}\\), which needs integration by parts.",
+          "steps": [
+            {
+              "explain": "Substitute \\(u=\\sqrt{x+1}\\). Square both sides to find \\(x\\) in terms of \\(u\\), then differentiate to find \\(dx\\).",
+              "work": "\\(u^2=x+1\\ \\Rightarrow\\ x=u^2-1\\ \\Rightarrow\\ dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Rewrite the integral in terms of \\(u\\): the exponent \\(2\\sqrt{x+1}\\) becomes \\(2u\\).",
+              "work": "\\(\\int e^{2\\sqrt{x+1}}\\,dx=\\int e^{2u}\\cdot2u\\,du=\\int2u\\,e^{2u}\\,du\\)"
+            },
+            {
+              "explain": "The integrand is a product of a polynomial and an exponential, so use integration by parts: \\(\\int p\\,dq=pq-\\int q\\,dp\\). Choose \\(p=2u\\) (it becomes a constant when differentiated) and \\(dq=e^{2u}du\\).",
+              "work": "\\(p=2u\\ \\Rightarrow\\ dp=2\\,du\\)\n\\(dq=e^{2u}du\\ \\Rightarrow\\ q=\\dfrac{1}{2}e^{2u}\\)"
+            },
+            {
+              "explain": "Substitute into the by parts formula.",
+              "work": "\\(\\int2ue^{2u}\\,du=2u\\cdot\\dfrac{1}{2}e^{2u}-\\int\\dfrac{1}{2}e^{2u}\\cdot2\\,du\\)\n\\(=ue^{2u}-\\int e^{2u}\\,du\\)"
+            },
+            {
+              "explain": "Integrate the last term: \\(\\int e^{2u}du=\\dfrac{1}{2}e^{2u}\\).",
+              "work": "\\(=ue^{2u}-\\dfrac{1}{2}e^{2u}+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=\\sqrt{x+1}\\).",
+              "work": "\\(\\int e^{2\\sqrt{x+1}}\\,dx=\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}-\\dfrac{1}{2}e^{2\\sqrt{x+1}}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: the derivative of \\(\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}\\) uses the product rule; \\(\\dfrac{d}{dx}\\sqrt{x+1}=\\dfrac{1}{2\\sqrt{x+1}}\\) and \\(\\dfrac{d}{dx}e^{2\\sqrt{x+1}}=\\dfrac{1}{\\sqrt{x+1}}e^{2\\sqrt{x+1}}\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left[\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}\\right]=\\dfrac{e^{2\\sqrt{x+1}}}{2\\sqrt{x+1}}+e^{2\\sqrt{x+1}}\\)\n\\(\\dfrac{d}{dx}\\left[-\\dfrac{1}{2}e^{2\\sqrt{x+1}}\\right]=-\\dfrac{e^{2\\sqrt{x+1}}}{2\\sqrt{x+1}}\\)\nThe sum is \\(e^{2\\sqrt{x+1}}\\) ✓"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(\\dfrac{1}{2}e^{2\\sqrt{x+1}}\\): this treats \\(\\sqrt{x+1}\\) like \\(x\\) (the chain rule gives an extra factor, so it is not the antiderivative).\nC has a plus sign on the last term (by parts subtracts \\(\\int e^{2u}du\\)).\nD is exactly twice the correct answer: the by parts step used \\(q=e^{2u}\\) instead of \\(q=\\dfrac{1}{2}e^{2u}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "14a"
+          },
+          "keyPoints": [
+            {
+              "text": "Integrate",
+              "note": "Substitute \\(u=\\sqrt{x+1}\\) (\\(dx=2u\\,du\\)), then use integration by parts on \\(2u\\,e^{2u}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{2}e^{2\\sqrt{x+1}}+C\\)",
+            "\\(\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}-\\dfrac{1}{2}e^{2\\sqrt{x+1}}+C\\)",
+            "\\(\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}+\\dfrac{1}{2}e^{2\\sqrt{x+1}}+C\\)",
+            "\\(2\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}-e^{2\\sqrt{x+1}}+C\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}-\\dfrac{1}{2}e^{2\\sqrt{x+1}}+C\\)"
         }
       ]
     },
@@ -11366,6 +11975,56 @@
           ],
           "answer": 0,
           "solution": "\\(\\sin x-\\dfrac{2}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following is the primitive of \\(\\displaystyle\\int\\tan^4x\\,dx\\) ?\n\nYou may assume that \\(\\displaystyle\\int\\tan^4x\\,dx=\\int\\tan^2x\\sec^2x\\,dx-\\int\\tan^2x\\,dx\\).",
+          "hint": "Do the two integrals on the right-hand side separately. The first is a reverse chain rule with \\(u=\\tan x\\) (its derivative is \\(\\sec^2x\\)). For the second use the identity \\(\\tan^2x=\\sec^2x-1\\).",
+          "steps": [
+            {
+              "explain": "Start from the result we may assume (given in the question) and call the two pieces \\(I_1\\) and \\(I_2\\).",
+              "work": "\\(\\int\\tan^4x\\,dx=\\underbrace{\\int\\tan^2x\\sec^2x\\,dx}_{I_1}-\\underbrace{\\int\\tan^2x\\,dx}_{I_2}\\)"
+            },
+            {
+              "explain": "Find \\(I_1\\). The factor \\(\\sec^2x\\) is the derivative of \\(\\tan x\\), so let \\(u=\\tan x\\) and \\(du=\\sec^2x\\,dx\\).",
+              "work": "\\(I_1=\\int u^2\\,du=\\dfrac{u^3}{3}=\\dfrac{\\tan^3x}{3}\\)"
+            },
+            {
+              "explain": "Find \\(I_2\\). There is no standard integral for \\(\\tan^2x\\), so use the identity \\(1+\\tan^2x=\\sec^2x\\) to rewrite it as \\(\\sec^2x-1\\).",
+              "work": "\\(I_2=\\int\\tan^2x\\,dx=\\int\\left(\\sec^2x-1\\right)dx\\)\n\\(=\\tan x-x\\)"
+            },
+            {
+              "explain": "Subtract: \\(I_1-I_2\\). Take care with the minus sign: it applies to both terms of \\(I_2\\).",
+              "work": "\\(\\int\\tan^4x\\,dx=\\dfrac{\\tan^3x}{3}-\\left(\\tan x-x\\right)+C\\)\n\\(=\\dfrac{\\tan^3x}{3}-\\tan x+x+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A forgets to divide \\(\\tan^3x\\) by 3 (the reverse chain rule gives \\(\\dfrac{u^3}{3}\\)).\nB and C have the term \\(\\dfrac{\\tan x}{2}\\): the integral of \\(\\tan^2x\\) is \\(\\tan x-x\\), with no factor of \\(\\dfrac{1}{2}\\).\nD matches: \\(\\dfrac{\\tan^3x}{3}-\\tan x+x+C\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "2"
+          },
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Break the integral into two parts: sec²x · tan²x by substitution, tan²x with the identity sec²x − 1."
+            }
+          ],
+          "options": [
+            "\\(\\tan^3x-\\tan x+x+C\\)",
+            "\\(\\dfrac{\\tan^3x}{3}-\\dfrac{\\tan x}{2}+x+C\\)",
+            "\\(\\tan^3x-\\dfrac{\\tan x}{2}+x+C\\)",
+            "\\(\\dfrac{\\tan^3x}{3}-\\tan x+x+C\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\dfrac{\\tan^3x}{3}-\\tan x+x+C\\)"
         }
       ]
     },
@@ -15230,6 +15889,193 @@
           ],
           "answer": 0,
           "solution": "\\((n-1)!\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q16bi",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) Let \\(I_k=\\displaystyle\\int\\cos^kx\\,dx\\) and \\(J_n=\\displaystyle\\int\\dfrac{1}{\\left(x^2+a^2\\right)^n}\\,dx\\).\n\n(i) Show that \\(I_k=\\dfrac{1}{k}\\sin x\\cos^{k-1}x+\\dfrac{k-1}{k}\\displaystyle\\int\\cos^{k-2}x\\,dx\\).",
+          "hint": "The integral of \\(\\cos x\\) is easy, so split off one factor \\(\\cos x\\) and differentiate the rest. At the end you get \\(I_k\\) on both sides of the equation: collect them.",
+          "steps": [
+            {
+              "explain": "Split off one factor \\(\\cos x\\) so that we can integrate by parts.",
+              "work": "\\(I_k=\\int\\cos^{k-1}x\\cdot\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Integration by parts: \\(\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=\\cos^{k-1}x\\) (it becomes simpler when differentiated) and \\(dv=\\cos x\\,dx\\).",
+              "work": "\\(u=\\cos^{k-1}x\\ \\Rightarrow\\ du=-(k-1)\\cos^{k-2}x\\sin x\\,dx\\)\n\\(dv=\\cos x\\,dx\\ \\Rightarrow\\ v=\\sin x\\)"
+            },
+            {
+              "explain": "Substitute into the by parts formula. The minus sign in \\(du\\) makes the integral positive.",
+              "work": "\\(I_k=\\cos^{k-1}x\\sin x-\\int\\sin x\\cdot\\left[-(k-1)\\cos^{k-2}x\\sin x\\right]dx\\)\n\\(I_k=\\sin x\\cos^{k-1}x+(k-1)\\int\\cos^{k-2}x\\sin^2x\\,dx\\)"
+            },
+            {
+              "explain": "Use the identity \\(\\sin^2x=1-\\cos^2x\\) to get a power of cosine only.",
+              "work": "\\(I_k=\\sin x\\cos^{k-1}x+(k-1)\\int\\cos^{k-2}x\\left(1-\\cos^2x\\right)dx\\)"
+            },
+            {
+              "explain": "Expand the bracket in the integrand: \\(\\cos^{k-2}x\\left(1-\\cos^2x\\right)=\\cos^{k-2}x-\\cos^kx\\).",
+              "work": "\\(I_k=\\sin x\\cos^{k-1}x+(k-1)\\int\\cos^{k-2}x\\,dx-(k-1)\\int\\cos^kx\\,dx\\)"
+            },
+            {
+              "explain": "The last integral is \\(I_k\\) again. Write \\(\\int\\cos^kx\\,dx=I_k\\).",
+              "work": "\\(I_k=\\sin x\\cos^{k-1}x+(k-1)\\int\\cos^{k-2}x\\,dx-(k-1)I_k\\)"
+            },
+            {
+              "explain": "Collect the \\(I_k\\) terms on the left side: add \\((k-1)I_k\\) to both sides.",
+              "work": "\\(I_k+(k-1)I_k=\\sin x\\cos^{k-1}x+(k-1)\\int\\cos^{k-2}x\\,dx\\)\n\\(kI_k=\\sin x\\cos^{k-1}x+(k-1)\\int\\cos^{k-2}x\\,dx\\)"
+            },
+            {
+              "explain": "Divide by \\(k\\).",
+              "work": "\\(I_k=\\dfrac{1}{k}\\sin x\\cos^{k-1}x+\\dfrac{k-1}{k}\\int\\cos^{k-2}x\\,dx\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "16bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Integration by parts with \\(u=\\cos^{k-1}x\\), \\(dv=\\cos x\\,dx\\); replace \\(\\sin^2x\\) by \\(1-\\cos^2x\\) and collect the \\(I_k\\) terms."
+            }
+          ],
+          "answer": "Write \\(\\cos^kx=\\cos^{k-1}x\\cdot\\cos x\\) and use integration by parts with \\(u=\\cos^{k-1}x\\) and \\(dv=\\cos x\\,dx\\). Replace \\(\\sin^2x\\) by \\(1-\\cos^2x\\) and collect the two \\(I_k\\) terms.",
+          "solution": "Write \\(\\cos^kx=\\cos^{k-1}x\\cdot\\cos x\\) and use integration by parts with \\(u=\\cos^{k-1}x\\) and \\(dv=\\cos x\\,dx\\). Replace \\(\\sin^2x\\) by \\(1-\\cos^2x\\) and collect the two \\(I_k\\) terms.",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q16bii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) Let \\(I_k=\\displaystyle\\int\\cos^kx\\,dx\\) and \\(J_n=\\displaystyle\\int\\dfrac{1}{\\left(x^2+a^2\\right)^n}\\,dx\\).\n\n(ii) Using a suitable substitution, show that \\(J_n=\\dfrac{1}{a^{2n-1}}\\displaystyle\\int\\cos^{2(n-1)}\\theta\\,d\\theta\\).",
+          "hint": "Look at \\(x^2+a^2\\): the identity \\(1+\\tan^2\\theta=\\sec^2\\theta\\) makes it simple if \\(x=a\\tan\\theta\\). Find \\(dx\\) and simplify the power of the denominator.",
+          "steps": [
+            {
+              "explain": "The denominator contains \\(x^2+a^2\\). The identity \\(1+\\tan^2\\theta=\\sec^2\\theta\\) suggests the substitution \\(x=a\\tan\\theta\\). The right-angled triangle shows it: the side opposite \\(\\theta\\) is \\(x\\) (green), the side adjacent is \\(a\\) (amber) and the hypotenuse is \\(\\sqrt{x^2+a^2}\\) (purple).",
+              "work": "\\(x=a\\tan\\theta,\\qquad\\tan\\theta=\\dfrac{x}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,160.0 210.0,160.0 210.0,50.0\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"210.0,160.0 198.0,160.0 198.0,148.0 210.0,148.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"210.0\" y2=\"160.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"210.0\" y1=\"160.0\" x2=\"210.0\" y2=\"50.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"40.0\" y1=\"160.0\" x2=\"210.0\" y2=\"50.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"119.0\" y=\"93.0\" text-anchor=\"end\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√(x² + a²)</text><path d=\"M40.0,160.0 L76.0,160.0 A36,36 0 0 0 70.2,140.4 Z\" fill=\"#dc2626\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M76.0,160.0 A36,36 0 0 0 70.2,140.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"94.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(dx\\): differentiate \\(x=a\\tan\\theta\\) (the derivative of \\(\\tan\\theta\\) is \\(\\sec^2\\theta\\)).",
+              "work": "\\(\\dfrac{dx}{d\\theta}=a\\sec^2\\theta\\ \\Rightarrow\\ dx=a\\sec^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Simplify \\(x^2+a^2\\).",
+              "work": "\\(x^2+a^2=a^2\\tan^2\\theta+a^2=a^2\\left(\\tan^2\\theta+1\\right)=a^2\\sec^2\\theta\\)"
+            },
+            {
+              "explain": "Raise it to the power \\(n\\) (powers multiply: \\(\\left(a^2\\right)^n=a^{2n}\\) and \\(\\left(\\sec^2\\theta\\right)^n=\\sec^{2n}\\theta\\)).",
+              "work": "\\(\\left(x^2+a^2\\right)^n=a^{2n}\\sec^{2n}\\theta\\)"
+            },
+            {
+              "explain": "Substitute into \\(J_n\\).",
+              "work": "\\(J_n=\\int\\dfrac{a\\sec^2\\theta}{a^{2n}\\sec^{2n}\\theta}\\,d\\theta\\)"
+            },
+            {
+              "explain": "Simplify the constants \\(\\dfrac{a}{a^{2n}}=\\dfrac{1}{a^{2n-1}}\\) and the secants \\(\\dfrac{\\sec^2\\theta}{\\sec^{2n}\\theta}=\\sec^{2-2n}\\theta=\\cos^{2n-2}\\theta\\) (because \\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\)).",
+              "work": "\\(J_n=\\dfrac{1}{a^{2n-1}}\\int\\cos^{2n-2}\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Write the power as \\(2(n-1)\\).",
+              "work": "\\(J_n=\\dfrac{1}{a^{2n-1}}\\int\\cos^{2(n-1)}\\theta\\,d\\theta\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "16bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Using a suitable substitution",
+              "note": "Use \\(x=a\\tan\\theta\\), then \\(x^2+a^2=a^2\\sec^2\\theta\\) and \\(dx=a\\sec^2\\theta\\,d\\theta\\)."
+            }
+          ],
+          "answer": "The expression \\(x^2+a^2\\) suggests \\(x=a\\tan\\theta\\). Then \\(dx=a\\sec^2\\theta\\,d\\theta\\) and \\(x^2+a^2=a^2\\sec^2\\theta\\), so \\(J_n=\\dfrac{a\\sec^2\\theta}{a^{2n}\\sec^{2n}\\theta}\\,d\\theta=\\dfrac{1}{a^{2n-1}}\\cos^{2n-2}\\theta\\,d\\theta\\).",
+          "solution": "The expression \\(x^2+a^2\\) suggests \\(x=a\\tan\\theta\\). Then \\(dx=a\\sec^2\\theta\\,d\\theta\\) and \\(x^2+a^2=a^2\\sec^2\\theta\\), so \\(J_n=\\dfrac{a\\sec^2\\theta}{a^{2n}\\sec^{2n}\\theta}\\,d\\theta=\\dfrac{1}{a^{2n-1}}\\cos^{2n-2}\\theta\\,d\\theta\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q16biii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) Let \\(I_k=\\displaystyle\\int\\cos^kx\\,dx\\) and \\(J_n=\\displaystyle\\int\\dfrac{1}{\\left(x^2+a^2\\right)^n}\\,dx\\).\n\n(iii) Hence or otherwise, give the exact value of \\(\\displaystyle\\int_0^{\\frac{1}{2}}\\dfrac{1}{\\left(x^2+\\dfrac{1}{4}\\right)^3}\\,dx\\).",
+          "hint": "Match the integral to \\(J_n\\): here \\(n=3\\) and \\(a=\\dfrac{1}{2}\\). Use part (ii), change the limits for \\(x=a\\tan\\theta\\), and then use part (i) with \\(k=4\\) and \\(k=2\\) to integrate the powers of cosine.",
+          "steps": [
+            {
+              "explain": "Match the integral to the form in part (ii): \\(\\left(x^2+a^2\\right)^n\\) with \\(a^2=\\dfrac{1}{4}\\) and \\(n=3\\).",
+              "work": "\\(a^2=\\dfrac{1}{4}\\ \\Rightarrow\\ a=\\dfrac{1}{2},\\qquad n=3\\)"
+            },
+            {
+              "explain": "Part (ii) gives the factor in front: \\(\\dfrac{1}{a^{2n-1}}=\\dfrac{1}{a^5}\\). With \\(a=\\dfrac{1}{2}\\) this is \\(2^5=32\\). The power of cosine is \\(2(n-1)=4\\).",
+              "work": "\\(J_3=\\dfrac{1}{a^5}\\int\\cos^4\\theta\\,d\\theta=32\\int\\cos^4\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Change the limits using \\(x=a\\tan\\theta=\\dfrac{1}{2}\\tan\\theta\\), that is \\(\\tan\\theta=2x\\).",
+              "work": "\\(x=0\\ \\Rightarrow\\ \\tan\\theta=0\\ \\Rightarrow\\ \\theta=0\\)\n\\(x=\\dfrac{1}{2}\\ \\Rightarrow\\ \\tan\\theta=1\\ \\Rightarrow\\ \\theta=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "So the integral becomes (this is where we need the integral of \\(\\cos^4\\theta\\)).",
+              "work": "\\(\\int_0^{\\frac{1}{2}}\\dfrac{1}{\\left(x^2+\\dfrac{1}{4}\\right)^3}dx=32\\int_0^{\\frac{\\pi}{4}}\\cos^4\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use the reduction formula from part (i) with \\(k=4\\) (the integration variable is \\(\\theta\\)).",
+              "work": "\\(\\int\\cos^4\\theta\\,d\\theta=\\dfrac{1}{4}\\sin\\theta\\cos^3\\theta+\\dfrac{3}{4}\\int\\cos^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use it again with \\(k=2\\).",
+              "work": "\\(\\int\\cos^2\\theta\\,d\\theta=\\dfrac{1}{2}\\sin\\theta\\cos\\theta+\\dfrac{1}{2}\\int d\\theta=\\dfrac{1}{2}\\sin\\theta\\cos\\theta+\\dfrac{1}{2}\\theta\\)"
+            },
+            {
+              "explain": "Put them together.",
+              "work": "\\(\\int\\cos^4\\theta\\,d\\theta=\\dfrac{1}{4}\\sin\\theta\\cos^3\\theta+\\dfrac{3}{8}\\sin\\theta\\cos\\theta+\\dfrac{3}{8}\\theta\\)"
+            },
+            {
+              "explain": "Substitute the limits. At \\(\\theta=\\dfrac{\\pi}{4}\\): \\(\\sin\\theta=\\cos\\theta=\\dfrac{\\sqrt{2}}{2}\\), so \\(\\sin\\theta\\cos\\theta=\\dfrac{1}{2}\\) and \\(\\sin\\theta\\cos^3\\theta=\\left(\\dfrac{\\sqrt{2}}{2}\\right)^4=\\dfrac{1}{4}\\). At \\(\\theta=0\\) every term is \\(0\\).",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\cos^4\\theta\\,d\\theta=\\dfrac{1}{4}\\cdot\\dfrac{1}{4}+\\dfrac{3}{8}\\cdot\\dfrac{1}{2}+\\dfrac{3}{8}\\cdot\\dfrac{\\pi}{4}\\)\n\\(=\\dfrac{1}{16}+\\dfrac{3}{16}+\\dfrac{3\\pi}{32}=\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\)"
+            },
+            {
+              "explain": "Multiply by 32.",
+              "work": "\\(32\\left(\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\right)=8+3\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\): this is the value of \\(\\int_0^{\\frac{\\pi}{4}}\\cos^4\\theta\\,d\\theta\\) only; the constant factor \\(32\\) in front was forgotten.\nB, \\(4+\\dfrac{3\\pi}{2}\\): the factor was taken as \\(16\\) (\\(a^{2n-2}\\) instead of \\(a^{2n-1}\\)).\nD, \\(16+6\\pi\\): the factor was taken as \\(64\\) (\\(a^{2n}\\) instead of \\(a^{2n-1}\\))."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "16biii"
+          },
+          "keyPoints": [
+            {
+              "text": "Hence or otherwise",
+              "note": "Use part (ii) with \\(n=3\\) and \\(a=\\dfrac{1}{2}\\) (factor 32), limits \\(0\\) to \\(\\dfrac{\\pi}{4}\\), then the reduction formula from part (i) for \\(\\cos^4\\theta\\)."
+            },
+            {
+              "text": "exact value",
+              "note": "Leave \\(\\pi\\) in the answer; do not use decimals."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\)",
+            "\\(4+\\dfrac{3\\pi}{2}\\)",
+            "\\(8+3\\pi\\)",
+            "\\(16+6\\pi\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(8+3\\pi\\)"
         }
       ]
     },
@@ -17192,6 +18038,121 @@
           ],
           "answer": 2,
           "solution": "\\(\\int_{-\\dfrac{\\pi}{4}}^{\\dfrac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Let \\(I=\\displaystyle\\int_0^\\pi x\\sin x\\,dx\\). Given also that \\(I=\\displaystyle\\int_0^\\pi(\\pi-x)\\sin(\\pi-x)\\,dx\\), which of the following is the value of \\(I\\)?",
+          "hint": "Use \\(\\sin(\\pi-x)=\\sin x\\) to simplify the second form of \\(I\\). Then add the two forms of \\(I\\) together; the \\(x\\sin x\\) terms cancel.",
+          "steps": [
+            {
+              "explain": "Simplify the second expression for \\(I\\) using \\(\\sin(\\pi-x)=\\sin x\\).",
+              "work": "\\(I=\\int_0^\\pi(\\pi-x)\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Write both forms of \\(I\\) next to each other and add them.",
+              "work": "\\(I=\\int_0^\\pi x\\sin x\\,dx\\)\n\\(I=\\int_0^\\pi(\\pi-x)\\sin x\\,dx\\)\n\\(2I=\\int_0^\\pi\\left[x+(\\pi-x)\\right]\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "The \\(x\\) and \\(-x\\) cancel, leaving \\(\\pi\\) times \\(\\sin x\\).",
+              "work": "\\(2I=\\pi\\int_0^\\pi\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Integrate \\(\\sin x\\) (its integral is \\(-\\cos x\\)) and put in the limits.",
+              "work": "\\(\\int_0^\\pi\\sin x\\,dx=\\left[-\\cos x\\right]_0^\\pi=-\\cos\\pi+\\cos0=1+1=2\\)"
+            },
+            {
+              "explain": "Solve for \\(I\\).",
+              "work": "\\(2I=\\pi\\times2=2\\pi\\)\n\\(I=\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(\\dfrac{\\pi}{2}\\) and D \\(\\dfrac{\\pi}{4}\\) come from forgetting that \\(2I\\) (not \\(I\\)) equals \\(2\\pi\\).\nC, 2, is the value of \\(\\int_0^\\pi\\sin x\\,dx\\) only; we still have to multiply by \\(\\pi\\) and divide by 2."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "8"
+          },
+          "keyPoints": [
+            {
+              "text": "which of the following is the value of",
+              "note": "Add the two forms of \\(I\\): the \\(x\\) terms cancel, leaving \\(2I=\\pi\\int\\sin x\\,dx\\)."
+            }
+          ],
+          "options": [
+            "\\(\\pi\\)",
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(2\\)",
+            "\\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\pi\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Without evaluating the integrals, which one the following integrals is greater than zero?",
+          "hint": "Over limits that are symmetric about 0, an odd function integrates to 0 and an even function integrates to twice the integral over \\(0\\) to the upper limit. Test each integrand with \\(f(-x)\\).",
+          "steps": [
+            {
+              "explain": "State the two facts about symmetric limits: if \\(f(-x)=-f(x)\\) (odd) then \\(\\int_{-a}^af=0\\); if \\(f(-x)=f(x)\\) (even) then \\(\\int_{-a}^af=2\\int_0^af\\).",
+              "work": "\\(\\text{odd: }\\int_{-a}^{a}f(x)\\,dx=0\\)\n\\(\\text{even: }\\int_{-a}^{a}f(x)\\,dx=2\\int_0^af(x)\\,dx\\)"
+            },
+            {
+              "explain": "Option A: find \\(f(-x)\\). The numerator \\(1+\\cos x\\) is even and the denominator \\(x^3\\) is odd, so the quotient is odd.",
+              "work": "\\(f(-x)=\\dfrac{1+\\cos(-x)}{(-x)^3}=\\dfrac{1+\\cos x}{-x^3}=-f(x)\\ \\Rightarrow\\ \\text{odd, integral}=0\\) (not greater than zero)"
+            },
+            {
+              "explain": "Option B: \\(\\sin^{-1}\\) is an odd function and \\(x^5\\) is odd, so the composition is odd.",
+              "work": "\\(f(-x)=\\sin^{-1}\\left(-x^5\\right)=-\\sin^{-1}\\left(x^5\\right)=-f(x)\\ \\Rightarrow\\ \\text{odd, integral}=0\\)"
+            },
+            {
+              "explain": "Option C: \\(\\tan^3x\\) is odd (odd power of an odd function) and \\(x^5\\) is odd, so the quotient is even. It is also positive for all non-zero \\(x\\) in the interval, because \\(\\tan x\\) and \\(x\\) have the same sign.",
+              "work": "\\(f(-x)=\\dfrac{\\tan^3(-x)}{(-x)^5}=\\dfrac{-\\tan^3x}{-x^5}=f(x)\\ \\Rightarrow\\ \\text{even}\\)\n\\(\\text{and }f(x)>0\\ \\Rightarrow\\ \\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}f=2\\int_0^{\\frac{\\pi}{4}}f>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"100.0\" x2=\"184.4\" y2=\"100.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"190.0,100.0 183.0,102.8 183.0,97.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"128.0\" x2=\"100.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"100.0,10.0 102.8,17.0 97.2,17.0\" fill=\"#475569\"/><polygon points=\"17.5,100.0 17.5,63.2 19.6,62.9 21.7,62.4 23.7,61.9 25.8,61.2 27.8,60.3 29.9,59.4 32.0,58.2 34.0,56.9 36.1,55.4 38.1,53.7 40.2,51.8 42.3,49.6 44.3,47.1 46.4,44.3 48.5,41.1 50.5,37.4 52.6,33.2 54.6,28.3 56.7,22.8 58.8,16.3 60.8,8.7 62.9,7.6 65.0,7.6 67.0,7.6 69.1,7.6 71.1,7.6 73.2,7.6 75.3,7.6 77.3,7.6 79.4,7.6 81.4,7.6 83.5,7.6 85.6,7.6 87.6,7.6 89.7,7.6 91.8,7.6 93.8,7.6 95.9,7.6 97.9,7.6 100.0,7.6 102.1,7.6 104.1,7.6 106.2,7.6 108.2,7.6 110.3,7.6 112.4,7.6 114.4,7.6 116.5,7.6 118.6,7.6 120.6,7.6 122.7,7.6 124.7,7.6 126.8,7.6 128.9,7.6 130.9,7.6 133.0,7.6 135.0,7.6 137.1,7.6 139.2,8.7 141.2,16.3 143.3,22.8 145.4,28.3 147.4,33.2 149.5,37.4 151.5,41.1 153.6,44.3 155.7,47.1 157.7,49.6 159.8,51.8 161.9,53.7 163.9,55.4 166.0,56.9 168.0,58.2 170.1,59.4 172.2,60.3 174.2,61.2 176.3,61.9 178.3,62.4 180.4,62.9 182.5,63.2 182.5,100.0\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"17.5,63.2 19.6,62.9 21.7,62.4 23.7,61.9 25.8,61.2 27.8,60.3 29.9,59.4 32.0,58.2 34.0,56.9 36.1,55.4 38.1,53.7 40.2,51.8 42.3,49.6 44.3,47.1 46.4,44.3 48.5,41.1 50.5,37.4 52.6,33.2 54.6,28.3 56.7,22.8 58.8,16.3 60.8,8.7 62.9,7.6 65.0,7.6 67.0,7.6 69.1,7.6 71.1,7.6 73.2,7.6 75.3,7.6 77.3,7.6 79.4,7.6 81.4,7.6 83.5,7.6 85.6,7.6 87.6,7.6 89.7,7.6 91.8,7.6 93.8,7.6 95.9,7.6 97.9,7.6 100.0,7.6 102.1,7.6 104.1,7.6 106.2,7.6 108.2,7.6 110.3,7.6 112.4,7.6 114.4,7.6 116.5,7.6 118.6,7.6 120.6,7.6 122.7,7.6 124.7,7.6 126.8,7.6 128.9,7.6 130.9,7.6 133.0,7.6 135.0,7.6 137.1,7.6 139.2,8.7 141.2,16.3 143.3,22.8 145.4,28.3 147.4,33.2 149.5,37.4 151.5,41.1 153.6,44.3 155.7,47.1 157.7,49.6 159.8,51.8 161.9,53.7 163.9,55.4 166.0,56.9 168.0,58.2 170.1,59.4 172.2,60.3 174.2,61.2 176.3,61.9 178.3,62.4 180.4,62.9 182.5,63.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"182.5\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.459999999999999\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"182.5\" y=\"124.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.459999999999999\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"177.8\" y1=\"114.0\" x2=\"187.2\" y2=\"114.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"7.2\" y=\"117.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"22.2\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.459999999999999\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"22.2\" y=\"124.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.459999999999999\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"17.5\" y1=\"114.0\" x2=\"26.9\" y2=\"114.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C: even and positive</text><line x1=\"215.0\" y1=\"100.0\" x2=\"384.4\" y2=\"100.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"390.0,100.0 383.0,102.8 383.0,97.2\" fill=\"#475569\"/><line x1=\"300.0\" y1=\"128.0\" x2=\"300.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,10.0 302.8,17.0 297.2,17.0\" fill=\"#475569\"/><polygon points=\"238.0,100.0 238.0,109.9 239.6,110.6 241.1,111.3 242.7,112.0 244.2,112.8 245.8,113.5 247.3,114.3 248.8,115.1 250.4,115.9 251.9,116.8 253.5,117.6 255.1,118.5 256.6,119.4 258.1,120.2 259.7,121.1 261.2,122.0 262.8,122.9 264.4,123.7 265.9,124.6 267.4,125.4 269.0,126.3 270.6,127.1 272.1,127.9 273.6,128.7 275.2,129.5 276.8,130.2 278.3,130.9 279.9,131.5 281.4,132.2 282.9,132.7 284.5,133.3 286.1,133.8 287.6,134.2 289.1,134.6 290.7,135.0 292.2,135.3 293.8,135.6 295.4,135.7 296.9,135.9 298.4,136.0 300.0,136.0 301.6,136.0 303.1,135.9 304.6,135.7 306.2,135.6 307.8,135.3 309.3,135.0 310.9,134.6 312.4,134.2 313.9,133.8 315.5,133.3 317.1,132.7 318.6,132.2 320.1,131.5 321.7,130.9 323.2,130.2 324.8,129.5 326.4,128.7 327.9,127.9 329.4,127.1 331.0,126.3 332.6,125.4 334.1,124.6 335.6,123.7 337.2,122.9 338.8,122.0 340.3,121.1 341.9,120.2 343.4,119.4 344.9,118.5 346.5,117.6 348.1,116.8 349.6,115.9 351.1,115.1 352.7,114.3 354.2,113.5 355.8,112.8 357.4,112.0 358.9,111.3 360.4,110.6 362.0,109.9 362.0,100.0\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"238.0,109.9 239.6,110.6 241.1,111.3 242.7,112.0 244.2,112.8 245.8,113.5 247.3,114.3 248.8,115.1 250.4,115.9 251.9,116.8 253.5,117.6 255.1,118.5 256.6,119.4 258.1,120.2 259.7,121.1 261.2,122.0 262.8,122.9 264.4,123.7 265.9,124.6 267.4,125.4 269.0,126.3 270.6,127.1 272.1,127.9 273.6,128.7 275.2,129.5 276.8,130.2 278.3,130.9 279.9,131.5 281.4,132.2 282.9,132.7 284.5,133.3 286.1,133.8 287.6,134.2 289.1,134.6 290.7,135.0 292.2,135.3 293.8,135.6 295.4,135.7 296.9,135.9 298.4,136.0 300.0,136.0 301.6,136.0 303.1,135.9 304.6,135.7 306.2,135.6 307.8,135.3 309.3,135.0 310.9,134.6 312.4,134.2 313.9,133.8 315.5,133.3 317.1,132.7 318.6,132.2 320.1,131.5 321.7,130.9 323.2,130.2 324.8,129.5 326.4,128.7 327.9,127.9 329.4,127.1 331.0,126.3 332.6,125.4 334.1,124.6 335.6,123.7 337.2,122.9 338.8,122.0 340.3,121.1 341.9,120.2 343.4,119.4 344.9,118.5 346.5,117.6 348.1,116.8 349.6,115.9 351.1,115.1 352.7,114.3 354.2,113.5 355.8,112.8 357.4,112.0 358.9,111.3 360.4,110.6 362.0,109.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"362.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"238.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"300.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D: even and negative</text></svg>"
+              }
+            },
+            {
+              "explain": "Option D: \\(e^{-x^2}\\) is even and \\(x^2-4\\) is even, so the product is even. On \\(-1\\le x\\le1\\) we have \\(x^2-4<0\\) (since \\(x^2\\le1\\)) and \\(e^{-x^2}>0\\), so the integrand is negative and the integral is below zero.",
+              "work": "\\(\\left(x^2-4\\right)e^{-x^2}<0\\ \\text{ for }-1\\le x\\le1\\ \\Rightarrow\\ \\text{integral}<0\\)"
+            },
+            {
+              "explain": "So only C is greater than zero.",
+              "work": "\\(A=0,\\quad B=0,\\quad C>0,\\quad D<0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B are odd functions, so their integrals are exactly 0, not greater than 0.\nD is even but negative everywhere on the interval, so its integral is negative."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "9"
+          },
+          "keyPoints": [
+            {
+              "text": "greater than zero",
+              "note": "Test f(−x): odd → integral 0; even and positive → integral > 0."
+            }
+          ],
+          "options": [
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\dfrac{1+\\cos x}{x^3}\\,dx\\)",
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{3}}^{\\frac{\\pi}{3}}\\sin^{-1}\\left(x^5\\right)dx\\)",
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx\\)",
+            "\\(\\displaystyle\\int_{-1}^{1}\\left(x^2-4\\right)e^{-x^2}\\,dx\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\displaystyle\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx\\)"
         }
       ]
     },

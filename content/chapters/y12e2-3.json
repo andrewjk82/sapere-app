@@ -2458,6 +2458,304 @@
           ],
           "answer": 3,
           "solution": "\\(p=2,\\ q=26\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Let \\(P\\) be a polynomial with real coefficients. If \\(P(\\overline{z})=2-i\\), what is the value of \\(P(z)\\)?",
+          "hint": "For a polynomial with real coefficients, taking the conjugate of the input gives the conjugate of the output: \\(P(\\overline{z})=\\overline{P(z)}\\).",
+          "steps": [
+            {
+              "explain": "Write the polynomial in general form with real coefficients \\(a_0,a_1,\\ldots,a_n\\).",
+              "work": "\\(P(z)=a_nz^n+a_{n-1}z^{n-1}+\\cdots+a_1z+a_0,\\qquad a_i\\in\\mathbb{R}\\)"
+            },
+            {
+              "explain": "Use two facts about conjugates: \\(\\overline{z^k}=\\left(\\overline{z}\\right)^k\\) and \\(\\overline{a}=a\\) for real \\(a\\). Take the conjugate of \\(P(z)\\) term by term.",
+              "work": "\\(\\overline{P(z)}=a_n\\left(\\overline{z}\\right)^n+a_{n-1}\\left(\\overline{z}\\right)^{n-1}+\\cdots+a_1\\overline{z}+a_0\\)"
+            },
+            {
+              "explain": "The right-hand side is exactly \\(P(\\overline{z})\\).",
+              "work": "\\(\\overline{P(z)}=P(\\overline{z})\\)"
+            },
+            {
+              "explain": "Put in the given value and take the conjugate of both sides.",
+              "work": "\\(\\overline{P(z)}=2-i\\)\n\\(P(z)=\\overline{2-i}=2+i\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is \\(P(\\overline{z})\\) itself, not \\(P(z)\\).\nB and D are \\(1\\mp2i\\): they come from swapping the real and imaginary parts, which has no connection with conjugation."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "10"
+          },
+          "keyPoints": [
+            {
+              "text": "real coefficients",
+              "note": "P(z̄) is the conjugate of P(z), so P(z) = conj(2 − i) = 2 + i."
+            }
+          ],
+          "options": [
+            "\\(2-i\\)",
+            "\\(1-2i\\)",
+            "\\(2+i\\)",
+            "\\(1+2i\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(2+i\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q13ci",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) The polynomial \\(P\\) is given by \\(P(z)=z^4-2z^3+126z^2-242z+605\\).\n\n(i) Given that \\((z-ki)\\) is a factor of \\(P\\), find \\(k\\), where \\(k\\) is a real number.",
+          "hint": "The polynomial has real coefficients, so if \\(ki\\) is a root then so is its conjugate \\(-ki\\). Multiply the two factors, divide it into \\(P\\) (or match coefficients) and use the \\(z\\) terms to find \\(k^2\\).",
+          "steps": [
+            {
+              "explain": "The coefficients of \\(P\\) are real, so non-real roots come in conjugate pairs. If \\(z=ki\\) is a root, then \\(z=-ki\\) is also a root, so \\((z+ki)\\) is also a factor.",
+              "work": "\\((z-ki)(z+ki)=z^2-k^2i^2=z^2+k^2\\)"
+            },
+            {
+              "explain": "So \\(z^2+k^2\\) divides \\(P\\). Write the quotient as a quadratic with unknown coefficients \\(p\\) and \\(q\\) and expand.",
+              "work": "\\(P(z)=\\left(z^2+k^2\\right)\\left(z^2+pz+q\\right)\\)\n\\(=z^4+pz^3+\\left(q+k^2\\right)z^2+k^2pz+k^2q\\)"
+            },
+            {
+              "explain": "Match the coefficients of \\(z^3\\) and \\(z\\) with \\(-2\\) and \\(-242\\).",
+              "work": "\\(z^3:\\quad p=-2\\)\n\\(z:\\quad k^2p=-242\\ \\Rightarrow\\ k^2(-2)=-242\\ \\Rightarrow\\ k^2=121\\)"
+            },
+            {
+              "explain": "Solve for \\(k\\) (real).",
+              "work": "\\(k=\\pm11\\)"
+            },
+            {
+              "explain": "Check with the other coefficients: \\(z^2\\): \\(q+k^2=126\\) gives \\(q=126-121=5\\); the constant term: \\(k^2q=121\\times5=605\\) ✓.",
+              "work": "\\(q=5,\\qquad k^2q=605\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(k=\\pm5\\): \\(q=5\\) is the constant of the other quadratic, not \\(k\\).\nC, \\(k=\\pm\\sqrt{5}\\): \\(k^2=5\\) would give \\(k^2p=-10\\ne-242\\).\nD, \\(k=\\pm121\\): this is \\(k^2\\), not \\(k\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "13ci"
+          },
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Real coefficients: if ki is a root, so is −ki. The factor z² + k² divides P; match the coefficient of z."
+            }
+          ],
+          "options": [
+            "\\(k=\\pm5\\)",
+            "\\(k=\\pm11\\)",
+            "\\(k=\\pm\\sqrt{5}\\)",
+            "\\(k=\\pm121\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(k=\\pm11\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q13cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) The polynomial \\(P\\) is given by \\(P(z)=z^4-2z^3+126z^2-242z+605\\).\n\n(ii) Hence, or otherwise, state all the zeroes of \\(P\\) in cartesian form.",
+          "hint": "From part (i), \\(P(z)\\) has the factor \\(z^2+121\\) and the other factor was \\(z^2-2z+5\\). Solve each quadratic with the quadratic formula (or complete the square).",
+          "steps": [
+            {
+              "explain": "From part (i) with \\(k^2=121\\), \\(p=-2\\), \\(q=5\\), the polynomial factorises into two quadratics.",
+              "work": "\\(P(z)=\\left(z^2+121\\right)\\left(z^2-2z+5\\right)\\)"
+            },
+            {
+              "explain": "Zeros of the first factor: \\(z^2+121=0\\) gives \\(z^2=-121\\).",
+              "work": "\\(z=\\pm\\sqrt{-121}=\\pm11i\\)"
+            },
+            {
+              "explain": "Zeros of the second factor: use the quadratic formula \\(z=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\) with \\(a=1,\\ b=-2,\\ c=5\\).",
+              "work": "\\(z=\\dfrac{2\\pm\\sqrt{(-2)^2-4(1)(5)}}{2}=\\dfrac{2\\pm\\sqrt{-16}}{2}\\)\n\\(=\\dfrac{2\\pm4i}{2}=1\\pm2i\\)"
+            },
+            {
+              "explain": "List all four zeroes in cartesian form \\(x+iy\\). They are plotted on the Argand diagram (the vertical scale is compressed): two conjugate pairs.",
+              "work": "\\(z=1+2i,\\quad1-2i,\\quad11i,\\quad-11i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 245\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"125.0\" x2=\"244.4\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"250.0,125.0 243.0,127.8 243.0,122.2\" fill=\"#475569\"/><line x1=\"130.0\" y1=\"237.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#475569\"/><text x=\"240.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"148.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"104.0\" x2=\"175.0\" y2=\"114.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"114.0\" x2=\"175.0\" y2=\"104.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"105.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + 2i</text><line x1=\"170.0\" y1=\"109.0\" x2=\"170.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"165.0\" y1=\"136.0\" x2=\"175.0\" y2=\"146.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"146.0\" x2=\"175.0\" y2=\"136.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"146.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − 2i</text><line x1=\"170.0\" y1=\"141.0\" x2=\"170.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"125.0\" y1=\"32.0\" x2=\"135.0\" y2=\"42.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"42.0\" x2=\"135.0\" y2=\"32.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"33.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11i</text><line x1=\"125.0\" y1=\"208.0\" x2=\"135.0\" y2=\"218.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"218.0\" x2=\"135.0\" y2=\"208.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"218.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−11i</text></svg>"
+              }
+            },
+            {
+              "explain": "Check one: \\(z=11i\\) gives \\(z^2=-121\\) so \\(z^2+121=0\\) and \\(P(11i)=0\\) ✓.",
+              "work": "\\(P(11i)=(11i)^4-2(11i)^3+126(11i)^2-242(11i)+605\\)\n\\(=14641+2662i-15246-2662i+605=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has \\(-1\\pm2i\\): the sign of \\(-2z\\) was reversed in the quadratic formula.\nB has real zeroes \\(\\pm11\\): \\(z^2+121=0\\) has no real solutions.\nC has \\(1\\pm4i\\): the \\(\\sqrt{-16}=4i\\) was not divided by 2."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "13cii"
+          },
+          "keyPoints": [
+            {
+              "text": "state all the zeroes",
+              "note": "The factor z² + 121 gives ±11i; the factor z² − 2z + 5 gives 1 ± 2i."
+            }
+          ],
+          "options": [
+            "\\(-1\\pm2i,\\ \\pm11i\\)",
+            "\\(1\\pm2i,\\ \\pm11\\)",
+            "\\(1\\pm4i,\\ \\pm11i\\)",
+            "\\(1\\pm2i,\\ \\pm11i\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(1\\pm2i,\\ \\pm11i\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q16cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) The distinct complex numbers \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\) represent the vertices of an equilateral triangle in an Argand diagram, in order.\n\n(ii) Show that the roots of the equation\n\n\\(z^3+az^2+bz+c=0\\)  (1)\n\nrepresent the vertices of an equilateral triangle if \\(a^2=3b\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"130.0,185.0 310.0,185.0 220.0,29.1\" fill=\"#2563eb\" fill-opacity=\"0.06\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"130.0\" cy=\"185.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"185.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"29.1\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"191.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"324.0\" y=\"191.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"220.0\" y=\"17.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text></svg>"
+          },
+          "hint": "Use the sum and product of roots of a cubic. First show that \\(a^2=3b\\) makes the expression from part (i) equal to zero. Then work backwards: show that this expression being zero forces the three sides to have the same length.",
+          "steps": [
+            {
+              "explain": "Let the roots of equation (1) be \\(\\alpha,\\beta,\\gamma\\). For a cubic \\(z^3+az^2+bz+c=0\\) the sum of the roots and the sum of the products of pairs of roots are given by:",
+              "work": "\\(\\alpha+\\beta+\\gamma=-a\\)\n\\(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma=b\\)"
+            },
+            {
+              "explain": "Express \\(\\alpha^2+\\beta^2+\\gamma^2\\) using these: square the sum of the roots.",
+              "work": "\\((\\alpha+\\beta+\\gamma)^2=\\alpha^2+\\beta^2+\\gamma^2+2\\left(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma\\right)\\)\n\\(a^2=\\alpha^2+\\beta^2+\\gamma^2+2b\\ \\Rightarrow\\ \\alpha^2+\\beta^2+\\gamma^2=a^2-2b\\)"
+            },
+            {
+              "explain": "Now find the expression from part (i), which we call \\(E\\).",
+              "work": "\\(E=\\alpha^2+\\beta^2+\\gamma^2-\\left(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma\\right)=a^2-2b-b=a^2-3b\\)"
+            },
+            {
+              "explain": "We are given \\(a^2=3b\\), so \\(E=0\\). We must now show that this forces the roots to be the vertices of an equilateral triangle (the converse of part (i)).",
+              "work": "\\(E=a^2-3b=0\\)"
+            },
+            {
+              "explain": "Describe the sides as vectors: \\(u=\\beta-\\alpha\\) and \\(v=\\gamma-\\beta\\) (so \\(\\gamma-\\alpha=u+v\\)). From the previous part, \\(E=\\dfrac{1}{2}\\left[u^2+v^2+(u+v)^2\\right]\\). Expand: \\((u+v)^2=u^2+2uv+v^2\\).",
+              "work": "\\(E=\\dfrac{1}{2}\\left[2u^2+2v^2+2uv\\right]=u^2+uv+v^2\\)\n\\(u^2+uv+v^2=0\\)"
+            },
+            {
+              "explain": "The roots are distinct (they are the vertices of a triangle), so \\(u\\neq0\\) and we can divide by \\(u^2\\). Let \\(t=\\dfrac{v}{u}\\).",
+              "work": "\\(t^2+t+1=0\\)\n\\(t=\\dfrac{-1\\pm i\\sqrt{3}}{2}=e^{\\pm\\frac{2i\\pi}{3}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"130.0,185.0 310.0,185.0 220.0,29.1\" fill=\"#2563eb\" fill-opacity=\"0.06\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"130.0\" y1=\"185.0\" x2=\"301.2\" y2=\"185.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"310.0,185.0 299.0,189.4 299.0,180.6\" fill=\"#2563eb\"/><line x1=\"310.0\" y1=\"185.0\" x2=\"224.4\" y2=\"36.7\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"220.0,29.1 229.3,36.4 221.7,40.8\" fill=\"#16a34a\"/><line x1=\"220.0\" y1=\"29.1\" x2=\"134.4\" y2=\"177.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"130.0,185.0 131.7,173.3 139.3,177.7\" fill=\"#dc2626\"/><text x=\"220.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u = β − α</text><text x=\"299.0\" y=\"109.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = γ − β</text><text x=\"141.0\" y=\"109.1\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α − γ = −(u + v)</text><text x=\"118.0\" y=\"191.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"324.0\" y=\"191.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"220.0\" y=\"17.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text></svg>"
+              }
+            },
+            {
+              "explain": "Both solutions have modulus 1: \\(|t|=\\sqrt{\\dfrac{1}{4}+\\dfrac{3}{4}}=1\\). So \\(|v|=|t||u|=|u|\\): the sides \\(\\alpha\\beta\\) and \\(\\beta\\gamma\\) have the same length.",
+              "work": "\\(|v|=|t|\\,|u|=|u|\\)"
+            },
+            {
+              "explain": "The third side: \\(\\gamma-\\alpha=u+v=u(1+t)\\). Use \\(1+t=-t^2\\) (from \\(t^2+t+1=0\\)) and \\(|t|=1\\).",
+              "work": "\\(|\\gamma-\\alpha|=|u|\\,|1+t|=|u|\\,\\left|-t^2\\right|=|u|\\,|t|^2=|u|\\)"
+            },
+            {
+              "explain": "All three sides have the same length \\(|u|\\), and this is not zero. So the triangle with these vertices is equilateral.",
+              "work": "\\(|\\beta-\\alpha|=|\\gamma-\\beta|=|\\gamma-\\alpha|=|u|>0\\)"
+            },
+            {
+              "explain": "Conclusion: if \\(a^2=3b\\), the three roots of \\(z^3+az^2+bz+c=0\\) are the vertices of an equilateral triangle.",
+              "work": "\\(a^2=3b\\ \\Rightarrow\\ \\text{the roots form an equilateral triangle}\\quad\\text{as required.}\\)"
+            },
+            {
+              "explain": "Note (a check): if the three roots were equal, \\(u=v=0\\) and the triangle would shrink to a point, for example \\((z-1)^3=z^3-3z^2+3z-1\\) has \\(a^2=3b\\). The question says the roots are the vertices of a triangle, so the roots are distinct.",
+              "work": "\\(u=0\\ \\Rightarrow\\ v=0\\ \\text{(all roots equal; not a triangle)}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "16cii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the roots",
+              "note": "Sum of roots = −a and sum of pair products = b give E = a² − 3b; E = u² + uv + v² = 0 gives v/u = ω so all sides are equal."
+            }
+          ],
+          "answer": "Roots \\(\\alpha,\\beta,\\gamma\\): \\(\\alpha+\\beta+\\gamma=-a\\) and \\(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma=b\\), so \\(\\alpha^2+\\beta^2+\\gamma^2-\\left(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma\\right)=a^2-3b=0\\). With the side vectors \\(u\\) and \\(v\\) this means \\(u^2+uv+v^2=0\\), so \\(\\dfrac{v}{u}=\\omega\\) and the three sides have equal length.",
+          "solution": "Roots \\(\\alpha,\\beta,\\gamma\\): \\(\\alpha+\\beta+\\gamma=-a\\) and \\(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma=b\\), so \\(\\alpha^2+\\beta^2+\\gamma^2-\\left(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma\\right)=a^2-3b=0\\). With the side vectors \\(u\\) and \\(v\\) this means \\(u^2+uv+v^2=0\\), so \\(\\dfrac{v}{u}=\\omega\\) and the three sides have equal length.",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q16ciii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) The distinct complex numbers \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\) represent the vertices of an equilateral triangle in an Argand diagram, in order.\n\nEquation (1) is \\(z^3+az^2+bz+c=0\\).\n\n(iii) Let \\(z=pw+q\\), where \\(p\\) and \\(q\\) are complex numbers (\\(p\\neq0\\)).\nUsing \\(z=pw+q\\) transforms equation (1) to\n\n\\(w^3+Aw^2+Bw+C=0\\).  (2)  (Do NOT prove this)\n\nShow that if the roots of the equation (1) represent the vertices of an equilateral triangle, then the roots of equation (2) also represent the vertices of an equilateral triangle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"130.0,185.0 310.0,185.0 220.0,29.1\" fill=\"#2563eb\" fill-opacity=\"0.06\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"130.0\" cy=\"185.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"185.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"29.1\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"191.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"324.0\" y=\"191.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"220.0\" y=\"17.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text></svg>"
+          },
+          "hint": "Use \\(z=pw+q\\) backwards: write \\(w\\) in terms of \\(z\\). Then look at the distance between two roots of (2) and compare with the distance between the matching roots of (1).",
+          "steps": [
+            {
+              "explain": "Let the roots of equation (1) be \\(z_1,z_2,z_3\\). By the assumption they are the vertices of an equilateral triangle, so all three side lengths are equal and non-zero.",
+              "work": "\\(\\left|z_1-z_2\\right|=\\left|z_2-z_3\\right|=\\left|z_3-z_1\\right|=s>0\\)"
+            },
+            {
+              "explain": "Find the roots of equation (2). The substitution \\(z=pw+q\\) turns (1) into (2), so \\(w\\) is a root of (2) exactly when \\(z=pw+q\\) is a root of (1). Solve \\(z=pw+q\\) for \\(w\\) (we can divide by \\(p\\) since \\(p\\neq0\\)).",
+              "work": "\\(w=\\dfrac{z-q}{p}\\)\nSo the roots of (2) are \\(w_k=\\dfrac{z_k-q}{p}\\) for \\(k=1,2,3\\)."
+            },
+            {
+              "explain": "Find a side of the new triangle: subtract two of the new roots. The \\(q\\) cancels.",
+              "work": "\\(w_1-w_2=\\dfrac{z_1-q}{p}-\\dfrac{z_2-q}{p}=\\dfrac{z_1-z_2}{p}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"36.0,168.0 146.0,168.0 91.0,72.7\" fill=\"#2563eb\" fill-opacity=\"0.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon points=\"275.8,146.0 339.0,120.5 285.2,78.5\" fill=\"#16a34a\" fill-opacity=\"0.12\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"36.0\" cy=\"168.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"20.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₁</text><circle cx=\"146.0\" cy=\"168.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"162.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₂</text><circle cx=\"91.0\" cy=\"72.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"91.0\" y=\"60.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₃</text><circle cx=\"275.8\" cy=\"146.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w₁</text><circle cx=\"339.0\" cy=\"120.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"355.0\" y=\"122.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w₂</text><circle cx=\"285.2\" cy=\"78.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"285.2\" y=\"66.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w₃</text><text x=\"91.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">side s</text><text x=\"306.0\" y=\"187.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">side s ÷ |p|</text><line x1=\"176.0\" y1=\"70.0\" x2=\"217.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"224.0,70.0 216.0,73.2 216.0,66.8\" fill=\"#475569\"/><text x=\"200.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z → w</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the modulus. The modulus of a quotient is the quotient of the moduli.",
+              "work": "\\(\\left|w_1-w_2\\right|=\\dfrac{\\left|z_1-z_2\\right|}{|p|}=\\dfrac{s}{|p|}\\)"
+            },
+            {
+              "explain": "The same working for the other two sides.",
+              "work": "\\(\\left|w_2-w_3\\right|=\\dfrac{\\left|z_2-z_3\\right|}{|p|}=\\dfrac{s}{|p|}\\)\n\\(\\left|w_3-w_1\\right|=\\dfrac{\\left|z_3-z_1\\right|}{|p|}=\\dfrac{s}{|p|}\\)"
+            },
+            {
+              "explain": "All three sides of the new triangle are equal, and the common length \\(\\dfrac{s}{|p|}\\) is greater than 0 (so the roots of (2) are distinct). Geometrically, \\(w=\\dfrac{z-q}{p}\\) is a rotation by \\(-\\arg p\\), a scaling by \\(\\dfrac{1}{|p|}\\) and a translation, and these keep a triangle equilateral.",
+              "work": "\\(\\left|w_1-w_2\\right|=\\left|w_2-w_3\\right|=\\left|w_3-w_1\\right|=\\dfrac{s}{|p|}>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"36.0,168.0 146.0,168.0 91.0,72.7\" fill=\"#2563eb\" fill-opacity=\"0.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon points=\"275.8,146.0 339.0,120.5 285.2,78.5\" fill=\"#16a34a\" fill-opacity=\"0.12\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"36.0\" cy=\"168.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"20.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₁</text><circle cx=\"146.0\" cy=\"168.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"162.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₂</text><circle cx=\"91.0\" cy=\"72.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"91.0\" y=\"60.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₃</text><circle cx=\"275.8\" cy=\"146.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w₁</text><circle cx=\"339.0\" cy=\"120.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"355.0\" y=\"122.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w₂</text><circle cx=\"285.2\" cy=\"78.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"285.2\" y=\"66.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w₃</text><text x=\"91.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">side s</text><text x=\"306.0\" y=\"187.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">side s ÷ |p|</text><line x1=\"176.0\" y1=\"70.0\" x2=\"217.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"224.0,70.0 216.0,73.2 216.0,66.8\" fill=\"#475569\"/><text x=\"200.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z → w</text></svg>"
+              }
+            },
+            {
+              "explain": "Conclusion: the roots of equation (2) represent the vertices of an equilateral triangle.",
+              "work": "\\(\\text{roots of (2) are the vertices of an equilateral triangle}\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "16ciii"
+          },
+          "keyPoints": [
+            {
+              "text": "equilateral triangle",
+              "note": "\\(w=\\dfrac{z-q}{p}\\), so every side length is divided by \\(|p|\\) and stays equal."
+            }
+          ],
+          "answer": "If \\(z_1,z_2,z_3\\) are the roots of (1) then the roots of (2) are \\(w_k=\\dfrac{z_k-q}{p}\\). Then \\(w_j-w_k=\\dfrac{z_j-z_k}{p}\\), so every side is divided by \\(|p|\\): equal sides stay equal and non-zero.",
+          "solution": "If \\(z_1,z_2,z_3\\) are the roots of (1) then the roots of (2) are \\(w_k=\\dfrac{z_k-q}{p}\\). Then \\(w_j-w_k=\\dfrac{z_j-z_k}{p}\\), so every side is divided by \\(|p|\\): equal sides stay equal and non-zero.",
+          "manual": true
         }
       ]
     },
@@ -10902,6 +11200,129 @@
           ],
           "answer": 3,
           "solution": "\\(5\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q11ciii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) Let \\(z^2=4+4i\\).\n\n(iii) If \\(iz\\) is a solution to \\(x^n+k=0\\), where \\(k\\) and \\(n\\) are positive integers, find a possible value of \\(n\\).",
+          "hint": "If \\(iz\\) is a solution then \\((iz)^n=-k\\), a negative real number. Put \\(iz\\) into modulus-argument form and look for which \\(n\\) makes the argument of \\((iz)^n\\) equal to \\(\\pi\\) (plus whole turns).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=iz\\) into \\(x^n+k=0\\) and rearrange. So \\((iz)^n\\) must be a negative real number.",
+              "work": "\\((iz)^n+k=0\\ \\Rightarrow\\ (iz)^n=-k<0\\)"
+            },
+            {
+              "explain": "Find the argument of \\(z\\). We know \\(z^2=4+4i\\) has argument \\(\\dfrac{\\pi}{4}\\) (first quadrant), so \\(z\\) has half of it: \\(\\arg z=\\dfrac{\\pi}{8}\\) (the other square root \\(-z\\) gives the same powers for even \\(n\\)).",
+              "work": "\\(\\arg(z^2)=\\dfrac{\\pi}{4}\\ \\Rightarrow\\ \\arg(z)=\\dfrac{\\pi}{8}\\)"
+            },
+            {
+              "explain": "Multiplying by \\(i\\) adds \\(\\dfrac{\\pi}{2}\\) to the argument.",
+              "work": "\\(\\arg(iz)=\\dfrac{\\pi}{2}+\\dfrac{\\pi}{8}=\\dfrac{5\\pi}{8}\\)"
+            },
+            {
+              "explain": "By de Moivre's theorem the argument of \\((iz)^n\\) is \\(n\\times\\dfrac{5\\pi}{8}\\). We need it to equal \\(\\pi\\) plus a whole number of full turns \\(2\\pi\\), i.e. an odd multiple of \\(\\pi\\).",
+              "work": "\\(\\dfrac{5n\\pi}{8}=(2m+1)\\pi\\ \\Rightarrow\\ 5n=8(2m+1)\\)"
+            },
+            {
+              "explain": "Because 5 and 8 have no common factor, \\(n\\) must be a multiple of 8 and \\(n\\div8\\) must be odd. The smallest such value is \\(n=8\\).",
+              "work": "\\(n=8,\\ 24,\\ 40,\\ \\ldots\\)"
+            },
+            {
+              "explain": "Check \\(n=8\\): \\((iz)^8=i^8z^8=z^8\\) because \\(i^8=1\\). Then \\(z^8=\\left(z^2\\right)^4=(4+4i)^4\\).",
+              "work": "\\((4+4i)^2=16+32i-16=32i\\)\n\\((4+4i)^4=(32i)^2=-1024\\)"
+            },
+            {
+              "explain": "So \\((iz)^8=-1024\\) and \\(x^8+1024=0\\) has the solution \\(x=iz\\) (here \\(k=1024\\)).",
+              "work": "\\(n=8\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "n = 4: \\((iz)^4=z^4=(4+4i)^2=32i\\), not a real number.\nn = 16: \\((iz)^{16}=z^{16}=(32i)^4=32^4>0\\): positive, so \\(k\\) would be negative.\nn = 32: \\((iz)^{32}=(32i)^8=32^8>0\\): positive again."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "11ciii"
+          },
+          "keyPoints": [
+            {
+              "text": "find a possible value",
+              "note": "\\((iz)^n\\) must be negative real: \\(\\arg(iz)=\\dfrac{5\\pi}{8}\\), so \\(\\dfrac{5n\\pi}{8}\\) must be an odd multiple of \\(\\pi\\)."
+            }
+          ],
+          "options": [
+            "\\(4\\)",
+            "\\(8\\)",
+            "\\(16\\)",
+            "\\(32\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(8\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q16a",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(a) Show that there exist complex numbers \\(z\\) and \\(w\\), such \\(\\dfrac{1}{z}+\\dfrac{1}{w}=\\dfrac{1}{z+w}\\),\nwhere \\(z,\\ w\\neq0\\).",
+          "hint": "Combine the left side into one fraction, then cross-multiply. You get a quadratic relation between \\(z\\) and \\(w\\). Divide by \\(w^2\\) and solve for the ratio \\(\\dfrac{z}{w}\\). There is no real solution, but there is a complex one.",
+          "steps": [
+            {
+              "explain": "We must find at least one pair \\(z,w\\) (both non-zero complex numbers) that works. First turn the equation into a simpler form: add the fractions on the left over a common denominator.",
+              "work": "\\(\\dfrac{1}{z}+\\dfrac{1}{w}=\\dfrac{w+z}{zw}\\)\nSo the equation becomes \\(\\dfrac{z+w}{zw}=\\dfrac{1}{z+w}\\)"
+            },
+            {
+              "explain": "Cross-multiply (we need \\(z+w\\neq0\\) for the right side to exist, and it is non-zero for the solution we will find).",
+              "work": "\\((z+w)^2=zw\\)"
+            },
+            {
+              "explain": "Expand the left side and move everything to one side.",
+              "work": "\\(z^2+2zw+w^2=zw\\)\n\\(z^2+zw+w^2=0\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Divide by \\(w^2\\) (allowed, since \\(w\\neq0\\)) and let \\(t=\\dfrac{z}{w}\\).",
+              "work": "\\(\\left(\\dfrac{z}{w}\\right)^2+\\dfrac{z}{w}+1=0\\)\n\\(t^2+t+1=0\\)"
+            },
+            {
+              "explain": "Solve this quadratic with the quadratic formula. The discriminant is \\(1^2-4=-3<0\\), so \\(t\\) is not real, but it is a complex number.",
+              "work": "\\(t=\\dfrac{-1\\pm\\sqrt{-3}}{2}=\\dfrac{-1\\pm i\\sqrt{3}}{2}\\)"
+            },
+            {
+              "explain": "Choose the simplest pair: \\(w=1\\) and \\(z=t=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\). Both are non-zero. Check that the original equation holds.",
+              "work": "\\(z+w=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\)"
+            },
+            {
+              "explain": "Compute each side. Write \\(z=e^{\\frac{2i\\pi}{3}}\\) (modulus 1, argument \\(120^\\circ\\)) and \\(z+w=e^{\\frac{i\\pi}{3}}\\) (modulus 1, argument \\(60^\\circ\\)). The reciprocal of a complex number with modulus 1 is its conjugate.",
+              "work": "\\(\\dfrac{1}{z}=e^{-\\frac{2i\\pi}{3}}=-\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i\\)\n\\(\\dfrac{1}{w}=1\\)\n\\(\\dfrac{1}{z+w}=e^{-\\frac{i\\pi}{3}}=\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i\\)"
+            },
+            {
+              "explain": "Left side: add the first two.",
+              "work": "\\(\\dfrac{1}{z}+\\dfrac{1}{w}=-\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i+1=\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i=\\dfrac{1}{z+w}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Conclusion: complex numbers such as \\(z=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\) and \\(w=1\\) (more generally \\(\\dfrac{z}{w}=\\dfrac{-1\\pm i\\sqrt{3}}{2}\\)) exist. So the statement is true.",
+              "work": "\\(z=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i,\\quad w=1\\ \\text{ satisfy }\\ \\dfrac{1}{z}+\\dfrac{1}{w}=\\dfrac{1}{z+w}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "16a"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that there exist",
+              "note": "To show something exists, find an example: reduce to \\(z^2+zw+w^2=0\\), solve for \\(\\dfrac{z}{w}\\), choose \\(w=1\\) and check."
+            }
+          ],
+          "answer": "Take \\(z=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\) and \\(w=1\\). Then \\(z+w=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i=e^{\\frac{i\\pi}{3}}\\) and \\(\\dfrac{1}{z}+\\dfrac{1}{w}=e^{-\\frac{2i\\pi}{3}}+1=\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i=\\dfrac{1}{z+w}\\). In general any \\(z,w\\) with \\(z^2+zw+w^2=0\\) works.",
+          "solution": "Take \\(z=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\) and \\(w=1\\). Then \\(z+w=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i=e^{\\frac{i\\pi}{3}}\\) and \\(\\dfrac{1}{z}+\\dfrac{1}{w}=e^{-\\frac{2i\\pi}{3}}+1=\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i=\\dfrac{1}{z+w}\\). In general any \\(z,w\\) with \\(z^2+zw+w^2=0\\) works.",
+          "manual": true
         }
       ]
     },

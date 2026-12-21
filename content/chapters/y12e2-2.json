@@ -13024,6 +13024,151 @@
           "answer": "For even \\(n\\) write \\(n=2k\\), \\(k\\ge1\\). Base \\(k=1\\): \\(4^3+6^2=64+36=100\\). Assume \\(4^{2k+1}+6^{2k}=10M\\). Then \\(4^{2k+3}+6^{2k+2}=16\\times4^{2k+1}+36\\times6^{2k}=16\\left(4^{2k+1}+6^{2k}\\right)+20\\times6^{2k}=10\\left(16M+2\\times6^{2k}\\right)\\), divisible by 10. By induction true for all positive even \\(n\\).",
           "solution": "For even \\(n\\) write \\(n=2k\\), \\(k\\ge1\\). Base \\(k=1\\): \\(4^3+6^2=64+36=100\\). Assume \\(4^{2k+1}+6^{2k}=10M\\). Then \\(4^{2k+3}+6^{2k+2}=16\\times4^{2k+1}+36\\times6^{2k}=16\\left(4^{2k+1}+6^{2k}\\right)+20\\times6^{2k}=10\\left(16M+2\\times6^{2k}\\right)\\), divisible by 10. By induction true for all positive even \\(n\\).",
           "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q14b",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) Using mathematical induction, prove that \\(1+\\dfrac{1}{2}+\\ldots+\\dfrac{1}{n}>\\dfrac{2n}{n+1}\\), for \\(n\\ge2\\) and \\(n\\) is an integer.",
+          "hint": "In the inductive step add \\(\\dfrac{1}{k+1}\\) to both sides of the assumption. Then show that the result is bigger than \\(\\dfrac{2(k+1)}{k+2}\\) by working out the difference of the two fractions and showing it is positive.",
+          "steps": [
+            {
+              "explain": "Let \\(P(n)\\) be the statement \\(1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{n}>\\dfrac{2n}{n+1}\\). Step 1, the base case: the first value is \\(n=2\\) (the statement is for \\(n\\ge2\\)).",
+              "work": "\\(\\text{LHS}=1+\\dfrac{1}{2}=\\dfrac{3}{2}\\)\n\\(\\text{RHS}=\\dfrac{2(2)}{2+1}=\\dfrac{4}{3}\\)\n\\(\\dfrac{3}{2}=\\dfrac{9}{6}>\\dfrac{8}{6}=\\dfrac{4}{3}\\ \\Rightarrow\\ P(2)\\text{ is true}\\)"
+            },
+            {
+              "explain": "Step 2, the assumption: assume \\(P(k)\\) is true for some integer \\(k\\ge2\\).",
+              "work": "\\(1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{k}>\\dfrac{2k}{k+1}\\qquad(\\ast)\\)"
+            },
+            {
+              "explain": "Step 3, the inductive step. Write down what we must prove: \\(P(k+1)\\) (replace \\(n\\) by \\(k+1\\)).",
+              "work": "\\(\\text{Prove: }1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{k}+\\dfrac{1}{k+1}>\\dfrac{2(k+1)}{k+2}\\)"
+            },
+            {
+              "explain": "Start with the left side of \\(P(k+1)\\) and use the assumption \\((\\ast)\\) on the first \\(k\\) terms. We keep the extra term \\(\\dfrac{1}{k+1}\\) and add it to both sides.",
+              "work": "\\(\\text{LHS}=\\left(1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{k}\\right)+\\dfrac{1}{k+1}\\)\n\\(>\\dfrac{2k}{k+1}+\\dfrac{1}{k+1}=\\dfrac{2k+1}{k+1}\\)"
+            },
+            {
+              "explain": "We need to show that \\(\\dfrac{2k+1}{k+1}\\) is at least \\(\\dfrac{2(k+1)}{k+2}\\). Put both fractions over the common denominator \\((k+1)(k+2)\\) and subtract. Do not assume the result: look at the difference.",
+              "work": "\\(\\dfrac{2k+1}{k+1}-\\dfrac{2k+2}{k+2}=\\dfrac{(2k+1)(k+2)-(2k+2)(k+1)}{(k+1)(k+2)}\\)"
+            },
+            {
+              "explain": "Expand the two products in the numerator.",
+              "work": "\\((2k+1)(k+2)=2k^2+5k+2\\)\n\\((2k+2)(k+1)=2k^2+4k+2\\)\n\\(\\text{numerator}=2k^2+5k+2-2k^2-4k-2=k\\)"
+            },
+            {
+              "explain": "The difference is \\(\\dfrac{k}{(k+1)(k+2)}\\), which is positive for \\(k\\ge2\\) (all of \\(k,\\ k+1,\\ k+2\\) are positive). So the first fraction is larger.",
+              "work": "\\(\\dfrac{2k+1}{k+1}-\\dfrac{2(k+1)}{k+2}=\\dfrac{k}{(k+1)(k+2)}>0\\ \\Rightarrow\\ \\dfrac{2k+1}{k+1}>\\dfrac{2(k+1)}{k+2}\\)"
+            },
+            {
+              "explain": "Join the two inequalities: LHS \\(>\\dfrac{2k+1}{k+1}>\\dfrac{2(k+1)}{k+2}\\) so \\(P(k+1)\\) is true.",
+              "work": "\\(1+\\cdots+\\dfrac{1}{k+1}>\\dfrac{2k+1}{k+1}>\\dfrac{2(k+1)}{k+2}\\)"
+            },
+            {
+              "explain": "Step 4, the conclusion: \\(P(2)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\) for all integers \\(k\\ge2\\). By mathematical induction \\(P(n)\\) is true for all integers \\(n\\ge2\\).",
+              "work": "\\(1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{n}>\\dfrac{2n}{n+1}\\ \\text{ for all integers }n\\ge2\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "14b"
+          },
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Base case \\(n=2\\), assume \\(P(k)\\), add \\(\\dfrac{1}{k+1}\\) and show the difference from the target is positive."
+            }
+          ],
+          "answer": "True for \\(n=2\\): \\(\\text{LHS}=\\dfrac{3}{2}>\\dfrac{4}{3}=\\text{RHS}\\). If true for \\(n=k\\) then \\(\\text{LHS}_{k+1}>\\dfrac{2k}{k+1}+\\dfrac{1}{k+1}=\\dfrac{2k+1}{k+1}\\) and \\(\\dfrac{2k+1}{k+1}-\\dfrac{2(k+1)}{k+2}=\\dfrac{k}{(k+1)(k+2)}>0\\), so it is true for \\(n=k+1\\). By induction it is true for all \\(n\\ge2\\).",
+          "solution": "True for \\(n=2\\): \\(\\text{LHS}=\\dfrac{3}{2}>\\dfrac{4}{3}=\\text{RHS}\\). If true for \\(n=k\\) then \\(\\text{LHS}_{k+1}>\\dfrac{2k}{k+1}+\\dfrac{1}{k+1}=\\dfrac{2k+1}{k+1}\\) and \\(\\dfrac{2k+1}{k+1}-\\dfrac{2(k+1)}{k+2}=\\dfrac{k}{(k+1)(k+2)}>0\\), so it is true for \\(n=k+1\\). By induction it is true for all \\(n\\ge2\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15a",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(a) A triomino is an L-shaped tile made up of 3 one by one square tiles as shown below.\nUse induction to prove that triominoes may be placed on a \\(2^n\\) by \\(2^n\\) square board in such a way that there is only ever a single one by one square left uncovered.\nThe triominoes may not overlap.\nHint: consider the position of the uncovered square in each inductive step.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 150\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"60.0\" y=\"20.0\" width=\"56\" height=\"56\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"60.0\" y=\"76.0\" width=\"56\" height=\"56\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"116.0\" y=\"76.0\" width=\"56\" height=\"56\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\"/></svg>"
+          },
+          "hint": "Think about what the hint asks: in each step the uncovered square must be allowed to be in any position. Cut the board into four equal quadrants. How can one triomino in the middle make every quadrant look like the smaller problem?",
+          "steps": [
+            {
+              "explain": "State what is to be proved. To make induction work we prove a stronger statement, as the hint suggests, where the uncovered square can be anywhere. Let \\(P(n)\\): a \\(2^n\\times2^n\\) board with any one square left uncovered can be covered exactly by non-overlapping triominoes.",
+              "work": "\\(P(n):\\ \\text{a }2^n\\times2^n\\text{ board minus any one square can be tiled by triominoes}\\)\nThis is stronger than needed: it includes every position of the uncovered square."
+            },
+            {
+              "explain": "Check that the number of squares is reasonable: a board has \\(4^n\\) squares, one is left uncovered and each triomino covers 3, so \\(4^n-1\\) must be divisible by 3.",
+              "work": "\\(4^n-1=(4-1)\\left(4^{n-1}+\\cdots+1\\right)=3\\times(\\text{integer})\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Step 1, the base case \\(n=1\\). The board is \\(2\\times2\\) (4 squares). Leave any one square uncovered (the red cross). The other three squares always form an L-shape, which is exactly one triomino (blue).",
+              "work": "\\(4-1=3\\ \\text{squares}=1\\text{ triomino}\\)\nWhichever of the 4 squares is left out, the rest make an L-shape, so \\(P(1)\\) is true.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"60.0\" y=\"20.0\" width=\"60\" height=\"60\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"20.0\" width=\"60\" height=\"60\" fill=\"#fecaca\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"134.0\" y1=\"34.0\" x2=\"166.0\" y2=\"66.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"34.0\" x2=\"134.0\" y2=\"66.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"60.0\" y=\"80.0\" width=\"60\" height=\"60\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"80.0\" width=\"60\" height=\"60\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"120.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">one triomino + one uncovered square</text></svg>"
+              }
+            },
+            {
+              "explain": "Step 2, the assumption. Assume \\(P(k)\\) is true for some integer \\(k\\ge1\\): every \\(2^k\\times2^k\\) board with any one square uncovered can be tiled by triominoes.",
+              "work": "\\(P(k):\\ \\text{every }2^k\\times2^k\\text{ board minus any one square can be tiled}\\)"
+            },
+            {
+              "explain": "Step 3, the inductive step. We must prove \\(P(k+1)\\) for a board of side \\(2^{k+1}=2\\times2^k\\). Cut this board with a horizontal and a vertical line through the middle into four quadrants, each \\(2^k\\times2^k\\) (purple frames). The uncovered square (red cross) is in one of the four quadrants.",
+              "work": "\\(2^{k+1}\\times2^{k+1}\\ \\longrightarrow\\ \\text{four quadrants of size }2^k\\times2^k\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 236\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fecaca\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"110.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"70.0\" x2=\"90.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"80.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"40\" y=\"100\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"120\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"120\" y=\"100\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><text x=\"120.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">four quadrants; the uncovered</text><text x=\"120.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">square is in one of them</text></svg>"
+              }
+            },
+            {
+              "explain": "Place one triomino in the middle of the board. The four squares at the centre (one corner square of each quadrant) form a \\(2\\times2\\) block. Put the triomino on the three of them that are not in the quadrant containing the uncovered square (green). In the picture the removed square is the inner corner of the top-left quadrant, so the triomino covers the inner corners of the other three quadrants. The triomino is L-shaped, because any three squares of a \\(2\\times2\\) block form an L.",
+              "work": "The central triomino covers exactly one square in each of the 3 quadrants that do not contain the uncovered square.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 236\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fecaca\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"110.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"70.0\" x2=\"90.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"80.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"80.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"40\" y=\"100\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"120\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"120\" y=\"100\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><text x=\"120.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre triomino: one square</text><text x=\"120.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">in each of the other 3 quadrants</text></svg>"
+              }
+            },
+            {
+              "explain": "Now every quadrant has exactly one square already dealt with: the top-left quadrant has the original uncovered square, and each of the other three has one square covered by the central triomino. So each quadrant is a \\(2^k\\times2^k\\) board with one square missing.",
+              "work": "Every quadrant is a \\(2^k\\times2^k\\) board with exactly one square missing.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 236\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fecaca\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"110.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"70.0\" x2=\"90.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"80.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"80.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"120.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"20.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"60.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"100.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"160.0\" y=\"140.0\" width=\"40\" height=\"40\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"40\" y=\"100\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"120\" y=\"20\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><rect x=\"120\" y=\"100\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\"/><text x=\"120.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">each quadrant has exactly one</text><text x=\"120.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">square missing: same problem</text></svg>"
+              }
+            },
+            {
+              "explain": "By the assumption \\(P(k)\\), each of the four quadrants (with that one square removed) can be tiled by triominoes. The tilings of the four quadrants do not overlap, because the quadrants do not overlap and the central triomino only covers the squares that were left out of the quadrants.",
+              "work": "\\(4\\text{ quadrants tiled by }P(k)\\ +\\ 1\\text{ central triomino}\\)"
+            },
+            {
+              "explain": "Together, the whole \\(2^{k+1}\\times2^{k+1}\\) board is covered, except for the original uncovered square. So \\(P(k+1)\\) is true.",
+              "work": "\\(P(k)\\Rightarrow P(k+1)\\)"
+            },
+            {
+              "explain": "Step 4, the conclusion. \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\) for all integers \\(k\\ge1\\). By mathematical induction \\(P(n)\\) is true for all integers \\(n\\ge1\\): triominoes can be placed on a \\(2^n\\times2^n\\) board leaving only a single square uncovered.",
+              "work": "\\(P(n)\\text{ is true for all integers }n\\ge1\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15a"
+          },
+          "keyPoints": [
+            {
+              "text": "Use induction",
+              "note": "Prove the stronger statement 'any one square can be left out'; in the step, cut the board into 4 quadrants and put a triomino in the centre."
+            },
+            {
+              "text": "Hint",
+              "note": "Each quadrant must end up with exactly one square missing so that the assumption applies to it."
+            }
+          ],
+          "answer": "We prove the stronger statement that the single uncovered square can be anywhere on the board. Base case: \\(n=1\\) (a \\(2\\times2\\) board: one triomino covers three squares). Inductive step: cut the \\(2^{k+1}\\) board into four \\(2^k\\times2^k\\) quadrants, put one triomino in the centre covering a square of each of the three quadrants that do not contain the uncovered square, and then use the assumption on each quadrant.",
+          "solution": "We prove the stronger statement that the single uncovered square can be anywhere on the board. Base case: \\(n=1\\) (a \\(2\\times2\\) board: one triomino covers three squares). Inductive step: cut the \\(2^{k+1}\\) board into four \\(2^k\\times2^k\\) quadrants, put one triomino in the centre covering a square of each of the three quadrants that do not contain the uncovered square, and then use the assumption on each quadrant.",
+          "manual": true
         }
       ]
     },

@@ -206,6 +206,76 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2020-ext2-q13b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) The side of a marquee is supported by a vertical pole supplying a force of \\(F\\) newtons and a rope with a tension of 120 newtons.\nThe tension in the marquee fabric is \\(T\\) newtons as shown below.\n\nFind the exact values of \\(T\\) and \\(F\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"232.0\" x2=\"280.0\" y2=\"232.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,232.0 70.0,130.0 130.0,70.0 190.0,130.0 190.0,232.0\" fill=\"#93c5fd\" fill-opacity=\"0.75\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"125.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Marquee</text><line x1=\"190.0\" y1=\"130.0\" x2=\"190.0\" y2=\"60.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"190.0\" y1=\"130.0\" x2=\"160.1\" y2=\"100.1\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"155.0,95.0 163.9,98.8 158.8,103.9\" fill=\"#16a34a\"/><text x=\"154.0\" y=\"116.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><path d=\"M190.0,130.0 L190.0,96.0 A34,34 0 0 0 166.0,106.0 Z\" fill=\"#7c3aed\" fill-opacity=\"0.22\" stroke=\"none\"/><path d=\"M190.0,96.0 A34,34 0 0 0 166.0,106.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"194.0\" y=\"88.0\" text-anchor=\"start\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><line x1=\"184.0\" y1=\"174.0\" x2=\"184.0\" y2=\"147.2\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"184.0,140.0 187.6,149.0 180.4,149.0\" fill=\"#16a34a\"/><text x=\"176.0\" y=\"164.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"190.0\" y1=\"130.0\" x2=\"243.9\" y2=\"223.4\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"247.5,229.6 239.9,223.6 246.1,220.0\" fill=\"#16a34a\"/><text x=\"255.5\" y=\"195.6\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Rope</text><text x=\"259.5\" y=\"225.6\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 N</text><path d=\"M190.0,130.0 L190.0,166.0 A36,36 0 0 0 208.0,161.2 Z\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M190.0,166.0 A36,36 0 0 0 208.0,161.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"210.0\" y=\"188.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"190.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Pole</text><text x=\"300.0\" y=\"150.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text><circle cx=\"190.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "The point where the three forces meet is in equilibrium: nothing accelerates. So the horizontal forces cancel and the vertical forces cancel. Resolve each force into horizontal and vertical components using the angles in the picture.",
+          "steps": [
+            {
+              "explain": "Draw the forces acting on the point where the fabric, the pole and the rope meet. The fabric pulls it up-left (force \\(T\\), \\(45^\\circ\\) from the vertical), the pole pushes it up (force \\(F\\)) and the rope pulls it down-right (120 N, \\(30^\\circ\\) from the vertical).",
+              "work": "The point is in equilibrium: the forces cancel in each direction.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"110.0\" x2=\"290.0\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"205.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"96.3\" y2=\"56.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"90.6,50.6 100.5,54.8 94.8,60.5\" fill=\"#2563eb\"/><text x=\"84.6\" y=\"44.6\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"150.0\" y1=\"110.0\" x2=\"150.0\" y2=\"56.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,48.0 154.0,58.0 146.0,58.0\" fill=\"#16a34a\"/><text x=\"160.0\" y=\"54.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"150.0\" y1=\"110.0\" x2=\"193.5\" y2=\"185.3\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"197.5,192.3 189.0,185.6 196.0,181.6\" fill=\"#dc2626\"/><text x=\"205.5\" y=\"188.3\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 N</text><path d=\"M150.0,110.0 L150.0,68.0 A42,42 0 0 0 120.3,80.3 Z\" fill=\"#7c3aed\" fill-opacity=\"0.22\" stroke=\"none\"/><path d=\"M150.0,68.0 A42,42 0 0 0 120.3,80.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"120.0\" y=\"48.0\" text-anchor=\"end\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M150.0,110.0 L150.0,150.0 A40,40 0 0 0 170.0,144.6 Z\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M150.0,150.0 A40,40 0 0 0 170.0,144.6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"158.0\" y=\"176.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"150.0\" cy=\"110.0\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Horizontal direction (blue and red arrows). The horizontal component of a force at an angle \\(\\alpha\\) from the vertical is \\(\\text{force}\\times\\sin\\alpha\\). \\(F\\) is vertical, so it has no horizontal part. The left-pointing and right-pointing parts must be equal.",
+              "work": "\\(T\\sin45^\\circ=120\\sin30^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"110.0\" x2=\"290.0\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"205.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"95.1\" y2=\"55.1\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"90.6,50.6 98.5,54.0 94.0,58.5\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"150.0\" y2=\"54.4\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"150.0,48.0 153.2,56.0 146.8,56.0\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"194.3\" y2=\"186.7\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"197.5,192.3 190.7,186.9 196.3,183.7\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"99.4\" y2=\"110.0\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"90.6,110.0 101.6,105.6 101.6,114.4\" fill=\"#2563eb\"/><line x1=\"90.6\" y1=\"50.6\" x2=\"90.6\" y2=\"110.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"94.6\" y=\"100.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T sin 45°</text><line x1=\"150.0\" y1=\"110.0\" x2=\"188.7\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"197.5,110.0 186.5,114.4 186.5,105.6\" fill=\"#dc2626\"/><line x1=\"197.5\" y1=\"192.3\" x2=\"197.5\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"193.5\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 sin 30°</text><text x=\"84.6\" y=\"44.6\" text-anchor=\"end\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"205.5\" y=\"188.3\" text-anchor=\"start\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 N</text><circle cx=\"150.0\" cy=\"110.0\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Put in the exact values \\(\\sin45^\\circ=\\dfrac{\\sqrt{2}}{2}\\) and \\(\\sin30^\\circ=\\dfrac{1}{2}\\) and solve for \\(T\\).",
+              "work": "\\(T\\cdot\\dfrac{\\sqrt{2}}{2}=120\\cdot\\dfrac{1}{2}=60\\)\n\\(T=\\dfrac{120}{\\sqrt{2}}=\\dfrac{120\\sqrt{2}}{2}=60\\sqrt{2}\\ \\text{N}\\)"
+            },
+            {
+              "explain": "Vertical direction (blue, green and red arrows). The vertical component is \\(\\text{force}\\times\\cos\\alpha\\). Upward: \\(F\\) and \\(T\\cos45^\\circ\\). Downward: \\(120\\cos30^\\circ\\).",
+              "work": "\\(F+T\\cos45^\\circ=120\\cos30^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"110.0\" x2=\"290.0\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"205.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"95.1\" y2=\"55.1\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"90.6,50.6 98.5,54.0 94.0,58.5\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"194.3\" y2=\"186.7\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"197.5,192.3 190.7,186.9 196.3,183.7\" fill=\"#94a3b8\"/><line x1=\"159.0\" y1=\"110.0\" x2=\"159.0\" y2=\"56.8\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"159.0,48.0 163.4,59.0 154.6,59.0\" fill=\"#16a34a\"/><line x1=\"141.0\" y1=\"110.0\" x2=\"141.0\" y2=\"59.4\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"141.0,50.6 145.4,61.6 136.6,61.6\" fill=\"#2563eb\"/><line x1=\"90.6\" y1=\"50.6\" x2=\"141.0\" y2=\"50.6\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"132.0\" y=\"44.6\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T cos 45°</text><line x1=\"150.0\" y1=\"110.0\" x2=\"153.6\" y2=\"183.5\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"154.0,192.3 149.1,181.5 157.9,181.1\" fill=\"#dc2626\"/><line x1=\"197.5\" y1=\"192.3\" x2=\"154.0\" y2=\"192.3\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"160.0\" y=\"208.3\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 cos 30°</text><text x=\"170.0\" y=\"56.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"150.0\" cy=\"110.0\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the components. \\(T\\cos45^\\circ=60\\sqrt{2}\\times\\dfrac{\\sqrt{2}}{2}=60\\) and \\(120\\cos30^\\circ=120\\times\\dfrac{\\sqrt{3}}{2}=60\\sqrt{3}\\).",
+              "work": "\\(F+60=60\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Solve for \\(F\\).",
+              "work": "\\(F=60\\sqrt{3}-60\\ \\text{N}\\)\nCheck: \\(60\\sqrt{3}-60\\approx43.9\\) N is positive, so the pole really does push upwards."
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has \\(T=60\\sqrt{6}\\): the sine and cosine of the angles were mixed up (horizontal parts use \\(\\sin\\) of the angle from the vertical).\nB has \\(F=60\\sqrt{3}+60\\): the fabric's upward pull was added instead of subtracted (it helps the pole).\nD has \\(F=60\\): this only equals \\(T\\cos45^\\circ\\) and ignores the rope's pull of \\(60\\sqrt{3}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "13b"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the exact values",
+              "note": "Resolve each force: horizontal parts with sin (angles from the vertical), vertical parts with cos. Then balance each direction."
+            }
+          ],
+          "options": [
+            "T = \\(60\\sqrt{6}\\) N,  F = \\(60\\sqrt{3}-60\\) N",
+            "T = \\(60\\sqrt{2}\\) N,  F = \\(60\\sqrt{3}+60\\) N",
+            "T = \\(60\\sqrt{2}\\) N,  F = \\(60\\sqrt{3}-60\\) N",
+            "T = \\(60\\sqrt{2}\\) N,  F = \\(60\\) N"
+          ],
+          "answer": 2,
+          "solution": "T = \\(60\\sqrt{2}\\) N,  F = \\(60\\sqrt{3}-60\\) N"
         }
       ]
     },
@@ -2127,6 +2197,166 @@
           ],
           "answer": "Horizontal: \\(F\\cos\\theta-\\mu R=ma\\). Vertical (no vertical acceleration): \\(R+F\\sin\\theta=mg\\). From the second, \\(R=mg-F\\sin\\theta\\). From the first, \\(\\mu R=F\\cos\\theta-ma\\). Dividing, \\(\\mu=\\dfrac{F\\cos\\theta-ma}{R}=\\dfrac{F\\cos\\theta-ma}{mg-F\\sin\\theta}\\).",
           "solution": "Horizontal: \\(F\\cos\\theta-\\mu R=ma\\). Vertical (no vertical acceleration): \\(R+F\\sin\\theta=mg\\). From the second, \\(R=mg-F\\sin\\theta\\). From the first, \\(\\mu R=F\\cos\\theta-ma\\). Dividing, \\(\\mu=\\dfrac{F\\cos\\theta-ma}{R}=\\dfrac{F\\cos\\theta-ma}{mg-F\\sin\\theta}\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle is moving along a straight line.\nInitially its displacement is \\(x=2\\), its velocity is \\(v=3\\), and its acceleration is \\(a=3\\).\n\nWhich of the following is a possible equation that describes the motion of the particle?",
+          "hint": "The three facts must all be true at the same instant: when \\(x=2\\) the equation must give \\(v=3\\) and also \\(a=3\\). Remember that when velocity is written in terms of \\(x\\) the acceleration is \\(a=v\\dfrac{dv}{dx}\\).",
+          "steps": [
+            {
+              "explain": "List what the equation must satisfy at the starting instant. There are two tests: the value of \\(v\\) when \\(x=2\\), and the value of \\(a\\) there. Acceleration is the rate of change of velocity with time; when \\(v\\) is given as a function of \\(x\\) we use the chain rule.",
+              "work": "\\(x=2\\ \\Rightarrow\\ v=3\\)\n\\(a=\\dfrac{dv}{dt}=\\dfrac{dv}{dx}\\cdot\\dfrac{dx}{dt}=v\\dfrac{dv}{dx}=3\\ \\text{ at }x=2\\)"
+            },
+            {
+              "explain": "Test 1: put \\(x=2\\) into each equation and check that \\(v=3\\). Any option that does not give 3 is rejected immediately.",
+              "work": "\\(\\text{A: }v=3+\\ln(2-1)=3+\\ln1=3\\ \\checkmark\\)\n\\(\\text{B: }v^2=6(2-3)=-6\\ \\ (\\text{impossible, a square is not negative})\\ \\times\\)\n\\(\\text{C: }v=3+2\\cos\\pi=3-2=1\\ne3\\ \\times\\)\n\\(\\text{D: }v=e^{0}+2=3\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Test 2 for the two survivors A and D: find \\(\\dfrac{dv}{dx}\\) and then the acceleration \\(a=v\\dfrac{dv}{dx}\\) at \\(x=2\\). For A, differentiate \\(\\ln(x-1)\\).",
+              "work": "\\(\\text{A: }\\dfrac{dv}{dx}=\\dfrac{1}{x-1}=\\dfrac{1}{2-1}=1\\)\n\\(a=v\\dfrac{dv}{dx}=3\\times1=3\\ \\checkmark\\)"
+            },
+            {
+              "explain": "For D, differentiate \\(e^{-x+2}\\): the derivative of the exponent \\(-x+2\\) is \\(-1\\).",
+              "work": "\\(\\text{D: }\\dfrac{dv}{dx}=-e^{-x+2}=-e^{0}=-1\\)\n\\(a=v\\dfrac{dv}{dx}=3\\times(-1)=-3\\ne3\\ \\times\\)"
+            },
+            {
+              "explain": "Only option A passes both tests.",
+              "work": "\\(v=3+\\ln(x-1):\\quad v=3\\ \\text{ and }\\ a=3\\ \\text{ at }x=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B fails test 1: \\(v^2=-6\\) has no real solution.\nC fails test 1: it gives \\(v=1\\), not 3.\nD passes test 1 but gives \\(a=-3\\) instead of \\(a=3\\) (it slows the particle down)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "1"
+          },
+          "keyPoints": [
+            {
+              "text": "possible equation",
+              "note": "Check every fact in turn: first \\(v\\) at \\(x=2\\), then \\(a=v\\dfrac{dv}{dx}\\) at \\(x=2\\)."
+            }
+          ],
+          "options": [
+            "\\(v=3+\\ln(x-1)\\)",
+            "\\(v^2=6(x-3)\\)",
+            "\\(v=3+2\\cos\\dfrac{\\pi x}{2}\\)",
+            "\\(v=e^{-x+2}+2\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(v=3+\\ln(x-1)\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q14ci",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c) A particle is moving along the \\(x\\)-axis so that its acceleration after \\(t\\) seconds is given by\n\n\\(\\ddot{x}=4x\\left(x^2-3\\right)\\)\n\nThe particle starts at the origin with an initial velocity of \\(\\sqrt{10}\\) cm/s.\n\n(i) If \\(v\\) is the velocity of the particle, find \\(v^2\\) as a function of \\(x\\).",
+          "hint": "The acceleration is given in terms of \\(x\\) so use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)\\). Integrate with respect to \\(x\\) and use the starting condition to find the constant.",
+          "steps": [
+            {
+              "explain": "Use the formula for acceleration in terms of displacement: \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)\\). Replace \\(\\ddot{x}\\) by the given expression and expand it.",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=4x\\left(x^2-3\\right)=4x^3-12x\\)"
+            },
+            {
+              "explain": "Integrate both sides with respect to \\(x\\) (add a constant of integration).",
+              "work": "\\(\\dfrac{1}{2}v^2=\\int\\left(4x^3-12x\\right)dx=x^4-6x^2+C\\)"
+            },
+            {
+              "explain": "Use the starting condition: at the origin \\(x=0\\) the speed is \\(v=\\sqrt{10}\\), so \\(v^2=10\\).",
+              "work": "\\(\\dfrac{1}{2}(10)=0-0+C\\ \\Rightarrow\\ C=5\\)"
+            },
+            {
+              "explain": "Multiply by 2 to find \\(v^2\\).",
+              "work": "\\(\\dfrac{1}{2}v^2=x^4-6x^2+5\\)\n\\(v^2=2x^4-12x^2+10\\)"
+            },
+            {
+              "explain": "Check at the start: \\(x=0\\) gives \\(v^2=10\\) ✓.",
+              "work": "\\(v^2(0)=0-0+10=10\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A forgets to multiply by 2 after integrating \\(\\dfrac{1}{2}v^2\\).\nB uses the constant 5 for \\(v^2\\) instead of \\(\\dfrac{1}{2}v^2\\) (it must be \\(2\\times5=10\\)).\nD multiplied by 4 instead of 2."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "14ci"
+          },
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)\\), integrate, and use \\(v^2=10\\) when \\(x=0\\)."
+            }
+          ],
+          "options": [
+            "\\(v^2=x^4-6x^2+10\\)",
+            "\\(v^2=2x^4-12x^2+5\\)",
+            "\\(v^2=2x^4-12x^2+10\\)",
+            "\\(v^2=4x^4-24x^2+10\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(v^2=2x^4-12x^2+10\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q14cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) A particle is moving along the \\(x\\)-axis so that its acceleration after \\(t\\) seconds is given by\n\n\\(\\ddot{x}=4x\\left(x^2-3\\right)\\)\n\nThe particle starts at the origin with an initial velocity of \\(\\sqrt{10}\\) cm/s.\n\n(ii) Show that the particle remains at all times within the interval \\(-1\\le x\\le1\\).",
+          "hint": "A real particle always has \\(v^2\\ge0\\). Factorise the expression for \\(v^2\\) from part (i) and find for which \\(x\\) it is \\(\\ge0\\). Then use the fact that the particle starts at \\(x=0\\).",
+          "steps": [
+            {
+              "explain": "From part (i), \\(v^2=2x^4-12x^2+10\\). A real velocity requires \\(v^2\\ge0\\). Factorise: take out 2 and factorise the quadratic in \\(x^2\\).",
+              "work": "\\(v^2=2\\left(x^4-6x^2+5\\right)=2\\left(x^2-1\\right)\\left(x^2-5\\right)\\)"
+            },
+            {
+              "explain": "Solve \\(v^2\\ge0\\). The product of two brackets is \\(\\ge0\\) when both are positive or both are negative. Use the graph of \\(v^2\\) against \\(x\\): the blue curve is \\(\\ge0\\) (above the axis) only where the green and the grey bands are, and \\(<0\\) (below the axis) in the red bands.",
+              "work": "\\(x^2\\le1\\quad\\text{(both brackets }\\le0\\text{)}\\ \\ \\Rightarrow\\ \\ -1\\le x\\le1\\)\n\\(x^2\\ge5\\quad\\text{(both brackets }\\ge0\\text{)}\\ \\ \\Rightarrow\\ \\ x\\le-\\sqrt{5}\\ \\text{or}\\ x\\ge\\sqrt{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 215\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"33.7\" y=\"14\" width=\"64.3\" height=\"196\" fill=\"#dc2626\" fill-opacity=\"0.1\"/><rect x=\"202.0\" y=\"14\" width=\"64.3\" height=\"196\" fill=\"#dc2626\" fill-opacity=\"0.1\"/><rect x=\"98.0\" y=\"14\" width=\"104.0\" height=\"196\" fill=\"#16a34a\" fill-opacity=\"0.14\"/><line x1=\"10.0\" y1=\"150.0\" x2=\"284.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"290.0,150.0 283.0,152.8 283.0,147.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"210.0\" x2=\"150.0\" y2=\"5.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,0.0 152.8,7.0 147.2,7.0\" fill=\"#475569\"/><text x=\"286.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"162.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><polyline points=\"25.2,99.4 26.8,110.1 28.3,120.2 29.9,129.6 31.4,138.3 33.0,146.4 34.6,153.9 36.1,160.8 37.7,167.2 39.2,172.9 40.8,178.2 42.4,182.9 43.9,187.1 45.5,190.9 47.0,194.1 48.6,197.0 50.2,199.4 51.7,201.4 53.3,203.0 54.8,204.3 56.4,205.2 58.0,205.8 59.5,206.0 61.1,205.9 62.6,205.6 64.2,204.9 65.8,204.0 67.3,202.9 68.9,201.5 70.4,199.9 72.0,198.1 73.6,196.1 75.1,194.0 76.7,191.7 78.2,189.2 79.8,186.6 81.4,183.9 82.9,181.0 84.5,178.1 86.0,175.0 87.6,171.9 89.2,168.8 90.7,165.5 92.3,162.2 93.8,158.9 95.4,155.6 97.0,152.2 98.5,148.9 100.1,145.5 101.6,142.2 103.2,138.9 104.8,135.6 106.3,132.3 107.9,129.1 109.4,125.9 111.0,122.8 112.6,119.8 114.1,116.8 115.7,113.9 117.2,111.1 118.8,108.4 120.4,105.8 121.9,103.3 123.5,100.9 125.0,98.6 126.6,96.4 128.2,94.4 129.7,92.5 131.3,90.7 132.8,89.0 134.4,87.4 136.0,86.0 137.5,84.8 139.1,83.7 140.6,82.7 142.2,81.9 143.8,81.2 145.3,80.7 146.9,80.3 148.4,80.1 150.0,80.0 151.6,80.1 153.1,80.3 154.7,80.7 156.2,81.2 157.8,81.9 159.4,82.7 160.9,83.7 162.5,84.8 164.0,86.0 165.6,87.4 167.2,89.0 168.7,90.7 170.3,92.5 171.8,94.4 173.4,96.4 175.0,98.6 176.5,100.9 178.1,103.3 179.6,105.8 181.2,108.4 182.8,111.1 184.3,113.9 185.9,116.8 187.4,119.8 189.0,122.8 190.6,125.9 192.1,129.1 193.7,132.3 195.2,135.6 196.8,138.9 198.4,142.2 199.9,145.5 201.5,148.9 203.0,152.2 204.6,155.6 206.2,158.9 207.7,162.2 209.3,165.5 210.8,168.8 212.4,171.9 214.0,175.0 215.5,178.1 217.1,181.0 218.6,183.9 220.2,186.6 221.8,189.2 223.3,191.7 224.9,194.0 226.4,196.1 228.0,198.1 229.6,199.9 231.1,201.5 232.7,202.9 234.2,204.0 235.8,204.9 237.4,205.6 238.9,205.9 240.5,206.0 242.0,205.8 243.6,205.2 245.2,204.3 246.7,203.0 248.3,201.4 249.8,199.4 251.4,197.0 253.0,194.1 254.5,190.9 256.1,187.1 257.6,182.9 259.2,178.2 260.8,172.9 262.3,167.2 263.9,160.8 265.4,153.9 267.0,146.4 268.6,138.3 270.1,129.6 271.7,120.2 273.2,110.1 274.8,99.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"33.7\" cy=\"150.0\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"98.0\" cy=\"150.0\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"202.0\" cy=\"150.0\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"266.3\" cy=\"150.0\" r=\"4.2\" fill=\"#dc2626\"/><text x=\"96.0\" y=\"167.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"204.0\" y=\"167.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"266.3\" y=\"167.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√5</text><text x=\"33.7\" y=\"167.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−√5</text><circle cx=\"150.0\" cy=\"80.0\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"160.0\" y=\"74.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 10)</text><text x=\"65.9\" y=\"116.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v² < 0</text><text x=\"234.1\" y=\"116.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v² < 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Between the allowed regions \\(1<|x|<\\sqrt{5}\\) we have \\(v^2<0\\), which is impossible (a real particle can not have a negative \\(v^2\\)). This is the forbidden band (red). The particle can never be there.",
+              "work": "\\(1<|x|<\\sqrt{5}\\ \\Rightarrow\\ v^2<0\\ \\text{(not possible)}\\)"
+            },
+            {
+              "explain": "The particle starts at the origin, \\(x=0\\), which is in the allowed interval \\(-1\\le x\\le1\\) (the green dot in the picture, with \\(v^2=10>0\\)). Its position \\(x\\) changes continuously with time (it can not jump). To reach \\(|x|\\ge\\sqrt{5}\\) it would have to pass through the forbidden band where \\(v^2<0\\).",
+              "work": "Start: \\(x=0\\) with \\(v^2=10>0\\).\nContinuous motion: it cannot jump over \\(1<|x|<\\sqrt{5}\\)."
+            },
+            {
+              "explain": "At the ends \\(x=\\pm1\\) the velocity is zero, so the particle stops there. The acceleration is \\(\\ddot{x}=4x(x^2-3)\\): at \\(x=1\\) it is \\(4(1)(1-3)=-8<0\\) and at \\(x=-1\\) it is \\(+8>0\\). The acceleration points back towards the origin at each end, so the particle turns round and stays inside the interval.",
+              "work": "\\(\\ddot{x}(1)=-8,\\qquad\\ddot{x}(-1)=8\\) (towards the origin)"
+            },
+            {
+              "explain": "Conclusion: the particle stays in the interval at all times.",
+              "work": "\\(-1\\le x\\le1\\ \\text{ for all }t\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "14cii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the particle remains at all times",
+              "note": "\\(v^2\\ge0\\) must hold. Factorise \\(v^2\\), find the allowed \\(x\\)-values and use the fact that the particle starts at \\(x=0\\)."
+            }
+          ],
+          "answer": "From (i), \\(v^2=2\\left(x^2-1\\right)\\left(x^2-5\\right)\\). Since \\(v^2\\ge0\\) always, \\(x^2\\le1\\) or \\(x^2\\ge5\\). The particle starts at \\(x=0\\) and its position changes continuously, so it can not cross the forbidden values \\(1<x^2<5\\) where \\(v^2<0\\), so \\(-1\\le x\\le1\\).",
+          "solution": "From (i), \\(v^2=2\\left(x^2-1\\right)\\left(x^2-5\\right)\\). Since \\(v^2\\ge0\\) always, \\(x^2\\le1\\) or \\(x^2\\ge5\\). The particle starts at \\(x=0\\) and its position changes continuously, so it can not cross the forbidden values \\(1<x^2<5\\) where \\(v^2<0\\), so \\(-1\\le x\\le1\\).",
           "manual": true
         }
       ]
@@ -7549,6 +7779,234 @@
           ],
           "answer": 3,
           "solution": "\\(2\\pi\\sqrt{2}\\ \\text{seconds}\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle moving in a straight line obeys \\(v^2=-x^2+2x+8\\), where \\(x\\) is its displacement from the origin in metres and \\(v\\) is its velocity in m/s.\nGiven that the motion is simple harmonic, what is the amplitude?",
+          "hint": "In simple harmonic motion \\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\) where \\(a\\) is the amplitude and \\(c\\) is the centre. Complete the square on the right-hand side to rewrite \\(-x^2+2x+8\\) in that form.",
+          "steps": [
+            {
+              "explain": "Recall the standard form for simple harmonic motion about a centre \\(x=c\\): the speed depends on how far the particle is from the centre.",
+              "work": "\\(v^2=n^2\\left[a^2-(x-c)^2\\right]\\)\n\\(a=\\text{amplitude},\\quad n=\\text{angular frequency},\\quad c=\\text{centre of motion}\\)"
+            },
+            {
+              "explain": "Complete the square on \\(-x^2+2x+8\\). Take out the \\(-1\\), then add and subtract \\(1\\) (half of 2, squared).",
+              "work": "\\(-x^2+2x+8=-\\left(x^2-2x\\right)+8\\)\n\\(=-\\left[(x-1)^2-1\\right]+8\\)\n\\(=-(x-1)^2+1+8=9-(x-1)^2\\)"
+            },
+            {
+              "explain": "Compare with the standard form.",
+              "work": "\\(v^2=9-(x-1)^2=1^2\\left[3^2-(x-1)^2\\right]\\)\n\\(n=1,\\qquad c=1,\\qquad a^2=9\\ \\Rightarrow\\ a=3\\)"
+            },
+            {
+              "explain": "Check with the graph of \\(v^2\\) against \\(x\\). The particle stops (blue curve meets the axis) when \\(v=0\\). These are the extreme positions of the motion.",
+              "work": "\\(v=0:\\ \\ -x^2+2x+8=0\\ \\Rightarrow\\ (x-4)(x+2)=0\\ \\Rightarrow\\ x=-2\\ \\text{or}\\ 4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"150.0\" x2=\"334.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"340.0,150.0 333.0,152.8 333.0,147.2\" fill=\"#475569\"/><line x1=\"110.0\" y1=\"160.0\" x2=\"110.0\" y2=\"5.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"110.0,0.0 112.8,7.0 107.2,7.0\" fill=\"#475569\"/><text x=\"336.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"122.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><polyline points=\"42.0,150.0 44.5,144.2 47.1,138.6 49.7,133.1 52.2,127.8 54.8,122.6 57.3,117.5 59.8,112.6 62.4,107.9 65.0,103.3 67.5,98.8 70.0,94.5 72.6,90.3 75.2,86.3 77.7,82.4 80.2,78.7 82.8,75.1 85.3,71.7 87.9,68.4 90.5,65.2 93.0,62.2 95.5,59.4 98.1,56.7 100.7,54.1 103.2,51.7 105.8,49.5 108.3,47.3 110.8,45.4 113.4,43.5 115.9,41.8 118.5,40.3 121.1,38.9 123.6,37.7 126.2,36.6 128.7,35.6 131.2,34.8 133.8,34.2 136.3,33.7 138.9,33.3 141.4,33.1 144.0,33.0 146.6,33.1 149.1,33.3 151.7,33.7 154.2,34.2 156.8,34.8 159.3,35.6 161.8,36.6 164.4,37.7 166.9,38.9 169.5,40.3 172.1,41.8 174.6,43.5 177.2,45.4 179.7,47.3 182.2,49.5 184.8,51.7 187.4,54.1 189.9,56.7 192.4,59.4 195.0,62.2 197.6,65.2 200.1,68.4 202.6,71.7 205.2,75.1 207.8,78.7 210.3,82.4 212.9,86.3 215.4,90.3 217.9,94.5 220.5,98.8 223.1,103.3 225.6,107.9 228.1,112.6 230.7,117.5 233.2,122.6 235.8,127.8 238.4,133.1 240.9,138.6 243.4,144.2 246.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"42.0\" cy=\"150.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"246.0\" cy=\"150.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"42.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"246.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><circle cx=\"144.0\" cy=\"33.0\" r=\"4.5\" fill=\"#16a34a\"/><line x1=\"144.0\" y1=\"33.0\" x2=\"144.0\" y2=\"150.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"144.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"154.0\" y=\"25.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 9)</text></svg>"
+              }
+            },
+            {
+              "explain": "The centre is the midpoint of the two extremes and the amplitude is the distance from the centre to an extreme (orange arrows).",
+              "work": "\\(c=\\dfrac{-2+4}{2}=1,\\qquad a=\\dfrac{4-(-2)}{2}=3\\ \\text{ metres}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"150.0\" x2=\"334.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"340.0,150.0 333.0,152.8 333.0,147.2\" fill=\"#475569\"/><line x1=\"110.0\" y1=\"160.0\" x2=\"110.0\" y2=\"5.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"110.0,0.0 112.8,7.0 107.2,7.0\" fill=\"#475569\"/><text x=\"336.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"122.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><polyline points=\"42.0,150.0 44.5,144.2 47.1,138.6 49.7,133.1 52.2,127.8 54.8,122.6 57.3,117.5 59.8,112.6 62.4,107.9 65.0,103.3 67.5,98.8 70.0,94.5 72.6,90.3 75.2,86.3 77.7,82.4 80.2,78.7 82.8,75.1 85.3,71.7 87.9,68.4 90.5,65.2 93.0,62.2 95.5,59.4 98.1,56.7 100.7,54.1 103.2,51.7 105.8,49.5 108.3,47.3 110.8,45.4 113.4,43.5 115.9,41.8 118.5,40.3 121.1,38.9 123.6,37.7 126.2,36.6 128.7,35.6 131.2,34.8 133.8,34.2 136.3,33.7 138.9,33.3 141.4,33.1 144.0,33.0 146.6,33.1 149.1,33.3 151.7,33.7 154.2,34.2 156.8,34.8 159.3,35.6 161.8,36.6 164.4,37.7 166.9,38.9 169.5,40.3 172.1,41.8 174.6,43.5 177.2,45.4 179.7,47.3 182.2,49.5 184.8,51.7 187.4,54.1 189.9,56.7 192.4,59.4 195.0,62.2 197.6,65.2 200.1,68.4 202.6,71.7 205.2,75.1 207.8,78.7 210.3,82.4 212.9,86.3 215.4,90.3 217.9,94.5 220.5,98.8 223.1,103.3 225.6,107.9 228.1,112.6 230.7,117.5 233.2,122.6 235.8,127.8 238.4,133.1 240.9,138.6 243.4,144.2 246.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"42.0\" cy=\"150.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"246.0\" cy=\"150.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"42.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"246.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><circle cx=\"144.0\" cy=\"33.0\" r=\"4.5\" fill=\"#16a34a\"/><line x1=\"144.0\" y1=\"33.0\" x2=\"144.0\" y2=\"150.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"144.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"154.0\" y=\"25.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 9)</text><line x1=\"144.0\" y1=\"117.5\" x2=\"239.6\" y2=\"117.5\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"246.0,117.5 238.0,120.7 238.0,114.3\" fill=\"#d97706\"/><text x=\"195.0\" y=\"108.5\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 3</text><line x1=\"144.0\" y1=\"117.5\" x2=\"48.4\" y2=\"117.5\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"42.0,117.5 50.0,114.3 50.0,120.7\" fill=\"#d97706\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(2\\pi\\): that is a period-type value (period \\(=\\dfrac{2\\pi}{n}=2\\pi\\)), not the amplitude.\nC, 8: that is the constant term in \\(-x^2+2x+8\\), which is not \\(a^2\\).\nD, 9: that is \\(a^2\\); the amplitude is \\(a=\\sqrt{9}=3\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "3"
+          },
+          "keyPoints": [
+            {
+              "text": "what is the amplitude",
+              "note": "Complete the square to get v² = n²(a² − (x − c)²); the amplitude is a."
+            },
+            {
+              "text": "simple harmonic",
+              "note": "The centre is the midpoint of the two points where \\(v=0\\)."
+            }
+          ],
+          "options": [
+            "\\(2\\pi\\) metres",
+            "3 metres",
+            "8 metres",
+            "9 metres"
+          ],
+          "answer": 1,
+          "solution": "3 metres"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) A particle moves in simple harmonic motion.\nIts equation is \\(x=a\\cos\\sqrt{2}t-2\\sin\\left(\\sqrt{2}t+\\dfrac{\\pi}{4}\\right)\\), where \\(a\\in\\mathbb{R}\\).\nThis could be written as \\(A\\cos\\left(\\sqrt{2}t+\\varepsilon\\right)\\), where \\(\\varepsilon,A\\in\\mathbb{R}\\) and \\(A>0\\) (Do NOT prove this).\nThe particle's maximum velocity is \\(2\\sqrt{5}\\) m/s. Find \\(A\\).",
+          "hint": "You do not need to simplify the original equation. Use the form \\(x=A\\cos(\\sqrt{2}t+\\varepsilon)\\) that you are told is equivalent: differentiate it to get the velocity and find its largest possible value.",
+          "steps": [
+            {
+              "explain": "Use the equivalent form given in the question (we are told not to prove it). The number in front of \\(t\\) is the angular frequency \\(n=\\sqrt{2}\\).",
+              "work": "\\(x=A\\cos\\left(\\sqrt{2}t+\\varepsilon\\right),\\qquad n=\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Differentiate once to get the velocity (the derivative of \\(\\cos(nt+\\varepsilon)\\) is \\(-n\\sin(nt+\\varepsilon)\\)).",
+              "work": "\\(v=\\dot{x}=-A\\sqrt{2}\\sin\\left(\\sqrt{2}t+\\varepsilon\\right)\\)"
+            },
+            {
+              "explain": "The sine function lies between \\(-1\\) and \\(1\\). So the speed is largest when \\(\\left|\\sin(\\ldots)\\right|=1\\).",
+              "work": "\\(v_{\\max}=A\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Use the given maximum velocity \\(2\\sqrt{5}\\) and solve for \\(A\\).",
+              "work": "\\(A\\sqrt{2}=2\\sqrt{5}\\)\n\\(A=\\dfrac{2\\sqrt{5}}{\\sqrt{2}}=\\sqrt{2}\\sqrt{5}=\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Check with the original equation (optional). Expand \\(2\\sin\\left(\\sqrt{2}t+\\dfrac{\\pi}{4}\\right)=\\sqrt{2}\\sin\\sqrt{2}t+\\sqrt{2}\\cos\\sqrt{2}t\\), so \\(x=(a-\\sqrt{2})\\cos\\sqrt{2}t-\\sqrt{2}\\sin\\sqrt{2}t\\) and \\(A^2=(a-\\sqrt{2})^2+2\\). With \\(A^2=10\\) this needs \\((a-\\sqrt{2})^2=8\\), which has real solutions (\\(a=3\\sqrt{2}\\) or \\(a=-\\sqrt{2}\\)), so the situation is possible.",
+              "work": "\\(A^2=10\\ \\Rightarrow\\ (a-\\sqrt{2})^2=8\\ \\Rightarrow\\ a=3\\sqrt{2}\\ \\text{ or }\\ a=-\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, \\(\\sqrt{5}\\): this forgets to divide by \\(\\sqrt{2}\\) correctly (it would be \\(\\dfrac{2\\sqrt{5}}{2}\\)).\nC, \\(2\\sqrt{5}\\): this is the maximum velocity itself, not the amplitude (the maximum velocity is \\(nA\\), not \\(A\\)).\nD, 10: \\(A^2\\) instead of \\(A\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "13a"
+          },
+          "keyPoints": [
+            {
+              "text": "maximum velocity",
+              "note": "Max speed is \\(nA\\) where \\(n\\) is the number multiplying \\(t\\), so \\(A=2\\sqrt{5}\\div\\sqrt{2}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\sqrt{5}\\)",
+            "\\(\\sqrt{10}\\)",
+            "\\(2\\sqrt{5}\\)",
+            "\\(10\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\sqrt{10}\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15bi",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) A vertical spring is attached to a ceiling in a room. A mass \\(m\\) kg is attached to the spring's other end and as a result the spring stretches by a distance \\(l\\) metres and reaches an equilibrium position. The forces acting on the mass, which is not moving, are the gravity force, \\(mg\\), and the force of spring, \\(kl\\), where \\(k\\) is a constant.\n\nThe mass is then pulled down by a distance \\(A\\) metres from the equilibrium position and then released. The spring starts to move in simple harmonic motion.\nLet \\(x\\) metres be the displacement of the mass at time \\(t\\) seconds and the positive direction measured in a downwards direction. The mass \\(m\\) at a distance \\(x\\) metres (\\(x\\le A\\)) experiences, while moving, a spring force \\(k(l+x)\\) and the gravity force \\(mg\\) as shown.\n\n(i) Show that the equation of the motion of the particle is \\(\\ddot{x}=-\\dfrac{k}{m}x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 262\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,10.0 320.0,10.0 310.0,26.0 30.0,26.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"318.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"20.0\" y1=\"178.0\" x2=\"318.0\" y2=\"178.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"20.0\" y1=\"222.0\" x2=\"318.0\" y2=\"222.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"70.0,26.0 79.0,32.9 61.0,46.7 79.0,60.4 61.0,74.2 79.0,88.0 61.0,101.8 79.0,115.6 61.0,129.3 79.0,143.1 70.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"170.0,26.0 179.0,33.8 161.0,49.5 179.0,65.2 161.0,80.8 179.0,96.5 161.0,112.2 179.0,127.8 161.0,143.5 179.0,159.2 170.0,167.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"159\" y=\"167\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#facc15\" stroke=\"#92400e\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"178.0\" x2=\"170.0\" y2=\"152.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,148.0 172.4,154.0 167.6,154.0\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"164.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">kl</text><line x1=\"170.0\" y1=\"178.0\" x2=\"170.0\" y2=\"205.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,210.0 167.6,204.0 172.4,204.0\" fill=\"#1e293b\"/><text x=\"186.0\" y=\"212.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><polyline points=\"260.0,26.0 269.0,35.4 251.0,54.2 269.0,72.9 251.0,91.7 269.0,110.5 251.0,129.3 269.0,148.1 251.0,166.8 269.0,185.6 260.0,195.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"249\" y=\"195\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#facc15\" stroke=\"#92400e\" stroke-width=\"1.6\"/><line x1=\"260.0\" y1=\"206.0\" x2=\"260.0\" y2=\"178.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"260.0,174.0 262.4,180.0 257.6,180.0\" fill=\"#2563eb\"/><text x=\"274.0\" y=\"168.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k(l + x)</text><line x1=\"260.0\" y1=\"206.0\" x2=\"260.0\" y2=\"231.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"260.0,236.0 257.6,230.0 262.4,230.0\" fill=\"#1e293b\"/><text x=\"274.0\" y=\"240.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"78.0\" y=\"173.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 0</text><line x1=\"50.0\" y1=\"150.0\" x2=\"50.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,178.0 48.0,173.0 52.0,173.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"178.0\" x2=\"50.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,150.0 52.0,155.0 48.0,155.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"178.0\" x2=\"50.0\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,222.0 48.0,217.0 52.0,217.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"222.0\" x2=\"50.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,178.0 52.0,183.0 48.0,183.0\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"205.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text></svg>"
+          },
+          "hint": "Use Newton's second law, \\(m\\ddot{x}=\\text{sum of the forces}\\), with downwards positive. Remember what the forces are when the mass is not moving: that tells you how \\(kl\\) and \\(mg\\) are related.",
+          "steps": [
+            {
+              "explain": "Use the situation at rest first: the mass hangs still, so the two forces on it balance: the spring force \\(kl\\) up and the weight \\(mg\\) down. This gives a relation we will need.",
+              "work": "\\(kl=mg\\qquad(\\ast)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"128\" y=\"78\" width=\"44\" height=\"44\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2.4\"/><text x=\"150.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><line x1=\"246.0\" y1=\"50.0\" x2=\"246.0\" y2=\"133.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"246.0,140.0 242.8,132.0 249.2,132.0\" fill=\"#475569\"/><text x=\"254.0\" y=\"86.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"254.0\" y=\"106.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">down is</text><text x=\"254.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">positive</text><line x1=\"150.0\" y1=\"78.0\" x2=\"150.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 154.0,28.0 146.0,28.0\" fill=\"#2563eb\"/><text x=\"160.0\" y=\"42.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">kl</text><line x1=\"150.0\" y1=\"122.0\" x2=\"150.0\" y2=\"174.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,182.0 146.0,172.0 154.0,172.0\" fill=\"#dc2626\"/><text x=\"160.0\" y=\"164.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"120.0\" y=\"106.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">at rest</text></svg>"
+              }
+            },
+            {
+              "explain": "Now the mass is displaced by \\(x\\) from the equilibrium and moving. Take downwards as positive (as stated). The weight \\(mg\\) acts downwards (positive, red). The spring is now stretched by \\(l+x\\), so its force \\(k(l+x)\\) acts upwards (negative, blue).",
+              "work": "\\(\\text{net downward force}=mg-k(l+x)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"128\" y=\"78\" width=\"44\" height=\"44\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2.4\"/><text x=\"150.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><line x1=\"246.0\" y1=\"50.0\" x2=\"246.0\" y2=\"133.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"246.0,140.0 242.8,132.0 249.2,132.0\" fill=\"#475569\"/><text x=\"254.0\" y=\"86.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"254.0\" y=\"106.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">down is</text><text x=\"254.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">positive</text><line x1=\"150.0\" y1=\"78.0\" x2=\"150.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 154.0,28.0 146.0,28.0\" fill=\"#2563eb\"/><text x=\"160.0\" y=\"42.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k(l + x)</text><line x1=\"150.0\" y1=\"122.0\" x2=\"150.0\" y2=\"174.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,182.0 146.0,172.0 154.0,172.0\" fill=\"#dc2626\"/><text x=\"160.0\" y=\"164.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Newton's second law \\(F=ma\\) with \\(a=\\ddot{x}\\).",
+              "work": "\\(m\\ddot{x}=mg-k(l+x)\\)"
+            },
+            {
+              "explain": "Expand the bracket.",
+              "work": "\\(m\\ddot{x}=mg-kl-kx\\)"
+            },
+            {
+              "explain": "Use \\((\\ast)\\): \\(mg-kl=0\\).",
+              "work": "\\(m\\ddot{x}=\\left(mg-kl\\right)-kx=0-kx=-kx\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(m\\).",
+              "work": "\\(\\ddot{x}=-\\dfrac{k}{m}x\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the equation of the motion",
+              "note": "Equilibrium gives kl = mg. Then m·ẍ = mg − k(l + x) simplifies to −kx."
+            }
+          ],
+          "answer": "At rest the forces cancel, so \\(kl=mg\\). Moving, Newton's second law with downwards positive gives \\(m\\ddot{x}=mg-k(l+x)=mg-kl-kx=-kx\\), so \\(\\ddot{x}=-\\dfrac{k}{m}x\\).",
+          "solution": "At rest the forces cancel, so \\(kl=mg\\). Moving, Newton's second law with downwards positive gives \\(m\\ddot{x}=mg-k(l+x)=mg-kl-kx=-kx\\), so \\(\\ddot{x}=-\\dfrac{k}{m}x\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15bii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) A vertical spring is attached to a ceiling in a room. A mass \\(m\\) kg is attached to the spring's other end and as a result the spring stretches by a distance \\(l\\) metres and reaches an equilibrium position. The forces acting on the mass, which is not moving, are the gravity force, \\(mg\\), and the force of spring, \\(kl\\), where \\(k\\) is a constant.\n\nThe mass is then pulled down by a distance \\(A\\) metres from the equilibrium position and then released. The spring starts to move in simple harmonic motion.\nLet \\(x\\) metres be the displacement of the mass at time \\(t\\) seconds and the positive direction measured in a downwards direction. The mass \\(m\\) at a distance \\(x\\) metres (\\(x\\le A\\)) experiences, while moving, a spring force \\(k(l+x)\\) and the gravity force \\(mg\\) as shown.\n\n(ii) Given that \\(x=A\\cos\\left(\\omega_0t+\\alpha\\right)\\) is a solution of the differential equation in part (i), show that \\(\\omega_0=\\sqrt{\\dfrac{k}{m}}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 262\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,10.0 320.0,10.0 310.0,26.0 30.0,26.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"318.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"20.0\" y1=\"178.0\" x2=\"318.0\" y2=\"178.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"20.0\" y1=\"222.0\" x2=\"318.0\" y2=\"222.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"70.0,26.0 79.0,32.9 61.0,46.7 79.0,60.4 61.0,74.2 79.0,88.0 61.0,101.8 79.0,115.6 61.0,129.3 79.0,143.1 70.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"170.0,26.0 179.0,33.8 161.0,49.5 179.0,65.2 161.0,80.8 179.0,96.5 161.0,112.2 179.0,127.8 161.0,143.5 179.0,159.2 170.0,167.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"159\" y=\"167\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#facc15\" stroke=\"#92400e\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"178.0\" x2=\"170.0\" y2=\"152.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,148.0 172.4,154.0 167.6,154.0\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"164.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">kl</text><line x1=\"170.0\" y1=\"178.0\" x2=\"170.0\" y2=\"205.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,210.0 167.6,204.0 172.4,204.0\" fill=\"#1e293b\"/><text x=\"186.0\" y=\"212.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><polyline points=\"260.0,26.0 269.0,35.4 251.0,54.2 269.0,72.9 251.0,91.7 269.0,110.5 251.0,129.3 269.0,148.1 251.0,166.8 269.0,185.6 260.0,195.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"249\" y=\"195\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#facc15\" stroke=\"#92400e\" stroke-width=\"1.6\"/><line x1=\"260.0\" y1=\"206.0\" x2=\"260.0\" y2=\"178.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"260.0,174.0 262.4,180.0 257.6,180.0\" fill=\"#2563eb\"/><text x=\"274.0\" y=\"168.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k(l + x)</text><line x1=\"260.0\" y1=\"206.0\" x2=\"260.0\" y2=\"231.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"260.0,236.0 257.6,230.0 262.4,230.0\" fill=\"#1e293b\"/><text x=\"274.0\" y=\"240.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"78.0\" y=\"173.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 0</text><line x1=\"50.0\" y1=\"150.0\" x2=\"50.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,178.0 48.0,173.0 52.0,173.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"178.0\" x2=\"50.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,150.0 52.0,155.0 48.0,155.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"178.0\" x2=\"50.0\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,222.0 48.0,217.0 52.0,217.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"222.0\" x2=\"50.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,178.0 52.0,183.0 48.0,183.0\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"205.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text></svg>"
+          },
+          "hint": "Differentiate the given solution twice. You will get a multiple of \\(x\\) itself. Then compare with the equation of motion from part (i).",
+          "steps": [
+            {
+              "explain": "The given solution is \\(x=A\\cos\\left(\\omega_0t+\\alpha\\right)\\). Differentiate once with respect to \\(t\\) (chain rule: the derivative of \\(\\omega_0t+\\alpha\\) is \\(\\omega_0\\)).",
+              "work": "\\(\\dot{x}=-A\\omega_0\\sin\\left(\\omega_0t+\\alpha\\right)\\)"
+            },
+            {
+              "explain": "Differentiate again.",
+              "work": "\\(\\ddot{x}=-A\\omega_0^2\\cos\\left(\\omega_0t+\\alpha\\right)\\)"
+            },
+            {
+              "explain": "Recognise \\(A\\cos\\left(\\omega_0t+\\alpha\\right)\\) as \\(x\\).",
+              "work": "\\(\\ddot{x}=-\\omega_0^2\\left[A\\cos\\left(\\omega_0t+\\alpha\\right)\\right]=-\\omega_0^2x\\)"
+            },
+            {
+              "explain": "The solution must satisfy the equation from part (i): \\(\\ddot{x}=-\\dfrac{k}{m}x\\). Put the two expressions for \\(\\ddot{x}\\) equal.",
+              "work": "\\(-\\omega_0^2x=-\\dfrac{k}{m}x\\)"
+            },
+            {
+              "explain": "This is true for all times, and \\(x\\) is not zero for all times (since \\(A\\ne0\\)), so we can divide by \\(-x\\).",
+              "work": "\\(\\omega_0^2=\\dfrac{k}{m}\\)"
+            },
+            {
+              "explain": "Take the square root. The angular frequency is positive.",
+              "work": "\\(\\omega_0=\\sqrt{\\dfrac{k}{m}}\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15bii"
+          },
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "ẍ = −ω₀²x for the given solution; compare with ẍ = −(k/m)x."
+            }
+          ],
+          "answer": "Differentiate twice: \\(\\ddot{x}=-A\\omega_0^2\\cos(\\omega_0t+\\alpha)=-\\omega_0^2x\\). Compare with \\(\\ddot{x}=-\\dfrac{k}{m}x\\) from part (i), so \\(\\omega_0^2=\\dfrac{k}{m}\\) and \\(\\omega_0=\\sqrt{\\dfrac{k}{m}}\\) (taking \\(\\omega_0>0\\)).",
+          "solution": "Differentiate twice: \\(\\ddot{x}=-A\\omega_0^2\\cos(\\omega_0t+\\alpha)=-\\omega_0^2x\\). Compare with \\(\\ddot{x}=-\\dfrac{k}{m}x\\) from part (i), so \\(\\omega_0^2=\\dfrac{k}{m}\\) and \\(\\omega_0=\\sqrt{\\dfrac{k}{m}}\\) (taking \\(\\omega_0>0\\)).",
+          "manual": true
         }
       ]
     },
@@ -9257,6 +9715,63 @@
           ],
           "answer": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx}=-v(1+v^2)\\) gives \\(\\dfrac{dx}{dv}=-\\dfrac{1}{1+v^2}\\). Integrating from \\(v=U\\) (where \\(x=0\\)): \\(x=\\tan^{-1}U-\\tan^{-1}v\\). With \\(\\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}\\) this equals \\(\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\).",
           "solution": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx}=-v(1+v^2)\\) gives \\(\\dfrac{dx}{dv}=-\\dfrac{1}{1+v^2}\\). Integrating from \\(v=U\\) (where \\(x=0\\)): \\(x=\\tan^{-1}U-\\tan^{-1}v\\). With \\(\\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}\\) this equals \\(\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q13e",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(e) A Formula 1 testing vehicle of mass \\(M\\) kg is capable of a top speed of 360 km/h.\nAfter it reaches this top speed, two different retarding forces combine to bring it to rest:\nFirst, a constant breaking force of \\(\\dfrac{2}{5}M\\) newtons due to the application of the brakes.\nSecond, due to a parachute released from the back of the vehicle, a resistive force of \\(\\dfrac{Mv^2}{200}\\) newtons, where \\(v\\) is the speed of the car in metres per second.\nAfter the vehicle has reached top speed both of the above forces are applied and the vehicle eventually comes to a stop.\n\nShow that the distance travelled, \\(x\\) metres, after the application of the two forces, is given by \\(x=100\\ln\\left(\\dfrac{80+100^2}{80+v^2}\\right)\\).",
+          "hint": "Convert the top speed to m/s first. Both forces slow the car down, so they are negative in Newton's second law. Write the acceleration as \\(v\\dfrac{dv}{dx}\\) because the answer is a distance in terms of speed.",
+          "steps": [
+            {
+              "explain": "Convert the top speed to metres per second (the formula uses metres and seconds).",
+              "work": "\\(360\\ \\text{kmh}^{-1}=\\dfrac{360\\times1000}{3600}\\ \\text{ms}^{-1}=100\\ \\text{ms}^{-1}\\)\nSo when \\(x=0\\) the speed is \\(v=100\\)."
+            },
+            {
+              "explain": "Both forces act against the motion. Apply Newton's second law, \\(M\\) times acceleration equals net force. Take the direction of motion as positive, so the forces are negative.",
+              "work": "\\(M\\ddot{x}=-\\dfrac{2}{5}M-\\dfrac{Mv^2}{200}\\)"
+            },
+            {
+              "explain": "The mass \\(M\\) cancels. Put over a common denominator: \\(\\dfrac{2}{5}=\\dfrac{80}{200}\\).",
+              "work": "\\(\\ddot{x}=-\\dfrac{80}{200}-\\dfrac{v^2}{200}=-\\dfrac{80+v^2}{200}\\)"
+            },
+            {
+              "explain": "We want \\(x\\) in terms of \\(v\\), so write the acceleration as \\(\\ddot{x}=v\\dfrac{dv}{dx}\\).",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{80+v^2}{200}\\)"
+            },
+            {
+              "explain": "Separate the variables: put all the \\(v\\) terms on one side with \\(dv\\) and the \\(dx\\) on the other.",
+              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{200v}{80+v^2}\\)"
+            },
+            {
+              "explain": "Integrate. The top \\(2v\\) is the derivative of the bottom \\(80+v^2\\), so use \\(\\displaystyle\\int\\dfrac{f'}{f}=\\ln|f|\\).",
+              "work": "\\(x=-200\\int\\dfrac{v}{80+v^2}\\,dv=-100\\int\\dfrac{2v}{80+v^2}\\,dv\\)\n\\(x=-100\\ln\\left(80+v^2\\right)+C\\)"
+            },
+            {
+              "explain": "Find \\(C\\) using the starting condition: when the brakes are applied \\(x=0\\) and \\(v=100\\).",
+              "work": "\\(0=-100\\ln\\left(80+100^2\\right)+C\\ \\Rightarrow\\ C=100\\ln\\left(80+100^2\\right)\\)"
+            },
+            {
+              "explain": "Substitute \\(C\\) and use the log law \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(x=100\\ln\\left(80+100^2\\right)-100\\ln\\left(80+v^2\\right)\\)\n\\(x=100\\ln\\left(\\dfrac{80+100^2}{80+v^2}\\right)\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "13e"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the distance travelled",
+              "note": "Use \\(a=v\\dfrac{dv}{dx}\\) with both resisting forces negative; cancel \\(M\\); integrate; use \\(x=0\\) when \\(v=100\\ \\text{ms}^{-1}\\)."
+            }
+          ],
+          "answer": "\\(x=100\\ln\\left(\\dfrac{80+100^2}{80+v^2}\\right)\\) (shown, with top speed \\(100\\) m/s).",
+          "solution": "\\(x=100\\ln\\left(\\dfrac{80+100^2}{80+v^2}\\right)\\) (shown, with top speed \\(100\\) m/s).",
           "manual": true
         }
       ]
@@ -11631,6 +12146,179 @@
           ],
           "answer": 1,
           "solution": "\\(\\dfrac{1}{2}\\ln3\\ \\text{seconds}\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A mass of \\(m\\) kilograms falls from a stationary balloon at height \\(h\\) metres above the ground. It experiences air resistance during its fall equal to \\(mkv^2\\) where \\(v\\) m/s is its speed and \\(k\\) is a positive constant. The distance, in metres, of the mass to the ground as it falls is \\(x\\).\nThe acceleration due to gravity is given by \\(g\\) and the positive direction is taken to be upwards.\nWhat is the equation of motion?",
+          "hint": "Draw the mass and mark the two forces. Decide the direction of each force, then give each force a \\(+\\) sign if it points up and a \\(-\\) sign if it points down. Newton's second law: \\(m\\ddot{x}=\\text{sum of forces}\\).",
+          "steps": [
+            {
+              "explain": "Draw a force diagram. The positive direction is up (the \\(x\\)-axis arrow). The mass is falling, so it is moving down (orange arrow).",
+              "work": "Positive direction: upwards. Motion: downwards.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 238\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"208.0\" x2=\"250.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"235.0\" y=\"226.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ground</text><line x1=\"36.0\" y1=\"196.0\" x2=\"36.0\" y2=\"47.2\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"36.0,40.0 39.6,49.0 32.4,49.0\" fill=\"#475569\"/><text x=\"50.0\" y=\"44.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x  (up is positive)</text><rect x=\"120\" y=\"96\" width=\"56\" height=\"42\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"148.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><line x1=\"148.0\" y1=\"138.0\" x2=\"148.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"148.0,190.0 144.0,180.0 152.0,180.0\" fill=\"#dc2626\"/><text x=\"160.0\" y=\"172.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"148.0\" y1=\"96.0\" x2=\"148.0\" y2=\"60.0\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"148.0,52.0 152.0,62.0 144.0,62.0\" fill=\"#16a34a\"/><text x=\"160.0\" y=\"70.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mkv²</text><line x1=\"214.0\" y1=\"96.0\" x2=\"214.0\" y2=\"142.8\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,150.0 210.4,141.0 217.6,141.0\" fill=\"#d97706\"/><text x=\"226.0\" y=\"128.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">moving down</text></svg>"
+              }
+            },
+            {
+              "explain": "Gravity pulls down, so its force is \\(mg\\) in the negative direction.",
+              "work": "\\(\\text{weight}=-mg\\) (red arrow)"
+            },
+            {
+              "explain": "Air resistance always opposes the motion. The mass moves down, so the resistance points up, in the positive direction.",
+              "work": "\\(\\text{resistance}=+mkv^2\\) (green arrow)"
+            },
+            {
+              "explain": "Apply Newton's second law \\(m\\ddot{x}=\\text{net force}\\) in the upward direction.",
+              "work": "\\(m\\ddot{x}=-mg+mkv^2\\)"
+            },
+            {
+              "explain": "Divide every term by \\(m\\) (the mass cancels).",
+              "work": "\\(\\ddot{x}=-g+kv^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has gravity positive: gravity points down, which is negative when up is positive.\nB has both forces positive: the weight can not point up.\nD has the resistance negative: that would be the resistance for a mass moving up."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "4"
+          },
+          "keyPoints": [
+            {
+              "text": "positive direction is taken to be upwards",
+              "note": "Gravity is negative. Air resistance opposes the motion: the mass moves down, so the resistance is positive."
+            }
+          ],
+          "options": [
+            "\\(\\ddot{x}=g-kv^2\\)",
+            "\\(\\ddot{x}=g+kv^2\\)",
+            "\\(\\ddot{x}=-g+kv^2\\)",
+            "\\(\\ddot{x}=-g-kv^2\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\ddot{x}=-g+kv^2\\)"
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c) Bernadette is about to skydive for the first time. The forces acting on her will be gravity (\\(mg\\)), acting downwards which she assigns in the positive direction, and the air resistance is (\\(R=kv^2\\)), in the opposite direction.\nLet Bernadette's mass be \\(m\\) kg. Hence, \\(m\\dfrac{dv}{dt}=mg-kv^2\\).\n\n(i) Show that Bernadette's terminal velocity, \\(v_T=\\sqrt{\\dfrac{mg}{k}}\\).",
+          "hint": "Terminal velocity is reached when the acceleration is zero (the forces balance). Put \\(\\dfrac{dv}{dt}=0\\) into the given equation.",
+          "steps": [
+            {
+              "explain": "Terminal velocity is the constant speed reached when the air resistance exactly balances the weight. Then the velocity stops changing, so the acceleration is zero. The graph of the velocity against time levels off at \\(v_T\\) (green line).",
+              "work": "\\(\\dfrac{dv}{dt}=0\\ \\text{ when }v=v_T\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"26.0\" y1=\"170.0\" x2=\"304.4\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"310.0,170.0 303.0,172.8 303.0,167.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"40.0\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 42.8,25.0 37.2,25.0\" fill=\"#475569\"/><text x=\"300.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"54.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"40.0\" y1=\"70.0\" x2=\"304.0\" y2=\"70.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"34.0\" y=\"75.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v<tspan dy=\"3.9\" font-size=\"8.7\" font-style=\"normal\">T</tspan></text><polyline points=\"40.0,140.9 42.5,136.2 45.1,131.7 47.6,127.4 50.1,123.2 52.6,119.3 55.2,115.6 57.7,112.0 60.2,108.7 62.8,105.6 65.3,102.6 67.8,99.9 70.4,97.4 72.9,95.0 75.4,92.8 78.0,90.8 80.5,89.0 83.0,87.3 85.5,85.7 88.1,84.3 90.6,83.0 93.1,81.8 95.7,80.7 98.2,79.7 100.7,78.8 103.2,77.9 105.8,77.2 108.3,76.5 110.8,75.9 113.4,75.3 115.9,74.8 118.4,74.3 121.0,73.9 123.5,73.5 126.0,73.2 128.6,72.9 131.1,72.6 133.6,72.4 136.1,72.1 138.7,71.9 141.2,71.7 143.7,71.6 146.3,71.4 148.8,71.3 151.3,71.1 153.8,71.0 156.4,70.9 158.9,70.8 161.4,70.8 164.0,70.7 166.5,70.6 169.0,70.6 171.6,70.5 174.1,70.5 176.6,70.4 179.2,70.4 181.7,70.3 184.2,70.3 186.7,70.3 189.3,70.2 191.8,70.2 194.3,70.2 196.9,70.2 199.4,70.2 201.9,70.1 204.4,70.1 207.0,70.1 209.5,70.1 212.0,70.1 214.6,70.1 217.1,70.1 219.6,70.1 222.2,70.1 224.7,70.1 227.2,70.1 229.8,70.0 232.3,70.0 234.8,70.0 237.3,70.0 239.9,70.0 242.4,70.0 244.9,70.0 247.5,70.0 250.0,70.0 252.5,70.0 255.1,70.0 257.6,70.0 260.1,70.0 262.6,70.0 265.2,70.0 267.7,70.0 270.2,70.0 272.8,70.0 275.3,70.0 277.8,70.0 280.4,70.0 282.9,70.0 285.4,70.0 287.9,70.0 290.5,70.0 293.0,70.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"140.9\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"34.0\" y=\"145.9\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v<tspan dy=\"3.9\" font-size=\"8.7\" font-style=\"normal\">0</tspan></text></svg>"
+              }
+            },
+            {
+              "explain": "Put \\(\\dfrac{dv}{dt}=0\\) into the equation of motion.",
+              "work": "\\(m\\cdot0=mg-kv_T^2\\)"
+            },
+            {
+              "explain": "Rearrange: add \\(kv_T^2\\) to both sides.",
+              "work": "\\(kv_T^2=mg\\)"
+            },
+            {
+              "explain": "Divide by \\(k\\) (which is positive).",
+              "work": "\\(v_T^2=\\dfrac{mg}{k}\\)"
+            },
+            {
+              "explain": "Take the square root. Bernadette falls downwards and downwards is the positive direction, so the terminal velocity is the positive root.",
+              "work": "\\(v_T=\\sqrt{\\dfrac{mg}{k}}\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15ci"
+          },
+          "keyPoints": [
+            {
+              "text": "terminal velocity",
+              "note": "Terminal velocity: \\(\\dfrac{dv}{dt}=0\\), so \\(mg-kv^2=0\\)."
+            }
+          ],
+          "answer": "Terminal velocity means the velocity stops changing, so \\(\\dfrac{dv}{dt}=0\\). Then \\(mg-kv^2=0\\) gives \\(v^2=\\dfrac{mg}{k}\\) and \\(v_T=\\sqrt{\\dfrac{mg}{k}}\\) (positive, since downwards is positive).",
+          "solution": "Terminal velocity means the velocity stops changing, so \\(\\dfrac{dv}{dt}=0\\). Then \\(mg-kv^2=0\\) gives \\(v^2=\\dfrac{mg}{k}\\) and \\(v_T=\\sqrt{\\dfrac{mg}{k}}\\) (positive, since downwards is positive).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) Bernadette is about to skydive for the first time. The forces acting on her will be gravity (\\(mg\\)), acting downwards which she assigns in the positive direction, and the air resistance is (\\(R=kv^2\\)), in the opposite direction.\nLet Bernadette's mass be \\(m\\) kg. Hence, \\(m\\dfrac{dv}{dt}=mg-kv^2\\).\n\n(ii) Given that the initial velocity is \\(v_0\\), show that\n\n\\(t=\\dfrac{m}{2kv_T}\\ln\\left[\\left(\\dfrac{v_T+v}{v_T-v}\\right)\\left(\\dfrac{v_T-v_0}{v_T+v_0}\\right)\\right]\\),\n\nwhere \\(v\\) is velocity.",
+          "hint": "Part (i) tells you \\(mg=kv_T^2\\). Use it to write the right side with \\(v_T\\) and \\(v\\) only. Then separate the variables (\\(v\\) on one side, \\(t\\) on the other) and use partial fractions.",
+          "steps": [
+            {
+              "explain": "From part (i), \\(kv_T^2=mg\\). Replace \\(mg\\) in the equation of motion and factorise the right-hand side as a difference of squares.",
+              "work": "\\(m\\dfrac{dv}{dt}=mg-kv^2=kv_T^2-kv^2=k\\left(v_T^2-v^2\\right)\\)"
+            },
+            {
+              "explain": "Separate the variables: all the \\(v\\) on the left, \\(dt\\) on the right.",
+              "work": "\\(\\dfrac{m}{k}\\cdot\\dfrac{dv}{v_T^2-v^2}=dt\\)"
+            },
+            {
+              "explain": "Integrate from \\(t=0\\) (when \\(v=v_0\\)) to time \\(t\\) (when the velocity is \\(v\\)).",
+              "work": "\\(t=\\dfrac{m}{k}\\int_{v_0}^{v}\\dfrac{1}{v_T^2-v^2}\\,dv\\)"
+            },
+            {
+              "explain": "Split the fraction with partial fractions. The denominator factorises as \\(v_T^2-v^2=\\left(v_T-v\\right)\\left(v_T+v\\right)\\).",
+              "work": "\\(\\dfrac{1}{\\left(v_T-v\\right)\\left(v_T+v\\right)}=\\dfrac{A}{v_T-v}+\\dfrac{B}{v_T+v}\\)\n\\(1=A\\left(v_T+v\\right)+B\\left(v_T-v\\right)\\)"
+            },
+            {
+              "explain": "Find \\(A\\) and \\(B\\): put \\(v=v_T\\) to get \\(A\\), then \\(v=-v_T\\) to get \\(B\\).",
+              "work": "\\(v=v_T:\\ 1=2v_TA\\ \\Rightarrow\\ A=\\dfrac{1}{2v_T}\\)\n\\(v=-v_T:\\ 1=2v_TB\\ \\Rightarrow\\ B=\\dfrac{1}{2v_T}\\)"
+            },
+            {
+              "explain": "Put the partial fractions into the integral. Take out the constant \\(\\dfrac{1}{2v_T}\\).",
+              "work": "\\(t=\\dfrac{m}{2kv_T}\\int_{v_0}^{v}\\left(\\dfrac{1}{v_T-v}+\\dfrac{1}{v_T+v}\\right)dv\\)"
+            },
+            {
+              "explain": "Integrate each term. Careful with the first: the derivative of \\(v_T-v\\) is \\(-1\\), so \\(\\int\\dfrac{dv}{v_T-v}=-\\ln\\left|v_T-v\\right|\\). The second is \\(\\ln\\left|v_T+v\\right|\\). The velocity is less than \\(v_T\\) (she has not yet reached terminal velocity), so both brackets are positive and the absolute values are not needed.",
+              "work": "\\(t=\\dfrac{m}{2kv_T}\\Big[-\\ln\\left(v_T-v\\right)+\\ln\\left(v_T+v\\right)\\Big]_{v_0}^{v}\\)"
+            },
+            {
+              "explain": "Substitute the limits (upper minus lower).",
+              "work": "\\(t=\\dfrac{m}{2kv_T}\\Big\\{\\left[\\ln\\left(v_T+v\\right)-\\ln\\left(v_T-v\\right)\\right]-\\left[\\ln\\left(v_T+v_0\\right)-\\ln\\left(v_T-v_0\\right)\\right]\\Big\\}\\)"
+            },
+            {
+              "explain": "Combine with the log laws \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\) in each bracket.",
+              "work": "\\(t=\\dfrac{m}{2kv_T}\\left[\\ln\\dfrac{v_T+v}{v_T-v}-\\ln\\dfrac{v_T+v_0}{v_T-v_0}\\right]\\)"
+            },
+            {
+              "explain": "Use \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\) once more. Dividing by \\(\\dfrac{v_T+v_0}{v_T-v_0}\\) is the same as multiplying by \\(\\dfrac{v_T-v_0}{v_T+v_0}\\).",
+              "work": "\\(t=\\dfrac{m}{2kv_T}\\ln\\left[\\left(\\dfrac{v_T+v}{v_T-v}\\right)\\left(\\dfrac{v_T-v_0}{v_T+v_0}\\right)\\right]\\quad\\text{as required.}\\)\nBoth brackets are on the graph: the velocity grows from \\(v_0\\) towards \\(v_T\\) (green line), so \\(v_T-v\\) gets smaller and \\(t\\) gets large.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"26.0\" y1=\"170.0\" x2=\"304.4\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"310.0,170.0 303.0,172.8 303.0,167.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"40.0\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 42.8,25.0 37.2,25.0\" fill=\"#475569\"/><text x=\"300.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"54.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"40.0\" y1=\"70.0\" x2=\"304.0\" y2=\"70.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"34.0\" y=\"75.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v<tspan dy=\"3.9\" font-size=\"8.7\" font-style=\"normal\">T</tspan></text><polyline points=\"40.0,140.9 42.5,136.2 45.1,131.7 47.6,127.4 50.1,123.2 52.6,119.3 55.2,115.6 57.7,112.0 60.2,108.7 62.8,105.6 65.3,102.6 67.8,99.9 70.4,97.4 72.9,95.0 75.4,92.8 78.0,90.8 80.5,89.0 83.0,87.3 85.5,85.7 88.1,84.3 90.6,83.0 93.1,81.8 95.7,80.7 98.2,79.7 100.7,78.8 103.2,77.9 105.8,77.2 108.3,76.5 110.8,75.9 113.4,75.3 115.9,74.8 118.4,74.3 121.0,73.9 123.5,73.5 126.0,73.2 128.6,72.9 131.1,72.6 133.6,72.4 136.1,72.1 138.7,71.9 141.2,71.7 143.7,71.6 146.3,71.4 148.8,71.3 151.3,71.1 153.8,71.0 156.4,70.9 158.9,70.8 161.4,70.8 164.0,70.7 166.5,70.6 169.0,70.6 171.6,70.5 174.1,70.5 176.6,70.4 179.2,70.4 181.7,70.3 184.2,70.3 186.7,70.3 189.3,70.2 191.8,70.2 194.3,70.2 196.9,70.2 199.4,70.2 201.9,70.1 204.4,70.1 207.0,70.1 209.5,70.1 212.0,70.1 214.6,70.1 217.1,70.1 219.6,70.1 222.2,70.1 224.7,70.1 227.2,70.1 229.8,70.0 232.3,70.0 234.8,70.0 237.3,70.0 239.9,70.0 242.4,70.0 244.9,70.0 247.5,70.0 250.0,70.0 252.5,70.0 255.1,70.0 257.6,70.0 260.1,70.0 262.6,70.0 265.2,70.0 267.7,70.0 270.2,70.0 272.8,70.0 275.3,70.0 277.8,70.0 280.4,70.0 282.9,70.0 285.4,70.0 287.9,70.0 290.5,70.0 293.0,70.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"140.9\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"34.0\" y=\"145.9\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v<tspan dy=\"3.9\" font-size=\"8.7\" font-style=\"normal\">0</tspan></text><text x=\"250.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v → v<tspan dy=\"3.6\" font-size=\"8.1\" font-style=\"normal\">T</tspan></text></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15cii"
+          },
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Use \\(mg=kv_T^2\\), separate the variables, partial fractions \\(\\dfrac{1}{v_T^2-v^2}=\\dfrac{1}{2v_T}\\left[\\dfrac{1}{v_T-v}+\\dfrac{1}{v_T+v}\\right]\\), integrate from \\(v_0\\) to \\(v\\)."
+            }
+          ],
+          "answer": "Write \\(mg=kv_T^2\\) so that \\(m\\dfrac{dv}{dt}=k\\left(v_T^2-v^2\\right)\\). Separate the variables, use partial fractions \\(\\dfrac{1}{v_T^2-v^2}=\\dfrac{1}{2v_T}\\left(\\dfrac{1}{v_T-v}+\\dfrac{1}{v_T+v}\\right)\\) and integrate from \\(v_0\\) to \\(v\\).",
+          "solution": "Write \\(mg=kv_T^2\\) so that \\(m\\dfrac{dv}{dt}=k\\left(v_T^2-v^2\\right)\\). Separate the variables, use partial fractions \\(\\dfrac{1}{v_T^2-v^2}=\\dfrac{1}{2v_T}\\left(\\dfrac{1}{v_T-v}+\\dfrac{1}{v_T+v}\\right)\\) and integrate from \\(v_0\\) to \\(v\\).",
+          "manual": true
         }
       ]
     },
@@ -12328,6 +13016,69 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2020-ext2-q13d",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) A particle \\(A\\) is projected horizontally at a velocity of 50 m/s from the top of a tower which is 100 metres high.\nAt the same instant, another particle \\(B\\) is projected from the bottom of the tower, in the same vertical plane at a velocity of 100 m/s with an angle of elevation of \\(60^\\circ\\).\n\nUsing the base of the tower as the origin, show that the particles will collide and find the co-ordinates of the point where they do so.\nThe position vector of the particle, \\(\\underset{\\sim}{r}\\), from an initial point \\((h,\\ k)\\), at time \\(t\\) is\n\n\\(\\underset{\\sim}{r}(t)=\\left(Vt\\cos\\phi+h\\right)\\underset{\\sim}{i}+\\left(-\\dfrac{gt^2}{2}+Vt\\sin\\phi+k\\right)\\underset{\\sim}{j}\\),   (Do NOT prove this)\n\nwhere \\(V\\) is the magnitude of the initial velocity and \\(\\phi\\) is the angle, with respect to the horizontal, of the initial velocity.\n\nUse \\(g=10\\) and give your answer to the nearest metre.",
+          "hint": "Collision means the two particles have the SAME position at the SAME time. Write the position vector of each particle from the given formula, then set the \\(x\\)-components equal and the \\(y\\)-components equal.",
+          "steps": [
+            {
+              "explain": "Set up the data for each particle, with the base of the tower as the origin and \\(g=10\\). Particle A starts at the top of the tower, \\((0,\\ 100)\\), and is fired horizontally (\\(\\phi=0\\)). Particle B starts at the origin and is fired at \\(\\phi=60^\\circ\\).",
+              "work": "\\(A:\\ V=50,\\ \\phi=0,\\ (h,k)=(0,100)\\)\n\\(B:\\ V=100,\\ \\phi=60^\\circ,\\ (h,k)=(0,0)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 262\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"12.0\" y1=\"236.0\" x2=\"294.4\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,236.0 293.0,238.8 293.0,233.2\" fill=\"#475569\"/><line x1=\"30.0\" y1=\"246.0\" x2=\"30.0\" y2=\"17.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"30.0,12.0 32.8,19.0 27.2,19.0\" fill=\"#475569\"/><rect x=\"21\" y=\"36.0\" width=\"9\" height=\"200.0\" fill=\"#94a3b8\" fill-opacity=\".55\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"34.0\" y=\"252.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"44.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><polyline points=\"30.0,36.0 33.6,36.0 37.1,36.0 40.7,36.0 44.2,36.1 47.8,36.1 51.4,36.1 54.9,36.2 58.5,36.2 62.0,36.3 65.6,36.4 69.2,36.4 72.7,36.5 76.3,36.6 79.8,36.7 83.4,36.8 87.0,36.9 90.5,37.1 94.1,37.2 97.6,37.3 101.2,37.5 104.8,37.6 108.3,37.8 111.9,38.0 115.4,38.1 119.0,38.3 122.6,38.5 126.1,38.7 129.7,38.9 133.2,39.1 136.8,39.3 140.4,39.6 143.9,39.8 147.5,40.0 151.1,40.3 154.6,40.5 158.2,40.8 161.7,41.1 165.3,41.3 168.9,41.6 172.4,41.9 176.0,42.2 179.5,42.5 183.1,42.8 186.7,43.2 190.2,43.5 193.8,43.8 197.3,44.2 200.9,44.5 204.5,44.9 208.0,45.3 211.6,45.6 215.1,46.0 218.7,46.4 222.3,46.8 225.8,47.2 229.4,47.6 232.9,48.0 236.5,48.5 240.1,48.9 243.6,49.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polyline points=\"30.0,236.0 33.6,232.7 37.1,229.3 40.7,226.0 44.2,222.7 47.8,219.4 51.4,216.1 54.9,212.8 58.5,209.6 62.0,206.3 65.6,203.0 69.2,199.8 72.7,196.5 76.3,193.3 79.8,190.1 83.4,186.8 87.0,183.6 90.5,180.4 94.1,177.2 97.6,174.0 101.2,170.8 104.8,167.6 108.3,164.5 111.9,161.3 115.4,158.1 119.0,155.0 122.6,151.8 126.1,148.7 129.7,145.6 133.2,142.4 136.8,139.3 140.4,136.2 143.9,133.1 147.5,130.0 151.1,126.9 154.6,123.9 158.2,120.8 161.7,117.7 165.3,114.7 168.9,111.6 172.4,108.6 176.0,105.6 179.5,102.5 183.1,99.5 186.7,96.5 190.2,93.5 193.8,90.5 197.3,87.5 200.9,84.5 204.5,81.6 208.0,78.6 211.6,75.6 215.1,72.7 218.7,69.7 222.3,66.8 225.8,63.9 229.4,60.9 232.9,58.0 236.5,55.1 240.1,52.2 243.6,49.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"30.0\" y1=\"36.0\" x2=\"75.4\" y2=\"36.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"81.8,36.0 73.8,39.2 73.8,32.8\" fill=\"#dc2626\"/><text x=\"85.8\" y=\"28.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 m/s</text><line x1=\"30.0\" y1=\"236.0\" x2=\"52.8\" y2=\"196.5\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"56.0,191.0 54.8,199.5 49.2,196.3\" fill=\"#2563eb\"/><text x=\"62.0\" y=\"195.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 m/s</text><path d=\"M30.0,236.0 L54.0,236.0 A24,24 0 0 0 42.0,215.2 Z\" fill=\"#2563eb\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M54.0,236.0 A24,24 0 0 0 42.0,215.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"228.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"100.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"122.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the position of A: \\(\\cos0=1\\) and \\(\\sin0=0\\).",
+              "work": "\\(x_A=50t\\cos0+0=50t\\)\n\\(y_A=-5t^2+50t\\sin0+100=100-5t^2\\)"
+            },
+            {
+              "explain": "Write the position of B: \\(\\cos60^\\circ=\\dfrac{1}{2}\\) and \\(\\sin60^\\circ=\\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(x_B=100t\\cos60^\\circ+0=50t\\)\n\\(y_B=-5t^2+100t\\sin60^\\circ+0=50\\sqrt{3}\\,t-5t^2\\)"
+            },
+            {
+              "explain": "Compare the horizontal positions: they are equal for every \\(t\\). So the particles are always directly above one another, and they meet if their heights are equal.",
+              "work": "\\(x_A=x_B=50t\\ \\text{ for all }t\\)"
+            },
+            {
+              "explain": "Set the heights equal. The \\(-5t^2\\) terms cancel.",
+              "work": "\\(100-5t^2=50\\sqrt{3}\\,t-5t^2\\)\n\\(100=50\\sqrt{3}\\,t\\ \\Rightarrow\\ t=\\dfrac{2}{\\sqrt{3}}\\approx1.155\\ \\text{s}\\)"
+            },
+            {
+              "explain": "There is a positive time at which both the \\(x\\) and \\(y\\) positions are equal, so the particles do collide. We also check that this is before they hit the ground: the height is positive (next step), so both particles are still in the air.",
+              "work": "\\(t=\\dfrac{2}{\\sqrt{3}}>0\\ \\Rightarrow\\ \\text{the particles collide}\\)"
+            },
+            {
+              "explain": "Find the co-ordinates of the collision point (the black dot).",
+              "work": "\\(x=50t=50\\times\\dfrac{2}{\\sqrt{3}}=\\dfrac{100}{\\sqrt{3}}\\approx57.7\\approx58\\)\n\\(y=100-5t^2=100-5\\times\\dfrac{4}{3}=100-\\dfrac{20}{3}\\approx93.3\\approx93\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 262\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"12.0\" y1=\"236.0\" x2=\"294.4\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,236.0 293.0,238.8 293.0,233.2\" fill=\"#475569\"/><line x1=\"30.0\" y1=\"246.0\" x2=\"30.0\" y2=\"17.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"30.0,12.0 32.8,19.0 27.2,19.0\" fill=\"#475569\"/><rect x=\"21\" y=\"36.0\" width=\"9\" height=\"200.0\" fill=\"#94a3b8\" fill-opacity=\".55\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"34.0\" y=\"252.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"44.0\" y=\"30.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><polyline points=\"30.0,36.0 33.6,36.0 37.1,36.0 40.7,36.0 44.2,36.1 47.8,36.1 51.4,36.1 54.9,36.2 58.5,36.2 62.0,36.3 65.6,36.4 69.2,36.4 72.7,36.5 76.3,36.6 79.8,36.7 83.4,36.8 87.0,36.9 90.5,37.1 94.1,37.2 97.6,37.3 101.2,37.5 104.8,37.6 108.3,37.8 111.9,38.0 115.4,38.1 119.0,38.3 122.6,38.5 126.1,38.7 129.7,38.9 133.2,39.1 136.8,39.3 140.4,39.6 143.9,39.8 147.5,40.0 151.1,40.3 154.6,40.5 158.2,40.8 161.7,41.1 165.3,41.3 168.9,41.6 172.4,41.9 176.0,42.2 179.5,42.5 183.1,42.8 186.7,43.2 190.2,43.5 193.8,43.8 197.3,44.2 200.9,44.5 204.5,44.9 208.0,45.3 211.6,45.6 215.1,46.0 218.7,46.4 222.3,46.8 225.8,47.2 229.4,47.6 232.9,48.0 236.5,48.5 240.1,48.9 243.6,49.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polyline points=\"30.0,236.0 33.6,232.7 37.1,229.3 40.7,226.0 44.2,222.7 47.8,219.4 51.4,216.1 54.9,212.8 58.5,209.6 62.0,206.3 65.6,203.0 69.2,199.8 72.7,196.5 76.3,193.3 79.8,190.1 83.4,186.8 87.0,183.6 90.5,180.4 94.1,177.2 97.6,174.0 101.2,170.8 104.8,167.6 108.3,164.5 111.9,161.3 115.4,158.1 119.0,155.0 122.6,151.8 126.1,148.7 129.7,145.6 133.2,142.4 136.8,139.3 140.4,136.2 143.9,133.1 147.5,130.0 151.1,126.9 154.6,123.9 158.2,120.8 161.7,117.7 165.3,114.7 168.9,111.6 172.4,108.6 176.0,105.6 179.5,102.5 183.1,99.5 186.7,96.5 190.2,93.5 193.8,90.5 197.3,87.5 200.9,84.5 204.5,81.6 208.0,78.6 211.6,75.6 215.1,72.7 218.7,69.7 222.3,66.8 225.8,63.9 229.4,60.9 232.9,58.0 236.5,55.1 240.1,52.2 243.6,49.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"30.0\" y1=\"36.0\" x2=\"75.4\" y2=\"36.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"81.8,36.0 73.8,39.2 73.8,32.8\" fill=\"#dc2626\"/><text x=\"85.8\" y=\"28.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 m/s</text><line x1=\"30.0\" y1=\"236.0\" x2=\"52.8\" y2=\"196.5\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"56.0,191.0 54.8,199.5 49.2,196.3\" fill=\"#2563eb\"/><text x=\"62.0\" y=\"195.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 m/s</text><path d=\"M30.0,236.0 L54.0,236.0 A24,24 0 0 0 42.0,215.2 Z\" fill=\"#2563eb\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M54.0,236.0 A24,24 0 0 0 42.0,215.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"228.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><circle cx=\"243.6\" cy=\"49.3\" r=\"5.5\" fill=\"#1e293b\"/><text x=\"251.6\" y=\"65.3\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(58, 93)</text><line x1=\"243.6\" y1=\"49.3\" x2=\"243.6\" y2=\"236.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"243.6\" y1=\"49.3\" x2=\"30.0\" y2=\"49.3\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"100.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"122.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Answer: they collide at \\((58,\\ 93)\\) metres, after about 1.15 seconds.",
+              "work": "\\((x,\\ y)\\approx(58,\\ 93)\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "13d"
+          },
+          "keyPoints": [
+            {
+              "text": "show that the particles will collide",
+              "note": "Collision: same position at the same time. The x-positions are always equal, so solve for the time when the heights are equal."
+            }
+          ],
+          "answer": "The particles collide at time \\(t=\\dfrac{2}{\\sqrt{3}}\\approx1.15\\) s at the point \\((58,\\ 93)\\) (to the nearest metre). Both have the same horizontal position \\(x=50t\\) at every time, and their heights are equal when \\(t=\\dfrac{2}{\\sqrt{3}}\\).",
+          "solution": "The particles collide at time \\(t=\\dfrac{2}{\\sqrt{3}}\\approx1.15\\) s at the point \\((58,\\ 93)\\) (to the nearest metre). Both have the same horizontal position \\(x=50t\\) at every time, and their heights are equal when \\(t=\\dfrac{2}{\\sqrt{3}}\\).",
+          "manual": true
         }
       ]
     },
@@ -15002,6 +15753,121 @@
           ],
           "answer": 0,
           "solution": "It slows down until it stops at about \\(0.67L\\), then moves back toward the Earth with increasing speed."
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15biii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) (continued)\nThe spring is placed, with a mass \\(m\\), in a tube containing liquid and again, the mass is then pulled down by a distance \\(A\\) metres from the equilibrium position and released.\nThe spring will move in damped simple harmonic motion.\nThe mass \\(m\\) at a distance \\(x\\le A\\) experiences, while moving, a new resistance force \\(b\\dot{x}\\), in addition to a spring force \\(k(l+x)\\) and the gravity force \\(mg\\) as shown below.\n\n(iii) Show that the equation of the motion of the mass is \\(\\ddot{x}+\\dfrac{b}{m}\\dot{x}+\\dfrac{k}{m}x=0\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,10.0 300.0,10.0 290.0,26.0 50.0,26.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"95\" width=\"200\" height=\"130\" fill=\"#dbeafe\" stroke=\"none\"/><ellipse cx=\"170\" cy=\"95\" rx=\"100\" ry=\"10\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M70,70 L70,225 A100,10 0 0 0 270,225 L270,70\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\"/><ellipse cx=\"170\" cy=\"70\" rx=\"100\" ry=\"10\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\"/><polyline points=\"170.0,26.0 179.0,33.4 161.0,48.3 179.0,63.2 161.0,78.1 179.0,93.0 161.0,107.9 179.0,122.8 161.0,137.7 179.0,152.6 170.0,160.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"159\" y=\"160\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#facc15\" stroke=\"#92400e\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"171.0\" x2=\"170.0\" y2=\"140.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,136.0 172.4,142.0 167.6,142.0\" fill=\"#2563eb\"/><text x=\"188.0\" y=\"140.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k(l + x)</text><line x1=\"170.0\" y1=\"182.0\" x2=\"170.0\" y2=\"211.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,216.0 167.6,210.0 172.4,210.0\" fill=\"#1e293b\"/><text x=\"188.0\" y=\"214.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"154.0\" y=\"176.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bẋ</text></svg>"
+          },
+          "hint": "Add the new resistance force to the forces from part (i). Which way does the liquid push when the mass moves down (so \\(\\dot{x}>0\\))? Then use \\(kl=mg\\) again.",
+          "steps": [
+            {
+              "explain": "List the three forces on the mass using downwards as the positive direction (see the picture). The weight \\(mg\\) acts downwards (red, positive). The spring force \\(k(l+x)\\) acts upwards (blue, negative). The resistance \\(b\\dot{x}\\) opposes the motion: when the mass moves down (\\(\\dot{x}>0\\)) it acts upwards (green, negative); when the mass moves up it acts downwards, which the sign of \\(\\dot{x}\\) takes care of.",
+              "work": "\\(\\text{net downward force}=mg-k(l+x)-b\\dot{x}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"128\" y=\"78\" width=\"44\" height=\"44\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2.4\"/><text x=\"150.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><line x1=\"246.0\" y1=\"50.0\" x2=\"246.0\" y2=\"133.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"246.0,140.0 242.8,132.0 249.2,132.0\" fill=\"#475569\"/><text x=\"254.0\" y=\"86.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"254.0\" y=\"106.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">down is</text><text x=\"254.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">positive</text><line x1=\"150.0\" y1=\"78.0\" x2=\"150.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 154.0,28.0 146.0,28.0\" fill=\"#2563eb\"/><text x=\"160.0\" y=\"42.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k(l + x)</text><line x1=\"150.0\" y1=\"122.0\" x2=\"150.0\" y2=\"174.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,182.0 146.0,172.0 154.0,172.0\" fill=\"#dc2626\"/><text x=\"160.0\" y=\"164.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"136.0\" y1=\"78.0\" x2=\"136.0\" y2=\"46.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"136.0,38.0 140.0,48.0 132.0,48.0\" fill=\"#16a34a\"/><text x=\"128.0\" y=\"56.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bẋ</text><text x=\"120.0\" y=\"120.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">resists the motion</text></svg>"
+              }
+            },
+            {
+              "explain": "Newton's second law: \\(m\\ddot{x}=\\text{net force}\\).",
+              "work": "\\(m\\ddot{x}=mg-k(l+x)-b\\dot{x}\\)"
+            },
+            {
+              "explain": "Expand the bracket and group \\(mg-kl\\).",
+              "work": "\\(m\\ddot{x}=\\left(mg-kl\\right)-kx-b\\dot{x}\\)"
+            },
+            {
+              "explain": "At the equilibrium position (no motion) the forces balance, as in part (i): \\(kl=mg\\), so \\(mg-kl=0\\).",
+              "work": "\\(m\\ddot{x}=-kx-b\\dot{x}\\)"
+            },
+            {
+              "explain": "Move all terms to the left side: \\(m\\ddot{x}+b\\dot{x}+kx=0\\).",
+              "work": "\\(m\\ddot{x}+b\\dot{x}+kx=0\\)"
+            },
+            {
+              "explain": "Divide every term by \\(m\\).",
+              "work": "\\(\\ddot{x}+\\dfrac{b}{m}\\dot{x}+\\dfrac{k}{m}x=0\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15biii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the equation of the motion",
+              "note": "Newton: m·ẍ = mg − k(l + x) − b·ẋ, then use kl = mg and divide by m."
+            }
+          ],
+          "answer": "With downwards positive: \\(m\\ddot{x}=mg-k(l+x)-b\\dot{x}\\). Use \\(kl=mg\\) from the equilibrium, then divide by \\(m\\).",
+          "solution": "With downwards positive: \\(m\\ddot{x}=mg-k(l+x)-b\\dot{x}\\). Use \\(kl=mg\\) from the equilibrium, then divide by \\(m\\).",
+          "manual": true
+        },
+        {
+          "id": "sydneyboys2020-ext2-q15biv",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) (continued)\nThe spring is placed, with a mass \\(m\\), in a tube containing liquid and again, the mass is then pulled down by a distance \\(A\\) metres from the equilibrium position and released.\nThe spring will move in damped simple harmonic motion.\nThe mass \\(m\\) at a distance \\(x\\le A\\) experiences, while moving, a new resistance force \\(b\\dot{x}\\), in addition to a spring force \\(k(l+x)\\) and the gravity force \\(mg\\) as shown below.\n\n(iv) Given that \\(x=Ae^{-\\frac{bt}{2m}}\\cos\\left(\\omega_1t+\\phi\\right)\\) is a solution of the differential equation in part (iii) and that\n\n\\(\\ddot{x}=Ae^{-\\frac{bt}{2m}}\\cos\\left(\\omega_1t+\\phi\\right)\\left(\\dfrac{b^2}{4m^2}-\\omega_1^2\\right)+\\dfrac{Ab\\omega_1}{m}e^{-\\frac{bt}{2m}}\\sin\\left(\\omega_1t+\\phi\\right)\\),  (Do NOT prove this)\n\nShow that \\(\\omega_1=\\sqrt{\\dfrac{k}{m}-\\dfrac{b^2}{4m^2}}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,10.0 300.0,10.0 290.0,26.0 50.0,26.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"95\" width=\"200\" height=\"130\" fill=\"#dbeafe\" stroke=\"none\"/><ellipse cx=\"170\" cy=\"95\" rx=\"100\" ry=\"10\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M70,70 L70,225 A100,10 0 0 0 270,225 L270,70\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\"/><ellipse cx=\"170\" cy=\"70\" rx=\"100\" ry=\"10\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\"/><polyline points=\"170.0,26.0 179.0,33.4 161.0,48.3 179.0,63.2 161.0,78.1 179.0,93.0 161.0,107.9 179.0,122.8 161.0,137.7 179.0,152.6 170.0,160.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"159\" y=\"160\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#facc15\" stroke=\"#92400e\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"171.0\" x2=\"170.0\" y2=\"140.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,136.0 172.4,142.0 167.6,142.0\" fill=\"#2563eb\"/><text x=\"188.0\" y=\"140.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k(l + x)</text><line x1=\"170.0\" y1=\"182.0\" x2=\"170.0\" y2=\"211.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"170.0,216.0 167.6,210.0 172.4,210.0\" fill=\"#1e293b\"/><text x=\"188.0\" y=\"214.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"154.0\" y=\"176.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bẋ</text></svg>"
+          },
+          "hint": "Write \\(p=\\dfrac{b}{2m}\\) to make the algebra shorter, so \\(x=Ae^{-pt}\\cos(\\omega_1t+\\phi)\\). Find \\(\\dot{x}\\) with the product rule and put everything into the equation from part (iii).",
+          "steps": [
+            {
+              "explain": "To keep the working short, let \\(p=\\dfrac{b}{2m}\\) (so \\(\\dfrac{b}{m}=2p\\) and \\(\\dfrac{b^2}{4m^2}=p^2\\)). Write \\(c=\\cos(\\omega_1t+\\phi)\\) and \\(s=\\sin(\\omega_1t+\\phi)\\).",
+              "work": "\\(x=Ae^{-pt}c\\)\n\\(\\ddot{x}=Ae^{-pt}\\left[\\left(p^2-\\omega_1^2\\right)c+2p\\omega_1s\\right]\\)\n(the given \\(\\ddot{x}\\), since \\(\\dfrac{Ab\\omega_1}{m}=2pA\\omega_1\\))"
+            },
+            {
+              "explain": "We need \\(\\dot{x}\\) too. Differentiate \\(x=Ae^{-pt}c\\) with the product rule: \\(\\dfrac{d}{dt}\\left(e^{-pt}\\right)=-pe^{-pt}\\) and \\(\\dfrac{d}{dt}\\cos(\\omega_1t+\\phi)=-\\omega_1s\\).",
+              "work": "\\(\\dot{x}=A\\left[-pe^{-pt}c+e^{-pt}\\left(-\\omega_1s\\right)\\right]=Ae^{-pt}\\left[-pc-\\omega_1s\\right]\\)"
+            },
+            {
+              "explain": "Substitute into the equation of motion from part (iii), \\(\\ddot{x}+\\dfrac{b}{m}\\dot{x}+\\dfrac{k}{m}x=0\\), with \\(\\dfrac{b}{m}=2p\\).",
+              "work": "\\(Ae^{-pt}\\left[\\left(p^2-\\omega_1^2\\right)c+2p\\omega_1s\\right]+2p\\cdot Ae^{-pt}\\left[-pc-\\omega_1s\\right]+\\dfrac{k}{m}Ae^{-pt}c=0\\)"
+            },
+            {
+              "explain": "Take out the common factor \\(Ae^{-pt}\\) and expand the middle term.",
+              "work": "\\(Ae^{-pt}\\left[\\left(p^2-\\omega_1^2\\right)c+2p\\omega_1s-2p^2c-2p\\omega_1s+\\dfrac{k}{m}c\\right]=0\\)"
+            },
+            {
+              "explain": "The two \\(s\\) terms cancel: \\(+2p\\omega_1s-2p\\omega_1s=0\\). Collect the \\(c\\) terms.",
+              "work": "\\(Ae^{-pt}\\,c\\left[p^2-\\omega_1^2-2p^2+\\dfrac{k}{m}\\right]=0\\)\n\\(Ae^{-pt}\\,c\\left[\\dfrac{k}{m}-p^2-\\omega_1^2\\right]=0\\)"
+            },
+            {
+              "explain": "This must be true for all times \\(t\\). The factor \\(Ae^{-pt}\\) is never zero and \\(c=\\cos(\\omega_1t+\\phi)\\) is not zero for all \\(t\\), so the bracket must be zero.",
+              "work": "\\(\\dfrac{k}{m}-p^2-\\omega_1^2=0\\)"
+            },
+            {
+              "explain": "Solve for \\(\\omega_1^2\\) and put back \\(p^2=\\dfrac{b^2}{4m^2}\\).",
+              "work": "\\(\\omega_1^2=\\dfrac{k}{m}-p^2=\\dfrac{k}{m}-\\dfrac{b^2}{4m^2}\\)"
+            },
+            {
+              "explain": "The angular frequency is positive, so take the positive square root.",
+              "work": "\\(\\omega_1=\\sqrt{\\dfrac{k}{m}-\\dfrac{b^2}{4m^2}}\\quad\\text{as required.}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Assessment Task 3 Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "number": "15biv"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Sub \\(x\\), \\(\\dot{x}\\) and the given \\(\\ddot{x}\\) into \\(\\ddot{x}+\\dfrac{b}{m}\\dot{x}+\\dfrac{k}{m}x=0\\): the sine terms cancel and the cosine bracket must be zero."
+            }
+          ],
+          "answer": "Differentiate \\(x\\) once to find \\(\\dot{x}\\). Substitute \\(x\\), \\(\\dot{x}\\) and the given \\(\\ddot{x}\\) into \\(\\ddot{x}+\\dfrac{b}{m}\\dot{x}+\\dfrac{k}{m}x=0\\). The sine terms cancel and what is left is \\(\\cos(\\omega_1t+\\phi)\\) times a bracket that must be zero.",
+          "solution": "Differentiate \\(x\\) once to find \\(\\dot{x}\\). Substitute \\(x\\), \\(\\dot{x}\\) and the given \\(\\ddot{x}\\) into \\(\\ddot{x}+\\dfrac{b}{m}\\dot{x}+\\dfrac{k}{m}x=0\\). The sine terms cancel and what is left is \\(\\cos(\\omega_1t+\\phi)\\) times a bracket that must be zero.",
+          "manual": true
         }
       ]
     },
