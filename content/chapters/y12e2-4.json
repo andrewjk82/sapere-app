@@ -2400,6 +2400,155 @@
           ],
           "answer": 2,
           "solution": "\\(\\text{No: }x=4\\text{ needs }\\lambda=1\\text{, but then }y=2\\neq-1\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Which of the following points lies on the line described by the vector equation\n\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\ 2\\\\ -1\\end{pmatrix}+\\lambda\\begin{pmatrix}-2\\\\ 3\\\\ 1\\end{pmatrix}\\)",
+          "hint": "A point lies on the line when one single value of \\(\\lambda\\) gives all three coordinates. Find \\(\\lambda\\) from one coordinate, then test it in the other two.",
+          "steps": [
+            {
+              "explain": "A point is on the line if there is a value of \\(\\lambda\\) with \\(\\underset{\\sim}{r}=\\) that point. Look at the \\(x\\)-coordinates of the options: two options have \\(x=-3\\) and two have \\(x=3\\). Find \\(\\lambda\\) for each.",
+              "work": "\\(x:\\ 1-2\\lambda=3\\Rightarrow\\lambda=-1\\)\n\\(x:\\ 1-2\\lambda=-3\\Rightarrow\\lambda=2\\)"
+            },
+            {
+              "explain": "Test \\(\\lambda=2\\) for options A and B (the two with \\(x=-3\\)). Substitute into the vector equation.",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\ 2\\\\ -1\\end{pmatrix}+2\\begin{pmatrix}-2\\\\ 3\\\\ 1\\end{pmatrix}\\)\n\\(=\\begin{pmatrix}1-4\\\\ 2+6\\\\ -1+2\\end{pmatrix}=\\begin{pmatrix}-3\\\\ 8\\\\ 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Compare with A \\(\\begin{pmatrix}-3\\\\ 9\\\\ 1\\end{pmatrix}\\) and B \\(\\begin{pmatrix}-3\\\\ -8\\\\ -3\\end{pmatrix}\\): the \\(y\\)-coordinate is 8, not 9 and not \\(-8\\). Neither A nor B is on the line.",
+              "work": "\\(A:\\ y=9\\neq8\\ \\Rightarrow\\ \\text{not on the line}\\)\n\\(B:\\ y=-8\\neq8\\ \\Rightarrow\\ \\text{not on the line}\\)"
+            },
+            {
+              "explain": "Test \\(\\lambda=-1\\) for options C and D (the two with \\(x=3\\)).",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\ 2\\\\ -1\\end{pmatrix}-1\\begin{pmatrix}-2\\\\ 3\\\\ 1\\end{pmatrix}\\)\n\\(=\\begin{pmatrix}1+2\\\\ 2-3\\\\ -1-1\\end{pmatrix}=\\begin{pmatrix}3\\\\ -1\\\\ -2\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Compare with C \\(\\begin{pmatrix}3\\\\ -1\\\\ -2\\end{pmatrix}\\): all three coordinates match. For D \\(\\begin{pmatrix}3\\\\ -5\\\\ 2\\end{pmatrix}\\) the \\(y\\) and \\(z\\) coordinates differ.",
+              "work": "\\(C:\\ x=3,\\ y=-1,\\ z=-2\\ \\text{all match with }\\lambda=-1\\)\n\\(D:\\ y=-5\\neq-1\\ \\Rightarrow\\ \\text{not on the line}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "1"
+          },
+          "keyPoints": [
+            {
+              "text": "Which of the following points lies on the line",
+              "note": "One value of \\(\\lambda\\) must give all three coordinates."
+            }
+          ],
+          "options": [
+            "\\(\\begin{pmatrix}-3\\\\ 9\\\\ 1\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-3\\\\ -8\\\\ -3\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}3\\\\ -1\\\\ -2\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}3\\\\ -5\\\\ 2\\end{pmatrix}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\begin{pmatrix}3\\\\ -1\\\\ -2\\end{pmatrix}\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q6di",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Consider the points:\n\\(A=(4,3,-2),\\ B=(-3,-6,10)\\ \\text{and}\\ C=(-38,-51,-49)\\)\n\nFind the equation of the line, \\(\\underset{\\sim}{r}\\), which passes through A and B.",
+          "hint": "A line through two points needs one point and a direction. The direction is \\(\\overrightarrow{AB}\\) = (B's position vector) − (A's position vector).",
+          "steps": [
+            {
+              "explain": "A vector equation of a line has the form (position vector of a point on the line) + \\(\\lambda\\) × (direction vector). Use A as the point.",
+              "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
+            },
+            {
+              "explain": "The direction vector is \\(\\overrightarrow{AB}=B-A\\): subtract A from B, component by component.",
+              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}-3\\\\ -6\\\\ 10\\end{pmatrix}-\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}\\)\n\\(=\\begin{pmatrix}-3-4\\\\ -6-3\\\\ 10-(-2)\\end{pmatrix}=\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Write the equation.",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Check: when \\(\\lambda=1\\) the equation should give B.",
+              "work": "\\(\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}=\\begin{pmatrix}-3\\\\ -6\\\\ 10\\end{pmatrix}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has an arithmetic slip in the direction: \\(-6-3\\) is \\(-9\\) (not \\(-3\\)) and \\(10-(-2)\\) is \\(12\\) (not 8).\nC has the wrong direction: \\(\\begin{pmatrix}1\\\\ 3\\\\ -2\\end{pmatrix}\\) is not a multiple of \\(\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\).\nD uses the position vector of B as the direction, instead of \\(B-A\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "6di"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the equation of the line",
+              "note": "Direction vector = \\(B-A\\), then add a point on the line."
+            }
+          ],
+          "options": [
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\\\ -3\\\\ 8\\end{pmatrix}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ 3\\\\ -2\\end{pmatrix}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-3\\\\ -6\\\\ 10\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q6dii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Consider the points:\n\\(A=(4,3,-2),\\ B=(-3,-6,10)\\ \\text{and}\\ C=(-38,-51,-49)\\)\n\nThe line through A and B has equation \\(\\underset{\\sim}{r}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\).\n\nShow that A, B and C are not collinear.",
+          "hint": "Three points are collinear only if the third lies on the line through the first two. Put C into the line equation and see whether one value of \\(\\lambda\\) works for all three coordinates.",
+          "steps": [
+            {
+              "explain": "A, B and C are collinear exactly when C lies on the line through A and B. Put the position vector of C equal to the line equation.",
+              "work": "\\(\\begin{pmatrix}-38\\\\ -51\\\\ -49\\end{pmatrix}=\\begin{pmatrix}4\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\\\ -9\\\\ 12\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Write one equation for each coordinate.",
+              "work": "\\(x:\\ -38=4-7\\lambda\\)\n\\(y:\\ -51=3-9\\lambda\\)\n\\(z:\\ -49=-2+12\\lambda\\)"
+            },
+            {
+              "explain": "Solve the \\(x\\) equation.",
+              "work": "\\(-42=-7\\lambda\\)\n\\(\\lambda=6\\)"
+            },
+            {
+              "explain": "Solve the \\(y\\) equation.",
+              "work": "\\(-54=-9\\lambda\\)\n\\(\\lambda=6\\)"
+            },
+            {
+              "explain": "Solve the \\(z\\) equation.",
+              "work": "\\(-47=12\\lambda\\)\n\\(\\lambda=-\\dfrac{47}{12}\\)"
+            },
+            {
+              "explain": "Compare. For C to be on the line, one value of \\(\\lambda\\) must satisfy all three. The first two give \\(\\lambda=6\\) but the third gives \\(\\lambda=-\\dfrac{47}{12}\\neq6\\).",
+              "work": "There is no single \\(\\lambda\\), so C is not on line AB. Hence A, B and C are not collinear. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "6dii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Collinear means the third point is on the line through the other two."
+            }
+          ],
+          "answer": "If C were on line AB, one value of \\(\\lambda\\) would give \\(C=(-38,-51,-49)\\). The \\(x\\) and \\(y\\) coordinates give \\(\\lambda=6\\), but the \\(z\\) coordinate gives \\(\\lambda=-\\dfrac{47}{12}\\). The values differ, so C is not on the line, and A, B, C are not collinear.",
+          "solution": "If C were on line AB, one value of \\(\\lambda\\) would give \\(C=(-38,-51,-49)\\). The \\(x\\) and \\(y\\) coordinates give \\(\\lambda=6\\), but the \\(z\\) coordinate gives \\(\\lambda=-\\dfrac{47}{12}\\). The values differ, so C is not on the line, and A, B, C are not collinear.",
+          "manual": true
         }
       ]
     },
@@ -4060,6 +4209,68 @@
           "answer": "Equate components: \\(1+\\lambda=2+t\\), \\(-1+\\lambda=t\\), \\(1-\\lambda=t^2\\). The first two both give \\(\\lambda=1+t\\). The third gives \\(-t=t^2\\), so \\(t(t+1)=0\\) and \\(t=0\\) or \\(t=-1\\): two values, so two different intersection points, \\((2,0,0)\\) and \\((1,-1,1)\\).",
           "solution": "Equate components: \\(1+\\lambda=2+t\\), \\(-1+\\lambda=t\\), \\(1-\\lambda=t^2\\). The first two both give \\(\\lambda=1+t\\). The third gives \\(-t=t^2\\), so \\(t(t+1)=0\\) and \\(t=0\\) or \\(t=-1\\): two values, so two different intersection points, \\((2,0,0)\\) and \\((1,-1,1)\\).",
           "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q6b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Relative to the origin, O, the points A, B, C and D have position vectors given by:\n\\(A:\\ -4\\underset{\\sim}{i}+3\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\)\n\\(B:\\ 4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\)\n\\(C:\\ 4\\underset{\\sim}{i}-\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)\n\\(D:\\ 2\\underset{\\sim}{j}-6\\underset{\\sim}{k}\\)\n\nFind the position vector of the point of intersection of the lines AC and BD.",
+          "hint": "Write each line as (a point) + (parameter) × (direction vector), using different letters (\\(\\lambda\\) and \\(\\mu\\)). Equate the \\(i,j,k\\) components, solve for the parameters from two equations and check in the third.",
+          "steps": [
+            {
+              "explain": "Find the direction vector of each line: end point minus start point.",
+              "work": "\\(\\overrightarrow{AC}=\\begin{pmatrix}4\\\\ -1\\\\ -1\\end{pmatrix}-\\begin{pmatrix}-4\\\\ 3\\\\ 3\\end{pmatrix}=\\begin{pmatrix}8\\\\ -4\\\\ -4\\end{pmatrix}\\)\n\\(\\overrightarrow{BD}=\\begin{pmatrix}0\\\\ 2\\\\ -6\\end{pmatrix}-\\begin{pmatrix}4\\\\ -2\\\\ 6\\end{pmatrix}=\\begin{pmatrix}-4\\\\ 4\\\\ -12\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Write each line as a point plus a multiple of its direction. Use \\(\\lambda\\) for line AC and \\(\\mu\\) for line BD (different letters, since the parameters at the crossing point are usually different).",
+              "work": "\\(\\underset{\\sim}{r}_{AC}=\\begin{pmatrix}-4\\\\ 3\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}8\\\\ -4\\\\ -4\\end{pmatrix}\\)\n\\(\\underset{\\sim}{r}_{BD}=\\begin{pmatrix}4\\\\ -2\\\\ 6\\end{pmatrix}+\\mu\\begin{pmatrix}-4\\\\ 4\\\\ -12\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "At an intersection point the two position vectors are equal. Equate each component.",
+              "work": "\\(i:\\ -4+8\\lambda=4-4\\mu\\qquad(1)\\)\n\\(j:\\ 3-4\\lambda=-2+4\\mu\\qquad(2)\\)\n\\(k:\\ 3-4\\lambda=6-12\\mu\\qquad(3)\\)"
+            },
+            {
+              "explain": "The left sides of (2) and (3) are both \\(3-4\\lambda\\). So the right sides are equal. This removes \\(\\lambda\\) and leaves one equation in \\(\\mu\\).",
+              "work": "\\(-2+4\\mu=6-12\\mu\\)\n\\(16\\mu=8\\)\n\\(\\mu=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\mu=\\dfrac{1}{2}\\) in (2) to find \\(\\lambda\\).",
+              "work": "\\(3-4\\lambda=-2+4\\left(\\dfrac{1}{2}\\right)=0\\)\n\\(\\lambda=\\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "Check in (1) (the equation we have not used yet). If both sides match, the lines really intersect.",
+              "work": "\\(\\text{LHS}=-4+8\\left(\\dfrac{3}{4}\\right)=2\\)\n\\(\\text{RHS}=4-4\\left(\\dfrac{1}{2}\\right)=2\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Substitute \\(\\lambda=\\dfrac{3}{4}\\) into the equation of line AC for the position vector of the intersection.",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-4\\\\ 3\\\\ 3\\end{pmatrix}+\\dfrac{3}{4}\\begin{pmatrix}8\\\\ -4\\\\ -4\\end{pmatrix}=\\begin{pmatrix}2\\\\ 0\\\\ 0\\end{pmatrix}=\\begin{pmatrix}2\\\\ 0\\\\ 0\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Check the same point with line BD, \\(\\mu=\\dfrac{1}{2}\\): \\(\\begin{pmatrix}4\\\\ -2\\\\ 6\\end{pmatrix}+\\dfrac{1}{2}\\begin{pmatrix}-4\\\\ 4\\\\ -12\\end{pmatrix}=\\begin{pmatrix}2\\\\ 0\\\\ 0\\end{pmatrix}\\ \\checkmark\\).\nB is the point on BD at \\(\\mu=\\dfrac{3}{4}\\) (wrong parameter, not on AC). C is the point on AC at \\(\\lambda=\\dfrac{1}{2}\\). D is the point on BD at \\(\\mu=\\dfrac{1}{4}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "6b"
+          },
+          "keyPoints": [
+            {
+              "text": "point of intersection",
+              "note": "Equate components, using different parameters for the two lines."
+            }
+          ],
+          "options": [
+            "\\(2\\underset{\\sim}{i}\\)",
+            "\\(\\underset{\\sim}{i}+\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\)",
+            "\\(\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)",
+            "\\(3\\underset{\\sim}{i}-\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(2\\underset{\\sim}{i}\\)"
         }
       ]
     },
@@ -6753,6 +6964,64 @@
           ],
           "answer": 1,
           "solution": "Within the sphere, but not at the centre"
+        },
+        {
+          "id": "smithshill2021-ext2-q6a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Find the centre and radius of the sphere with equation:\n\\(x^2+y^2+z^2-x+2y+3z=1\\)",
+          "hint": "Complete the square separately for the \\(x\\) terms, the \\(y\\) terms and the \\(z\\) terms. The result looks like \\((x-a)^2+(y-b)^2+(z-c)^2=r^2\\).",
+          "steps": [
+            {
+              "explain": "Group the \\(x\\), \\(y\\) and \\(z\\) terms together.",
+              "work": "\\(\\left(x^2-x\\right)+\\left(y^2+2y\\right)+\\left(z^2+3z\\right)=1\\)"
+            },
+            {
+              "explain": "Complete the square on each bracket. Take half of the coefficient of the linear term, square it, add and subtract it. Half of \\(-1\\) is \\(-\\dfrac{1}{2}\\); half of \\(2\\) is \\(1\\); half of \\(3\\) is \\(\\dfrac{3}{2}\\).",
+              "work": "\\(x^2-x=\\left(x-\\dfrac{1}{2}\\right)^2-\\dfrac{1}{4}\\)\n\\(y^2+2y=(y+1)^2-1\\)\n\\(z^2+3z=\\left(z+\\dfrac{3}{2}\\right)^2-\\dfrac{9}{4}\\)"
+            },
+            {
+              "explain": "Substitute back into the equation.",
+              "work": "\\(\\left(x-\\dfrac{1}{2}\\right)^2-\\dfrac{1}{4}+(y+1)^2-1+\\left(z+\\dfrac{3}{2}\\right)^2-\\dfrac{9}{4}=1\\)"
+            },
+            {
+              "explain": "Move the numbers to the right-hand side and add them: \\(1+\\dfrac{1}{4}+1+\\dfrac{9}{4}\\).",
+              "work": "\\(\\left(x-\\dfrac{1}{2}\\right)^2+(y+1)^2+\\left(z+\\dfrac{3}{2}\\right)^2=1+\\dfrac{1}{4}+1+\\dfrac{9}{4}\\)\n\\(=\\dfrac{4}{4}+\\dfrac{1}{4}+\\dfrac{4}{4}+\\dfrac{9}{4}=\\dfrac{18}{4}=\\dfrac{9}{2}\\)"
+            },
+            {
+              "explain": "Read off the centre from the signs inside the brackets: \\(x-\\dfrac{1}{2}\\) gives \\(x_0=\\dfrac{1}{2}\\), \\(y+1\\) gives \\(y_0=-1\\), \\(z+\\dfrac{3}{2}\\) gives \\(z_0=-\\dfrac{3}{2}\\).",
+              "work": "\\(\\text{centre}=\\left(\\dfrac{1}{2},-1,-\\dfrac{3}{2}\\right)\\)"
+            },
+            {
+              "explain": "The radius is the square root of the right-hand side.",
+              "work": "\\(r^2=\\dfrac{9}{2}\\)\n\\(r=\\sqrt{\\dfrac{9}{2}}=\\dfrac{3}{\\sqrt{2}}=\\dfrac{3\\sqrt{2}}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the signs of the centre reversed: the bracket \\((x-a)\\) means the centre is at \\(+a\\).\nC gives \\(r=\\dfrac{9}{2}\\), but that is \\(r^2\\): you must take the square root.\nD leaves out the \\(1\\) from the right-hand side of the original equation: \\(\\sqrt{\\dfrac{1}{4}+1+\\dfrac{9}{4}}=\\sqrt{\\dfrac{7}{2}}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "6a"
+          },
+          "keyPoints": [
+            {
+              "text": "Find the centre and radius",
+              "note": "Complete the square in \\(x\\), \\(y\\) and \\(z\\) separately."
+            }
+          ],
+          "options": [
+            "\\(\\text{centre }\\left(\\dfrac{1}{2},-1,-\\dfrac{3}{2}\\right),\\ r=\\dfrac{3\\sqrt{2}}{2}\\)",
+            "\\(\\text{centre }\\left(-\\dfrac{1}{2},1,\\dfrac{3}{2}\\right),\\ r=\\dfrac{3\\sqrt{2}}{2}\\)",
+            "\\(\\text{centre }\\left(\\dfrac{1}{2},-1,-\\dfrac{3}{2}\\right),\\ r=\\dfrac{9}{2}\\)",
+            "\\(\\text{centre }\\left(\\dfrac{1}{2},-1,-\\dfrac{3}{2}\\right),\\ r=\\sqrt{\\dfrac{7}{2}}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\text{centre }\\left(\\dfrac{1}{2},-1,-\\dfrac{3}{2}\\right),\\ r=\\dfrac{3\\sqrt{2}}{2}\\)"
         }
       ]
     },
@@ -10748,6 +11017,171 @@
           ],
           "answer": 1,
           "solution": "\\(x=\\dfrac{3}{4},\\ y=0\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "If the vectors \\(\\underset{\\sim}{u}=\\lambda\\underset{\\sim}{i}+\\lambda\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=\\lambda\\underset{\\sim}{i}-2\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\) are perpendicular, then:",
+          "hint": "Perpendicular vectors have dot product zero. Multiply matching components, add them, set the sum equal to 0 and solve the quadratic in \\(\\lambda\\).",
+          "steps": [
+            {
+              "explain": "Perpendicular vectors have a dot product of zero.",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=0\\)"
+            },
+            {
+              "explain": "Write each vector as a column of its \\(i,j,k\\) components, then multiply matching components.",
+              "work": "\\(\\underset{\\sim}{u}=\\begin{pmatrix}\\lambda\\\\ \\lambda\\\\ 2\\end{pmatrix},\\qquad \\underset{\\sim}{v}=\\begin{pmatrix}\\lambda\\\\ -2\\\\ -4\\end{pmatrix}\\)\n\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=\\lambda\\cdot\\lambda+\\lambda\\cdot(-2)+2\\cdot(-4)\\)"
+            },
+            {
+              "explain": "Simplify and set equal to zero.",
+              "work": "\\(\\lambda^2-2\\lambda-8=0\\)"
+            },
+            {
+              "explain": "Factorise. Look for two numbers with product \\(-8\\) and sum \\(-2\\): they are \\(-4\\) and \\(2\\).",
+              "work": "\\((\\lambda-4)(\\lambda+2)=0\\)"
+            },
+            {
+              "explain": "Each factor can be zero.",
+              "work": "\\(\\lambda-4=0\\Rightarrow\\lambda=4\\)\n\\(\\lambda+2=0\\Rightarrow\\lambda=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(\\lambda=-4\\): \\((-4)^2-2(-4)-8=16+8-8=16\\neq0\\).\nC has \\(\\lambda=2\\) and \\(-4\\): \\(2^2-2(2)-8=-8\\neq0\\).\nD has \\(\\lambda=2\\): \\(2^2-2(2)-8=-8\\neq0\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "2"
+          },
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Perpendicular vectors have \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=0\\)."
+            }
+          ],
+          "options": [
+            "\\(\\lambda=-2\\ \\text{or}\\ \\lambda=4\\)",
+            "\\(\\lambda=-2\\ \\text{or}\\ \\lambda=-4\\)",
+            "\\(\\lambda=2\\ \\text{or}\\ \\lambda=-4\\)",
+            "\\(\\lambda=2\\ \\text{or}\\ \\lambda=4\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\lambda=-2\\ \\text{or}\\ \\lambda=4\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q6c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Given that the vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) satisfy \\(\\underset{\\sim}{u}=9\\underset{\\sim}{i}+4\\underset{\\sim}{j}-\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=8\\underset{\\sim}{i}-5\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\), find the acute angle between the vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\).",
+          "hint": "Use \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\). Work out the dot product and each length first.",
+          "steps": [
+            {
+              "explain": "Write the formula for the angle between two vectors.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}||\\underset{\\sim}{v}|}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"160.0\" x2=\"291.1\" y2=\"63.7\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,60.0 290.8,69.0 287.1,60.2\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"160.0\" x2=\"290.8\" y2=\"227.3\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,230.0 287.1,231.2 289.8,222.0\" fill=\"#16a34a\"/><path d=\"M 115.4 136.9 A 60 60 0 0 1 117.6 176.8\" fill=\"#d97706\" fill-opacity=\".25\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"155.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"310.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text><text x=\"310.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"190.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos θ = u·v / (|u||v|)</text></svg>"
+              }
+            },
+            {
+              "explain": "Dot product: multiply matching components and add.",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=9(8)+4(-5)+(-1)(3)\\)\n\\(=72-20-3=49\\)"
+            },
+            {
+              "explain": "Length of \\(\\underset{\\sim}{u}\\): square each component, add, take the square root.",
+              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt{9^2+4^2+(-1)^2}=\\sqrt{81+16+1}=\\sqrt{98}\\)"
+            },
+            {
+              "explain": "Length of \\(\\underset{\\sim}{v}\\).",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{8^2+(-5)^2+3^2}=\\sqrt{64+25+9}=\\sqrt{98}\\)"
+            },
+            {
+              "explain": "Substitute. Note \\(\\sqrt{98}\\times\\sqrt{98}=98\\).",
+              "work": "\\(\\cos\\theta=\\dfrac{49}{\\sqrt{98}\\times\\sqrt{98}}=\\dfrac{49}{98}=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Find the angle. \\(\\cos\\theta=\\dfrac{1}{2}\\) is positive, so the angle is acute, and it is a standard angle.",
+              "work": "\\(\\theta=\\cos^{-1}\\left(\\dfrac{1}{2}\\right)=60^\\circ=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}\\) and \\(\\cos45^\\circ=\\dfrac{1}{\\sqrt{2}}\\) are not \\(\\dfrac{1}{2}\\).\n\\(\\cos90^\\circ=0\\) would mean the vectors are perpendicular, i.e. dot product 0. Here the dot product is 49, not 0."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "6c"
+          },
+          "keyPoints": [
+            {
+              "text": "find the acute angle",
+              "note": "Use \\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|u||v|}\\)."
+            }
+          ],
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(90^\\circ\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(60^\\circ\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q8a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Calculate the length of the vector vectors \\(2\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\), given that \\(|\\underset{\\sim}{a}|=3\\), \\(|\\underset{\\sim}{b}|=2\\) and \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=4\\)",
+          "hint": "Work with the length squared: \\(|\\underset{\\sim}{w}|^2=\\underset{\\sim}{w}\\cdot\\underset{\\sim}{w}\\). Expand the dot product like a bracket and use \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}=|\\underset{\\sim}{a}|^2\\).",
+          "steps": [
+            {
+              "explain": "The length of a vector is the square root of its dot product with itself. So work out \\(|2\\underset{\\sim}{a}-3\\underset{\\sim}{b}|^2\\) first.",
+              "work": "\\(\\left|2\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\right|^2=\\left(2\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\right)\\cdot\\left(2\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\right)\\)"
+            },
+            {
+              "explain": "Expand like a normal bracket (every term times every term).",
+              "work": "\\(=4\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}\\right)-6\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\right)-6\\left(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{a}\\right)+9\\left(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}\\right)\\)\n\\(=4|\\underset{\\sim}{a}|^2-12\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\right)+9|\\underset{\\sim}{b}|^2\\)"
+            },
+            {
+              "explain": "Substitute the given values: \\(|\\underset{\\sim}{a}|=3\\), \\(|\\underset{\\sim}{b}|=2\\) and \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=4\\).",
+              "work": "\\(=4(3)^2-12(4)+9(2)^2\\)\n\\(=36-48+36\\)\n\\(=24\\)"
+            },
+            {
+              "explain": "Take the square root for the length.",
+              "work": "\\(\\left|2\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\right|=\\sqrt{24}=\\sqrt{4\\times6}=2\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A forgets to take the square root of \\(24\\).\nC changes the sign of the middle term: \\(36+48+36=120\\) and \\(\\sqrt{120}=2\\sqrt{30}\\).\nD uses \\(\\sqrt{12}\\): this would come from \\(|\\,2\\underset{\\sim}{a}-3\\underset{\\sim}{b}|^2=12\\), which is not what the expansion gives."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "8a"
+          },
+          "keyPoints": [
+            {
+              "text": "Calculate the length",
+              "note": "Length squared = \\(\\underset{\\sim}{w}\\cdot\\underset{\\sim}{w}\\), then take the square root."
+            }
+          ],
+          "options": [
+            "\\(24\\)",
+            "\\(2\\sqrt{6}\\)",
+            "\\(2\\sqrt{30}\\)",
+            "\\(\\sqrt{12}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(2\\sqrt{6}\\)"
         }
       ]
     },
@@ -13525,6 +13959,194 @@
           ],
           "answer": "Write \\(\\overrightarrow{OG_A}\\) a second way along the median \\(CM_{OB}\\): \\(\\overrightarrow{OG_A}=(1-\\lambda)\\underset{\\sim}{c}+\\dfrac{\\lambda}{2}\\underset{\\sim}{b}\\). Compare with part (i): \\(\\lambda=\\mu\\) and \\(1-\\lambda=\\dfrac{\\mu}{2}\\), so \\(\\mu=\\dfrac{2}{3}\\).",
           "solution": "Write \\(\\overrightarrow{OG_A}\\) a second way along the median \\(CM_{OB}\\): \\(\\overrightarrow{OG_A}=(1-\\lambda)\\underset{\\sim}{c}+\\dfrac{\\lambda}{2}\\underset{\\sim}{b}\\). Compare with part (i): \\(\\lambda=\\mu\\) and \\(1-\\lambda=\\dfrac{\\mu}{2}\\), so \\(\\mu=\\dfrac{2}{3}\\).",
+          "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "P, Q and R are points with position vectors \\(\\underset{\\sim}{p}\\), \\(\\underset{\\sim}{q}\\) and \\(\\underset{\\sim}{r}\\) respectively.\n\nThe points are collinear and P lies between R and Q. If \\(|QR|=3|PR|\\), then the position vector of \\(\\underset{\\sim}{r}\\) is:",
+          "hint": "P lies between R and Q, so the whole length \\(RQ\\) is split by P. If \\(|QR|=3|PR|\\), then \\(|PR|\\) is one part and \\(|PQ|\\) is the other two parts. Write \\(\\overrightarrow{PQ}=2\\overrightarrow{RP}\\) in terms of position vectors.",
+          "steps": [
+            {
+              "explain": "P is between R and Q, and \\(|QR|=3|PR|\\). Split \\(QR\\) into 3 equal parts: \\(PR\\) is 1 part, so \\(PQ\\) is the other 2 parts. Draw it.",
+              "work": "\\(|PR|=1\\ \\text{part},\\qquad |PQ|=2\\ \\text{parts}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"110.0\" y1=\"60.0\" x2=\"350.0\" y2=\"95.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"106.6\" y2=\"66.3\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"110.0,60.0 108.9,69.6 102.5,66.2\" fill=\"#94a3b8\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"184.1\" y2=\"76.1\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"190.0,72.0 184.7,80.1 180.6,74.2\" fill=\"#94a3b8\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"343.0\" y2=\"96.7\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"350.0,95.0 342.1,100.7 340.4,93.7\" fill=\"#94a3b8\"/><line x1=\"110.0\" y1=\"60.0\" x2=\"190.0\" y2=\"72.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"72.0\" x2=\"350.0\" y2=\"95.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"60.0\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"190.0\" cy=\"72.0\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"350.0\" cy=\"95.0\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"356.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"50.0\" cy=\"170.0\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 part</text><text x=\"270.0\" y=\"107.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 parts</text><text x=\"88.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"125.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"220.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text></svg>"
+              }
+            },
+            {
+              "explain": "Because R, P, Q are in the same direction along the line, \\(\\overrightarrow{PQ}\\) is exactly 2 times \\(\\overrightarrow{RP}\\) (same direction, twice the length).",
+              "work": "\\(\\overrightarrow{PQ}=2\\,\\overrightarrow{RP}\\)"
+            },
+            {
+              "explain": "Write each vector as 'end minus start' using position vectors: \\(\\overrightarrow{PQ}=\\underset{\\sim}{q}-\\underset{\\sim}{p}\\) and \\(\\overrightarrow{RP}=\\underset{\\sim}{p}-\\underset{\\sim}{r}\\).",
+              "work": "\\(\\underset{\\sim}{q}-\\underset{\\sim}{p}=2\\left(\\underset{\\sim}{p}-\\underset{\\sim}{r}\\right)\\)"
+            },
+            {
+              "explain": "Expand the right-hand side.",
+              "work": "\\(\\underset{\\sim}{q}-\\underset{\\sim}{p}=2\\underset{\\sim}{p}-2\\underset{\\sim}{r}\\)"
+            },
+            {
+              "explain": "Collect the \\(\\underset{\\sim}{r}\\) term on one side and everything else on the other.",
+              "work": "\\(2\\underset{\\sim}{r}=2\\underset{\\sim}{p}+\\underset{\\sim}{p}-\\underset{\\sim}{q}\\)\n\\(2\\underset{\\sim}{r}=3\\underset{\\sim}{p}-\\underset{\\sim}{q}\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(\\underset{\\sim}{r}=\\dfrac{3}{2}\\underset{\\sim}{p}-\\dfrac{1}{2}\\underset{\\sim}{q}\\)"
+            },
+            {
+              "explain": "Why not the other options? Test them with a number line: put \\(P\\) at 0 and \\(Q\\) at 3 (so \\(\\underset{\\sim}{p}=0\\) and \\(\\underset{\\sim}{q}=3\\)). The correct option must put \\(R\\) at \\(-1.5\\), with \\(P\\) between \\(R\\) and \\(Q\\).",
+              "work": "\\(B:\\ r=\\dfrac{3}{2}(0)-\\dfrac{1}{2}(3)=-1.5\\ \\Rightarrow\\ |QR|=4.5=3\\times1.5=3|PR|\\ \\checkmark\\)\n\\(A:\\ r=0-\\dfrac{3}{2}(3)=-4.5\\ \\Rightarrow\\ |QR|=7.5,\\ |PR|=4.5\\ \\text{(not 3 : 1)}\\)\n\\(C:\\ r=0+\\dfrac{1}{2}(3)=1.5\\ \\Rightarrow\\ R\\text{ is between }P\\text{ and }Q\\ \\text{(wrong order)}\\)\n\\(D:\\ r=\\dfrac{3}{2}(3)-0=4.5\\ \\Rightarrow\\ R\\text{ is beyond }Q\\ \\text{(wrong order)}\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "3"
+          },
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "Three points are collinear when their position vectors lie on one line."
+            }
+          ],
+          "options": [
+            "\\(\\underset{\\sim}{r}=\\dfrac{1}{2}\\underset{\\sim}{p}-\\dfrac{3}{2}\\underset{\\sim}{q}\\)",
+            "\\(\\underset{\\sim}{r}=\\dfrac{3}{2}\\underset{\\sim}{p}-\\dfrac{1}{2}\\underset{\\sim}{q}\\)",
+            "\\(\\underset{\\sim}{r}=\\dfrac{3}{2}\\underset{\\sim}{p}+\\dfrac{1}{2}\\underset{\\sim}{q}\\)",
+            "\\(\\underset{\\sim}{r}=\\dfrac{3}{2}\\underset{\\sim}{q}-\\dfrac{1}{2}\\underset{\\sim}{p}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\underset{\\sim}{r}=\\dfrac{3}{2}\\underset{\\sim}{p}-\\dfrac{1}{2}\\underset{\\sim}{q}\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q8bi",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "In the diagram, \\(PQ\\) and \\(AB\\) are diameters of a circle with centre \\(O\\). \\(BA\\) is produced to \\(C\\) so that \\(BA=AC\\). \\(QA\\) produced meets \\(PC\\) in \\(R\\). Let \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OP}=\\underset{\\sim}{p}\\).\n\nGiven \\(\\overrightarrow{PR}=\\lambda\\overrightarrow{PC}\\) and \\(\\overrightarrow{QR}=\\mu\\overrightarrow{QA}\\) for some scalars \\(\\lambda\\) and \\(\\mu\\).\n\nFind expressions, in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\), for \\(\\overrightarrow{PR}\\) and \\(\\overrightarrow{QR}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"210\" cy=\"170\" r=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"110.0\" y1=\"170.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"244.2\" y2=\"264.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"244.2\" y1=\"264.0\" x2=\"342.9\" y2=\"123.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"163.8\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"256.2\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"96.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"318.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"524.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"198.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"354.9\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"210.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "You need \\(\\overrightarrow{PC}\\) and \\(\\overrightarrow{QA}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\). Use 'end minus start' with position vectors from \\(O\\): \\(\\overrightarrow{OC}\\), \\(\\overrightarrow{OQ}\\).",
+          "steps": [
+            {
+              "explain": "Position vectors from the centre \\(O\\). \\(AB\\) is a diameter, so \\(B\\) is opposite \\(A\\): \\(\\overrightarrow{OB}=-\\underset{\\sim}{a}\\). \\(PQ\\) is a diameter, so \\(\\overrightarrow{OQ}=-\\underset{\\sim}{p}\\).",
+              "work": "\\(\\overrightarrow{OA}=\\underset{\\sim}{a},\\qquad\\overrightarrow{OB}=-\\underset{\\sim}{a}\\)\n\\(\\overrightarrow{OP}=\\underset{\\sim}{p},\\qquad\\overrightarrow{OQ}=-\\underset{\\sim}{p}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"210\" cy=\"170\" r=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"110.0\" y1=\"170.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"244.2\" y2=\"264.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"244.2\" y1=\"264.0\" x2=\"342.9\" y2=\"123.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"300.4\" y2=\"170.0\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"310.0,170.0 298.0,174.8 298.0,165.2\" fill=\"#2563eb\"/><text x=\"260.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"210.0\" y1=\"170.0\" x2=\"179.1\" y2=\"85.1\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"175.8,76.0 184.4,85.7 175.4,88.9\" fill=\"#16a34a\"/><text x=\"178.9\" y=\"125.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><line x1=\"175.8\" y1=\"76.0\" x2=\"500.8\" y2=\"167.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"510.0,170.0 497.1,171.4 499.7,162.1\" fill=\"#dc2626\"/><text x=\"286.8\" y=\"94.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PC</text><text x=\"163.8\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"256.2\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"96.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"318.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"524.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"198.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"354.9\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"210.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find the length of \\(BA\\): from \\(B\\) to \\(A\\) is \\(\\overrightarrow{BA}=\\overrightarrow{OA}-\\overrightarrow{OB}=2\\underset{\\sim}{a}\\). Since \\(AC=BA\\) and C is further along the same line, \\(\\overrightarrow{AC}=2\\underset{\\sim}{a}\\).",
+              "work": "\\(\\overrightarrow{BA}=\\underset{\\sim}{a}-\\left(-\\underset{\\sim}{a}\\right)=2\\underset{\\sim}{a}\\)\n\\(\\overrightarrow{AC}=\\overrightarrow{BA}=2\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Position vector of C: go from \\(O\\) to \\(A\\), then from \\(A\\) to \\(C\\).",
+              "work": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}=\\underset{\\sim}{a}+2\\underset{\\sim}{a}=3\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Now \\(\\overrightarrow{PC}\\) is 'end minus start': \\(\\overrightarrow{OC}-\\overrightarrow{OP}\\).",
+              "work": "\\(\\overrightarrow{PC}=\\overrightarrow{OC}-\\overrightarrow{OP}=3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Use the given \\(\\overrightarrow{PR}=\\lambda\\overrightarrow{PC}\\).",
+              "work": "\\(\\overrightarrow{PR}=\\lambda\\left(3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right)\\)"
+            },
+            {
+              "explain": "Next, \\(\\overrightarrow{QA}=\\overrightarrow{OA}-\\overrightarrow{OQ}\\) (end minus start).",
+              "work": "\\(\\overrightarrow{QA}=\\underset{\\sim}{a}-\\left(-\\underset{\\sim}{p}\\right)=\\underset{\\sim}{a}+\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Use the given \\(\\overrightarrow{QR}=\\mu\\overrightarrow{QA}\\).",
+              "work": "\\(\\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses \\(\\overrightarrow{OC}=2\\underset{\\sim}{a}\\): that would put C at A, but \\(AC=BA\\) gives \\(\\overrightarrow{OC}=3\\underset{\\sim}{a}\\).\nC has the signs wrong: \\(\\overrightarrow{OC}-\\overrightarrow{OP}=3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\) (not plus) and \\(\\overrightarrow{OA}-\\overrightarrow{OQ}=\\underset{\\sim}{a}+\\underset{\\sim}{p}\\) (not minus).\nD has the correct \\(\\overrightarrow{PC}\\) but a wrong \\(\\overrightarrow{QA}\\): \\(\\overrightarrow{OQ}=-\\underset{\\sim}{p}\\), so subtracting gives \\(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "8bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Find expressions",
+              "note": "Use 'end minus start' with position vectors from the centre \\(O\\)."
+            }
+          ],
+          "options": [
+            "\\(\\overrightarrow{PR}=\\lambda\\left(3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right),\\ \\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right)\\)",
+            "\\(\\overrightarrow{PR}=\\lambda\\left(2\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right),\\ \\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right)\\)",
+            "\\(\\overrightarrow{PR}=\\lambda\\left(3\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right),\\ \\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right)\\)",
+            "\\(\\overrightarrow{PR}=\\lambda\\left(3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right),\\ \\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\overrightarrow{PR}=\\lambda\\left(3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right),\\ \\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right)\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q8bii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "In the diagram, \\(PQ\\) and \\(AB\\) are diameters of a circle with centre \\(O\\). \\(BA\\) is produced to \\(C\\) so that \\(BA=AC\\). \\(QA\\) produced meets \\(PC\\) in \\(R\\). Let \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OP}=\\underset{\\sim}{p}\\).\n\nGiven \\(\\overrightarrow{PR}=\\lambda\\overrightarrow{PC}\\) and \\(\\overrightarrow{QR}=\\mu\\overrightarrow{QA}\\) for some scalars \\(\\lambda\\) and \\(\\mu\\).\n\nIt has been shown that \\(\\overrightarrow{PR}=\\lambda\\left(3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right)\\) and \\(\\overrightarrow{QR}=\\mu\\left(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right)\\).\n\nShow that \\(R\\) is the midpoint of \\(PC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"210\" cy=\"170\" r=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"110.0\" y1=\"170.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"244.2\" y2=\"264.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"244.2\" y1=\"264.0\" x2=\"342.9\" y2=\"123.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"163.8\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"256.2\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"96.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"318.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"524.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"198.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"354.9\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"210.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "Go from Q to R in two ways: directly along \\(QR\\), and via \\(P\\) (\\(\\overrightarrow{QP}+\\overrightarrow{PR}\\)). Equate and compare the coefficients of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\).",
+          "steps": [
+            {
+              "explain": "Go from Q to R two ways. Straight along the line, we have \\(\\overrightarrow{QR}\\). The other way goes from Q to P and then from P to R. Both journeys finish at the same place, so they are equal.",
+              "work": "\\(\\overrightarrow{QP}+\\overrightarrow{PR}=\\overrightarrow{QR}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"210\" cy=\"170\" r=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"110.0\" y1=\"170.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"244.2\" y2=\"264.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"175.8\" y1=\"76.0\" x2=\"510.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"244.2\" y1=\"264.0\" x2=\"342.9\" y2=\"123.0\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"244.2\" y1=\"264.0\" x2=\"179.1\" y2=\"85.1\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"175.8,76.0 184.4,85.7 175.4,88.9\" fill=\"#16a34a\"/><text x=\"213.1\" y=\"221.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QP = 2p</text><line x1=\"175.8\" y1=\"76.0\" x2=\"333.7\" y2=\"120.4\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"342.9,123.0 330.0,124.4 332.6,115.1\" fill=\"#dc2626\"/><text x=\"312.8\" y=\"100.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PR</text><line x1=\"244.2\" y1=\"264.0\" x2=\"337.4\" y2=\"130.9\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"342.9,123.0 339.9,135.6 332.1,130.1\" fill=\"#2563eb\"/><text x=\"341.3\" y=\"171.3\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QR</text><text x=\"163.8\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"256.2\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"96.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"318.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"524.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"198.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"354.9\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"210.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\overrightarrow{QP}\\) (end minus start): \\(\\overrightarrow{OP}-\\overrightarrow{OQ}\\). Since \\(PQ\\) is a diameter, \\(\\overrightarrow{OQ}=-\\underset{\\sim}{p}\\).",
+              "work": "\\(\\overrightarrow{QP}=\\underset{\\sim}{p}-\\left(-\\underset{\\sim}{p}\\right)=2\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Substitute everything into the equation.",
+              "work": "\\(2\\underset{\\sim}{p}+\\lambda\\left(3\\underset{\\sim}{a}-\\underset{\\sim}{p}\\right)=\\mu\\left(\\underset{\\sim}{a}+\\underset{\\sim}{p}\\right)\\)"
+            },
+            {
+              "explain": "Expand both sides and collect the \\(\\underset{\\sim}{a}\\) terms and the \\(\\underset{\\sim}{p}\\) terms.",
+              "work": "\\(2\\underset{\\sim}{p}+3\\lambda\\underset{\\sim}{a}-\\lambda\\underset{\\sim}{p}=\\mu\\underset{\\sim}{a}+\\mu\\underset{\\sim}{p}\\)\n\\(3\\lambda\\underset{\\sim}{a}+(2-\\lambda)\\underset{\\sim}{p}=\\mu\\underset{\\sim}{a}+\\mu\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "\\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\) are two different radii (not parallel), so the coefficients of each must match on both sides.",
+              "work": "\\(\\underset{\\sim}{a}:\\ 3\\lambda=\\mu\\qquad(1)\\)\n\\(\\underset{\\sim}{p}:\\ 2-\\lambda=\\mu\\qquad(2)\\)"
+            },
+            {
+              "explain": "Substitute (1) into (2) and solve for \\(\\lambda\\).",
+              "work": "\\(2-\\lambda=3\\lambda\\)\n\\(2=4\\lambda\\)\n\\(\\lambda=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Put \\(\\lambda=\\dfrac{1}{2}\\) back into \\(\\overrightarrow{PR}=\\lambda\\overrightarrow{PC}\\).",
+              "work": "\\(\\overrightarrow{PR}=\\dfrac{1}{2}\\overrightarrow{PC}\\)\nR is on \\(PC\\) and halfway along it, so R is the midpoint of PC. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "8bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Equate two routes from Q to R and compare coefficients of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\)."
+            }
+          ],
+          "answer": "Path \\(Q\\to P\\to R\\): \\(\\overrightarrow{QP}+\\overrightarrow{PR}=\\overrightarrow{QR}\\) gives \\(2\\underset{\\sim}{p}+\\lambda(3\\underset{\\sim}{a}-\\underset{\\sim}{p})=\\mu(\\underset{\\sim}{a}+\\underset{\\sim}{p})\\). Comparing the coefficients of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\) (they are not parallel): \\(3\\lambda=\\mu\\) and \\(2-\\lambda=\\mu\\), so \\(\\lambda=\\dfrac{1}{2}\\). Then \\(\\overrightarrow{PR}=\\dfrac{1}{2}\\overrightarrow{PC}\\), so R is the midpoint of PC.",
+          "solution": "Path \\(Q\\to P\\to R\\): \\(\\overrightarrow{QP}+\\overrightarrow{PR}=\\overrightarrow{QR}\\) gives \\(2\\underset{\\sim}{p}+\\lambda(3\\underset{\\sim}{a}-\\underset{\\sim}{p})=\\mu(\\underset{\\sim}{a}+\\underset{\\sim}{p})\\). Comparing the coefficients of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{p}\\) (they are not parallel): \\(3\\lambda=\\mu\\) and \\(2-\\lambda=\\mu\\), so \\(\\lambda=\\dfrac{1}{2}\\). Then \\(\\overrightarrow{PR}=\\dfrac{1}{2}\\overrightarrow{PC}\\), so R is the midpoint of PC.",
           "manual": true
         }
       ]

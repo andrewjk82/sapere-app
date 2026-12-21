@@ -830,6 +830,184 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A light, inextensible string passes over a smooth pulley. Attached to the ends of the string are masses of \\(4\\ \\text{kg}\\) and \\(7\\ \\text{kg}\\), as shown.\n\nThe acceleration in the downwards direction of the \\(7\\ \\text{kg}\\) mass is:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 316\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"28.0\" x2=\"240.0\" y2=\"28.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"28.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"70\" r=\"30\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><circle cx=\"150.0\" cy=\"70.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"70.0\" x2=\"180.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"103.0\" y=\"215\" width=\"34\" height=\"34\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"167.0\" y=\"170\" width=\"26\" height=\"26\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"95.0\" y=\"237.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7 kg</text><text x=\"201.0\" y=\"188.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"14\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 kg</text></svg>"
+          },
+          "hint": "Both masses have the same acceleration and the same tension (light string, smooth pulley). Write \\(F=ma\\) for each mass, taking the direction of motion as positive, then add or eliminate \\(T\\).",
+          "steps": [
+            {
+              "explain": "The string is light and inextensible and the pulley is smooth, so the tension \\(T\\) is the same on both sides and both masses have the same acceleration \\(a\\) (the 7 kg mass moves down, the 4 kg mass moves up).",
+              "work": "\\(\\text{7 kg: down},\\quad\\text{4 kg: up},\\quad\\text{same }a\\text{ and same }T\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 316\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"28.0\" x2=\"240.0\" y2=\"28.0\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"28.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"70\" r=\"30\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><circle cx=\"150.0\" cy=\"70.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"70.0\" x2=\"180.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"103.0\" y=\"215\" width=\"34\" height=\"34\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"167.0\" y=\"170\" width=\"26\" height=\"26\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"120\" y=\"236.0\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\" font-weight=\"700\">7 kg</text><text x=\"180\" y=\"187.0\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9.5\" font-weight=\"700\">4 kg</text><line x1=\"74.0\" y1=\"221.0\" x2=\"74.0\" y2=\"263.4\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"74.0,273.0 69.2,261.0 78.8,261.0\" fill=\"#16a34a\"/><text x=\"64.0\" y=\"249.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"226.0\" y1=\"196.0\" x2=\"226.0\" y2=\"139.6\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"226.0,130.0 230.8,142.0 221.2,142.0\" fill=\"#16a34a\"/><text x=\"236.0\" y=\"162.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"120.0\" y1=\"213.0\" x2=\"120.0\" y2=\"173.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"120.0,165.0 124.4,176.0 115.6,176.0\" fill=\"#2563eb\"/><text x=\"132.0\" y=\"183.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"180.0\" y1=\"168.0\" x2=\"180.0\" y2=\"128.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"180.0,120.0 184.4,131.0 175.6,131.0\" fill=\"#2563eb\"/><text x=\"192.0\" y=\"138.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"120.0\" y1=\"249.0\" x2=\"120.0\" y2=\"276.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"120.0,285.0 115.6,274.0 124.4,274.0\" fill=\"#dc2626\"/><text x=\"132.0\" y=\"277.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7g</text><line x1=\"180.0\" y1=\"196.0\" x2=\"180.0\" y2=\"223.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"180.0,232.0 175.6,221.0 184.4,221.0\" fill=\"#dc2626\"/><text x=\"192.0\" y=\"224.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4g</text><text x=\"150.0\" y=\"308.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">same string: same tension T and same acceleration a</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(F=ma\\) for the 7 kg mass. Take downward as positive for it: weight \\(7g\\) down, tension \\(T\\) up.",
+              "work": "\\(7g-T=7a\\qquad(1)\\)"
+            },
+            {
+              "explain": "Write \\(F=ma\\) for the 4 kg mass. Take upward as positive for it: tension \\(T\\) up, weight \\(4g\\) down.",
+              "work": "\\(T-4g=4a\\qquad(2)\\)"
+            },
+            {
+              "explain": "Add (1) and (2) so that \\(T\\) cancels.",
+              "work": "\\((7g-T)+(T-4g)=7a+4a\\)\n\\(3g=11a\\)"
+            },
+            {
+              "explain": "Divide by 11.",
+              "work": "\\(a=\\dfrac{3g}{11}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the reciprocal of A: it would make the acceleration larger than \\(g\\), impossible for a hanging mass.\nC uses only \\(7g\\) divided by the total mass: that ignores the 4 kg mass pulling the other way.\nD is \\(3g\\): it forgets to divide by the total mass \\(11\\) kg."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "5"
+          },
+          "keyPoints": [
+            {
+              "text": "The acceleration in the downwards direction",
+              "note": "Same string: same tension and same acceleration for both masses."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{3g}{11}\\)",
+            "\\(\\dfrac{11g}{3}\\)",
+            "\\(\\dfrac{7g}{11}\\)",
+            "\\(3g\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{3g}{11}\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q7ai",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "An object with mass \\(100\\ \\text{kg}\\) begins at rest and slides down a rough surface which is inclined at \\(30^\\circ\\) to the horizontal.\n\nThe object experiences a resistive force of \\(0.5R\\) Newtons, where \\(R\\) is the normal reaction force exerted by the surface on the object. In order to slow the object down, a force \\(F\\) is applied to the object at an angle of \\(30^\\circ\\) to the plane, as shown in the diagram.\n\nTake the acceleration due to gravity, \\(g\\), to be \\(10\\ \\text{ms}^{-2}\\).\n\nBy resolving forces perpendicular to the plane, show that\n\\(R=500\\sqrt{3}-\\dfrac{F}{2}\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 290\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,40.0 430.0,262.0 40.0,262.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"180.4,119.9 211.6,137.7 229.6,106.5 198.4,88.7\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"166.7\" y2=\"45.9\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"162.3,38.3 171.6,45.5 164.0,50.0\" fill=\"#1e293b\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"236.1\" y2=\"59.3\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"240.5,51.7 238.8,63.5 231.2,59.1\" fill=\"#1e293b\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"159.3\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"151.6,81.7 163.4,83.3 159.0,90.9\" fill=\"#1e293b\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"205.5\" y2=\"187.5\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"205.5,196.3 201.1,185.3 209.9,185.3\" fill=\"#1e293b\"/><text x=\"154.3\" y=\"30.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"254.5\" y=\"49.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"145.6\" y=\"67.7\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5 R</text><text x=\"213.5\" y=\"202.3\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 g</text><path d=\"M 176.0 95.5 A 34 34 0 0 1 188.4 83.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"172.1\" y=\"82.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"251.1\" y1=\"93.4\" x2=\"444.7\" y2=\"203.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"450.3,206.8 441.8,205.6 444.9,200.1\" fill=\"#1e293b\"/><line x1=\"450.3\" y1=\"206.8\" x2=\"256.6\" y2=\"96.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"251.1,93.4 259.6,94.6 256.4,100.2\" fill=\"#1e293b\"/><text x=\"357.7\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,serif\" font-size=\"14\" font-style=\"italic\" transform=\"rotate(30 357.7 138.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m</text><text x=\"300.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Diagram not to scale</text><path d=\"M 378.0 262 A 52 52 0 0 0 385.0 236.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"358.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+          },
+          "hint": "The object does not leave or sink into the plane, so the net force perpendicular to the plane is zero. Resolve \\(F\\) and the weight \\(100g\\) into components perpendicular to the plane.",
+          "steps": [
+            {
+              "explain": "List the forces on the object: the weight \\(100g\\) straight down, the normal reaction \\(R\\) perpendicular to the plane, the resistive force \\(0.5R\\) up the plane, and the applied force \\(F\\) at \\(30^\\circ\\) to the plane. We only need the directions perpendicular to the plane. Those forces are highlighted.",
+              "work": "Perpendicular to the plane (away from it): \\(R\\) and the part of \\(F\\) that points away from the plane.\nPerpendicular to the plane (into it): the part of the weight \\(100g\\) that presses on the plane.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 290\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,40.0 430.0,262.0 40.0,262.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"180.4,119.9 211.6,137.7 229.6,106.5 198.4,88.7\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"165.9\" y2=\"44.5\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"162.3,38.3 169.9,44.2 163.7,47.8\" fill=\"#94a3b8\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"157.9\" y2=\"85.2\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"151.6,81.7 161.2,83.0 157.7,89.3\" fill=\"#94a3b8\"/><line x1=\"194.2\" y1=\"105.9\" x2=\"224.4\" y2=\"53.6\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"229.2,45.3 227.4,58.1 219.0,53.3\" fill=\"#2563eb\"/><line x1=\"216.8\" y1=\"118.8\" x2=\"233.5\" y2=\"89.9\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"238.3,81.5 236.5,94.3 228.1,89.5\" fill=\"#16a34a\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"205.5\" y2=\"189.1\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"205.5,196.3 201.9,187.3 209.1,187.3\" fill=\"#94a3b8\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"173.3\" y2=\"168.1\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"168.5,176.4 170.3,163.6 178.7,168.4\" fill=\"#dc2626\"/><line x1=\"205.5\" y1=\"196.3\" x2=\"168.5\" y2=\"176.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"221.2\" y=\"41.3\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"248.3\" y=\"87.5\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F sin 30°</text><text x=\"146.5\" y=\"190.4\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100g cos 30°</text><path d=\"M 378.0 262 A 52 52 0 0 0 385.0 236.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"358.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Resolve the weight. The plane is at \\(30^\\circ\\) to the horizontal, so the angle between the weight (vertical) and the line perpendicular to the plane is also \\(30^\\circ\\). The component into the plane is the side next to that angle.",
+              "work": "\\(\\text{component of weight into the plane}=100g\\cos30^\\circ\\)"
+            },
+            {
+              "explain": "Resolve \\(F\\). It makes \\(30^\\circ\\) with the plane, so its component perpendicular to the plane is the side opposite that angle.",
+              "work": "\\(\\text{component of }F\\text{ away from the plane}=F\\sin30^\\circ\\)"
+            },
+            {
+              "explain": "There is no motion perpendicular to the plane, so the forces in that direction balance: (forces away from the plane) = (forces into the plane).",
+              "work": "\\(R+F\\sin30^\\circ=100g\\cos30^\\circ\\)"
+            },
+            {
+              "explain": "Substitute \\(g=10\\), \\(\\sin30^\\circ=\\dfrac{1}{2}\\) and \\(\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}\\).",
+              "work": "\\(R+F\\times\\dfrac{1}{2}=100\\times10\\times\\dfrac{\\sqrt{3}}{2}\\)\n\\(R+\\dfrac{F}{2}=500\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Subtract \\(\\dfrac{F}{2}\\) from both sides.",
+              "work": "\\(R=500\\sqrt{3}-\\dfrac{F}{2}\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "7ai"
+          },
+          "keyPoints": [
+            {
+              "text": "By resolving forces perpendicular to the plane",
+              "note": "Perpendicular to the plane the net force is zero."
+            }
+          ],
+          "answer": "Perpendicular to the plane there is no acceleration, so forces balance: \\(R+F\\sin30^\\circ=100g\\cos30^\\circ\\). Substitute \\(g=10\\), \\(\\sin30^\\circ=\\dfrac{1}{2}\\), \\(\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}\\): \\(R+\\dfrac{F}{2}=500\\sqrt{3}\\), so \\(R=500\\sqrt{3}-\\dfrac{F}{2}\\).",
+          "solution": "Perpendicular to the plane there is no acceleration, so forces balance: \\(R+F\\sin30^\\circ=100g\\cos30^\\circ\\). Substitute \\(g=10\\), \\(\\sin30^\\circ=\\dfrac{1}{2}\\), \\(\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}\\): \\(R+\\dfrac{F}{2}=500\\sqrt{3}\\), so \\(R=500\\sqrt{3}-\\dfrac{F}{2}\\).",
+          "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q7aii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "An object with mass \\(100\\ \\text{kg}\\) begins at rest and slides down a rough surface which is inclined at \\(30^\\circ\\) to the horizontal.\n\nThe object experiences a resistive force of \\(0.5R\\) Newtons, where \\(R\\) is the normal reaction force exerted by the surface on the object. In order to slow the object down, a force \\(F\\) is applied to the object at an angle of \\(30^\\circ\\) to the plane, as shown in the diagram.\n\nTake the acceleration due to gravity, \\(g\\), to be \\(10\\ \\text{ms}^{-2}\\).\n\nIt has been shown that \\(R=500\\sqrt{3}-\\dfrac{F}{2}\\).\n\nShow that the acceleration of the object down the plane is given by:\n\\(a=\\dfrac{1000\\left(2-\\sqrt{3}\\right)-F\\left(2\\sqrt{3}-1\\right)}{400}\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 290\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,40.0 430.0,262.0 40.0,262.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"180.4,119.9 211.6,137.7 229.6,106.5 198.4,88.7\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"166.7\" y2=\"45.9\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"162.3,38.3 171.6,45.5 164.0,50.0\" fill=\"#1e293b\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"236.1\" y2=\"59.3\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"240.5,51.7 238.8,63.5 231.2,59.1\" fill=\"#1e293b\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"159.3\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"151.6,81.7 163.4,83.3 159.0,90.9\" fill=\"#1e293b\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"205.5\" y2=\"187.5\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"205.5,196.3 201.1,185.3 209.9,185.3\" fill=\"#1e293b\"/><text x=\"154.3\" y=\"30.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"254.5\" y=\"49.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"145.6\" y=\"67.7\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5 R</text><text x=\"213.5\" y=\"202.3\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 g</text><path d=\"M 176.0 95.5 A 34 34 0 0 1 188.4 83.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"172.1\" y=\"82.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"251.1\" y1=\"93.4\" x2=\"444.7\" y2=\"203.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"450.3,206.8 441.8,205.6 444.9,200.1\" fill=\"#1e293b\"/><line x1=\"450.3\" y1=\"206.8\" x2=\"256.6\" y2=\"96.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"251.1,93.4 259.6,94.6 256.4,100.2\" fill=\"#1e293b\"/><text x=\"357.7\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,serif\" font-size=\"14\" font-style=\"italic\" transform=\"rotate(30 357.7 138.0)\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m</text><text x=\"300.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Diagram not to scale</text><path d=\"M 378.0 262 A 52 52 0 0 0 385.0 236.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"358.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+          },
+          "hint": "Take down the plane as positive and write \\(F=ma\\) along the plane. Use \\(R\\) from part (i).",
+          "steps": [
+            {
+              "explain": "Now resolve parallel to the plane. Take the direction down the plane as positive (the object slides down). The forces along the plane are highlighted.",
+              "work": "Down the plane: the part of the weight, \\(100g\\sin30^\\circ\\).\nUp the plane: the resistive force \\(0.5R\\) and the part of \\(F\\): \\(F\\cos30^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 290\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,40.0 430.0,262.0 40.0,262.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"180.4,119.9 211.6,137.7 229.6,106.5 198.4,88.7\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"236.9\" y2=\"58.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"240.5,51.7 239.1,61.3 232.9,57.7\" fill=\"#94a3b8\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"165.9\" y2=\"44.5\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"162.3,38.3 169.9,44.2 163.7,47.8\" fill=\"#94a3b8\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"205.5\" y2=\"189.1\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"205.5,196.3 201.9,187.3 209.1,187.3\" fill=\"#94a3b8\"/><line x1=\"205.5\" y1=\"112.3\" x2=\"258.0\" y2=\"142.2\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"266.3,147.0 253.5,145.2 258.3,136.9\" fill=\"#16a34a\"/><line x1=\"210.5\" y1=\"103.7\" x2=\"165.0\" y2=\"77.8\" stroke=\"#d97706\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"156.6,73.0 169.4,74.8 164.7,83.1\" fill=\"#d97706\"/><line x1=\"201.5\" y1=\"119.3\" x2=\"145.1\" y2=\"87.2\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"136.8,82.4 149.6,84.2 144.8,92.5\" fill=\"#dc2626\"/><text x=\"278.3\" y=\"163.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100g sin 30°</text><text x=\"150.6\" y=\"65.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5R</text><text x=\"130.8\" y=\"104.4\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F cos 30°</text><text x=\"286.5\" y=\"141.9\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><path d=\"M 378.0 262 A 52 52 0 0 0 385.0 236.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"358.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Resolve the weight and \\(F\\) along the plane. The weight component along the plane is the side opposite the \\(30^\\circ\\) angle; the component of \\(F\\) along the plane is the side next to its \\(30^\\circ\\) angle.",
+              "work": "\\(\\text{weight along the plane}=100g\\sin30^\\circ=100\\times10\\times\\dfrac{1}{2}=500\\)\n\\(\\text{component of }F\\text{ along the plane}=F\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}F\\)"
+            },
+            {
+              "explain": "Apply \\(F=ma\\) down the plane. The mass is \\(100\\) kg.",
+              "work": "\\(100a=500-0.5R-\\dfrac{\\sqrt{3}}{2}F\\)"
+            },
+            {
+              "explain": "Substitute \\(R=500\\sqrt{3}-\\dfrac{F}{2}\\) from part (i). First find \\(0.5R\\).",
+              "work": "\\(0.5R=\\dfrac{1}{2}\\left(500\\sqrt{3}-\\dfrac{F}{2}\\right)=250\\sqrt{3}-\\dfrac{F}{4}\\)\n\\(100a=500-\\left(250\\sqrt{3}-\\dfrac{F}{4}\\right)-\\dfrac{\\sqrt{3}}{2}F\\)"
+            },
+            {
+              "explain": "Remove the bracket (the minus sign changes the signs inside).",
+              "work": "\\(100a=500-250\\sqrt{3}+\\dfrac{F}{4}-\\dfrac{\\sqrt{3}}{2}F\\)"
+            },
+            {
+              "explain": "Write everything over the common denominator 4. Multiply the numbers by 4 and \\(\\dfrac{\\sqrt{3}}{2}F\\) by \\(\\dfrac{2}{2}\\).",
+              "work": "\\(100a=\\dfrac{2000-1000\\sqrt{3}+F-2\\sqrt{3}F}{4}\\)"
+            },
+            {
+              "explain": "Factorise the top: \\(2000-1000\\sqrt{3}=1000(2-\\sqrt{3})\\) and \\(F-2\\sqrt{3}F=-F(2\\sqrt{3}-1)\\).",
+              "work": "\\(100a=\\dfrac{1000\\left(2-\\sqrt{3}\\right)-F\\left(2\\sqrt{3}-1\\right)}{4}\\)"
+            },
+            {
+              "explain": "Divide both sides by 100 (this multiplies the denominator by 100).",
+              "work": "\\(a=\\dfrac{1000\\left(2-\\sqrt{3}\\right)-F\\left(2\\sqrt{3}-1\\right)}{400}\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "7aii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the acceleration",
+              "note": "Resolve along the plane, then substitute \\(R\\) from part (i)."
+            }
+          ],
+          "answer": "Down the plane: \\(100a=100g\\sin30^\\circ-0.5R-F\\cos30^\\circ\\). Substitute \\(R\\): \\(100a=500-\\left(250\\sqrt{3}-\\dfrac{F}{4}\\right)-\\dfrac{\\sqrt{3}}{2}F=\\dfrac{2000-1000\\sqrt{3}+F-2\\sqrt{3}F}{4}\\), so \\(a=\\dfrac{1000(2-\\sqrt{3})-F(2\\sqrt{3}-1)}{400}\\).",
+          "solution": "Down the plane: \\(100a=100g\\sin30^\\circ-0.5R-F\\cos30^\\circ\\). Substitute \\(R\\): \\(100a=500-\\left(250\\sqrt{3}-\\dfrac{F}{4}\\right)-\\dfrac{\\sqrt{3}}{2}F=\\dfrac{2000-1000\\sqrt{3}+F-2\\sqrt{3}F}{4}\\), so \\(a=\\dfrac{1000(2-\\sqrt{3})-F(2\\sqrt{3}-1)}{400}\\).",
+          "manual": true
         }
       ]
     },
@@ -7314,6 +7492,63 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle is moving in SHM along a straight line. At time \\(t\\) seconds it has displacement \\(x\\) metres from a fixed point on the line and velocity \\(v\\) metres/second given by \\(v^2=-0.5x^2+2x+2.5\\).\n\nWhat is the period of the motion?",
+          "hint": "In SHM, \\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\). Complete the square on the right-hand side to read off \\(n^2\\), then use \\(T=\\dfrac{2\\pi}{n}\\).",
+          "steps": [
+            {
+              "explain": "For SHM, \\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\) where \\(n\\) is the angular frequency, \\(a\\) the amplitude, \\(c\\) the centre. Start by taking out the factor \\(-0.5\\) so the \\(x^2\\) term has coefficient \\(-1\\).",
+              "work": "\\(v^2=-0.5x^2+2x+2.5=\\dfrac{1}{2}\\left(-x^2+4x+5\\right)\\)"
+            },
+            {
+              "explain": "Complete the square: \\(-x^2+4x=-(x^2-4x)=-(x-2)^2+4\\).",
+              "work": "\\(-x^2+4x+5=-(x-2)^2+4+5=9-(x-2)^2\\)"
+            },
+            {
+              "explain": "Put it back with the factor.",
+              "work": "\\(v^2=\\dfrac{1}{2}\\left(9-(x-2)^2\\right)\\)"
+            },
+            {
+              "explain": "Compare with the standard form \\(n^2\\left(a^2-(x-c)^2\\right)\\): \\(n^2=\\dfrac{1}{2}\\), \\(a=3\\), \\(c=2\\). The motion is between \\(x=-1\\) and \\(x=5\\) about the centre \\(x=2\\).",
+              "work": "\\(n^2=\\dfrac{1}{2}\\Rightarrow n=\\dfrac{1}{\\sqrt{2}}\\)\n\\(a^2=9\\Rightarrow a=3,\\qquad c=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 116\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"80.0\" x2=\"402.8\" y2=\"80.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"410.0,80.0 401.0,83.6 401.0,76.4\" fill=\"#475569\"/><line x1=\"85.0\" y1=\"74.0\" x2=\"85.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-1</text><line x1=\"135.0\" y1=\"74.0\" x2=\"135.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"185.0\" y1=\"74.0\" x2=\"185.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"235.0\" y1=\"74.0\" x2=\"235.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"235.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"285.0\" y1=\"74.0\" x2=\"285.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"335.0\" y1=\"74.0\" x2=\"335.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"385.0\" y1=\"74.0\" x2=\"385.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"385.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"85.0\" y1=\"50.0\" x2=\"385.0\" y2=\"50.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"85.0\" cy=\"50\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"385.0\" cy=\"50\" r=\"5\" fill=\"#2563eb\"/><text x=\"85.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 0</text><text x=\"385.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 0</text><circle cx=\"235.0\" cy=\"50\" r=\"6\" fill=\"#dc2626\"/><text x=\"235.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre x = 2</text><line x1=\"235.0\" y1=\"50.0\" x2=\"385.0\" y2=\"50.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">amplitude 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the period formula \\(T=\\dfrac{2\\pi}{n}\\).",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=2\\pi\\times\\sqrt{2}=2\\pi\\sqrt{2}\\ \\text{seconds}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, B and C all use a wrong value of \\(n\\): \\(T=\\pi\\) needs \\(n=2\\), \\(T=\\pi\\sqrt{2}\\) needs \\(n=\\sqrt{2}\\), \\(T=2\\pi\\) needs \\(n=1\\). None of these equals \\(\\dfrac{1}{\\sqrt{2}}\\), which came from \\(n^2=\\dfrac{1}{2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "4"
+          },
+          "keyPoints": [
+            {
+              "text": "What is the period of the motion?",
+              "note": "Write the equation as \\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\) then use \\(T=\\dfrac{2\\pi}{n}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\pi\\ \\text{seconds}\\)",
+            "\\(\\pi\\sqrt{2}\\ \\text{seconds}\\)",
+            "\\(2\\pi\\ \\text{seconds}\\)",
+            "\\(2\\pi\\sqrt{2}\\ \\text{seconds}\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(2\\pi\\sqrt{2}\\ \\text{seconds}\\)"
         }
       ]
     },
@@ -8970,6 +9205,59 @@
           ],
           "answer": 0,
           "solution": "\\(x=40t+800\\ln\\left(\\dfrac{1+e^{-0.1t}}{2}\\right)\\)"
+        },
+        {
+          "id": "smithshill2021-ext2-q7c",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A mass of \\(1\\ \\text{kg}\\) moves along a straight line with velocity \\(v\\ \\text{ms}^{-1}\\). The object has initial velocity \\(U\\ \\text{ms}^{-1}\\), where \\(U>0\\), and starts at the Origin. It encounters a resistance of \\(v+v^3\\ \\text{ms}^{-2}\\) such that \\(\\ddot{x}=-v\\left(1+v^2\\right)\\).\n\nShow that \\(x=\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\)",
+          "hint": "The acceleration is given in terms of \\(v\\) and you want \\(x\\) in terms of \\(v\\), so use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\). Finish with the difference formula for \\(\\tan\\).",
+          "steps": [
+            {
+              "explain": "We want a relationship between \\(x\\) and \\(v\\) (no time). Use the form of acceleration that has \\(v\\) and \\(x\\).",
+              "work": "\\(\\ddot{x}=v\\dfrac{dv}{dx}\\)\n\\(v\\dfrac{dv}{dx}=-v\\left(1+v^2\\right)\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(v\\). The mass is moving (\\(v>0\\)), so this is allowed.",
+              "work": "\\(\\dfrac{dv}{dx}=-\\left(1+v^2\\right)\\)"
+            },
+            {
+              "explain": "Take the reciprocal to get \\(\\dfrac{dx}{dv}\\), then integrate with respect to \\(v\\).",
+              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{1}{1+v^2}\\)"
+            },
+            {
+              "explain": "Integrate from \\(v=U\\) (the starting point, where \\(x=0\\)) to the general \\(v\\) (at displacement \\(x\\)). Remember \\(\\int\\dfrac{1}{1+v^2}dv=\\tan^{-1}v\\).",
+              "work": "\\(\\int_0^xdx=-\\int_U^v\\dfrac{1}{1+v^2}\\,dv\\)\n\\(x=-\\Big[\\tan^{-1}v\\Big]_U^v\\)"
+            },
+            {
+              "explain": "Evaluate the limits: top limit minus bottom limit, then remove the outer minus sign.",
+              "work": "\\(x=-\\left(\\tan^{-1}v-\\tan^{-1}U\\right)\\)\n\\(x=\\tan^{-1}U-\\tan^{-1}v\\)"
+            },
+            {
+              "explain": "Combine the two inverse tangents. Let \\(\\alpha=\\tan^{-1}U\\) and \\(\\beta=\\tan^{-1}v\\), so \\(\\tan\\alpha=U\\) and \\(\\tan\\beta=v\\). Then \\(x=\\alpha-\\beta\\).",
+              "work": "\\(\\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}=\\dfrac{U-v}{1+Uv}\\)"
+            },
+            {
+              "explain": "Take the inverse tangent of both sides. Both angles are between \\(0\\) and \\(\\dfrac{\\pi}{2}\\) (because \\(U>0\\) and \\(0<v\\le U\\)), so \\(\\alpha-\\beta\\) is also in that range and \\(\\tan^{-1}\\) gives it back exactly.",
+              "work": "\\(\\alpha-\\beta=\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\)\n\\(x=\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "7c"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\) because the acceleration is given in terms of \\(v\\)."
+            }
+          ],
+          "answer": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx}=-v(1+v^2)\\) gives \\(\\dfrac{dx}{dv}=-\\dfrac{1}{1+v^2}\\). Integrating from \\(v=U\\) (where \\(x=0\\)): \\(x=\\tan^{-1}U-\\tan^{-1}v\\). With \\(\\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}\\) this equals \\(\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\).",
+          "solution": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx}=-v(1+v^2)\\) gives \\(\\dfrac{dx}{dv}=-\\dfrac{1}{1+v^2}\\). Integrating from \\(v=U\\) (where \\(x=0\\)): \\(x=\\tan^{-1}U-\\tan^{-1}v\\). With \\(\\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}\\) this equals \\(\\tan^{-1}\\left(\\dfrac{U-v}{1+Uv}\\right)\\).",
+          "manual": true
         }
       ]
     },
@@ -11185,6 +11473,164 @@
           "answer": "Write \\(\\ddot{y}=v\\dfrac{dv}{dy}\\) with \\(v=\\dot{y}\\): \\(v\\dfrac{dv}{dy}=-\\dfrac{100+v}{10}\\). Separate: \\(dy=-\\dfrac{10v}{100+v}dv\\). The object rises from \\(v=V_0\\) (at \\(y=0\\)) to \\(v=0\\) (at \\(y_{\\max}\\)). So \\(y_{\\max}=10\\int_0^{V_0}\\dfrac{v}{100+v}dv=10\\int_0^{V_0}\\left(1-\\dfrac{100}{100+v}\\right)dv=10\\left[v-100\\ln(100+v)\\right]_0^{V_0}=10\\left(V_0-100\\ln\\dfrac{100+V_0}{100}\\right)\\).",
           "solution": "Write \\(\\ddot{y}=v\\dfrac{dv}{dy}\\) with \\(v=\\dot{y}\\): \\(v\\dfrac{dv}{dy}=-\\dfrac{100+v}{10}\\). Separate: \\(dy=-\\dfrac{10v}{100+v}dv\\). The object rises from \\(v=V_0\\) (at \\(y=0\\)) to \\(v=0\\) (at \\(y_{\\max}\\)). So \\(y_{\\max}=10\\int_0^{V_0}\\dfrac{v}{100+v}dv=10\\int_0^{V_0}\\left(1-\\dfrac{100}{100+v}\\right)dv=10\\left[v-100\\ln(100+v)\\right]_0^{V_0}=10\\left(V_0-100\\ln\\dfrac{100+V_0}{100}\\right)\\).",
           "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q8ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle of mass \\(m\\ \\text{kg}\\) falls vertically from rest under gravity in a medium where the resistance to motion has magnitude \\(\\dfrac{mv^2}{g}\\) Newtons when the speed of the particle is \\(v\\ \\text{ms}^{-1}\\) and the acceleration due to gravity is \\(g\\ \\text{ms}^{-2}\\), At time \\(t\\) seconds the particle has fallen \\(x\\) metres and has velocity \\(v\\ \\text{ms}^{-1}\\).\n\nShow that \\(\\ddot{x}=\\dfrac{1}{g}\\left(g^2-v^2\\right)\\)",
+          "hint": "The particle falls, so choose downward as positive. Draw the two forces: weight down, resistance up. Then write \\(F=ma\\).",
+          "steps": [
+            {
+              "explain": "The particle falls, so take the downward direction as positive. Two forces act: the weight \\(mg\\) downward, and the resistance \\(\\dfrac{mv^2}{g}\\) upward (it opposes motion).",
+              "work": "\\(\\text{down}:\\ mg\\qquad\\text{up}:\\ \\dfrac{mv^2}{g}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 262\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"130\" r=\"22\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"152.0\" x2=\"150.0\" y2=\"222.4\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,232.0 145.2,220.0 154.8,220.0\" fill=\"#dc2626\"/><text x=\"166.0\" y=\"200.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"150.0\" y1=\"108.0\" x2=\"150.0\" y2=\"45.6\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,36.0 154.8,48.0 145.2,48.0\" fill=\"#2563eb\"/><text x=\"166.0\" y=\"66.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m v²/g</text><line x1=\"88.0\" y1=\"100.0\" x2=\"88.0\" y2=\"161.2\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"88.0,170.0 83.6,159.0 92.4,159.0\" fill=\"#16a34a\"/><text x=\"78.0\" y=\"138.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"150.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">falls downward: take downward as positive</text></svg>"
+              }
+            },
+            {
+              "explain": "Newton's second law: (net force downward) = mass × acceleration. The net force is the weight minus the resistance.",
+              "work": "\\(m\\ddot{x}=mg-\\dfrac{mv^2}{g}\\)"
+            },
+            {
+              "explain": "Divide every term by \\(m\\).",
+              "work": "\\(\\ddot{x}=g-\\dfrac{v^2}{g}\\)"
+            },
+            {
+              "explain": "Write \\(g\\) over the common denominator \\(g\\).",
+              "work": "\\(\\ddot{x}=\\dfrac{g^2}{g}-\\dfrac{v^2}{g}=\\dfrac{1}{g}\\left(g^2-v^2\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "8ci"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Downward positive: \\(m\\ddot{x}=mg-\\dfrac{mv^2}{g}\\)."
+            }
+          ],
+          "answer": "Take downward as positive. Weight \\(mg\\) acts down, resistance \\(\\dfrac{mv^2}{g}\\) acts up: \\(m\\ddot{x}=mg-\\dfrac{mv^2}{g}\\). Divide by \\(m\\): \\(\\ddot{x}=g-\\dfrac{v^2}{g}=\\dfrac{1}{g}\\left(g^2-v^2\\right)\\).",
+          "solution": "Take downward as positive. Weight \\(mg\\) acts down, resistance \\(\\dfrac{mv^2}{g}\\) acts up: \\(m\\ddot{x}=mg-\\dfrac{mv^2}{g}\\). Divide by \\(m\\): \\(\\ddot{x}=g-\\dfrac{v^2}{g}=\\dfrac{1}{g}\\left(g^2-v^2\\right)\\).",
+          "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q8cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A particle of mass \\(m\\ \\text{kg}\\) falls vertically from rest under gravity in a medium where the resistance to motion has magnitude \\(\\dfrac{mv^2}{g}\\) Newtons when the speed of the particle is \\(v\\ \\text{ms}^{-1}\\) and the acceleration due to gravity is \\(g\\ \\text{ms}^{-2}\\), At time \\(t\\) seconds the particle has fallen \\(x\\) metres and has velocity \\(v\\ \\text{ms}^{-1}\\).\n\nIt has been shown that \\(\\ddot{x}=\\dfrac{1}{g}\\left(g^2-v^2\\right)\\).\n\nShow that \\(v=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\).\n\nYou may wish to use the result \\(\\int\\dfrac{dx}{a^2-x^2}=\\dfrac{1}{2a}\\ln\\left(\\dfrac{a+x}{a-x}\\right)+c\\)",
+          "hint": "The acceleration is in terms of \\(v\\) and you want \\(v\\) in terms of \\(t\\), so use \\(\\ddot{x}=\\dfrac{dv}{dt}\\) and separate the variables.",
+          "steps": [
+            {
+              "explain": "The result should relate \\(v\\) and \\(t\\), so write the acceleration as \\(\\dfrac{dv}{dt}\\) and take the reciprocal to get \\(\\dfrac{dt}{dv}\\).",
+              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1}{g}\\left(g^2-v^2\\right)\\)\n\\(\\dfrac{dt}{dv}=\\dfrac{g}{g^2-v^2}\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(v\\). The particle falls from rest: \\(v=0\\) at \\(t=0\\).",
+              "work": "\\(t=g\\int_0^v\\dfrac{1}{g^2-v^2}\\,dv\\)"
+            },
+            {
+              "explain": "Use the given result \\(\\int\\dfrac{dx}{a^2-x^2}=\\dfrac{1}{2a}\\ln\\left(\\dfrac{a+x}{a-x}\\right)\\) with \\(a=g\\) and the variable \\(v\\) in place of \\(x\\).",
+              "work": "\\(t=g\\left[\\dfrac{1}{2g}\\ln\\left(\\dfrac{g+v}{g-v}\\right)\\right]_0^v\\)\n\\(=\\dfrac{1}{2}\\left[\\ln\\left(\\dfrac{g+v}{g-v}\\right)-\\ln1\\right]\\)\n\\(t=\\dfrac{1}{2}\\ln\\left(\\dfrac{g+v}{g-v}\\right)\\)"
+            },
+            {
+              "explain": "Multiply by 2 and take the exponential of both sides to remove the logarithm.",
+              "work": "\\(2t=\\ln\\left(\\dfrac{g+v}{g-v}\\right)\\)\n\\(e^{2t}=\\dfrac{g+v}{g-v}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(g-v\\).",
+              "work": "\\((g-v)e^{2t}=g+v\\)\n\\(ge^{2t}-ve^{2t}=g+v\\)"
+            },
+            {
+              "explain": "Collect the \\(v\\) terms on one side and the \\(g\\) terms on the other.",
+              "work": "\\(ge^{2t}-g=v+ve^{2t}\\)\n\\(g\\left(e^{2t}-1\\right)=v\\left(1+e^{2t}\\right)\\)"
+            },
+            {
+              "explain": "Divide by \\(e^{2t}+1\\).",
+              "work": "\\(v=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "8cii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use \\(\\ddot{x}=\\dfrac{dv}{dt}\\) and the given integral with \\(a=g\\)."
+            }
+          ],
+          "answer": "Write \\(\\ddot{x}=\\dfrac{dv}{dt}\\): \\(\\dfrac{dt}{dv}=\\dfrac{g}{g^2-v^2}\\). Integrate from rest (\\(v=0\\) at \\(t=0\\)) using the given result with \\(a=g\\): \\(t=\\dfrac{1}{2}\\ln\\left(\\dfrac{g+v}{g-v}\\right)\\). Then \\(e^{2t}=\\dfrac{g+v}{g-v}\\) and solving for \\(v\\) gives \\(v=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\).",
+          "solution": "Write \\(\\ddot{x}=\\dfrac{dv}{dt}\\): \\(\\dfrac{dt}{dv}=\\dfrac{g}{g^2-v^2}\\). Integrate from rest (\\(v=0\\) at \\(t=0\\)) using the given result with \\(a=g\\): \\(t=\\dfrac{1}{2}\\ln\\left(\\dfrac{g+v}{g-v}\\right)\\). Then \\(e^{2t}=\\dfrac{g+v}{g-v}\\) and solving for \\(v\\) gives \\(v=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\).",
+          "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q8ciii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle of mass \\(m\\ \\text{kg}\\) falls vertically from rest under gravity in a medium where the resistance to motion has magnitude \\(\\dfrac{mv^2}{g}\\) Newtons when the speed of the particle is \\(v\\ \\text{ms}^{-1}\\) and the acceleration due to gravity is \\(g\\ \\text{ms}^{-2}\\), At time \\(t\\) seconds the particle has fallen \\(x\\) metres and has velocity \\(v\\ \\text{ms}^{-1}\\).\n\nIt has been shown that \\(v=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\).\n\nFind in simplest exact form, the time taken for the particle to reach half of its terminal velocity.",
+          "hint": "Terminal velocity is the speed when the acceleration is zero. Use \\(\\ddot{x}=\\dfrac{1}{g}\\left(g^2-v^2\\right)=0\\), then put half of that into the formula for \\(v\\).",
+          "steps": [
+            {
+              "explain": "Terminal velocity is reached when the acceleration is zero: \\(\\ddot{x}=\\dfrac{1}{g}\\left(g^2-v^2\\right)=0\\).",
+              "work": "\\(g^2-v^2=0\\)\n\\(v_T=g\\)"
+            },
+            {
+              "explain": "Half of the terminal velocity.",
+              "work": "\\(v=\\dfrac{1}{2}v_T=\\dfrac{g}{2}\\)"
+            },
+            {
+              "explain": "Put \\(v=\\dfrac{g}{2}\\) into \\(v=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\) and divide by \\(g\\).",
+              "work": "\\(\\dfrac{g}{2}=g\\left(\\dfrac{e^{2t}-1}{e^{2t}+1}\\right)\\)\n\\(\\dfrac{1}{2}=\\dfrac{e^{2t}-1}{e^{2t}+1}\\)"
+            },
+            {
+              "explain": "Cross-multiply.",
+              "work": "\\(e^{2t}+1=2\\left(e^{2t}-1\\right)\\)\n\\(e^{2t}+1=2e^{2t}-2\\)"
+            },
+            {
+              "explain": "Collect the exponentials.",
+              "work": "\\(3=e^{2t}\\)"
+            },
+            {
+              "explain": "Take natural logs and divide by 2.",
+              "work": "\\(2t=\\ln3\\)\n\\(t=\\dfrac{1}{2}\\ln3\\ \\text{seconds}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"210.0\" x2=\"362.8\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"370.0,210.0 361.0,213.6 361.0,206.4\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"216.0\" x2=\"50.0\" y2=\"27.2\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.0,20.0 53.6,29.0 46.4,29.0\" fill=\"#475569\"/><text x=\"374.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><path d=\"M 50.0 210.0 L 53.5 202.5 L 57.0 195.0 L 60.5 187.7 L 64.0 180.4 L 67.5 173.3 L 71.0 166.3 L 74.5 159.5 L 78.0 153.0 L 81.5 146.7 L 85.0 140.7 L 88.5 134.9 L 92.0 129.4 L 95.5 124.2 L 99.0 119.3 L 102.5 114.7 L 106.0 110.4 L 109.5 106.3 L 113.0 102.6 L 116.5 99.0 L 120.0 95.8 L 123.5 92.7 L 127.0 89.9 L 130.5 87.3 L 134.0 85.0 L 137.5 82.8 L 141.0 80.7 L 144.5 78.9 L 148.0 77.2 L 151.5 75.6 L 155.0 74.2 L 158.5 72.9 L 162.0 71.7 L 165.5 70.7 L 169.0 69.7 L 172.5 68.8 L 176.0 68.0 L 179.5 67.2 L 183.0 66.6 L 186.5 66.0 L 190.0 65.4 L 193.5 64.9 L 197.0 64.4 L 200.5 64.0 L 204.0 63.6 L 207.5 63.3 L 211.0 63.0 L 214.5 62.7 L 218.0 62.4 L 221.5 62.2 L 225.0 62.0 L 228.5 61.8 L 232.0 61.6 L 235.5 61.5 L 239.0 61.3 L 242.5 61.2 L 246.0 61.1 L 249.5 61.0 L 253.0 60.9 L 256.5 60.8 L 260.0 60.7 L 263.5 60.7 L 267.0 60.6 L 270.5 60.5 L 274.0 60.5 L 277.5 60.5 L 281.0 60.4 L 284.5 60.4 L 288.0 60.3 L 291.5 60.3 L 295.0 60.3 L 298.5 60.2 L 302.0 60.2 L 305.5 60.2 L 309.0 60.2 L 312.5 60.2 L 316.0 60.2 L 319.5 60.1 L 323.0 60.1 L 326.5 60.1 L 330.0 60.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"60.0\" x2=\"350.0\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"354.0\" y=\"64.0\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = g</text><line x1=\"50.0\" y1=\"135.0\" x2=\"88.5\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"88.5\" y1=\"135.0\" x2=\"88.5\" y2=\"210.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"88.5\" cy=\"135.0\" r=\"5.5\" fill=\"#16a34a\"/><text x=\"46.0\" y=\"139.0\" text-anchor=\"end\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g/2</text><text x=\"88.5\" y=\"228.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½ ln 3</text><text x=\"46.0\" y=\"64.0\" text-anchor=\"end\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A forgets the factor \\(\\dfrac{1}{2}\\): \\(2t=\\ln3\\) gives \\(t=\\dfrac{1}{2}\\ln3\\).\nC would come from \\(e^{2t}=2\\), which would be \\(v=\\dfrac{g}{3}\\).\nD multiplies by 2 instead of dividing."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "8ciii"
+          },
+          "keyPoints": [
+            {
+              "text": "half of its terminal velocity",
+              "note": "Terminal velocity is when \\(\\ddot{x}=0\\)."
+            }
+          ],
+          "options": [
+            "\\(\\ln3\\ \\text{seconds}\\)",
+            "\\(\\dfrac{1}{2}\\ln3\\ \\text{seconds}\\)",
+            "\\(\\dfrac{1}{2}\\ln2\\ \\text{seconds}\\)",
+            "\\(2\\ln3\\ \\text{seconds}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{1}{2}\\ln3\\ \\text{seconds}\\)"
         }
       ]
     },
@@ -12981,6 +13427,114 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2021-ext2-q7bi",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A particle is projected from the Origin with an initial speed of \\(V\\) at an angle of \\(\\theta\\) above the horizontal. The particle is affected by both gravity and an air resistance proportional to the velocity such that the components of acceleration are:\n\\(\\ddot{x}=-k\\dot{x}\\)\n\\(\\ddot{y}=-k\\dot{y}-g\\)\n\nWhere \\(k\\) is a constant and \\(g\\) \\(\\text{ms}^{-2}\\) is the acceleration due to gravity.\n\nShow that:\n\\(\\dot{x}=V\\cos\\theta\\,e^{-kt}\\)\nand,\n\\(\\dot{y}=\\dfrac{1}{k}\\left(g+kV\\sin\\theta\\right)e^{-kt}-\\dfrac{g}{k}\\)",
+          "hint": "Write \\(\\ddot{x}=\\dfrac{d\\dot{x}}{dt}\\), separate the variables and integrate. Use the starting velocity components \\(\\dot{x}(0)=V\\cos\\theta\\) and \\(\\dot{y}(0)=V\\sin\\theta\\) to fix the constants.",
+          "steps": [
+            {
+              "explain": "Find the starting velocity components from the launch speed \\(V\\) at angle \\(\\theta\\). These are the values at \\(t=0\\).",
+              "work": "\\(\\dot{x}(0)=V\\cos\\theta\\)\n\\(\\dot{y}(0)=V\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"200.0\" x2=\"353.6\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"360.0,200.0 352.0,203.2 352.0,196.8\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"216.0\" x2=\"50.0\" y2=\"34.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,28.0 53.2,36.0 46.8,36.0\" fill=\"#475569\"/><text x=\"366.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"40.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"50.0\" y1=\"200.0\" x2=\"153.1\" y2=\"77.1\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"159.3,69.8 155.2,82.1 147.9,75.9\" fill=\"#2563eb\"/><text x=\"90.6\" y=\"128.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><line x1=\"159.3\" y1=\"69.8\" x2=\"159.3\" y2=\"200.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"159.3\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"110.1\" y=\"222.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V cos θ</text><text x=\"167.3\" y=\"134.9\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V sin θ</text><path d=\"M 94.0 200 A 44 44 0 0 0 78.3 166.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"108.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Horizontal motion. Write \\(\\ddot{x}\\) as \\(\\dfrac{d\\dot{x}}{dt}\\) and separate the variables (all \\(\\dot{x}\\) on one side, all \\(t\\) on the other).",
+              "work": "\\(\\dfrac{d\\dot{x}}{dt}=-k\\dot{x}\\)\n\\(\\dfrac{1}{\\dot{x}}\\,d\\dot{x}=-k\\,dt\\)"
+            },
+            {
+              "explain": "Integrate both sides, from \\(t=0\\) (where \\(\\dot{x}=V\\cos\\theta\\)) to time \\(t\\).",
+              "work": "\\(\\int_{V\\cos\\theta}^{\\dot{x}}\\dfrac{1}{\\dot{x}}\\,d\\dot{x}=-k\\int_0^t dt\\)\n\\(\\ln\\dot{x}-\\ln(V\\cos\\theta)=-kt\\)\n\\(\\ln\\dfrac{\\dot{x}}{V\\cos\\theta}=-kt\\)"
+            },
+            {
+              "explain": "Take the exponential of both sides to remove the logarithm.",
+              "work": "\\(\\dfrac{\\dot{x}}{V\\cos\\theta}=e^{-kt}\\)\n\\(\\dot{x}=V\\cos\\theta\\,e^{-kt}\\). "
+            },
+            {
+              "explain": "Vertical motion. Write \\(\\ddot{y}=\\dfrac{d\\dot{y}}{dt}\\) and factor the right-hand side: \\(-k\\dot{y}-g=-(k\\dot{y}+g)\\). Then separate the variables.",
+              "work": "\\(\\dfrac{d\\dot{y}}{dt}=-(k\\dot{y}+g)\\)\n\\(\\dfrac{1}{k\\dot{y}+g}\\,d\\dot{y}=-dt\\)"
+            },
+            {
+              "explain": "Integrate. The integral on the left is \\(\\dfrac{1}{k}\\ln(k\\dot{y}+g)\\) because the derivative of \\(k\\dot{y}+g\\) with respect to \\(\\dot{y}\\) is \\(k\\). Limits: \\(\\dot{y}=V\\sin\\theta\\) at \\(t=0\\).",
+              "work": "\\(\\dfrac{1}{k}\\Big[\\ln(k\\dot{y}+g)\\Big]_{V\\sin\\theta}^{\\dot{y}}=-t\\)\n\\(\\ln(k\\dot{y}+g)-\\ln(kV\\sin\\theta+g)=-kt\\)\n\\(\\ln\\dfrac{k\\dot{y}+g}{kV\\sin\\theta+g}=-kt\\)"
+            },
+            {
+              "explain": "Take the exponential of both sides and multiply out.",
+              "work": "\\(\\dfrac{k\\dot{y}+g}{kV\\sin\\theta+g}=e^{-kt}\\)\n\\(k\\dot{y}+g=\\left(g+kV\\sin\\theta\\right)e^{-kt}\\)"
+            },
+            {
+              "explain": "Subtract \\(g\\) from both sides and divide by \\(k\\).",
+              "work": "\\(k\\dot{y}=\\left(g+kV\\sin\\theta\\right)e^{-kt}-g\\)\n\\(\\dot{y}=\\dfrac{1}{k}\\left(g+kV\\sin\\theta\\right)e^{-kt}-\\dfrac{g}{k}\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "7bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Separate the variables and use the starting velocity as the lower limit."
+            }
+          ],
+          "answer": "Separate variables in \\(\\dfrac{d\\dot{x}}{dt}=-k\\dot{x}\\) and integrate from \\(t=0\\): \\(\\ln\\dfrac{\\dot{x}}{V\\cos\\theta}=-kt\\). For \\(\\dot{y}\\): \\(\\dfrac{d\\dot{y}}{dt}=-(k\\dot{y}+g)\\) gives \\(\\ln\\dfrac{k\\dot{y}+g}{kV\\sin\\theta+g}=-kt\\), so \\(k\\dot{y}+g=(g+kV\\sin\\theta)e^{-kt}\\).",
+          "solution": "Separate variables in \\(\\dfrac{d\\dot{x}}{dt}=-k\\dot{x}\\) and integrate from \\(t=0\\): \\(\\ln\\dfrac{\\dot{x}}{V\\cos\\theta}=-kt\\). For \\(\\dot{y}\\): \\(\\dfrac{d\\dot{y}}{dt}=-(k\\dot{y}+g)\\) gives \\(\\ln\\dfrac{k\\dot{y}+g}{kV\\sin\\theta+g}=-kt\\), so \\(k\\dot{y}+g=(g+kV\\sin\\theta)e^{-kt}\\).",
+          "manual": true
+        },
+        {
+          "id": "smithshill2021-ext2-q7bii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A particle is projected from the Origin with an initial speed of \\(V\\) at an angle of \\(\\theta\\) above the horizontal. The particle is affected by both gravity and an air resistance proportional to the velocity such that the components of acceleration are:\n\\(\\ddot{x}=-k\\dot{x}\\)\n\\(\\ddot{y}=-k\\dot{y}-g\\)\n\nWhere \\(k\\) is a constant and \\(g\\) \\(\\text{ms}^{-2}\\) is the acceleration due to gravity.\n\nIt has been shown that \\(\\dot{y}=\\dfrac{1}{k}\\left(g+kV\\sin\\theta\\right)e^{-kt}-\\dfrac{g}{k}\\).\n\nShow that the particle reaches maximum height when\n\\(t=\\dfrac{1}{k}\\ln\\left(\\dfrac{g+kV\\sin\\theta}{g}\\right)\\)",
+          "hint": "At the top of the flight the particle is neither rising nor falling. What is \\(\\dot{y}\\) then?",
+          "steps": [
+            {
+              "explain": "At maximum height the particle stops rising and has not started to fall, so the vertical velocity is zero.",
+              "work": "\\(\\dot{y}=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"200.0\" x2=\"353.6\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"360.0,200.0 352.0,203.2 352.0,196.8\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"216.0\" x2=\"50.0\" y2=\"34.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,28.0 53.2,36.0 46.8,36.0\" fill=\"#475569\"/><text x=\"366.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"40.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M 50.0 200.0 L 55.7 191.6 L 61.4 183.6 L 67.1 176.1 L 72.8 168.9 L 78.5 162.2 L 84.2 156.0 L 89.8 150.2 L 95.5 144.8 L 101.2 139.8 L 106.9 135.2 L 112.6 131.1 L 118.3 127.4 L 124.0 124.2 L 129.7 121.4 L 135.4 119.0 L 141.1 117.0 L 146.8 115.5 L 152.5 114.4 L 158.2 113.7 L 163.8 113.5 L 169.5 113.6 L 175.2 114.3 L 180.9 115.3 L 186.6 116.8 L 192.3 118.7 L 198.0 121.0 L 203.7 123.8 L 209.4 127.0 L 215.1 130.6 L 220.8 134.7 L 226.5 139.1 L 232.2 144.1 L 237.9 149.4 L 243.5 155.2 L 249.2 161.4 L 254.9 168.0 L 260.6 175.1 L 266.3 182.6 L 272.0 190.5 L 277.7 198.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><circle cx=\"164.2\" cy=\"113.5\" r=\"6\" fill=\"#dc2626\"/><line x1=\"118.2\" y1=\"113.5\" x2=\"205.4\" y2=\"113.5\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"214.2,113.5 203.2,117.9 203.2,109.1\" fill=\"#dc2626\"/><text x=\"164.2\" y=\"97.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">maximum height: ẏ = 0</text><line x1=\"164.2\" y1=\"113.5\" x2=\"164.2\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Put \\(\\dot{y}=0\\) into the expression for \\(\\dot{y}\\).",
+              "work": "\\(0=\\dfrac{1}{k}\\left(g+kV\\sin\\theta\\right)e^{-kt}-\\dfrac{g}{k}\\)"
+            },
+            {
+              "explain": "Move the constant term across and multiply by \\(k\\).",
+              "work": "\\(\\dfrac{1}{k}\\left(g+kV\\sin\\theta\\right)e^{-kt}=\\dfrac{g}{k}\\)\n\\(\\left(g+kV\\sin\\theta\\right)e^{-kt}=g\\)"
+            },
+            {
+              "explain": "Rearrange for the exponential: divide by \\(\\left(g+kV\\sin\\theta\\right)\\), then take reciprocals of both sides.",
+              "work": "\\(e^{-kt}=\\dfrac{g}{g+kV\\sin\\theta}\\)\n\\(e^{kt}=\\dfrac{g+kV\\sin\\theta}{g}\\)"
+            },
+            {
+              "explain": "Take natural logarithms and divide by \\(k\\).",
+              "work": "\\(kt=\\ln\\left(\\dfrac{g+kV\\sin\\theta}{g}\\right)\\)\n\\(t=\\dfrac{1}{k}\\ln\\left(\\dfrac{g+kV\\sin\\theta}{g}\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2021 4U Trials & Solutions",
+            "school": "Smiths Hill High School",
+            "number": "7bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the particle reaches maximum height",
+              "note": "At the maximum height \\(\\dot{y}=0\\)."
+            }
+          ],
+          "answer": "At maximum height the vertical velocity is zero: \\(\\dot{y}=0\\). So \\(\\left(g+kV\\sin\\theta\\right)e^{-kt}=g\\), \\(e^{kt}=\\dfrac{g+kV\\sin\\theta}{g}\\) and \\(t=\\dfrac{1}{k}\\ln\\left(\\dfrac{g+kV\\sin\\theta}{g}\\right)\\).",
+          "solution": "At maximum height the vertical velocity is zero: \\(\\dot{y}=0\\). So \\(\\left(g+kV\\sin\\theta\\right)e^{-kt}=g\\), \\(e^{kt}=\\dfrac{g+kV\\sin\\theta}{g}\\) and \\(t=\\dfrac{1}{k}\\ln\\left(\\dfrac{g+kV\\sin\\theta}{g}\\right)\\).",
+          "manual": true
         }
       ]
     },
