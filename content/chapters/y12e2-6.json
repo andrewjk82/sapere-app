@@ -3755,6 +3755,151 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Evaluate \\(\\int_0^{\\frac{\\pi}{4}}\\tan^3x\\sec^2x\\,dx\\).",
+          "hint": "Let \\(u=\\tan x\\). Then \\(du=\\sec^2x\\,dx\\) is already in the integrand.",
+          "steps": [
+            {
+              "explain": "Choose the substitution. The derivative of \\(\\tan x\\) is \\(\\sec^2x\\), which is in the integrand.",
+              "work": "\\(u=\\tan x\\Rightarrow du=\\sec^2x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits to \\(u\\)-values.",
+              "work": "\\(x=0\\Rightarrow u=\\tan0=0\\)\n\\(x=\\dfrac{\\pi}{4}\\Rightarrow u=\\tan\\dfrac{\\pi}{4}=1\\)"
+            },
+            {
+              "explain": "Rewrite and integrate with the power rule.",
+              "work": "\\(\\int_0^1u^3\\,du=\\left[\\dfrac{u^4}{4}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(=\\dfrac{1^4}{4}-\\dfrac{0^4}{4}=\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1 forgets to divide by the new power 4 in \\(\\dfrac{u^4}{4}\\).\n\\(\\dfrac{1}{3}\\) and \\(\\dfrac{1}{2}\\) come from dividing by the wrong number when integrating \\(u^3\\): the power rule gives \\(\\dfrac{u^{3+1}}{3+1}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "11c"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Substitute \\(u=\\tan x\\) and change the limits."
+            }
+          ],
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{4}\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\dfrac{1}{4}\\)"
+        },
+        {
+          "id": "shore2022-ext2-q14c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Find \\(\\int\\dfrac{x}{1+\\sqrt{x}}\\,dx\\).",
+          "hint": "Let \\(u=\\sqrt{x}\\) so \\(x=u^2\\) and \\(dx=2u\\,du\\). The integrand becomes a fraction in \\(u\\) that you can divide.",
+          "steps": [
+            {
+              "explain": "Substitute \\(u=\\sqrt{x}\\) (so \\(x=u^2\\)). Differentiate to find \\(dx\\).",
+              "work": "\\(u=\\sqrt{x}\\Rightarrow x=u^2\\)\n\\(dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Replace everything in the integral.",
+              "work": "\\(\\int\\dfrac{x}{1+\\sqrt{x}}\\,dx=\\int\\dfrac{u^2}{1+u}\\cdot2u\\,du=2\\int\\dfrac{u^3}{1+u}\\,du\\)"
+            },
+            {
+              "explain": "Divide \\(u^3\\) by \\(u+1\\) (long division). Check: \\(u^3=(u+1)(u^2-u+1)-1\\).",
+              "work": "\\(\\dfrac{u^3}{u+1}=u^2-u+1-\\dfrac{1}{u+1}\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(2\\int\\left(u^2-u+1-\\dfrac{1}{u+1}\\right)du\\)\n\\(=2\\left(\\dfrac{u^3}{3}-\\dfrac{u^2}{2}+u-\\ln|u+1|\\right)+C\\)\n\\(=\\dfrac{2u^3}{3}-u^2+2u-2\\ln(u+1)+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=\\sqrt{x}\\): \\(u^3=x^{\\frac{3}{2}}\\), \\(u^2=x\\).",
+              "work": "\\(=\\dfrac{2}{3}x^{\\frac{3}{2}}-x+2\\sqrt{x}-2\\ln\\left(1+\\sqrt{x}\\right)+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets the factor 2 from \\(dx=2u\\,du\\) (it is exactly half the correct answer).\nC has a sign error on the logarithm.\nD leaves out the logarithm term: it comes from the remainder \\(-\\dfrac{1}{u+1}\\) in the division."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "14c"
+          },
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Substitute \\(u=\\sqrt{x}\\) then divide the polynomial before integrating."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{2}{3}x^{\\frac{3}{2}}-x+2\\sqrt{x}-2\\ln\\left(1+\\sqrt{x}\\right)+C\\)",
+            "\\(\\dfrac{1}{3}x^{\\frac{3}{2}}-\\dfrac{x}{2}+\\sqrt{x}-\\ln\\left(1+\\sqrt{x}\\right)+C\\)",
+            "\\(\\dfrac{2}{3}x^{\\frac{3}{2}}-x+2\\sqrt{x}+2\\ln\\left(1+\\sqrt{x}\\right)+C\\)",
+            "\\(\\dfrac{2}{3}x^{\\frac{3}{2}}-x+2\\sqrt{x}+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{2}{3}x^{\\frac{3}{2}}-x+2\\sqrt{x}-2\\ln\\left(1+\\sqrt{x}\\right)+C\\)"
+        },
+        {
+          "id": "shore2022-ext2-q15aii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "By using an appropriate trigonometric substitution, show that\n\\(\\int_0^2\\dfrac{1}{\\left(x^2+4\\right)^{\\frac{7}{2}}}\\,dx=\\dfrac{1}{64}\\int_0^{\\frac{\\pi}{4}}\\cos^5\\theta\\,d\\theta\\).",
+          "hint": "Because of \\(x^2+4\\) try \\(x=2\\tan\\theta\\) so that \\(x^2+4=4\\sec^2\\theta\\).",
+          "steps": [
+            {
+              "explain": "Choose the substitution. \\(x^2+4\\) suggests \\(x=2\\tan\\theta\\), because \\(4\\tan^2\\theta+4=4\\sec^2\\theta\\).",
+              "work": "\\(x=2\\tan\\theta\\)\n\\(dx=2\\sec^2\\theta\\,d\\theta\\)\n\\(x^2+4=4\\tan^2\\theta+4=4\\sec^2\\theta\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0:\\ \\tan\\theta=0\\Rightarrow\\theta=0\\)\n\\(x=2:\\ \\tan\\theta=1\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Work out the power in the denominator: \\(\\left(4\\sec^2\\theta\\right)^{\\frac{7}{2}}\\).",
+              "work": "\\(\\left(4\\sec^2\\theta\\right)^{\\frac{7}{2}}=4^{\\frac{7}{2}}\\left(\\sec^2\\theta\\right)^{\\frac{7}{2}}=2^7\\sec^7\\theta=128\\sec^7\\theta\\)"
+            },
+            {
+              "explain": "Substitute everything into the integral and simplify.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\dfrac{2\\sec^2\\theta}{128\\sec^7\\theta}\\,d\\theta=\\dfrac{2}{128}\\int_0^{\\frac{\\pi}{4}}\\sec^{-5}\\theta\\,d\\theta\\)\n\\(=\\dfrac{1}{64}\\int_0^{\\frac{\\pi}{4}}\\cos^5\\theta\\,d\\theta\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15aii"
+          },
+          "keyPoints": [
+            {
+              "text": "trigonometric substitution",
+              "note": "Match \\(x^2+4\\) with \\(\\tan^2\\theta+1=\\sec^2\\theta\\)."
+            }
+          ],
+          "answer": "Let \\(x=2\\tan\\theta\\): \\(dx=2\\sec^2\\theta\\,d\\theta\\), \\(x^2+4=4\\sec^2\\theta\\), limits \\(0\\to\\dfrac{\\pi}{4}\\). The integrand becomes \\(\\dfrac{2\\sec^2\\theta}{128\\sec^7\\theta}=\\dfrac{1}{64}\\cos^5\\theta\\).",
+          "solution": "Let \\(x=2\\tan\\theta\\): \\(dx=2\\sec^2\\theta\\,d\\theta\\), \\(x^2+4=4\\sec^2\\theta\\), limits \\(0\\to\\dfrac{\\pi}{4}\\). The integrand becomes \\(\\dfrac{2\\sec^2\\theta}{128\\sec^7\\theta}=\\dfrac{1}{64}\\cos^5\\theta\\).",
+          "manual": true
         }
       ]
     },
@@ -6114,6 +6259,43 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q14di",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Show that \\(\\dfrac{1}{a^2-b^2}=\\dfrac{1}{2a}\\left(\\dfrac{1}{a+b}+\\dfrac{1}{a-b}\\right)\\).",
+          "hint": "Start with the right side, add the two fractions over a common denominator, and simplify.",
+          "steps": [
+            {
+              "explain": "Start with the right-hand side. Add the two fractions in the bracket using the common denominator \\((a+b)(a-b)\\).",
+              "work": "\\(\\dfrac{1}{a+b}+\\dfrac{1}{a-b}=\\dfrac{(a-b)+(a+b)}{(a+b)(a-b)}\\)"
+            },
+            {
+              "explain": "Simplify the numerator and use the difference of two squares \\((a+b)(a-b)=a^2-b^2\\).",
+              "work": "\\(=\\dfrac{2a}{a^2-b^2}\\)"
+            },
+            {
+              "explain": "Multiply by the factor \\(\\dfrac{1}{2a}\\) outside the bracket. The \\(2a\\) cancels.",
+              "work": "\\(\\dfrac{1}{2a}\\cdot\\dfrac{2a}{a^2-b^2}=\\dfrac{1}{a^2-b^2}\\) = left-hand side. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "14di"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Work from one side only (the right side) until it matches the other."
+            }
+          ],
+          "answer": "Right side: \\(\\dfrac{1}{2a}\\left(\\dfrac{(a-b)+(a+b)}{(a+b)(a-b)}\\right)=\\dfrac{1}{2a}\\cdot\\dfrac{2a}{a^2-b^2}=\\dfrac{1}{a^2-b^2}\\) = left side.",
+          "solution": "Right side: \\(\\dfrac{1}{2a}\\left(\\dfrac{(a-b)+(a+b)}{(a+b)(a-b)}\\right)=\\dfrac{1}{2a}\\cdot\\dfrac{2a}{a^2-b^2}=\\dfrac{1}{a^2-b^2}\\) = left side.",
+          "manual": true
         }
       ]
     },
@@ -7774,6 +7956,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which expression is equal to \\(\\int\\dfrac{1}{x^2+6x+13}\\,dx\\)?",
+          "hint": "The denominator does not factorise over the reals. Complete the square so it looks like \\((x+p)^2+q^2\\), then use the standard \\(\\tan^{-1}\\) integral.",
+          "steps": [
+            {
+              "explain": "Decide which type of integral this is. Check whether the quadratic denominator has real factors by finding its discriminant.",
+              "work": "\\(\\Delta=b^2-4ac=6^2-4(1)(13)=36-52=-16\\)\n\\(\\Delta<0\\)\nSo \\(x^2+6x+13\\) has no real factors. We cannot use partial fractions (which gives a logarithm), so we complete the square instead."
+            },
+            {
+              "explain": "Complete the square: take half of the coefficient of \\(x\\) and square it.",
+              "work": "\\(\\text{half of }6=3,\\quad 3^2=9\\)\n\\(x^2+6x+13=(x^2+6x+9)+4\\)\n\\(=(x+3)^2+2^2\\)"
+            },
+            {
+              "explain": "Rewrite the integral. The denominator is now of the form \\(u^2+a^2\\) with \\(u=x+3\\) and \\(a=2\\).",
+              "work": "\\(\\int\\dfrac{1}{x^2+6x+13}\\,dx=\\int\\dfrac{1}{(x+3)^2+2^2}\\,dx\\)\n\\(u=x+3\\Rightarrow du=dx\\)"
+            },
+            {
+              "explain": "Use the standard integral \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\left(\\dfrac{u}{a}\\right)+C\\) with \\(a=2\\).",
+              "work": "\\(\\int\\dfrac{du}{u^2+2^2}=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{u}{2}\\right)+C\\)\n\\(=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A uses \\(a=\\sqrt{13}\\), but 13 is not \\(a^2\\) until the square is completed: \\(a^2=4\\).\nC and D are the answer to \\(\\int\\dfrac{dx}{x^2+6x+5}\\) because \\(x^2+6x+5=(x+1)(x+5)\\) has two real factors. Here the constant is 13, not 5."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "1"
+          },
+          "keyPoints": [
+            {
+              "text": "Which expression is equal to",
+              "note": "Complete the square on the denominator before choosing the standard integral."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{13}}\\tan^{-1}\\left(\\dfrac{x+3}{\\sqrt{13}}\\right)+C\\)",
+            "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)",
+            "\\(\\dfrac{1}{4}\\ln\\left|\\dfrac{x+1}{x+5}\\right|+C\\)",
+            "\\(\\dfrac{1}{4}\\ln\\left|\\dfrac{x+5}{x+1}\\right|+C\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)"
         }
       ]
     },
@@ -9779,6 +10011,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Find \\(I=\\int e^x\\sin x\\,dx\\).",
+          "hint": "Use integration by parts twice. The original integral \\(I\\) appears again, so solve for it.",
+          "steps": [
+            {
+              "explain": "Integration by parts: \\(\\int u\\,v'\\,dx=uv-\\int u'v\\,dx\\). Take \\(u=\\sin x\\) and \\(v'=e^x\\).",
+              "work": "\\(u=\\sin x,\\ u'=\\cos x;\\qquad v'=e^x,\\ v=e^x\\)\n\\(I=e^x\\sin x-\\int e^x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Apply integration by parts again to \\(\\int e^x\\cos x\\,dx\\) with \\(u=\\cos x\\) and \\(v'=e^x\\).",
+              "work": "\\(u=\\cos x,\\ u'=-\\sin x;\\qquad v'=e^x,\\ v=e^x\\)\n\\(\\int e^x\\cos x\\,dx=e^x\\cos x-\\int e^x(-\\sin x)\\,dx=e^x\\cos x+\\int e^x\\sin x\\,dx=e^x\\cos x+I\\)"
+            },
+            {
+              "explain": "Substitute back. The unknown \\(I\\) now appears on both sides.",
+              "work": "\\(I=e^x\\sin x-\\left(e^x\\cos x+I\\right)\\)\n\\(I=e^x\\sin x-e^x\\cos x-I\\)"
+            },
+            {
+              "explain": "Solve for \\(I\\): add \\(I\\) to both sides, then divide by 2. Add the constant \\(C\\) at the end.",
+              "work": "\\(2I=e^x(\\sin x-\\cos x)\\)\n\\(I=\\dfrac{1}{2}e^x(\\sin x-\\cos x)+C\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(\\dfrac{d}{dx}\\left[\\dfrac{1}{2}e^x(\\sin x-\\cos x)\\right]=\\dfrac{1}{2}e^x(\\sin x-\\cos x)+\\dfrac{1}{2}e^x(\\cos x+\\sin x)=e^x\\sin x\\) ✓"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has a sign error: \\(\\sin x+\\cos x\\) instead of \\(\\sin x-\\cos x\\).\nC forgets the factor \\(\\dfrac{1}{2}\\) after dividing by 2.\nD has the signs reversed: it is the negative of the correct answer."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "11d"
+          },
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "The integral reappears after two rounds of integration by parts: solve for it."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{2}e^x(\\sin x+\\cos x)+C\\)",
+            "\\(\\dfrac{1}{2}e^x(\\sin x-\\cos x)+C\\)",
+            "\\(e^x(\\sin x-\\cos x)+C\\)",
+            "\\(\\dfrac{1}{2}e^x(\\cos x-\\sin x)+C\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{1}{2}e^x(\\sin x-\\cos x)+C\\)"
         }
       ]
     },
@@ -14201,6 +14487,104 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q15ai",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Let \\(I_n=\\int_0^{\\frac{\\pi}{4}}\\cos^nx\\,dx\\).\n\nShow that \\(I_n=\\dfrac{1}{n}\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+\\dfrac{n-1}{n}I_{n-2}\\) for \\(n\\ge2\\).",
+          "hint": "Split \\(\\cos^nx=\\cos^{n-1}x\\cdot\\cos x\\) and integrate by parts with \\(dv=\\cos x\\,dx\\). Replace \\(\\sin^2x\\) by \\(1-\\cos^2x\\).",
+          "steps": [
+            {
+              "explain": "Write the integrand as a product so that one factor integrates easily.",
+              "work": "\\(I_n=\\int_0^{\\frac{\\pi}{4}}\\cos^{n-1}x\\cdot\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Choose the parts: \\(u=\\cos^{n-1}x\\) (differentiate) and \\(dv=\\cos x\\,dx\\) (integrate).",
+              "work": "\\(u=\\cos^{n-1}x\\Rightarrow du=-(n-1)\\cos^{n-2}x\\sin x\\,dx\\)\n\\(dv=\\cos x\\,dx\\Rightarrow v=\\sin x\\)"
+            },
+            {
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(I_n=\\Big[\\cos^{n-1}x\\sin x\\Big]_0^{\\frac{\\pi}{4}}+(n-1)\\int_0^{\\frac{\\pi}{4}}\\cos^{n-2}x\\sin^2x\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the bracket. At \\(x=\\dfrac{\\pi}{4}\\): \\(\\cos\\dfrac{\\pi}{4}=\\sin\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt{2}}\\). At \\(x=0\\): \\(\\sin0=0\\).",
+              "work": "\\(\\Big[\\cos^{n-1}x\\sin x\\Big]_0^{\\frac{\\pi}{4}}=\\left(\\dfrac{1}{\\sqrt{2}}\\right)^{n-1}\\cdot\\dfrac{1}{\\sqrt{2}}-0\\)\n\\(=\\left(\\dfrac{1}{\\sqrt{2}}\\right)^{n}=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}\\)"
+            },
+            {
+              "explain": "In the remaining integral use \\(\\sin^2x=1-\\cos^2x\\) and split it into two integrals.",
+              "work": "\\((n-1)\\int_0^{\\frac{\\pi}{4}}\\cos^{n-2}x\\left(1-\\cos^2x\\right)dx\\)\n\\(=(n-1)\\int_0^{\\frac{\\pi}{4}}\\cos^{n-2}x\\,dx-(n-1)\\int_0^{\\frac{\\pi}{4}}\\cos^nx\\,dx\\)\n\\(=(n-1)I_{n-2}-(n-1)I_n\\)"
+            },
+            {
+              "explain": "Put it together. \\(I_n\\) now appears on both sides: collect it on the left.",
+              "work": "\\(I_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}-(n-1)I_n\\)\n\\(I_n+(n-1)I_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}\\)\n\\(nI_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}\\)"
+            },
+            {
+              "explain": "Divide by \\(n\\) to finish.",
+              "work": "\\(I_n=\\dfrac{1}{n}\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+\\dfrac{n-1}{n}I_{n-2}\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15ai"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Integrate by parts, using \\(\\cos^{n-1}x\\) and \\(\\cos x\\)."
+            }
+          ],
+          "answer": "Integrate by parts with \\(u=\\cos^{n-1}x,\\ dv=\\cos x\\,dx\\): \\(I_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}-(n-1)I_n\\). Collect \\(I_n\\) and divide by \\(n\\).",
+          "solution": "Integrate by parts with \\(u=\\cos^{n-1}x,\\ dv=\\cos x\\,dx\\): \\(I_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}-(n-1)I_n\\). Collect \\(I_n\\) and divide by \\(n\\).",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q15aiii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Let \\(I_n=\\int_0^{\\frac{\\pi}{4}}\\cos^nx\\,dx\\). It has been shown that \\(I_n=\\dfrac{1}{n}\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+\\dfrac{n-1}{n}I_{n-2}\\) and that \\(\\int_0^2\\dfrac{1}{\\left(x^2+4\\right)^{\\frac{7}{2}}}\\,dx=\\dfrac{1}{64}I_5\\).\n\nHence deduce that \\(\\int_0^2\\dfrac{1}{\\left(x^2+4\\right)^{\\frac{7}{2}}}\\,dx=\\dfrac{43}{3840}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
+          "hint": "The integral equals \\(\\dfrac{1}{64}I_5\\). Use the reduction formula twice, starting from \\(I_1\\) which you can integrate directly.",
+          "steps": [
+            {
+              "explain": "The integral is \\(\\dfrac{1}{64}I_5\\). The formula steps down by 2, so we need \\(I_1\\) then \\(I_3\\) then \\(I_5\\).",
+              "work": "\\(I_5\\leftarrow I_3\\leftarrow I_1\\)"
+            },
+            {
+              "explain": "Find \\(I_1\\) directly.",
+              "work": "\\(I_1=\\int_0^{\\frac{\\pi}{4}}\\cos x\\,dx=\\Big[\\sin x\\Big]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Use the formula with \\(n=3\\): \\(\\left(\\dfrac{1}{2}\\right)^{\\frac{3}{2}}=\\dfrac{1}{2\\sqrt{2}}\\).",
+              "work": "\\(I_3=\\dfrac{1}{3}\\cdot\\dfrac{1}{2\\sqrt{2}}+\\dfrac{2}{3}I_1=\\dfrac{1}{6\\sqrt{2}}+\\dfrac{2}{3\\sqrt{2}}\\)\n\\(=\\dfrac{1}{\\sqrt{2}}\\left(\\dfrac{1}{6}+\\dfrac{4}{6}\\right)=\\dfrac{5}{6}\\cdot\\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Use the formula with \\(n=5\\): \\(\\left(\\dfrac{1}{2}\\right)^{\\frac{5}{2}}=\\dfrac{1}{4\\sqrt{2}}\\).",
+              "work": "\\(I_5=\\dfrac{1}{5}\\cdot\\dfrac{1}{4\\sqrt{2}}+\\dfrac{4}{5}I_3=\\dfrac{1}{20\\sqrt{2}}+\\dfrac{4}{5}\\cdot\\dfrac{5}{6\\sqrt{2}}\\)\n\\(=\\dfrac{1}{\\sqrt{2}}\\left(\\dfrac{1}{20}+\\dfrac{2}{3}\\right)=\\dfrac{1}{\\sqrt{2}}\\left(\\dfrac{3}{60}+\\dfrac{40}{60}\\right)=\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Multiply by \\(\\dfrac{1}{64}\\) to get the original integral.",
+              "work": "\\(\\int_0^2\\dfrac{dx}{\\left(x^2+4\\right)^{\\frac{7}{2}}}=\\dfrac{1}{64}I_5=\\dfrac{1}{64}\\cdot\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}\\)\n\\(=\\dfrac{43}{3840}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15aiii"
+          },
+          "keyPoints": [
+            {
+              "text": "Hence deduce",
+              "note": "Build \\(I_1\\), then \\(I_3\\), then \\(I_5\\) from the reduction formula."
+            }
+          ],
+          "answer": "Find \\(I_1\\), then \\(I_3\\), then \\(I_5\\) with the reduction formula: \\(I_1=\\dfrac{1}{\\sqrt{2}}\\), \\(I_3=\\dfrac{5}{6}\\cdot\\dfrac{1}{\\sqrt{2}}\\), \\(I_5=\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}\\). So the integral is \\(\\dfrac{1}{64}\\cdot\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}=\\dfrac{43}{3840}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
+          "solution": "Find \\(I_1\\), then \\(I_3\\), then \\(I_5\\) with the reduction formula: \\(I_1=\\dfrac{1}{\\sqrt{2}}\\), \\(I_3=\\dfrac{5}{6}\\cdot\\dfrac{1}{\\sqrt{2}}\\), \\(I_5=\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}\\). So the integral is \\(\\dfrac{1}{64}\\cdot\\dfrac{43}{60}\\cdot\\dfrac{1}{\\sqrt{2}}=\\dfrac{43}{3840}\\left(\\dfrac{1}{\\sqrt{2}}\\right)\\).",
+          "manual": true
         }
       ]
     },
@@ -16046,6 +16430,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "It is given that \\(f(x)\\) is continuous in the interval \\(-a\\le x\\le a\\), and that \\(\\int_{-a}^{a}f(x)\\,dx=0\\).\n\nWhich of these does NOT follow?",
+          "hint": "Use a substitution to compare each integral with \\(\\int_{-a}^{a}f(x)\\,dx\\). Look for the option that is not just a re-scaling or shift of \\(f\\).",
+          "steps": [
+            {
+              "explain": "Test B with the substitution \\(u=2t\\) (so \\(du=2\\,dt\\)).",
+              "work": "\\(t=-\\dfrac{a}{2}\\Rightarrow u=-a,\\qquad t=\\dfrac{a}{2}\\Rightarrow u=a\\)\n\\(\\int_{-\\frac{a}{2}}^{\\frac{a}{2}}f(2t)\\,dt=\\dfrac{1}{2}\\int_{-a}^{a}f(u)\\,du=\\dfrac{1}{2}(0)=0\\) ✓ follows."
+            },
+            {
+              "explain": "Test C with the substitution \\(u=x-c\\) (so \\(du=dx\\)).",
+              "work": "\\(x=c-a\\Rightarrow u=-a,\\qquad x=c+a\\Rightarrow u=a\\)\n\\(\\int_{c-a}^{c+a}f(x-c)\\,dx=\\int_{-a}^{a}f(u)\\,du=0\\) ✓ follows."
+            },
+            {
+              "explain": "Test D. Read the integral as \\(\\int_{-a}^{a}\\big(f(x)+c\\big)\\,dx\\). Split it into two integrals.",
+              "work": "\\(\\int_{-a}^{a}f(x)\\,dx+\\int_{-a}^{a}c\\,dx=0+c(2a)=2ac\\)\n\\(2ac-2ac=0\\) ✓ follows."
+            },
+            {
+              "explain": "Test A. It involves \\(\\dfrac{1}{f(x)}\\), which has no connection with \\(\\int f\\). Since \\(f\\) is continuous and its integral is 0, \\(f\\) must take the value 0 somewhere (it changes sign).",
+              "work": "At that point \\(\\dfrac{1}{f(x)}\\) is undefined. For example \\(f(x)=x\\) has \\(\\int_{-a}^{a}x\\,dx=0\\) but \\(\\int_{-a}^{\\varepsilon}\\dfrac{dx}{x}\\) does not exist.\nSo the limits in A do not have to exist. A does <b>not</b> follow."
+            },
+            {
+              "explain": "Conclusion.",
+              "work": "B, C and D all follow. The answer is <b>A</b>."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "9"
+          },
+          "keyPoints": [
+            {
+              "text": "does NOT follow",
+              "note": "Three options are rescalings or shifts of the same integral. One is not."
+            }
+          ],
+          "options": [
+            "\\(\\lim_{\\varepsilon\\to0}\\left(\\int_{-a}^{\\varepsilon}\\dfrac{dx}{f(x)}+\\int_{\\varepsilon}^{a}\\dfrac{dx}{f(x)}\\right)=0\\)",
+            "\\(\\int_{-\\frac{a}{2}}^{\\frac{a}{2}}f(2t)\\,dt=0\\)",
+            "\\(\\int_{c-a}^{c+a}f(x-c)\\,dx=0\\)",
+            "\\(\\int_{-a}^{a}f(x)+c\\,dx-2ac=0\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\lim_{\\varepsilon\\to0}\\left(\\int_{-a}^{\\varepsilon}\\dfrac{dx}{f(x)}+\\int_{\\varepsilon}^{a}\\dfrac{dx}{f(x)}\\right)=0\\)"
         }
       ]
     },

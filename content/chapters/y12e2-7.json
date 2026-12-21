@@ -1899,6 +1899,57 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q12e",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "An object with mass \\(m\\) is being pulled along horizontal ground with acceleration \\(a\\) by a constant force \\(F\\) acting at angle \\(\\theta\\) to the horizontal, as shown in the diagram. A force due to gravity of \\(mg\\) acts downwards and a normal force \\(R\\) acts upwards and a resistive force \\(\\mu R\\) acts parallel to the ground to oppose the motion, where \\(\\mu\\), the coefficient of friction, is a constant.\n\nBy balancing horizontal and vertical components of forces, show that \\(\\mu=\\dfrac{F\\cos\\theta-ma}{mg-F\\sin\\theta}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"10 170 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"300.0\" x2=\"335.0\" y2=\"300.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"118\" y=\"258\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"279.0\" x2=\"160.0\" y2=\"207.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"160.0,200.0 163.6,209.0 156.4,209.0\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"160.0\" y1=\"279.0\" x2=\"160.0\" y2=\"347.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"160.0,355.0 156.4,346.0 163.6,346.0\" fill=\"#1e293b\"/><text x=\"162.0\" y=\"372.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"160.0\" y1=\"279.0\" x2=\"62.2\" y2=\"279.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"55.0,279.0 64.0,275.4 64.0,282.6\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"272.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μR</text><line x1=\"160.0\" y1=\"279.0\" x2=\"285.5\" y2=\"217.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"292.0,214.0 285.5,221.2 282.3,214.7\" fill=\"#1e293b\"/><text x=\"302.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"160.0\" y1=\"279.0\" x2=\"262.0\" y2=\"279.0\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 2\"/><path d=\"M208,279 A48,48 0 0 0 203.1,257.8\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"226.0\" y=\"270.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "hint": "Resolve \\(F\\) into a horizontal part \\(F\\cos\\theta\\) and a vertical part \\(F\\sin\\theta\\). Write Newton's second law horizontally and vertically.",
+          "steps": [
+            {
+              "explain": "Resolve the force \\(F\\) into horizontal and vertical components using the angle \\(\\theta\\) to the horizontal.",
+              "work": "\\(\\text{horizontal component}=F\\cos\\theta\\)\n\\(\\text{vertical component}=F\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"10 170 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"300.0\" x2=\"335.0\" y2=\"300.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"118\" y=\"258\" width=\"79\" height=\"42\" fill=\"#e2e8f0\" fill-opacity=\".6\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"279.0\" x2=\"160.0\" y2=\"207.2\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,200.0 163.6,209.0 156.4,209.0\" fill=\"#16a34a\"/><text x=\"152.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"160.0\" y1=\"279.0\" x2=\"160.0\" y2=\"347.8\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,355.0 156.4,346.0 163.6,346.0\" fill=\"#16a34a\"/><text x=\"164.0\" y=\"372.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"160.0\" y1=\"279.0\" x2=\"62.2\" y2=\"279.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"55.0,279.0 64.0,275.4 64.0,282.6\" fill=\"#dc2626\"/><text x=\"36.0\" y=\"272.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μR</text><line x1=\"160.0\" y1=\"279.0\" x2=\"286.3\" y2=\"216.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"292.0,214.0 286.2,220.4 283.4,214.7\" fill=\"#1e293b\"/><text x=\"302.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"160.0\" y1=\"279.0\" x2=\"284.8\" y2=\"279.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,279.0 283.0,282.6 283.0,275.4\" fill=\"#2563eb\"/><text x=\"228.0\" y=\"297.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F cos θ</text><line x1=\"292.0\" y1=\"279.0\" x2=\"292.0\" y2=\"214.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"328.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F sin θ</text><line x1=\"292.0\" y1=\"279.0\" x2=\"292.0\" y2=\"279.0\" stroke=\"#d97706\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Horizontally: the net force equals \\(ma\\) (taking the direction of motion as positive). \\(F\\cos\\theta\\) pulls forwards and \\(\\mu R\\) resists.",
+              "work": "\\(F\\cos\\theta-\\mu R=ma\\qquad(1)\\)\n\\(\\mu R=F\\cos\\theta-ma\\)"
+            },
+            {
+              "explain": "Vertically: there is no vertical acceleration, so the upward forces balance the downward force. \\(R\\) and \\(F\\sin\\theta\\) act upwards, \\(mg\\) acts downwards.",
+              "work": "\\(R+F\\sin\\theta=mg\\qquad(2)\\)\n\\(R=mg-F\\sin\\theta\\)"
+            },
+            {
+              "explain": "Make \\(\\mu\\) the subject of (1): divide both sides by \\(R\\).",
+              "work": "\\(\\mu=\\dfrac{F\\cos\\theta-ma}{R}\\)"
+            },
+            {
+              "explain": "Substitute \\(R=mg-F\\sin\\theta\\) from (2).",
+              "work": "\\(\\mu=\\dfrac{F\\cos\\theta-ma}{mg-F\\sin\\theta}\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "12e"
+          },
+          "keyPoints": [
+            {
+              "text": "By balancing horizontal and vertical components",
+              "note": "Write one equation for each direction, then eliminate \\(R\\)."
+            }
+          ],
+          "answer": "Horizontal: \\(F\\cos\\theta-\\mu R=ma\\). Vertical (no vertical acceleration): \\(R+F\\sin\\theta=mg\\). From the second, \\(R=mg-F\\sin\\theta\\). From the first, \\(\\mu R=F\\cos\\theta-ma\\). Dividing, \\(\\mu=\\dfrac{F\\cos\\theta-ma}{R}=\\dfrac{F\\cos\\theta-ma}{mg-F\\sin\\theta}\\).",
+          "solution": "Horizontal: \\(F\\cos\\theta-\\mu R=ma\\). Vertical (no vertical acceleration): \\(R+F\\sin\\theta=mg\\). From the second, \\(R=mg-F\\sin\\theta\\). From the first, \\(\\mu R=F\\cos\\theta-ma\\). Dividing, \\(\\mu=\\dfrac{F\\cos\\theta-ma}{R}=\\dfrac{F\\cos\\theta-ma}{mg-F\\sin\\theta}\\).",
+          "manual": true
         }
       ]
     },
@@ -8816,6 +8867,109 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q14dii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A motorbike that is initially stationary at the origin has mass 400 kg and begins to travel horizontally with a constant propulsive force of 800N. A resistive force opposes the object’s motion, proportional to the square of the velocity, such that its equation of motion is:\n\\(400\\ddot{x}=800-kv^2\\)\nWhere \\(k\\) is a constant, \\(v\\) is its velocity, and \\(x\\) is displacement in the direction of the motion after \\(t\\) seconds.\n\nGiven that the terminal velocity of the motorbike is \\(40\\ \\text{ms}^{-1}\\), show that the object’s velocity is given by\n\\(v=40\\left(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}\\right)\\).",
+          "hint": "At terminal velocity the acceleration is 0. Use this to find \\(k\\), then separate the variables in \\(400\\dfrac{dv}{dt}=800-kv^2\\) and use partial fractions.",
+          "steps": [
+            {
+              "explain": "At terminal velocity the bike no longer accelerates: \\(\\ddot{x}=0\\) when \\(v=40\\). Use this to find \\(k\\).",
+              "work": "\\(0=800-k(40)^2\\)\n\\(k=\\dfrac{800}{1600}=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Write the equation of motion with \\(\\ddot{x}=\\dfrac{dv}{dt}\\) and separate the variables.",
+              "work": "\\(400\\dfrac{dv}{dt}=800-\\dfrac{1}{2}v^2\\)\n\\(\\dfrac{dv}{dt}=2-\\dfrac{v^2}{800}=\\dfrac{1600-v^2}{800}\\)\n\\(\\dfrac{800}{1600-v^2}\\,dv=dt\\)"
+            },
+            {
+              "explain": "Integrate both sides. The bike starts at rest, so \\(v=0\\) when \\(t=0\\).",
+              "work": "\\(800\\int_0^v\\dfrac{dv}{1600-v^2}=\\int_0^t dt=t\\)"
+            },
+            {
+              "explain": "Use part (i), \\(\\dfrac{1}{a^2-b^2}=\\dfrac{1}{2a}\\left(\\dfrac{1}{a+b}+\\dfrac{1}{a-b}\\right)\\), with \\(a=40\\) and \\(b=v\\): \\(\\dfrac{1}{40^2-v^2}=\\dfrac{1}{80}\\left(\\dfrac{1}{40+v}+\\dfrac{1}{40-v}\\right)\\).",
+              "work": "\\(800\\cdot\\dfrac{1}{80}\\int_0^v\\left(\\dfrac{1}{40+v}+\\dfrac{1}{40-v}\\right)dv=t\\)\n\\(10\\Big[\\ln(40+v)-\\ln(40-v)\\Big]_0^v=t\\)\n\\(10\\left[\\ln\\dfrac{40+v}{40-v}-\\ln1\\right]=t\\)"
+            },
+            {
+              "explain": "Solve for \\(v\\). Divide by 10, then take the exponential of both sides.",
+              "work": "\\(\\ln\\dfrac{40+v}{40-v}=0.1t\\)\n\\(\\dfrac{40+v}{40-v}=e^{0.1t}\\)\n\\(40+v=e^{0.1t}(40-v)=40e^{0.1t}-ve^{0.1t}\\)"
+            },
+            {
+              "explain": "Collect the terms with \\(v\\) and factorise.",
+              "work": "\\(v+ve^{0.1t}=40e^{0.1t}-40\\)\n\\(v\\left(e^{0.1t}+1\\right)=40\\left(e^{0.1t}-1\\right)\\)\n\\(v=40\\left(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "14dii"
+          },
+          "keyPoints": [
+            {
+              "text": "terminal velocity",
+              "note": "At terminal velocity the acceleration is zero."
+            }
+          ],
+          "answer": "Terminal velocity: \\(\\ddot{x}=0,\\ v=40\\) gives \\(0=800-1600k\\), so \\(k=\\dfrac{1}{2}\\). Then \\(400\\dfrac{dv}{dt}=800-\\dfrac{1}{2}v^2\\), i.e. \\(\\dfrac{dv}{dt}=\\dfrac{1600-v^2}{800}\\). Separate: \\(800\\int_0^v\\dfrac{dv}{1600-v^2}=\\int_0^t dt\\). Using part (i) with \\(a=40\\): \\(\\dfrac{1}{1600-v^2}=\\dfrac{1}{80}\\left(\\dfrac{1}{40+v}+\\dfrac{1}{40-v}\\right)\\). So \\(10\\left[\\ln(40+v)-\\ln(40-v)\\right]_0^v=t\\), \\(\\ln\\dfrac{40+v}{40-v}=0.1t\\), \\(40+v=e^{0.1t}(40-v)\\), \\(v\\left(e^{0.1t}+1\\right)=40\\left(e^{0.1t}-1\\right)\\) and \\(v=40\\left(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}\\right)\\).",
+          "solution": "Terminal velocity: \\(\\ddot{x}=0,\\ v=40\\) gives \\(0=800-1600k\\), so \\(k=\\dfrac{1}{2}\\). Then \\(400\\dfrac{dv}{dt}=800-\\dfrac{1}{2}v^2\\), i.e. \\(\\dfrac{dv}{dt}=\\dfrac{1600-v^2}{800}\\). Separate: \\(800\\int_0^v\\dfrac{dv}{1600-v^2}=\\int_0^t dt\\). Using part (i) with \\(a=40\\): \\(\\dfrac{1}{1600-v^2}=\\dfrac{1}{80}\\left(\\dfrac{1}{40+v}+\\dfrac{1}{40-v}\\right)\\). So \\(10\\left[\\ln(40+v)-\\ln(40-v)\\right]_0^v=t\\), \\(\\ln\\dfrac{40+v}{40-v}=0.1t\\), \\(40+v=e^{0.1t}(40-v)\\), \\(v\\left(e^{0.1t}+1\\right)=40\\left(e^{0.1t}-1\\right)\\) and \\(v=40\\left(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}\\right)\\).",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q14diii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A motorbike that is initially stationary at the origin has mass 400 kg and begins to travel horizontally with a constant propulsive force of 800N. A resistive force opposes the object’s motion, proportional to the square of the velocity, such that its equation of motion is:\n\\(400\\ddot{x}=800-kv^2\\)\nWhere \\(k\\) is a constant, \\(v\\) is its velocity, and \\(x\\) is displacement in the direction of the motion after \\(t\\) seconds.\n\nIt has been shown that \\(v=40\\left(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}\\right)\\).\n\nFind an expression for displacement \\(x\\) in terms of \\(t\\).",
+          "hint": "Integrate the velocity: \\(x=\\int_0^tv\\,dt\\). Split \\(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}=1-\\dfrac{2}{e^{0.1t}+1}\\), then multiply top and bottom of the second fraction by \\(e^{-0.1t}\\).",
+          "steps": [
+            {
+              "explain": "The velocity is \\(\\dfrac{dx}{dt}\\). Integrate from \\(t=0\\) (when \\(x=0\\)) to \\(t\\).",
+              "work": "\\(x=40\\int_0^t\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}\\,dt\\)"
+            },
+            {
+              "explain": "Split the fraction by writing the numerator as \\((e^{0.1t}+1)-2\\).",
+              "work": "\\(\\dfrac{e^{0.1t}-1}{e^{0.1t}+1}=\\dfrac{(e^{0.1t}+1)-2}{e^{0.1t}+1}=1-\\dfrac{2}{e^{0.1t}+1}\\)"
+            },
+            {
+              "explain": "Multiply the numerator and denominator of the fraction by \\(e^{-0.1t}\\) so the top is the derivative of the bottom (up to a constant).",
+              "work": "\\(\\dfrac{2}{e^{0.1t}+1}=\\dfrac{2e^{-0.1t}}{1+e^{-0.1t}}\\)\n\\(\\dfrac{d}{dt}\\left(1+e^{-0.1t}\\right)=-0.1e^{-0.1t}\\)"
+            },
+            {
+              "explain": "Integrate using \\(\\int\\dfrac{f'}{f}\\,dt=\\ln|f|\\): \\(\\int\\dfrac{2e^{-0.1t}}{1+e^{-0.1t}}dt=-20\\ln\\left(1+e^{-0.1t}\\right)\\).",
+              "work": "\\(x=40\\left[t+20\\ln\\left(1+e^{-0.1t}\\right)\\right]_0^t\\)"
+            },
+            {
+              "explain": "Substitute the limits \\(t\\) and \\(0\\) (at \\(t=0\\), \\(\\ln\\left(1+e^0\\right)=\\ln2\\)).",
+              "work": "\\(x=40\\left(t+20\\ln\\left(1+e^{-0.1t}\\right)-20\\ln2\\right)\\)\n\\(=40t+800\\ln\\left(\\dfrac{1+e^{-0.1t}}{2}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(e^{0.1t}\\) instead of \\(e^{-0.1t}\\): for large \\(t\\) it gives \\(x\\approx120t\\), faster than the terminal velocity 40 ms\\(^{-1}\\).\nC has the wrong sign on the logarithm: \\(x\\) would be negative for small \\(t\\).\nD forgot to multiply the coefficient 20 by the 40 outside: \\(40\\times20=800\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "14diii"
+          },
+          "keyPoints": [
+            {
+              "text": "Find an expression for displacement",
+              "note": "Integrate the velocity with respect to time."
+            }
+          ],
+          "options": [
+            "\\(x=40t+800\\ln\\left(\\dfrac{1+e^{-0.1t}}{2}\\right)\\)",
+            "\\(x=40t+800\\ln\\left(\\dfrac{1+e^{0.1t}}{2}\\right)\\)",
+            "\\(x=40t-800\\ln\\left(\\dfrac{1+e^{-0.1t}}{2}\\right)\\)",
+            "\\(x=40t+20\\ln\\left(\\dfrac{1+e^{-0.1t}}{2}\\right)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=40t+800\\ln\\left(\\dfrac{1+e^{-0.1t}}{2}\\right)\\)"
         }
       ]
     },
@@ -10982,6 +11136,55 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q13c",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "An object of mass 1 kg is projected vertically upwards from the origin with initial velocity \\(V_0\\), so that the only forces acting on it are a force due to gravity and air resistance, which is has size \\(\\dfrac{\\dot{y}}{10}\\). Taking \\(y\\) as the displacement upwards from the origin, and acceleration due to gravity to be \\(10\\ \\text{ms}^{-2}\\), its equation of motion is:\n\\(\\ddot{y}=-\\left(10+\\dfrac{\\dot{y}}{10}\\right)\\)\n\nShow that the maximum height the object reaches, \\(y_{\\max}\\) is\n\\(y_{\\max}=10\\left(V_0-100\\ln\\left(\\dfrac{100+V_0}{100}\\right)\\right)\\).",
+          "hint": "Use \\(\\ddot{y}=v\\dfrac{dv}{dy}\\) to get an equation in \\(v\\) and \\(y\\). The maximum height is where \\(v=0\\).",
+          "steps": [
+            {
+              "explain": "The equation is in terms of \\(\\dot{y}\\) and \\(\\ddot{y}\\), but we want a height, so write the acceleration in terms of \\(y\\). Let \\(v=\\dot{y}\\).",
+              "work": "\\(\\ddot{y}=v\\dfrac{dv}{dy}\\)\n\\(v\\dfrac{dv}{dy}=-\\left(10+\\dfrac{v}{10}\\right)=-\\dfrac{100+v}{10}\\)"
+            },
+            {
+              "explain": "Separate the variables: put all \\(v\\) terms with \\(dv\\) and \\(dy\\) on the other side.",
+              "work": "\\(dy=-\\dfrac{10v}{100+v}\\,dv\\)"
+            },
+            {
+              "explain": "Set limits. At the start \\(y=0\\) and \\(v=V_0\\). At the highest point \\(y=y_{\\max}\\) and \\(v=0\\).",
+              "work": "\\(\\int_0^{y_{\\max}}dy=-10\\int_{V_0}^{0}\\dfrac{v}{100+v}\\,dv=10\\int_0^{V_0}\\dfrac{v}{100+v}\\,dv\\)\n(Swapping the limits changes the sign.)"
+            },
+            {
+              "explain": "Split the fraction: \\(\\dfrac{v}{100+v}=\\dfrac{(100+v)-100}{100+v}=1-\\dfrac{100}{100+v}\\).",
+              "work": "\\(y_{\\max}=10\\int_0^{V_0}\\left(1-\\dfrac{100}{100+v}\\right)dv\\)"
+            },
+            {
+              "explain": "Integrate and substitute the limits.",
+              "work": "\\(=10\\Big[v-100\\ln(100+v)\\Big]_0^{V_0}\\)\n\\(=10\\Big[V_0-100\\ln(100+V_0)+100\\ln100\\Big]\\)"
+            },
+            {
+              "explain": "Combine the logarithms using \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\).",
+              "work": "\\(y_{\\max}=10\\left(V_0-100\\ln\\left(\\dfrac{100+V_0}{100}\\right)\\right)\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "13c"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that the maximum height",
+              "note": "The maximum height is where the velocity is 0."
+            }
+          ],
+          "answer": "Write \\(\\ddot{y}=v\\dfrac{dv}{dy}\\) with \\(v=\\dot{y}\\): \\(v\\dfrac{dv}{dy}=-\\dfrac{100+v}{10}\\). Separate: \\(dy=-\\dfrac{10v}{100+v}dv\\). The object rises from \\(v=V_0\\) (at \\(y=0\\)) to \\(v=0\\) (at \\(y_{\\max}\\)). So \\(y_{\\max}=10\\int_0^{V_0}\\dfrac{v}{100+v}dv=10\\int_0^{V_0}\\left(1-\\dfrac{100}{100+v}\\right)dv=10\\left[v-100\\ln(100+v)\\right]_0^{V_0}=10\\left(V_0-100\\ln\\dfrac{100+V_0}{100}\\right)\\).",
+          "solution": "Write \\(\\ddot{y}=v\\dfrac{dv}{dy}\\) with \\(v=\\dot{y}\\): \\(v\\dfrac{dv}{dy}=-\\dfrac{100+v}{10}\\). Separate: \\(dy=-\\dfrac{10v}{100+v}dv\\). The object rises from \\(v=V_0\\) (at \\(y=0\\)) to \\(v=0\\) (at \\(y_{\\max}\\)). So \\(y_{\\max}=10\\int_0^{V_0}\\dfrac{v}{100+v}dv=10\\int_0^{V_0}\\left(1-\\dfrac{100}{100+v}\\right)dv=10\\left[v-100\\ln(100+v)\\right]_0^{V_0}=10\\left(V_0-100\\ln\\dfrac{100+V_0}{100}\\right)\\).",
+          "manual": true
         }
       ]
     },
@@ -13994,6 +14197,257 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The velocity of a particle is given by \\(v=3+x\\ \\text{ms}^{-1}\\). What is the acceleration, in \\(\\text{ms}^{-2}\\), of the particle at \\(x=2\\) m?",
+          "hint": "Velocity is given in terms of \\(x\\), so use \\(a=v\\dfrac{dv}{dx}\\) rather than \\(\\dfrac{dv}{dt}\\).",
+          "steps": [
+            {
+              "explain": "Acceleration is \\(\\dfrac{dv}{dt}\\). Because \\(v\\) is a function of \\(x\\), use the chain rule to write it with \\(x\\).",
+              "work": "\\(a=\\dfrac{dv}{dt}=\\dfrac{dv}{dx}\\cdot\\dfrac{dx}{dt}=v\\dfrac{dv}{dx}\\)"
+            },
+            {
+              "explain": "Differentiate \\(v=3+x\\) with respect to \\(x\\).",
+              "work": "\\(\\dfrac{dv}{dx}=1\\)"
+            },
+            {
+              "explain": "Substitute into \\(a=v\\dfrac{dv}{dx}\\).",
+              "work": "\\(a=(3+x)(1)=3+x\\)"
+            },
+            {
+              "explain": "Evaluate at \\(x=2\\).",
+              "work": "\\(a=3+2=5\\ \\text{ms}^{-2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is only \\(\\dfrac{dv}{dx}=1\\): it leaves out the factor \\(v\\).\nB is the value of \\(a\\) if \\(x\\) were 0 (or the constant term of \\(v\\)), not at \\(x=2\\).\nD is not produced by \\(a=v\\dfrac{dv}{dx}\\) at \\(x=2\\): there \\(v=5\\) and \\(\\dfrac{dv}{dx}=1\\), so \\(a=5\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "3"
+          },
+          "keyPoints": [
+            {
+              "text": "What is the acceleration",
+              "note": "When velocity is given as a function of position, use \\(a=v\\dfrac{dv}{dx}\\)."
+            }
+          ],
+          "options": [
+            "\\(1\\)",
+            "\\(3\\)",
+            "\\(5\\)",
+            "\\(8\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(5\\)"
+        },
+        {
+          "id": "shore2022-ext2-q15bi",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider an object travelling from the Earth to the moon. The distance between the centres of the Earth and moon is \\(L\\) and can be assumed to remain constant. The distance of the object from the centre of the Earth in the direction of the moon is \\(x\\), where \\(0<x<L\\). Initially the object is at \\(x=0.5L\\) and is travelling with velocity \\(u\\ \\text{ms}^{-1}\\), where \\(u>0\\).\n\nThe equation of motion of the object is given by:\n\\(\\ddot{x}=-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}\\), where \\(k\\) is a constant.\n\nDetermine that the value of \\(x\\) for which the object has zero acceleration is \\(x=0.9L\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"150 215 530 140\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"228\" cy=\"250\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"335\" cy=\"251\" r=\"3.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"611\" cy=\"251\" r=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth</text><text x=\"343.0\" y=\"236.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Object</text><text x=\"640.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon</text><line x1=\"228.0\" y1=\"285.0\" x2=\"228.0\" y2=\"302.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"293.0\" x2=\"327.8\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"335.0,293.0 326.0,296.6 326.0,289.4\" fill=\"#1e293b\"/><text x=\"282.0\" y=\"285.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"228.0\" y1=\"328.0\" x2=\"228.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"611.0\" y1=\"328.0\" x2=\"611.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"337.0\" x2=\"611.0\" y2=\"337.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"326.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text></svg>"
+          },
+          "hint": "Set \\(\\ddot{x}=0\\) and cross-multiply. Remember \\(0<x<L\\) when you choose the root.",
+          "steps": [
+            {
+              "explain": "Set the acceleration to zero.",
+              "work": "\\(-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}=0\\)"
+            },
+            {
+              "explain": "Move one term across, divide by \\(k\\) and take reciprocals.",
+              "work": "\\(\\dfrac{k}{(L-x)^2}=\\dfrac{81k}{x^2}\\)\n\\(\\dfrac{1}{(L-x)^2}=\\dfrac{81}{x^2}\\)\n\\(x^2=81(L-x)^2\\)"
+            },
+            {
+              "explain": "Take square roots: two cases.",
+              "work": "\\(x=9(L-x)\\quad\\text{or}\\quad x=-9(L-x)\\)"
+            },
+            {
+              "explain": "First case: solve for \\(x\\).",
+              "work": "\\(x=9L-9x\\)\n\\(10x=9L\\)\n\\(x=0.9L\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 128\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"70.0\" x2=\"365.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"372.0,70.0 364.0,73.2 364.0,66.8\" fill=\"#475569\"/><circle cx=\"30\" cy=\"70\" r=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"360\" cy=\"70\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"30.0\" y=\"100.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth: x = 0</text><text x=\"374.0\" y=\"100.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon: x = L</text><line x1=\"327.0\" y1=\"60.0\" x2=\"327.0\" y2=\"80.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"327.0\" cy=\"70.0\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"327.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.9L</text></svg>"
+              }
+            },
+            {
+              "explain": "Second case: \\(x=-9L+9x\\) gives \\(-8x=-9L\\), so \\(x=\\dfrac{9}{8}L\\). This is more than \\(L\\), beyond the moon, so it is rejected because \\(0<x<L\\).",
+              "work": "\\(x=-9(L-x)\\Rightarrow x=-9L+9x\\)\n\\(8x=9L\\Rightarrow x=\\dfrac{9}{8}L>L\\ \\text{(rejected)}\\)\nThe only valid value is \\(x=0.9L\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Determine that",
+              "note": "Set \\(\\ddot{x}=0\\) and reject the root outside the range."
+            }
+          ],
+          "answer": "Zero acceleration: \\(\\dfrac{81}{x^2}=\\dfrac{1}{(L-x)^2}\\). Take square roots (both sides positive for \\(0<x<L\\)): \\(9(L-x)=x\\), so \\(x=0.9L\\). The other root \\(9(L-x)=-x\\) gives \\(x=\\dfrac{9}{8}L>L\\), rejected.",
+          "solution": "Zero acceleration: \\(\\dfrac{81}{x^2}=\\dfrac{1}{(L-x)^2}\\). Take square roots (both sides positive for \\(0<x<L\\)): \\(9(L-x)=x\\), so \\(x=0.9L\\). The other root \\(9(L-x)=-x\\) gives \\(x=\\dfrac{9}{8}L>L\\), rejected.",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q15bii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider an object travelling from the Earth to the moon. The distance between the centres of the Earth and moon is \\(L\\) and can be assumed to remain constant. The distance of the object from the centre of the Earth in the direction of the moon is \\(x\\), where \\(0<x<L\\). Initially the object is at \\(x=0.5L\\) and is travelling with velocity \\(u\\ \\text{ms}^{-1}\\), where \\(u>0\\).\n\nThe equation of motion of the object is given by:\n\\(\\ddot{x}=-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}\\), where \\(k\\) is a constant.\n\nIt has been shown that the acceleration is zero at \\(x=0.9L\\).\n\nShow that \\(v^2=\\dfrac{162k}{x}+\\dfrac{2k}{L-x}+u^2-\\dfrac{328k}{L}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"150 215 530 140\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"228\" cy=\"250\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"335\" cy=\"251\" r=\"3.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"611\" cy=\"251\" r=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth</text><text x=\"343.0\" y=\"236.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Object</text><text x=\"640.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon</text><line x1=\"228.0\" y1=\"285.0\" x2=\"228.0\" y2=\"302.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"293.0\" x2=\"327.8\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"335.0,293.0 326.0,296.6 326.0,289.4\" fill=\"#1e293b\"/><text x=\"282.0\" y=\"285.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"228.0\" y1=\"328.0\" x2=\"228.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"611.0\" y1=\"328.0\" x2=\"611.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"337.0\" x2=\"611.0\" y2=\"337.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"326.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text></svg>"
+          },
+          "hint": "Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\) and integrate with respect to \\(x\\). Use the starting values to find the constant.",
+          "steps": [
+            {
+              "explain": "The acceleration is given in terms of \\(x\\), so write it as \\(\\ddot{x}=v\\dfrac{dv}{dx}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}\\)"
+            },
+            {
+              "explain": "Integrate both sides with respect to \\(x\\). Note \\(\\int\\dfrac{k}{(L-x)^2}dx=\\dfrac{k}{L-x}\\) (the inner derivative \\(-1\\) cancels the minus).",
+              "work": "\\(\\dfrac{1}{2}v^2=\\dfrac{81k}{x}+\\dfrac{k}{L-x}+C\\)"
+            },
+            {
+              "explain": "Use the starting condition: \\(x=0.5L\\) when \\(v=u\\). Note \\(\\dfrac{81k}{0.5L}=\\dfrac{162k}{L}\\) and \\(\\dfrac{k}{0.5L}=\\dfrac{2k}{L}\\).",
+              "work": "\\(\\dfrac{1}{2}u^2=\\dfrac{162k}{L}+\\dfrac{2k}{L}+C\\)\n\\(C=\\dfrac{1}{2}u^2-\\dfrac{164k}{L}\\)"
+            },
+            {
+              "explain": "Substitute \\(C\\) back and multiply by 2.",
+              "work": "\\(\\dfrac{1}{2}v^2=\\dfrac{81k}{x}+\\dfrac{k}{L-x}+\\dfrac{1}{2}u^2-\\dfrac{164k}{L}\\)\n\\(v^2=\\dfrac{162k}{x}+\\dfrac{2k}{L-x}+u^2-\\dfrac{328k}{L}\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Rewrite \\(\\ddot{x}\\) as \\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\) and integrate."
+            }
+          ],
+          "answer": "\\(v\\dfrac{dv}{dx}=\\ddot{x}\\) so \\(\\dfrac{v^2}{2}=\\dfrac{81k}{x}+\\dfrac{k}{L-x}+C\\). At \\(x=0.5L\\), \\(v=u\\) gives \\(C=\\dfrac{u^2}{2}-\\dfrac{164k}{L}\\).",
+          "solution": "\\(v\\dfrac{dv}{dx}=\\ddot{x}\\) so \\(\\dfrac{v^2}{2}=\\dfrac{81k}{x}+\\dfrac{k}{L-x}+C\\). At \\(x=0.5L\\), \\(v=u\\) gives \\(C=\\dfrac{u^2}{2}-\\dfrac{164k}{L}\\).",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q15biii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider an object travelling from the Earth to the moon. The distance between the centres of the Earth and moon is \\(L\\) and can be assumed to remain constant. The distance of the object from the centre of the Earth in the direction of the moon is \\(x\\), where \\(0<x<L\\). Initially the object is at \\(x=0.5L\\) and is travelling with velocity \\(u\\ \\text{ms}^{-1}\\), where \\(u>0\\).\n\nThe equation of motion of the object is given by:\n\\(\\ddot{x}=-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}\\), where \\(k\\) is a constant.\n\nIt has been shown that \\(v^2=\\dfrac{162k}{x}+\\dfrac{2k}{L-x}+u^2-\\dfrac{328k}{L}\\).\n\nBy substituting \\(x=\\mu L\\) and given that \\(\\dfrac{u^2L}{k}=80\\), deduce that the object is stationary at \\(\\mu\\approx0.67\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"150 215 530 140\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"228\" cy=\"250\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"335\" cy=\"251\" r=\"3.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"611\" cy=\"251\" r=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth</text><text x=\"343.0\" y=\"236.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Object</text><text x=\"640.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon</text><line x1=\"228.0\" y1=\"285.0\" x2=\"228.0\" y2=\"302.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"293.0\" x2=\"327.8\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"335.0,293.0 326.0,296.6 326.0,289.4\" fill=\"#1e293b\"/><text x=\"282.0\" y=\"285.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"228.0\" y1=\"328.0\" x2=\"228.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"611.0\" y1=\"328.0\" x2=\"611.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"337.0\" x2=\"611.0\" y2=\"337.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"326.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text></svg>"
+          },
+          "hint": "Stationary means \\(v=0\\). Put \\(x=\\mu L\\) and \\(u^2=\\dfrac{80k}{L}\\), then divide by \\(\\dfrac{k}{L}\\).",
+          "steps": [
+            {
+              "explain": "Stationary means \\(v=0\\). Write \\(x=\\mu L\\) and use \\(u^2=\\dfrac{80k}{L}\\) (from \\(\\dfrac{u^2L}{k}=80\\)).",
+              "work": "\\(0=\\dfrac{162k}{\\mu L}+\\dfrac{2k}{L-\\mu L}+\\dfrac{80k}{L}-\\dfrac{328k}{L}\\)"
+            },
+            {
+              "explain": "Divide every term by \\(\\dfrac{k}{L}\\) and tidy (\\(L-\\mu L=L(1-\\mu)\\)).",
+              "work": "\\(0=\\dfrac{162}{\\mu}+\\dfrac{2}{1-\\mu}+80-328\\)\n\\(\\dfrac{162}{\\mu}+\\dfrac{2}{1-\\mu}=248\\)"
+            },
+            {
+              "explain": "Multiply by \\(\\mu(1-\\mu)\\) to clear the fractions.",
+              "work": "\\(162(1-\\mu)+2\\mu=248\\mu(1-\\mu)\\)\n\\(162-160\\mu=248\\mu-248\\mu^2\\)\n\\(248\\mu^2-408\\mu+162=0\\)"
+            },
+            {
+              "explain": "Solve the quadratic with the formula \\(\\mu=\\dfrac{408\\pm\\sqrt{408^2-4(248)(162)}}{2(248)}\\).",
+              "work": "\\(408^2-4(248)(162)=166464-160704=5760\\)\n\\(\\mu=\\dfrac{408\\pm75.9}{496}\\)\n\\(\\mu\\approx0.67\\quad\\text{or}\\quad\\mu\\approx0.98\\)"
+            },
+            {
+              "explain": "Decide which root is reached. The object starts at \\(\\mu=0.5\\) and moves toward the moon, so it reaches the smaller root first.",
+              "work": "\\(0.5<0.67<0.98\\)\nThe object is first stationary at \\(\\mu\\approx0.67\\). \\(\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 128\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"70.0\" x2=\"365.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"372.0,70.0 364.0,73.2 364.0,66.8\" fill=\"#475569\"/><circle cx=\"30\" cy=\"70\" r=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"360\" cy=\"70\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"30.0\" y=\"100.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth: x = 0</text><text x=\"374.0\" y=\"100.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon: x = L</text><line x1=\"195.0\" y1=\"60.0\" x2=\"195.0\" y2=\"80.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"195.0\" cy=\"70.0\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"195.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5L (start)</text><line x1=\"251.1\" y1=\"60.0\" x2=\"251.1\" y2=\"80.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"251.1\" cy=\"70.0\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"251.1\" y=\"116.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.67L stop</text><line x1=\"327.0\" y1=\"60.0\" x2=\"327.0\" y2=\"80.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"327.0\" cy=\"70.0\" r=\"3.6\" fill=\"#16a34a\"/><text x=\"327.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.9L</text></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15biii"
+          },
+          "keyPoints": [
+            {
+              "text": "deduce",
+              "note": "Stationary means \\(v=0\\)."
+            }
+          ],
+          "answer": "Stationary means \\(v=0\\). Substituting gives \\(\\dfrac{162}{\\mu}+\\dfrac{2}{1-\\mu}-248=0\\), i.e. \\(248\\mu^2-408\\mu+162=0\\) so \\(\\mu\\approx0.67\\) or \\(\\mu\\approx0.98\\). Only the first is reached: the object first stops at \\(0.67L\\) (the speed never reaches zero before then).",
+          "solution": "Stationary means \\(v=0\\). Substituting gives \\(\\dfrac{162}{\\mu}+\\dfrac{2}{1-\\mu}-248=0\\), i.e. \\(248\\mu^2-408\\mu+162=0\\) so \\(\\mu\\approx0.67\\) or \\(\\mu\\approx0.98\\). Only the first is reached: the object first stops at \\(0.67L\\) (the speed never reaches zero before then).",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q15biv",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider an object travelling from the Earth to the moon. The distance between the centres of the Earth and moon is \\(L\\) and can be assumed to remain constant. The distance of the object from the centre of the Earth in the direction of the moon is \\(x\\), where \\(0<x<L\\). Initially the object is at \\(x=0.5L\\) and is travelling with velocity \\(u\\ \\text{ms}^{-1}\\), where \\(u>0\\).\n\nThe equation of motion of the object is given by:\n\\(\\ddot{x}=-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}\\), where \\(k\\) is a constant.\n\nIt has been shown that the object is stationary at \\(\\mu\\approx0.67\\), where \\(x=\\mu L\\).\n\nBriefly describe the object’s motion for \\(t>0\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"150 215 530 140\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"228\" cy=\"250\" r=\"22\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"335\" cy=\"251\" r=\"3.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"611\" cy=\"251\" r=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth</text><text x=\"343.0\" y=\"236.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Object</text><text x=\"640.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon</text><line x1=\"228.0\" y1=\"285.0\" x2=\"228.0\" y2=\"302.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"293.0\" x2=\"327.8\" y2=\"293.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"335.0,293.0 326.0,296.6 326.0,289.4\" fill=\"#1e293b\"/><text x=\"282.0\" y=\"285.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"228.0\" y1=\"328.0\" x2=\"228.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"611.0\" y1=\"328.0\" x2=\"611.0\" y2=\"346.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"337.0\" x2=\"611.0\" y2=\"337.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"326.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text></svg>"
+          },
+          "hint": "Look at the sign of \\(\\ddot{x}\\) for \\(x<0.9L\\) and compare \\(0.9L\\) with the stopping point.",
+          "steps": [
+            {
+              "explain": "Find the sign of the acceleration at the start. At \\(x=0.5L<0.9L\\) the Earth’s pull dominates (\\(\\dfrac{81}{x^2}>\\dfrac{1}{(L-x)^2}\\)).",
+              "work": "\\(\\ddot{x}=-\\dfrac{81k}{x^2}+\\dfrac{k}{(L-x)^2}<0\\quad(x<0.9L)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 128\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"70.0\" x2=\"365.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"372.0,70.0 364.0,73.2 364.0,66.8\" fill=\"#475569\"/><circle cx=\"30\" cy=\"70\" r=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"360\" cy=\"70\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"30.0\" y=\"100.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth: x = 0</text><text x=\"374.0\" y=\"100.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon: x = L</text><line x1=\"195.0\" y1=\"60.0\" x2=\"195.0\" y2=\"80.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"195.0\" cy=\"70.0\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"195.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">start</text><line x1=\"327.0\" y1=\"60.0\" x2=\"327.0\" y2=\"80.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"327.0\" cy=\"70.0\" r=\"3.6\" fill=\"#16a34a\"/><text x=\"327.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "So the object slows down while moving toward the Moon, until \\(v=0\\) at \\(x\\approx0.67L\\) (part iii). That point is before \\(0.9L\\).",
+              "work": "\\(0.5L<0.67L<0.9L\\)"
+            },
+            {
+              "explain": "At \\(0.67L\\) the acceleration is still negative, so it does not stay still: it starts moving back toward the Earth and its speed increases.",
+              "work": "\\(x=0.67L:\\ v=0,\\ \\ddot{x}<0\\Rightarrow\\text{moves back toward the Earth}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 128\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"70.0\" x2=\"365.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"372.0,70.0 364.0,73.2 364.0,66.8\" fill=\"#475569\"/><circle cx=\"30\" cy=\"70\" r=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"360\" cy=\"70\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#475569\" stroke-width=\"1.8\"/><text x=\"30.0\" y=\"100.0\" text-anchor=\"start\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Earth: x = 0</text><text x=\"374.0\" y=\"100.0\" text-anchor=\"end\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moon: x = L</text><line x1=\"195.0\" y1=\"60.0\" x2=\"195.0\" y2=\"80.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"195.0\" cy=\"70.0\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"195.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">start</text><line x1=\"251.1\" y1=\"60.0\" x2=\"251.1\" y2=\"80.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"251.1\" cy=\"70.0\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"251.1\" y=\"116.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">stops</text><line x1=\"327.0\" y1=\"60.0\" x2=\"327.0\" y2=\"80.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"327.0\" cy=\"70.0\" r=\"3.6\" fill=\"#16a34a\"/><text x=\"327.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C ignore the acceleration: it is not zero except at \\(0.9L\\), so the speed is not constant, and it never reaches the Moon because the object stops first.\nD uses the wrong point: \\(0.9L\\) is where the acceleration is zero, not where the speed is zero. The speed is zero at \\(0.67L\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "15biv"
+          },
+          "keyPoints": [
+            {
+              "text": "Briefly describe",
+              "note": "Use the sign of the acceleration and the stopping point from part (iii)."
+            }
+          ],
+          "options": [
+            "It slows down until it stops at about \\(0.67L\\), then moves back toward the Earth with increasing speed.",
+            "It moves at constant speed all the way to the Moon.",
+            "It speeds up continually until it reaches the Moon.",
+            "It slows down and stops exactly at \\(0.9L\\), where the acceleration is zero."
+          ],
+          "answer": 0,
+          "solution": "It slows down until it stops at about \\(0.67L\\), then moves back toward the Earth with increasing speed."
         }
       ]
     },

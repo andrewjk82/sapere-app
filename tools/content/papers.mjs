@@ -115,6 +115,7 @@ export const PAPERS = [
   ['pymble2022-ext2', "Pymble Ladies' College", 2022, 12, 'Trial', E2],
   ['riverview2024-ext2', 'Saint Ignatius College Riverview', 2024, 12, 'Trial', E2],
   ['scots2021-ext2', 'The Scots College', 2021, 12, 'Trial', E2],
+  ['shore2022-ext2', 'Shore School', 2022, 12, 'Trial', E2],
   ['y12adv-task1', 'School not recorded', null, 12, 'Task 1', A],
   // Year 11
   ['abbotsleigh2024-y11a', 'Abbotsleigh', 2024, 11, 'Task 3', A],

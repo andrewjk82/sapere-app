@@ -936,6 +936,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q12c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{\\theta}{2}\\) to find \\(\\int\\dfrac{1}{1+\\sin\\theta+\\cos\\theta}\\,d\\theta\\).",
+          "hint": "Use the \\(t\\)-formulae: \\(\\sin\\theta=\\dfrac{2t}{1+t^2}\\), \\(\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\), \\(d\\theta=\\dfrac{2\\,dt}{1+t^2}\\). Simplify before integrating.",
+          "steps": [
+            {
+              "explain": "Write down the \\(t\\)-formulae for \\(t=\\tan\\dfrac{\\theta}{2}\\).",
+              "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\quad \\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\quad d\\theta=\\dfrac{2\\,dt}{1+t^2}\\)\n(From \\(t=\\tan\\dfrac{\\theta}{2}\\): \\(\\dfrac{dt}{d\\theta}=\\dfrac{1}{2}\\sec^2\\dfrac{\\theta}{2}=\\dfrac{1}{2}(1+t^2)\\).)"
+            },
+            {
+              "explain": "Simplify the denominator by writing everything over \\(1+t^2\\).",
+              "work": "\\(1+\\sin\\theta+\\cos\\theta=\\dfrac{(1+t^2)+2t+(1-t^2)}{1+t^2}=\\dfrac{2+2t}{1+t^2}=\\dfrac{2(1+t)}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute into the integral. Dividing by \\(\\dfrac{2(1+t)}{1+t^2}\\) means multiplying by its reciprocal.",
+              "work": "\\(\\int\\dfrac{1+t^2}{2(1+t)}\\cdot\\dfrac{2}{1+t^2}\\,dt\\)\n\\(=\\int\\dfrac{1}{1+t}\\,dt\\)"
+            },
+            {
+              "explain": "Integrate and replace \\(t\\) by \\(\\tan\\dfrac{\\theta}{2}\\).",
+              "work": "\\(=\\ln|1+t|+C\\)\n\\(=\\ln\\left|1+\\tan\\dfrac{\\theta}{2}\\right|+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B keeps the factor 2 from \\(d\\theta\\) instead of cancelling it with the 2 in \\(2(1+t)\\).\nD wrongly halves the answer after cancelling.\nC forgets that \\(t\\) is \\(\\tan\\dfrac{\\theta}{2}\\) (the half-angle), not \\(\\tan\\theta\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "12c"
+          },
+          "keyPoints": [
+            {
+              "text": "Use the substitution",
+              "note": "Change \\(\\sin\\theta\\), \\(\\cos\\theta\\) and \\(d\\theta\\) into expressions in \\(t\\)."
+            }
+          ],
+          "options": [
+            "\\(\\ln\\left|1+\\tan\\dfrac{\\theta}{2}\\right|+C\\)",
+            "\\(2\\ln\\left|1+\\tan\\dfrac{\\theta}{2}\\right|+C\\)",
+            "\\(\\ln\\left|1+\\tan\\theta\\right|+C\\)",
+            "\\(\\dfrac{1}{2}\\ln\\left|1+\\tan\\dfrac{\\theta}{2}\\right|+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\ln\\left|1+\\tan\\dfrac{\\theta}{2}\\right|+C\\)"
         }
       ]
     },

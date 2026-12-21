@@ -2846,6 +2846,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q7",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Which of the following statements is true?",
+          "hint": "A statement with \\(\\forall\\) (for all) is false if you find one counterexample. A statement with \\(\\exists\\) (there exists) is true if you find one example.",
+          "steps": [
+            {
+              "explain": "Test A. A ‘for all’ statement is false if one case fails. Try \\(a=0\\) and \\(b=\\pi\\).",
+              "work": "\\(\\sin0=0=\\sin\\pi\\)\nbut \\(0\\neq\\pi\\). So A is false."
+            },
+            {
+              "explain": "Test B. Try numbers with opposite signs, \\(a=1\\) and \\(b=-1\\).",
+              "work": "\\(|a+b|=|0|=0,\\qquad |a-b|=|2|=2\\)\n\\(0>2\\) is false, so B is false."
+            },
+            {
+              "explain": "Test C. An ‘exists’ statement needs only one example. We need \\(a+b=ab\\) with both sides positive (so the logarithms exist). Try \\(a=b=2\\).",
+              "work": "\\(a+b=4,\\qquad ab=4\\)\n\\(\\log_e4=\\log_e4\\) ✓. So C is true."
+            },
+            {
+              "explain": "Test D. The triangle inequality says \\(|a+b|\\le|a|+|b|\\) for <b>all</b> complex numbers, so \\(|a+b|>|a|+|b|\\) can never happen: D is false.",
+              "work": "\\(|a+b|\\le|a|+|b|\\ \\text{for every }a,b\\in\\mathbb{C}\\)"
+            },
+            {
+              "explain": "Conclusion.",
+              "work": "Only C is true. The answer is <b>C</b>."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "7"
+          },
+          "keyPoints": [
+            {
+              "text": "Which of the following statements is true",
+              "note": "Look for a counterexample to each ‘for all’ statement and an example for each ‘exists’ statement."
+            }
+          ],
+          "options": [
+            "\\(\\forall a,b\\in\\mathbb{R}\\qquad \\sin a=\\sin b\\Rightarrow a=b\\)",
+            "\\(\\forall a,b\\in\\mathbb{R}\\qquad |a+b|>|a-b|\\)",
+            "\\(\\exists a,b\\in\\mathbb{R}\\ \\text{such that }\\log_e(a+b)=\\log_e(ab)\\)",
+            "\\(\\exists a,b\\in\\mathbb{C}\\qquad |a+b|>|a|+|b|\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\exists a,b\\in\\mathbb{R}\\ \\text{such that }\\log_e(a+b)=\\log_e(ab)\\)"
         }
       ]
     },
@@ -4016,6 +4066,47 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q11b",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Given that \\(a,b\\in\\mathbb{N}\\) and that \\(a\\) is a multiple of 6 and \\(b\\) is a multiple of 4, prove that \\(2a+3b\\) is a multiple of 12.",
+          "hint": "Turn ‘multiple of 6’ and ‘multiple of 4’ into equations with a whole-number multiplier, then substitute.",
+          "steps": [
+            {
+              "explain": "Translate ‘multiple of 6’ and ‘multiple of 4’ into algebra. A multiple of 6 is 6 times a whole number.",
+              "work": "There exist \\(n,k\\in\\mathbb{N}\\) such that \\(a=6n\\) and \\(b=4k\\)."
+            },
+            {
+              "explain": "Substitute into the expression \\(2a+3b\\) and multiply out.",
+              "work": "\\(2a+3b=2(6n)+3(4k)\\)\n\\(=12n+12k\\)"
+            },
+            {
+              "explain": "Factor out 12.",
+              "work": "\\(12n+12k=12(n+k)\\)"
+            },
+            {
+              "explain": "Conclude. A multiple of 12 means 12 times a whole number.",
+              "work": "\\(n+k\\in\\mathbb{N}\\) because the sum of two natural numbers is a natural number.\nSo \\(2a+3b\\) equals 12 times a natural number: it is a multiple of 12. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "11b"
+          },
+          "keyPoints": [
+            {
+              "text": "prove that",
+              "note": "State the definitions first (\\(a=6n\\), \\(b=4k\\)) and show every algebraic step."
+            }
+          ],
+          "answer": "Since \\(a\\) is a multiple of 6 and \\(b\\) is a multiple of 4, write \\(a=6n\\) and \\(b=4k\\) for natural numbers \\(n\\) and \\(k\\). Then \\(2a+3b=2(6n)+3(4k)=12n+12k=12(n+k)\\). Since \\(n+k\\) is a natural number, \\(2a+3b\\) is a multiple of 12.",
+          "solution": "Since \\(a\\) is a multiple of 6 and \\(b\\) is a multiple of 4, write \\(a=6n\\) and \\(b=4k\\) for natural numbers \\(n\\) and \\(k\\). Then \\(2a+3b=2(6n)+3(4k)=12n+12k=12(n+k)\\). Since \\(n+k\\) is a natural number, \\(2a+3b\\) is a multiple of 12.",
+          "manual": true
         }
       ]
     },
@@ -5672,6 +5763,187 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "What is the contrapositive of the statement:\n‘If Rashford plays and Man United win, I will be a happy chappy’.",
+          "hint": "The contrapositive of \\(A\\Rightarrow B\\) is \\(\\neg B\\Rightarrow\\neg A\\). Remember that the opposite of ‘both happen’ is ‘at least one does not happen’.",
+          "steps": [
+            {
+              "explain": "Name the pieces of the statement.",
+              "work": "\\(P:\\) Rashford plays.   \\(Q:\\) Man United win.   \\(H:\\) I will be a happy chappy.\n\\((P\\wedge Q)\\Rightarrow H\\)"
+            },
+            {
+              "explain": "The contrapositive of \\(A\\Rightarrow B\\) swaps the two sides <b>and</b> negates both: \\(\\neg B\\Rightarrow\\neg A\\).",
+              "work": "\\(\\neg H\\Rightarrow\\neg(P\\wedge Q)\\)"
+            },
+            {
+              "explain": "Use De Morgan's law: \\(\\neg(P\\wedge Q)\\) means \\((\\neg P)\\vee(\\neg Q)\\). The opposite of ‘plays and win’ is ‘does not play <b>or</b> does not win’.",
+              "work": "\\(\\neg H\\Rightarrow(\\neg P\\vee\\neg Q)\\)\nIn words: If I am not a happy chappy, Rashford did not play or Man United did not win."
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is the <b>inverse</b> \\(\\neg(P\\wedge Q)\\Rightarrow\\neg H\\): it negates both sides but does not swap them.\nB negates only the conclusion; it is neither the converse nor the contrapositive.\nC is the <b>converse</b> \\(H\\Rightarrow(P\\wedge Q)\\): it swaps the sides but does not negate them."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "5"
+          },
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap the two sides and negate both: if not conclusion, then not condition."
+            }
+          ],
+          "options": [
+            "If Rashford does not play or Man United do not win, I will not be a happy chappy",
+            "If Rashford plays and Man United win, I will not be a happy chappy",
+            "If I am a happy chappy, Rashford played and Man United won",
+            "If I am not a happy chappy, Rashford did not play or Man United did not win"
+          ],
+          "answer": 3,
+          "solution": "If I am not a happy chappy, Rashford did not play or Man United did not win"
+        },
+        {
+          "id": "shore2022-ext2-q12b",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Prove by contradiction that for rational non-zero \\(a\\) and \\(b\\) and irrational \\(x\\), that \\(ax+b\\) is irrational.",
+          "hint": "Assume the opposite: \\(ax+b\\) is rational. Then solve for \\(x\\) and see what kind of number it must be.",
+          "steps": [
+            {
+              "explain": "State the assumption for a proof by contradiction. Assume the conclusion is false.",
+              "work": "Assume \\(ax+b\\) is <b>rational</b>.\nWrite \\(a=\\dfrac{p}{q}\\), \\(b=\\dfrac{r}{s}\\) and \\(ax+b=\\dfrac{u}{v}\\) with all of \\(p,q,r,s,u,v\\) integers and \\(p,q,s,v\\) non-zero (\\(p\\neq0\\) because \\(a\\neq0\\))."
+            },
+            {
+              "explain": "Substitute and solve for \\(x\\) (isolate \\(x\\) on one side).",
+              "work": "\\(\\dfrac{p}{q}x+\\dfrac{r}{s}=\\dfrac{u}{v}\\)\n\\(\\dfrac{p}{q}x=\\dfrac{u}{v}-\\dfrac{r}{s}=\\dfrac{us-rv}{vs}\\)\n\\(x=\\dfrac{q(us-rv)}{pvs}\\)"
+            },
+            {
+              "explain": "Look at the type of number on the right. The numerator \\(q(us-rv)\\) and the denominator \\(pvs\\) are integers (integers are closed under multiplication and subtraction), and the denominator is not 0.",
+              "work": "So \\(x\\) is a ratio of two integers: <b>rational</b>."
+            },
+            {
+              "explain": "State the contradiction and conclude.",
+              "work": "But \\(x\\) is given to be irrational. This is a contradiction, so the assumption was false.\nTherefore \\(ax+b\\) is irrational. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "12b"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove by contradiction",
+              "note": "Assume \\(ax+b\\) is rational, then show \\(x\\) would have to be rational."
+            }
+          ],
+          "answer": "Assume \\(ax+b\\) is rational, equal to \\(\\dfrac{u}{v}\\) (\\(u,v\\in\\mathbb{Z},v\\neq0\\)). With \\(a=\\dfrac{p}{q}\\) (\\(p\\neq0\\)) and \\(b=\\dfrac{r}{s}\\) we get \\(x=\\dfrac{\\dfrac{u}{v}-\\dfrac{r}{s}}{\\dfrac{p}{q}}=\\dfrac{q(us-rv)}{pvs}\\), a quotient of integers with non-zero denominator, so \\(x\\) is rational. This contradicts \\(x\\) irrational. So \\(ax+b\\) is irrational.",
+          "solution": "Assume \\(ax+b\\) is rational, equal to \\(\\dfrac{u}{v}\\) (\\(u,v\\in\\mathbb{Z},v\\neq0\\)). With \\(a=\\dfrac{p}{q}\\) (\\(p\\neq0\\)) and \\(b=\\dfrac{r}{s}\\) we get \\(x=\\dfrac{\\dfrac{u}{v}-\\dfrac{r}{s}}{\\dfrac{p}{q}}=\\dfrac{q(us-rv)}{pvs}\\), a quotient of integers with non-zero denominator, so \\(x\\) is rational. This contradicts \\(x\\) irrational. So \\(ax+b\\) is irrational.",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q14a",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "For all natural numbers \\(n\\), if \\((n-5)^2\\) is an even integer, prove by contrapositive that \\(n\\) is odd.",
+          "hint": "Write the contrapositive: negate both the condition and the conclusion and swap them. Then assume \\(n\\) is even.",
+          "steps": [
+            {
+              "explain": "Write the statement as ‘if \\(P\\) then \\(Q\\)’ and form the contrapositive ‘if not \\(Q\\) then not \\(P\\)’.",
+              "work": "\\(P:\\ (n-5)^2\\text{ is even},\\qquad Q:\\ n\\text{ is odd}\\)\nContrapositive: if \\(n\\) is <b>even</b> then \\((n-5)^2\\) is <b>odd</b>."
+            },
+            {
+              "explain": "Prove the contrapositive directly. Let \\(n\\) be even: \\(n=2k\\) for an integer \\(k\\).",
+              "work": "\\((n-5)^2=(2k-5)^2\\)"
+            },
+            {
+              "explain": "Expand and write the result in the form \\(2m+1\\) (odd).",
+              "work": "\\((2k-5)^2=4k^2-20k+25\\)\n\\(=4k^2-20k+24+1\\)\n\\(=2\\left(2k^2-10k+12\\right)+1\\)"
+            },
+            {
+              "explain": "Conclude. \\(2k^2-10k+12\\) is an integer, so \\((n-5)^2\\) is 2 times an integer plus 1: it is odd.",
+              "work": "The contrapositive is true, and a statement and its contrapositive are logically equivalent. So if \\((n-5)^2\\) is even, then \\(n\\) is odd. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "14a"
+          },
+          "keyPoints": [
+            {
+              "text": "prove by contrapositive",
+              "note": "Contrapositive: assume \\(n\\) is even and show \\((n-5)^2\\) is odd."
+            }
+          ],
+          "answer": "Contrapositive: if \\(n\\) is even then \\((n-5)^2\\) is odd. Let \\(n=2k\\). Then \\((2k-5)^2=4k^2-20k+25=2(2k^2-10k+12)+1\\), which is odd. So the contrapositive is true, hence if \\((n-5)^2\\) is even then \\(n\\) is odd.",
+          "solution": "Contrapositive: if \\(n\\) is even then \\((n-5)^2\\) is odd. Let \\(n=2k\\). Then \\((2k-5)^2=4k^2-20k+25=2(2k^2-10k+12)+1\\), which is odd. So the contrapositive is true, hence if \\((n-5)^2\\) is even then \\(n\\) is odd.",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q16ci",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Suppose that there exists some natural number \\(n=k\\), such that \\(n^{n+1}>(n+1)^n\\).\n\nUse a proof by contradiction to show that this must be true also for \\(n=k+1\\), by substituting and then multiplying the inequalities.",
+          "hint": "To get a contradiction, assume the inequality for \\(n=k+1\\) is false. Two inequalities in the same direction can be multiplied, and the product will contain \\(k(k+2)\\) and \\((k+1)^2\\).",
+          "steps": [
+            {
+              "explain": "State what is given and what must be proved. For \\(n=k+1\\) the inequality \\(n^{n+1}>(n+1)^n\\) reads \\((k+1)^{k+2}>(k+2)^{k+1}\\).",
+              "work": "\\(\\text{Given: }k^{k+1}>(k+1)^k\\qquad(1)\\)\n\\(\\text{To prove: }(k+1)^{k+2}>(k+2)^{k+1}\\)"
+            },
+            {
+              "explain": "Start the contradiction: assume the opposite of what we want to prove.",
+              "work": "\\(\\text{Assume: }(k+1)^{k+2}\\le(k+2)^{k+1}\\qquad(2)\\)"
+            },
+            {
+              "explain": "Multiply (1) and (2) so that both go the same direction. Rewrite (2) as \\((k+2)^{k+1}\\ge(k+1)^{k+2}\\). All quantities are positive, so we may multiply.",
+              "work": "\\(k^{k+1}(k+2)^{k+1}>(k+1)^k(k+1)^{k+2}\\)"
+            },
+            {
+              "explain": "Simplify each side using the index laws \\(a^mb^m=(ab)^m\\) and \\(a^ma^n=a^{m+n}\\).",
+              "work": "\\([k(k+2)]^{k+1}>(k+1)^{2k+2}\\)\n\\([k(k+2)]^{k+1}>\\left[(k+1)^2\\right]^{k+1}\\)"
+            },
+            {
+              "explain": "Take the \\((k+1)\\)th root of both sides (the power is positive, so the inequality direction is unchanged).",
+              "work": "\\(k(k+2)>(k+1)^2\\)"
+            },
+            {
+              "explain": "Expand both sides.",
+              "work": "\\(k^2+2k>k^2+2k+1\\)\n\\(0>1\\)"
+            },
+            {
+              "explain": "This is false. Our assumption (2) led to a contradiction, so (2) is false.",
+              "work": "Therefore \\((k+1)^{k+2}>(k+2)^{k+1}\\): the inequality is true for \\(n=k+1\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "16ci"
+          },
+          "keyPoints": [
+            {
+              "text": "proof by contradiction",
+              "note": "Assume the opposite inequality for \\(n=k+1\\) and multiply it with the given one."
+            }
+          ],
+          "answer": "Assume \\(k^{k+1}>(k+1)^k\\) and suppose, for contradiction, that \\((k+1)^{k+2}\\le(k+2)^{k+1}\\). Multiplying: \\([k(k+2)]^{k+1}>[(k+1)^2]^{k+1}\\), so \\(k(k+2)>(k+1)^2\\), i.e. \\(0>1\\). Contradiction, so \\((k+1)^{k+2}>(k+2)^{k+1}\\).",
+          "solution": "Assume \\(k^{k+1}>(k+1)^k\\) and suppose, for contradiction, that \\((k+1)^{k+2}\\le(k+2)^{k+1}\\). Multiplying: \\([k(k+2)]^{k+1}>[(k+1)^2]^{k+1}\\), so \\(k(k+2)>(k+1)^2\\), i.e. \\(0>1\\). Contradiction, so \\((k+1)^{k+2}>(k+2)^{k+1}\\).",
+          "manual": true
         }
       ]
     },
@@ -9168,6 +9440,51 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q12d",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Prove that \\(x^{\\frac{5}{2}}+1\\ge x^2+x^{\\frac{1}{2}}\\) for real \\(x\\ge0\\).",
+          "hint": "Subtract the right side from the left side and factorise by grouping. Then study the sign of each factor.",
+          "steps": [
+            {
+              "explain": "To prove \\(LHS\\ge RHS\\), show that \\(LHS-RHS\\ge0\\). Write the difference.",
+              "work": "\\(x^{\\frac{5}{2}}+1-x^2-x^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Group the terms and factor out common factors.",
+              "work": "\\(=\\left(x^{\\frac{5}{2}}-x^2\\right)-\\left(x^{\\frac{1}{2}}-1\\right)\\)\n\\(x^{\\frac{5}{2}}-x^2=x^2\\left(\\sqrt{x}-1\\right)\\)\n\\(=x^2(\\sqrt{x}-1)-(\\sqrt{x}-1)=(\\sqrt{x}-1)(x^2-1)\\)"
+            },
+            {
+              "explain": "Study the sign of each factor in two ranges. For \\(0\\le x<1\\): \\(\\sqrt{x}<1\\) and \\(x^2<1\\).",
+              "work": "\\(\\sqrt{x}-1<0\\quad\\text{and}\\quad x^2-1<0\\)\nA negative times a negative is positive: \\((\\sqrt{x}-1)(x^2-1)>0\\)."
+            },
+            {
+              "explain": "For \\(x=1\\) and \\(x>1\\).",
+              "work": "\\(x=1:\\ (\\sqrt{1}-1)(1-1)=0\\)\n\\(x>1:\\ \\sqrt{x}-1>0\\ \\text{and}\\ x^2-1>0\\Rightarrow\\text{product}>0\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "In every case \\((\\sqrt{x}-1)(x^2-1)\\ge0\\), so \\(x^{\\frac{5}{2}}+1\\ge x^2+x^{\\frac{1}{2}}\\) for all \\(x\\ge0\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "12d"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Prove an inequality by showing LHS − RHS is never negative."
+            }
+          ],
+          "answer": "Show that \\(x^{\\frac{5}{2}}+1-x^2-x^{\\frac{1}{2}}=(\\sqrt{x}-1)(x^2-1)\\). For \\(0\\le x<1\\) both brackets are negative, for \\(x=1\\) the product is 0, for \\(x>1\\) both are positive. In every case the product is \\(\\ge0\\), so the inequality holds.",
+          "solution": "Show that \\(x^{\\frac{5}{2}}+1-x^2-x^{\\frac{1}{2}}=(\\sqrt{x}-1)(x^2-1)\\). For \\(0\\le x<1\\) both brackets are negative, for \\(x=1\\) the product is 0, for \\(x>1\\) both are positive. In every case the product is \\(\\ge0\\), so the inequality holds.",
+          "manual": true
         }
       ]
     },
@@ -12105,6 +12422,96 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q13e",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Given that \\(u_{n+1}=2u_n+3\\) and \\(u_1=1\\), use mathematical induction to prove that \\(u_n=2^{n+1}-3\\) for all positive integers \\(n\\).",
+          "hint": "Prove the formula for \\(n=1\\), assume it for \\(n=k\\), then use the recurrence \\(u_{k+1}=2u_k+3\\).",
+          "steps": [
+            {
+              "explain": "<b>Step 1 (base case).</b> Check \\(n=1\\) using \\(u_1=1\\) and the formula.",
+              "work": "\\(\\text{Formula: }2^{1+1}-3=4-3=1=u_1\\) ✓"
+            },
+            {
+              "explain": "<b>Step 2 (assumption).</b> Assume the formula is true for some positive integer \\(k\\).",
+              "work": "\\(u_k=2^{k+1}-3\\qquad(*)\\)"
+            },
+            {
+              "explain": "<b>Step 3 (what to prove).</b> Show it is true for \\(n=k+1\\): we need \\(u_{k+1}=2^{k+2}-3\\).",
+              "work": "\\(\\text{RTP: }u_{k+1}=2^{(k+1)+1}-3=2^{k+2}-3\\)"
+            },
+            {
+              "explain": "<b>Step 4 (inductive step).</b> Use the recurrence, then substitute the assumption (*).",
+              "work": "\\(u_{k+1}=2u_k+3\\)\n\\(=2\\left(2^{k+1}-3\\right)+3\\)\n\\(=2^{k+2}-6+3\\)\n\\(=2^{k+2}-3\\) ✓"
+            },
+            {
+              "explain": "<b>Step 5 (conclusion).</b>",
+              "work": "The formula is true for \\(n=1\\). If it is true for \\(n=k\\) it is true for \\(n=k+1\\). So it is true for all positive integers \\(n\\) by mathematical induction. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "13e"
+          },
+          "keyPoints": [
+            {
+              "text": "use mathematical induction",
+              "note": "Base case, assumption, inductive step, conclusion: write all four."
+            }
+          ],
+          "answer": "Base case \\(n=1\\): \\(u_1=1=2^2-3\\) ✓. Assume \\(u_k=2^{k+1}-3\\). Then \\(u_{k+1}=2u_k+3=2(2^{k+1}-3)+3=2^{k+2}-6+3=2^{k+2}-3\\), the formula for \\(n=k+1\\). By induction the formula holds for all positive integers \\(n\\).",
+          "solution": "Base case \\(n=1\\): \\(u_1=1=2^2-3\\) ✓. Assume \\(u_k=2^{k+1}-3\\). Then \\(u_{k+1}=2u_k+3=2(2^{k+1}-3)+3=2^{k+2}-6+3=2^{k+2}-3\\), the formula for \\(n=k+1\\). By induction the formula holds for all positive integers \\(n\\).",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q16cii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Suppose that \\(n^{n+1}>(n+1)^n\\) is true for \\(n=k\\). It has been shown that it is then also true for \\(n=k+1\\).\n\nFind the smallest value of \\(n\\) for which \\(n^{n+1}>(n+1)^n\\) holds, and then prove the inequality holds for all natural numbers greater than or equal to that value of \\(n\\).",
+          "hint": "Substitute \\(n=1,2,3,\\ldots\\) until the inequality first holds. Then use mathematical induction with that value as the base case.",
+          "steps": [
+            {
+              "explain": "Test small values of \\(n\\) in \\(n^{n+1}>(n+1)^n\\) and compare both sides.",
+              "work": "\\(n=1:\\ 1^2=1,\\ 2^1=2\\Rightarrow1>2\\ \\text{false}\\)\n\\(n=2:\\ 2^3=8,\\ 3^2=9\\Rightarrow8>9\\ \\text{false}\\)\n\\(n=3:\\ 3^4=81,\\ 4^3=64\\Rightarrow81>64\\ \\text{true}\\)"
+            },
+            {
+              "explain": "The first natural number for which the inequality holds is \\(n=3\\).",
+              "work": "\\(\\text{smallest }n=3\\)"
+            },
+            {
+              "explain": "Prove for all \\(n\\ge3\\) by induction. Base case: \\(n=3\\) is true from the test above.",
+              "work": "\\(3^4=81>64=4^3\\)"
+            },
+            {
+              "explain": "Inductive step: assume the inequality holds for \\(n=k\\) where \\(k\\ge3\\). Then by part (i) it holds for \\(n=k+1\\).",
+              "work": "\\(k^{k+1}>(k+1)^k\\ \\Rightarrow\\ (k+1)^{k+2}>(k+2)^{k+1}\\)"
+            },
+            {
+              "explain": "Conclude by mathematical induction.",
+              "work": "The inequality is true for \\(n=3\\), and whenever it is true for \\(n=k\\) (\\(k\\ge3\\)) it is true for \\(n=k+1\\). So it holds for all natural numbers \\(n\\ge3\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "16cii"
+          },
+          "keyPoints": [
+            {
+              "text": "smallest value",
+              "note": "Test \\(n=1,2,3\\) until the inequality is true."
+            }
+          ],
+          "answer": "Test: \\(n=1:\\ 1>2\\) false; \\(n=2:\\ 8>9\\) false; \\(n=3:\\ 81>64\\) true. Smallest value is \\(n=3\\). By induction: true for \\(n=3\\); if true for \\(n=k\\) (\\(k\\ge3\\)) then true for \\(n=k+1\\) by part (i). So true for all \\(n\\ge3\\).",
+          "solution": "Test: \\(n=1:\\ 1>2\\) false; \\(n=2:\\ 8>9\\) false; \\(n=3:\\ 81>64\\) true. Smallest value is \\(n=3\\). By induction: true for \\(n=3\\); if true for \\(n=k\\) (\\(k\\ge3\\)) then true for \\(n=k+1\\) by part (i). So true for all \\(n\\ge3\\).",
+          "manual": true
         }
       ]
     },

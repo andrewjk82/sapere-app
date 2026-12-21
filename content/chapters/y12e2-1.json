@@ -2481,6 +2481,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "\\(z=2+i\\) and \\(w=3-4i\\). Evaluate \\(z\\overline{w}\\).",
+          "hint": "First write down \\(\\overline{w}\\) (change the sign of the imaginary part of \\(w\\)), then multiply out the brackets and use \\(i^2=-1\\).",
+          "steps": [
+            {
+              "explain": "Find the conjugate of \\(w\\): keep the real part and change the sign of the imaginary part.",
+              "work": "\\(w=3-4i\\Rightarrow\\overline{w}=3+4i\\)"
+            },
+            {
+              "explain": "Multiply \\(z\\) by \\(\\overline{w}\\) using FOIL (First, Outer, Inner, Last).",
+              "work": "\\(z\\overline{w}=(2+i)(3+4i)\\)\n\\(=2\\times3+2\\times4i+i\\times3+i\\times4i\\)\n\\(=6+8i+3i+4i^2\\)"
+            },
+            {
+              "explain": "Replace \\(i^2\\) by \\(-1\\).",
+              "work": "\\(4i^2=4(-1)=-4\\)\n\\(z\\overline{w}=6+8i+3i-4\\)"
+            },
+            {
+              "explain": "Collect real parts and imaginary parts.",
+              "work": "\\((6-4)+(8+3)i=2+11i\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(10-5i\\) is \\(zw\\): it uses \\(w\\) instead of \\(\\overline{w}\\).\n\\(10+11i\\) treats \\(i^2\\) as \\(+1\\).\n\\(2-11i\\) is the conjugate of the answer: the sign of the imaginary part was changed an extra time."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "11a"
+          },
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Take the conjugate of \\(w\\) first, then expand."
+            }
+          ],
+          "options": [
+            "\\(10-5i\\)",
+            "\\(10+11i\\)",
+            "\\(2+11i\\)",
+            "\\(2-11i\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(2+11i\\)"
         }
       ]
     },
@@ -3934,6 +3984,72 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The diagram shows the position of points \\(Z\\) and \\(W\\), that have position vectors \\(z\\) and \\(w\\) respectively. In which quadrant would the point with position vector \\(\\overline{z}-iw\\) lie?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"290 150 260 220\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"410.0\" y1=\"262.0\" x2=\"511.4\" y2=\"262.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"517.0,262.0 510.0,264.8 510.0,259.2\" fill=\"#475569\"/><line x1=\"410.0\" y1=\"262.0\" x2=\"308.6\" y2=\"262.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"303.0,262.0 310.0,259.2 310.0,264.8\" fill=\"#475569\"/><line x1=\"410.0\" y1=\"262.0\" x2=\"410.0\" y2=\"165.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,160.0 412.8,167.0 407.2,167.0\" fill=\"#475569\"/><line x1=\"410.0\" y1=\"262.0\" x2=\"410.0\" y2=\"354.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,360.0 407.2,353.0 412.8,353.0\" fill=\"#475569\"/><text x=\"390.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"530.0\" y=\"272.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"402.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"474.0\" y1=\"229.0\" x2=\"482.0\" y2=\"237.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"474.0\" y1=\"237.0\" x2=\"482.0\" y2=\"229.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"492.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z</text><line x1=\"334.0\" y1=\"202.0\" x2=\"342.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"210.0\" x2=\"342.0\" y2=\"202.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"324.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text></svg>"
+          },
+          "hint": "\\(\\overline{z}\\) is the reflection of \\(z\\) in the real axis, and multiplying by \\(i\\) rotates a point \\(90^\\circ\\) anticlockwise. Estimate the signs of the real and imaginary parts.",
+          "steps": [
+            {
+              "explain": "Read approximate values from the diagram. Only the signs and rough sizes matter.",
+              "work": "\\(z\\approx6.6+2.9i\\quad(\\text{first quadrant})\\)\n\\(w\\approx-7.2+5.6i\\quad(\\text{second quadrant})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 245\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"125.0\" x2=\"272.4\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"278.0,125.0 271.0,127.8 271.0,122.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"225.0\" x2=\"150.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,10.0 152.8,17.0 147.2,17.0\" fill=\"#475569\"/><text x=\"266.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"164.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150.0\" cy=\"125.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"141.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"212.0\" y1=\"92.0\" x2=\"220.0\" y2=\"100.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"100.0\" x2=\"220.0\" y2=\"92.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"228.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z</text><line x1=\"74.0\" y1=\"65.0\" x2=\"82.0\" y2=\"73.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"73.0\" x2=\"82.0\" y2=\"65.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"216.0\" y1=\"96.0\" x2=\"216.0\" y2=\"154.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"212.0\" y1=\"150.0\" x2=\"220.0\" y2=\"158.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"158.0\" x2=\"220.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄</text><text x=\"150.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">reflect Z in the real axis → z̄</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\overline{z}\\) by changing the sign of the imaginary part (reflect \\(Z\\) in the real axis).",
+              "work": "\\(\\overline{z}\\approx6.6-2.9i\\)"
+            },
+            {
+              "explain": "Find \\(iw\\) and then \\(-iw\\). Use \\(i^2=-1\\).",
+              "work": "\\(iw=i(-7.2+5.6i)=-7.2i+5.6i^2=-5.6-7.2i\\)\n\\(-iw=5.6+7.2i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 245\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"125.0\" x2=\"272.4\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"278.0,125.0 271.0,127.8 271.0,122.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"225.0\" x2=\"150.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,10.0 152.8,17.0 147.2,17.0\" fill=\"#475569\"/><text x=\"266.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"164.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150.0\" cy=\"125.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"141.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"212.0\" y1=\"92.0\" x2=\"220.0\" y2=\"100.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"100.0\" x2=\"220.0\" y2=\"92.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"228.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z</text><line x1=\"74.0\" y1=\"65.0\" x2=\"82.0\" y2=\"73.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"73.0\" x2=\"82.0\" y2=\"65.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"212.0\" y1=\"150.0\" x2=\"220.0\" y2=\"158.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"158.0\" x2=\"220.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄</text><line x1=\"150.0\" y1=\"125.0\" x2=\"81.8\" y2=\"71.9\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"78.0,69.0 84.2,70.8 81.3,74.6\" fill=\"#16a34a\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"97.4\" y2=\"192.6\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"94.0,197.0 96.1,189.8 100.5,193.2\" fill=\"#d97706\"/><text x=\"80.0\" y=\"211.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">iw</text><line x1=\"94.0\" y1=\"197.0\" x2=\"206.0\" y2=\"53.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"202.1\" y2=\"58.1\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"206.0,53.0 203.6,61.3 198.6,57.4\" fill=\"#7c3aed\"/><text x=\"228.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−iw</text><text x=\"150.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#d97706\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rotate W by 90° → iw; opposite → −iw</text></svg>"
+              }
+            },
+            {
+              "explain": "Add \\(\\overline{z}\\) and \\(-iw\\) by adding real parts and imaginary parts.",
+              "work": "\\(\\overline{z}-iw=(6.6-2.9i)+(5.6+7.2i)\\)\n\\(=(6.6+5.6)+(-2.9+7.2)i=12.2+4.3i\\)\nReal part \\(12.2>0\\) and imaginary part \\(4.3>0\\): the first quadrant.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 245\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"125.0\" x2=\"272.4\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"278.0,125.0 271.0,127.8 271.0,122.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"225.0\" x2=\"150.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"150.0,10.0 152.8,17.0 147.2,17.0\" fill=\"#475569\"/><text x=\"266.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"164.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150.0\" cy=\"125.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"141.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"212.0\" y1=\"92.0\" x2=\"220.0\" y2=\"100.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"100.0\" x2=\"220.0\" y2=\"92.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"228.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z</text><line x1=\"74.0\" y1=\"65.0\" x2=\"82.0\" y2=\"73.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"73.0\" x2=\"82.0\" y2=\"65.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"212.0\" y1=\"150.0\" x2=\"220.0\" y2=\"158.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"158.0\" x2=\"220.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄</text><line x1=\"150.0\" y1=\"125.0\" x2=\"210.9\" y2=\"151.7\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"216.0,154.0 208.5,153.7 210.7,148.6\" fill=\"#dc2626\"/><line x1=\"216.0\" y1=\"154.0\" x2=\"268.1\" y2=\"87.1\" stroke=\"#7c3aed\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"272.0,82.0 269.6,90.3 264.6,86.4\" fill=\"#7c3aed\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"265.2\" y2=\"84.4\" stroke=\"#0f766e\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"272.0,82.0 264.7,88.4 262.3,81.6\" fill=\"#0f766e\"/><line x1=\"267.0\" y1=\"77.0\" x2=\"277.0\" y2=\"87.0\" stroke=\"#0f766e\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"267.0\" y1=\"87.0\" x2=\"277.0\" y2=\"77.0\" stroke=\"#0f766e\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"282.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#0f766e\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄ − iw</text><text x=\"228.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"1\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"150.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄ then add −iw → 1st quadrant (Re > 0, Im > 0)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The real part is positive because \\(\\text{Re}(z)>0\\) and \\(\\text{Re}(-iw)=\\text{Im}(w)>0\\), so the point is on the right (not the 2nd or 3rd quadrant).\nThe imaginary part is \\(\\text{Im}(-iw)-\\text{Im}(z)=\\left|\\text{Re}(w)\\right|-\\text{Im}(z)\\). Point \\(W\\) is further left than \\(Z\\) is high, so this is positive: not the 4th quadrant."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "4"
+          },
+          "keyPoints": [
+            {
+              "text": "In which quadrant",
+              "note": "Work out the sign of the real part and of the imaginary part of the result."
+            },
+            {
+              "text": "position vectors",
+              "note": "Read approximate coordinates of the two points from the diagram."
+            }
+          ],
+          "options": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ],
+          "answer": 0,
+          "solution": "1st"
         }
       ]
     },
@@ -9341,6 +9457,92 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q16bi",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Use the triangle inequality to show that\n\\(|z|<\\dfrac{1}{2}\\ \\Rightarrow\\ \\left|(1+i)z^2+iz\\right|<1\\).",
+          "hint": "The triangle inequality says \\(|p+q|\\le|p|+|q|\\). Also \\(|pq|=|p||q|\\). Use \\(|1+i|=\\sqrt{2}\\) and \\(|i|=1\\).",
+          "steps": [
+            {
+              "explain": "Write the triangle inequality for the two terms \\((1+i)z^2\\) and \\(iz\\).",
+              "work": "\\(\\left|(1+i)z^2+iz\\right|\\le\\left|(1+i)z^2\\right|+|iz|\\)"
+            },
+            {
+              "explain": "Use \\(|pq|=|p||q|\\) and \\(\\left|z^2\\right|=|z|^2\\). The moduli are \\(|1+i|=\\sqrt{1^2+1^2}=\\sqrt{2}\\) and \\(|i|=1\\).",
+              "work": "\\(\\left|(1+i)z^2\\right|+|iz|=\\sqrt{2}\\,|z|^2+|z|\\)"
+            },
+            {
+              "explain": "Use the assumption \\(|z|<\\dfrac{1}{2}\\), so \\(|z|^2<\\dfrac{1}{4}\\). Both terms get smaller.",
+              "work": "\\(\\sqrt{2}|z|^2+|z|<\\dfrac{\\sqrt{2}}{4}+\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Compare with 1. Since \\(\\sqrt{2}<2\\), \\(\\dfrac{\\sqrt{2}}{4}<\\dfrac{2}{4}=\\dfrac{1}{2}\\).",
+              "work": "\\(\\dfrac{\\sqrt{2}}{4}+\\dfrac{1}{2}<\\dfrac{1}{2}+\\dfrac{1}{2}=1\\)"
+            },
+            {
+              "explain": "Link the inequalities together.",
+              "work": "\\(\\left|(1+i)z^2+iz\\right|\\le\\sqrt{2}|z|^2+|z|<\\dfrac{\\sqrt{2}}{4}+\\dfrac{1}{2}<1\\). \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "16bi"
+          },
+          "keyPoints": [
+            {
+              "text": "triangle inequality",
+              "note": "Use \\(|p+q|\\le|p|+|q|\\)."
+            }
+          ],
+          "answer": "Triangle inequality: \\(|(1+i)z^2+iz|\\le|1+i||z|^2+|i||z|=\\sqrt{2}|z|^2+|z|\\). With \\(|z|<\\dfrac{1}{2}\\): \\(\\sqrt{2}|z|^2+|z|<\\dfrac{\\sqrt{2}}{4}+\\dfrac{1}{2}<\\dfrac{2}{4}+\\dfrac{1}{2}=1\\) (since \\(\\sqrt{2}<2\\)).",
+          "solution": "Triangle inequality: \\(|(1+i)z^2+iz|\\le|1+i||z|^2+|i||z|=\\sqrt{2}|z|^2+|z|\\). With \\(|z|<\\dfrac{1}{2}\\): \\(\\sqrt{2}|z|^2+|z|<\\dfrac{\\sqrt{2}}{4}+\\dfrac{1}{2}<\\dfrac{2}{4}+\\dfrac{1}{2}=1\\) (since \\(\\sqrt{2}<2\\)).",
+          "manual": true
+        },
+        {
+          "id": "shore2022-ext2-q16bii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Is it true that\n\\(|z|<\\dfrac{1}{2}\\ \\Leftrightarrow\\ \\left|(1+i)z^2+iz\\right|<1\\)? Prove your answer.",
+          "hint": "An ‘if and only if’ needs both directions. Part (i) proved one. Look for a value of \\(z\\) that breaks the other direction.",
+          "steps": [
+            {
+              "explain": "A statement ‘P if and only if Q’ is true only if \\(P\\Rightarrow Q\\) and \\(Q\\Rightarrow P\\). Part (i) proved \\(|z|<\\dfrac{1}{2}\\Rightarrow\\left|(1+i)z^2+iz\\right|<1\\). Test the reverse.",
+              "work": "\\(\\left|(1+i)z^2+iz\\right|<1\\ \\overset{?}{\\Rightarrow}\\ |z|<\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Look for a counterexample: a \\(z\\) with \\(|z|\\ge\\dfrac{1}{2}\\) but \\(\\left|(1+i)z^2+iz\\right|<1\\). Try \\(z=-\\dfrac{1}{2}\\).",
+              "work": "\\(|z|=\\dfrac{1}{2}\\not<\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Evaluate the other expression at \\(z=-\\dfrac{1}{2}\\).",
+              "work": "\\((1+i)\\left(-\\dfrac{1}{2}\\right)^2+i\\left(-\\dfrac{1}{2}\\right)=\\dfrac{1+i}{4}-\\dfrac{i}{2}=\\dfrac{1}{4}-\\dfrac{1}{4}i\\)\n\\(\\left|\\dfrac{1}{4}-\\dfrac{1}{4}i\\right|=\\sqrt{\\dfrac{1}{16}+\\dfrac{1}{16}}=\\dfrac{\\sqrt{2}}{4}\\approx0.35<1\\)"
+            },
+            {
+              "explain": "Conclude. For \\(z=-\\dfrac{1}{2}\\) the right-hand statement is true but the left-hand statement is false, so the ‘if and only if’ is false.",
+              "work": "No, it is not true. \\(\\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "16bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Prove your answer",
+              "note": "One counterexample disproves an ‘if and only if’."
+            }
+          ],
+          "answer": "No. The ‘only if’ direction fails. Take \\(z=-\\dfrac{1}{2}\\): \\(|z|=\\dfrac{1}{2}\\) is not less than \\(\\dfrac{1}{2}\\), but \\((1+i)\\left(\\dfrac{1}{4}\\right)+i\\left(-\\dfrac{1}{2}\\right)=\\dfrac{1}{4}-\\dfrac{1}{4}i\\) has modulus \\(\\dfrac{\\sqrt{2}}{4}<1\\). So the right side is true while the left is false.",
+          "solution": "No. The ‘only if’ direction fails. Take \\(z=-\\dfrac{1}{2}\\): \\(|z|=\\dfrac{1}{2}\\) is not less than \\(\\dfrac{1}{2}\\), but \\((1+i)\\left(\\dfrac{1}{4}\\right)+i\\left(-\\dfrac{1}{2}\\right)=\\dfrac{1}{4}-\\dfrac{1}{4}i\\) has modulus \\(\\dfrac{\\sqrt{2}}{4}<1\\). So the right side is true while the left is false.",
+          "manual": true
         }
       ]
     },
@@ -13201,6 +13403,54 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-ext2-q11e",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Sketch the curve described by \\(\\dfrac{1}{z}+\\dfrac{1}{\\overline{z}}=1\\) on the complex plane.",
+          "hint": "Write \\(z=x+iy\\) and combine the two fractions over a common denominator.",
+          "steps": [
+            {
+              "explain": "Let \\(z=x+iy\\), so \\(\\overline{z}=x-iy\\). Note \\(z\\neq0\\) because we divide by \\(z\\).",
+              "work": "\\(\\dfrac{1}{z}+\\dfrac{1}{\\overline{z}}=1,\\qquad z\\neq0\\)"
+            },
+            {
+              "explain": "Add the fractions using a common denominator \\(z\\overline{z}\\).",
+              "work": "\\(\\dfrac{\\overline{z}+z}{z\\overline{z}}=1\\)"
+            },
+            {
+              "explain": "Replace \\(z+\\overline{z}=2x\\) and \\(z\\overline{z}=x^2+y^2\\).",
+              "work": "\\(\\dfrac{2x}{x^2+y^2}=1\\)\n\\(2x=x^2+y^2\\)"
+            },
+            {
+              "explain": "Rearrange and complete the square in \\(x\\).",
+              "work": "\\(x^2-2x+y^2=0\\)\n\\((x^2-2x+1)+y^2=1\\)\n\\((x-1)^2+y^2=1\\)"
+            },
+            {
+              "explain": "Interpret the equation and sketch it. It is a circle with centre \\((1,0)\\) and radius 1. It passes through the origin, but \\(z=0\\) is not allowed, so draw an open dot at the origin.",
+              "work": "\\(\\text{centre }(1,0),\\quad \\text{radius }1,\\quad z\\neq0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"110.0\" x2=\"260.4\" y2=\"110.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"266.0,110.0 259.0,112.8 259.0,107.2\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"120.0\" y2=\"23.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"120.0,18.0 122.8,25.0 117.2,25.0\" fill=\"#475569\"/><text x=\"270.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"134.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"172\" cy=\"110\" r=\"52\" fill=\"#2563eb\" fill-opacity=\".12\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"120\" cy=\"110\" r=\"4.5\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"172.0\" cy=\"110.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"240.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"224.0\" y1=\"106.0\" x2=\"224.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre (1, 0)</text><text x=\"108.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"172.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(x − 1)² + y² = 1</text><text x=\"172.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">radius 1</text><text x=\"114.0\" y=\"196.0\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">open dot at O: z = 0 is excluded</text></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2022 4U Trials & Solutions",
+            "school": "Shore School",
+            "number": "11e"
+          },
+          "keyPoints": [
+            {
+              "text": "Sketch the curve",
+              "note": "Combine the fractions, then use \\(z+\\overline{z}=2x\\) and \\(z\\overline{z}=x^2+y^2\\)."
+            }
+          ],
+          "answer": "The curve is a circle with centre \\((1,0)\\) and radius 1, with the origin removed (the equation needs \\(z\\neq0\\)). Equation: \\((x-1)^2+y^2=1\\).",
+          "solution": "The curve is a circle with centre \\((1,0)\\) and radius 1, with the origin removed (the equation needs \\(z\\neq0\\)). Equation: \\((x-1)^2+y^2=1\\).",
+          "manual": true
         }
       ]
     },
