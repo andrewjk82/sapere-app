@@ -413,16 +413,9 @@ export const notifyTeacherPendingReview = async ({
     : challengeType === 'exam_prep'             ? 'Exam Prep'
     : challengeType === 'calc'                  ? 'Daily Calculation'
     :                                             'Daily Challenge';
-  const context = [topicTitle, chapterTitle].filter(Boolean).join(' · ');
   const preview = questionText ? questionText.replace(/<[^>]+>/g, '').slice(0, 120) : '(no preview)';
-  const body = [
-    `${studentName || 'A student'} submitted a question for teacher marking.`,
-    context ? `Topic: ${context}` : '',
-    `Source: ${source}`,
-    `Question: ${preview}`,
-    '',
-    'Open the Grading Queue to mark it.',
-  ].filter(s => s !== undefined).join('\n');
+  const body = [topicTitle || chapterTitle || source, `${source} · needs marking`]
+    .filter(Boolean).join('\n');
 
   try {
     const response = await fetch('/api/send-notif', {
