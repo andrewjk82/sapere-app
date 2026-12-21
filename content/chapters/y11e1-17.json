@@ -3416,6 +3416,56 @@
           ],
           "answer": 2,
           "solution": "366"
+        },
+        {
+          "id": "moriah2021-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Three candidates are running for election. There are 202 people who vote. The winner is the person who gets the most votes. What is the minimum number of votes needed for someone to win the election?",
+          "hint": "Think of the closest possible election. The winner has \\(w\\) votes and each other candidate has fewer than \\(w\\). Write the largest possible total in terms of \\(w\\) and make it at least 202.",
+          "steps": [
+            {
+              "explain": "The winner needs STRICTLY more votes than each rival (a tie means there is no winner). So if the winner has \\(w\\) votes, each rival has at most \\(w-1\\) votes.",
+              "work": "\\(\\text{rival}\\le w-1\\)"
+            },
+            {
+              "explain": "The largest total possible is when both rivals get as many votes as allowed. It must still be at least 202 (every vote is counted).",
+              "work": "\\(w+(w-1)+(w-1)\\ge202\\)"
+            },
+            {
+              "explain": "Solve the inequality.",
+              "work": "\\(3w-2\\ge202\\)\n\\(3w\\ge204\\)\n\\(w\\ge68\\)"
+            },
+            {
+              "explain": "Check \\(w=68\\): votes of \\(68,\\\\ 67,\\\\ 67\\) total 202 and 68 beats both. Check \\(w=67\\): the best the rivals can do is \\(66+66\\), so the total is at most \\(67+66+66=199<202\\), which is not enough votes.",
+              "work": "\\(68+67+67=202\\ \\checkmark\\)\n\\(67+66+66=199<202\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(101\\) and B \\(102\\) treat it as a two-candidate election (a majority), but with three candidates a winner needs far fewer.\nC \\(67\\) is \\(202\\div3\\approx67.3\\) rounded down: with 67 votes the winner could still be tied or beaten."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "minimum number of votes",
+              "note": "The winner needs more than each rival: write \\(w+(w-1)+(w-1)\\ge202\\)."
+            }
+          ],
+          "options": [
+            "\\(101\\)",
+            "\\(102\\)",
+            "\\(67\\)",
+            "\\(68\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(68\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "6"
+          }
         }
       ]
     },
@@ -5665,6 +5715,118 @@
           ],
           "answer": 1,
           "solution": "189 835"
+        },
+        {
+          "id": "moriah2021-e1-q8",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A team of 7 is to be selected from 10 people and then sat around a circular table. In how many ways can this be done?",
+          "hint": "Two stages, multiplied: (1) choose which 7 people (order does not matter), (2) arrange those 7 around a circle (a circle has no fixed 'first' seat, so the number of arrangements is smaller than in a line).",
+          "steps": [
+            {
+              "explain": "Stage 1: choose the 7 team members from 10. The order of choosing does not matter, so use combinations.",
+              "work": "\\({}^{10}C_7=\\dfrac{10!}{7!\\,3!}\\)"
+            },
+            {
+              "explain": "Stage 2: seat 7 people around a circular table. Rotating everyone by one seat gives the same arrangement, so fix one person's seat and arrange the other 6.",
+              "work": "\\((7-1)!=6!\\)"
+            },
+            {
+              "explain": "Multiply the two stages (choose, THEN arrange).",
+              "work": "\\(\\dfrac{10!}{7!\\,3!}\\times6!\\)"
+            },
+            {
+              "explain": "Simplify to match an option: \\(7!=7\\times6!\\), so \\(\\dfrac{6!}{7!}=\\dfrac{1}{7}\\).",
+              "work": "\\(\\dfrac{10!}{7!\\,3!}\\times6!=\\dfrac{10!\\times6!}{7\\times6!\\times3!}=\\dfrac{10!}{7\\times3!}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(\\times7!\\) arranges the 7 people in a LINE; at a round table rotations are the same, so it is \\(6!\\).\nB has \\(\\dfrac{1}{5!}\\): there is no step in the problem that divides by \\(5!\\).\nD is only the selection of the 7 people: it forgets to seat them."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "circular table",
+              "note": "Seating \\(n\\) people around a circle: \\((n-1)!\\) ways."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{10!}{7!\\,3!}\\times7!\\)",
+            "\\(\\dfrac{10!}{7!\\,3!}\\times\\dfrac{1}{5!}\\)",
+            "\\(\\dfrac{10!}{7\\times3!}\\)",
+            "\\(\\dfrac{10!}{7!\\,3!}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{10!}{7\\times3!}\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "8"
+          }
+        },
+        {
+          "id": "moriah2021-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Find the value of \\(n\\) if \\({}^{n}C_2+{}^{n}C_1+{}^{n}C_0=172\\).",
+          "hint": "Write each combination in terms of \\(n\\): \\({}^nC_0=1\\), \\({}^nC_1=n\\) and \\({}^nC_2=\\dfrac{n(n-1)}{2}\\). You get a quadratic in \\(n\\) (look for two numbers close together whose product is the constant).",
+          "steps": [
+            {
+              "explain": "Evaluate each combination.",
+              "work": "\\({}^nC_0=1,\\qquad{}^nC_1=n,\\qquad{}^nC_2=\\dfrac{n(n-1)}{2}\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
+              "work": "\\(\\dfrac{n(n-1)}{2}+n+1=172\\)"
+            },
+            {
+              "explain": "Multiply every term by 2 to clear the fraction.",
+              "work": "\\(n(n-1)+2n+2=344\\)"
+            },
+            {
+              "explain": "Expand and collect like terms.",
+              "work": "\\(n^2-n+2n+2=344\\)\n\\(n^2+n-342=0\\)"
+            },
+            {
+              "explain": "Factorise: two numbers with product \\(-342\\) and sum \\(1\\) are \\(19\\) and \\(-18\\) (since \\(18\\times19=342\\)).",
+              "work": "\\((n+19)(n-18)=0\\)\n\\(n=-19\\\\ \\text{or}\\\\ n=18\\)"
+            },
+            {
+              "explain": "A number of items \\(n\\) must be a positive whole number, so reject \\(n=-19\\).",
+              "work": "\\(n=18\\)"
+            },
+            {
+              "explain": "Check: \\({}^{18}C_2=153\\), \\({}^{18}C_1=18\\), \\({}^{18}C_0=1\\): \\(153+18+1=172\\) ✓.",
+              "work": "\\(153+18+1=172\\\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(17\\): \\(136+17+1=154\\ne172\\).\nB \\(19\\) is the other factor in \\(18\\times19\\), but \\(171+19+1=191\\ne172\\).\nD \\(342\\) is the constant in \\(n^2+n=342\\), not the value of \\(n\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Find the value",
+              "note": "Use \\({}^nC_2=\\dfrac{n(n-1)}{2}\\) to get \\(n^2+n-342=0\\)."
+            }
+          ],
+          "options": [
+            "\\(17\\)",
+            "\\(19\\)",
+            "\\(18\\)",
+            "\\(342\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(18\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "14a"
+          }
         }
       ]
     },

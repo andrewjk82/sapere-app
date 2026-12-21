@@ -3334,6 +3334,149 @@
           "answer": "Zeros at \\(x=-3,\\\\ 0,\\\\ 3\\) (and \\(y=0\\) at \\(x=0\\), so \\(y\\)-intercept 0). Leading term \\(x^3\\) with positive coefficient: starts below the axis on the left, ends above on the right.\nSign of \\(P\\): negative for \\(x<-3\\), positive for \\(-3<x<0\\), negative for \\(0<x<3\\), positive for \\(x>3\\). The graph is odd (symmetric through the origin). A smooth curve goes up through \\((-3,0)\\) to a hump between \\(-3\\) and \\(0\\), down through the origin to a dip between \\(0\\) and \\(3\\), and up through \\((3,0)\\).",
           "solution": "Zeros at \\(x=-3,\\\\ 0,\\\\ 3\\) (and \\(y=0\\) at \\(x=0\\), so \\(y\\)-intercept 0). Leading term \\(x^3\\) with positive coefficient: starts below the axis on the left, ends above on the right.\nSign of \\(P\\): negative for \\(x<-3\\), positive for \\(-3<x<0\\), negative for \\(0<x<3\\), positive for \\(x>3\\). The graph is odd (symmetric through the origin). A smooth curve goes up through \\((-3,0)\\) to a hump between \\(-3\\) and \\(0\\), down through the origin to a dip between \\(0\\) and \\(3\\), and up through \\((3,0)\\).",
           "manual": true
+        },
+        {
+          "id": "moriah2021-e1-q11a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Let \\(P(x)=2x^3+11x^2+12x-9\\).",
+          "parts": [
+            {
+              "id": "moriah2021-e1-q11a-i",
+              "type": "review",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Show that \\(P(-3)=0\\).",
+              "hint": "Substitute \\(x=-3\\) into every term of \\(P(x)\\) (be careful with the signs of the cubes and squares) and add up.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(x=-3\\) into \\(P(x)\\). Put each \\(-3\\) in brackets so the signs are right.",
+                  "work": "\\(P(-3)=2(-3)^3+11(-3)^2+12(-3)-9\\)"
+                },
+                {
+                  "explain": "Work out each power: \\((-3)^3=-27\\) and \\((-3)^2=9\\).",
+                  "work": "\\(=2(-27)+11(9)+12(-3)-9\\)"
+                },
+                {
+                  "explain": "Multiply each term.",
+                  "work": "\\(=-54+99-36-9\\)"
+                },
+                {
+                  "explain": "Add from left to right.",
+                  "work": "\\(-54+99=45\\)\n\\(45-36=9\\)\n\\(9-9=0\\)"
+                },
+                {
+                  "explain": "The result is \\(0\\), so \\(P(-3)=0\\): by the factor theorem \\((x+3)\\) is a factor of \\(P(x)\\).",
+                  "work": "\\(P(-3)=0\\\\ \\checkmark\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute and show every arithmetic line: \\(-54+99-36-9=0\\)."
+                }
+              ],
+              "answer": "\\(P(-3)=2(-27)+11(9)+12(-3)-9=0\\)",
+              "solution": "\\(P(-3)=2(-27)+11(9)+12(-3)-9=0\\)",
+              "manual": true
+            },
+            {
+              "id": "moriah2021-e1-q11a-ii",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Show that \\(P'(-3)=0\\).",
+              "hint": "First differentiate \\(P(x)\\) term by term (power rule), then substitute \\(x=-3\\) into the derivative.",
+              "steps": [
+                {
+                  "explain": "Differentiate \\(P(x)\\) with the power rule: bring the power down and subtract 1 from it; a constant disappears.",
+                  "work": "\\(P(x)=2x^3+11x^2+12x-9\\)\n\\(P'(x)=6x^2+22x+12\\)"
+                },
+                {
+                  "explain": "Substitute \\(x=-3\\) into \\(P'(x)\\).",
+                  "work": "\\(P'(-3)=6(-3)^2+22(-3)+12\\)"
+                },
+                {
+                  "explain": "Work out each term: \\((-3)^2=9\\).",
+                  "work": "\\(=6(9)-66+12\\)\n\\(=54-66+12\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(54-66=-12\\)\n\\(-12+12=0\\)"
+                },
+                {
+                  "explain": "So \\(P'(-3)=0\\). Together with \\(P(-3)=0\\), the graph touches the \\(x\\)-axis at \\(x=-3\\) (a double root), so \\((x+3)^2\\) is a factor.",
+                  "work": "\\(P(-3)=0\\\\ \\text{and}\\\\ P'(-3)=0\\\\ \\Rightarrow\\\\ (x+3)^2\\\\ \\text{is a factor}\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "A double root satisfies both \\(P(a)=0\\) and \\(P'(a)=0\\)."
+                }
+              ],
+              "answer": "\\(P'(x)=6x^2+22x+12,\\\\ P'(-3)=0\\)",
+              "solution": "\\(P'(x)=6x^2+22x+12,\\\\ P'(-3)=0\\)",
+              "manual": true
+            },
+            {
+              "id": "moriah2021-e1-q11a-iii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Hence express \\(2x^3+11x^2+12x-9\\) as the product of 3 linear factors.",
+              "hint": "A repeated factor means a double root. Use the two results above, then find the last factor by matching the constant term.",
+              "steps": [
+                {
+                  "explain": "Use the two results from the earlier parts. \\(P(-3)=0\\) means \\((x+3)\\) is a factor. \\(P'(-3)=0\\) means it is a repeated factor, so \\((x+3)^2\\) divides \\(P(x)\\).",
+                  "work": "\\(P(x)=(x+3)^2(2x+k)\\)\n\\(\\text{(the degree is 3 and the leading coefficient is 2)}\\)"
+                },
+                {
+                  "explain": "Expand the front part: \\((x+3)^2=x^2+6x+9\\).",
+                  "work": "\\(P(x)=(x^2+6x+9)(2x+k)\\)"
+                },
+                {
+                  "explain": "Find \\(k\\) by comparing the constant terms (the numbers with no \\(x\\)): on the left \\(-9\\), on the right \\(9\\times k\\).",
+                  "work": "\\(9k=-9\\)\n\\(k=-1\\)"
+                },
+                {
+                  "explain": "So the third factor is \\((2x-1)\\).",
+                  "work": "\\(P(x)=(x+3)^2(2x-1)=(x+3)(x+3)(2x-1)\\)"
+                },
+                {
+                  "explain": "Check by expanding.",
+                  "work": "\\((x^2+6x+9)(2x-1)=2x^3-x^2+12x^2-6x+18x-9\\)\n\\(=2x^3+11x^2+12x-9\\\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A has \\((2x+1)\\): the constant term would be \\(+9\\), not \\(-9\\).\nB has the factors \\((x+3)(x-3)\\): it has only one factor \\((x+3)\\), but \\(P'(-3)=0\\) says it is repeated.\nD uses \\((x-3)\\): that gives a root at \\(x=+3\\), but \\(P(3)\\ne0\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "The repeated factor comes from \\(P(-3)=0\\) and \\(P'(-3)=0\\)."
+                }
+              ],
+              "options": [
+                "\\((x+3)(x+3)(2x+1)\\)",
+                "\\((x+3)(x-3)(2x-1)\\)",
+                "\\((x+3)(x+3)(2x-1)\\)",
+                "\\((x-3)(x-3)(2x-1)\\)"
+              ],
+              "answer": 2,
+              "solution": "\\((x+3)(x+3)(2x-1)\\)"
+            }
+          ],
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "11a"
+          }
         }
       ]
     },
@@ -5907,6 +6050,155 @@
           ],
           "answer": 0,
           "solution": "9"
+        },
+        {
+          "id": "moriah2021-e1-q12e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The roots of \\(x^3-2x^2+5x+1=0\\) are \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\).",
+          "parts": [
+            {
+              "id": "moriah2021-e1-q12e-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the value of \\(5\\alpha+5\\beta+5\\gamma\\).",
+              "hint": "Factorise the 5 out of the expression first, then use the formula for the sum of the roots of a cubic.",
+              "steps": [
+                {
+                  "explain": "Take out the common factor 5.",
+                  "work": "\\(5\\alpha+5\\beta+5\\gamma=5(\\alpha+\\beta+\\gamma)\\)"
+                },
+                {
+                  "explain": "For \\(ax^3+bx^2+cx+d=0\\) the sum of the roots is \\(-\\dfrac{b}{a}\\). Here \\(a=1\\) and \\(b=-2\\).",
+                  "work": "\\(\\alpha+\\beta+\\gamma=-\\dfrac{-2}{1}=2\\)"
+                },
+                {
+                  "explain": "Multiply by 5.",
+                  "work": "\\(5(\\alpha+\\beta+\\gamma)=5\\times2=10\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(2\\) is just the sum of the roots: forgot the factor 5.\nB \\(-10\\) uses \\(\\alpha+\\beta+\\gamma=-2\\) (forgot the minus in \\(-\\dfrac{b}{a}\\)).\nD \\(25\\) is \\(5\\times5\\) (\\(5\\) is the coefficient of \\(x\\), which gives \\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha\\), not the sum)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find the value",
+                  "note": "Sum of the roots of a cubic: \\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}\\)."
+                }
+              ],
+              "options": [
+                "\\(2\\)",
+                "\\(-10\\)",
+                "\\(10\\)",
+                "\\(25\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(10\\)"
+            },
+            {
+              "id": "moriah2021-e1-q12e-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the value of \\(\\alpha^2\\beta\\gamma+\\alpha\\beta^2\\gamma+\\alpha\\beta\\gamma^2\\).",
+              "hint": "Each term contains \\(\\alpha\\beta\\gamma\\). Factorise it out and use the results for the sum and the product of the roots.",
+              "steps": [
+                {
+                  "explain": "Take out the common factor \\(\\alpha\\beta\\gamma\\) from all three terms.",
+                  "work": "\\(\\alpha^2\\beta\\gamma+\\alpha\\beta^2\\gamma+\\alpha\\beta\\gamma^2=\\alpha\\beta\\gamma(\\alpha+\\beta+\\gamma)\\)"
+                },
+                {
+                  "explain": "The product of the roots of a cubic is \\(-\\dfrac{d}{a}\\) with \\(d=1\\).",
+                  "work": "\\(\\alpha\\beta\\gamma=-\\dfrac{1}{1}=-1\\)"
+                },
+                {
+                  "explain": "The sum of the roots is \\(2\\) (from the earlier part).",
+                  "work": "\\(\\alpha+\\beta+\\gamma=2\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\alpha\\beta\\gamma(\\alpha+\\beta+\\gamma)=(-1)(2)=-2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(2\\) uses \\(\\alpha\\beta\\gamma=+1\\): for a cubic the product of the roots is \\(-\\dfrac{d}{a}\\), with a minus sign.\nB \\(10\\) is \\((\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)(\\alpha+\\beta+\\gamma)=5\\times2\\): that is a different product.\nD \\(-10\\) is \\(-5\\times2\\), mixing up the roles of the coefficients."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find the value",
+                  "note": "Factorise: \\(\\alpha\\beta\\gamma(\\alpha+\\beta+\\gamma)\\)."
+                }
+              ],
+              "options": [
+                "\\(2\\)",
+                "\\(10\\)",
+                "\\(-2\\)",
+                "\\(-10\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(-2\\)"
+            },
+            {
+              "id": "moriah2021-e1-q12e-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the value of \\(\\alpha^2+\\beta^2+\\gamma^2\\).",
+              "hint": "You cannot read this directly from the coefficients. Square the sum of the roots, \\((\\alpha+\\beta+\\gamma)^2\\), and see how the squares and the pair products appear.",
+              "steps": [
+                {
+                  "explain": "Expand the square of the sum.",
+                  "work": "\\((\\alpha+\\beta+\\gamma)^2=\\alpha^2+\\beta^2+\\gamma^2+2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)\\)"
+                },
+                {
+                  "explain": "Rearrange to isolate the sum of squares.",
+                  "work": "\\(\\alpha^2+\\beta^2+\\gamma^2=(\\alpha+\\beta+\\gamma)^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)\\)"
+                },
+                {
+                  "explain": "Use the sum of the roots \\(2\\) and the sum of the products of pairs \\(\\dfrac{c}{a}=5\\).",
+                  "work": "\\(\\alpha+\\beta+\\gamma=2\\)\n\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=\\dfrac{5}{1}=5\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(2^2-2(5)=4-10=-6\\)"
+                },
+                {
+                  "explain": "A sum of squares is negative, so the cubic has complex roots (a real graph of the cubic crosses the axis only once). This is not a contradiction: the roots are not all real.",
+                  "work": "\\(\\alpha^2+\\beta^2+\\gamma^2=-6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(14\\) is \\(4+10\\): the \\(-2(\\ldots)\\) was added instead of subtracted.\nB \\(4\\) is just \\((\\alpha+\\beta+\\gamma)^2\\): the \\(2\\sum\\alpha\\beta\\) term was forgotten.\nD \\(6\\) has the wrong sign: \\(4-10\\) is negative."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find the value",
+                  "note": "Sum of squares: \\((\\alpha+\\beta+\\gamma)^2-2\\sum\\alpha\\beta\\)."
+                }
+              ],
+              "options": [
+                "\\(14\\)",
+                "\\(4\\)",
+                "\\(-6\\)",
+                "\\(6\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(-6\\)"
+            }
+          ],
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "12e"
+          }
         }
       ]
     }

@@ -3461,6 +3461,110 @@
           ],
           "answer": 0,
           "solution": "\\(-\\dfrac{16}{3}\\)"
+        },
+        {
+          "id": "moriah2021-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following is a primitive of \\(\\dfrac{4}{\\sqrt{1-4x^2}}\\)?",
+          "hint": "Compare the denominator with the standard form \\(\\sqrt{1-u^2}\\). What is \\(u\\) here? Then remember that integrating with respect to \\(x\\) changes the answer by the factor \\(\\dfrac{1}{u'}\\).",
+          "steps": [
+            {
+              "explain": "Write the denominator in the form \\(\\sqrt{1-u^2}\\): \\(4x^2=(2x)^2\\), so \\(u=2x\\).",
+              "work": "\\(\\dfrac{4}{\\sqrt{1-4x^2}}=\\dfrac{4}{\\sqrt{1-(2x)^2}}\\)"
+            },
+            {
+              "explain": "Recall the standard result: \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{1-u^2}}\\,du=\\sin^{-1}u+C\\). For a linear inside, \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{1-(ax)^2}}\\,dx=\\dfrac{1}{a}\\sin^{-1}(ax)+C\\) (the \\(\\dfrac{1}{a}\\) cancels the chain-rule factor \\(a\\)).",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "Keep the constant 4 in front and integrate.",
+              "work": "\\(\\displaystyle\\int\\dfrac{4}{\\sqrt{1-(2x)^2}}\\,dx=4\\times\\dfrac{1}{2}\\sin^{-1}(2x)+C=2\\sin^{-1}(2x)+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: the derivative of \\(\\sin^{-1}(2x)\\) is \\(\\dfrac{2}{\\sqrt{1-(2x)^2}}\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left[2\\sin^{-1}(2x)\\right]=2\\times\\dfrac{2}{\\sqrt{1-4x^2}}=\\dfrac{4}{\\sqrt{1-4x^2}}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "D \\(\\sin^{-1}(2x)\\) has differentiated to \\(\\dfrac{2}{\\sqrt{1-4x^2}}\\): it forgets that the constant 4 must be kept.\nB and C use \\(\\sin^{-1}\\dfrac{x}{2}\\): that is the primitive of \\(\\dfrac{1}{\\sqrt{4-x^2}}\\), which has \\(4-x^2\\), not \\(1-4x^2\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "A primitive is an antiderivative: differentiate each option to check."
+            }
+          ],
+          "options": [
+            "\\(2\\sin^{-1}(2x)+C\\)",
+            "\\(2\\sin^{-1}\\left(\\dfrac{x}{2}\\right)+C\\)",
+            "\\(\\sin^{-1}\\dfrac{x}{2}+C\\)",
+            "\\(\\sin^{-1}(2x)+C\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(2\\sin^{-1}(2x)+C\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "4"
+          }
+        },
+        {
+          "id": "moriah2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Use the substitution \\(u=3+e^x\\) to find the exact value of \\(\\displaystyle\\int_0^{\\ln6}\\dfrac{e^x}{\\sqrt{3+e^x}}\\,dx\\).",
+          "hint": "Differentiate the substitution to replace \\(e^x\\\\,dx\\), change the limits to values of \\(u\\), then integrate the power of \\(u\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(u=3+e^x\\)\n\\(\\dfrac{du}{dx}=e^x\\\\ \\Rightarrow\\\\ du=e^x\\\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits (they are \\(x\\)-values, so convert them to \\(u\\)-values).",
+              "work": "\\(x=0:\\\\ u=3+e^0=4\\)\n\\(x=\\ln6:\\\\ u=3+e^{\\ln6}=3+6=9\\)"
+            },
+            {
+              "explain": "Rewrite the integral. The numerator \\(e^x\\\\,dx\\) becomes \\(du\\) and the root becomes \\(\\sqrt{u}\\).",
+              "work": "\\(\\displaystyle\\int_4^9\\dfrac{1}{\\sqrt{u}}\\,du=\\int_4^9u^{-\\frac{1}{2}}\\,du\\)"
+            },
+            {
+              "explain": "Integrate: add 1 to the power and divide by the new power (\\(-\\dfrac{1}{2}+1=\\dfrac{1}{2}\\)).",
+              "work": "\\(\\left[u^{\\frac{1}{2}}\\div\\dfrac{1}{2}\\right]_4^9=\\left[2\\sqrt{u}\\right]_4^9\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(=2\\sqrt{9}-2\\sqrt{4}=2(3)-2(2)=6-4=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(1\\) integrates to \\(\\sqrt{u}\\) instead of \\(2\\sqrt{u}\\): the \\(1\\div\\dfrac{1}{2}=2\\) was forgotten.\nB \\(\\dfrac{38}{3}\\) integrates \\(u^{\\frac{1}{2}}\\) (a power that is too high by 1) instead of \\(u^{-\\frac{1}{2}}\\).\nC takes the lower limit as \\(u=3\\): \\(3+e^0=4\\), not \\(3\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Substitute: \\(du=e^x\\\\,dx\\), limits \\(4\\) and \\(9\\)."
+            }
+          ],
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{38}{3}\\)",
+            "\\(2\\left(3-\\sqrt{3}\\right)\\)",
+            "\\(2\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(2\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "13b"
+          }
         }
       ]
     },
@@ -6219,6 +6323,110 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{2\\sqrt{2}}{15}\\)"
+        },
+        {
+          "id": "moriah2021-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which expression would be the correct answer to \\(\\displaystyle\\int\\sin(5x)\\sin(3x)\\,dx\\)?",
+          "hint": "You cannot integrate a product of two sines directly. Use the product-to-sum formula from the reference sheet to turn it into a difference of two cosines, then integrate each one.",
+          "steps": [
+            {
+              "explain": "Use the product-to-sum formula for two sines: \\(\\sin A\\sin B=\\dfrac{1}{2}\\left[\\cos(A-B)-\\cos(A+B)\\right]\\). Here \\(A=5x\\) and \\(B=3x\\).",
+              "work": "\\(A-B=2x,\\qquad A+B=8x\\)\n\\(\\sin5x\\sin3x=\\dfrac{1}{2}\\left[\\cos2x-\\cos8x\\right]\\)"
+            },
+            {
+              "explain": "Integrate each cosine: \\(\\displaystyle\\int\\cos nx\\,dx=\\dfrac{\\sin nx}{n}\\).",
+              "work": "\\(\\displaystyle\\int\\dfrac{1}{2}\\left[\\cos2x-\\cos8x\\right]dx=\\dfrac{1}{2}\\left[\\dfrac{\\sin2x}{2}-\\dfrac{\\sin8x}{8}\\right]+C\\)"
+            },
+            {
+              "explain": "Multiply the \\(\\dfrac{1}{2}\\) through the bracket.",
+              "work": "\\(=\\dfrac{1}{4}\\sin2x-\\dfrac{1}{16}\\sin8x+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[\\dfrac{1}{4}\\sin2x-\\dfrac{1}{16}\\sin8x\\right]=\\dfrac{1}{2}\\cos2x-\\dfrac{1}{2}\\cos8x\\) ✓.",
+              "work": "\\(\\dfrac{1}{2}(\\cos2x-\\cos8x)=\\sin5x\\sin3x\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B integrate cosines to cosines: the integral of \\(\\cos nx\\) is a SINE, not a cosine.\nC has the wrong sign: the formula for \\(\\sin A\\sin B\\) is a DIFFERENCE of cosines, \\(\\cos(A-B)-\\cos(A+B)\\), so the two terms are subtracted."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "correct answer",
+              "note": "Product-to-sum first: \\(\\sin A\\sin B=\\dfrac{1}{2}[\\cos(A-B)-\\cos(A+B)]\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{4}\\cos(2x)+\\dfrac{1}{16}\\cos(8x)+C\\)",
+            "\\(\\dfrac{1}{4}\\cos(2x)-\\dfrac{1}{16}\\cos(8x)+C\\)",
+            "\\(\\dfrac{1}{4}\\sin(2x)+\\dfrac{1}{16}\\sin(8x)+C\\)",
+            "\\(\\dfrac{1}{4}\\sin(2x)-\\dfrac{1}{16}\\sin(8x)+C\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\dfrac{1}{4}\\sin(2x)-\\dfrac{1}{16}\\sin(8x)+C\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "7"
+          }
+        },
+        {
+          "id": "moriah2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^2 2x\\,dx\\).",
+          "hint": "You cannot integrate \\(\\cos^2 2x\\) directly. Use the double-angle identity to write \\(\\cos^2 2x\\) in terms of \\(\\cos4x\\).",
+          "steps": [
+            {
+              "explain": "Use \\(\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}{2}\\) with \\(\\theta=2x\\).",
+              "work": "\\(\\cos^2 2x=\\dfrac{1+\\cos4x}{2}\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{1+\\cos4x}{2}\\,dx=\\dfrac{1}{2}\\int_0^{\\frac{\\pi}{2}}(1+\\cos4x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int1\\,dx=x\\) and \\(\\int\\cos4x\\,dx=\\dfrac{\\sin4x}{4}\\).",
+              "work": "\\(=\\dfrac{1}{2}\\left[x+\\dfrac{\\sin4x}{4}\\right]_0^{\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(=\\dfrac{1}{2}\\left[\\left(\\dfrac{\\pi}{2}+\\dfrac{\\sin2\\pi}{4}\\right)-\\left(0+\\dfrac{\\sin0}{4}\\right)\\right]\\)"
+            },
+            {
+              "explain": "Use \\(\\sin2\\pi=0\\) and \\(\\sin0=0\\).",
+              "work": "\\(=\\dfrac{1}{2}\\times\\dfrac{\\pi}{2}=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(\\dfrac{\\pi}{2}\\) forgets the factor \\(\\dfrac{1}{2}\\) from the identity.\nC \\(\\dfrac{\\pi}{8}\\) halves twice: the identity gives only one \\(\\dfrac{1}{2}\\).\nD \\(\\dfrac{1}{2}\\) treats the integral as \\(\\int\\cos4x\\) only and forgets the \\(1\\) in \\(1+\\cos4x\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Reduce the power with \\(\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}{2}\\) first."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{8}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{\\pi}{4}\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "12c"
+          }
         }
       ]
     }

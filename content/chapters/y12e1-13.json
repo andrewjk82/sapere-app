@@ -1781,6 +1781,158 @@
           ],
           "answer": 1,
           "solution": "\\(\\dfrac{6}{17}\\ \\text{ms}^{-1}\\)"
+        },
+        {
+          "id": "moriah2021-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Spherical balloons are being inflated for a party. Empty balloons are being inflated so that the volume increases at a rate of \\(8\\ \\text{cm}^3\\text{s}^{-1}\\).",
+          "parts": [
+            {
+              "id": "moriah2021-e1-q14c-i",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "By finding \\(\\dfrac{dr}{dt}\\) in terms of \\(r\\), or otherwise, show that the radius at time \\(t\\) is given by \\(r=\\sqrt[3]{\\dfrac{6t}{\\pi}}\\).",
+              "hint": "Write the volume of a sphere and use the chain rule to connect \\(\\dfrac{dV}{dt}\\) with \\(\\dfrac{dr}{dt}\\). Then integrate with respect to \\(t\\) and use the fact that an empty balloon has radius 0 at \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Write the formula for the volume of a sphere.",
+                  "work": "\\(V=\\dfrac{4}{3}\\pi r^3\\)"
+                },
+                {
+                  "explain": "Differentiate with respect to \\(r\\).",
+                  "work": "\\(\\dfrac{dV}{dr}=4\\pi r^2\\)"
+                },
+                {
+                  "explain": "Connect the rates with the chain rule: \\(\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\times\\dfrac{dr}{dt}\\). We are given \\(\\dfrac{dV}{dt}=8\\).",
+                  "work": "\\(8=4\\pi r^2\\times\\dfrac{dr}{dt}\\)"
+                },
+                {
+                  "explain": "Solve for \\(\\dfrac{dr}{dt}\\).",
+                  "work": "\\(\\dfrac{dr}{dt}=\\dfrac{8}{4\\pi r^2}=\\dfrac{2}{\\pi r^2}\\)"
+                },
+                {
+                  "explain": "Separate the variables and integrate both sides.",
+                  "work": "\\(r^2\\,dr=\\dfrac{2}{\\pi}\\,dt\\)\n\\(\\dfrac{r^3}{3}=\\dfrac{2t}{\\pi}+c\\)"
+                },
+                {
+                  "explain": "The balloon is empty at the start: \\(r=0\\) when \\(t=0\\). Substitute to find \\(c\\).",
+                  "work": "\\(0=0+c\\ \\Rightarrow\\ c=0\\)"
+                },
+                {
+                  "explain": "Multiply by 3 and take the cube root.",
+                  "work": "\\(r^3=\\dfrac{6t}{\\pi}\\)\n\\(r=\\sqrt[3]{\\dfrac{6t}{\\pi}}\\ \\checkmark\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Chain rule: \\(\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}\\), then integrate with \\(r=0\\) at \\(t=0\\)."
+                }
+              ],
+              "answer": "From \\(\\dfrac{dr}{dt}=\\dfrac{2}{\\pi r^2}\\), integrating gives \\(r^3=\\dfrac{6t}{\\pi}\\).",
+              "solution": "From \\(\\dfrac{dr}{dt}=\\dfrac{2}{\\pi r^2}\\), integrating gives \\(r^3=\\dfrac{6t}{\\pi}\\).",
+              "manual": true
+            },
+            {
+              "id": "moriah2021-e1-q14c-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the rate of increase of the surface area after \\(4\\) seconds.",
+              "hint": "The surface area of a sphere is \\(S=4\\pi r^2\\). Use the chain rule to get \\(\\dfrac{dS}{dt}\\) in terms of \\(r\\) and \\(\\dfrac{dr}{dt}\\) (found in the previous part), then find \\(r\\) at \\(t=4\\).",
+              "steps": [
+                {
+                  "explain": "Write the surface area of a sphere and differentiate with respect to \\(r\\).",
+                  "work": "\\(S=4\\pi r^2\\)\n\\(\\dfrac{dS}{dr}=8\\pi r\\)"
+                },
+                {
+                  "explain": "Use the chain rule with \\(\\dfrac{dr}{dt}=\\dfrac{2}{\\pi r^2}\\) from the previous part.",
+                  "work": "\\(\\dfrac{dS}{dt}=\\dfrac{dS}{dr}\\times\\dfrac{dr}{dt}=8\\pi r\\times\\dfrac{2}{\\pi r^2}=\\dfrac{16}{r}\\)"
+                },
+                {
+                  "explain": "Find the radius at \\(t=4\\) using \\(r=\\sqrt[3]{\\dfrac{6t}{\\pi}}\\).",
+                  "work": "\\(r=\\sqrt[3]{\\dfrac{24}{\\pi}}=\\sqrt[3]{7.6394}=1.9695\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Substitute into \\(\\dfrac{dS}{dt}\\).",
+                  "work": "\\(\\dfrac{dS}{dt}=\\dfrac{16}{1.9695}=8.12\\ \\text{cm}^2\\text{s}^{-1}\\ \\text{(2 d.p.)}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(16\\) is \\(\\dfrac{16}{r}\\) with \\(r=1\\): the radius at 4 s is about 2 cm, not 1.\nB \\(4.06\\) is \\(\\dfrac{8}{r}\\): the \\(16\\) came from \\(8\\pi\\times\\dfrac{2}{\\pi}\\), not \\(8\\).\nC \\(1.97\\) is the radius itself, not the rate."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "rate of increase",
+                  "note": "Related rates: \\(\\dfrac{dS}{dt}=\\dfrac{dS}{dr}\\times\\dfrac{dr}{dt}=\\dfrac{16}{r}\\)."
+                }
+              ],
+              "options": [
+                "\\(16.00\\ \\text{cm}^2\\text{s}^{-1}\\)",
+                "\\(4.06\\ \\text{cm}^2\\text{s}^{-1}\\)",
+                "\\(1.97\\ \\text{cm}^2\\text{s}^{-1}\\)",
+                "\\(8.12\\ \\text{cm}^2\\text{s}^{-1}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(8.12\\ \\text{cm}^2\\text{s}^{-1}\\)"
+            },
+            {
+              "id": "moriah2021-e1-q14c-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "The balloon will burst when the surface area reaches \\(3000\\ \\text{cm}^2\\). After how many seconds should inflation stop?",
+              "hint": "First find the radius when \\(S=3000\\). Then use \\(r^3=\\dfrac{6t}{\\pi}\\) to find the time. Be careful with the units and the order of the calculation.",
+              "steps": [
+                {
+                  "explain": "Find the radius when the surface area is \\(3000\\).",
+                  "work": "\\(4\\pi r^2=3000\\)\n\\(r^2=\\dfrac{750}{\\pi}=238.73\\)\n\\(r=15.451\\\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Use \\(r^3=\\dfrac{6t}{\\pi}\\) and make \\(t\\) the subject.",
+                  "work": "\\(t=\\dfrac{\\pi r^3}{6}\\)"
+                },
+                {
+                  "explain": "Substitute \\(r=15.451\\) (keep the exact value in your calculator).",
+                  "work": "\\(t=\\dfrac{\\pi\\times15.451^3}{6}=\\dfrac{\\pi\\times3688.7}{6}=1931.3\\)"
+                },
+                {
+                  "explain": "So inflation should stop after about 1931 seconds (about 32 minutes).",
+                  "work": "\\(t\\approx1931\\ \\text{seconds}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A \\(375\\) is \\(\\dfrac{3000}{8}\\): it treats the surface area as if it were the volume.\nB \\(965\\) is about half: it uses the formula for a hemisphere, \\(V=\\dfrac{2}{3}\\pi r^3\\).\nD \\(15\\) is the radius (\\(15.45\\) cm), not the time."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "how many seconds",
+                  "note": "Radius first from \\(4\\pi r^2=3000\\), then time from \\(t=\\dfrac{\\pi r^3}{6}\\)."
+                }
+              ],
+              "options": [
+                "\\(375\\ \\text{s}\\)",
+                "\\(965\\ \\text{s}\\)",
+                "\\(1931\\ \\text{s}\\)",
+                "\\(15\\ \\text{s}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(1931\\ \\text{s}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "14c"
+          }
         }
       ]
     },
@@ -3661,6 +3813,67 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{64\\pi}{5}\\ \\text{cm}^3\\)"
+        },
+        {
+          "id": "moriah2021-e1-q14b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Find the volume of the solid of revolution formed when the graph of \\(y=\\sqrt{\\dfrac{1+2x}{1+x^2}}\\) is rotated around the \\(x\\)-axis over the interval \\([0,1]\\).",
+          "hint": "Use \\(V=\\pi\\int y^2\\,dx\\). Squaring removes the square root. Then split the fraction into two integrals, one of the form \\(\\dfrac{1}{1+x^2}\\) and one of the form \\(\\dfrac{f'(x)}{f(x)}\\).",
+          "steps": [
+            {
+              "explain": "Use the formula for a volume of revolution about the \\(x\\)-axis.",
+              "work": "\\(V=\\pi\\int_0^1y^2\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"115.0\" x2=\"314.4\" y2=\"115.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,115.0 313.0,117.8 313.0,112.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"223.5\" x2=\"50.0\" y2=\"12.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,6.5 52.8,13.5 47.2,13.5\" fill=\"#475569\"/><text x=\"316.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"61.0\" y=\"15.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"150.0\" y1=\"112.0\" x2=\"150.0\" y2=\"118.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><line x1=\"250.0\" y1=\"112.0\" x2=\"250.0\" y2=\"118.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"47.0\" y1=\"53.0\" x2=\"53.0\" y2=\"53.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"57.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polygon points=\"50.0,115.0 50.0,53.0 52.0,52.4 54.0,51.8 56.0,51.2 58.0,50.6 60.0,50.1 62.0,49.5 64.0,49.0 66.0,48.4 68.0,47.9 70.0,47.4 72.0,46.9 74.0,46.5 76.0,46.0 78.0,45.5 80.0,45.1 82.0,44.7 84.0,44.2 86.0,43.8 88.0,43.4 90.0,43.1 92.0,42.7 94.0,42.3 96.0,42.0 98.0,41.7 100.0,41.3 102.0,41.0 104.0,40.7 106.0,40.4 108.0,40.2 110.0,39.9 112.0,39.6 114.0,39.4 116.0,39.1 118.0,38.9 120.0,38.7 122.0,38.5 124.0,38.3 126.0,38.1 128.0,37.9 130.0,37.8 132.0,37.6 134.0,37.5 136.0,37.3 138.0,37.2 140.0,37.1 142.0,37.0 144.0,36.8 146.0,36.7 148.0,36.7 150.0,36.6 152.0,36.5 154.0,36.4 156.0,36.4 158.0,36.3 160.0,36.3 162.0,36.2 164.0,36.2 166.0,36.2 168.0,36.2 170.0,36.1 172.0,36.1 174.0,36.1 176.0,36.1 178.0,36.1 180.0,36.2 182.0,36.2 184.0,36.2 186.0,36.2 188.0,36.3 190.0,36.3 192.0,36.4 194.0,36.4 196.0,36.5 198.0,36.5 200.0,36.6 202.0,36.6 204.0,36.7 206.0,36.8 208.0,36.9 210.0,36.9 212.0,37.0 214.0,37.1 216.0,37.2 218.0,37.3 220.0,37.4 222.0,37.5 224.0,37.6 226.0,37.7 228.0,37.8 230.0,37.9 232.0,38.0 234.0,38.1 236.0,38.2 238.0,38.3 240.0,38.5 242.0,38.6 244.0,38.7 246.0,38.8 248.0,38.9 250.0,39.1 250.0,115.0\" fill=\"#2563eb\" fill-opacity=\"0.22\"/><polyline points=\"50.0,53.0 51.0,52.7 52.0,52.4 53.0,52.1 54.0,51.8 55.0,51.5 56.0,51.2 57.0,50.9 58.0,50.6 59.0,50.3 60.0,50.1 61.0,49.8 62.0,49.5 63.0,49.2 64.0,49.0 65.0,48.7 66.0,48.4 67.0,48.2 68.0,47.9 69.0,47.7 70.0,47.4 71.0,47.2 72.0,46.9 73.0,46.7 74.0,46.5 75.0,46.2 76.0,46.0 77.0,45.8 78.0,45.5 79.0,45.3 80.0,45.1 81.0,44.9 82.0,44.7 83.0,44.5 84.0,44.2 85.0,44.0 86.0,43.8 87.0,43.6 88.0,43.4 89.0,43.3 90.0,43.1 91.0,42.9 92.0,42.7 93.0,42.5 94.0,42.3 95.0,42.2 96.0,42.0 97.0,41.8 98.0,41.7 99.0,41.5 100.0,41.3 101.0,41.2 102.0,41.0 103.0,40.9 104.0,40.7 105.0,40.6 106.0,40.4 107.0,40.3 108.0,40.2 109.0,40.0 110.0,39.9 111.0,39.8 112.0,39.6 113.0,39.5 114.0,39.4 115.0,39.3 116.0,39.1 117.0,39.0 118.0,38.9 119.0,38.8 120.0,38.7 121.0,38.6 122.0,38.5 123.0,38.4 124.0,38.3 125.0,38.2 126.0,38.1 127.0,38.0 128.0,37.9 129.0,37.9 130.0,37.8 131.0,37.7 132.0,37.6 133.0,37.5 134.0,37.5 135.0,37.4 136.0,37.3 137.0,37.3 138.0,37.2 139.0,37.1 140.0,37.1 141.0,37.0 142.0,37.0 143.0,36.9 144.0,36.8 145.0,36.8 146.0,36.7 147.0,36.7 148.0,36.7 149.0,36.6 150.0,36.6 151.0,36.5 152.0,36.5 153.0,36.5 154.0,36.4 155.0,36.4 156.0,36.4 157.0,36.3 158.0,36.3 159.0,36.3 160.0,36.3 161.0,36.3 162.0,36.2 163.0,36.2 164.0,36.2 165.0,36.2 166.0,36.2 167.0,36.2 168.0,36.2 169.0,36.2 170.0,36.1 171.0,36.1 172.0,36.1 173.0,36.1 174.0,36.1 175.0,36.1 176.0,36.1 177.0,36.1 178.0,36.1 179.0,36.2 180.0,36.2 181.0,36.2 182.0,36.2 183.0,36.2 184.0,36.2 185.0,36.2 186.0,36.2 187.0,36.3 188.0,36.3 189.0,36.3 190.0,36.3 191.0,36.3 192.0,36.4 193.0,36.4 194.0,36.4 195.0,36.4 196.0,36.5 197.0,36.5 198.0,36.5 199.0,36.5 200.0,36.6 201.0,36.6 202.0,36.6 203.0,36.7 204.0,36.7 205.0,36.7 206.0,36.8 207.0,36.8 208.0,36.9 209.0,36.9 210.0,36.9 211.0,37.0 212.0,37.0 213.0,37.1 214.0,37.1 215.0,37.1 216.0,37.2 217.0,37.2 218.0,37.3 219.0,37.3 220.0,37.4 221.0,37.4 222.0,37.5 223.0,37.5 224.0,37.6 225.0,37.6 226.0,37.7 227.0,37.7 228.0,37.8 229.0,37.8 230.0,37.9 231.0,37.9 232.0,38.0 233.0,38.1 234.0,38.1 235.0,38.2 236.0,38.2 237.0,38.3 238.0,38.3 239.0,38.4 240.0,38.5 241.0,38.5 242.0,38.6 243.0,38.6 244.0,38.7 245.0,38.8 246.0,38.8 247.0,38.9 248.0,38.9 249.0,39.0 250.0,39.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"50.0,177.0 51.0,177.3 52.0,177.6 53.0,177.9 54.0,178.2 55.0,178.5 56.0,178.8 57.0,179.1 58.0,179.4 59.0,179.7 60.0,179.9 61.0,180.2 62.0,180.5 63.0,180.8 64.0,181.0 65.0,181.3 66.0,181.6 67.0,181.8 68.0,182.1 69.0,182.3 70.0,182.6 71.0,182.8 72.0,183.1 73.0,183.3 74.0,183.5 75.0,183.8 76.0,184.0 77.0,184.2 78.0,184.5 79.0,184.7 80.0,184.9 81.0,185.1 82.0,185.3 83.0,185.5 84.0,185.8 85.0,186.0 86.0,186.2 87.0,186.4 88.0,186.6 89.0,186.7 90.0,186.9 91.0,187.1 92.0,187.3 93.0,187.5 94.0,187.7 95.0,187.8 96.0,188.0 97.0,188.2 98.0,188.3 99.0,188.5 100.0,188.7 101.0,188.8 102.0,189.0 103.0,189.1 104.0,189.3 105.0,189.4 106.0,189.6 107.0,189.7 108.0,189.8 109.0,190.0 110.0,190.1 111.0,190.2 112.0,190.4 113.0,190.5 114.0,190.6 115.0,190.7 116.0,190.9 117.0,191.0 118.0,191.1 119.0,191.2 120.0,191.3 121.0,191.4 122.0,191.5 123.0,191.6 124.0,191.7 125.0,191.8 126.0,191.9 127.0,192.0 128.0,192.1 129.0,192.1 130.0,192.2 131.0,192.3 132.0,192.4 133.0,192.5 134.0,192.5 135.0,192.6 136.0,192.7 137.0,192.7 138.0,192.8 139.0,192.9 140.0,192.9 141.0,193.0 142.0,193.0 143.0,193.1 144.0,193.2 145.0,193.2 146.0,193.3 147.0,193.3 148.0,193.3 149.0,193.4 150.0,193.4 151.0,193.5 152.0,193.5 153.0,193.5 154.0,193.6 155.0,193.6 156.0,193.6 157.0,193.7 158.0,193.7 159.0,193.7 160.0,193.7 161.0,193.7 162.0,193.8 163.0,193.8 164.0,193.8 165.0,193.8 166.0,193.8 167.0,193.8 168.0,193.8 169.0,193.8 170.0,193.9 171.0,193.9 172.0,193.9 173.0,193.9 174.0,193.9 175.0,193.9 176.0,193.9 177.0,193.9 178.0,193.9 179.0,193.8 180.0,193.8 181.0,193.8 182.0,193.8 183.0,193.8 184.0,193.8 185.0,193.8 186.0,193.8 187.0,193.7 188.0,193.7 189.0,193.7 190.0,193.7 191.0,193.7 192.0,193.6 193.0,193.6 194.0,193.6 195.0,193.6 196.0,193.5 197.0,193.5 198.0,193.5 199.0,193.5 200.0,193.4 201.0,193.4 202.0,193.4 203.0,193.3 204.0,193.3 205.0,193.3 206.0,193.2 207.0,193.2 208.0,193.1 209.0,193.1 210.0,193.1 211.0,193.0 212.0,193.0 213.0,192.9 214.0,192.9 215.0,192.9 216.0,192.8 217.0,192.8 218.0,192.7 219.0,192.7 220.0,192.6 221.0,192.6 222.0,192.5 223.0,192.5 224.0,192.4 225.0,192.4 226.0,192.3 227.0,192.3 228.0,192.2 229.0,192.2 230.0,192.1 231.0,192.1 232.0,192.0 233.0,191.9 234.0,191.9 235.0,191.8 236.0,191.8 237.0,191.7 238.0,191.7 239.0,191.6 240.0,191.5 241.0,191.5 242.0,191.4 243.0,191.4 244.0,191.3 245.0,191.2 246.0,191.2 247.0,191.1 248.0,191.1 249.0,191.0 250.0,190.9\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><ellipse cx=\"250.0\" cy=\"115.0\" rx=\"9\" ry=\"75.9\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"250.0\" y1=\"115.0\" x2=\"250.0\" y2=\"39.1\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Square the function: the square root disappears.",
+              "work": "\\(y^2=\\dfrac{1+2x}{1+x^2}\\)\n\\(V=\\pi\\int_0^1\\dfrac{1+2x}{1+x^2}\\,dx\\)"
+            },
+            {
+              "explain": "Split the numerator into two separate fractions.",
+              "work": "\\(V=\\pi\\int_0^1\\left(\\dfrac{1}{1+x^2}+\\dfrac{2x}{1+x^2}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate each piece. The first is the standard form for \\(\\tan^{-1}x\\). The second has numerator \\(2x\\) = the derivative of the denominator \\(1+x^2\\), so it gives \\(\\ln(1+x^2)\\).",
+              "work": "\\(\\displaystyle\\int\\dfrac{1}{1+x^2}\\,dx=\\tan^{-1}x\\)\n\\(\\displaystyle\\int\\dfrac{2x}{1+x^2}\\,dx=\\ln(1+x^2)\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(V=\\pi\\left[\\tan^{-1}x+\\ln(1+x^2)\\right]_0^1\\)\n\\(=\\pi\\left[\\left(\\tan^{-1}1+\\ln2\\right)-\\left(\\tan^{-1}0+\\ln1\\right)\\right]\\)"
+            },
+            {
+              "explain": "Use \\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\), \\(\\tan^{-1}0=0\\) and \\(\\ln1=0\\).",
+              "work": "\\(V=\\pi\\left(\\dfrac{\\pi}{4}+\\ln2\\right)\\ \\text{units}^3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B integrates \\(\\dfrac{2x}{1+x^2}\\) as \\(\\dfrac{1}{2}\\ln(1+x^2)\\): the numerator \\(2x\\) already matches the derivative, so there is no extra half.\nC uses \\(\\tan^{-1}1=\\dfrac{\\pi}{2}\\): it is \\(\\dfrac{\\pi}{4}\\) (45° in radians).\nD forgets the factor \\(\\pi\\) in the formula \\(V=\\pi\\int y^2\\,dx\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "solid of revolution",
+              "note": "Volume about the \\(x\\)-axis: \\(V=\\pi\\int y^2\\,dx\\)."
+            }
+          ],
+          "options": [
+            "\\(\\pi\\left(\\dfrac{\\pi}{4}+\\ln2\\right)\\ \\text{units}^3\\)",
+            "\\(\\pi\\left(\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\right)\\ \\text{units}^3\\)",
+            "\\(\\pi\\left(\\dfrac{\\pi}{2}+\\ln2\\right)\\ \\text{units}^3\\)",
+            "\\(\\left(\\dfrac{\\pi}{4}+\\ln2\\right)\\ \\text{units}^3\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\pi\\left(\\dfrac{\\pi}{4}+\\ln2\\right)\\ \\text{units}^3\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "14b"
+          }
         }
       ]
     }

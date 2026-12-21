@@ -1993,6 +1993,111 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{\\sqrt{(4-x^2)(y^2-1)}-x}{2y}\\)"
+        },
+        {
+          "id": "moriah2021-e1-q11f",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A function is defined by \\(f(x)=\\sin^{-1}(1-x)\\).",
+          "parts": [
+            {
+              "id": "moriah2021-e1-q11f-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the domain of \\(f(x)\\).",
+              "hint": "The inverse sine only accepts inputs between \\(-1\\) and \\(1\\). Put the whole bracket \\(1-x\\) in that range and solve for \\(x\\) (watch what happens to the inequality when you multiply by \\(-1\\)).",
+              "steps": [
+                {
+                  "explain": "The function \\(\\sin^{-1}u\\) is only defined when \\(-1\\le u\\le1\\). Here the input is \\(u=1-x\\).",
+                  "work": "\\(-1\\le1-x\\le1\\)"
+                },
+                {
+                  "explain": "Subtract 1 from all three parts.",
+                  "work": "\\(-2\\le-x\\le0\\)"
+                },
+                {
+                  "explain": "Multiply every part by \\(-1\\). This REVERSES the inequality signs, so the order of the numbers flips.",
+                  "work": "\\(2\\ge x\\ge0\\)"
+                },
+                {
+                  "explain": "Write it in the usual order.",
+                  "work": "\\(0\\le x\\le2\\)"
+                },
+                {
+                  "explain": "Check the ends: \\(x=0\\) gives \\(\\sin^{-1}1=\\dfrac{\\pi}{2}\\) and \\(x=2\\) gives \\(\\sin^{-1}(-1)=-\\dfrac{\\pi}{2}\\): both fine. \\(x=3\\) gives \\(\\sin^{-1}(-2)\\): undefined.",
+                  "work": "\\(\\text{domain: }0\\le x\\le2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A is the range of the INPUT \\(1-x\\) without solving for \\(x\\): the bracket \\(1-x\\) must be between \\(-1\\) and \\(1\\), not \\(x\\).\nB forgets to reverse the signs when multiplying by \\(-1\\).\nC allows every \\(x\\ge0\\), but for \\(x>2\\) the bracket \\(1-x\\) is below \\(-1\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "domain",
+                  "note": "Domain of \\(\\sin^{-1}\\): the input must lie in \\([-1,1]\\)."
+                }
+              ],
+              "options": [
+                "\\(-1\\le x\\le1\\)",
+                "\\(-2\\le x\\le0\\)",
+                "\\(x\\ge0\\)",
+                "\\(0\\le x\\le2\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(0\\le x\\le2\\)"
+            },
+            {
+              "id": "moriah2021-e1-q11f-ii",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Draw a neat sketch of \\(y=f(x)\\).",
+              "hint": "Plot the three easy points for \\(x=0,\\\\ 1,\\\\ 2\\) (use the domain from the earlier part). Remember the range of \\(\\sin^{-1}\\) is \\(\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\). Is the graph increasing or decreasing?",
+              "steps": [
+                {
+                  "explain": "Start with \\(y=\\sin^{-1}x\\): it rises from \\(\\left(-1,-\\dfrac{\\pi}{2}\\right)\\) through \\((0,0)\\) to \\(\\left(1,\\dfrac{\\pi}{2}\\right)\\).",
+                  "work": "\\(y=\\sin^{-1}x:\\ (-1,-\\dfrac{\\pi}{2}),\\ (0,0),\\ (1,\\dfrac{\\pi}{2})\\)"
+                },
+                {
+                  "explain": "The function is \\(\\sin^{-1}(1-x)\\) = \\(\\sin^{-1}(-(x-1))\\): the inside \\(-(x-1)\\) is a reflection in the \\(y\\)-axis followed by a shift of 1 to the right. So the graph is \\(\\sin^{-1}x\\) flipped left-to-right, then moved 1 right: it now DECREASES.",
+                  "work": "\\(\\text{reflect in the }y\\text{-axis, then shift right by }1\\)"
+                },
+                {
+                  "explain": "Compute the three key points from the formula.",
+                  "work": "\\(x=0:\\ f(0)=\\sin^{-1}1=\\dfrac{\\pi}{2}\\)\n\\(x=1:\\ f(1)=\\sin^{-1}0=0\\)\n\\(x=2:\\ f(2)=\\sin^{-1}(-1)=-\\dfrac{\\pi}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 222\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"2.0\" y1=\"105.0\" x2=\"256.4\" y2=\"105.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"262.0,105.0 255.0,107.8 255.0,102.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"194.1\" x2=\"70.0\" y2=\"21.5\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,15.9 72.8,22.9 67.2,22.9\" fill=\"#475569\"/><text x=\"258.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"81.0\" y=\"24.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"150.0\" y1=\"102.0\" x2=\"150.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"230.0\" y1=\"102.0\" x2=\"230.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"67.0\" y1=\"20.2\" x2=\"73.0\" y2=\"20.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"189.8\" x2=\"73.0\" y2=\"189.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"56.1\" y=\"17.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"56.1\" y=\"31.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"51.1\" y1=\"20.2\" x2=\"61.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"40.3\" y=\"193.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"56.1\" y=\"186.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"56.1\" y=\"200.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"51.1\" y1=\"189.8\" x2=\"61.0\" y2=\"189.8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"70.0\" y=\"18.6\" width=\"160.0\" height=\"172.8\" fill=\"#16a34a\" fill-opacity=\".12\"/><line x1=\"70.0\" y1=\"105.0\" x2=\"230.0\" y2=\"105.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"186.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0 ≤ x ≤ 2</text><polyline points=\"70.0,20.2 70.5,26.4 71.1,29.0 71.6,31.0 72.1,32.7 72.7,34.2 73.2,35.5 73.7,36.7 74.3,37.9 74.8,39.0 75.3,40.0 75.9,41.0 76.4,41.9 76.9,42.8 77.5,43.7 78.0,44.5 78.5,45.3 79.1,46.1 79.6,46.9 80.1,47.7 80.7,48.4 81.2,49.1 81.7,49.8 82.3,50.5 82.8,51.1 83.3,51.8 83.9,52.4 84.4,53.1 84.9,53.7 85.5,54.3 86.0,54.9 86.5,55.5 87.1,56.1 87.6,56.7 88.1,57.3 88.7,57.8 89.2,58.4 89.7,58.9 90.3,59.5 90.8,60.0 91.3,60.5 91.9,61.1 92.4,61.6 92.9,62.1 93.5,62.6 94.0,63.1 94.5,63.6 95.1,64.1 95.6,64.6 96.1,65.1 96.7,65.6 97.2,66.1 97.7,66.6 98.3,67.0 98.8,67.5 99.3,68.0 99.9,68.4 100.4,68.9 100.9,69.3 101.5,69.8 102.0,70.3 102.5,70.7 103.1,71.1 103.6,71.6 104.1,72.0 104.7,72.5 105.2,72.9 105.7,73.3 106.3,73.8 106.8,74.2 107.3,74.6 107.9,75.0 108.4,75.5 108.9,75.9 109.5,76.3 110.0,76.7 110.5,77.1 111.1,77.6 111.6,78.0 112.1,78.4 112.7,78.8 113.2,79.2 113.7,79.6 114.3,80.0 114.8,80.4 115.3,80.8 115.9,81.2 116.4,81.6 116.9,82.0 117.5,82.4 118.0,82.8 118.5,83.2 119.1,83.6 119.6,84.0 120.1,84.3 120.7,84.7 121.2,85.1 121.7,85.5 122.3,85.9 122.8,86.3 123.3,86.6 123.9,87.0 124.4,87.4 124.9,87.8 125.5,88.2 126.0,88.5 126.5,88.9 127.1,89.3 127.6,89.7 128.1,90.0 128.7,90.4 129.2,90.8 129.7,91.2 130.3,91.5 130.8,91.9 131.3,92.3 131.9,92.7 132.4,93.0 132.9,93.4 133.5,93.8 134.0,94.1 134.5,94.5 135.1,94.9 135.6,95.2 136.1,95.6 136.7,96.0 137.2,96.3 137.7,96.7 138.3,97.1 138.8,97.4 139.3,97.8 139.9,98.1 140.4,98.5 140.9,98.9 141.5,99.2 142.0,99.6 142.5,100.0 143.1,100.3 143.6,100.7 144.1,101.0 144.7,101.4 145.2,101.8 145.7,102.1 146.3,102.5 146.8,102.8 147.3,103.2 147.9,103.6 148.4,103.9 148.9,104.3 149.5,104.6 150.0,105.0 150.5,105.4 151.1,105.7 151.6,106.1 152.1,106.4 152.7,106.8 153.2,107.2 153.7,107.5 154.3,107.9 154.8,108.2 155.3,108.6 155.9,109.0 156.4,109.3 156.9,109.7 157.5,110.0 158.0,110.4 158.5,110.8 159.1,111.1 159.6,111.5 160.1,111.9 160.7,112.2 161.2,112.6 161.7,112.9 162.3,113.3 162.8,113.7 163.3,114.0 163.9,114.4 164.4,114.8 164.9,115.1 165.5,115.5 166.0,115.9 166.5,116.2 167.1,116.6 167.6,117.0 168.1,117.3 168.7,117.7 169.2,118.1 169.7,118.5 170.3,118.8 170.8,119.2 171.3,119.6 171.9,120.0 172.4,120.3 172.9,120.7 173.5,121.1 174.0,121.5 174.5,121.8 175.1,122.2 175.6,122.6 176.1,123.0 176.7,123.4 177.2,123.7 177.7,124.1 178.3,124.5 178.8,124.9 179.3,125.3 179.9,125.7 180.4,126.0 180.9,126.4 181.5,126.8 182.0,127.2 182.5,127.6 183.1,128.0 183.6,128.4 184.1,128.8 184.7,129.2 185.2,129.6 185.7,130.0 186.3,130.4 186.8,130.8 187.3,131.2 187.9,131.6 188.4,132.0 188.9,132.4 189.5,132.9 190.0,133.3 190.5,133.7 191.1,134.1 191.6,134.5 192.1,135.0 192.7,135.4 193.2,135.8 193.7,136.2 194.3,136.7 194.8,137.1 195.3,137.5 195.9,138.0 196.4,138.4 196.9,138.9 197.5,139.3 198.0,139.7 198.5,140.2 199.1,140.7 199.6,141.1 200.1,141.6 200.7,142.0 201.2,142.5 201.7,143.0 202.3,143.4 202.8,143.9 203.3,144.4 203.9,144.9 204.4,145.4 204.9,145.9 205.5,146.4 206.0,146.9 206.5,147.4 207.1,147.9 207.6,148.4 208.1,148.9 208.7,149.5 209.2,150.0 209.7,150.5 210.3,151.1 210.8,151.6 211.3,152.2 211.9,152.7 212.4,153.3 212.9,153.9 213.5,154.5 214.0,155.1 214.5,155.7 215.1,156.3 215.6,156.9 216.1,157.6 216.7,158.2 217.2,158.9 217.7,159.5 218.3,160.2 218.8,160.9 219.3,161.6 219.9,162.3 220.4,163.1 220.9,163.9 221.5,164.7 222.0,165.5 222.5,166.3 223.1,167.2 223.6,168.1 224.1,169.0 224.7,170.0 225.2,171.0 225.7,172.1 226.3,173.3 226.8,174.5 227.3,175.8 227.9,177.3 228.4,179.0 228.9,181.0 229.5,183.6 230.0,189.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"20.2\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"105.0\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"189.8\" r=\"4.6\" fill=\"#dc2626\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Draw the curve for \\(0\\le x\\le2\\) only: down from the top-left end \\(\\left(0,\\dfrac{\\pi}{2}\\right)\\), through \\((1,0)\\) where it is steepest (the middle of the sine-inverse curve), to the end \\(\\left(2,-\\dfrac{\\pi}{2}\\right)\\). Mark both ends with dots.",
+                  "work": "\\(\\text{decreasing; endpoints }\\left(0,\\dfrac{\\pi}{2}\\right)\\text{ and }\\left(2,-\\dfrac{\\pi}{2}\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 222\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"2.0\" y1=\"105.0\" x2=\"256.4\" y2=\"105.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"262.0,105.0 255.0,107.8 255.0,102.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"194.1\" x2=\"70.0\" y2=\"21.5\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,15.9 72.8,22.9 67.2,22.9\" fill=\"#475569\"/><text x=\"258.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"81.0\" y=\"24.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"150.0\" y1=\"102.0\" x2=\"150.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"230.0\" y1=\"102.0\" x2=\"230.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"67.0\" y1=\"20.2\" x2=\"73.0\" y2=\"20.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"189.8\" x2=\"73.0\" y2=\"189.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"56.1\" y=\"17.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"56.1\" y=\"31.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"51.1\" y1=\"20.2\" x2=\"61.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"40.3\" y=\"193.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"56.1\" y=\"186.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"56.1\" y=\"200.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"51.1\" y1=\"189.8\" x2=\"61.0\" y2=\"189.8\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><polyline points=\"70.0,20.2 70.5,26.4 71.1,29.0 71.6,31.0 72.1,32.7 72.7,34.2 73.2,35.5 73.7,36.7 74.3,37.9 74.8,39.0 75.3,40.0 75.9,41.0 76.4,41.9 76.9,42.8 77.5,43.7 78.0,44.5 78.5,45.3 79.1,46.1 79.6,46.9 80.1,47.7 80.7,48.4 81.2,49.1 81.7,49.8 82.3,50.5 82.8,51.1 83.3,51.8 83.9,52.4 84.4,53.1 84.9,53.7 85.5,54.3 86.0,54.9 86.5,55.5 87.1,56.1 87.6,56.7 88.1,57.3 88.7,57.8 89.2,58.4 89.7,58.9 90.3,59.5 90.8,60.0 91.3,60.5 91.9,61.1 92.4,61.6 92.9,62.1 93.5,62.6 94.0,63.1 94.5,63.6 95.1,64.1 95.6,64.6 96.1,65.1 96.7,65.6 97.2,66.1 97.7,66.6 98.3,67.0 98.8,67.5 99.3,68.0 99.9,68.4 100.4,68.9 100.9,69.3 101.5,69.8 102.0,70.3 102.5,70.7 103.1,71.1 103.6,71.6 104.1,72.0 104.7,72.5 105.2,72.9 105.7,73.3 106.3,73.8 106.8,74.2 107.3,74.6 107.9,75.0 108.4,75.5 108.9,75.9 109.5,76.3 110.0,76.7 110.5,77.1 111.1,77.6 111.6,78.0 112.1,78.4 112.7,78.8 113.2,79.2 113.7,79.6 114.3,80.0 114.8,80.4 115.3,80.8 115.9,81.2 116.4,81.6 116.9,82.0 117.5,82.4 118.0,82.8 118.5,83.2 119.1,83.6 119.6,84.0 120.1,84.3 120.7,84.7 121.2,85.1 121.7,85.5 122.3,85.9 122.8,86.3 123.3,86.6 123.9,87.0 124.4,87.4 124.9,87.8 125.5,88.2 126.0,88.5 126.5,88.9 127.1,89.3 127.6,89.7 128.1,90.0 128.7,90.4 129.2,90.8 129.7,91.2 130.3,91.5 130.8,91.9 131.3,92.3 131.9,92.7 132.4,93.0 132.9,93.4 133.5,93.8 134.0,94.1 134.5,94.5 135.1,94.9 135.6,95.2 136.1,95.6 136.7,96.0 137.2,96.3 137.7,96.7 138.3,97.1 138.8,97.4 139.3,97.8 139.9,98.1 140.4,98.5 140.9,98.9 141.5,99.2 142.0,99.6 142.5,100.0 143.1,100.3 143.6,100.7 144.1,101.0 144.7,101.4 145.2,101.8 145.7,102.1 146.3,102.5 146.8,102.8 147.3,103.2 147.9,103.6 148.4,103.9 148.9,104.3 149.5,104.6 150.0,105.0 150.5,105.4 151.1,105.7 151.6,106.1 152.1,106.4 152.7,106.8 153.2,107.2 153.7,107.5 154.3,107.9 154.8,108.2 155.3,108.6 155.9,109.0 156.4,109.3 156.9,109.7 157.5,110.0 158.0,110.4 158.5,110.8 159.1,111.1 159.6,111.5 160.1,111.9 160.7,112.2 161.2,112.6 161.7,112.9 162.3,113.3 162.8,113.7 163.3,114.0 163.9,114.4 164.4,114.8 164.9,115.1 165.5,115.5 166.0,115.9 166.5,116.2 167.1,116.6 167.6,117.0 168.1,117.3 168.7,117.7 169.2,118.1 169.7,118.5 170.3,118.8 170.8,119.2 171.3,119.6 171.9,120.0 172.4,120.3 172.9,120.7 173.5,121.1 174.0,121.5 174.5,121.8 175.1,122.2 175.6,122.6 176.1,123.0 176.7,123.4 177.2,123.7 177.7,124.1 178.3,124.5 178.8,124.9 179.3,125.3 179.9,125.7 180.4,126.0 180.9,126.4 181.5,126.8 182.0,127.2 182.5,127.6 183.1,128.0 183.6,128.4 184.1,128.8 184.7,129.2 185.2,129.6 185.7,130.0 186.3,130.4 186.8,130.8 187.3,131.2 187.9,131.6 188.4,132.0 188.9,132.4 189.5,132.9 190.0,133.3 190.5,133.7 191.1,134.1 191.6,134.5 192.1,135.0 192.7,135.4 193.2,135.8 193.7,136.2 194.3,136.7 194.8,137.1 195.3,137.5 195.9,138.0 196.4,138.4 196.9,138.9 197.5,139.3 198.0,139.7 198.5,140.2 199.1,140.7 199.6,141.1 200.1,141.6 200.7,142.0 201.2,142.5 201.7,143.0 202.3,143.4 202.8,143.9 203.3,144.4 203.9,144.9 204.4,145.4 204.9,145.9 205.5,146.4 206.0,146.9 206.5,147.4 207.1,147.9 207.6,148.4 208.1,148.9 208.7,149.5 209.2,150.0 209.7,150.5 210.3,151.1 210.8,151.6 211.3,152.2 211.9,152.7 212.4,153.3 212.9,153.9 213.5,154.5 214.0,155.1 214.5,155.7 215.1,156.3 215.6,156.9 216.1,157.6 216.7,158.2 217.2,158.9 217.7,159.5 218.3,160.2 218.8,160.9 219.3,161.6 219.9,162.3 220.4,163.1 220.9,163.9 221.5,164.7 222.0,165.5 222.5,166.3 223.1,167.2 223.6,168.1 224.1,169.0 224.7,170.0 225.2,171.0 225.7,172.1 226.3,173.3 226.8,174.5 227.3,175.8 227.9,177.3 228.4,179.0 228.9,181.0 229.5,183.6 230.0,189.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"20.2\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"105.0\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"189.8\" r=\"4.6\" fill=\"#dc2626\"/></svg>"
+                  }
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Draw a neat sketch",
+                  "note": "Reflect \\(\\sin^{-1}x\\) in the \\(y\\)-axis and shift right by 1."
+                }
+              ],
+              "answer": "Curve from \\(\\left(0,\\dfrac{\\pi}{2}\\right)\\) through \\((1,0)\\) to \\(\\left(2,-\\dfrac{\\pi}{2}\\right)\\), decreasing, with end points marked.",
+              "solution": "Curve from \\(\\left(0,\\dfrac{\\pi}{2}\\right)\\) through \\((1,0)\\) to \\(\\left(2,-\\dfrac{\\pi}{2}\\right)\\), decreasing, with end points marked.",
+              "manual": true
+            }
+          ],
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "11f"
+          }
         }
       ]
     }

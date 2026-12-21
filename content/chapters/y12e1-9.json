@@ -1499,6 +1499,175 @@
           ],
           "answer": 3,
           "solution": "\\(\\overrightarrow{OH}\\)"
+        },
+        {
+          "id": "moriah2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Varignon's theorem tells us that if you join the midpoints of the sides of any quadrilateral, the resulting quadrilateral will be a parallelogram. \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are the midpoints of \\(AD\\), \\(DC\\), \\(CB\\) and \\(BA\\) respectively. Let \\(\\overrightarrow{BA}=\\)\\(\\underset{\\sim}{u}\\), \\(\\overrightarrow{AD}=\\)\\(\\underset{\\sim}{v}\\), \\(\\overrightarrow{DC}=\\)\\(\\underset{\\sim}{w}\\) and \\(\\overrightarrow{CB}=\\)\\(\\underset{\\sim}{z}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 268\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,70.0 196.0,44.0 345.0,230.0 52.0,200.0\" fill=\"#fde8e8\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"128.0,57.0 270.5,137.0 198.5,215.0 56.0,135.0\" fill=\"#f4a8a8\" fill-opacity=\"0.55\" stroke=\"#b07070\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"60.0\" cy=\"70.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"196.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"204.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"52.0\" cy=\"200.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"345.0\" cy=\"230.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"357.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"128.0\" cy=\"57.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"128.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"270.5\" cy=\"137.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"284.5\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"198.5\" cy=\"215.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"198.5\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"56.0\" cy=\"135.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "moriah2021-e1-q13a-i",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Explain why \\(\\underset{\\sim}{u}\\)\\(+\\)\\(\\underset{\\sim}{v}\\)\\(+\\)\\(\\underset{\\sim}{w}\\)\\(+\\)\\(\\underset{\\sim}{z}\\)\\(=\\)\\(\\underset{\\sim}{0}\\).",
+              "hint": "Draw the four vectors one after another, each starting where the last one ended. Where do you end up after going all the way round?",
+              "steps": [
+                {
+                  "explain": "Write each vector as a journey between the vertices.",
+                  "work": "\\(\\underset{\\sim}{u}=\\overrightarrow{BA},\\quad\\underset{\\sim}{v}=\\overrightarrow{AD},\\quad\\underset{\\sim}{w}=\\overrightarrow{DC},\\quad\\underset{\\sim}{z}=\\overrightarrow{CB}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 268\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,70.0 196.0,44.0 345.0,230.0 52.0,200.0\" fill=\"#fde8e8\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"128.0,57.0 270.5,137.0 198.5,215.0 56.0,135.0\" fill=\"#f4a8a8\" fill-opacity=\"0.55\" stroke=\"#b07070\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"52.3\" y1=\"194.8\" x2=\"59.2\" y2=\"82.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"59.7,75.2 62.7,84.4 55.5,84.0\" fill=\"#2563eb\"/><line x1=\"65.4\" y1=\"69.0\" x2=\"183.5\" y2=\"46.4\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"190.6,45.0 182.4,50.3 181.0,43.2\" fill=\"#16a34a\"/><line x1=\"202.0\" y1=\"51.4\" x2=\"334.5\" y2=\"216.9\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"339.0,222.6 330.6,217.8 336.2,213.3\" fill=\"#d97706\"/><line x1=\"333.3\" y1=\"228.8\" x2=\"70.9\" y2=\"201.9\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"63.7,201.2 73.0,198.5 72.3,205.7\" fill=\"#7c3aed\"/><text x=\"40.0\" y=\"171.5\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text><text x=\"89.9\" y=\"52.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"256.7\" y=\"97.8\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><text x=\"263.0\" y=\"241.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><circle cx=\"60.0\" cy=\"70.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"196.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"204.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"52.0\" cy=\"200.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"345.0\" cy=\"230.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"357.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"128.0\" cy=\"57.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"128.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"270.5\" cy=\"137.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"284.5\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"198.5\" cy=\"215.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"198.5\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"56.0\" cy=\"135.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add them head-to-tail. Each vector ends where the next one starts, so the middle letters cancel.",
+                  "work": "\\(\\overrightarrow{BA}+\\overrightarrow{AD}=\\overrightarrow{BD}\\)\n\\(\\overrightarrow{BD}+\\overrightarrow{DC}=\\overrightarrow{BC}\\)\n\\(\\overrightarrow{BC}+\\overrightarrow{CB}=\\overrightarrow{BB}\\)"
+                },
+                {
+                  "explain": "The journey starts at \\(B\\) and finishes at \\(B\\), so there is no net displacement: the zero vector.",
+                  "work": "\\(\\underset{\\sim}{u}+\\underset{\\sim}{v}+\\underset{\\sim}{w}+\\underset{\\sim}{z}=\\overrightarrow{BB}=\\underset{\\sim}{0}\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Going once round a closed shape returns to the start: the total is the zero vector."
+                }
+              ],
+              "answer": "The four vectors \\(\\overrightarrow{BA},\\overrightarrow{AD},\\overrightarrow{DC},\\overrightarrow{CB}\\) go round the closed shape \\(B\\to A\\to D\\to C\\to B\\), so the total displacement is zero.",
+              "solution": "The four vectors \\(\\overrightarrow{BA},\\overrightarrow{AD},\\overrightarrow{DC},\\overrightarrow{CB}\\) go round the closed shape \\(B\\to A\\to D\\to C\\to B\\), so the total displacement is zero.",
+              "manual": true
+            },
+            {
+              "id": "moriah2021-e1-q13a-ii",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Show that \\(\\overrightarrow{HE}=\\dfrac{1}{2}(\\)\\(\\underset{\\sim}{u}\\)\\(+\\)\\(\\underset{\\sim}{v}\\)\\()\\).",
+              "hint": "Go from \\(H\\) to \\(E\\) via \\(A\\): \\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}\\). Both pieces are halves of known vectors because \\(H\\) and \\(E\\) are midpoints.",
+              "steps": [
+                {
+                  "explain": "Choose a route from \\(H\\) to \\(E\\) along known vectors: go to \\(A\\) first.",
+                  "work": "\\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}\\)"
+                },
+                {
+                  "explain": "The point \\(H\\) is the midpoint of \\(BA\\): \\(\\overrightarrow{HA}\\) points the same way as \\(\\overrightarrow{BA}\\) and is half as long.",
+                  "work": "\\(\\overrightarrow{HA}=\\dfrac{1}{2}\\overrightarrow{BA}=\\dfrac{1}{2}\\underset{\\sim}{u}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 268\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,70.0 196.0,44.0 345.0,230.0 52.0,200.0\" fill=\"#fde8e8\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"128.0,57.0 270.5,137.0 198.5,215.0 56.0,135.0\" fill=\"#f4a8a8\" fill-opacity=\"0.55\" stroke=\"#b07070\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"56.1\" y1=\"133.1\" x2=\"59.4\" y2=\"79.1\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"59.9,72.0 62.9,81.2 55.7,80.7\" fill=\"#2563eb\"/><line x1=\"62.0\" y1=\"69.6\" x2=\"118.9\" y2=\"58.7\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"126.0,57.4 117.8,62.6 116.4,55.5\" fill=\"#16a34a\"/><line x1=\"58.2\" y1=\"132.7\" x2=\"121.0\" y2=\"64.6\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"125.8,59.3 122.4,68.4 117.1,63.5\" fill=\"#dc2626\"/><text x=\"47.0\" y=\"106.5\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½u</text><text x=\"94.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½v</text><text x=\"108.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">HE</text><circle cx=\"60.0\" cy=\"70.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"196.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"204.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"52.0\" cy=\"200.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"345.0\" cy=\"230.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"357.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"128.0\" cy=\"57.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"128.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"270.5\" cy=\"137.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"284.5\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"198.5\" cy=\"215.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"198.5\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"56.0\" cy=\"135.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The point \\(E\\) is the midpoint of \\(AD\\): \\(\\overrightarrow{AE}\\) is half of \\(\\overrightarrow{AD}\\).",
+                  "work": "\\(\\overrightarrow{AE}=\\dfrac{1}{2}\\overrightarrow{AD}=\\dfrac{1}{2}\\underset{\\sim}{v}\\)"
+                },
+                {
+                  "explain": "Add and factorise.",
+                  "work": "\\(\\overrightarrow{HE}=\\dfrac{1}{2}\\underset{\\sim}{u}+\\dfrac{1}{2}\\underset{\\sim}{v}=\\dfrac{1}{2}(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use \\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}\\) and the midpoints."
+                }
+              ],
+              "answer": "\\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}=\\dfrac{1}{2}\\underset{\\sim}{u}+\\dfrac{1}{2}\\underset{\\sim}{v}=\\dfrac{1}{2}(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\)",
+              "solution": "\\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}=\\dfrac{1}{2}\\underset{\\sim}{u}+\\dfrac{1}{2}\\underset{\\sim}{v}=\\dfrac{1}{2}(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\)",
+              "manual": true
+            },
+            {
+              "id": "moriah2021-e1-q13a-iii",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Show that \\(\\overrightarrow{GF}=-\\dfrac{1}{2}(\\)\\(\\underset{\\sim}{w}\\)\\(+\\)\\(\\underset{\\sim}{z}\\)\\()\\).",
+              "hint": "Go from \\(G\\) to \\(F\\) via \\(C\\). Be careful with directions: the given vectors are \\(\\overrightarrow{DC}\\) and \\(\\overrightarrow{CB}\\), but you travel \\(G\\to C\\) and \\(C\\to F\\) which are the OPPOSITE ways round.",
+              "steps": [
+                {
+                  "explain": "Choose a route from \\(G\\) to \\(F\\) through \\(C\\).",
+                  "work": "\\(\\overrightarrow{GF}=\\overrightarrow{GC}+\\overrightarrow{CF}\\)"
+                },
+                {
+                  "explain": "The point \\(G\\) is the midpoint of \\(CB\\). The vector \\(\\overrightarrow{GC}\\) goes from the middle toward \\(C\\), the OPPOSITE way to \\(\\overrightarrow{CB}=\\)\\(\\underset{\\sim}{z}\\). So it is MINUS half of \\(\\underset{\\sim}{z}\\).",
+                  "work": "\\(\\overrightarrow{GC}=-\\dfrac{1}{2}\\overrightarrow{CB}=-\\dfrac{1}{2}\\underset{\\sim}{z}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 268\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,70.0 196.0,44.0 345.0,230.0 52.0,200.0\" fill=\"#fde8e8\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"128.0,57.0 270.5,137.0 198.5,215.0 56.0,135.0\" fill=\"#f4a8a8\" fill-opacity=\"0.55\" stroke=\"#b07070\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"202.9\" y1=\"215.4\" x2=\"333.4\" y2=\"228.8\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"340.6,229.6 331.3,232.2 332.0,225.1\" fill=\"#7c3aed\"/><line x1=\"342.8\" y1=\"227.2\" x2=\"277.2\" y2=\"145.4\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"272.7,139.8 281.2,144.6 275.6,149.1\" fill=\"#d97706\"/><line x1=\"200.7\" y1=\"212.7\" x2=\"263.5\" y2=\"144.6\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"268.3,139.3 264.9,148.4 259.6,143.5\" fill=\"#dc2626\"/><text x=\"275.8\" y=\"244.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½z</text><text x=\"343.8\" y=\"189.5\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½w</text><text x=\"228.5\" y=\"162.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">GF</text><circle cx=\"60.0\" cy=\"70.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"196.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"204.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"52.0\" cy=\"200.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"345.0\" cy=\"230.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"357.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"128.0\" cy=\"57.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"128.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"270.5\" cy=\"137.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"284.5\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"198.5\" cy=\"215.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"198.5\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"56.0\" cy=\"135.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The point \\(F\\) is the midpoint of \\(DC\\). The vector \\(\\overrightarrow{CF}\\) goes from \\(C\\) toward \\(D\\), the OPPOSITE way to \\(\\overrightarrow{DC}=\\)\\(\\underset{\\sim}{w}\\). So it is minus half of \\(\\underset{\\sim}{w}\\).",
+                  "work": "\\(\\overrightarrow{CF}=-\\dfrac{1}{2}\\overrightarrow{DC}=-\\dfrac{1}{2}\\underset{\\sim}{w}\\)"
+                },
+                {
+                  "explain": "Add and factorise out \\(-\\dfrac{1}{2}\\).",
+                  "work": "\\(\\overrightarrow{GF}=-\\dfrac{1}{2}\\underset{\\sim}{z}-\\dfrac{1}{2}\\underset{\\sim}{w}=-\\dfrac{1}{2}(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Watch directions: \\(\\overrightarrow{GC}=-\\dfrac{1}{2}\\overrightarrow{CB}\\)."
+                }
+              ],
+              "answer": "\\(\\overrightarrow{GF}=\\overrightarrow{GC}+\\overrightarrow{CF}=-\\dfrac{1}{2}\\underset{\\sim}{z}-\\dfrac{1}{2}\\underset{\\sim}{w}=-\\dfrac{1}{2}(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\)",
+              "solution": "\\(\\overrightarrow{GF}=\\overrightarrow{GC}+\\overrightarrow{CF}=-\\dfrac{1}{2}\\underset{\\sim}{z}-\\dfrac{1}{2}\\underset{\\sim}{w}=-\\dfrac{1}{2}(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\)",
+              "manual": true
+            },
+            {
+              "id": "moriah2021-e1-q13a-iv",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Use your result in (i) to explain why \\(HE\\) is parallel to \\(GF\\).",
+              "hint": "From the first part, write \\(\\underset{\\sim}{u}\\)\\(+\\)\\(\\underset{\\sim}{v}\\) in terms of \\(\\underset{\\sim}{w}\\) and \\(\\underset{\\sim}{z}\\). Then compare \\(\\overrightarrow{HE}\\) with \\(\\overrightarrow{GF}\\).",
+              "steps": [
+                {
+                  "explain": "From the first part, \\(\\underset{\\sim}{u}\\)\\(+\\)\\(\\underset{\\sim}{v}\\)\\(+\\)\\(\\underset{\\sim}{w}\\)\\(+\\)\\(\\underset{\\sim}{z}\\)\\(=0\\). Move \\(\\underset{\\sim}{w}\\)\\(+\\)\\(\\underset{\\sim}{z}\\) to the right-hand side.",
+                  "work": "\\(\\underset{\\sim}{u}+\\underset{\\sim}{v}=-(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\)"
+                },
+                {
+                  "explain": "Use the two earlier results.",
+                  "work": "\\(\\overrightarrow{HE}=\\dfrac{1}{2}(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\)\n\\(\\overrightarrow{GF}=-\\dfrac{1}{2}(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\)"
+                },
+                {
+                  "explain": "Replace \\(\\underset{\\sim}{u}\\)\\(+\\)\\(\\underset{\\sim}{v}\\) in the first line by \\(-(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\).",
+                  "work": "\\(\\overrightarrow{HE}=\\dfrac{1}{2}\\times\\left[-(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\right]=-\\dfrac{1}{2}(\\underset{\\sim}{w}+\\underset{\\sim}{z})=\\overrightarrow{GF}\\)"
+                },
+                {
+                  "explain": "The two vectors are EQUAL, so they have the same direction and the same length. Vectors with the same direction are parallel. So \\(HE\\) is parallel to \\(GF\\) (and equal to it).",
+                  "work": "\\(\\overrightarrow{HE}=\\overrightarrow{GF}\\ \\Rightarrow\\ HE\\parallel GF\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 268\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,70.0 196.0,44.0 345.0,230.0 52.0,200.0\" fill=\"#fde8e8\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"128.0,57.0 270.5,137.0 198.5,215.0 56.0,135.0\" fill=\"#f4a8a8\" fill-opacity=\"0.55\" stroke=\"#b07070\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"58.2\" y1=\"132.7\" x2=\"121.0\" y2=\"64.6\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"125.8,59.3 122.4,68.4 117.1,63.5\" fill=\"#2563eb\"/><line x1=\"200.7\" y1=\"212.7\" x2=\"263.5\" y2=\"144.6\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"268.3,139.3 264.9,148.4 259.6,143.5\" fill=\"#16a34a\"/><text x=\"86.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">HE</text><text x=\"240.5\" y=\"200.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">GF</text><circle cx=\"60.0\" cy=\"70.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"196.0\" cy=\"44.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"204.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"52.0\" cy=\"200.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"345.0\" cy=\"230.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"357.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"128.0\" cy=\"57.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"128.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"270.5\" cy=\"137.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"284.5\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"198.5\" cy=\"215.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"198.5\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><circle cx=\"56.0\" cy=\"135.0\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "parallel",
+                  "note": "Equal vectors have the same direction, so the lines are parallel."
+                }
+              ],
+              "answer": "From (i): \\(\\underset{\\sim}{u}+\\underset{\\sim}{v}=-(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\), so \\(\\overrightarrow{HE}=\\overrightarrow{GF}\\): equal vectors, hence parallel (and equal in length).",
+              "solution": "From (i): \\(\\underset{\\sim}{u}+\\underset{\\sim}{v}=-(\\underset{\\sim}{w}+\\underset{\\sim}{z})\\), so \\(\\overrightarrow{HE}=\\overrightarrow{GF}\\): equal vectors, hence parallel (and equal in length).",
+              "manual": true
+            }
+          ],
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "13a"
+          }
         }
       ]
     },
@@ -2775,6 +2944,52 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{1}{7}\\left(5\\mathbf{i}-2\\sqrt{6}\\,\\mathbf{j}\\right)\\)"
+        },
+        {
+          "id": "moriah2021-e1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Evaluate \\(\\left|\\underset{\\sim}{a}+\\underset{\\sim}{b}\\right|\\underset{\\sim}{.}\\ \\underset{\\sim}{c}\\) given that \\(\\underset{\\sim}{a}=\\begin{pmatrix}1\\\\ 2\\end{pmatrix}\\), \\(\\underset{\\sim}{b}=\\begin{pmatrix}3\\\\ 1\\end{pmatrix}\\) and \\(\\underset{\\sim}{c}=\\begin{pmatrix}6\\\\ -2\\end{pmatrix}\\).",
+          "hint": "Work from the inside out. First add the two vectors, then take the magnitude of that sum (a single number). What do you get when a number multiplies a column vector?",
+          "steps": [
+            {
+              "explain": "Add the vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\): add the top numbers together and the bottom numbers together.",
+              "work": "\\(\\underset{\\sim}{a}+\\underset{\\sim}{b}=\\begin{pmatrix}1+3\\\\ 2+1\\end{pmatrix}=\\begin{pmatrix}4\\\\ 3\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Find the magnitude (length) of the sum with Pythagoras. The bars \\(|\\ \\ |\\) mean magnitude, so this gives a NUMBER, not a vector.",
+              "work": "\\(\\left|\\underset{\\sim}{a}+\\underset{\\sim}{b}\\right|=\\sqrt{4^2+3^2}=\\sqrt{25}=5\\)"
+            },
+            {
+              "explain": "A number times a vector multiplies each component. Multiply \\(\\underset{\\sim}{c}\\) by 5.",
+              "work": "\\(5\\,\\underset{\\sim}{c}=5\\begin{pmatrix}6\\\\ -2\\end{pmatrix}=\\begin{pmatrix}30\\\\ -10\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(18\\) is the DOT product \\(\\begin{pmatrix}4\\\\ 3\\end{pmatrix}\\cdot\\begin{pmatrix}6\\\\ -2\\end{pmatrix}=24-6=18\\): the bars mean magnitude, not a dot product with \\(\\underset{\\sim}{c}\\).\nC \\(20\\) multiplies \\(5\\) by \\(6+(-2)=4\\): a vector must be multiplied component by component.\nD \\(5\\sqrt{40}\\) is \\(\\left|\\underset{\\sim}{a}+\\underset{\\sim}{b}\\right|\\times\\left|\\underset{\\sim}{c}\\right|\\): the question does not ask for the magnitude of \\(\\underset{\\sim}{c}\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "given that",
+              "note": "Vectors: add component by component, magnitude with Pythagoras, then a number times a vector scales each component."
+            }
+          ],
+          "options": [
+            "\\(18\\)",
+            "\\(\\begin{pmatrix}30\\\\ -10\\end{pmatrix}\\)",
+            "\\(20\\)",
+            "\\(5\\sqrt{40}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\begin{pmatrix}30\\\\ -10\\end{pmatrix}\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "2"
+          }
         }
       ]
     },
@@ -5155,6 +5370,64 @@
           ],
           "answer": 0,
           "solution": "\\(\\dfrac{3\\pi}{4}\\)"
+        },
+        {
+          "id": "moriah2021-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "For what value(s) of \\(a\\) are the two distinct vectors \\(\\begin{pmatrix}a\\\\ 2a+6\\end{pmatrix}\\) and \\(\\begin{pmatrix}a+1\\\\ -1\\end{pmatrix}\\) perpendicular?",
+          "hint": "Two vectors are perpendicular when their dot product is zero. Multiply matching components, add, set equal to 0, and solve the quadratic.",
+          "steps": [
+            {
+              "explain": "Perpendicular vectors have dot product \\(0\\).",
+              "work": "\\(\\begin{pmatrix}a\\\\ 2a+6\\end{pmatrix}\\cdot\\begin{pmatrix}a+1\\\\ -1\\end{pmatrix}=0\\)"
+            },
+            {
+              "explain": "Multiply the top components and the bottom components, then add.",
+              "work": "\\(a(a+1)+(2a+6)(-1)=0\\)"
+            },
+            {
+              "explain": "Expand each bracket.",
+              "work": "\\(a^2+a-2a-6=0\\)"
+            },
+            {
+              "explain": "Collect like terms.",
+              "work": "\\(a^2-a-6=0\\)"
+            },
+            {
+              "explain": "Factorise: two numbers with product \\(-6\\) and sum \\(-1\\) are \\(-3\\) and \\(2\\).",
+              "work": "\\((a-3)(a+2)=0\\)\n\\(a=3\\\\ \\text{or}\\\\ a=-2\\)"
+            },
+            {
+              "explain": "Check \\(a=3\\): the vectors are \\(\\begin{pmatrix}3\\\\ 12\\end{pmatrix}\\) and \\(\\begin{pmatrix}4\\\\ -1\\end{pmatrix}\\): \\(12-12=0\\) ✓. Check \\(a=-2\\): \\(\\begin{pmatrix}-2\\\\ 2\\end{pmatrix}\\) and \\(\\begin{pmatrix}-1\\\\ -1\\end{pmatrix}\\): \\(2-2=0\\) ✓. Both give two distinct vectors.",
+              "work": "\\(a=3\\\\ \\text{and}\\\\ a=-2\\\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has both signs reversed (\\(a=-3,\\\\ 2\\)): these are the roots of \\(a^2+a-6\\), a sign slip when expanding \\((2a+6)(-1)\\).\nC and D contain roots of other quadratics: put them back into \\(a^2-a-6\\) and it is not zero (for example \\(a=2:\\\\ 4-2-6=-4\\))."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Perpendicular means the dot product is zero: \\(a(a+1)+(2a+6)(-1)=0\\)."
+            }
+          ],
+          "options": [
+            "\\(a=3\\\\ \\text{or}\\\\ a=-2\\)",
+            "\\(a=-3\\\\ \\text{or}\\\\ a=2\\)",
+            "\\(a=6\\\\ \\text{or}\\\\ a=-1\\)",
+            "\\(a=3\\\\ \\text{or}\\\\ a=2\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(a=3\\\\ \\text{or}\\\\ a=-2\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "11b"
+          }
         }
       ]
     },

@@ -5056,6 +5056,129 @@
           ],
           "answer": 0,
           "solution": "\\(1\\) and \\(3\\)"
+        },
+        {
+          "id": "moriah2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "By letting \\(t=\\tan\\dfrac{x}{2}\\), solve \\(4\\sin x-3\\cos x=3\\), for \\(0\\le x\\le2\\pi\\).",
+          "hint": "Write \\(\\sin x\\) and \\(\\cos x\\) in terms of \\(t\\), clear the fractions, and solve. Then remember the substitution \\(t=\\tan\\dfrac{x}{2}\\) cannot represent one particular angle in the domain: test \\(x=\\pi\\) separately.",
+          "steps": [
+            {
+              "explain": "Use the \\(t\\)-formulas: \\(\\sin x=\\dfrac{2t}{1+t^2}\\) and \\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\).",
+              "work": "\\(4\\left(\\dfrac{2t}{1+t^2}\\right)-3\\left(\\dfrac{1-t^2}{1+t^2}\\right)=3\\)"
+            },
+            {
+              "explain": "Multiply every term by \\(1+t^2\\) to remove the fractions.",
+              "work": "\\(8t-3(1-t^2)=3(1+t^2)\\)"
+            },
+            {
+              "explain": "Expand the brackets.",
+              "work": "\\(8t-3+3t^2=3+3t^2\\)"
+            },
+            {
+              "explain": "The \\(3t^2\\) terms cancel, leaving a linear equation.",
+              "work": "\\(8t-3=3\\)\n\\(8t=6\\)\n\\(t=\\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "Back-substitute: \\(\\tan\\dfrac{x}{2}=\\dfrac{3}{4}\\). For \\(0\\le x\\le2\\pi\\) we have \\(0\\le\\dfrac{x}{2}\\le\\pi\\), and \\(\\tan\\dfrac{x}{2}=0.75\\) has only one solution there (in the first quadrant).",
+              "work": "\\(\\dfrac{x}{2}=\\tan^{-1}(0.75)=0.6435\\ldots\\)\n\\(x=1.287\\\\ \\text{(3 d.p.)}\\)"
+            },
+            {
+              "explain": "Check the missing angle. The substitution fails at \\(x=\\pi\\) because \\(\\tan\\dfrac{\\pi}{2}\\) is undefined, so test \\(x=\\pi\\) in the ORIGINAL equation.",
+              "work": "\\(4\\sin\\pi-3\\cos\\pi=4(0)-3(-1)=3\\\\ \\checkmark\\)"
+            },
+            {
+              "explain": "So \\(x=\\pi\\) is also a solution. Both solutions lie in the domain.",
+              "work": "\\(x=1.287\\\\ \\text{or}\\\\ x=\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A misses \\(x=\\pi\\): it is lost when we divide by \\(1+t^2\\) is fine, but \\(t=\\tan\\dfrac{x}{2}\\) cannot describe \\(x=\\pi\\).\nB forgot to double: \\(0.644\\) is \\(\\tan^{-1}0.75\\), but \\(x=2\\tan^{-1}0.75\\) is \\(1.287\\).\nD adds \\(\\pi\\) to \\(1.287\\), as if \\(\\tan\\dfrac{x}{2}\\) repeated every \\(\\pi\\) in \\(x\\): it repeats every \\(\\pi\\) in \\(\\dfrac{x}{2}\\), i.e. every \\(2\\pi\\) in \\(x\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "solve",
+              "note": "With \\(t=\\tan\\dfrac{x}{2}\\) always test \\(x=\\pi\\) separately."
+            }
+          ],
+          "options": [
+            "\\(x=1.287\\\\ \\text{only}\\)",
+            "\\(x=0.644\\\\ \\text{and}\\\\ x=\\pi\\)",
+            "\\(x=1.287\\\\ \\text{and}\\\\ x=\\pi\\)",
+            "\\(x=1.287\\\\ \\text{and}\\\\ x=4.429\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(x=1.287\\\\ \\text{and}\\\\ x=\\pi\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "11d"
+          }
+        },
+        {
+          "id": "moriah2021-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Solve \\(2\\sin^2 2x-1=0\\), over the domain \\([0,\\pi]\\).",
+          "hint": "Rearrange to \\(\\sin^2 2x=\\dfrac{1}{2}\\) and take BOTH square roots. Because the angle is \\(2x\\), the domain for \\(x\\) of \\([0,\\pi]\\) becomes a bigger domain for \\(2x\\): how many full turns?",
+          "steps": [
+            {
+              "explain": "Rearrange to isolate \\(\\sin^2 2x\\).",
+              "work": "\\(2\\sin^2 2x=1\\)\n\\(\\sin^2 2x=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Take the square root. There are TWO values: positive and negative.",
+              "work": "\\(\\sin 2x=\\pm\\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Change the domain. If \\(0\\le x\\le\\pi\\), then \\(0\\le 2x\\le2\\pi\\): one full turn of the angle \\(2x\\).",
+              "work": "\\(0\\le 2x\\le2\\pi\\)"
+            },
+            {
+              "explain": "Solve for \\(2x\\). The reference angle is \\(\\dfrac{\\pi}{4}\\). The sine is positive in quadrants 1 and 2 and negative in quadrants 3 and 4.",
+              "work": "\\(2x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"13.6\" y1=\"108.0\" x2=\"346.8\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"352.4,108.0 345.4,110.8 345.4,105.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"40.0\" y2=\"31.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,25.5 42.8,32.5 37.2,32.5\" fill=\"#475569\"/><text x=\"348.4\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"51.0\" y=\"34.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"37.0\" y1=\"163.0\" x2=\"43.0\" y2=\"163.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"167.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-1</text><line x1=\"37.0\" y1=\"53.0\" x2=\"43.0\" y2=\"53.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"57.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"40.0\" y1=\"69.1\" x2=\"330.4\" y2=\"69.1\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"40.0\" y1=\"146.9\" x2=\"330.4\" y2=\"146.9\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polyline points=\"40.0,108.0 41.4,106.3 42.8,104.5 44.1,102.8 45.5,101.1 46.9,99.4 48.3,97.7 49.7,96.0 51.1,94.3 52.4,92.7 53.8,91.0 55.2,89.4 56.6,87.8 58.0,86.2 59.4,84.6 60.7,83.0 62.1,81.5 63.5,80.0 64.9,78.5 66.3,77.1 67.6,75.7 69.0,74.3 70.4,72.9 71.8,71.6 73.2,70.3 74.6,69.1 75.9,67.9 77.3,66.7 78.7,65.6 80.1,64.5 81.5,63.5 82.9,62.5 84.2,61.6 85.6,60.7 87.0,59.8 88.4,59.0 89.8,58.2 91.1,57.5 92.5,56.9 93.9,56.3 95.3,55.7 96.7,55.2 98.1,54.7 99.4,54.3 100.8,54.0 102.2,53.7 103.6,53.4 105.0,53.2 106.4,53.1 107.7,53.0 109.1,53.0 110.5,53.0 111.9,53.1 113.3,53.2 114.6,53.4 116.0,53.7 117.4,54.0 118.8,54.3 120.2,54.7 121.6,55.2 122.9,55.7 124.3,56.3 125.7,56.9 127.1,57.5 128.5,58.2 129.8,59.0 131.2,59.8 132.6,60.7 134.0,61.6 135.4,62.5 136.8,63.5 138.1,64.5 139.5,65.6 140.9,66.7 142.3,67.9 143.7,69.1 145.1,70.3 146.4,71.6 147.8,72.9 149.2,74.3 150.6,75.7 152.0,77.1 153.3,78.5 154.7,80.0 156.1,81.5 157.5,83.0 158.9,84.6 160.3,86.2 161.6,87.8 163.0,89.4 164.4,91.0 165.8,92.7 167.2,94.3 168.6,96.0 169.9,97.7 171.3,99.4 172.7,101.1 174.1,102.8 175.5,104.5 176.8,106.3 178.2,108.0 179.6,109.7 181.0,111.5 182.4,113.2 183.8,114.9 185.1,116.6 186.5,118.3 187.9,120.0 189.3,121.7 190.7,123.3 192.1,125.0 193.4,126.6 194.8,128.2 196.2,129.8 197.6,131.4 199.0,133.0 200.3,134.5 201.7,136.0 203.1,137.5 204.5,138.9 205.9,140.3 207.3,141.7 208.6,143.1 210.0,144.4 211.4,145.7 212.8,146.9 214.2,148.1 215.6,149.3 216.9,150.4 218.3,151.5 219.7,152.5 221.1,153.5 222.5,154.4 223.8,155.3 225.2,156.2 226.6,157.0 228.0,157.8 229.4,158.5 230.8,159.1 232.1,159.7 233.5,160.3 234.9,160.8 236.3,161.3 237.7,161.7 239.1,162.0 240.4,162.3 241.8,162.6 243.2,162.8 244.6,162.9 246.0,163.0 247.3,163.0 248.7,163.0 250.1,162.9 251.5,162.8 252.9,162.6 254.3,162.3 255.6,162.0 257.0,161.7 258.4,161.3 259.8,160.8 261.2,160.3 262.6,159.7 263.9,159.1 265.3,158.5 266.7,157.8 268.1,157.0 269.5,156.2 270.8,155.3 272.2,154.4 273.6,153.5 275.0,152.5 276.4,151.5 277.8,150.4 279.1,149.3 280.5,148.1 281.9,146.9 283.3,145.7 284.7,144.4 286.0,143.1 287.4,141.7 288.8,140.3 290.2,138.9 291.6,137.5 293.0,136.0 294.3,134.5 295.7,133.0 297.1,131.4 298.5,129.8 299.9,128.2 301.3,126.6 302.6,125.0 304.0,123.3 305.4,121.7 306.8,120.0 308.2,118.3 309.5,116.6 310.9,114.9 312.3,113.2 313.7,111.5 315.1,109.7 316.5,108.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"74.6\" cy=\"69.1\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"143.7\" cy=\"69.1\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"212.8\" cy=\"146.9\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"281.9\" cy=\"146.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"74.6\" y=\"124.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"74.6\" y=\"138.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"69.6\" y1=\"127.0\" x2=\"79.5\" y2=\"127.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"143.7\" y=\"124.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"143.7\" y=\"138.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"136.4\" y1=\"127.0\" x2=\"151.0\" y2=\"127.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"212.8\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><text x=\"212.8\" y=\"107.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"205.5\" y1=\"96.0\" x2=\"220.1\" y2=\"96.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"281.9\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7π</text><text x=\"281.9\" y=\"107.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.32\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"274.6\" y1=\"96.0\" x2=\"289.2\" y2=\"96.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"316.5\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"326.9\" y=\"73.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y=</text><text x=\"351.1\" y=\"66.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"351.1\" y=\"79.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><line x1=\"344.0\" y1=\"69.1\" x2=\"358.2\" y2=\"69.1\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"326.9\" y=\"150.8\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y=−</text><text x=\"357.7\" y=\"143.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"357.7\" y=\"157.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><line x1=\"350.6\" y1=\"146.9\" x2=\"364.7\" y2=\"146.9\" stroke=\"#16a34a\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Divide by 2 to get \\(x\\).",
+              "work": "\\(x=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8},\\ \\dfrac{7\\pi}{8}\\)"
+            },
+            {
+              "explain": "Check with the identity \\(2\\sin^2 2x-1=-\\cos4x\\): we need \\(\\cos4x=0\\), so \\(4x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2},\\dfrac{7\\pi}{2}\\) and the same four answers ✓.",
+              "work": "\\(x=\\dfrac{\\pi}{8},\\dfrac{3\\pi}{8},\\dfrac{5\\pi}{8},\\dfrac{7\\pi}{8}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A solves \\(2\\sin^2x-1=0\\) (the angle \\(x\\) instead of \\(2x\\)): the \\(2\\) inside was dropped.\nC stops at the positive square root \\(\\sin 2x=+\\dfrac{1}{\\sqrt{2}}\\) and misses the negative one.\nD divides by 4 instead of 2: that would be the angle \\(4x\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Both square roots: \\(\\sin 2x=\\pm\\dfrac{1}{\\sqrt{2}}\\), and \\(0\\le 2x\\le2\\pi\\)."
+            }
+          ],
+          "options": [
+            "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8},\\ \\dfrac{7\\pi}{8}\\)",
+            "\\(x=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8}\\)",
+            "\\(x=\\dfrac{\\pi}{16},\\ \\dfrac{3\\pi}{16},\\ \\dfrac{5\\pi}{16},\\ \\dfrac{7\\pi}{16}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(x=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8},\\ \\dfrac{7\\pi}{8}\\)",
+          "meta": {
+            "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
+            "school": "Moriah College",
+            "number": "11e"
+          }
         }
       ]
     },
