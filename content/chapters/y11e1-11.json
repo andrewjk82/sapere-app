@@ -3240,6 +3240,100 @@
           ],
           "answer": 0,
           "solution": "\\((x+3)^2(2x-1)\\)"
+        },
+        {
+          "id": "manly2020-e1-q12di",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(d) The polynomial \\(P(x)=x^3+bx^2+cx+d\\) has zeros \\(0\\), \\(3\\), and \\(-3\\).\n(i) Find \\(b\\), \\(c\\) and \\(d\\).",
+          "hint": "A monic cubic with zeros \\(\\alpha,\\beta,\\gamma\\) can be written \\((x-\\alpha)(x-\\beta)(x-\\gamma)\\). Write it for the zeros \\(0,3,-3\\), expand, and compare coefficients.",
+          "steps": [
+            {
+              "explain": "Because the leading coefficient of \\(P(x)\\) is 1, \\(P(x)=(x-0)(x-3)(x-(-3))\\).",
+              "work": "\\(P(x)=x(x-3)(x+3)\\)"
+            },
+            {
+              "explain": "Expand using the difference of two squares \\((x-3)(x+3)=x^2-9\\).",
+              "work": "\\(P(x)=x(x^2-9)=x^3-9x\\)"
+            },
+            {
+              "explain": "Compare with \\(x^3+bx^2+cx+d\\): the coefficient of \\(x^2\\) is 0, of \\(x\\) is \\(-9\\) and the constant is 0.",
+              "work": "\\(b=0,\\qquad c=-9,\\qquad d=0\\)"
+            },
+            {
+              "explain": "Check with the zeros: \\(P(3)=27-27=0\\) ✓ and \\(P(-3)=-27+27=0\\) ✓.",
+              "work": "\\(P(0)=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(c=9\\): the sign of \\(c\\) is wrong, so \\(x^3+9x\\) has only one zero.\nC puts the \\(-9\\) on the \\(x^2\\) term: \\(x^3-9x^2\\) has zeros 0 and 9.\nD \\(d=-9\\): then \\(P(0)=-9\\ne0\\), but 0 must be a zero."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "12di"
+          },
+          "keyPoints": [
+            {
+              "text": "zeros",
+              "note": "If the zeros are \\(\\alpha,\\beta,\\gamma\\) and the leading coefficient is 1 then \\(P(x)=(x-\\alpha)(x-\\beta)(x-\\gamma)\\)."
+            }
+          ],
+          "options": [
+            "\\(b=0,\\\\ c=-9,\\\\ d=0\\)",
+            "\\(b=0,\\\\ c=9,\\\\ d=0\\)",
+            "\\(b=-9,\\\\ c=0,\\\\ d=0\\)",
+            "\\(b=0,\\\\ c=-9,\\\\ d=-9\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(b=0,\\\\ c=-9,\\\\ d=0\\)"
+        },
+        {
+          "id": "manly2020-e1-q12dii",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(d) The polynomial \\(P(x)=x^3+bx^2+cx+d\\) has zeros \\(0\\), \\(3\\), and \\(-3\\).\nIt has been shown that \\(P(x)=x^3-9x\\).\n(ii) Without using calculus, sketch the graph of \\(y=P(x)\\).",
+          "hint": "Mark the \\(x\\)-intercepts first. Then decide the end behaviour from the leading term \\(x^3\\) and the sign of \\(P(x)\\) in each interval between the zeros.",
+          "steps": [
+            {
+              "explain": "Intercepts. The zeros give the \\(x\\)-intercepts. Also \\(P(0)=0\\) so the \\(y\\)-intercept is at the origin.",
+              "work": "\\(x=-3,\\ 0,\\ 3\\qquad y\\text{-intercept }(0,0)\\)"
+            },
+            {
+              "explain": "End behaviour. For large \\(|x|\\) the term \\(x^3\\) dominates: positive on the far right and negative on the far left.",
+              "work": "\\(x\\to+\\infty:\\ P\\to+\\infty\\qquad x\\to-\\infty:\\ P\\to-\\infty\\)"
+            },
+            {
+              "explain": "Sign between the zeros. A cubic with three single zeros crosses the axis at each zero, so the sign alternates. Test one value in each interval.",
+              "work": "\\(P(-4)=-64+36=-28<0\\)\n\\(P(-1)=-1+9=8>0\\)\n\\(P(1)=1-9=-8<0\\)\n\\(P(4)=64-36=28>0\\)"
+            },
+            {
+              "explain": "Draw the graph through the three intercepts using these signs (above the axis for \\(-3<x<0\\) and \\(x>3\\); below for \\(x<-3\\) and \\(0<x<3\\)). It is an odd function, so the shape near \\(x=-3\\) mirrors the shape near \\(x=3\\) through the origin.",
+              "work": "\\(P(-x)=-P(x)\\ \\ (\\text{odd function})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"26.6\" y1=\"130.0\" x2=\"355.4\" y2=\"130.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"361.0,130.0 354.0,132.8 354.0,127.2\" fill=\"#475569\"/><line x1=\"190.0\" y1=\"251.5\" x2=\"190.0\" y2=\"14.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,8.5 192.8,15.5 187.2,15.5\" fill=\"#475569\"/><text x=\"357.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"201.0\" y=\"17.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"76.0\" y1=\"127.0\" x2=\"76.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-3</text><line x1=\"304.0\" y1=\"127.0\" x2=\"304.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"313.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"187.0\" y1=\"220.0\" x2=\"193.0\" y2=\"220.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"224.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-10</text><line x1=\"187.0\" y1=\"40.0\" x2=\"193.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"44.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><polyline points=\"55.7,241.0 57.0,232.7 58.2,224.5 59.5,216.6 60.7,208.9 62.0,201.3 63.2,194.0 64.5,186.9 65.7,179.9 67.0,173.2 68.2,166.6 69.5,160.2 70.7,154.0 72.0,148.0 73.2,142.2 74.5,136.6 75.7,131.1 77.0,125.8 78.2,120.7 79.5,115.8 80.8,111.0 82.0,106.4 83.3,102.0 84.5,97.7 85.8,93.6 87.0,89.6 88.3,85.9 89.5,82.2 90.8,78.7 92.0,75.4 93.3,72.3 94.5,69.2 95.8,66.4 97.0,63.6 98.3,61.0 99.5,58.6 100.8,56.3 102.0,54.1 103.3,52.1 104.5,50.2 105.8,48.4 107.0,46.8 108.3,45.3 109.6,43.9 110.8,42.7 112.1,41.5 113.3,40.5 114.6,39.6 115.8,38.8 117.1,38.2 118.3,37.6 119.6,37.2 120.8,36.8 122.1,36.6 123.3,36.5 124.6,36.5 125.8,36.6 127.1,36.7 128.3,37.0 129.6,37.4 130.8,37.9 132.1,38.4 133.3,39.1 134.6,39.8 135.8,40.6 137.1,41.5 138.4,42.5 139.6,43.6 140.9,44.7 142.1,45.9 143.4,47.2 144.6,48.6 145.9,50.0 147.1,51.5 148.4,53.1 149.6,54.7 150.9,56.4 152.1,58.2 153.4,60.0 154.6,61.9 155.9,63.8 157.1,65.8 158.4,67.8 159.6,69.9 160.9,72.0 162.1,74.2 163.4,76.4 164.7,78.6 165.9,80.9 167.2,83.3 168.4,85.6 169.7,88.0 170.9,90.5 172.2,92.9 173.4,95.4 174.7,97.9 175.9,100.5 177.2,103.0 178.4,105.6 179.7,108.2 180.9,110.8 182.2,113.4 183.4,116.1 184.7,118.7 185.9,121.4 187.2,124.0 188.4,126.7 189.7,129.4 190.9,132.0 192.2,134.7 193.5,137.4 194.7,140.0 196.0,142.7 197.2,145.3 198.5,147.9 199.7,150.6 201.0,153.2 202.2,155.7 203.5,158.3 204.7,160.9 206.0,163.4 207.2,165.9 208.5,168.4 209.7,170.8 211.0,173.2 212.2,175.6 213.5,177.9 214.7,180.3 216.0,182.5 217.2,184.8 218.5,187.0 219.8,189.1 221.0,191.2 222.3,193.3 223.5,195.3 224.8,197.2 226.0,199.1 227.3,200.9 228.5,202.7 229.8,204.5 231.0,206.1 232.3,207.7 233.5,209.3 234.8,210.7 236.0,212.1 237.3,213.5 238.5,214.7 239.8,215.9 241.0,217.0 242.3,218.0 243.5,219.0 244.8,219.8 246.1,220.6 247.3,221.3 248.6,221.9 249.8,222.4 251.1,222.8 252.3,223.1 253.6,223.4 254.8,223.5 256.1,223.5 257.3,223.5 258.6,223.3 259.8,223.0 261.1,222.6 262.3,222.1 263.6,221.5 264.8,220.8 266.1,219.9 267.3,219.0 268.6,217.9 269.8,216.7 271.1,215.4 272.3,213.9 273.6,212.4 274.9,210.7 276.1,208.8 277.4,206.9 278.6,204.8 279.9,202.5 281.1,200.2 282.4,197.6 283.6,195.0 284.9,192.2 286.1,189.2 287.4,186.1 288.6,182.9 289.9,179.5 291.1,175.9 292.4,172.2 293.6,168.3 294.9,164.3 296.1,160.1 297.4,155.8 298.6,151.2 299.9,146.6 301.1,141.7 302.4,136.7 303.7,131.5 304.9,126.1 306.2,120.5 307.4,114.8 308.7,108.9 309.9,102.8 311.2,96.5 312.4,90.0 313.7,83.4 314.9,76.5 316.2,69.5 317.4,62.2 318.7,54.8 319.9,47.2 321.2,39.3 322.4,31.3 323.7,23.1 324.9,14.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76.0\" cy=\"130.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"130.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"304.0\" cy=\"130.0\" r=\"5\" fill=\"#dc2626\"/></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "12dii"
+          },
+          "keyPoints": [
+            {
+              "text": "Without using calculus",
+              "note": "Use zeros, end behaviour and the sign in each interval. No turning-point calculation is needed."
+            }
+          ],
+          "answer": "Zeros at \\(x=-3,\\\\ 0,\\\\ 3\\) (and \\(y=0\\) at \\(x=0\\), so \\(y\\)-intercept 0). Leading term \\(x^3\\) with positive coefficient: starts below the axis on the left, ends above on the right.\nSign of \\(P\\): negative for \\(x<-3\\), positive for \\(-3<x<0\\), negative for \\(0<x<3\\), positive for \\(x>3\\). The graph is odd (symmetric through the origin). A smooth curve goes up through \\((-3,0)\\) to a hump between \\(-3\\) and \\(0\\), down through the origin to a dip between \\(0\\) and \\(3\\), and up through \\((3,0)\\).",
+          "solution": "Zeros at \\(x=-3,\\\\ 0,\\\\ 3\\) (and \\(y=0\\) at \\(x=0\\), so \\(y\\)-intercept 0). Leading term \\(x^3\\) with positive coefficient: starts below the axis on the left, ends above on the right.\nSign of \\(P\\): negative for \\(x<-3\\), positive for \\(-3<x<0\\), negative for \\(0<x<3\\), positive for \\(x>3\\). The graph is odd (symmetric through the origin). A smooth curve goes up through \\((-3,0)\\) to a hump between \\(-3\\) and \\(0\\), down through the origin to a dip between \\(0\\) and \\(3\\), and up through \\((3,0)\\).",
+          "manual": true
         }
       ]
     },

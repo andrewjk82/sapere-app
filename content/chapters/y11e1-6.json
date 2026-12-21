@@ -1040,6 +1040,63 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2020-e1-q12diii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) The polynomial \\(P(x)=x^3+bx^2+cx+d\\) has zeros \\(0\\), \\(3\\), and \\(-3\\).\nIt has been shown that \\(P(x)=x^3-9x\\).\n(iii) Hence, or otherwise, solve the inequality \\(\\dfrac{x^2-9}{x}\\ge0\\).",
+          "hint": "Multiply the top and bottom of the fraction by \\(x\\) to relate it to \\(P(x)\\). Because \\(x^2\\) is always positive, the fraction has the same sign as \\(P(x)\\). Read the graph of \\(y=P(x)\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the fraction in terms of \\(P(x)\\) by multiplying top and bottom by \\(x\\) (allowed for \\(x\\ne0\\)).",
+              "work": "\\(\\dfrac{x^2-9}{x}=\\dfrac{x(x^2-9)}{x^2}=\\dfrac{x^3-9x}{x^2}=\\dfrac{P(x)}{x^2}\\)"
+            },
+            {
+              "explain": "Since \\(x^2>0\\) for every \\(x\\ne0\\), dividing by \\(x^2\\) never changes the sign. So the fraction is \\(\\ge0\\) exactly when \\(P(x)\\ge0\\) (and \\(x\\ne0\\)).",
+              "work": "\\(\\dfrac{x^2-9}{x}\\ge0\\ \\Leftrightarrow\\ P(x)\\ge0\\ \\text{ and }x\\ne0\\)"
+            },
+            {
+              "explain": "Read the graph: \\(P(x)\\ge0\\) (on or above the \\(x\\)-axis) for \\(-3\\le x\\le0\\) and for \\(x\\ge3\\). The green parts are the solution; the open circle marks that \\(x=0\\) is not allowed.",
+              "work": "\\(P(x)\\ge0:\\quad -3\\le x\\le0\\ \\ \\text{or}\\ \\ x\\ge3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"26.6\" y1=\"130.0\" x2=\"355.4\" y2=\"130.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"361.0,130.0 354.0,132.8 354.0,127.2\" fill=\"#475569\"/><line x1=\"190.0\" y1=\"251.5\" x2=\"190.0\" y2=\"14.1\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"190.0,8.5 192.8,15.5 187.2,15.5\" fill=\"#475569\"/><text x=\"357.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"201.0\" y=\"17.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"76.0\" y1=\"127.0\" x2=\"76.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-3</text><line x1=\"304.0\" y1=\"127.0\" x2=\"304.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"313.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"187.0\" y1=\"220.0\" x2=\"193.0\" y2=\"220.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"224.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-10</text><line x1=\"187.0\" y1=\"40.0\" x2=\"193.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"44.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><polyline points=\"55.7,241.0 57.0,232.7 58.2,224.5 59.5,216.6 60.7,208.9 62.0,201.3 63.2,194.0 64.5,186.9 65.7,179.9 67.0,173.2 68.2,166.6 69.5,160.2 70.7,154.0 72.0,148.0 73.2,142.2 74.5,136.6 75.7,131.1 77.0,125.8 78.2,120.7 79.5,115.8 80.8,111.0 82.0,106.4 83.3,102.0 84.5,97.7 85.8,93.6 87.0,89.6 88.3,85.9 89.5,82.2 90.8,78.7 92.0,75.4 93.3,72.3 94.5,69.2 95.8,66.4 97.0,63.6 98.3,61.0 99.5,58.6 100.8,56.3 102.0,54.1 103.3,52.1 104.5,50.2 105.8,48.4 107.0,46.8 108.3,45.3 109.6,43.9 110.8,42.7 112.1,41.5 113.3,40.5 114.6,39.6 115.8,38.8 117.1,38.2 118.3,37.6 119.6,37.2 120.8,36.8 122.1,36.6 123.3,36.5 124.6,36.5 125.8,36.6 127.1,36.7 128.3,37.0 129.6,37.4 130.8,37.9 132.1,38.4 133.3,39.1 134.6,39.8 135.8,40.6 137.1,41.5 138.4,42.5 139.6,43.6 140.9,44.7 142.1,45.9 143.4,47.2 144.6,48.6 145.9,50.0 147.1,51.5 148.4,53.1 149.6,54.7 150.9,56.4 152.1,58.2 153.4,60.0 154.6,61.9 155.9,63.8 157.1,65.8 158.4,67.8 159.6,69.9 160.9,72.0 162.1,74.2 163.4,76.4 164.7,78.6 165.9,80.9 167.2,83.3 168.4,85.6 169.7,88.0 170.9,90.5 172.2,92.9 173.4,95.4 174.7,97.9 175.9,100.5 177.2,103.0 178.4,105.6 179.7,108.2 180.9,110.8 182.2,113.4 183.4,116.1 184.7,118.7 185.9,121.4 187.2,124.0 188.4,126.7 189.7,129.4 190.9,132.0 192.2,134.7 193.5,137.4 194.7,140.0 196.0,142.7 197.2,145.3 198.5,147.9 199.7,150.6 201.0,153.2 202.2,155.7 203.5,158.3 204.7,160.9 206.0,163.4 207.2,165.9 208.5,168.4 209.7,170.8 211.0,173.2 212.2,175.6 213.5,177.9 214.7,180.3 216.0,182.5 217.2,184.8 218.5,187.0 219.8,189.1 221.0,191.2 222.3,193.3 223.5,195.3 224.8,197.2 226.0,199.1 227.3,200.9 228.5,202.7 229.8,204.5 231.0,206.1 232.3,207.7 233.5,209.3 234.8,210.7 236.0,212.1 237.3,213.5 238.5,214.7 239.8,215.9 241.0,217.0 242.3,218.0 243.5,219.0 244.8,219.8 246.1,220.6 247.3,221.3 248.6,221.9 249.8,222.4 251.1,222.8 252.3,223.1 253.6,223.4 254.8,223.5 256.1,223.5 257.3,223.5 258.6,223.3 259.8,223.0 261.1,222.6 262.3,222.1 263.6,221.5 264.8,220.8 266.1,219.9 267.3,219.0 268.6,217.9 269.8,216.7 271.1,215.4 272.3,213.9 273.6,212.4 274.9,210.7 276.1,208.8 277.4,206.9 278.6,204.8 279.9,202.5 281.1,200.2 282.4,197.6 283.6,195.0 284.9,192.2 286.1,189.2 287.4,186.1 288.6,182.9 289.9,179.5 291.1,175.9 292.4,172.2 293.6,168.3 294.9,164.3 296.1,160.1 297.4,155.8 298.6,151.2 299.9,146.6 301.1,141.7 302.4,136.7 303.7,131.5 304.9,126.1 306.2,120.5 307.4,114.8 308.7,108.9 309.9,102.8 311.2,96.5 312.4,90.0 313.7,83.4 314.9,76.5 316.2,69.5 317.4,62.2 318.7,54.8 319.9,47.2 321.2,39.3 322.4,31.3 323.7,23.1 324.9,14.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76.0\" cy=\"130.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"130.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"304.0\" cy=\"130.0\" r=\"5\" fill=\"#dc2626\"/><polyline points=\"76.0,130.0 77.1,125.2 78.3,120.6 79.4,116.1 80.6,111.7 81.7,107.5 82.8,103.4 84.0,99.5 85.1,95.7 86.3,92.0 87.4,88.4 88.5,85.0 89.7,81.8 90.8,78.6 92.0,75.6 93.1,72.7 94.2,69.9 95.4,67.3 96.5,64.7 97.7,62.3 98.8,60.0 99.9,57.8 101.1,55.8 102.2,53.8 103.4,52.0 104.5,50.3 105.6,48.6 106.8,47.1 107.9,45.7 109.1,44.4 110.2,43.2 111.3,42.2 112.5,41.2 113.6,40.3 114.8,39.5 115.9,38.8 117.0,38.2 118.2,37.7 119.3,37.3 120.5,36.9 121.6,36.7 122.7,36.5 123.9,36.5 125.0,36.5 126.2,36.6 127.3,36.8 128.4,37.0 129.6,37.4 130.7,37.8 131.9,38.3 133.0,38.9 134.1,39.5 135.3,40.2 136.4,41.0 137.6,41.9 138.7,42.8 139.8,43.8 141.0,44.8 142.1,45.9 143.3,47.1 144.4,48.4 145.5,49.6 146.7,51.0 147.8,52.4 149.0,53.9 150.1,55.4 151.2,56.9 152.4,58.5 153.5,60.2 154.7,61.9 155.8,63.7 156.9,65.5 158.1,67.3 159.2,69.2 160.4,71.1 161.5,73.0 162.6,75.0 163.8,77.1 164.9,79.1 166.1,81.2 167.2,83.3 168.3,85.5 169.5,87.7 170.6,89.9 171.8,92.1 172.9,94.4 174.0,96.6 175.2,98.9 176.3,101.3 177.5,103.6 178.6,105.9 179.7,108.3 180.9,110.7 182.0,113.1 183.2,115.5 184.3,117.9 185.4,120.3 186.6,122.7 187.7,125.1 188.9,127.6 190.0,130.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"304.0,130.0 304.4,128.4 304.8,126.7 305.1,125.1 305.5,123.4 305.9,121.7 306.3,120.0 306.7,118.3 307.0,116.5 307.4,114.8 307.8,113.0 308.2,111.2 308.6,109.4 308.9,107.6 309.3,105.7 309.7,103.8 310.1,102.0 310.5,100.1 310.8,98.2 311.2,96.2 311.6,94.3 312.0,92.3 312.4,90.3 312.7,88.3 313.1,86.3 313.5,84.3 313.9,82.2 314.3,80.2 314.6,78.1 315.0,76.0 315.4,73.9 315.8,71.7 316.2,69.6 316.5,67.4 316.9,65.2 317.3,63.0 317.7,60.8 318.1,58.5 318.4,56.2 318.8,54.0 319.2,51.7 319.6,49.3 320.0,47.0 320.3,44.6 320.7,42.3 321.1,39.9 321.5,37.5 321.9,35.0 322.2,32.6 322.6,30.1 323.0,27.6 323.4,25.1 323.8,22.6 324.1,20.0 324.5,17.5 324.9,14.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"130.0\" r=\"5.5\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"133.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(x) ≥ 0</text><text x=\"133.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3 ≤ x < 0</text><text x=\"315.4\" y=\"166.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(x) ≥ 0</text><text x=\"315.4\" y=\"182.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x ≥ 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Remove \\(x=0\\) because the original fraction is undefined there (division by zero). Keep \\(x=-3\\) and \\(x=3\\): the fraction equals 0 there and the inequality allows equality.",
+              "work": "\\(-3\\le x<0\\qquad\\text{or}\\qquad x\\ge3\\)"
+            },
+            {
+              "explain": "Check a value: \\(x=-1\\) gives \\(\\dfrac{1-9}{-1}=8\\ge0\\) ✓; \\(x=1\\) gives \\(\\dfrac{1-9}{1}=-8<0\\) (excluded, as expected).",
+              "work": "\\(x=-1:\\ 8\\ge0\\ \\checkmark\\qquad x=1:\\ -8<0\\ \\times\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B includes \\(x=0\\), where the fraction is undefined.\nC gives the intervals where \\(P(x)\\le0\\) (below the axis): it is the solution of the opposite inequality.\nD \\(x\\le-3\\ \\text{or}\\ x\\ge3\\) ignores the sign of \\(x\\) in the denominator: for \\(x=-4\\), \\(\\dfrac{16-9}{-4}=-\\dfrac{7}{4}<0\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "12diii"
+          },
+          "keyPoints": [
+            {
+              "text": "solve the inequality",
+              "note": "Do not multiply both sides by \\(x\\) (its sign changes); use \\(\\dfrac{x^2-9}{x}=\\dfrac{P(x)}{x^2}\\) or a sign table."
+            }
+          ],
+          "options": [
+            "\\(-3\\le x<0\\ \\ \\text{or}\\ \\ x\\ge3\\)",
+            "\\(-3\\le x\\le0\\ \\ \\text{or}\\ \\ x\\ge3\\)",
+            "\\(x\\le-3\\ \\ \\text{or}\\ \\ 0<x\\le3\\)",
+            "\\(x\\le-3\\ \\ \\text{or}\\ \\ x\\ge3\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(-3\\le x<0\\ \\ \\text{or}\\ \\ x\\ge3\\)"
         }
       ]
     },
@@ -6051,6 +6108,111 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2020-e1-q14di",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(d) Consider the function \\(f(x)=e^x-\\dfrac{1}{e^x}\\).\n(i) Show that \\(f(x)\\) is increasing for all values of \\(x\\).",
+          "hint": "A function is increasing where its derivative is positive. Write \\(\\dfrac{1}{e^x}\\) as \\(e^{-x}\\), differentiate, and explain why the result is always positive.",
+          "steps": [
+            {
+              "explain": "Rewrite \\(\\dfrac{1}{e^x}\\) with a negative power.",
+              "work": "\\(f(x)=e^x-e^{-x}\\)"
+            },
+            {
+              "explain": "Differentiate. \\(\\dfrac{d}{dx}e^{-x}=-e^{-x}\\), so the minus sign in front becomes a plus.",
+              "work": "\\(f'(x)=e^x-(-e^{-x})=e^x+e^{-x}\\)"
+            },
+            {
+              "explain": "Explain the sign. An exponential function is always positive, so each term is positive and so is their sum.",
+              "work": "\\(e^x>0\\ \\text{and}\\ e^{-x}>0\\ \\text{for all }x\\ \\Rightarrow\\ f'(x)>0\\)"
+            },
+            {
+              "explain": "Because \\(f'(x)>0\\) for all \\(x\\), the function is increasing everywhere. The graph (blue) always goes up; every tangent (green) has a positive slope.",
+              "work": "\\(f\\text{ is increasing for all real }x\\ \\ \\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 272\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.6\" y1=\"140.0\" x2=\"278.8\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"284.4,140.0 277.4,142.8 277.4,137.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"272.0\" x2=\"150.0\" y2=\"8.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,3.2 152.8,10.2 147.2,10.2\" fill=\"#475569\"/><text x=\"280.4\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"161.0\" y=\"12.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"54.0\" y1=\"137.0\" x2=\"54.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"102.0\" y1=\"137.0\" x2=\"102.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"198.0\" y1=\"137.0\" x2=\"198.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"246.0\" y1=\"137.0\" x2=\"246.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"246.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"236.0\" x2=\"153.0\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"240.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"147.0\" y1=\"188.0\" x2=\"153.0\" y2=\"188.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"192.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"147.0\" y1=\"92.0\" x2=\"153.0\" y2=\"92.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"96.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.0\" y1=\"44.0\" x2=\"153.0\" y2=\"44.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"48.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polyline points=\"109.1,267.5 109.7,264.3 110.3,261.1 110.8,258.0 111.4,255.0 112.0,252.1 112.6,249.2 113.1,246.3 113.7,243.6 114.3,240.9 114.9,238.2 115.4,235.6 116.0,233.1 116.6,230.6 117.2,228.1 117.7,225.8 118.3,223.4 118.9,221.1 119.5,218.9 120.0,216.7 120.6,214.6 121.2,212.5 121.8,210.4 122.4,208.4 122.9,206.4 123.5,204.4 124.1,202.5 124.7,200.6 125.2,198.8 125.8,197.0 126.4,195.2 127.0,193.5 127.5,191.8 128.1,190.1 128.7,188.5 129.3,186.8 129.8,185.2 130.4,183.7 131.0,182.1 131.6,180.6 132.1,179.1 132.7,177.6 133.3,176.2 133.9,174.7 134.4,173.3 135.0,171.9 135.6,170.6 136.2,169.2 136.8,167.9 137.3,166.5 137.9,165.2 138.5,163.9 139.1,162.7 139.6,161.4 140.2,160.1 140.8,158.9 141.4,157.7 141.9,156.4 142.5,155.2 143.1,154.0 143.7,152.8 144.2,151.6 144.8,150.4 145.4,149.3 146.0,148.1 146.5,146.9 147.1,145.8 147.7,144.6 148.3,143.5 148.8,142.3 149.4,141.2 150.0,140.0 150.6,138.8 151.2,137.7 151.7,136.5 152.3,135.4 152.9,134.2 153.5,133.1 154.0,131.9 154.6,130.7 155.2,129.6 155.8,128.4 156.3,127.2 156.9,126.0 157.5,124.8 158.1,123.6 158.6,122.3 159.2,121.1 159.8,119.9 160.4,118.6 160.9,117.3 161.5,116.1 162.1,114.8 162.7,113.5 163.2,112.1 163.8,110.8 164.4,109.4 165.0,108.1 165.6,106.7 166.1,105.3 166.7,103.8 167.3,102.4 167.9,100.9 168.4,99.4 169.0,97.9 169.6,96.3 170.2,94.8 170.7,93.2 171.3,91.5 171.9,89.9 172.5,88.2 173.0,86.5 173.6,84.8 174.2,83.0 174.8,81.2 175.3,79.4 175.9,77.5 176.5,75.6 177.1,73.6 177.6,71.6 178.2,69.6 178.8,67.5 179.4,65.4 180.0,63.3 180.5,61.1 181.1,58.9 181.7,56.6 182.3,54.2 182.8,51.9 183.4,49.4 184.0,46.9 184.6,44.4 185.1,41.8 185.7,39.1 186.3,36.4 186.9,33.7 187.4,30.8 188.0,27.9 188.6,25.0 189.2,22.0 189.7,18.9 190.3,15.7 190.9,12.5 191.5,9.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"29.6\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text><text x=\"68.4\" y=\"68.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f is always rising</text><line x1=\"108.0\" y1=\"260.3\" x2=\"134.4\" y2=\"164.7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"136.8\" y1=\"166.4\" x2=\"163.2\" y2=\"113.6\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"165.6\" y1=\"115.3\" x2=\"192.0\" y2=\"19.7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "14di"
+          },
+          "keyPoints": [
+            {
+              "text": "increasing",
+              "note": "Increasing means \\(f'(x)>0\\): differentiate and explain why the result is positive."
+            }
+          ],
+          "answer": "\\(f(x)=e^x-e^{-x}\\ \\Rightarrow\\ f'(x)=e^x+e^{-x}\\). Since \\(e^x>0\\) and \\(e^{-x}>0\\) for all \\(x\\), \\(f'(x)>0\\) for all \\(x\\), so \\(f\\) is increasing for all \\(x\\).",
+          "solution": "\\(f(x)=e^x-e^{-x}\\ \\Rightarrow\\ f'(x)=e^x+e^{-x}\\). Since \\(e^x>0\\) and \\(e^{-x}>0\\) for all \\(x\\), \\(f'(x)>0\\) for all \\(x\\), so \\(f\\) is increasing for all \\(x\\).",
+          "manual": true
+        },
+        {
+          "id": "manly2020-e1-q14dii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(d) Consider the function \\(f(x)=e^x-\\dfrac{1}{e^x}\\).\n(ii) Find the equation of the inverse function \\(y=f^{-1}(x)\\).",
+          "hint": "Swap \\(x\\) and \\(y\\), then solve for \\(y\\). The equation contains \\(e^y\\) and \\(e^{-y}\\): let \\(u=e^y\\) to turn it into a quadratic, and think about which root is positive.",
+          "steps": [
+            {
+              "explain": "Write \\(y=f(x)\\) and swap \\(x\\) and \\(y\\) (this is the equation of the inverse).",
+              "work": "\\(x=e^y-\\dfrac{1}{e^y}\\)"
+            },
+            {
+              "explain": "Let \\(u=e^y\\) (so \\(u>0\\)) to get a quadratic. Multiply every term by \\(u\\).",
+              "work": "\\(x=u-\\dfrac{1}{u}\\)\n\\(xu=u^2-1\\)\n\\(u^2-xu-1=0\\)"
+            },
+            {
+              "explain": "Solve the quadratic with the quadratic formula (\\(a=1,\\\\ b=-x,\\\\ c=-1\\)).",
+              "work": "\\(u=\\dfrac{x\\pm\\sqrt{x^2-4(1)(-1)}}{2}=\\dfrac{x\\pm\\sqrt{x^2+4}}{2}\\)"
+            },
+            {
+              "explain": "Choose the sign. Since \\(u=e^y>0\\), we cannot have a negative value. The minus root is negative because \\(\\sqrt{x^2+4}>|x|\\), so reject it.",
+              "work": "\\(u=\\dfrac{x+\\sqrt{x^2+4}}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 272\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.6\" y1=\"140.0\" x2=\"278.8\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"284.4,140.0 277.4,142.8 277.4,137.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"272.0\" x2=\"150.0\" y2=\"8.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,3.2 152.8,10.2 147.2,10.2\" fill=\"#475569\"/><text x=\"280.4\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"161.0\" y=\"12.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"54.0\" y1=\"137.0\" x2=\"54.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"102.0\" y1=\"137.0\" x2=\"102.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"198.0\" y1=\"137.0\" x2=\"198.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"246.0\" y1=\"137.0\" x2=\"246.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"246.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"236.0\" x2=\"153.0\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"240.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"147.0\" y1=\"188.0\" x2=\"153.0\" y2=\"188.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"192.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"147.0\" y1=\"92.0\" x2=\"153.0\" y2=\"92.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"96.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.0\" y1=\"44.0\" x2=\"153.0\" y2=\"44.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"48.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"30.0\" y1=\"260.0\" x2=\"270.0\" y2=\"20.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"73.2\" y=\"233.6\" text-anchor=\"end\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x</text><polyline points=\"109.1,267.5 109.7,264.3 110.3,261.1 110.8,258.0 111.4,255.0 112.0,252.1 112.6,249.2 113.1,246.3 113.7,243.6 114.3,240.9 114.9,238.2 115.4,235.6 116.0,233.1 116.6,230.6 117.2,228.1 117.7,225.8 118.3,223.4 118.9,221.1 119.5,218.9 120.0,216.7 120.6,214.6 121.2,212.5 121.8,210.4 122.4,208.4 122.9,206.4 123.5,204.4 124.1,202.5 124.7,200.6 125.2,198.8 125.8,197.0 126.4,195.2 127.0,193.5 127.5,191.8 128.1,190.1 128.7,188.5 129.3,186.8 129.8,185.2 130.4,183.7 131.0,182.1 131.6,180.6 132.1,179.1 132.7,177.6 133.3,176.2 133.9,174.7 134.4,173.3 135.0,171.9 135.6,170.6 136.2,169.2 136.8,167.9 137.3,166.5 137.9,165.2 138.5,163.9 139.1,162.7 139.6,161.4 140.2,160.1 140.8,158.9 141.4,157.7 141.9,156.4 142.5,155.2 143.1,154.0 143.7,152.8 144.2,151.6 144.8,150.4 145.4,149.3 146.0,148.1 146.5,146.9 147.1,145.8 147.7,144.6 148.3,143.5 148.8,142.3 149.4,141.2 150.0,140.0 150.6,138.8 151.2,137.7 151.7,136.5 152.3,135.4 152.9,134.2 153.5,133.1 154.0,131.9 154.6,130.7 155.2,129.6 155.8,128.4 156.3,127.2 156.9,126.0 157.5,124.8 158.1,123.6 158.6,122.3 159.2,121.1 159.8,119.9 160.4,118.6 160.9,117.3 161.5,116.1 162.1,114.8 162.7,113.5 163.2,112.1 163.8,110.8 164.4,109.4 165.0,108.1 165.6,106.7 166.1,105.3 166.7,103.8 167.3,102.4 167.9,100.9 168.4,99.4 169.0,97.9 169.6,96.3 170.2,94.8 170.7,93.2 171.3,91.5 171.9,89.9 172.5,88.2 173.0,86.5 173.6,84.8 174.2,83.0 174.8,81.2 175.3,79.4 175.9,77.5 176.5,75.6 177.1,73.6 177.6,71.6 178.2,69.6 178.8,67.5 179.4,65.4 180.0,63.3 180.5,61.1 181.1,58.9 181.7,56.6 182.3,54.2 182.8,51.9 183.4,49.4 184.0,46.9 184.6,44.4 185.1,41.8 185.7,39.1 186.3,36.4 186.9,33.7 187.4,30.8 188.0,27.9 188.6,25.0 189.2,22.0 189.7,18.9 190.3,15.7 190.9,12.5 191.5,9.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"20.4,181.3 21.7,181.0 23.0,180.8 24.3,180.6 25.6,180.3 26.9,180.1 28.2,179.9 29.5,179.6 30.8,179.4 32.1,179.1 33.4,178.9 34.7,178.7 36.0,178.4 37.2,178.2 38.5,177.9 39.8,177.6 41.1,177.4 42.4,177.1 43.7,176.9 45.0,176.6 46.3,176.3 47.6,176.0 48.9,175.8 50.2,175.5 51.5,175.2 52.8,174.9 54.1,174.6 55.4,174.3 56.7,174.0 58.0,173.7 59.3,173.4 60.6,173.1 61.9,172.8 63.2,172.5 64.5,172.2 65.8,171.9 67.1,171.6 68.4,171.2 69.6,170.9 70.9,170.6 72.2,170.2 73.5,169.9 74.8,169.5 76.1,169.2 77.4,168.8 78.7,168.5 80.0,168.1 81.3,167.7 82.6,167.4 83.9,167.0 85.2,166.6 86.5,166.2 87.8,165.8 89.1,165.4 90.4,165.0 91.7,164.6 93.0,164.2 94.3,163.8 95.6,163.4 96.9,162.9 98.2,162.5 99.5,162.0 100.8,161.6 102.0,161.1 103.3,160.7 104.6,160.2 105.9,159.7 107.2,159.3 108.5,158.8 109.8,158.3 111.1,157.8 112.4,157.3 113.7,156.8 115.0,156.2 116.3,155.7 117.6,155.2 118.9,154.6 120.2,154.1 121.5,153.5 122.8,153.0 124.1,152.4 125.4,151.8 126.7,151.2 128.0,150.7 129.3,150.1 130.6,149.5 131.9,148.9 133.2,148.3 134.4,147.6 135.7,147.0 137.0,146.4 138.3,145.8 139.6,145.1 140.9,144.5 142.2,143.9 143.5,143.2 144.8,142.6 146.1,141.9 147.4,141.3 148.7,140.6 150.0,140.0 151.3,139.4 152.6,138.7 153.9,138.1 155.2,137.4 156.5,136.8 157.8,136.1 159.1,135.5 160.4,134.9 161.7,134.2 163.0,133.6 164.3,133.0 165.6,132.4 166.8,131.7 168.1,131.1 169.4,130.5 170.7,129.9 172.0,129.3 173.3,128.8 174.6,128.2 175.9,127.6 177.2,127.0 178.5,126.5 179.8,125.9 181.1,125.4 182.4,124.8 183.7,124.3 185.0,123.8 186.3,123.2 187.6,122.7 188.9,122.2 190.2,121.7 191.5,121.2 192.8,120.7 194.1,120.3 195.4,119.8 196.7,119.3 198.0,118.9 199.2,118.4 200.5,118.0 201.8,117.5 203.1,117.1 204.4,116.6 205.7,116.2 207.0,115.8 208.3,115.4 209.6,115.0 210.9,114.6 212.2,114.2 213.5,113.8 214.8,113.4 216.1,113.0 217.4,112.6 218.7,112.3 220.0,111.9 221.3,111.5 222.6,111.2 223.9,110.8 225.2,110.5 226.5,110.1 227.8,109.8 229.1,109.4 230.4,109.1 231.6,108.8 232.9,108.4 234.2,108.1 235.5,107.8 236.8,107.5 238.1,107.2 239.4,106.9 240.7,106.6 242.0,106.3 243.3,106.0 244.6,105.7 245.9,105.4 247.2,105.1 248.5,104.8 249.8,104.5 251.1,104.2 252.4,104.0 253.7,103.7 255.0,103.4 256.3,103.1 257.6,102.9 258.9,102.6 260.2,102.4 261.5,102.1 262.8,101.8 264.0,101.6 265.3,101.3 266.6,101.1 267.9,100.9 269.2,100.6 270.5,100.4 271.8,100.1 273.1,99.9 274.4,99.7 275.7,99.4 277.0,99.2 278.3,99.0 279.6,98.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"133.2\" y=\"27.2\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text><text x=\"246.0\" y=\"126.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f⁻¹(x)</text></svg>"
+              }
+            },
+            {
+              "explain": "Take natural logarithms to solve \\(e^y=u\\) for \\(y\\).",
+              "work": "\\(e^y=\\dfrac{x+\\sqrt{x^2+4}}{2}\\)\n\\(y=\\ln\\left(\\dfrac{x+\\sqrt{x^2+4}}{2}\\right)\\)"
+            },
+            {
+              "explain": "Check with a point: \\(f(0)=1-1=0\\), so \\(f^{-1}(0)=0\\): \\(\\ln\\dfrac{0+2}{2}=\\ln1=0\\) ✓.",
+              "work": "\\(f^{-1}(0)=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B takes the negative root, so the argument of the logarithm is negative and the log is undefined.\nC leaves out the division by 2 (the quadratic formula has \\(2a=2\\) in the denominator).\nD has \\(x^2-4\\) under the root: the discriminant is \\(x^2-4(1)(-1)=x^2+4\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "14dii"
+          },
+          "keyPoints": [
+            {
+              "text": "inverse function",
+              "note": "Swap \\(x\\) and \\(y\\), substitute \\(u=e^y\\), solve the quadratic, take the positive root."
+            }
+          ],
+          "options": [
+            "\\(y=\\ln\\left(\\dfrac{x+\\sqrt{x^2+4}}{2}\\right)\\)",
+            "\\(y=\\ln\\left(\\dfrac{x-\\sqrt{x^2+4}}{2}\\right)\\)",
+            "\\(y=\\ln\\left(x+\\sqrt{x^2+4}\\right)\\)",
+            "\\(y=\\ln\\left(\\dfrac{x+\\sqrt{x^2-4}}{2}\\right)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(y=\\ln\\left(\\dfrac{x+\\sqrt{x^2+4}}{2}\\right)\\)"
         }
       ]
     },
@@ -7645,6 +7807,63 @@
           ],
           "answer": 2,
           "solution": "\\(x\\ge0,\\ \\ y\\le2\\)"
+        },
+        {
+          "id": "manly2020-e1-q14diii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(d) Consider the function \\(f(x)=e^x-\\dfrac{1}{e^x}\\).\n(iii) It has been shown that \\(f^{-1}(x)=\\ln\\left(\\dfrac{x+\\sqrt{x^2+4}}{2}\\right)\\). Hence, or otherwise, solve \\(e^x-\\dfrac{1}{e^x}=5\\). Give your answer correct to two decimal places.",
+          "hint": "The equation says \\(f(x)=5\\). Apply the inverse function to both sides: \\(x=f^{-1}(5)\\). Substitute \\(x=5\\) into the formula from part (ii).",
+          "steps": [
+            {
+              "explain": "Recognise the equation as \\(f(x)=5\\). Applying \\(f^{-1}\\) to both sides gives the solution directly.",
+              "work": "\\(f(x)=5\\ \\Rightarrow\\ x=f^{-1}(5)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 272\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.6\" y1=\"140.0\" x2=\"278.8\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"284.4,140.0 277.4,142.8 277.4,137.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"272.0\" x2=\"150.0\" y2=\"8.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,3.2 152.8,10.2 147.2,10.2\" fill=\"#475569\"/><text x=\"280.4\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"161.0\" y=\"12.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"54.0\" y1=\"137.0\" x2=\"54.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"102.0\" y1=\"137.0\" x2=\"102.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"198.0\" y1=\"137.0\" x2=\"198.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"246.0\" y1=\"137.0\" x2=\"246.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"246.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"236.0\" x2=\"153.0\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"240.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"147.0\" y1=\"188.0\" x2=\"153.0\" y2=\"188.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"192.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"147.0\" y1=\"92.0\" x2=\"153.0\" y2=\"92.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"96.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.0\" y1=\"44.0\" x2=\"153.0\" y2=\"44.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"48.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polyline points=\"109.1,267.5 109.7,264.3 110.3,261.1 110.8,258.0 111.4,255.0 112.0,252.1 112.6,249.2 113.1,246.3 113.7,243.6 114.3,240.9 114.9,238.2 115.4,235.6 116.0,233.1 116.6,230.6 117.2,228.1 117.7,225.8 118.3,223.4 118.9,221.1 119.5,218.9 120.0,216.7 120.6,214.6 121.2,212.5 121.8,210.4 122.4,208.4 122.9,206.4 123.5,204.4 124.1,202.5 124.7,200.6 125.2,198.8 125.8,197.0 126.4,195.2 127.0,193.5 127.5,191.8 128.1,190.1 128.7,188.5 129.3,186.8 129.8,185.2 130.4,183.7 131.0,182.1 131.6,180.6 132.1,179.1 132.7,177.6 133.3,176.2 133.9,174.7 134.4,173.3 135.0,171.9 135.6,170.6 136.2,169.2 136.8,167.9 137.3,166.5 137.9,165.2 138.5,163.9 139.1,162.7 139.6,161.4 140.2,160.1 140.8,158.9 141.4,157.7 141.9,156.4 142.5,155.2 143.1,154.0 143.7,152.8 144.2,151.6 144.8,150.4 145.4,149.3 146.0,148.1 146.5,146.9 147.1,145.8 147.7,144.6 148.3,143.5 148.8,142.3 149.4,141.2 150.0,140.0 150.6,138.8 151.2,137.7 151.7,136.5 152.3,135.4 152.9,134.2 153.5,133.1 154.0,131.9 154.6,130.7 155.2,129.6 155.8,128.4 156.3,127.2 156.9,126.0 157.5,124.8 158.1,123.6 158.6,122.3 159.2,121.1 159.8,119.9 160.4,118.6 160.9,117.3 161.5,116.1 162.1,114.8 162.7,113.5 163.2,112.1 163.8,110.8 164.4,109.4 165.0,108.1 165.6,106.7 166.1,105.3 166.7,103.8 167.3,102.4 167.9,100.9 168.4,99.4 169.0,97.9 169.6,96.3 170.2,94.8 170.7,93.2 171.3,91.5 171.9,89.9 172.5,88.2 173.0,86.5 173.6,84.8 174.2,83.0 174.8,81.2 175.3,79.4 175.9,77.5 176.5,75.6 177.1,73.6 177.6,71.6 178.2,69.6 178.8,67.5 179.4,65.4 180.0,63.3 180.5,61.1 181.1,58.9 181.7,56.6 182.3,54.2 182.8,51.9 183.4,49.4 184.0,46.9 184.6,44.4 185.1,41.8 185.7,39.1 186.3,36.4 186.9,33.7 187.4,30.8 188.0,27.9 188.6,25.0 189.2,22.0 189.7,18.9 190.3,15.7 190.9,12.5 191.5,9.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"20.0\" x2=\"279.6\" y2=\"20.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"189.5\" cy=\"20.0\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"189.5\" y1=\"20.0\" x2=\"189.5\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"193.5\" y=\"170.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x ≈ 1.65</text><text x=\"34.8\" y=\"13.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(x=5\\) into the inverse function.",
+              "work": "\\(x=\\ln\\left(\\dfrac{5+\\sqrt{25+4}}{2}\\right)=\\ln\\left(\\dfrac{5+\\sqrt{29}}{2}\\right)\\)"
+            },
+            {
+              "explain": "Evaluate on a calculator: \\(\\sqrt{29}\\approx5.3852\\).",
+              "work": "\\(\\dfrac{5+5.3852}{2}=5.1926\\)\n\\(x=\\ln5.1926\\approx1.6472\\)"
+            },
+            {
+              "explain": "Round to two decimal places.",
+              "work": "\\(x\\approx1.65\\)"
+            },
+            {
+              "explain": "Check: \\(e^{1.65}\\approx5.207\\) and \\(\\dfrac{1}{5.207}\\approx0.192\\), so \\(5.207-0.192=5.015\\) ✓ (close to 5; rounding).",
+              "work": "\\(f(1.65)\\approx5.0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(1.61\\) is \\(\\ln5\\): it treats the equation as \\(e^x=5\\) and ignores the \\(-\\dfrac{1}{e^x}\\).\nC \\(2.34\\) is \\(\\ln\\left(5+\\sqrt{29}\\right)\\): it forgets the division by 2.\nD \\(1.57\\) uses \\(\\sqrt{x^2-4}\\) (that is, \\(\\sqrt{21}\\)) instead of \\(\\sqrt{29}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "14diii"
+          },
+          "keyPoints": [
+            {
+              "text": "solve",
+              "note": "Hence: this is \\(x=f^{-1}(5)\\)."
+            }
+          ],
+          "options": [
+            "1.65",
+            "1.61",
+            "2.34",
+            "1.57"
+          ],
+          "answer": 0,
+          "solution": "1.65"
         }
       ]
     },

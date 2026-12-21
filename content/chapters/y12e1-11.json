@@ -1825,6 +1825,117 @@
           "answer": "A decreasing curve on \\(0\\le x\\le2\\) from \\(\\left(0,\\dfrac{\\pi}{2}\\right)\\) through \\((1,0)\\) to \\(\\left(2,-\\dfrac{\\pi}{2}\\right)\\).",
           "solution": "A decreasing curve on \\(0\\le x\\le2\\) from \\(\\left(0,\\dfrac{\\pi}{2}\\right)\\) through \\((1,0)\\) to \\(\\left(2,-\\dfrac{\\pi}{2}\\right)\\).",
           "manual": true
+        },
+        {
+          "id": "manly2020-e1-q11c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) Find the area enclosed by the curve \\(y=\\tan^{-1}x\\), the \\(y\\)-axis and the lines \\(y=\\pm\\dfrac{\\pi}{4}\\).\n(Express your answer in simplest exact form.)",
+          "hint": "Because the region is bounded by horizontal lines, integrate with respect to \\(y\\). Rewrite the curve as \\(x\\) in terms of \\(y\\), then use the symmetry of the region about the \\(x\\)-axis.",
+          "steps": [
+            {
+              "explain": "Make \\(x\\) the subject: the inverse of \\(y=\\tan^{-1}x\\) is \\(x=\\tan y\\). The region lies between the \\(y\\)-axis (\\(x=0\\)) and this curve, for \\(-\\dfrac{\\pi}{4}\\le y\\le\\dfrac{\\pi}{4}\\).",
+              "work": "\\(y=\\tan^{-1}x\\ \\Leftrightarrow\\ x=\\tan y\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"8.5\" y1=\"110.0\" x2=\"335.4\" y2=\"110.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"341.0,110.0 334.0,112.8 334.0,107.2\" fill=\"#475569\"/><line x1=\"170.0\" y1=\"224.0\" x2=\"170.0\" y2=\"1.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,-4.0 172.8,3.0 167.2,3.0\" fill=\"#475569\"/><text x=\"337.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"181.0\" y=\"5.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"170.0,110.0 170.0,110.0 171.9,108.1 173.7,106.3 175.6,104.4 177.5,102.5 179.4,100.7 181.2,98.8 183.1,96.9 185.0,95.1 187.0,93.2 188.9,91.3 190.8,89.5 192.8,87.6 194.8,85.8 196.8,83.9 198.8,82.0 200.9,80.2 202.9,78.3 205.0,76.4 207.2,74.6 209.4,72.7 211.6,70.8 213.8,69.0 216.1,67.1 218.4,65.2 220.8,63.4 223.2,61.5 225.7,59.6 228.2,57.8 230.8,55.9 233.5,54.0 236.2,52.2 239.0,50.3 241.9,48.4 244.9,46.6 248.0,44.7 251.1,42.8 254.4,41.0 257.8,39.1 261.3,37.3 265.0,35.4 170.0,35.4\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"170.0,110.0 170.0,110.0 168.1,111.9 166.3,113.7 164.4,115.6 162.5,117.5 160.6,119.3 158.8,121.2 156.9,123.1 155.0,124.9 153.0,126.8 151.1,128.7 149.2,130.5 147.2,132.4 145.2,134.2 143.2,136.1 141.2,138.0 139.1,139.8 137.1,141.7 135.0,143.6 132.8,145.4 130.6,147.3 128.4,149.2 126.2,151.0 123.9,152.9 121.6,154.8 119.2,156.6 116.8,158.5 114.3,160.4 111.8,162.2 109.2,164.1 106.5,166.0 103.8,167.8 101.0,169.7 98.1,171.6 95.1,173.4 92.0,175.3 88.9,177.2 85.6,179.0 82.2,180.9 78.7,182.7 75.0,184.6 170.0,184.6\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"13.2,207.5 14.8,207.0 16.4,206.6 18.0,206.2 19.5,205.7 21.1,205.3 22.7,204.8 24.2,204.4 25.8,203.9 27.4,203.4 28.9,202.9 30.5,202.4 32.1,201.9 33.6,201.4 35.2,200.9 36.8,200.4 38.3,199.8 39.9,199.3 41.5,198.8 43.0,198.2 44.6,197.6 46.2,197.1 47.7,196.5 49.3,195.9 50.9,195.3 52.4,194.7 54.0,194.0 55.6,193.4 57.1,192.8 58.7,192.1 60.3,191.4 61.8,190.8 63.4,190.1 65.0,189.4 66.5,188.7 68.1,187.9 69.7,187.2 71.2,186.5 72.8,185.7 74.4,184.9 76.0,184.1 77.5,183.3 79.1,182.5 80.7,181.7 82.2,180.9 83.8,180.0 85.4,179.1 86.9,178.3 88.5,177.4 90.1,176.5 91.6,175.5 93.2,174.6 94.8,173.6 96.3,172.7 97.9,171.7 99.5,170.7 101.0,169.7 102.6,168.6 104.2,167.6 105.7,166.5 107.3,165.4 108.9,164.3 110.4,163.2 112.0,162.1 113.6,160.9 115.1,159.8 116.7,158.6 118.3,157.4 119.8,156.2 121.4,154.9 123.0,153.7 124.5,152.4 126.1,151.1 127.7,149.8 129.2,148.5 130.8,147.2 132.4,145.8 133.9,144.5 135.5,143.1 137.1,141.7 138.7,140.3 140.2,138.9 141.8,137.4 143.4,136.0 144.9,134.5 146.5,133.0 148.1,131.6 149.6,130.1 151.2,128.6 152.8,127.1 154.3,125.5 155.9,124.0 157.5,122.5 159.0,120.9 160.6,119.4 162.2,117.8 163.7,116.3 165.3,114.7 166.9,113.1 168.4,111.6 170.0,110.0 171.6,108.4 173.1,106.9 174.7,105.3 176.3,103.7 177.8,102.2 179.4,100.6 181.0,99.1 182.5,97.5 184.1,96.0 185.7,94.5 187.2,92.9 188.8,91.4 190.4,89.9 191.9,88.4 193.5,87.0 195.1,85.5 196.6,84.0 198.2,82.6 199.8,81.1 201.4,79.7 202.9,78.3 204.5,76.9 206.1,75.5 207.6,74.2 209.2,72.8 210.8,71.5 212.3,70.2 213.9,68.9 215.5,67.6 217.0,66.3 218.6,65.1 220.2,63.8 221.7,62.6 223.3,61.4 224.9,60.2 226.4,59.1 228.0,57.9 229.6,56.8 231.1,55.7 232.7,54.6 234.3,53.5 235.8,52.4 237.4,51.4 239.0,50.3 240.5,49.3 242.1,48.3 243.7,47.3 245.2,46.4 246.8,45.4 248.4,44.5 249.9,43.5 251.5,42.6 253.1,41.7 254.6,40.9 256.2,40.0 257.8,39.1 259.3,38.3 260.9,37.5 262.5,36.7 264.1,35.9 265.6,35.1 267.2,34.3 268.8,33.5 270.3,32.8 271.9,32.1 273.5,31.3 275.0,30.6 276.6,29.9 278.2,29.2 279.7,28.6 281.3,27.9 282.9,27.2 284.4,26.6 286.0,26.0 287.6,25.3 289.1,24.7 290.7,24.1 292.3,23.5 293.8,22.9 295.4,22.4 297.0,21.8 298.5,21.2 300.1,20.7 301.7,20.2 303.2,19.6 304.8,19.1 306.4,18.6 307.9,18.1 309.5,17.6 311.1,17.1 312.6,16.6 314.2,16.1 315.8,15.6 317.3,15.2 318.9,14.7 320.5,14.3 322.0,13.8 323.6,13.4 325.2,13.0 326.8,12.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"35.4\" x2=\"322.0\" y2=\"35.4\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"18.0\" y1=\"184.6\" x2=\"322.0\" y2=\"184.6\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"75.0\" y1=\"107.0\" x2=\"75.0\" y2=\"113.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"75.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-1</text><line x1=\"265.0\" y1=\"107.0\" x2=\"265.0\" y2=\"113.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"265.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><circle cx=\"265.0\" cy=\"35.4\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"75.0\" cy=\"184.6\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"170.0\" cy=\"35.4\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"170.0\" cy=\"184.6\" r=\"4\" fill=\"#1e293b\"/><text x=\"155.8\" y=\"30.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"155.8\" y=\"45.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"150.6\" y1=\"33.4\" x2=\"161.0\" y2=\"33.4\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"139.2\" y=\"197.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"155.8\" y=\"189.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"155.8\" y=\"204.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"150.6\" y1=\"192.6\" x2=\"161.0\" y2=\"192.6\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"271.0\" y=\"72.1\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = tan⁻¹x</text><text x=\"229.1\" y=\"64.3\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"113.8\" y=\"158.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text></svg>"
+              }
+            },
+            {
+              "explain": "The region above the \\(x\\)-axis (blue) is the mirror image of the region below (red), so use symmetry: the area is TWICE the area for \\(0\\le y\\le\\dfrac{\\pi}{4}\\).",
+              "work": "\\(A=2\\int_0^{\\frac{\\pi}{4}}\\tan y\\,dy\\)"
+            },
+            {
+              "explain": "Integrate. Write \\(\\tan y=\\dfrac{\\sin y}{\\cos y}\\): the numerator is minus the derivative of the denominator, so the integral is \\(-\\ln|\\cos y|\\).",
+              "work": "\\(\\int\\tan y\\,dy=-\\ln|\\cos y|+C\\)\n\\(A=2\\left[-\\ln(\\cos y)\\right]_0^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Substitute the limits \\(\\cos\\dfrac{\\pi}{4}=\\dfrac{\\sqrt{2}}{2}\\) and \\(\\cos0=1\\).",
+              "work": "\\(A=2\\left(-\\ln\\dfrac{\\sqrt{2}}{2}+\\ln1\\right)\\)\n\\(=-2\\ln\\dfrac{\\sqrt{2}}{2}\\)"
+            },
+            {
+              "explain": "Simplify: \\(\\dfrac{\\sqrt{2}}{2}=\\dfrac{1}{\\sqrt{2}}=2^{-\\frac{1}{2}}\\) and \\(-\\ln2^{-\\frac{1}{2}}=\\dfrac{1}{2}\\ln2\\).",
+              "work": "\\(A=-2\\ln2^{-\\frac{1}{2}}=2\\times\\dfrac{1}{2}\\ln2=\\ln2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(\\dfrac{1}{2}\\ln2\\) is only one half of the region (the part above the \\(x\\)-axis).\nC \\(0\\) treats the area below as negative and cancels it. Area is always positive, so use symmetry and double.\nD \\(2\\ln2\\) doubles the answer twice."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "11c"
+          },
+          "keyPoints": [
+            {
+              "text": "area enclosed",
+              "note": "Integrate with respect to \\(y\\) using \\(x=\\tan y\\)."
+            }
+          ],
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\dfrac{1}{2}\\ln2\\)",
+            "0",
+            "\\(2\\ln2\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\ln2\\)"
+        },
+        {
+          "id": "manly2020-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(d) Solve the simultaneous equations for \\(x\\) and \\(y\\), leaving your answer in simplest exact form.\n\\(2\\sin^{-1}x+3\\cos^{-1}y=\\dfrac{3\\pi}{2}\\)\n\\(2\\sin^{-1}x-3\\cos^{-1}y=\\dfrac{\\pi}{2}\\)",
+          "hint": "Treat \\(\\sin^{-1}x\\) and \\(\\cos^{-1}y\\) as two unknown numbers. Add the equations to remove one of them, subtract to remove the other, then take sine and cosine to get \\(x\\) and \\(y\\).",
+          "steps": [
+            {
+              "explain": "Add the two equations: the \\(3\\cos^{-1}y\\) terms cancel.",
+              "work": "\\(4\\sin^{-1}x=\\dfrac{3\\pi}{2}+\\dfrac{\\pi}{2}=2\\pi\\)\n\\(\\sin^{-1}x=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Take the sine of both sides.",
+              "work": "\\(x=\\sin\\dfrac{\\pi}{2}=1\\)"
+            },
+            {
+              "explain": "Subtract the second equation from the first: now the \\(2\\sin^{-1}x\\) terms cancel.",
+              "work": "\\(6\\cos^{-1}y=\\dfrac{3\\pi}{2}-\\dfrac{\\pi}{2}=\\pi\\)\n\\(\\cos^{-1}y=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Take the cosine of both sides.",
+              "work": "\\(y=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}\\)"
+            },
+            {
+              "explain": "Check in the first equation: \\(2\\left(\\dfrac{\\pi}{2}\\right)+3\\left(\\dfrac{\\pi}{6}\\right)=\\pi+\\dfrac{\\pi}{2}=\\dfrac{3\\pi}{2}\\) ✓.",
+              "work": "\\(x=1,\\qquad y=\\dfrac{\\sqrt{3}}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(y=\\dfrac{1}{2}\\) comes from \\(\\cos\\dfrac{\\pi}{3}\\): the value of \\(\\cos^{-1}y\\) is \\(\\dfrac{\\pi}{6}\\), not \\(\\dfrac{\\pi}{3}\\).\nC \\(x=0\\) would need \\(\\sin^{-1}x=0\\): it does not satisfy the first equation.\nD \\(x=-1\\) gives \\(\\sin^{-1}(-1)=-\\dfrac{\\pi}{2}\\), which gives the wrong sign in both equations."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "11d"
+          },
+          "keyPoints": [
+            {
+              "text": "simultaneous equations",
+              "note": "Add to find \\(\\sin^{-1}x\\), subtract to find \\(\\cos^{-1}y\\)."
+            }
+          ],
+          "options": [
+            "\\(x=1,\\ y=\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(x=1,\\ y=\\dfrac{1}{2}\\)",
+            "\\(x=0,\\ y=\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(x=-1,\\ y=\\dfrac{\\sqrt{3}}{2}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=1,\\ y=\\dfrac{\\sqrt{3}}{2}\\)"
         }
       ]
     }

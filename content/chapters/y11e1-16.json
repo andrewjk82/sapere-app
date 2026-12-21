@@ -1648,6 +1648,55 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2020-e1-q12ci",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(c) (i) Show that \\(\\cos3x=4\\cos^3x-3\\cos x\\).",
+          "hint": "Write \\(3x=2x+x\\) and use the compound-angle formula for cosine. Then replace \\(\\cos2x\\) and \\(\\sin2x\\) by their double-angle formulas and change \\(\\sin^2x\\) to \\(1-\\cos^2x\\).",
+          "steps": [
+            {
+              "explain": "Split the angle: \\(3x=2x+x\\) so that we can use a known formula.",
+              "work": "\\(\\cos3x=\\cos(2x+x)\\)"
+            },
+            {
+              "explain": "Compound-angle formula \\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\) with \\(A=2x\\), \\(B=x\\).",
+              "work": "\\(\\cos3x=\\cos2x\\cos x-\\sin2x\\sin x\\)"
+            },
+            {
+              "explain": "Replace the double angles: \\(\\cos2x=2\\cos^2x-1\\) and \\(\\sin2x=2\\sin x\\cos x\\).",
+              "work": "\\(=(2\\cos^2x-1)\\cos x-(2\\sin x\\cos x)\\sin x\\)\n\\(=2\\cos^3x-\\cos x-2\\sin^2x\\cos x\\)"
+            },
+            {
+              "explain": "Replace \\(\\sin^2x\\) by \\(1-\\cos^2x\\) so everything is in terms of \\(\\cos x\\).",
+              "work": "\\(=2\\cos^3x-\\cos x-2(1-\\cos^2x)\\cos x\\)"
+            },
+            {
+              "explain": "Expand the brackets.",
+              "work": "\\(=2\\cos^3x-\\cos x-2\\cos x+2\\cos^3x\\)"
+            },
+            {
+              "explain": "Collect like terms.",
+              "work": "\\(=4\\cos^3x-3\\cos x\\)\n\\(\\therefore\\ \\cos3x=4\\cos^3x-3\\cos x\\ \\ \\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "12ci"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Start from the left side \\(\\cos3x\\) and work to the right side. Do not start from the answer."
+            }
+          ],
+          "answer": "\\(\\cos3x=\\cos(2x+x)=\\cos2x\\cos x-\\sin2x\\sin x\\)\n\\(=(2\\cos^2x-1)\\cos x-2\\sin x\\cos x\\cdot\\sin x=2\\cos^3x-\\cos x-2\\cos x(1-\\cos^2x)\\)\n\\(=2\\cos^3x-\\cos x-2\\cos x+2\\cos^3x=4\\cos^3x-3\\cos x\\)",
+          "solution": "\\(\\cos3x=\\cos(2x+x)=\\cos2x\\cos x-\\sin2x\\sin x\\)\n\\(=(2\\cos^2x-1)\\cos x-2\\sin x\\cos x\\cdot\\sin x=2\\cos^3x-\\cos x-2\\cos x(1-\\cos^2x)\\)\n\\(=2\\cos^3x-\\cos x-2\\cos x+2\\cos^3x=4\\cos^3x-3\\cos x\\)",
+          "manual": true
         }
       ]
     },
@@ -4727,6 +4776,125 @@
           ],
           "answer": 0,
           "solution": "\\(x=\\dfrac{\\pi}{8},\\dfrac{3\\pi}{8},\\dfrac{5\\pi}{8},\\dfrac{7\\pi}{8}\\)"
+        },
+        {
+          "id": "manly2020-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The number of solutions to the equation \\((\\sin^2x-1)(\\tan^2x-1)=0\\) in the domain \\([0,2\\pi]\\) is",
+          "hint": "A product is zero when one of the factors is zero. Solve each factor separately, but check which solutions are allowed: where is \\(\\tan x\\) undefined?",
+          "steps": [
+            {
+              "explain": "Use the null factor law: set each factor equal to zero.",
+              "work": "\\(\\sin^2x-1=0\\qquad\\text{or}\\qquad\\tan^2x-1=0\\)"
+            },
+            {
+              "explain": "Solve the first factor.",
+              "work": "\\(\\sin^2x=1\\ \\Rightarrow\\ \\sin x=\\pm1\\)\n\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\)"
+            },
+            {
+              "explain": "But \\(\\tan x\\) is not defined at \\(x=\\dfrac{\\pi}{2}\\) and \\(x=\\dfrac{3\\pi}{2}\\) (because \\(\\cos x=0\\)), so the whole equation has no meaning there. These two values are EXCLUDED (open circles on the graph).",
+              "work": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x},\\qquad \\cos\\dfrac{\\pi}{2}=\\cos\\dfrac{3\\pi}{2}=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"200.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"315.6,200.0 308.6,202.8 308.6,197.2\" fill=\"#475569\"/><line x1=\"24.0\" y1=\"231.2\" x2=\"24.0\" y2=\"10.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"24.0,5.0 26.8,12.0 21.2,12.0\" fill=\"#475569\"/><text x=\"311.6\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"35.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"24.0,200.0 24.5,200.0 25.1,200.0 25.6,200.0 26.1,199.9 26.6,199.9 27.2,199.8 27.7,199.8 28.2,199.7 28.7,199.6 29.3,199.6 29.8,199.5 30.3,199.4 30.8,199.3 31.4,199.1 31.9,199.0 32.4,198.9 33.0,198.7 33.5,198.5 34.0,198.4 34.5,198.2 35.1,198.0 35.6,197.8 36.1,197.6 36.6,197.3 37.2,197.1 37.7,196.8 38.2,196.6 38.7,196.3 39.3,196.0 39.8,195.7 40.3,195.3 40.8,195.0 41.4,194.6 41.9,194.3 42.4,193.9 43.0,193.4 43.5,193.0 44.0,192.6 44.5,192.1 45.1,191.6 45.6,191.1 46.1,190.5 46.6,190.0 47.2,189.4 47.7,188.8 48.2,188.1 48.7,187.4 49.3,186.7 49.8,186.0 50.3,185.2 50.9,184.4 51.4,183.5 51.9,182.7 52.4,181.7 53.0,180.7 53.5,179.7 54.0,178.6 54.5,177.5 55.1,176.3 55.6,175.0 56.1,173.7 56.6,172.3 57.2,170.8 57.7,169.3 58.2,167.6 58.8,165.9 59.3,164.1 59.8,162.1 60.3,160.1 60.9,157.9 61.4,155.6 61.9,153.2 62.4,150.6 63.0,147.8 63.5,144.8 64.0,141.7 64.5,138.3 65.1,134.7 65.6,130.8 66.1,126.6 66.6,122.1 67.2,117.3 67.7,112.1 68.2,106.5 68.8,100.4 69.3,93.8 69.8,86.5 70.3,78.7 70.9,70.1 71.4,60.6 71.9,50.2 72.4,38.8 73.0,26.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"103.6,38.8 104.6,60.6 105.7,78.7 106.7,93.8 107.8,106.5 108.8,117.3 109.9,126.6 110.9,134.7 112.0,141.7 113.0,147.8 114.1,153.2 115.1,157.9 116.2,162.1 117.2,165.9 118.3,169.3 119.4,172.3 120.4,175.0 121.5,177.5 122.5,179.7 123.6,181.7 124.6,183.5 125.7,185.2 126.7,186.7 127.8,188.1 128.8,189.4 129.9,190.5 130.9,191.6 132.0,192.6 133.0,193.4 134.1,194.3 135.2,195.0 136.2,195.7 137.3,196.3 138.3,196.8 139.4,197.3 140.4,197.8 141.5,198.2 142.5,198.5 143.6,198.9 144.6,199.1 145.7,199.4 146.7,199.6 147.8,199.7 148.8,199.8 149.9,199.9 150.9,200.0 152.0,200.0 153.1,200.0 154.1,199.9 155.2,199.8 156.2,199.7 157.3,199.6 158.3,199.4 159.4,199.1 160.4,198.9 161.5,198.5 162.5,198.2 163.6,197.8 164.6,197.3 165.7,196.8 166.7,196.3 167.8,195.7 168.8,195.0 169.9,194.3 171.0,193.4 172.0,192.6 173.1,191.6 174.1,190.5 175.2,189.4 176.2,188.1 177.3,186.7 178.3,185.2 179.4,183.5 180.4,181.7 181.5,179.7 182.5,177.5 183.6,175.0 184.6,172.3 185.7,169.3 186.8,165.9 187.8,162.1 188.9,157.9 189.9,153.2 191.0,147.8 192.0,141.7 193.1,134.7 194.1,126.6 195.2,117.3 196.2,106.5 197.3,93.8 198.3,78.7 199.4,60.6 200.4,38.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"231.0,26.1 231.6,38.8 232.1,50.2 232.6,60.6 233.1,70.1 233.7,78.7 234.2,86.5 234.7,93.8 235.2,100.4 235.8,106.5 236.3,112.1 236.8,117.3 237.4,122.1 237.9,126.6 238.4,130.8 238.9,134.7 239.5,138.3 240.0,141.7 240.5,144.8 241.0,147.8 241.6,150.6 242.1,153.2 242.6,155.6 243.1,157.9 243.7,160.1 244.2,162.1 244.7,164.1 245.2,165.9 245.8,167.6 246.3,169.3 246.8,170.8 247.4,172.3 247.9,173.7 248.4,175.0 248.9,176.3 249.5,177.5 250.0,178.6 250.5,179.7 251.0,180.7 251.6,181.7 252.1,182.7 252.6,183.5 253.1,184.4 253.7,185.2 254.2,186.0 254.7,186.7 255.3,187.4 255.8,188.1 256.3,188.8 256.8,189.4 257.4,190.0 257.9,190.5 258.4,191.1 258.9,191.6 259.5,192.1 260.0,192.6 260.5,193.0 261.0,193.4 261.6,193.9 262.1,194.3 262.6,194.6 263.2,195.0 263.7,195.3 264.2,195.7 264.7,196.0 265.3,196.3 265.8,196.6 266.3,196.8 266.8,197.1 267.4,197.3 267.9,197.6 268.4,197.8 268.9,198.0 269.5,198.2 270.0,198.4 270.5,198.5 271.0,198.7 271.6,198.9 272.1,199.0 272.6,199.1 273.2,199.3 273.7,199.4 274.2,199.5 274.7,199.6 275.3,199.6 275.8,199.7 276.3,199.8 276.8,199.8 277.4,199.9 277.9,199.9 278.4,200.0 278.9,200.0 279.5,200.0 280.0,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"174.0\" x2=\"280.0\" y2=\"174.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"18.0\" y=\"178.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"88.0\" y1=\"23.2\" x2=\"88.0\" y2=\"207.8\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"216.0\" y1=\"23.2\" x2=\"216.0\" y2=\"207.8\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"56.0\" cy=\"174.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"120.0\" cy=\"174.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"184.0\" cy=\"174.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"248.0\" cy=\"174.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"88.0\" cy=\"200.0\" r=\"5\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2.2\"/><circle cx=\"216.0\" cy=\"200.0\" r=\"5\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2.2\"/><line x1=\"56.0\" y1=\"197.0\" x2=\"56.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"56.0\" y=\"228.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"51.2\" y1=\"218.0\" x2=\"60.8\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"88.0\" y1=\"197.0\" x2=\"88.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"88.0\" y=\"228.7\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"83.2\" y1=\"218.0\" x2=\"92.8\" y2=\"218.0\" stroke=\"#d97706\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"197.0\" x2=\"120.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"120.0\" y=\"228.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"112.9\" y1=\"218.0\" x2=\"127.1\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"152.0\" y1=\"197.0\" x2=\"152.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"217.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"184.0\" y1=\"197.0\" x2=\"184.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><text x=\"184.0\" y=\"228.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"176.9\" y1=\"218.0\" x2=\"191.1\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"216.0\" y1=\"197.0\" x2=\"216.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><text x=\"216.0\" y=\"228.7\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"208.9\" y1=\"218.0\" x2=\"223.1\" y2=\"218.0\" stroke=\"#d97706\" stroke-width=\"1.2\"/><line x1=\"248.0\" y1=\"197.0\" x2=\"248.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7π</text><text x=\"248.0\" y=\"228.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"240.9\" y1=\"218.0\" x2=\"255.1\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"280.0\" y1=\"197.0\" x2=\"280.0\" y2=\"203.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"217.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"152.0\" y=\"88.2\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = tan²x</text><circle cx=\"64\" cy=\"242\" r=\"5\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"76.0\" y=\"246.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">excluded: tan x is undefined</text><circle cx=\"294.0\" cy=\"242.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"306.0\" y=\"246.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">solutions</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve the second factor.",
+              "work": "\\(\\tan^2x=1\\ \\Rightarrow\\ \\tan x=\\pm1\\)\n\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Count the valid solutions in \\([0,2\\pi]\\): the four values above.",
+              "work": "\\(\\text{number of solutions}=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(2\\) counts only \\(\\dfrac{\\pi}{2}\\) and \\(\\dfrac{3\\pi}{2}\\) from the first factor, which are not allowed.\nC \\(6\\) adds the two excluded values \\(\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\) to the four correct ones.\nD \\(8\\) is more than the total of 6 candidates (2 from the first factor and 4 from the second), so it cannot be right even before the exclusions."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "8"
+          },
+          "keyPoints": [
+            {
+              "text": "number of solutions",
+              "note": "Solve each factor, then reject any value where \\(\\tan x\\) is undefined."
+            }
+          ],
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": 1,
+          "solution": "4"
+        },
+        {
+          "id": "manly2020-e1-q12cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(c) (ii) It has been shown that \\(\\cos3x=4\\cos^3x-3\\cos x\\). Find all solutions to the equation \\(\\cos3x+2\\cos x=0\\) over the domain \\([-2\\pi,2\\pi]\\).",
+          "hint": "Replace \\(\\cos3x\\) using the identity you were given. You will get a cubic in \\(\\cos x\\) with a common factor. Be careful not to divide by \\(\\cos x\\) (you would lose solutions).",
+          "steps": [
+            {
+              "explain": "Substitute the identity into the equation.",
+              "work": "\\(4\\cos^3x-3\\cos x+2\\cos x=0\\)\n\\(4\\cos^3x-\\cos x=0\\)"
+            },
+            {
+              "explain": "Factorise. Take out the common factor \\(\\cos x\\) (do NOT divide by it).",
+              "work": "\\(\\cos x\\,(4\\cos^2x-1)=0\\)\n\\(\\cos x\\,(2\\cos x-1)(2\\cos x+1)=0\\)"
+            },
+            {
+              "explain": "Null factor law: one of the three factors is zero.",
+              "work": "\\(\\cos x=0\\qquad\\text{or}\\qquad\\cos x=\\dfrac{1}{2}\\qquad\\text{or}\\qquad\\cos x=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Solve \\(\\cos x=0\\) on \\([-2\\pi,2\\pi]\\). The cosine is zero at odd multiples of \\(\\dfrac{\\pi}{2}\\).",
+              "work": "\\(x=\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2}\\qquad(4\\text{ solutions})\\)"
+            },
+            {
+              "explain": "Solve \\(\\cos x=\\dfrac{1}{2}\\). The basic angle is \\(\\dfrac{\\pi}{3}\\); cosine is positive in quadrants 1 and 4, and also use the other turn.",
+              "work": "\\(x=\\pm\\dfrac{\\pi}{3},\\ \\pm\\left(2\\pi-\\dfrac{\\pi}{3}\\right)=\\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{5\\pi}{3}\\qquad(4\\text{ solutions})\\)"
+            },
+            {
+              "explain": "Solve \\(\\cos x=-\\dfrac{1}{2}\\). The basic angle is \\(\\dfrac{\\pi}{3}\\); cosine is negative in quadrants 2 and 3.",
+              "work": "\\(x=\\pm\\left(\\pi-\\dfrac{\\pi}{3}\\right),\\ \\pm\\left(\\pi+\\dfrac{\\pi}{3}\\right)=\\pm\\dfrac{2\\pi}{3},\\ \\pm\\dfrac{4\\pi}{3}\\qquad(4\\text{ solutions})\\)"
+            },
+            {
+              "explain": "Combine: 12 solutions in total.",
+              "work": "\\(x=\\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{2\\pi}{3},\\ \\pm\\dfrac{4\\pi}{3},\\ \\pm\\dfrac{3\\pi}{2},\\ \\pm\\dfrac{5\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B only lists positive values, but the domain \\([-2\\pi,2\\pi]\\) also has the negative values.\nC has lost the solutions of \\(\\cos x=0\\): dividing both sides by \\(\\cos x\\) removes them.\nD is missing the solutions of \\(\\cos x=-\\dfrac{1}{2}\\), namely \\(\\pm\\dfrac{2\\pi}{3},\\pm\\dfrac{4\\pi}{3}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "12cii"
+          },
+          "keyPoints": [
+            {
+              "text": "all solutions",
+              "note": "Factorise, do not divide by \\(\\cos x\\): three equations, each gives 4 solutions in \\([-2\\pi,2\\pi]\\)."
+            }
+          ],
+          "options": [
+            "\\(x=\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2},\\ \\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{2\\pi}{3},\\ \\pm\\dfrac{4\\pi}{3},\\ \\pm\\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{2},\\ \\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3},\\ \\dfrac{3\\pi}{2},\\ \\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{2\\pi}{3},\\ \\pm\\dfrac{4\\pi}{3},\\ \\pm\\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2},\\ \\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{5\\pi}{3}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=\\pm\\dfrac{\\pi}{2},\\ \\pm\\dfrac{3\\pi}{2},\\ \\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{2\\pi}{3},\\ \\pm\\dfrac{4\\pi}{3},\\ \\pm\\dfrac{5\\pi}{3}\\)"
         }
       ]
     },
@@ -6877,6 +7045,117 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2020-e1-q13bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) (i) Express \\(2\\sqrt{3}\\sin x-2\\cos x\\) in the form \\(R\\sin(x-\\alpha)\\) where \\(R>0\\) and \\(0<\\alpha<\\dfrac{\\pi}{2}\\).",
+          "hint": "Expand \\(R\\sin(x-\\alpha)\\) with the compound-angle formula and compare the coefficients of \\(\\sin x\\) and \\(\\cos x\\). That gives two equations for \\(R\\cos\\alpha\\) and \\(R\\sin\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Expand \\(R\\sin(x-\\alpha)\\) using \\(\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B\\).",
+              "work": "\\(R\\sin(x-\\alpha)=R\\cos\\alpha\\,\\sin x-R\\sin\\alpha\\,\\cos x\\)"
+            },
+            {
+              "explain": "Compare coefficients with \\(2\\sqrt{3}\\sin x-2\\cos x\\).",
+              "work": "\\(R\\cos\\alpha=2\\sqrt{3}\\qquad(1)\\)\n\\(R\\sin\\alpha=2\\qquad(2)\\)"
+            },
+            {
+              "explain": "Find \\(R\\): square and add (using \\(\\sin^2\\alpha+\\cos^2\\alpha=1\\)).",
+              "work": "\\(R^2=(2\\sqrt{3})^2+2^2=12+4=16\\)\n\\(R=4\\qquad(R>0)\\)"
+            },
+            {
+              "explain": "Find \\(\\alpha\\): divide (2) by (1).",
+              "work": "\\(\\tan\\alpha=\\dfrac{R\\sin\\alpha}{R\\cos\\alpha}=\\dfrac{2}{2\\sqrt{3}}=\\dfrac{1}{\\sqrt{3}}\\)\n\\(\\alpha=\\dfrac{\\pi}{6}\\qquad\\left(0<\\alpha<\\dfrac{\\pi}{2}\\right)\\)"
+            },
+            {
+              "explain": "Write the answer.",
+              "work": "\\(2\\sqrt{3}\\sin x-2\\cos x=4\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\)"
+            },
+            {
+              "explain": "Check at \\(x=0\\): left side \\(=-2\\); right side \\(4\\sin\\left(-\\dfrac{\\pi}{6}\\right)=4\\times\\left(-\\dfrac{1}{2}\\right)=-2\\) ✓.",
+              "work": "\\(-2=-2\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\(\\alpha=\\dfrac{\\pi}{3}\\): that would need \\(\\tan\\alpha=\\sqrt{3}\\) (the coefficients swapped).\nC has \\(R=16\\): it uses \\(R^2\\) instead of \\(R\\) (forgetting the square root).\nD has \\(x+\\dfrac{\\pi}{6}\\): the minus sign in \\(-2\\cos x\\) means \\(\\sin(x-\\alpha)\\), not \\(\\sin(x+\\alpha)\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "13bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Express",
+              "note": "Compare \\(R\\cos\\alpha\\) with the coefficient of \\(\\sin x\\) and \\(R\\sin\\alpha\\) with the (positive) coefficient of \\(\\cos x\\)."
+            }
+          ],
+          "options": [
+            "\\(4\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(4\\sin\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(16\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(4\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(4\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\)"
+        },
+        {
+          "id": "manly2020-e1-q13bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(b) (ii) It has been shown that \\(2\\sqrt{3}\\sin x-2\\cos x=4\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\). Find the values of \\(x\\) for which \\(f(x)=2\\sqrt{3}\\sin x-2\\cos x\\) attains its maximum value over the domain \\([-2\\pi,2\\pi]\\).",
+          "hint": "The largest value of a sine is 1. So \\(f\\) is largest when the sine factor equals 1. Solve for \\(x\\) and list every solution in the domain (the sine repeats every \\(2\\pi\\), forwards and backwards).",
+          "steps": [
+            {
+              "explain": "The maximum value of \\(4\\sin(\\cdot)\\) is \\(4\\), reached when the sine equals 1.",
+              "work": "\\(\\sin\\left(x-\\dfrac{\\pi}{6}\\right)=1\\)"
+            },
+            {
+              "explain": "Solve: sine is 1 at \\(\\dfrac{\\pi}{2}\\) and every \\(2\\pi\\) after or before it.",
+              "work": "\\(x-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{2}+2k\\pi\\qquad(k\\text{ an integer})\\)\n\\(x=\\dfrac{\\pi}{2}+\\dfrac{\\pi}{6}+2k\\pi=\\dfrac{2\\pi}{3}+2k\\pi\\)"
+            },
+            {
+              "explain": "List the values in \\([-2\\pi,2\\pi]\\).",
+              "work": "\\(k=0:\\ x=\\dfrac{2\\pi}{3}\\ \\checkmark\\)\n\\(k=-1:\\ x=\\dfrac{2\\pi}{3}-2\\pi=-\\dfrac{4\\pi}{3}\\ \\checkmark\\)\n\\(k=1:\\ x=\\dfrac{8\\pi}{3}>2\\pi\\ \\times\\)\n\\(k=-2:\\ x=-\\dfrac{10\\pi}{3}<-2\\pi\\ \\times\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 185\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"1.0\" y1=\"92.0\" x2=\"444.2\" y2=\"92.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"449.8,92.0 442.8,94.8 442.8,89.2\" fill=\"#475569\"/><line x1=\"222.0\" y1=\"181.3\" x2=\"222.0\" y2=\"8.3\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"222.0,2.7 224.8,9.7 219.2,9.7\" fill=\"#475569\"/><text x=\"445.8\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"233.0\" y=\"11.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"8.4\" y1=\"89.0\" x2=\"8.4\" y2=\"95.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"8.4\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2π</text><line x1=\"115.2\" y1=\"89.0\" x2=\"115.2\" y2=\"95.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"115.2\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"328.8\" y1=\"89.0\" x2=\"328.8\" y2=\"95.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"328.8\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"435.6\" y1=\"89.0\" x2=\"435.6\" y2=\"95.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"435.6\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"219.0\" y1=\"168.0\" x2=\"225.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"172.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-4</text><line x1=\"219.0\" y1=\"16.0\" x2=\"225.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polyline points=\"8.4,130.0 9.8,127.2 11.2,124.4 12.6,121.5 14.1,118.5 15.5,115.5 16.9,112.4 18.3,109.4 19.8,106.2 21.2,103.1 22.6,99.9 24.0,96.8 25.5,93.6 26.9,90.4 28.3,87.2 29.7,84.1 31.2,80.9 32.6,77.8 34.0,74.6 35.4,71.6 36.9,68.5 38.3,65.5 39.7,62.5 41.1,59.6 42.6,56.8 44.0,54.0 45.4,51.3 46.8,48.6 48.2,46.1 49.7,43.6 51.1,41.1 52.5,38.8 53.9,36.6 55.4,34.5 56.8,32.4 58.2,30.5 59.6,28.7 61.1,27.0 62.5,25.4 63.9,23.9 65.3,22.6 66.8,21.3 68.2,20.2 69.6,19.2 71.0,18.4 72.5,17.7 73.9,17.1 75.3,16.6 76.7,16.3 78.2,16.1 79.6,16.0 81.0,16.1 82.4,16.3 83.9,16.6 85.3,17.1 86.7,17.7 88.1,18.4 89.6,19.2 91.0,20.2 92.4,21.3 93.8,22.6 95.2,23.9 96.7,25.4 98.1,27.0 99.5,28.7 100.9,30.5 102.4,32.4 103.8,34.5 105.2,36.6 106.6,38.8 108.1,41.1 109.5,43.6 110.9,46.1 112.3,48.6 113.8,51.3 115.2,54.0 116.6,56.8 118.0,59.6 119.5,62.5 120.9,65.5 122.3,68.5 123.7,71.6 125.2,74.6 126.6,77.8 128.0,80.9 129.4,84.1 130.9,87.2 132.3,90.4 133.7,93.6 135.1,96.8 136.5,99.9 138.0,103.1 139.4,106.2 140.8,109.4 142.2,112.4 143.7,115.5 145.1,118.5 146.5,121.5 147.9,124.4 149.4,127.2 150.8,130.0 152.2,132.7 153.6,135.4 155.1,137.9 156.5,140.4 157.9,142.9 159.3,145.2 160.8,147.4 162.2,149.5 163.6,151.6 165.0,153.5 166.5,155.3 167.9,157.0 169.3,158.6 170.7,160.1 172.2,161.4 173.6,162.7 175.0,163.8 176.4,164.8 177.9,165.6 179.3,166.3 180.7,166.9 182.1,167.4 183.5,167.7 185.0,167.9 186.4,168.0 187.8,167.9 189.2,167.7 190.7,167.4 192.1,166.9 193.5,166.3 194.9,165.6 196.4,164.8 197.8,163.8 199.2,162.7 200.6,161.4 202.1,160.1 203.5,158.6 204.9,157.0 206.3,155.3 207.8,153.5 209.2,151.6 210.6,149.5 212.0,147.4 213.5,145.2 214.9,142.9 216.3,140.4 217.7,137.9 219.2,135.4 220.6,132.7 222.0,130.0 223.4,127.2 224.8,124.4 226.3,121.5 227.7,118.5 229.1,115.5 230.5,112.4 232.0,109.4 233.4,106.2 234.8,103.1 236.2,99.9 237.7,96.8 239.1,93.6 240.5,90.4 241.9,87.2 243.4,84.1 244.8,80.9 246.2,77.8 247.6,74.6 249.1,71.6 250.5,68.5 251.9,65.5 253.3,62.5 254.8,59.6 256.2,56.8 257.6,54.0 259.0,51.3 260.5,48.6 261.9,46.1 263.3,43.6 264.7,41.1 266.1,38.8 267.6,36.6 269.0,34.5 270.4,32.4 271.8,30.5 273.3,28.7 274.7,27.0 276.1,25.4 277.5,23.9 279.0,22.6 280.4,21.3 281.8,20.2 283.2,19.2 284.7,18.4 286.1,17.7 287.5,17.1 288.9,16.6 290.4,16.3 291.8,16.1 293.2,16.0 294.6,16.1 296.1,16.3 297.5,16.6 298.9,17.1 300.3,17.7 301.8,18.4 303.2,19.2 304.6,20.2 306.0,21.3 307.5,22.6 308.9,23.9 310.3,25.4 311.7,27.0 313.1,28.7 314.6,30.5 316.0,32.4 317.4,34.5 318.8,36.6 320.3,38.8 321.7,41.1 323.1,43.6 324.5,46.1 326.0,48.6 327.4,51.3 328.8,54.0 330.2,56.8 331.7,59.6 333.1,62.5 334.5,65.5 335.9,68.5 337.4,71.6 338.8,74.6 340.2,77.8 341.6,80.9 343.1,84.1 344.5,87.2 345.9,90.4 347.3,93.6 348.8,96.8 350.2,99.9 351.6,103.1 353.0,106.2 354.4,109.4 355.9,112.4 357.3,115.5 358.7,118.5 360.1,121.5 361.6,124.4 363.0,127.2 364.4,130.0 365.8,132.7 367.3,135.4 368.7,137.9 370.1,140.4 371.5,142.9 373.0,145.2 374.4,147.4 375.8,149.5 377.2,151.6 378.7,153.5 380.1,155.3 381.5,157.0 382.9,158.6 384.4,160.1 385.8,161.4 387.2,162.7 388.6,163.8 390.1,164.8 391.5,165.6 392.9,166.3 394.3,166.9 395.8,167.4 397.2,167.7 398.6,167.9 400.0,168.0 401.4,167.9 402.9,167.7 404.3,167.4 405.7,166.9 407.1,166.3 408.6,165.6 410.0,164.8 411.4,163.8 412.8,162.7 414.3,161.4 415.7,160.1 417.1,158.6 418.5,157.0 420.0,155.3 421.4,153.5 422.8,151.6 424.2,149.5 425.7,147.4 427.1,145.2 428.5,142.9 429.9,140.4 431.4,137.9 432.8,135.4 434.2,132.7 435.6,130.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"79.6\" cy=\"16.0\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"79.6\" y1=\"16.0\" x2=\"79.6\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"293.2\" cy=\"16.0\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"293.2\" y1=\"16.0\" x2=\"293.2\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"263.0\" y=\"-3.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(</text><text x=\"281.7\" y=\"-11.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"281.7\" y=\"3.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"274.2\" y1=\"-8.0\" x2=\"289.2\" y2=\"-8.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"293.2\" y=\"-3.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"> , 4)</text><text x=\"45.8\" y=\"-3.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−</text><text x=\"71.6\" y=\"-11.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4π</text><text x=\"71.6\" y=\"3.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"64.1\" y1=\"-8.0\" x2=\"79.2\" y2=\"-8.0\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"83.2\" y=\"-3.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"> , 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "The graph \\(y=4\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\) has its two peaks (height 4) at these two values.",
+              "work": "\\(x=\\dfrac{2\\pi}{3}\\quad\\text{or}\\quad x=-\\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B misses the negative solution \\(-\\dfrac{4\\pi}{3}\\) in the domain.\nC ignores the phase shift \\(\\dfrac{\\pi}{6}\\): it solves \\(\\sin x=1\\).\nD uses \\(x-\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3}\\): it mixes up which expression equals \\(\\dfrac{\\pi}{2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "13bii"
+          },
+          "keyPoints": [
+            {
+              "text": "maximum value",
+              "note": "The maximum is where the sine factor equals 1. Then list all solutions in the domain."
+            }
+          ],
+          "options": [
+            "\\(x=\\dfrac{2\\pi}{3},\\ -\\dfrac{4\\pi}{3}\\)",
+            "\\(x=\\dfrac{2\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{2},\\ -\\dfrac{3\\pi}{2}\\)",
+            "\\(x=\\dfrac{5\\pi}{6},\\ -\\dfrac{7\\pi}{6}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=\\dfrac{2\\pi}{3},\\ -\\dfrac{4\\pi}{3}\\)"
         }
       ]
     }

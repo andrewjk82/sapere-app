@@ -1666,6 +1666,93 @@
           ],
           "answer": 0,
           "solution": "\\(f'(x)=-\\dfrac{1}{\\left(\\sin^{-1}x\\right)^2\\sqrt{1-x^2}},\\quad -1<x<0\\ \\text{or}\\ 0<x<1\\)"
+        },
+        {
+          "id": "manly2020-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "What is the derivative of \\(\\tan^{-1}\\left(\\dfrac{x}{2}\\right)\\)?",
+          "hint": "Use the rule for the derivative of the inverse tangent of a function of \\(x\\): the derivative of \\(\\tan^{-1}\\left(\\dfrac{x}{a}\\right)\\) is \\(\\dfrac{a}{a^2+x^2}\\). Check it by the chain rule.",
+          "steps": [
+            {
+              "explain": "Use the chain rule with \\(u=\\dfrac{x}{2}\\): the derivative of \\(\\tan^{-1}u\\) is \\(\\dfrac{1}{1+u^2}\\), multiplied by \\(\\dfrac{du}{dx}\\).",
+              "work": "\\(u=\\dfrac{x}{2}\\quad\\Rightarrow\\quad\\dfrac{du}{dx}=\\dfrac{1}{2}\\)\n\\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{1}{1+u^2}\\cdot\\dfrac{du}{dx}\\)"
+            },
+            {
+              "explain": "Substitute \\(u=\\dfrac{x}{2}\\).",
+              "work": "\\(\\dfrac{1}{1+\\left(\\dfrac{x}{2}\\right)^2}\\times\\dfrac{1}{2}\\)\n\\(=\\dfrac{1}{1+\\dfrac{x^2}{4}}\\times\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Multiply the top and bottom of the first fraction by 4 to clear the small fraction.",
+              "work": "\\(\\dfrac{1}{1+\\dfrac{x^2}{4}}=\\dfrac{4}{4+x^2}\\)\n\\(\\dfrac{4}{4+x^2}\\times\\dfrac{1}{2}=\\dfrac{2}{4+x^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(\\dfrac{1}{2(4+x^2)}\\) forgets to clear the \\(\\dfrac{x^2}{4}\\): the \\(4\\) should multiply the numerator.\nB \\(\\dfrac{1}{4+x^2}\\) is what you get if you multiply by \\(\\dfrac{1}{4}\\) instead of \\(\\dfrac{1}{2}\\).\nD \\(\\dfrac{4}{4+x^2}\\) leaves out the chain-rule factor \\(\\dfrac{1}{2}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "3"
+          },
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule: differentiate the outside \\(\\tan^{-1}u\\), then multiply by \\(\\dfrac{du}{dx}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{2(4+x^2)}\\)",
+            "\\(\\dfrac{1}{4+x^2}\\)",
+            "\\(\\dfrac{2}{4+x^2}\\)",
+            "\\(\\dfrac{4}{4+x^2}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{2}{4+x^2}\\)"
+        },
+        {
+          "id": "manly2020-e1-q14bi",
+          "type": "review",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "(b) (i) Show that \\(\\dfrac{d}{dx}\\left\\{x\\tan^{-1}x\\right\\}=\\dfrac{x}{1+x^2}+\\tan^{-1}x\\).",
+          "hint": "The expression is a product of two functions of \\(x\\): use the product rule. You will need the derivative of \\(\\tan^{-1}x\\).",
+          "steps": [
+            {
+              "explain": "Spot the product: \\(x\\tan^{-1}x\\) is \\(u\\) times \\(v\\) with \\(u=x\\) and \\(v=\\tan^{-1}x\\).",
+              "work": "\\(u=x,\\qquad v=\\tan^{-1}x\\)"
+            },
+            {
+              "explain": "Find the two derivatives.",
+              "work": "\\(u'=1\\)\n\\(v'=\\dfrac{1}{1+x^2}\\)"
+            },
+            {
+              "explain": "Product rule: \\(\\dfrac{d}{dx}(uv)=u'v+uv'\\).",
+              "work": "\\(=1\\times\\tan^{-1}x+x\\times\\dfrac{1}{1+x^2}\\)"
+            },
+            {
+              "explain": "Tidy up and match the printed form.",
+              "work": "\\(=\\tan^{-1}x+\\dfrac{x}{1+x^2}=\\dfrac{x}{1+x^2}+\\tan^{-1}x\\ \\ \\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "14bi"
+          },
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use the product rule and the derivative \\(\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^2}\\)."
+            }
+          ],
+          "answer": "Product rule with \\(u=x\\) and \\(v=\\tan^{-1}x\\):\n\\(\\dfrac{d}{dx}\\left(x\\tan^{-1}x\\right)=1\\cdot\\tan^{-1}x+x\\cdot\\dfrac{1}{1+x^2}=\\dfrac{x}{1+x^2}+\\tan^{-1}x\\ \\ \\blacksquare\\)",
+          "solution": "Product rule with \\(u=x\\) and \\(v=\\tan^{-1}x\\):\n\\(\\dfrac{d}{dx}\\left(x\\tan^{-1}x\\right)=1\\cdot\\tan^{-1}x+x\\cdot\\dfrac{1}{1+x^2}=\\dfrac{x}{1+x^2}+\\tan^{-1}x\\ \\ \\blacksquare\\)",
+          "manual": true
         }
       ]
     },
@@ -3109,6 +3196,163 @@
           ],
           "answer": 0,
           "solution": "2"
+        },
+        {
+          "id": "manly2020-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "What is the value of \\(k\\) such that \\(\\displaystyle\\int_0^k\\dfrac{1}{\\sqrt{4-x^2}}\\,dx=\\dfrac{\\pi}{3}\\)?",
+          "hint": "This is the standard integral for the inverse sine. Find the antiderivative, substitute the limits, then solve the equation for \\(k\\).",
+          "steps": [
+            {
+              "explain": "Use the standard integral \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\left(\\dfrac{x}{a}\\right)+C\\) with \\(a=2\\) (because \\(4=2^2\\)).",
+              "work": "\\(\\displaystyle\\int_0^k\\dfrac{1}{\\sqrt{4-x^2}}\\,dx=\\left[\\sin^{-1}\\left(\\dfrac{x}{2}\\right)\\right]_0^k\\)"
+            },
+            {
+              "explain": "Substitute the limits \\(x=k\\) and \\(x=0\\).",
+              "work": "\\(=\\sin^{-1}\\left(\\dfrac{k}{2}\\right)-\\sin^{-1}(0)\\)\n\\(=\\sin^{-1}\\left(\\dfrac{k}{2}\\right)\\)"
+            },
+            {
+              "explain": "Set this equal to \\(\\dfrac{\\pi}{3}\\) and take the sine of both sides.",
+              "work": "\\(\\sin^{-1}\\left(\\dfrac{k}{2}\\right)=\\dfrac{\\pi}{3}\\)\n\\(\\dfrac{k}{2}=\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}\\)"
+            },
+            {
+              "explain": "Solve for \\(k\\).",
+              "work": "\\(k=2\\times\\dfrac{\\sqrt{3}}{2}=\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(k=1\\) gives \\(\\sin^{-1}\\dfrac{1}{2}=\\dfrac{\\pi}{6}\\), not \\(\\dfrac{\\pi}{3}\\).\nC \\(k=2\\) gives \\(\\sin^{-1}1=\\dfrac{\\pi}{2}\\).\nD \\(k=2\\sqrt{3}\\approx3.46\\) is bigger than 2, so the integrand \\(\\dfrac{1}{\\sqrt{4-x^2}}\\) is not even defined for all \\(x\\) up to \\(k\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "7"
+          },
+          "keyPoints": [
+            {
+              "text": "value of",
+              "note": "Antiderivative \\(\\sin^{-1}\\left(\\dfrac{x}{2}\\right)\\), then solve \\(\\sin^{-1}\\left(\\dfrac{k}{2}\\right)=\\dfrac{\\pi}{3}\\)."
+            }
+          ],
+          "options": [
+            "1",
+            "\\(\\sqrt{3}\\)",
+            "2",
+            "\\(2\\sqrt{3}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\sqrt{3}\\)"
+        },
+        {
+          "id": "manly2020-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "(a) Use the substitution \\(u=1-x\\) to evaluate \\(\\displaystyle\\int_0^1x\\sqrt{1-x}\\,dx\\).",
+          "hint": "Everything in the integral must be rewritten in terms of \\(u\\): the \\(x\\) in front, the \\(dx\\), and the limits. Remember to change the limits when you change the variable.",
+          "steps": [
+            {
+              "explain": "Write \\(x\\) and \\(dx\\) in terms of \\(u\\).",
+              "work": "\\(u=1-x\\ \\Rightarrow\\ x=1-u\\)\n\\(\\dfrac{du}{dx}=-1\\ \\Rightarrow\\ dx=-du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\ \\Rightarrow\\ u=1-0=1\\)\n\\(x=1\\ \\Rightarrow\\ u=1-1=0\\)"
+            },
+            {
+              "explain": "Substitute everything into the integral.",
+              "work": "\\(\\int_0^1x\\sqrt{1-x}\\,dx=\\int_{1}^{0}(1-u)\\sqrt{u}\\,(-du)\\)"
+            },
+            {
+              "explain": "Use the minus sign to swap the limits (so the lower limit is the smaller number), and write \\(\\sqrt{u}=u^{\\frac{1}{2}}\\).",
+              "work": "\\(=\\int_0^1(1-u)u^{\\frac{1}{2}}\\,du\\)\n\\(=\\int_0^1\\left(u^{\\frac{1}{2}}-u^{\\frac{3}{2}}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term: add 1 to the power, divide by the new power.",
+              "work": "\\(=\\left[\\dfrac{2}{3}u^{\\frac{3}{2}}-\\dfrac{2}{5}u^{\\frac{5}{2}}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits (\\(u=1\\) gives 1 for every power; \\(u=0\\) gives 0).",
+              "work": "\\(=\\left(\\dfrac{2}{3}-\\dfrac{2}{5}\\right)-0\\)\n\\(=\\dfrac{10}{15}-\\dfrac{6}{15}=\\dfrac{4}{15}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B \\(-\\dfrac{4}{15}\\) keeps the limits \\(1\\to0\\) and forgets the minus from \\(dx=-du\\) (or swaps the limits without changing the sign).\nC \\(\\dfrac{2}{15}\\) integrates without the factors \\(\\dfrac{2}{3}\\) and \\(\\dfrac{2}{5}\\): \\(\\dfrac{1}{3}-\\dfrac{1}{5}\\).\nD \\(\\dfrac{16}{15}\\) adds the two terms instead of subtracting: \\(\\dfrac{2}{3}+\\dfrac{2}{5}\\)."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "13a"
+          },
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change \\(x\\), \\(dx\\) AND the limits."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{4}{15}\\)",
+            "\\(-\\dfrac{4}{15}\\)",
+            "\\(\\dfrac{2}{15}\\)",
+            "\\(\\dfrac{16}{15}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{4}{15}\\)"
+        },
+        {
+          "id": "manly2020-e1-q14bii",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "(b) (ii) It has been shown that \\(\\dfrac{d}{dx}\\left\\{x\\tan^{-1}x\\right\\}=\\dfrac{x}{1+x^2}+\\tan^{-1}x\\). Hence, show that \\(\\displaystyle\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\log_e\\left(\\sqrt{2}\\right)\\).",
+          "hint": "Integrate both sides of the result from part (i) between 0 and 1. The left side becomes \\(\\left[x\\tan^{-1}x\\right]_0^1\\). Rearrange to isolate the integral of \\(\\tan^{-1}x\\).",
+          "steps": [
+            {
+              "explain": "Integrate both sides of the identity from part (i) from \\(x=0\\) to \\(x=1\\).",
+              "work": "\\(\\int_0^1\\dfrac{d}{dx}\\left\\{x\\tan^{-1}x\\right\\}dx=\\int_0^1\\dfrac{x}{1+x^2}\\,dx+\\int_0^1\\tan^{-1}x\\,dx\\)"
+            },
+            {
+              "explain": "Left side: the integral of a derivative is the original function. Substitute the limits.",
+              "work": "\\(\\left[x\\tan^{-1}x\\right]_0^1=1\\times\\tan^{-1}1-0=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "The first integral on the right: the numerator \\(x\\) is half the derivative of \\(1+x^2\\) (which is \\(2x\\)), so it is \\(\\dfrac{1}{2}\\ln(1+x^2)\\).",
+              "work": "\\(\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\dfrac{1}{2}\\left[\\ln(1+x^2)\\right]_0^1\\)\n\\(=\\dfrac{1}{2}(\\ln2-\\ln1)=\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "Put the pieces together.",
+              "work": "\\(\\dfrac{\\pi}{4}=\\dfrac{1}{2}\\ln2+\\int_0^1\\tan^{-1}x\\,dx\\)"
+            },
+            {
+              "explain": "Rearrange for the required integral.",
+              "work": "\\(\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "Convert \\(\\dfrac{1}{2}\\ln2\\) using the log law \\(n\\ln a=\\ln a^n\\): \\(\\dfrac{1}{2}\\ln2=\\ln2^{\\frac{1}{2}}=\\ln\\sqrt{2}\\).",
+              "work": "\\(\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\log_e\\left(\\sqrt{2}\\right)\\ \\ \\blacksquare\\)"
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "14bii"
+          },
+          "keyPoints": [
+            {
+              "text": "Hence",
+              "note": "Use part (i): integrate both sides from 0 to 1, then rearrange."
+            }
+          ],
+          "answer": "Integrating the result of (i) from 0 to 1:\n\\(\\left[x\\tan^{-1}x\\right]_0^1=\\int_0^1\\dfrac{x}{1+x^2}\\,dx+\\int_0^1\\tan^{-1}x\\,dx\\)\n\\(\\dfrac{\\pi}{4}=\\dfrac{1}{2}\\ln2+\\int_0^1\\tan^{-1}x\\,dx\\)\nSo \\(\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2=\\dfrac{\\pi}{4}-\\ln\\sqrt{2}\\).",
+          "solution": "Integrating the result of (i) from 0 to 1:\n\\(\\left[x\\tan^{-1}x\\right]_0^1=\\int_0^1\\dfrac{x}{1+x^2}\\,dx+\\int_0^1\\tan^{-1}x\\,dx\\)\n\\(\\dfrac{\\pi}{4}=\\dfrac{1}{2}\\ln2+\\int_0^1\\tan^{-1}x\\,dx\\)\nSo \\(\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2=\\dfrac{\\pi}{4}-\\ln\\sqrt{2}\\).",
+          "manual": true
         }
       ]
     },

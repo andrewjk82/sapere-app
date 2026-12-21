@@ -3256,6 +3256,116 @@
           ],
           "answer": 3,
           "solution": "68"
+        },
+        {
+          "id": "manly2020-e1-q1",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Each of the students in an athletics team is randomly allocated their own locker from a row of 100 lockers.\nWhat is the smallest number of students in the team that guarantees that two students are allocated consecutive lockers?",
+          "hint": "Think about the opposite: what is the largest team you could have in which NO two lockers are next to each other? One more student than that is the answer. Try choosing lockers with gaps between them.",
+          "steps": [
+            {
+              "explain": "Turn the question around. We want the smallest team size that FORCES two consecutive lockers. So first find the largest team that can avoid it.",
+              "work": "\\(\\text{answer}=(\\text{largest team with no two consecutive lockers})+1\\)"
+            },
+            {
+              "explain": "Build the largest team with no two lockers side by side: take every second locker. The blue lockers 1, 3, 5, ..., 99 are never next to each other.",
+              "work": "\\(1,\\ 3,\\ 5,\\ \\dots,\\ 99\\)\n\\(\\text{number of lockers}=\\dfrac{99-1}{2}+1=50\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 110\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"29.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"48\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"63.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"82\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"116\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"131.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"150\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"184\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"218\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"233.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"252\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"267.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"286\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"301.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><rect x=\"320\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"335.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"180.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">odd-numbered lockers: no two are consecutive</text><text x=\"180.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first 10 of the 100 lockers</text></svg>"
+              }
+            },
+            {
+              "explain": "Show that 50 is the most you can do. Group the 100 lockers into 50 pairs of neighbours: (1, 2), (3, 4), ..., (99, 100). If you add any locker, such as the red locker 2, it touches a locker already chosen (1 or 3).",
+              "work": "\\(100\\div2=50\\ \\text{pairs}\\)\n\\(\\text{a team with no two consecutive lockers has at most 1 locker per pair}\\ \\Rightarrow\\ \\text{at most }50\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 110\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"29.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"48\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"63.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"82\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"116\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"131.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"150\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"184\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"218\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"233.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"252\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"267.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"286\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"301.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><rect x=\"320\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"335.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"48\" y=\"30\" width=\"30\" height=\"44\" rx=\"3\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"63.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"63.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">new student</text><text x=\"180.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">locker 2 touches locker 1 and locker 3</text><text x=\"180.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first 10 of the 100 lockers</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the pigeonhole principle. With 51 students and only 50 pairs, two students must share a pair. The two lockers in one pair are consecutive.",
+              "work": "\\(51>50\\ \\Rightarrow\\ \\text{two students are in the same pair}\\)\n\\(\\text{smallest number}=50+1=51\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A \\(26\\) and B \\(34\\): a team of this size can still avoid consecutive lockers (for example lockers \\(1,3,5,\\dots\\)), so it does not guarantee a pair.\nC \\(50\\): the lockers \\(1,3,5,\\dots,99\\) are 50 lockers with no two consecutive, so 50 students do not guarantee it."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "1"
+          },
+          "keyPoints": [
+            {
+              "text": "smallest number of students",
+              "note": "Find the largest team that avoids the event, then add one."
+            },
+            {
+              "text": "consecutive lockers",
+              "note": "Pair up neighbouring lockers: (1, 2), (3, 4), ... (99, 100). That gives 50 pairs."
+            }
+          ],
+          "options": [
+            "26",
+            "34",
+            "50",
+            "51"
+          ],
+          "answer": 3,
+          "solution": "51"
+        },
+        {
+          "id": "manly2020-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "In how many ways can six people from a group of 15 people be chosen and then arranged in a circle?",
+          "hint": "Split the question into two jobs: first CHOOSE which six people (order does not matter), then ARRANGE those six around a circle (a circle has no fixed starting seat). Multiply the two counts.",
+          "steps": [
+            {
+              "explain": "Job 1: choose 6 people from 15. Order does not matter, so use a combination.",
+              "work": "\\({}^{15}C_6=\\dfrac{15!}{6!\\,9!}\\)"
+            },
+            {
+              "explain": "Job 2: arrange 6 people in a circle. For a circle the number of arrangements of \\(n\\) people is \\((n-1)!\\), because rotating everyone does not give a new arrangement.",
+              "work": "\\((6-1)!=5!\\)"
+            },
+            {
+              "explain": "Multiply the two counts (the multiplication principle) and simplify the factorials.",
+              "work": "\\(\\dfrac{15!}{6!\\,9!}\\times5!\\)\n\\(=\\dfrac{15!}{6\\times5!\\times9!}\\times5!\\)\n\\(=\\dfrac{15!}{9!\\,6}\\)"
+            },
+            {
+              "explain": "Check with numbers: both forms give the same total.",
+              "work": "\\({}^{15}C_6=5005,\\qquad 5!=120\\)\n\\(5005\\times120=600\\,600\\)\n\\(\\dfrac{15!}{9!\\times6}=\\dfrac{15\\times14\\times13\\times12\\times11\\times10}{6}=\\dfrac{3\\,603\\,600}{6}=600\\,600\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use \\(14!\\), which comes from treating one chosen person as fixed first without choosing from 15.\nC \\(\\dfrac{15!}{9!}\\) is the number of ways to choose and arrange 6 people in a LINE (\\({}^{15}P_6\\)). In a circle each arrangement is counted 6 times (once for each rotation), so divide by 6."
+            }
+          ],
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Extension 1",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "number": "9"
+          },
+          "keyPoints": [
+            {
+              "text": "arranged in a circle",
+              "note": "Arrangements in a circle of \\(n\\) people: \\((n-1)!\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{14!}{8!}\\)",
+            "\\(\\dfrac{14!}{8!\\,6}\\)",
+            "\\(\\dfrac{15!}{9!}\\)",
+            "\\(\\dfrac{15!}{9!\\,6}\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\dfrac{15!}{9!\\,6}\\)"
         }
       ]
     },
