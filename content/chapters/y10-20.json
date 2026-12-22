@@ -2117,6 +2117,182 @@
               "work": "\\(2 - 3 \\le x \\le 2 + 3 \\implies -1 \\le x \\le 5\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "For \\(f(x)=-x^2-8x+8\\), what is \\(f(-3)\\)?",
+          "hint": "To find \\(f(-3)\\) replace every \\(x\\) in the formula by \\(-3\\). Use brackets around \\(-3\\) and be careful with the sign when you square it.",
+          "steps": [
+            {
+              "explain": "Replace every \\(x\\) in \\(f(x)=-x^2-8x+8\\) by \\((-3)\\), keeping the brackets.",
+              "work": "\\(f(-3)=-(-3)^2-8(-3)+8\\)"
+            },
+            {
+              "explain": "Work out the square first. A negative number squared is POSITIVE, \\((-3)^2=9\\), and the minus sign IN FRONT stays, so the first term is \\(-9\\).",
+              "work": "\\(-(-3)^2=-(9)=-9\\)"
+            },
+            {
+              "explain": "Work out the second term. A negative times a negative is positive: \\(-8\\times(-3)=+24\\).",
+              "work": "\\(-8(-3)=24\\)"
+            },
+            {
+              "explain": "Add all three terms together.",
+              "work": "\\(f(-3)=-9+24+8\\)\n\\(=15+8=23\\)"
+            },
+            {
+              "explain": "Check with the order of operations: powers, then multiplication, then addition and subtraction. The answer is \\(23\\).",
+              "work": "\\(f(-3)=23\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(-21\\)): it does not come from a correct substitution. The three terms are \\(-9\\), \\(+24\\) and \\(+8\\), which add to \\(23\\).\nB (\\(-7\\)): it comes from keeping \\(-8\\times(-3)\\) negative (\\(9-24+8=-7\\)). A negative times a negative is positive.\nD (\\(41\\)): the minus sign in front of \\(x^2\\) was lost, so \\((-3)^2=9\\) was added: \\(9+24+8=41\\). The formula has \\(-x^2\\), so the first term is \\(-9\\).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "f(-3)",
+              "note": "Function notation: \\(f(-3)\\) means substitute \\(x=-3\\) into the rule."
+            },
+            {
+              "text": "For",
+              "note": "Use brackets when substituting a negative number."
+            }
+          ],
+          "options": [
+            "\\(-21\\)",
+            "\\(-7\\)",
+            "\\(23\\)",
+            "\\(41\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(23\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q2"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "What is the range of the function \\(y=2x^2+4\\) ?",
+          "hint": "The range is the set of all possible OUTPUT values (\\(y\\)-values). Think about the smallest value that \\(2x^2\\) can take, then add 4.",
+          "steps": [
+            {
+              "explain": "The range is the set of all possible \\(y\\)-values. The domain would be the possible \\(x\\)-values.",
+              "work": "range = possible \\(y\\)-values"
+            },
+            {
+              "explain": "Find the smallest value of \\(x^2\\). A square is never negative, so \\(x^2\\ge0\\), and its smallest value is 0 (when \\(x=0\\)).",
+              "work": "\\(x^2\\ge0\\)"
+            },
+            {
+              "explain": "Multiply by 2 and then add 4 (the inequality stays the same because 2 is positive).",
+              "work": "\\(2x^2\\ge0\\)\n\\(2x^2+4\\ge4\\)"
+            },
+            {
+              "explain": "So \\(y\\) can be 4 or any number bigger than 4, but never less than 4. The parabola opens upwards with its vertex (its lowest point) at \\((0,4)\\).",
+              "work": "\\(y\\ge4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"19.2\" y1=\"215.0\" x2=\"295.2\" y2=\"215.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"300.8,215.0 293.8,217.8 293.8,212.2\" fill=\"#475569\"/><line x1=\"160.0\" y1=\"234.8\" x2=\"160.0\" y2=\"14.7\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,9.1 162.8,16.1 157.2,16.1\" fill=\"#475569\"/><line x1=\"72.0\" y1=\"212.0\" x2=\"72.0\" y2=\"218.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"72.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"116.0\" y1=\"212.0\" x2=\"116.0\" y2=\"218.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"204.0\" y1=\"212.0\" x2=\"204.0\" y2=\"218.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"204.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"248.0\" y1=\"212.0\" x2=\"248.0\" y2=\"218.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.0\" y1=\"175.4\" x2=\"163.0\" y2=\"175.4\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"153.0\" y=\"179.4\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"157.0\" y1=\"96.2\" x2=\"163.0\" y2=\"96.2\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"153.0\" y=\"100.2\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"157.0\" y1=\"56.6\" x2=\"163.0\" y2=\"56.6\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"153.0\" y=\"60.6\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"298.8\" y=\"231.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"172.0\" y=\"17.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"122.0,17.6 123.4,26.2 124.8,34.4 126.2,42.4 127.6,50.0 129.0,57.3 130.4,64.3 131.8,70.9 133.2,77.2 134.7,83.2 136.1,88.9 137.5,94.3 138.9,99.3 140.3,104.0 141.7,108.4 143.1,112.4 144.5,116.2 145.9,119.6 147.3,122.7 148.7,125.4 150.1,127.9 151.6,130.0 153.0,131.7 154.4,133.2 155.8,134.3 157.2,135.2 158.6,135.6 160.0,135.8 161.4,135.6 162.8,135.2 164.2,134.3 165.6,133.2 167.0,131.7 168.4,130.0 169.9,127.9 171.3,125.4 172.7,122.7 174.1,119.6 175.5,116.2 176.9,112.4 178.3,108.4 179.7,104.0 181.1,99.3 182.5,94.3 183.9,88.9 185.3,83.2 186.8,77.2 188.2,70.9 189.6,64.3 191.0,57.3 192.4,50.0 193.8,42.4 195.2,34.4 196.6,26.2 198.0,17.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"135.8\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"28.0\" y1=\"135.8\" x2=\"292.0\" y2=\"135.8\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><rect x=\"157.0\" y=\"13.0\" width=\"6\" height=\"122.8\" fill=\"#dc2626\" fill-opacity=\".35\"/><text x=\"172.0\" y=\"157.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">vertex (0, 4)</text><text x=\"174.0\" y=\"40.8\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y ≥ 4</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the answer using \\(y\\), because the range describes the \\(y\\)-values.",
+              "work": "\\(\\text{range: }y\\ge4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(0\\ge y\\ge4\\)): this says \\(y\\) is between 0 and 4, but the parabola goes on upwards without limit and never goes below 4.\nB (\\(x\\ge4\\)): this describes \\(x\\), but the range is about \\(y\\). The parabola accepts every real \\(x\\).\nD (\\(2\\ge x\\ge4\\)): this is a restriction on \\(x\\) (and is also an impossible one, since \\(2\\ge x\\ge4\\) has no solutions). The question asks for the range, which uses \\(y\\).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Range = set of possible \\(y\\)-values, so the answer must use \\(y\\)."
+            },
+            {
+              "text": "function",
+              "note": "For a parabola opening upwards, the range starts at the \\(y\\)-value of the vertex."
+            }
+          ],
+          "options": [
+            "\\(0\\ge y\\ge4\\)",
+            "\\(x\\ge4\\)",
+            "\\(y\\ge4\\)",
+            "\\(2\\ge x\\ge4\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(y\\ge4\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q6"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q25",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following relations is NOT a function?",
+          "hint": "A relation is a function if every input \\(x\\) gives exactly ONE output \\(y\\). Test with the vertical line test: a vertical line must never cut the graph more than once. Try a value of \\(x\\) in each equation and see how many \\(y\\)-values you get.",
+          "steps": [
+            {
+              "explain": "Recall the definition: in a function, each \\(x\\)-value gives exactly one \\(y\\)-value. A relation that gives two \\(y\\)-values for the same \\(x\\) is NOT a function.",
+              "work": "vertical line test: a vertical line meets the graph at most once"
+            },
+            {
+              "explain": "Test \\(x^2+y^2=1\\) (a circle). Choose \\(x=0.6\\): \\(0.36+y^2=1\\) gives \\(y^2=0.64\\), so \\(y=0.8\\) or \\(y=-0.8\\): TWO values.",
+              "work": "\\(x=0.6\\ \\Rightarrow\\ y=\\pm0.8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 250\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"31.4\" y1=\"120.0\" x2=\"193.0\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"198.6,120.0 191.6,122.8 191.6,117.2\" fill=\"#475569\"/><line x1=\"115.0\" y1=\"186.0\" x2=\"115.0\" y2=\"42.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"115.0,36.4 117.8,43.4 112.2,43.4\" fill=\"#475569\"/><circle cx=\"115\" cy=\"120\" r=\"44\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"141.4\" y1=\"177.2\" x2=\"141.4\" y2=\"62.8\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"141.4\" cy=\"84.8\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"141.4\" cy=\"155.2\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"149.4\" y=\"178.3\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 y-values</text><text x=\"115.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x² + y² = 1</text><line x1=\"251.4\" y1=\"120.0\" x2=\"413.0\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"418.6,120.0 411.6,122.8 411.6,117.2\" fill=\"#475569\"/><line x1=\"335.0\" y1=\"186.0\" x2=\"335.0\" y2=\"42.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"335.0,36.4 337.8,43.4 332.2,43.4\" fill=\"#475569\"/><polyline points=\"269.0,65.0 271.2,71.5 273.4,77.8 275.6,83.8 277.8,89.6 280.0,95.2 282.2,100.6 284.4,105.8 286.6,110.8 288.8,115.5 291.0,120.0 293.2,124.3 295.4,128.4 297.6,132.2 299.8,135.8 302.0,139.2 304.2,142.4 306.4,145.4 308.6,148.2 310.8,150.7 313.0,153.0 315.2,155.1 317.4,157.0 319.6,158.6 321.8,160.0 324.0,161.2 326.2,162.2 328.4,163.0 330.6,163.6 332.8,163.9 335.0,164.0 337.2,163.9 339.4,163.6 341.6,163.0 343.8,162.2 346.0,161.2 348.2,160.0 350.4,158.6 352.6,157.0 354.8,155.1 357.0,153.0 359.2,150.7 361.4,148.2 363.6,145.4 365.8,142.4 368.0,139.2 370.2,135.8 372.4,132.2 374.6,128.4 376.8,124.3 379.0,120.0 381.2,115.5 383.4,110.8 385.6,105.8 387.8,100.6 390.0,95.2 392.2,89.6 394.4,83.8 396.6,77.8 398.8,71.5 401.0,65.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"361.4\" y1=\"177.2\" x2=\"361.4\" y2=\"62.8\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"361.4\" cy=\"148.2\" r=\"5.5\" fill=\"#16a34a\"/><text x=\"369.4\" y=\"178.3\" text-anchor=\"start\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 y-value</text><text x=\"335.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x² − 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Test the others. \\(y=x^2-1\\) gives one value \\(y\\) for each \\(x\\); \\(y=\\dfrac{1}{x-2}+3\\) gives one value for each \\(x\\) except \\(x=2\\) (where it is not defined); \\(y=\\sin x\\) gives one value for each \\(x\\).",
+              "work": "\\(x=0.6:\\ y=-0.64\\)  (one value, parabola)"
+            },
+            {
+              "explain": "Only the circle fails. A vertical line at \\(x=0.6\\) cuts the circle twice, so \\(x^2+y^2=1\\) is NOT a function.",
+              "work": "\\(\\text{answer: }x^2+y^2=1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(y=x^2-1\\)): this is a parabola: each \\(x\\) gives exactly one \\(y\\), so it IS a function.\nC (\\(y=\\dfrac{1}{x-2}+3\\)): each \\(x\\) (except 2) gives exactly one \\(y\\): it is a hyperbola and IS a function (just not defined at \\(x=2\\)).\nD (\\(y=\\sin x\\)): each \\(x\\) gives exactly one \\(y\\): the sine curve passes the vertical line test, so it IS a function.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "NOT a function",
+              "note": "Function test: each \\(x\\) must give exactly one \\(y\\); a vertical line cuts a function's graph at most once."
+            },
+            {
+              "text": "relations",
+              "note": "Equations with \\(y^2\\) often give two \\(y\\)-values."
+            }
+          ],
+          "options": [
+            "\\(x^2+y^2=1\\)",
+            "\\(y=x^2-1\\)",
+            "\\(y=\\dfrac{1}{x-2}+3\\)",
+            "\\(y=\\sin x\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x^2+y^2=1\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q25"
+          }
         }
       ]
     }

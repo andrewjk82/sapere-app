@@ -3747,6 +3747,64 @@
               "work": "\\(6m^2 + 10m - 9m - 15 = 6m^2 + m - 15\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Olivia is \\(x\\) years old and her brother Logan is 3 years younger.\n\nWhat is the total of Olivia and Logan’s ages?",
+          "hint": "Write Logan's age first. 'Younger' means you subtract. Then ADD the two ages together and collect like terms.",
+          "steps": [
+            {
+              "explain": "Olivia is \\(x\\) years old.",
+              "work": "Olivia: \\(x\\)"
+            },
+            {
+              "explain": "Logan is 3 years YOUNGER, so his age is Olivia's age minus 3.",
+              "work": "Logan: \\(x-3\\)"
+            },
+            {
+              "explain": "The total of their ages means we ADD the two ages.",
+              "work": "\\(\\text{total}=x+(x-3)\\)"
+            },
+            {
+              "explain": "Remove the brackets and collect the like terms (\\(x+x=2x\\)).",
+              "work": "\\(=x+x-3\\)\n\\(=2x-3\\)"
+            },
+            {
+              "explain": "Check with a number. If Olivia is 10, Logan is 7 and the total is 17. The expression gives \\(2(10)-3=17\\)  \\(\\checkmark\\)",
+              "work": "\\(2x-3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(3-x\\)): this is \\(3-x\\), Logan's age written back to front (3 minus Olivia's age).\nB (\\(x+3\\)): this is only Olivia's age plus 3; it adds 3 instead of subtracting 3 and includes only one person.\nD (\\(3\\)): this is just the difference in ages (3), not their total.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "3 years younger",
+              "note": "'Younger' means subtract: Logan's age is \\(x-3\\)."
+            },
+            {
+              "text": "total",
+              "note": "'Total' means add the two expressions, then collect like terms."
+            }
+          ],
+          "options": [
+            "\\(3-x\\)",
+            "\\(x+3\\)",
+            "\\(2x-3\\)",
+            "\\(3\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(2x-3\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q9"
+          }
         }
       ]
     },
@@ -6942,6 +7000,162 @@
               "work": "\\(x > -3\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "What is the solution to the equation \\(\\dfrac{x+2}{4}=6\\) ?",
+          "hint": "The unknown is on the top of a fraction that is divided by 4. Undo the division first, then undo the \\(+2\\).",
+          "steps": [
+            {
+              "explain": "The whole expression \\(x+2\\) is divided by 4. Undo the division by multiplying BOTH sides by 4.",
+              "work": "\\(\\dfrac{x+2}{4}\\times4=6\\times4\\)\n\\(x+2=24\\)"
+            },
+            {
+              "explain": "Undo the \\(+2\\) by subtracting 2 from both sides.",
+              "work": "\\(x=24-2\\)\n\\(x=22\\)"
+            },
+            {
+              "explain": "Check by substituting back: \\(\\dfrac{22+2}{4}=\\dfrac{24}{4}=6\\)  \\(\\checkmark\\)",
+              "work": "\\(x=22\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(x=8\\)): check by substituting: \\(\\dfrac{8+2}{4}=2.5\\), not 6.\nB (\\(x=12\\)): check by substituting: \\(\\dfrac{12+2}{4}=3.5\\), not 6.\nD (\\(x=26\\)): this comes from adding 2 instead of subtracting it (\\(24+2=26\\)). Substituting gives \\(\\dfrac{26+2}{4}=7\\), not 6.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "solution",
+              "note": "Do the inverse operations in reverse order: first multiply by 4, then subtract 2."
+            },
+            {
+              "text": "equation",
+              "note": "Always check the answer by substituting it back."
+            }
+          ],
+          "options": [
+            "\\(x=8\\)",
+            "\\(x=12\\)",
+            "\\(x=22\\)",
+            "\\(x=26\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(x=22\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q10"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q28a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Write the following as an inequality",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 100\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"48.0\" x2=\"400.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"48.0\" x2=\"398.6\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"405.0,48.0 397.0,51.2 397.0,44.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"48.0\" x2=\"21.4\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"15.0,48.0 23.0,44.8 23.0,51.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"43.0\" x2=\"60.0\" y2=\"53.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><line x1=\"130.0\" y1=\"43.0\" x2=\"130.0\" y2=\"53.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−9</text><line x1=\"200.0\" y1=\"43.0\" x2=\"200.0\" y2=\"53.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><line x1=\"270.0\" y1=\"43.0\" x2=\"270.0\" y2=\"53.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−7</text><text x=\"407.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"136.0\" y1=\"48.0\" x2=\"330.0\" y2=\"48.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"48.0\" x2=\"340.0\" y2=\"48.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"348.0,48.0 338.0,52.0 338.0,44.0\" fill=\"#dc2626\"/><circle cx=\"130\" cy=\"48\" r=\"6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.4\"/></svg>"
+          },
+          "hint": "Look at the circle at the start of the line and the direction the line goes. An OPEN circle means the number itself is NOT included.",
+          "steps": [
+            {
+              "explain": "Read the number line. The circle is at \\(-9\\), and the line points to the RIGHT with an arrow.",
+              "work": "circle at \\(-9\\), arrow to the right"
+            },
+            {
+              "explain": "The circle is OPEN (not filled in), so \\(-9\\) itself is not included. Use \\(>\\) or \\(<\\), not \\(\\ge\\) or \\(\\le\\).",
+              "work": "open circle \\(\\Rightarrow\\) strict inequality"
+            },
+            {
+              "explain": "The arrow points to the right, towards bigger numbers, so \\(x\\) is bigger than \\(-9\\).",
+              "work": "\\(x>-9\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 130\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"52.0\" x2=\"400.0\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"52.0\" x2=\"398.6\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"405.0,52.0 397.0,55.2 397.0,48.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"52.0\" x2=\"21.4\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"15.0,52.0 23.0,48.8 23.0,55.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"47.0\" x2=\"60.0\" y2=\"57.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><line x1=\"130.0\" y1=\"47.0\" x2=\"130.0\" y2=\"57.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−9</text><line x1=\"200.0\" y1=\"47.0\" x2=\"200.0\" y2=\"57.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><line x1=\"270.0\" y1=\"47.0\" x2=\"270.0\" y2=\"57.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−7</text><text x=\"407.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"136.0\" y1=\"52.0\" x2=\"330.0\" y2=\"52.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"52.0\" x2=\"340.0\" y2=\"52.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"348.0,52.0 338.0,56.0 338.0,48.0\" fill=\"#dc2626\"/><circle cx=\"130\" cy=\"52\" r=\"6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"130.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">open circle: −9 not included</text><text x=\"200.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">shaded to the RIGHT: x > −9</text></svg>"
+              }
+            },
+            {
+              "explain": "Check with a number: \\(x=-8\\) is to the right of \\(-9\\) and is on the line, and \\(-8>-9\\)  \\(\\checkmark\\)",
+              "work": "\\(x>-9\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(x<-9\\)): the arrow points to the right (bigger numbers), so \\(x\\) is greater than \\(-9\\), not less.\nB (\\(x\\le-9\\)): the circle is open, so \\(-9\\) is not included, and the arrow points right, not left.\nC (\\(x\\ge-9\\)): the direction is right, but an open circle means \\(-9\\) is NOT included, so \\(>\\) is needed instead of \\(\\ge\\).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "inequality",
+              "note": "Open circle: \\(<\\) or \\(>\\); filled circle: \\(\\le\\) or \\(\\ge\\); arrow right = bigger."
+            }
+          ],
+          "options": [
+            "\\(x<-9\\)",
+            "\\(x\\le-9\\)",
+            "\\(x\\ge-9\\)",
+            "\\(x>-9\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(x>-9\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q28a"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q29b",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Solve \\(5m-4=m+16\\)",
+          "hint": "Collect all the \\(m\\) terms on one side and the numbers on the other side. Remember to change the sign when you move a term across the equals sign.",
+          "steps": [
+            {
+              "explain": "Subtract \\(m\\) from both sides so that the \\(m\\)-terms are on the left.",
+              "work": "\\(5m-m-4=16\\)\n\\(4m-4=16\\)"
+            },
+            {
+              "explain": "Add 4 to both sides to move the number to the right.",
+              "work": "\\(4m=16+4\\)\n\\(4m=20\\)"
+            },
+            {
+              "explain": "Divide both sides by 4.",
+              "work": "\\(m=\\dfrac{20}{4}=5\\)"
+            },
+            {
+              "explain": "Check: left side \\(5(5)-4=21\\); right side \\(5+16=21\\)  \\(\\checkmark\\)",
+              "work": "\\(m=5\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(m=3\\)): the 4 was subtracted instead of added: \\(16-4=12\\) gives \\(4m=12\\). The \\(-4\\) becomes \\(+4\\) when moved across.\nC (\\(m=20\\)): the final division by 4 was forgotten: \\(4m=20\\) means \\(m=5\\).\nD (\\(m=\\dfrac{10}{3}\\)): the \\(m\\) was added instead of subtracted: \\(5m+m=6m\\), giving \\(6m=20\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Do the same thing to both sides; moving a term across the equals sign changes its sign."
+            }
+          ],
+          "options": [
+            "\\(m=5\\)",
+            "\\(m=3\\)",
+            "\\(m=20\\)",
+            "\\(m=\\dfrac{10}{3}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(m=5\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q29b"
+          }
         }
       ]
     },
@@ -12990,6 +13204,56 @@
               "work": "\\(c - b \\ne 0 \\implies c \\ne b\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q31b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "If \\(V=\\dfrac{G^2h}{4\\pi}\\quad(G>0)\\) express this with \\(G\\) as the subject",
+          "hint": "Undo the operations on \\(G\\) in reverse order. \\(G\\) is squared, then multiplied by \\(h\\), then divided by \\(4\\pi\\). Undo the division, then the multiplication by \\(h\\), then the square.",
+          "steps": [
+            {
+              "explain": "Start with the formula. \\(G^2h\\) is divided by \\(4\\pi\\), so multiply both sides by \\(4\\pi\\) first.",
+              "work": "\\(V=\\dfrac{G^2h}{4\\pi}\\)\n\\(4\\pi V=G^2h\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(h\\) so that \\(G^2\\) is alone.",
+              "work": "\\(G^2=\\dfrac{4\\pi V}{h}\\)"
+            },
+            {
+              "explain": "Take the square root of both sides. Since \\(G>0\\), only the POSITIVE root is needed.",
+              "work": "\\(G=\\sqrt{\\dfrac{4\\pi V}{h}}\\)"
+            },
+            {
+              "explain": "This can also be written \\(G=2\\sqrt{\\dfrac{\\pi V}{h}}\\) because \\(\\sqrt{4}=2\\).",
+              "work": "\\(\\sqrt{\\dfrac{4\\pi V}{h}}=2\\sqrt{\\dfrac{\\pi V}{h}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(G=\\dfrac{4\\pi V}{h}\\)): the square root was not taken, so this is the value of \\(G^2\\), not \\(G\\).\nB (\\(G=\\dfrac{\\sqrt{4\\pi V}}{h}\\)): the square root was applied to the top only, but the whole fraction \\(\\dfrac{4\\pi V}{h}\\) needs the root.\nD (\\(G=\\sqrt{\\dfrac{h}{4\\pi V}}\\)): the fraction is upside down: multiplying by \\(4\\pi\\) and dividing by \\(h\\) gives \\(\\dfrac{4\\pi V}{h}\\), not the reciprocal.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "subject",
+              "note": "Make \\(G\\) the subject by undoing the operations in reverse order, last operation first."
+            }
+          ],
+          "options": [
+            "\\(G=\\dfrac{4\\pi V}{h}\\)",
+            "\\(G=\\dfrac{\\sqrt{4\\pi V}}{h}\\)",
+            "\\(G=\\sqrt{\\dfrac{4\\pi V}{h}}\\)",
+            "\\(G=\\sqrt{\\dfrac{h}{4\\pi V}}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(G=\\sqrt{\\dfrac{4\\pi V}{h}}\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q31b"
+          }
         }
       ]
     },
@@ -20514,6 +20778,118 @@
               "work": "\\(\\dfrac{(x + 2)(x + 1)}{x + 2} = x + 1\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Simplify \\(\\dfrac{2x}{3}+\\dfrac{x}{5}\\)",
+          "hint": "To add fractions you need a common denominator. Find the lowest common multiple of 3 and 5, and change both fractions so they have that denominator. Then add the numerators only.",
+          "steps": [
+            {
+              "explain": "The denominators are 3 and 5. Their lowest common multiple is 15, so use 15 as the common denominator.",
+              "work": "\\(\\text{LCM}(3,5)=15\\)"
+            },
+            {
+              "explain": "Change the first fraction: multiply the top and bottom by 5 (because \\(3\\times5=15\\)).",
+              "work": "\\(\\dfrac{2x}{3}=\\dfrac{2x\\times5}{3\\times5}=\\dfrac{10x}{15}\\)"
+            },
+            {
+              "explain": "Change the second fraction: multiply the top and bottom by 3 (because \\(5\\times3=15\\)).",
+              "work": "\\(\\dfrac{x}{5}=\\dfrac{x\\times3}{5\\times3}=\\dfrac{3x}{15}\\)"
+            },
+            {
+              "explain": "Now both fractions have the same denominator, so add the numerators and keep the denominator.",
+              "work": "\\(\\dfrac{10x}{15}+\\dfrac{3x}{15}=\\dfrac{10x+3x}{15}\\)\n\\(=\\dfrac{13x}{15}\\)"
+            },
+            {
+              "explain": "Check that it cannot be simplified: 13 is prime and does not divide into 15, so \\(\\dfrac{13x}{15}\\) is fully simplified.",
+              "work": "\\(\\dfrac{13x}{15}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{2x}{15}\\)): the numerators were multiplied (\\(2x\\times x\\) is not \\(2x\\)) or the \\(x\\)-term was ignored. Adding fractions needs a common denominator.\nB (\\(\\dfrac{2x}{3}\\)): this is just the first fraction; the second fraction has been ignored.\nC (\\(\\dfrac{3x}{8}\\)): the numerators and denominators were each added separately (\\(\\dfrac{2x+x}{3+5}\\)). Fractions must be given a common denominator before adding.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Add fractions by writing them with a common denominator (here the LCM of 3 and 5, which is 15), then add the numerators; never add the denominators."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{2x}{15}\\)",
+            "\\(\\dfrac{2x}{3}\\)",
+            "\\(\\dfrac{3x}{8}\\)",
+            "\\(\\dfrac{13x}{15}\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\dfrac{13x}{15}\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q16"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q26a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Fully simplify \\(\\dfrac{x^2+3x+2}{x^2+4x+3}\\times\\dfrac{x^2-9}{3x+6}\\)",
+          "hint": "Factorise EVERYTHING first: each quadratic, the difference of two squares and the common factor. Then cancel the factors that appear on both the top and the bottom.",
+          "steps": [
+            {
+              "explain": "Factorise every quadratic and the linear term in the second denominator. First fraction: find two numbers that multiply to 2 and add to 3 (1 and 2), and two that multiply to 3 and add to 4 (1 and 3). Second fraction: \\(x^2-9\\) is a difference of two squares, and \\(3x+6\\) has the common factor 3.",
+              "work": "\\(x^2+3x+2=(x+1)(x+2)\\)\n\\(x^2+4x+3=(x+1)(x+3)\\)\n\\(x^2-9=(x-3)(x+3)\\)\n\\(3x+6=3(x+2)\\)"
+            },
+            {
+              "explain": "Replace each part by its factorised form.",
+              "work": "\\(\\dfrac{(x+1)(x+2)}{(x+1)(x+3)}\\times\\dfrac{(x-3)(x+3)}{3(x+2)}\\)"
+            },
+            {
+              "explain": "Multiplying fractions: multiply the tops together and the bottoms together, so all the factors sit in one fraction.",
+              "work": "\\(=\\dfrac{(x+1)(x+2)(x-3)(x+3)}{(x+1)(x+3)\\times3(x+2)}\\)"
+            },
+            {
+              "explain": "Cancel the factors that appear on both the top and the bottom: \\((x+1)\\), \\((x+2)\\) and \\((x+3)\\).",
+              "work": "\\(=\\dfrac{\\cancel{(x+1)}\\cancel{(x+2)}(x-3)\\cancel{(x+3)}}{\\cancel{(x+1)}\\cancel{(x+3)}\\times3\\cancel{(x+2)}}\\)"
+            },
+            {
+              "explain": "Only \\((x-3)\\) is left on top and the 3 is left on the bottom.",
+              "work": "\\(=\\dfrac{x-3}{3}\\)"
+            },
+            {
+              "explain": "Check with a value. At \\(x=1\\): the original is \\(\\dfrac{6}{8}\\times\\dfrac{-8}{9}=-\\dfrac{2}{3}\\) and the answer is \\(\\dfrac{1-3}{3}=-\\dfrac{2}{3}\\)  \\(\\checkmark\\)",
+              "work": "\\(\\dfrac{x-3}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{x-3}{x+3}\\)): the factor \\((x+3)\\) on the bottom of the first fraction was cancelled with the top of the second fraction only once. Look again: after cancelling, the bottom of the answer should be just 3, because \\((x+3)\\) appears on the top AND the bottom.\nC (\\(\\dfrac{x+3}{3}\\)): the difference of two squares was factorised as \\((x+3)(x+3)\\) instead of \\((x-3)(x+3)\\). The factors of \\(x^2-9\\) have opposite signs.\nD (\\(\\dfrac{x^2-9}{3}\\)): the expression was not factorised: \\(x^2-9\\) was left as it is, so one factor of \\((x+3)\\) was not cancelled.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Fully simplify",
+              "note": "Factorise first (\\(x^2-9=(x-3)(x+3)\\)), then cancel common factors; never cancel terms."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{x-3}{x+3}\\)",
+            "\\(\\dfrac{x-3}{3}\\)",
+            "\\(\\dfrac{x+3}{3}\\)",
+            "\\(\\dfrac{x^2-9}{3}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{x-3}{3}\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q26a"
+          }
         }
       ]
     },

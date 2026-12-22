@@ -792,6 +792,67 @@
               "work": "\\(\\tan 150^\\circ = -\\tan(180^\\circ - 150^\\circ) = -\\tan 30^\\circ = -\\dfrac{1}{\\sqrt{3}}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "What is the exact value of \\(\\sin330^\\circ\\)?",
+          "hint": "Find which quadrant 330° is in, work out the reference (acute) angle, decide the sign of sine there, and then use the exact value of the reference angle. The answer must be an exact NUMBER.",
+          "steps": [
+            {
+              "explain": "Find the quadrant. \\(330^\\circ\\) is between \\(270^\\circ\\) and \\(360^\\circ\\), so it is in the 4th quadrant.",
+              "work": "\\(270^\\circ<330^\\circ<360^\\circ\\ \\Rightarrow\\ \\text{4th quadrant}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"150.0\" x2=\"279.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"285.0,150.0 278.0,152.8 278.0,147.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"280.0\" x2=\"150.0\" y2=\"20.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,15.0 152.8,22.0 147.2,22.0\" fill=\"#475569\"/><text x=\"288.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"162.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"150\" cy=\"150\" r=\"100\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 184,150 A 34 34 0 1 0 179.4,167.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"236.6\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"236.6\" cy=\"200.0\" r=\"5\" fill=\"#2563eb\"/><path d=\"M150.0,150.0 L202.0,150.0 A52,52 0 0 1 195.0,176.0 Z\" fill=\"#fef3c7\" fill-opacity=\"0.75\" stroke=\"none\"/><path d=\"M202.0,150.0 A52,52 0 0 1 195.0,176.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"219.5\" y=\"172.6\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"236.6\" y1=\"200.0\" x2=\"236.6\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"90.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">330° measured anticlockwise</text><text x=\"150.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4th quadrant: sin is negative</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the reference angle (the acute angle to the x-axis): \\(360^\\circ-330^\\circ=30^\\circ\\).",
+              "work": "\\(\\text{reference angle}=360^\\circ-330^\\circ=30^\\circ\\)"
+            },
+            {
+              "explain": "Decide the sign. In the 4th quadrant the y-coordinate is negative, and sine is the y-coordinate, so sine is NEGATIVE.",
+              "work": "\\(\\sin330^\\circ=-\\sin30^\\circ\\)"
+            },
+            {
+              "explain": "Use the exact value from the 30°-60°-90° triangle: \\(\\sin30^\\circ=\\dfrac{1}{2}\\).",
+              "work": "\\(\\sin330^\\circ=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "The question asks for the EXACT VALUE, which means a number (here the fraction \\(-\\dfrac{1}{2}\\)), not an expression that still contains a \\(\\sin\\).",
+              "work": "\\(\\sin330^\\circ=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(-\\sin30\\)): this is correct as an equation (\\(\\sin330^\\circ=-\\sin30^\\circ\\)) but it is not an exact VALUE: it still contains sine. The exact value is \\(-\\dfrac{1}{2}\\), which is the answer the question asks for.\nC (\\(\\dfrac{\\sqrt{3}}{2}\\)): this is \\(\\sin60^\\circ\\) (the sign is also wrong). The reference angle is 30°, not 60°.\nD (\\(-\\dfrac{1}{\\sqrt{2}}\\)): this is the value for a 45° reference angle, \\(\\sin45^\\circ=\\dfrac{1}{\\sqrt{2}}\\). The reference angle here is 30°.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "An exact value is a fraction or surd, not an expression that still contains sin."
+            },
+            {
+              "text": "What is",
+              "note": "330° is in the 4th quadrant, where sine is negative; the reference angle is 30°."
+            }
+          ],
+          "options": [
+            "\\(-\\sin30\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{2}}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(-\\dfrac{1}{2}\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q18"
+          }
         }
       ]
     },

@@ -1386,6 +1386,56 @@
               "work": "\\(x = \\dfrac{k(2) + 1(-1)}{k + 1} = \\dfrac{2k - 1}{k + 1}, \\qquad y = \\dfrac{k(8) + 1(3)}{k + 1} = \\dfrac{8k + 3}{k + 1}\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q29c",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Find the midpoint of the line segment that joins \\((-2,-5)\\) and \\((2,8)\\)",
+          "hint": "The midpoint is the AVERAGE of the two \\(x\\)-coordinates and the AVERAGE of the two \\(y\\)-coordinates.",
+          "steps": [
+            {
+              "explain": "Use the midpoint formula: add the \\(x\\)-values and halve, add the \\(y\\)-values and halve.",
+              "work": "\\(M=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)\\)"
+            },
+            {
+              "explain": "Find the \\(x\\)-coordinate of the midpoint.",
+              "work": "\\(\\dfrac{-2+2}{2}=\\dfrac{0}{2}=0\\)"
+            },
+            {
+              "explain": "Find the \\(y\\)-coordinate of the midpoint.",
+              "work": "\\(\\dfrac{-5+8}{2}=\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Write the midpoint as a coordinate pair.",
+              "work": "\\(M=\\left(0,\\dfrac{3}{2}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\((0,3)\\)): the \\(y\\)-values were added but not halved: \\(-5+8=3\\).\nB (\\(\\left(-2,\\dfrac{3}{2}\\right)\\)): the \\(x\\)-coordinates were subtracted (\\(-2-2=-4\\), then halved), not added.\nD (\\(\\left(0,\\dfrac{13}{2}\\right)\\)): the two \\(y\\)-values were treated as \\(5+8=13\\) (the sign of \\(-5\\) was lost).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Midpoint: the average of the \\(x\\)-values and the average of the \\(y\\)-values."
+            }
+          ],
+          "options": [
+            "\\((0,3)\\)",
+            "\\(\\left(-2,\\dfrac{3}{2}\\right)\\)",
+            "\\(\\left(0,\\dfrac{3}{2}\\right)\\)",
+            "\\(\\left(0,\\dfrac{13}{2}\\right)\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\left(0,\\dfrac{3}{2}\\right)\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q29c"
+          }
         }
       ]
     },
@@ -2725,6 +2775,70 @@
               "work": "\\(\\theta = \\tan^{-1}\\!\\left(\\dfrac{2}{3}\\right) \\approx 33.69^\\circ \\approx 34^\\circ\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "What is the most appropriate description for the distance-time graph below?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"190.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Distance from home vs time passed</text><line x1=\"70.0\" y1=\"215.0\" x2=\"70.0\" y2=\"58.4\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"70.0,52.0 73.2,60.0 66.8,60.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"215.0\" x2=\"313.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"320.0,215.0 312.0,218.2 312.0,211.8\" fill=\"#1e293b\"/><text x=\"30\" y=\"135\" transform=\"rotate(-90 30 135)\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"17\" fill=\"#1e293b\">Distance</text><text x=\"195.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Time</text><polyline points=\"70.0,65.0 72.1,65.0 74.1,65.0 76.2,65.1 78.2,65.1 80.3,65.2 82.4,65.4 84.4,65.5 86.5,65.7 88.6,65.9 90.6,66.1 92.7,66.4 94.7,66.7 96.8,67.1 98.9,67.5 100.9,67.9 103.0,68.3 105.0,68.8 107.1,69.4 109.2,70.0 111.2,70.6 113.3,71.3 115.3,72.0 117.4,72.7 119.5,73.5 121.5,74.3 123.6,75.2 125.7,76.2 127.7,77.1 129.8,78.1 131.8,79.2 133.9,80.3 136.0,81.5 138.0,82.7 140.1,84.0 142.1,85.3 144.2,86.6 146.3,88.0 148.3,89.5 150.4,91.0 152.4,92.5 154.5,94.2 156.6,95.8 158.6,97.5 160.7,99.3 162.8,101.1 164.8,103.0 166.9,104.9 168.9,106.9 171.0,108.9 173.1,111.0 175.1,113.2 177.2,115.4 179.2,117.6 181.3,119.9 183.4,122.3 185.4,124.7 187.5,127.2 189.6,129.7 191.6,132.3 193.7,135.0 195.7,137.7 197.8,140.5 199.9,143.3 201.9,146.2 204.0,149.1 206.0,152.2 208.1,155.2 210.2,158.3 212.2,161.5 214.3,164.8 216.3,168.1 218.4,171.5 220.5,174.9 222.5,178.4 224.6,181.9 226.7,185.6 228.7,189.2 230.8,193.0 232.8,196.8 234.9,200.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "On a distance-time graph the gradient is the speed. Look at two things: is the curve going UP or DOWN, and is the curve getting steeper or flatter as time goes on?",
+          "steps": [
+            {
+              "explain": "Read the axes. The vertical axis is the DISTANCE FROM HOME and the horizontal axis is TIME. So the shape of the curve tells us what the distance does as time passes.",
+              "work": "vertical axis: distance from home;  horizontal axis: time"
+            },
+            {
+              "explain": "Is the curve going up or down? It starts high and finishes lower, so the distance from home is DECREASING (the person is travelling back towards home).",
+              "work": "curve goes down \\(\\Rightarrow\\) distance from home is decreasing"
+            },
+            {
+              "explain": "The speed is the size of the gradient (steepness). At the start the curve is almost flat (a very small gradient), and near the end it is very steep (a large gradient).",
+              "work": "start: gradient close to 0 (slow)\nend: gradient large and negative (fast)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"190.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Distance from home vs time passed</text><line x1=\"70.0\" y1=\"215.0\" x2=\"70.0\" y2=\"58.4\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"70.0,52.0 73.2,60.0 66.8,60.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"215.0\" x2=\"313.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"320.0,215.0 312.0,218.2 312.0,211.8\" fill=\"#1e293b\"/><text x=\"30\" y=\"135\" transform=\"rotate(-90 30 135)\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"17\" fill=\"#1e293b\">Distance</text><text x=\"195.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Time</text><polyline points=\"70.0,65.0 72.1,65.0 74.1,65.0 76.2,65.1 78.2,65.1 80.3,65.2 82.4,65.4 84.4,65.5 86.5,65.7 88.6,65.9 90.6,66.1 92.7,66.4 94.7,66.7 96.8,67.1 98.9,67.5 100.9,67.9 103.0,68.3 105.0,68.8 107.1,69.4 109.2,70.0 111.2,70.6 113.3,71.3 115.3,72.0 117.4,72.7 119.5,73.5 121.5,74.3 123.6,75.2 125.7,76.2 127.7,77.1 129.8,78.1 131.8,79.2 133.9,80.3 136.0,81.5 138.0,82.7 140.1,84.0 142.1,85.3 144.2,86.6 146.3,88.0 148.3,89.5 150.4,91.0 152.4,92.5 154.5,94.2 156.6,95.8 158.6,97.5 160.7,99.3 162.8,101.1 164.8,103.0 166.9,104.9 168.9,106.9 171.0,108.9 173.1,111.0 175.1,113.2 177.2,115.4 179.2,117.6 181.3,119.9 183.4,122.3 185.4,124.7 187.5,127.2 189.6,129.7 191.6,132.3 193.7,135.0 195.7,137.7 197.8,140.5 199.9,143.3 201.9,146.2 204.0,149.1 206.0,152.2 208.1,155.2 210.2,158.3 212.2,161.5 214.3,164.8 216.3,168.1 218.4,171.5 220.5,174.9 222.5,178.4 224.6,181.9 226.7,185.6 228.7,189.2 230.8,193.0 232.8,196.8 234.9,200.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"67.8\" y1=\"62.6\" x2=\"119.8\" y2=\"70.6\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"93.8\" cy=\"66.6\" r=\"4.5\" fill=\"#16a34a\"/><line x1=\"180.0\" y1=\"113.8\" x2=\"232.0\" y2=\"190.4\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"206.0\" cy=\"152.1\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"163.8\" y=\"70.6\" text-anchor=\"start\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">start: almost flat</text><text x=\"220.0\" y=\"146.1\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">end: very steep</text></svg>"
+              }
+            },
+            {
+              "explain": "The steepness increases as time passes, so the speed is getting bigger, that is the speed is ACCELERATING.",
+              "work": "steeper and steeper \\(\\Rightarrow\\) speed accelerating"
+            },
+            {
+              "explain": "Put the two descriptions together: decreasing distance from home and accelerating speed.",
+              "work": "answer: decreasing distance, speed accelerating"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (Increasing distance from home. Speed decelerating.): the curve goes DOWN, so the distance from home is decreasing, not increasing. The speed also gets larger, not smaller.\nB (Decreasing distance from home. Speed decelerating.): decreasing distance is correct, but the curve gets steeper (not flatter), so the speed is accelerating, not decelerating.\nC (Increasing distance from home. Speed accelerating.): the curve slopes downward, so the distance from home is decreasing, not increasing.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "distance-time graph",
+              "note": "On a distance-time graph, the gradient (steepness) shows the speed; a downward curve means distance is decreasing."
+            },
+            {
+              "text": "description",
+              "note": "Decide the direction (up or down) and whether the curve gets steeper (accelerating) or flatter (decelerating)."
+            }
+          ],
+          "options": [
+            "Increasing distance from home. Speed decelerating.",
+            "Decreasing distance from home. Speed decelerating.",
+            "Increasing distance from home. Speed accelerating.",
+            "Decreasing distance from home. Speed accelerating."
+          ],
+          "answer": 3,
+          "solution": "Decreasing distance from home. Speed accelerating.",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q4"
+          }
         }
       ]
     },
@@ -4900,6 +5014,237 @@
               "work": "\\(3(0) - 2(4) = -8 \\implies 3x - 2y = -8\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "What is the equation \\(4y-3x=12\\) in gradient-intercept form?",
+          "hint": "Gradient-intercept form is \\(y=mx+c\\). Get \\(y\\) on its own on the left-hand side: first move the \\(x\\)-term across, then divide EVERY term by 4.",
+          "steps": [
+            {
+              "explain": "Gradient-intercept form means \\(y=mx+c\\). We need \\(y\\) by itself on one side.",
+              "work": "\\(4y-3x=12\\)"
+            },
+            {
+              "explain": "Add \\(3x\\) to both sides to move the \\(x\\)-term to the right (the sign changes).",
+              "work": "\\(4y=3x+12\\)"
+            },
+            {
+              "explain": "Divide EVERY term on both sides by 4, including the 12.",
+              "work": "\\(y=\\dfrac{3x}{4}+\\dfrac{12}{4}\\)"
+            },
+            {
+              "explain": "Simplify. The gradient is \\(\\dfrac{3}{4}\\) and the y-intercept is 3.",
+              "work": "\\(y=\\dfrac{3}{4}x+3\\)"
+            },
+            {
+              "explain": "Check with the y-intercept: put \\(x=0\\) in the original equation: \\(4y=12\\), so \\(y=3\\)  \\(\\checkmark\\)",
+              "work": "\\(y=\\dfrac{3}{4}x+3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(y=-\\dfrac{3}{4}x-3\\)): both signs are wrong: moving \\(-3x\\) across gives \\(+3x\\), and the 12 stays positive.\nB (\\(y=-\\dfrac{3}{4}x+3\\)): the sign of the gradient is wrong: \\(-3x\\) becomes \\(+3x\\) when added to the other side, so the gradient is positive.\nC (\\(y=\\dfrac{3}{4}x-3\\)): the y-intercept sign is wrong: \\(\\dfrac{12}{4}=+3\\), not \\(-3\\).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "gradient-intercept form",
+              "note": "Gradient-intercept form is \\(y=mx+c\\): divide every term by the coefficient of \\(y\\)."
+            },
+            {
+              "text": "equation",
+              "note": "Check the intercept by substituting \\(x=0\\)."
+            }
+          ],
+          "options": [
+            "\\(y=-\\dfrac{3}{4}x-3\\)",
+            "\\(y=-\\dfrac{3}{4}x+3\\)",
+            "\\(y=\\dfrac{3}{4}x-3\\)",
+            "\\(y=\\dfrac{3}{4}x+3\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(y=\\dfrac{3}{4}x+3\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q11"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q20",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "The point \\((a,2)\\) lies on the line whose equation is \\(2x+y+4=0\\). What is the value of \\(a\\)?",
+          "hint": "A point lies on a line if its coordinates satisfy the equation. Replace \\(x\\) by \\(a\\) and \\(y\\) by 2 in the equation, then solve for \\(a\\).",
+          "steps": [
+            {
+              "explain": "The point \\((a,2)\\) has \\(x=a\\) and \\(y=2\\). Because the point is on the line, these values must make the equation true.",
+              "work": "\\(x=a,\\quad y=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"130.0\" x2=\"276.4\" y2=\"130.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"282.0,130.0 275.0,132.8 275.0,127.2\" fill=\"#475569\"/><line x1=\"150.0\" y1=\"254.8\" x2=\"150.0\" y2=\"10.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,5.2 152.8,12.2 147.2,12.2\" fill=\"#475569\"/><line x1=\"54.0\" y1=\"127.0\" x2=\"54.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"198.0\" y1=\"127.0\" x2=\"198.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"246.0\" y1=\"127.0\" x2=\"246.0\" y2=\"133.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"246.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"147.0\" y1=\"226.0\" x2=\"153.0\" y2=\"226.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"230.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"147.0\" y1=\"178.0\" x2=\"153.0\" y2=\"178.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"182.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"147.0\" y1=\"82.0\" x2=\"153.0\" y2=\"82.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"86.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.0\" y1=\"34.0\" x2=\"153.0\" y2=\"34.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"38.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"280.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"162.0\" y=\"13.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"49.2,24.4 52.2,30.4 55.2,36.4 58.2,42.4 61.2,48.4 64.2,54.4 67.2,60.4 70.2,66.4 73.2,72.4 76.2,78.4 79.2,84.4 82.2,90.4 85.2,96.4 88.2,102.4 91.2,108.4 94.2,114.4 97.2,120.4 100.2,126.4 103.2,132.4 106.2,138.4 109.2,144.4 112.2,150.4 115.2,156.4 118.2,162.4 121.2,168.4 124.2,174.4 127.2,180.4 130.2,186.4 133.2,192.4 136.2,198.4 139.2,204.4 142.2,210.4 145.2,216.4 148.2,222.4 151.2,228.4 154.2,234.4 157.2,240.4 160.2,246.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"78.0\" cy=\"82.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"69.0\" y=\"73.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(a, 2)</text><text x=\"177.2\" y=\"58.0\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2x + y + 4 = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(2x+y+4=0\\).",
+              "work": "\\(2(a)+2+4=0\\)"
+            },
+            {
+              "explain": "Simplify the constants.",
+              "work": "\\(2a+6=0\\)"
+            },
+            {
+              "explain": "Subtract 6 from both sides, then divide by 2.",
+              "work": "\\(2a=-6\\)\n\\(a=-3\\)"
+            },
+            {
+              "explain": "Check: the point is \\((-3,2)\\): \\(2(-3)+2+4=-6+6=0\\)  \\(\\checkmark\\)",
+              "work": "\\(a=-3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(-8\\)): check: \\(2(-8)+2+4=-10\\ne0\\), so the point does not lie on the line.\nC (\\(3\\)): the sign was lost: \\(2(3)+2+4=12\\ne0\\). Solving \\(2a=-6\\) gives a negative value.\nD (\\(8\\)): check: \\(2(8)+2+4=22\\ne0\\), so the point does not lie on the line.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "lies on the line",
+              "note": "A point is on a line when its coordinates satisfy the line's equation."
+            },
+            {
+              "text": "value of",
+              "note": "Substitute \\(y=2\\) and solve for \\(a\\)."
+            }
+          ],
+          "options": [
+            "\\(-8\\)",
+            "\\(-3\\)",
+            "\\(3\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(-3\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q20"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q30b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "nbcs2021-y10-q30b-i",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Draw the line \\(2x-y+6=0\\) on the number plane below.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"395.0\" x2=\"45.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"62.5\" y1=\"395.0\" x2=\"62.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"395.0\" x2=\"80.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"97.5\" y1=\"395.0\" x2=\"97.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"395.0\" x2=\"115.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"132.5\" y1=\"395.0\" x2=\"132.5\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"395.0\" x2=\"150.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"167.5\" y1=\"395.0\" x2=\"167.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"395.0\" x2=\"185.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.5\" y1=\"395.0\" x2=\"202.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"395.0\" x2=\"220.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"237.5\" y1=\"395.0\" x2=\"237.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"395.0\" x2=\"255.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"272.5\" y1=\"395.0\" x2=\"272.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"395.0\" x2=\"290.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"307.5\" y1=\"395.0\" x2=\"307.5\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"325.0\" y1=\"395.0\" x2=\"325.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"342.5\" y1=\"395.0\" x2=\"342.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"395.0\" x2=\"360.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"377.5\" y1=\"395.0\" x2=\"377.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"395.0\" y1=\"395.0\" x2=\"395.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"395.0\" x2=\"395.0\" y2=\"395.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"377.5\" x2=\"395.0\" y2=\"377.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"360.0\" x2=\"395.0\" y2=\"360.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"342.5\" x2=\"395.0\" y2=\"342.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"325.0\" x2=\"395.0\" y2=\"325.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"307.5\" x2=\"395.0\" y2=\"307.5\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"290.0\" x2=\"395.0\" y2=\"290.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"272.5\" x2=\"395.0\" y2=\"272.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"255.0\" x2=\"395.0\" y2=\"255.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"237.5\" x2=\"395.0\" y2=\"237.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"220.0\" x2=\"395.0\" y2=\"220.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"202.5\" x2=\"395.0\" y2=\"202.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"185.0\" x2=\"395.0\" y2=\"185.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"167.5\" x2=\"395.0\" y2=\"167.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"395.0\" y2=\"150.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"132.5\" x2=\"395.0\" y2=\"132.5\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"115.0\" x2=\"395.0\" y2=\"115.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"97.5\" x2=\"395.0\" y2=\"97.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"80.0\" x2=\"395.0\" y2=\"80.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"62.5\" x2=\"395.0\" y2=\"62.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"45.0\" x2=\"395.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.5\" y1=\"220.0\" x2=\"404.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"410.8,220.0 402.8,223.2 402.8,216.8\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"405.5\" x2=\"220.0\" y2=\"35.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"220.0,29.2 223.2,37.2 216.8,37.2\" fill=\"#1e293b\"/><text x=\"408.8\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"232.0\" y=\"35.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"45.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"212.0\" y=\"399.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"132.5\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"212.0\" y=\"311.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"307.5\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"212.0\" y=\"136.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"395.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"212.0\" y=\"49.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
+              },
+              "hint": "Find two easy points. Put \\(x=0\\) to find where the line cuts the \\(y\\)-axis, and \\(y=0\\) to find where it cuts the \\(x\\)-axis. Join them with a ruler.",
+              "steps": [
+                {
+                  "explain": "Find the \\(y\\)-intercept: put \\(x=0\\) in the equation.",
+                  "work": "\\(2(0)-y+6=0\\)\n\\(y=6\\)\n\\(\\text{point }(0,6)\\)"
+                },
+                {
+                  "explain": "Find the \\(x\\)-intercept: put \\(y=0\\) in the equation.",
+                  "work": "\\(2x-0+6=0\\)\n\\(2x=-6\\)\n\\(x=-3\\)\n\\(\\text{point }(-3,0)\\)"
+                },
+                {
+                  "explain": "Plot \\((0,6)\\) and \\((-3,0)\\) on the number plane.",
+                  "work": "two points plotted"
+                },
+                {
+                  "explain": "Join the points with a ruler and extend the line across the whole grid with arrows at both ends.",
+                  "work": "\\(\\text{gradient}=\\dfrac{6-0}{0-(-3)}=2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"395.0\" x2=\"45.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"62.5\" y1=\"395.0\" x2=\"62.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"395.0\" x2=\"80.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"97.5\" y1=\"395.0\" x2=\"97.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"395.0\" x2=\"115.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"132.5\" y1=\"395.0\" x2=\"132.5\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"395.0\" x2=\"150.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"167.5\" y1=\"395.0\" x2=\"167.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"395.0\" x2=\"185.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.5\" y1=\"395.0\" x2=\"202.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"395.0\" x2=\"220.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"237.5\" y1=\"395.0\" x2=\"237.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"395.0\" x2=\"255.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"272.5\" y1=\"395.0\" x2=\"272.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"395.0\" x2=\"290.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"307.5\" y1=\"395.0\" x2=\"307.5\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"325.0\" y1=\"395.0\" x2=\"325.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"342.5\" y1=\"395.0\" x2=\"342.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"395.0\" x2=\"360.0\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"377.5\" y1=\"395.0\" x2=\"377.5\" y2=\"45.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"395.0\" y1=\"395.0\" x2=\"395.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"395.0\" x2=\"395.0\" y2=\"395.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"377.5\" x2=\"395.0\" y2=\"377.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"360.0\" x2=\"395.0\" y2=\"360.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"342.5\" x2=\"395.0\" y2=\"342.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"325.0\" x2=\"395.0\" y2=\"325.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"307.5\" x2=\"395.0\" y2=\"307.5\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"290.0\" x2=\"395.0\" y2=\"290.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"272.5\" x2=\"395.0\" y2=\"272.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"255.0\" x2=\"395.0\" y2=\"255.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"237.5\" x2=\"395.0\" y2=\"237.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"220.0\" x2=\"395.0\" y2=\"220.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"202.5\" x2=\"395.0\" y2=\"202.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"185.0\" x2=\"395.0\" y2=\"185.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"167.5\" x2=\"395.0\" y2=\"167.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"395.0\" y2=\"150.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"132.5\" x2=\"395.0\" y2=\"132.5\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"115.0\" x2=\"395.0\" y2=\"115.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"97.5\" x2=\"395.0\" y2=\"97.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"80.0\" x2=\"395.0\" y2=\"80.0\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"62.5\" x2=\"395.0\" y2=\"62.5\" stroke=\"#d6dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"45.0\" x2=\"395.0\" y2=\"45.0\" stroke=\"#b6bdc9\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.5\" y1=\"220.0\" x2=\"404.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"410.8,220.0 402.8,223.2 402.8,216.8\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"405.5\" x2=\"220.0\" y2=\"35.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"220.0,29.2 223.2,37.2 216.8,37.2\" fill=\"#1e293b\"/><text x=\"408.8\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"232.0\" y=\"35.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"45.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"212.0\" y=\"399.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"132.5\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"212.0\" y=\"311.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"307.5\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"212.0\" y=\"136.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"395.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"212.0\" y=\"49.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><polyline points=\"80.0,395.0 84.4,386.2 88.8,377.5 93.1,368.8 97.5,360.0 101.9,351.2 106.2,342.5 110.6,333.8 115.0,325.0 119.4,316.2 123.8,307.5 128.1,298.8 132.5,290.0 136.9,281.2 141.2,272.5 145.6,263.8 150.0,255.0 154.4,246.2 158.8,237.5 163.1,228.8 167.5,220.0 171.9,211.2 176.2,202.5 180.6,193.8 185.0,185.0 189.4,176.2 193.8,167.5 198.1,158.8 202.5,150.0 206.9,141.2 211.2,132.5 215.6,123.8 220.0,115.0 224.4,106.2 228.8,97.5 233.1,88.8 237.5,80.0 241.9,71.2 246.2,62.5 250.6,53.8 255.0,45.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"167.5\" cy=\"220.0\" r=\"5.5\" fill=\"#2563eb\"/><circle cx=\"220.0\" cy=\"115.0\" r=\"5.5\" fill=\"#2563eb\"/><text x=\"159.5\" y=\"210.0\" text-anchor=\"end\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, 0)</text><text x=\"230.0\" y=\"119.0\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 6)</text><text x=\"259.5\" y=\"57.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2x − y + 6 = 0</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check with a third point: \\(x=1\\) gives \\(y=2(1)+6=8\\), and \\((1,8)\\) is on the line you drew.",
+                  "work": "\\(y=2x+6\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Draw the line",
+                  "note": "Find the intercepts: put \\(x=0\\) and then \\(y=0\\), plot both points and join them."
+                }
+              ],
+              "answer": "A straight line through the points (0, 6) and (−3, 0) (also through (1, 8) and (−4, −2)) with gradient 2, extended across the number plane.",
+              "solution": "A straight line through the points (0, 6) and (−3, 0) (also through (1, 8) and (−4, −2)) with gradient 2, extended across the number plane.",
+              "manual": true
+            },
+            {
+              "id": "nbcs2021-y10-q30b-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What is the equation of a line perpendicular to the line drawn that passes through \\((0,15)\\)?",
+              "hint": "Write the given line as \\(y=mx+c\\) to read its gradient. The gradient of a perpendicular line is the NEGATIVE RECIPROCAL of it (\\(m_1\\times m_2=-1\\)). The point \\((0,15)\\) is on the \\(y\\)-axis, so its \\(y\\)-value is the intercept.",
+              "steps": [
+                {
+                  "explain": "Rearrange \\(2x-y+6=0\\) into \\(y=mx+c\\) form to read the gradient.",
+                  "work": "\\(y=2x+6\\)\n\\(m_1=2\\)"
+                },
+                {
+                  "explain": "Perpendicular lines have gradients whose product is \\(-1\\). Find the negative reciprocal: flip the fraction and change the sign.",
+                  "work": "\\(m_2=-\\dfrac{1}{m_1}=-\\dfrac{1}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 490\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"8.0\" y1=\"465.0\" x2=\"8.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"21.5\" y1=\"465.0\" x2=\"21.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"35.0\" y1=\"465.0\" x2=\"35.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"48.5\" y1=\"465.0\" x2=\"48.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"465.0\" x2=\"62.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"75.5\" y1=\"465.0\" x2=\"75.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"89.0\" y1=\"465.0\" x2=\"89.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"102.5\" y1=\"465.0\" x2=\"102.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"465.0\" x2=\"116.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"129.5\" y1=\"465.0\" x2=\"129.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"143.0\" y1=\"465.0\" x2=\"143.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156.5\" y1=\"465.0\" x2=\"156.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"465.0\" x2=\"170.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"183.5\" y1=\"465.0\" x2=\"183.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"465.0\" x2=\"197.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"210.5\" y1=\"465.0\" x2=\"210.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"465.0\" x2=\"224.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"237.5\" y1=\"465.0\" x2=\"237.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"465.0\" x2=\"251.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"264.5\" y1=\"465.0\" x2=\"264.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"465.0\" x2=\"278.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"291.5\" y1=\"465.0\" x2=\"291.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"465.0\" x2=\"305.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"318.5\" y1=\"465.0\" x2=\"318.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"332.0\" y1=\"465.0\" x2=\"332.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"345.5\" y1=\"465.0\" x2=\"345.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"359.0\" y1=\"465.0\" x2=\"359.0\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"372.5\" y1=\"465.0\" x2=\"372.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"465.0\" x2=\"372.5\" y2=\"465.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"451.5\" x2=\"372.5\" y2=\"451.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"438.0\" x2=\"372.5\" y2=\"438.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"424.5\" x2=\"372.5\" y2=\"424.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"411.0\" x2=\"372.5\" y2=\"411.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"397.5\" x2=\"372.5\" y2=\"397.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"384.0\" x2=\"372.5\" y2=\"384.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"370.5\" x2=\"372.5\" y2=\"370.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"357.0\" x2=\"372.5\" y2=\"357.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"343.5\" x2=\"372.5\" y2=\"343.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"330.0\" x2=\"372.5\" y2=\"330.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"316.5\" x2=\"372.5\" y2=\"316.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"303.0\" x2=\"372.5\" y2=\"303.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"289.5\" x2=\"372.5\" y2=\"289.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"276.0\" x2=\"372.5\" y2=\"276.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"262.5\" x2=\"372.5\" y2=\"262.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"249.0\" x2=\"372.5\" y2=\"249.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"235.5\" x2=\"372.5\" y2=\"235.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"222.0\" x2=\"372.5\" y2=\"222.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"208.5\" x2=\"372.5\" y2=\"208.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"195.0\" x2=\"372.5\" y2=\"195.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"181.5\" x2=\"372.5\" y2=\"181.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"168.0\" x2=\"372.5\" y2=\"168.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"154.5\" x2=\"372.5\" y2=\"154.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"141.0\" x2=\"372.5\" y2=\"141.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"127.5\" x2=\"372.5\" y2=\"127.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"114.0\" x2=\"372.5\" y2=\"114.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"8.0\" y1=\"100.5\" x2=\"372.5\" y2=\"100.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"-0.1\" y1=\"330.0\" x2=\"374.2\" y2=\"330.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"380.6,330.0 372.6,333.2 372.6,326.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"473.1\" x2=\"170.0\" y2=\"98.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"170.0,92.4 173.2,100.4 166.8,100.4\" fill=\"#1e293b\"/><text x=\"380.6\" y=\"347.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"182.0\" y=\"100.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"35.0\" y=\"346.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"102.5\" y=\"346.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"237.5\" y=\"346.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"305.0\" y=\"346.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"372.5\" y=\"346.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><text x=\"162.0\" y=\"401.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"162.0\" y=\"266.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"162.0\" y=\"199.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"162.0\" y=\"131.5\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><polyline points=\"64.4,460.3 68.9,451.2 73.5,442.1 78.0,432.9 82.6,423.8 87.1,414.7 91.7,405.6 96.3,396.5 100.8,387.4 105.4,378.3 109.9,369.1 114.5,360.0 119.0,350.9 123.6,341.8 128.2,332.7 132.7,323.6 137.3,314.5 141.8,305.4 146.4,296.2 150.9,287.1 155.5,278.0 160.0,268.9 164.6,259.8 169.2,250.7 173.7,241.6 178.3,232.5 182.8,223.4 187.4,214.2 191.9,205.1 196.5,196.0 201.1,186.9 205.6,177.8 210.2,168.7 214.7,159.6 219.3,150.4 223.8,141.3 228.4,132.2 232.9,123.1 237.5,114.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"129.5,107.2 136.2,110.6 143.0,114.0 149.8,117.4 156.5,120.8 163.2,124.1 170.0,127.5 176.8,130.9 183.5,134.2 190.2,137.6 197.0,141.0 203.8,144.4 210.5,147.8 217.2,151.1 224.0,154.5 230.8,157.9 237.5,161.2 244.2,164.6 251.0,168.0 257.8,171.4 264.5,174.8 271.2,178.1 278.0,181.5 284.8,184.9 291.5,188.2 298.2,191.6 305.0,195.0 311.8,198.4 318.5,201.8 325.2,205.1 332.0,208.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"127.5\" r=\"5.5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"121.5\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 15)</text><text x=\"83.6\" y=\"397.5\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m = 2</text><text x=\"260.3\" y=\"221.2\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m = −</text><text x=\"301.6\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"301.6\" y=\"228.4\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"297.2\" y1=\"217.0\" x2=\"306.1\" y2=\"217.0\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "The new line passes through \\((0,15)\\), which lies on the \\(y\\)-axis, so the \\(y\\)-intercept is \\(c=15\\).",
+                  "work": "\\(c=15\\)"
+                },
+                {
+                  "explain": "Write the equation using \\(y=mx+c\\).",
+                  "work": "\\(y=-\\dfrac{1}{2}x+15\\)"
+                },
+                {
+                  "explain": "Check: the gradients multiply to \\(2\\times\\left(-\\dfrac{1}{2}\\right)=-1\\)  \\(\\checkmark\\)",
+                  "work": "\\(y=-\\dfrac{1}{2}x+15\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(y=2x+15\\)): this has the SAME gradient as the drawn line, so it is parallel, not perpendicular.\nB (\\(y=-2x+15\\)): the gradient was only negated, not flipped. The perpendicular gradient is the negative RECIPROCAL, \\(-\\dfrac{1}{2}\\).\nC (\\(y=\\dfrac{1}{2}x+15\\)): the gradient was flipped but the sign was not changed: \\(\\dfrac{1}{2}\\times2=1\\), not \\(-1\\).\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Perpendicular gradients multiply to \\(-1\\): negative reciprocal."
+                }
+              ],
+              "options": [
+                "\\(y=2x+15\\)",
+                "\\(y=-2x+15\\)",
+                "\\(y=\\dfrac{1}{2}x+15\\)",
+                "\\(y=-\\dfrac{1}{2}x+15\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(y=-\\dfrac{1}{2}x+15\\)"
+            }
+          ],
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q30b"
+          }
         }
       ]
     },
@@ -6985,6 +7330,60 @@
               "work": "\\(10k - 5 + 16k + 6 - 10k - 10 = 0 \\implies 16k - 9 = 0 \\implies k = \\dfrac{9}{16} \\implies 9 : 16\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q30a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Solve simultaneously.\n\n\\(7x+2y=34\\)\n\n\\(5x-2y=14\\)",
+          "hint": "The \\(y\\)-terms are \\(+2y\\) and \\(-2y\\): they have opposite signs, so ADDING the two equations makes \\(y\\) disappear.",
+          "steps": [
+            {
+              "explain": "Label the equations.",
+              "work": "\\(7x+2y=34\\qquad(1)\\)\n\\(5x-2y=14\\qquad(2)\\)"
+            },
+            {
+              "explain": "The \\(y\\) coefficients are +2 and −2. Add the two equations (add the left sides, add the right sides) to eliminate \\(y\\).",
+              "work": "\\((7x+5x)+(2y-2y)=34+14\\)\n\\(12x=48\\)"
+            },
+            {
+              "explain": "Divide both sides by 12 to find \\(x\\).",
+              "work": "\\(x=\\dfrac{48}{12}=4\\)"
+            },
+            {
+              "explain": "Substitute \\(x=4\\) into equation (1) to find \\(y\\).",
+              "work": "\\(7(4)+2y=34\\)\n\\(28+2y=34\\)\n\\(2y=6\\)\n\\(y=3\\)"
+            },
+            {
+              "explain": "Check in equation (2): \\(5(4)-2(3)=20-6=14\\)  \\(\\checkmark\\)",
+              "work": "\\(x=4,\\ y=3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(x=3,\\ y=4\\)): the values are swapped. Check in (1): \\(7(3)+2(4)=29\\ne34\\).\nC (\\(x=2,\\ y=10\\)): this satisfies equation (1) \\(14+20=34\\) but not (2): \\(5(2)-2(10)=-10\\ne14\\). A solution must satisfy both equations.\nD (\\(x=-4,\\ y=3\\)): the sign of \\(x\\) is wrong: adding the equations gives \\(12x=+48\\). Check in (1): \\(7(-4)+2(3)=-22\\ne34\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve simultaneously",
+              "note": "Opposite signs on a variable: ADD the equations; same signs: subtract. Always check in the other equation."
+            }
+          ],
+          "options": [
+            "\\(x=3,\\ y=4\\)",
+            "\\(x=4,\\ y=3\\)",
+            "\\(x=2,\\ y=10\\)",
+            "\\(x=-4,\\ y=3\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(x=4,\\ y=3\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q30a"
+          }
         }
       ]
     },

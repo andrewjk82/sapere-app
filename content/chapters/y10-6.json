@@ -3416,6 +3416,260 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
           }
+        },
+        {
+          "id": "nbcs2021-y10-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The signal of a local radio station can be picked up within a radius of 26 km.\n\nHow large an area is this, to the nearest \\(\\text{km}^2\\)?",
+          "hint": "The signal reaches in every direction, so the area is a circle. Use the area formula for a circle, and square the radius BEFORE multiplying by \\(\\pi\\).",
+          "steps": [
+            {
+              "explain": "The signal reaches 26 km in every direction, so the area covered is a circle with radius \\(r=26\\) km.",
+              "work": "\\(r=26\\ \\text{km}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"125\" r=\"95\" fill=\"#dbeafe\" fill-opacity=\".7\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"125.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"197.5\" y=\"116.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26 km</text><text x=\"142.0\" y=\"141.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">radio mast</text><text x=\"150.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">signal area (circle)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for the area of a circle.",
+              "work": "\\(A=\\pi r^2\\)"
+            },
+            {
+              "explain": "Substitute \\(r=26\\). Square the radius first: \\(26^2=676\\).",
+              "work": "\\(A=\\pi\\times26^2\\)\n\\(=\\pi\\times676\\)"
+            },
+            {
+              "explain": "Multiply by \\(\\pi\\) using your calculator (use the \\(\\pi\\) button).",
+              "work": "\\(A=2123.7\\dots\\)"
+            },
+            {
+              "explain": "Round to the nearest whole number: \\(2123.7\\) rounds up to \\(2124\\). Include the units.",
+              "work": "\\(A\\approx2124\\ \\text{km}^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(82\\ \\text{km}^2\\)): this is \\(\\pi\\times26\\approx82\\): the radius was not squared. The area formula is \\(\\pi r^2\\), not \\(\\pi r\\).\nB (\\(153\\ \\text{km}^2\\)): it does not come from \\(\\pi r^2\\). With \\(r=26\\) the area is about 2124, so this value is much too small.\nC (\\(676\\ \\text{km}^2\\)): this is \\(26^2=676\\): the radius was squared but the multiplication by \\(\\pi\\) was forgotten.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "radius",
+              "note": "Area of a circle: \\(A=\\pi r^2\\); square the radius first, then multiply by \\(\\pi\\)."
+            },
+            {
+              "text": "nearest",
+              "note": "Round only at the end, and give square units."
+            }
+          ],
+          "options": [
+            "\\(82\\ \\text{km}^2\\)",
+            "\\(153\\ \\text{km}^2\\)",
+            "\\(676\\ \\text{km}^2\\)",
+            "\\(2124\\ \\text{km}^2\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(2124\\ \\text{km}^2\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q8"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The rectangular prism below has a surface area of \\(160\\ \\text{cm}^2\\).\n\nWhat is the value of \\(x\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,100.0 230.0,100.0 322.0,48.0 132.0,48.0\" fill=\"#666666\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"230.0,100.0 322.0,48.0 322.0,136.0 230.0,188.0\" fill=\"#c8c8c8\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"40.0,100.0 230.0,100.0 230.0,188.0 40.0,188.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"135.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><text x=\"332.0\" y=\"97.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x cm</text><text x=\"292.0\" y=\"182.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 cm</text><text x=\"330.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "hint": "A rectangular prism has six faces in three equal pairs. Write the area of each pair using 12, 4 and \\(x\\), add them, and set the total equal to 160.",
+          "steps": [
+            {
+              "explain": "Identify the three different faces: front/back (\\(12\\times x\\)), left/right (\\(4\\times x\\)) and top/bottom (\\(12\\times4\\)). Each face appears twice.",
+              "work": "\\(12\\times x\\)\n\\(4\\times x\\)\n\\(12\\times4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,100.0 230.0,100.0 322.0,48.0 132.0,48.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"230.0,100.0 322.0,48.0 322.0,136.0 230.0,188.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"40.0,100.0 230.0,100.0 230.0,188.0 40.0,188.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"135.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><text x=\"332.0\" y=\"97.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x cm</text><text x=\"292.0\" y=\"182.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 cm</text><text x=\"330.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text><text x=\"135.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 × x</text><text x=\"274.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 × x</text><text x=\"181.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 × 4</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for the total surface area: twice the sum of the three face areas.",
+              "work": "\\(SA=2(12x+4x+12\\times4)\\)"
+            },
+            {
+              "explain": "Simplify inside the bracket: \\(12\\times4=48\\) and collect the \\(x\\)-terms.",
+              "work": "\\(SA=2(16x+48)\\)\n\\(SA=32x+96\\)"
+            },
+            {
+              "explain": "The surface area is 160, so set up an equation.",
+              "work": "\\(32x+96=160\\)"
+            },
+            {
+              "explain": "Solve. Subtract 96, then divide by 32.",
+              "work": "\\(32x=64\\)\n\\(x=2\\)"
+            },
+            {
+              "explain": "Check: \\(2(12\\times2+4\\times2+12\\times4)=2(24+8+48)=2\\times80=160\\)  \\(\\checkmark\\)",
+              "work": "\\(x=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(3\\)): with \\(x=3\\) the surface area is \\(2(36+12+48)=192\\), not 160.\nC (\\(4\\)): with \\(x=4\\) the surface area is \\(2(48+16+48)=224\\), not 160.\nD (\\(5\\)): with \\(x=5\\) the surface area is \\(2(60+20+48)=256\\), not 160.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "surface area",
+              "note": "Surface area of a rectangular prism: \\(2(lw+lh+wh)\\)."
+            },
+            {
+              "text": "value of",
+              "note": "Set the surface-area formula equal to 160 and solve for \\(x\\)."
+            }
+          ],
+          "options": [
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(5\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(2\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q12"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q17",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "What is the volume of the above prism?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,110.0 178.0,110.0 293.0,60.0 155.0,60.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"178.0,110.0 293.0,190.0 408.0,140.0 293.0,60.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"40.0,190.0 293.0,190.0 178.0,110.0 40.0,110.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"224.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><text x=\"30.0\" y=\"155.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"166.5\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 cm</text><text x=\"364.5\" y=\"187.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 cm</text><text x=\"390.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "hint": "The volume of any prism is (area of the cross-section) \\(\\times\\) (length). Decide which face is the cross-section: it is the face that is the same all the way through. Then find its area using the formula for a trapezium.",
+          "steps": [
+            {
+              "explain": "Identify the cross-section. The front face is a trapezium (it has two parallel sides, 12 cm at the top and 20 cm at the bottom, and a height of 6 cm). The prism is this trapezium stretched back 5 cm.",
+              "work": "cross-section: trapezium, parallel sides 12 and 20, height 6\nlength of the prism: 5 cm",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,110.0 178.0,110.0 293.0,60.0 155.0,60.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"178.0,110.0 293.0,190.0 408.0,140.0 293.0,60.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"40.0,190.0 293.0,190.0 178.0,110.0 40.0,110.0\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"224.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><text x=\"30.0\" y=\"155.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 cm</text><text x=\"166.5\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 cm</text><text x=\"364.5\" y=\"187.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 cm</text><text x=\"390.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text><text x=\"119.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">trapezium end</text><text x=\"48.0\" y=\"134.0\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">parallel sides: 12 and 20</text><text x=\"364.5\" y=\"205.0\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(prism length)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the formula for the area of a trapezium: half the sum of the parallel sides, times the height.",
+              "work": "\\(A=\\dfrac{1}{2}(a+b)h\\)"
+            },
+            {
+              "explain": "Substitute \\(a=12\\), \\(b=20\\) and \\(h=6\\).",
+              "work": "\\(A=\\dfrac{1}{2}(12+20)\\times6\\)\n\\(=\\dfrac{1}{2}\\times32\\times6\\)\n\\(=96\\ \\text{cm}^2\\)"
+            },
+            {
+              "explain": "Write the volume formula for a prism: cross-sectional area times the length.",
+              "work": "\\(V=A\\times\\ell\\)"
+            },
+            {
+              "explain": "Multiply by the length of 5 cm.",
+              "work": "\\(V=96\\times5\\)\n\\(V=480\\ \\text{cm}^3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(96\\ \\text{cm}^3\\)): this is only the area of the cross-section (\\(96\\ \\text{cm}^2\\)), not multiplied by the length 5 cm; also the units are square units, not cubic.\nC (\\(600\\ \\text{cm}^3\\)): this treats the solid as a rectangular box \\(20\\times6\\times5=600\\). The top is only 12 cm long, so it is not a rectangular box.\nD (\\(960\\ \\text{cm}^3\\)): this multiplies \\(12\\times20\\times\\dots\\) ... it does not use the trapezium formula; the answer is too large. Check the size: the largest box that fits around the prism is \\(20\\times6\\times5=600\\), so the volume must be less than 600.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "volume",
+              "note": "Volume of a prism = cross-sectional area \\(\\times\\) length."
+            },
+            {
+              "text": "prism",
+              "note": "Area of a trapezium: \\(\\dfrac{1}{2}(a+b)h\\), with the two parallel sides added."
+            }
+          ],
+          "options": [
+            "\\(96\\ \\text{cm}^3\\)",
+            "\\(480\\ \\text{cm}^3\\)",
+            "\\(600\\ \\text{cm}^3\\)",
+            "\\(960\\ \\text{cm}^3\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(480\\ \\text{cm}^3\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q17"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q26b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A closed cylinder has a height of 12 cm and a diameter of 10 cm.\n\nWhat is the surface area of the cylinder, correct to the nearest whole number?",
+          "hint": "A CLOSED cylinder has three surfaces: two circular ends and one curved surface that unrolls into a rectangle. Find the radius from the diameter first.",
+          "steps": [
+            {
+              "explain": "The diameter is 10 cm, so the radius is half of it. The height is 12 cm.",
+              "work": "\\(r=\\dfrac{10}{2}=5\\ \\text{cm}\\)\n\\(h=12\\ \\text{cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 88,60 L 88,190 A 62 18 0 0 0 212,190 L 212,60\" fill=\"#dbeafe\" fill-opacity=\".6\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"60\" rx=\"62\" ry=\"18\" fill=\"#fef3c7\" fill-opacity=\".9\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 88,190 A 62 18 0 0 1 212,190\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"234.0\" y1=\"60.0\" x2=\"234.0\" y2=\"190.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"130.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><line x1=\"88.0\" y1=\"60.0\" x2=\"212.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">diameter 10 cm</text><text x=\"150.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">radius = 10 ÷ 2 = 5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "A closed cylinder has TWO circular ends (top and bottom). Find the area of one end, then double it.",
+              "work": "\\(A_{\\text{ends}}=2\\times\\pi r^2\\)\n\\(=2\\times\\pi\\times5^2=50\\pi\\)"
+            },
+            {
+              "explain": "The curved surface opens out into a rectangle. Its width is the circumference of the circle and its height is 12 cm.",
+              "work": "\\(A_{\\text{curved}}=2\\pi r\\times h\\)\n\\(=2\\times\\pi\\times5\\times12=120\\pi\\)"
+            },
+            {
+              "explain": "Add the two parts to get the total surface area.",
+              "work": "\\(SA=50\\pi+120\\pi=170\\pi\\ \\text{cm}^2\\)"
+            },
+            {
+              "explain": "Use the \\(\\pi\\) button on the calculator and round to the nearest whole number.",
+              "work": "\\(170\\pi=534.07\\dots\\)\n\\(SA\\approx534\\ \\text{cm}^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(377\\ \\text{cm}^2\\)): this is only the curved surface \\(120\\pi\\). The circular top and bottom have been left out.\nB (\\(456\\ \\text{cm}^2\\)): this is \\(120\\pi+25\\pi=145\\pi\\): only ONE circular end was added. A closed cylinder has two ends.\nC (\\(1382\\ \\text{cm}^2\\)): the diameter 10 was used as the radius: \\(2\\pi(10)^2+2\\pi(10)(12)=440\\pi\\approx1382\\). The radius is half the diameter, 5 cm.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "closed cylinder",
+              "note": "A closed cylinder has two circular ends plus one curved surface: \\(SA=2\\pi r^2+2\\pi rh\\)."
+            },
+            {
+              "text": "nearest whole number",
+              "note": "Find the radius from the diameter, and round only at the end."
+            }
+          ],
+          "options": [
+            "\\(377\\ \\text{cm}^2\\)",
+            "\\(456\\ \\text{cm}^2\\)",
+            "\\(1382\\ \\text{cm}^2\\)",
+            "\\(534\\ \\text{cm}^2\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(534\\ \\text{cm}^2\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q26b"
+          }
         }
       ]
     },

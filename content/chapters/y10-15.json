@@ -6079,6 +6079,133 @@
               "work": "\\(P(\\text{at least one H}) = 1 - 0.36 = 0.64\\)"
             }
           ]
+        },
+        {
+          "id": "nbcs2021-y10-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The ten letters of the word JOHNNYDEPP are written on separate cards.\n\nThe cards are placed face down on a table. One card is chosen at random.\n\nWhat is \\(\\text{P}(N\\cup P)\\)?",
+          "hint": "The symbol \\(\\cup\\) means OR (union). Count how many cards show N and how many show P, then divide by the total number of cards. Check whether any card could be both.",
+          "steps": [
+            {
+              "explain": "Write the ten letters of JOHNNYDEPP on cards. There are 10 cards altogether, so the total number of outcomes is 10.",
+              "work": "J, O, H, N, N, Y, D, E, P, P",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 120\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">J</text><rect x=\"59\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"78.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><rect x=\"104\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"123.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><rect x=\"149\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><rect x=\"194\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"213.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><rect x=\"239\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"258.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><rect x=\"284\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"303.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"329\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"348.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><rect x=\"374\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"393.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><rect x=\"419\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"438.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>"
+              }
+            },
+            {
+              "explain": "The union \\(N\\cup P\\) means the card is N OR the card is P. Count the cards that show N: there are 2.",
+              "work": "\\(n(N)=2\\)"
+            },
+            {
+              "explain": "Count the cards that show P: there are 2.",
+              "work": "\\(n(P)=2\\)"
+            },
+            {
+              "explain": "A card cannot be both N and P at the same time, so there is no overlap to subtract (\\(N\\cap P=\\varnothing\\)). Add the cards.",
+              "work": "\\(n(N\\cup P)=2+2=4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 120\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">J</text><rect x=\"59\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"78.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><rect x=\"104\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"123.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><rect x=\"149\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"168.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><rect x=\"194\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"213.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><rect x=\"239\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"258.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><rect x=\"284\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"303.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"329\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"348.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><rect x=\"374\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"393.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><rect x=\"419\" y=\"28\" width=\"38\" height=\"58\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"438.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"235.0\" y=\"17.0\" text-anchor=\"middle\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N: 2 cards     P: 2 cards     together: 4 of the 10 cards</text></svg>"
+              }
+            },
+            {
+              "explain": "Probability = favourable cards \\(\\div\\) total cards. Simplify the fraction.",
+              "work": "\\(\\text{P}(N\\cup P)=\\dfrac{4}{10}=\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{1}{5}\\)): this is \\(\\dfrac{2}{10}\\), the probability of just ONE of the letters (only the N cards or only the P cards). The question asks for N or P.\nC (\\(\\dfrac{1}{2}\\)): half of the cards do not show N or P. Only 4 of the 10 cards show N or P.\nD (\\(\\dfrac{3}{5}\\)): this is \\(\\dfrac{6}{10}\\), the probability of the cards that are NOT N or P (the other six cards), not the probability of N or P.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "at random",
+              "note": "Each card is equally likely, so probability = favourable cards divided by total cards."
+            },
+            {
+              "text": "What is",
+              "note": "The union sign \\(\\cup\\) means OR; add the cards that show N and the cards that show P."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{5}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{2}{5}\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q5"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which statement best describes the shaded area in the Venn diagram below?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"#c8bddf\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"nv7a\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"#ffffff\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#c8bddf\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#ffffff\" clip-path=\"url(#nv7a)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+          },
+          "hint": "Look carefully at which regions are shaded: inside A, only inside B, the overlap, and OUTSIDE both circles. The bar over a letter means 'not'.",
+          "steps": [
+            {
+              "explain": "Describe the regions of the diagram. There are four: inside A only, the overlap \\(A\\cap B\\), inside B only, and outside both circles (still inside the rectangle).",
+              "work": "4 regions in total",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"nv7aa\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"#fef3c7\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#fef3c7\" clip-path=\"url(#nv7aa)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Check which regions are shaded in the diagram: the part of B outside A is shaded, and the part of the rectangle outside both circles is shaded. The whole circle A (including the overlap) is NOT shaded.",
+              "work": "shaded: B only  and  outside both circles\nnot shaded: all of A (including the overlap)"
+            },
+            {
+              "explain": "Everything that is not in A is \\(\\overline{A}\\) (the complement of A). That is exactly 'B only' together with 'outside both circles'.",
+              "work": "\\(\\overline{A}=\\text{B only}+\\text{outside both}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"nv7ba\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"#ffffff\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#dcfce7\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#ffffff\" clip-path=\"url(#nv7ba)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the other options. \\(B\\) only would leave out the shaded outside; \\(A\\cap B\\) is just the overlap; \\(\\overline{(A\\cap B)}\\) would also shade the part of A outside B.",
+              "work": "\\(\\text{answer: }\\overline{A}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(B\\) only): 'B only' leaves out the shaded area outside both circles.\nC (\\(A\\cap B\\)): the overlap is not shaded in the diagram; it is white.\nD (\\(\\overline{(A\\cap B)}\\)): this shading would include the part of A that is outside B (everything except the overlap). In the diagram all of A is unshaded.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "shaded area",
+              "note": "Find which regions are shaded first, then match them with the set notation: \\(\\overline{A}\\) means everything NOT in A."
+            },
+            {
+              "text": "Venn diagram",
+              "note": "The rectangle (universal set) matters: the area outside both circles is part of \\(\\overline{A}\\)."
+            }
+          ],
+          "options": [
+            "\\(B\\) only",
+            "\\(\\overline{A}\\)",
+            "\\(A\\cap B\\)",
+            "\\(\\overline{(A\\cap B)}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\overline{A}\\)",
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q7"
+          }
         }
       ]
     },
@@ -12765,6 +12892,130 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 300 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <!-- Root (30,98) -> B(130,36), R(130,98), Y(130,160) -->\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <line x1=\"30\" y1=\"98\" x2=\"122\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n  <text x=\"68\" y=\"58\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">3/6</text>\n  <text x=\"132\" y=\"42\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">B</text>\n  <text x=\"132\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">R</text>\n  <text x=\"132\" y=\"162\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\">Y</text>\n  <!-- Second stage from B, R, Y -->\n  <line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"16\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"20\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"38\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"42\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"38\" x2=\"232\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"60\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"64\" font-size=\"11.5\" font-weight=\"600\">Y</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"76\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"80\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"98\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"98\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"98\" x2=\"232\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"120\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"124\" font-size=\"11.5\" font-weight=\"600\">Y</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"136\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"140\" font-size=\"11.5\" font-weight=\"600\">B</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"158\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"162\" font-size=\"11.5\" font-weight=\"600\">R</text><line x1=\"142\" y1=\"158\" x2=\"232\" y2=\"180\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"180\" r=\"2.4\" fill=\"#1e293b\"/><text x=\"242\" y=\"184\" font-size=\"11.5\" font-weight=\"600\">Y</text>\n</svg>"
+          }
+        },
+        {
+          "id": "nbcs2021-y10-q27a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "In a drawer there are 30 ribbons. Twelve are blue and eighteen are red.\n\nTwo ribbons are selected at random, without replacement.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 330\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"202.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"288.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"73.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"184.0\" y=\"267.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"293.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"80.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"80.0\" y=\"110.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"98.0\" x2=\"87.5\" y2=\"98.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"80.0\" y=\"223.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"80.0\" y=\"238.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"226.0\" x2=\"87.5\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "nbcs2021-y10-q27a-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Complete the probability tree diagram by adding all probabilities of every arm",
+              "hint": "The ribbon is NOT put back. After the first ribbon is taken, both the number of that colour and the total number of ribbons change. Do blue and red separately.",
+              "steps": [
+                {
+                  "explain": "The first ribbon: 12 blue and 18 red out of 30 (these are given on the first branches).",
+                  "work": "\\(\\text{P}(B)=\\dfrac{12}{30},\\quad\\text{P}(R)=\\dfrac{18}{30}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 330\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"202.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"288.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"73.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"184.0\" y=\"267.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"293.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"80.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"80.0\" y=\"110.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"98.0\" x2=\"87.5\" y2=\"98.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"80.0\" y=\"223.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"80.0\" y=\"238.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"226.0\" x2=\"87.5\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "If the first ribbon is BLUE, one blue is gone. Now there are 11 blue, 18 red and 29 ribbons altogether.",
+                  "work": "\\(\\text{P}(B\\text{ then }B)=\\dfrac{11}{29}\\)\n\\(\\text{P}(B\\text{ then }R)=\\dfrac{18}{29}\\)"
+                },
+                {
+                  "explain": "If the first ribbon is RED, one red is gone. Now there are 12 blue, 17 red and 29 ribbons altogether.",
+                  "work": "\\(\\text{P}(R\\text{ then }B)=\\dfrac{12}{29}\\)\n\\(\\text{P}(R\\text{ then }R)=\\dfrac{17}{29}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 330\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"202.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"288.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"73.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"184.0\" y=\"267.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"293.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"80.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"80.0\" y=\"110.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"98.0\" x2=\"87.5\" y2=\"98.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"80.0\" y=\"223.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"80.0\" y=\"238.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"226.0\" x2=\"87.5\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"44.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"258.0\" y=\"59.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"47.5\" x2=\"265.5\" y2=\"47.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"133.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"258.0\" y=\"148.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"136.5\" x2=\"265.5\" y2=\"136.5\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"204.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"258.0\" y=\"219.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"207.5\" x2=\"265.5\" y2=\"207.5\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"293.5\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17</text><text x=\"258.0\" y=\"308.9\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"296.5\" x2=\"265.5\" y2=\"296.5\" stroke=\"#d97706\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Check: the two branches from every point must add to 1.",
+                  "work": "\\(\\dfrac{11}{29}+\\dfrac{18}{29}=\\dfrac{29}{29}=1\\)\n\\(\\dfrac{12}{29}+\\dfrac{17}{29}=\\dfrac{29}{29}=1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(\\text{after B: }\\dfrac{12}{30},\\dfrac{18}{30};\\ \\text{after R: }\\dfrac{12}{30},\\dfrac{18}{30}\\)): this is the 'with replacement' tree: the numbers do not change. Here the ribbon is not put back.\nC (\\(\\text{after B: }\\dfrac{12}{29},\\dfrac{17}{29};\\ \\text{after R: }\\dfrac{11}{29},\\dfrac{18}{29}\\)): the colours of the second level are swapped: after a blue the number of blue left is 11, not 12.\nD (\\(\\text{after B: }\\dfrac{11}{30},\\dfrac{18}{30};\\ \\text{after R: }\\dfrac{12}{30},\\dfrac{17}{30}\\)): the denominator was left as 30. After one ribbon is removed only 29 ribbons remain.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "probability tree diagram",
+                  "note": "Without replacement: the denominator drops from 30 to 29 and the colour just taken drops by 1."
+                }
+              ],
+              "options": [
+                "\\(\\text{after B: }\\dfrac{11}{29},\\dfrac{18}{29};\\ \\text{after R: }\\dfrac{12}{29},\\dfrac{17}{29}\\)",
+                "\\(\\text{after B: }\\dfrac{12}{30},\\dfrac{18}{30};\\ \\text{after R: }\\dfrac{12}{30},\\dfrac{18}{30}\\)",
+                "\\(\\text{after B: }\\dfrac{12}{29},\\dfrac{17}{29};\\ \\text{after R: }\\dfrac{11}{29},\\dfrac{18}{29}\\)",
+                "\\(\\text{after B: }\\dfrac{11}{30},\\dfrac{18}{30};\\ \\text{after R: }\\dfrac{12}{30},\\dfrac{17}{30}\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\text{after B: }\\dfrac{11}{29},\\dfrac{18}{29};\\ \\text{after R: }\\dfrac{12}{29},\\dfrac{17}{29}\\)"
+            },
+            {
+              "id": "nbcs2021-y10-q27a-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What is the probability of selecting a pair of ribbons which are the same colour?",
+              "hint": "Same colour means two blue OR two red. Find each probability by multiplying along the branches, then add the two results.",
+              "steps": [
+                {
+                  "explain": "'Same colour' means BOTH blue or BOTH red. These are two separate paths on the tree.",
+                  "work": "path 1: blue, blue\npath 2: red, red",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 330\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"165.0\" x2=\"170.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"85.0\" x2=\"330.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"202.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"245.0\" x2=\"330.0\" y2=\"288.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"73.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"184.0\" y=\"267.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"346.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"293.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"80.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"80.0\" y=\"110.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"98.0\" x2=\"87.5\" y2=\"98.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"80.0\" y=\"223.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"80.0\" y=\"238.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"72.5\" y1=\"226.0\" x2=\"87.5\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"44.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"258.0\" y=\"59.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"47.5\" x2=\"265.5\" y2=\"47.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"133.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"258.0\" y=\"148.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"136.5\" x2=\"265.5\" y2=\"136.5\" stroke=\"#dc2626\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"204.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"258.0\" y=\"219.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"207.5\" x2=\"265.5\" y2=\"207.5\" stroke=\"#16a34a\" stroke-width=\"1.2\"/><text x=\"258.0\" y=\"293.5\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17</text><text x=\"258.0\" y=\"308.9\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.04\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><line x1=\"250.5\" y1=\"296.5\" x2=\"265.5\" y2=\"296.5\" stroke=\"#d97706\" stroke-width=\"1.2\"/><text x=\"390.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BB</text><text x=\"390.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BR</text><text x=\"390.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">RB</text><text x=\"390.0\" y=\"293.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">RR</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply along the branches for blue then blue.",
+                  "work": "\\(\\text{P}(BB)=\\dfrac{12}{30}\\times\\dfrac{11}{29}=\\dfrac{132}{870}\\)"
+                },
+                {
+                  "explain": "Multiply along the branches for red then red.",
+                  "work": "\\(\\text{P}(RR)=\\dfrac{18}{30}\\times\\dfrac{17}{29}=\\dfrac{306}{870}\\)"
+                },
+                {
+                  "explain": "The two paths cannot both happen, so ADD the probabilities.",
+                  "work": "\\(\\text{P}(\\text{same})=\\dfrac{132}{870}+\\dfrac{306}{870}=\\dfrac{438}{870}\\)"
+                },
+                {
+                  "explain": "Simplify by dividing top and bottom by 6.",
+                  "work": "\\(\\dfrac{438}{870}=\\dfrac{73}{145}\\)"
+                },
+                {
+                  "explain": "Check: \\(\\dfrac{73}{145}\\approx0.503\\), just over a half, which is sensible because there are more red ribbons than blue.",
+                  "work": "\\(\\text{P}(\\text{same})=\\dfrac{73}{145}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{13}{25}\\)): this is the 'with replacement' answer \\(\\left(\\dfrac{12}{30}\\right)^2+\\left(\\dfrac{18}{30}\\right)^2\\). The ribbons are not put back.\nB (\\(\\dfrac{22}{145}\\)): this is only the probability of two BLUE ribbons \\(\\dfrac{132}{870}\\), the red path has been left out.\nD (\\(\\dfrac{73}{150}\\)): the denominator is wrong: \\(\\dfrac{438}{900}\\) uses 30 twice, but the second pick comes from 29 ribbons.\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "same colour",
+                  "note": "Same colour = BB or RR: multiply along each path, then add."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{13}{25}\\)",
+                "\\(\\dfrac{22}{145}\\)",
+                "\\(\\dfrac{73}{145}\\)",
+                "\\(\\dfrac{73}{150}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\dfrac{73}{145}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
+            "school": "Northern Beaches Christian School",
+            "number": "Q27a"
           }
         }
       ]
