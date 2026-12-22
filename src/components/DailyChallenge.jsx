@@ -80,6 +80,8 @@ import { parseHintSteps } from '../utils/hintSteps';
 import { takePlanStart } from '../utils/planStart';
 import { buildRecentPracticePatch } from '../utils/recentPractice';
 import { queueWriteGroups } from '../utils/queueWriteGroups';
+import { encodeTopics } from '../utils/topicHistory';
+import { saveTopicHistory } from '../services/topicHistoryService';
 import LoadingScreen from './LoadingScreen';
 import { reporterName } from '../utils/avatarUtils';
 import { slimResultsForDraft, storeDraftImages, hydrateDraftResults, clearDraftImages } from '../utils/quizDraftImages';
@@ -1649,6 +1651,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       questions,
       userAnswers,
       answerResults: results,
+      topics: encodeTopics(summarizeByKey(results, 'topicId')),
     });
     if (!addPendingRound(user.uid, round)) flushExtraRounds({ uid: user.uid, profile: studentProfile, extraRounds: [round] });
   };
@@ -2023,6 +2026,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             }, { merge: true }),
           ],
         ]);
+        if (challengeType === 'daily' && !isAbandoned) saveTopicHistory(user.uid, [{ key: today, topics: encodeTopics(topicStats) }]);
         resultSaved.catch((err) => {
           console.error('Challenge result save failed:', err);
           showToast(`Save Failed: ${err?.message || 'Database error'}. Your score was ${actualScore}/${TOTAL_QUESTIONS}`, 'error');

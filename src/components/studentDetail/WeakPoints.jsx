@@ -6,12 +6,15 @@ import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
 import { getAssignedCurriculumTopics } from '../../utils/curriculumTopicOptions';
 import { baselineOf, examsSoon, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
+import { loadTopicHistory } from '../../services/topicHistoryService';
+import { withHistory } from '../../utils/topicHistory';
 import { useToast } from '../../context/ToastContext';
 import { ReviewPage } from '../class/ExamMistakes';
 import ClassHomeworkModal from '../ClassHomeworkModal';
 
 // Teacher only: one student's weak points from past papers, homework, Daily Practice and Exam Prep together.
-// Lessons and practice results are already loaded by the page; opening this tab adds one Firestore read (Exam Prep).
+// Lessons and practice results are already loaded by the page; opening this tab adds two or three Firestore reads (Exam Prep, and the
+// year's Daily Practice results per topic, since the full results are deleted after a week).
 const TONE = { weak: 'r', watch: 'a', good: 'g', few: 'n' };
 const LEVEL = { weak: 'Weak', watch: 'Watch', good: 'Good', few: 'Too few' };
 const FOLLOW = { weak: ['r', 'Still weak'], better: ['a', 'Better'], waiting: ['n', 'Waiting'], fixed: ['g', 'Fixed'] };
@@ -85,6 +88,7 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
   const [papers, setPapers] = useState({});
   const [paperProblem, setPaperProblem] = useState(false);
   const [examPrep, setExamPrep] = useState({ uid: '', state: null, failed: false });
+  const [history, setHistory] = useState({ uid: '', days: null });
   const [filter, setFilter] = useState('attention');
   const [open, setOpen] = useState('');
   const [review, setReview] = useState(null);
@@ -111,10 +115,20 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
     return () => { cancelled = true; };
   }, [accountUid]);
 
+  useEffect(() => {
+    if (!accountUid) return undefined;
+    let cancelled = false;
+    loadTopicHistory(accountUid)
+      .then((days) => { if (!cancelled) setHistory({ uid: accountUid, days }); })
+      .catch((err) => console.warn('Older practice results not loaded:', err?.code || err));
+    return () => { cancelled = true; };
+  }, [accountUid]);
+  const allPractice = useMemo(() => withHistory(practice, history.uid === accountUid ? history.days : null), [practice, history, accountUid]);
+
   const exams = useMemo(() => examsSoon(student), [student]);
   const view = useMemo(() => studentWeakness({
-    exams, sessions, papers, practice, calculation, examPrep: examPrep.uid === accountUid ? examPrep.state : null,
-  }), [exams, sessions, papers, practice, calculation, examPrep, accountUid]);
+    exams, sessions, papers, practice: allPractice, calculation, examPrep: examPrep.uid === accountUid ? examPrep.state : null,
+  }), [exams, sessions, papers, allPractice, calculation, examPrep, accountUid]);
   const chapters = useMemo(() => weaknessByChapter(filter === 'all' ? view.topics : view.topics.filter((t) => t.level === 'weak' || t.level === 'watch')), [view, filter]);
 
   const already = useMemo(() => topicsSet(sessions), [sessions]);

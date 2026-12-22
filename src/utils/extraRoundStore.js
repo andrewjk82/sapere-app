@@ -1,4 +1,4 @@
-import { markActivity } from './bingoActivity';
+import { markActivity } from './bingoActivity.js';
 // Extra rounds wait on this device and go to Firestore together when the student stops (services/extraRoundService).
 // Nothing here touches the network. `storage` is injectable for tests.
 const pendingKey = (uid) => `sapere:extraRounds:pending:v1:${uid}`;
@@ -53,13 +53,15 @@ const without = (object, fields) => {
   return out;
 };
 
-export const buildRound = ({ date, finishedAt, xp, score, total, questions, userAnswers, answerResults }) => ({
+export const buildRound = ({ date, finishedAt, xp, score, total, questions, userAnswers, answerResults, topics = '' }) => ({
   id: `${finishedAt}`,
   date,
   finishedAt,
   xp,
   score,
   total,
+  // Right / answered per topic (utils/topicHistory), kept when the detail is dropped.
+  ...(topics ? { topics } : {}),
   // What the pool needs, kept apart from the review detail (which can be dropped).
   shown: (questions || []).map((q, i) => ({
     id: q?.id ?? null,

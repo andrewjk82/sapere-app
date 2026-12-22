@@ -6,6 +6,7 @@ import { db } from '../firebase/config';
 import { queueWriteGroups } from '../utils/queueWriteGroups';
 import { getSyncSnapshot } from '../utils/secretNote';
 import { queueExtraRoundDone } from './practicePoolService';
+import { saveTopicHistory } from './topicHistoryService';
 import {
   addRoundsToTotals, fitDetail, loadRunningTotals, newestTotals, restorePendingRounds, saveRunningTotals, takePendingRounds,
 } from '../utils/extraRoundStore';
@@ -68,6 +69,7 @@ export const flushExtraRounds = ({ uid, profile = null, extraRounds = [] }) => {
     [(batch) => queueExtraRoundDone(batch, uid, rounds.flatMap((round) => round.shown || []))],
     detailWrites,
   ]);
+  saveTopicHistory(uid, rounds.map((round) => ({ key: `${round.date}~x${round.finishedAt}`, topics: round.topics })));
   // Only a refused XP write is retried: the rest are records, and XP must not be sent twice.
   xpSaved.catch((err) => {
     console.error('Extra round XP save failed:', err?.code || err);

@@ -284,6 +284,12 @@ service cloud.firestore {
         allow read, write: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
       }
 
+      // Daily Practice results per topic, kept after daily_stats is deleted: one small document per year.
+      match /topic_history/{year} {
+        allow read, create, update: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
+        allow delete: if isAdmin();
+      }
+
       match /chapterProgress/{progressId} {
         allow read, write: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
       }

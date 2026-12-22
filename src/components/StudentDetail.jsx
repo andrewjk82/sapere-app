@@ -76,6 +76,7 @@ import ChallengePerformanceHero from "./studentDetail/ChallengePerformanceHero";
 import CollapsibleSection from "./studentDetail/CollapsibleSection";
 import LearningOverview from "./studentDetail/LearningOverview";
 import WeakPoints from "./studentDetail/WeakPoints";
+import { removeTopicHistoryDay } from "../services/topicHistoryService";
 import TermResultsCard from "./studentDetail/TermResultsCard";
 import QuickSwitches from "./studentDetail/QuickSwitches";
 import HomeworkTab from "./studentDetail/HomeworkTab";
@@ -1591,6 +1592,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       updateDoc(doc(db, "users", syncUid), {
         [`recentPractice.${isDailyReset ? "daily" : "calc"}.${stat.id}`]: deleteField(),
       }).catch((e) => console.warn("recentPractice reset skipped:", e?.code || e));
+      if (isDailyReset) removeTopicHistoryDay(syncUid, stat.id).catch((e) => console.warn("Topic history reset skipped:", e?.code || e));
 
       // Step 3: Recreate daily assignment if needed
       if (isDailyReset) {

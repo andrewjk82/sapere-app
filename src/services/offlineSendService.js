@@ -16,11 +16,13 @@ import { offlineProgressKey, offlineSetsKey } from '../utils/offlineAccess';
 import { countsForStreak, doneOn, finishedSets, insightResults, sendAs, summarise } from '../utils/offlineSend';
 import { buildRecentPracticePatch } from '../utils/recentPractice';
 import { addMistakes, getSyncSnapshot } from '../utils/secretNote';
+import { encodeTopics } from '../utils/topicHistory';
 import { queueDailyAssignmentCompleted } from './dailyAssignmentService';
 import { extraRoundsDocRef, writeBytes } from './extraRoundService';
 import { localCache } from './localCacheService';
 import { queueExtraRoundDone } from './practicePoolService';
 import { markLocalChallengeCompleted } from './secretNoteBonusService';
+import { saveTopicHistory } from './topicHistoryService';
 
 const list = (v) => (Array.isArray(v) ? v : []);
 const nameOf = (p) => p?.name || p?.displayName || [p?.firstName, p?.lastName].filter(Boolean).join(' ') || 'Student';
@@ -132,6 +134,8 @@ const sendOne = async (uid, set, progress) => {
     return { as, xp, profile, after };
   });
 
+  // Before the set leaves the device. Skipped for a set that had already been sent.
+  if (sent.as !== 'sent') saveTopicHistory(uid, [{ key: sent.as === 'daily' ? date : `${date}~o${set.id}`, topics: encodeTopics(topicStats) }]);
   await forget(uid, set.id);
   if (sent.as === 'sent') return null;
 
