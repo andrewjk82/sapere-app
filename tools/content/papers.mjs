@@ -187,6 +187,7 @@ export const PAPERS = [
   ['sbh2004-y10', 'Sydney Boys High School', 2004, 10, 'Yearly'],
   ['sbh2019-y10', 'Sydney Boys High School', 2019, 10, 'Half-Yearly'],
   ['scots2016-y10', 'The Scots College', 2016, 10, 'Yearly'],
+  ['scots2020-y10', 'The Scots College', 2020, 10, 'Yearly'],
   ['sghs2011', 'Sydney Girls High School', 2011, 10, 'Yearly'],
   ['sgs2015-y10', 'Sydney Grammar School', 2015, 10, 'Yearly'],
   ['sth2013', 'Sydney Technical High School', 2013, 10, 'Yearly'],

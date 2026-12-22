@@ -2275,6 +2275,63 @@
             "school": "North Sydney Girls High School",
             "number": "Q19c"
           }
+        },
+        {
+          "id": "scots2020-y10-q14b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Find the values of \\(\\theta\\), such that \\(\\cos\\theta=-\\dfrac12\\), for \\(0\\le\\theta\\le360^\\circ\\)",
+          "hint": "Cosine is negative in two quadrants. Find the reference angle by ignoring the minus sign, then place it in each of those quadrants.",
+          "steps": [
+            {
+              "explain": "Cosine is NEGATIVE, so \\(\\theta\\) is in the second or third quadrant (cosine is positive only in the first and fourth).",
+              "work": "\\(\\cos\\theta<0\\Rightarrow\\text{quadrant II or III}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"170\" cy=\"140\" r=\"105\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.6\"/><line x1=\"49.0\" y1=\"140.0\" x2=\"291.4\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"297.0,140.0 290.0,142.8 290.0,137.2\" fill=\"#475569\"/><line x1=\"170.0\" y1=\"259.0\" x2=\"170.0\" y2=\"18.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,13.0 172.8,20.0 167.2,20.0\" fill=\"#475569\"/><line x1=\"117.5\" y1=\"27.0\" x2=\"117.5\" y2=\"253.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"117.5\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x = -1/2</text><line x1=\"170.0\" y1=\"140.0\" x2=\"117.5\" y2=\"49.1\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"117.5\" cy=\"49.1\" r=\"5\" fill=\"#dc2626\"/><text x=\"107.5\" y=\"43.1\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120°</text><line x1=\"170.0\" y1=\"140.0\" x2=\"117.5\" y2=\"230.9\" stroke=\"#15803d\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"117.5\" cy=\"230.9\" r=\"5\" fill=\"#15803d\"/><text x=\"107.5\" y=\"250.9\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">240°</text><path d=\"M170.0,140.0 L140.0,140.0 A30,30 0 0 1 155.0,114.0 Z\" fill=\"#fecaca\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M140.0,140.0 A30,30 0 0 1 155.0,114.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"126.0\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60°</text><path d=\"M170.0,140.0 L140.0,140.0 A30,30 0 0 0 155.0,166.0 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M140.0,140.0 A30,30 0 0 0 155.0,166.0\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"126.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60°</text><text x=\"295.0\" y=\"132.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"180.0\" y=\"21.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y</text><text x=\"8.0\" y=\"292.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">cos is negative in quadrants II and III</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the reference angle \\(\\alpha\\) by ignoring the minus sign: \\(\\cos\\alpha=\\dfrac12\\).",
+              "work": "\\(\\alpha=60^\\circ\\)"
+            },
+            {
+              "explain": "Second quadrant: \\(\\theta=180^\\circ-\\alpha\\).",
+              "work": "\\(\\theta=180^\\circ-60^\\circ=120^\\circ\\)"
+            },
+            {
+              "explain": "Third quadrant: \\(\\theta=180^\\circ+\\alpha\\).",
+              "work": "\\(\\theta=180^\\circ+60^\\circ=240^\\circ\\)"
+            },
+            {
+              "explain": "Both values are between \\(0^\\circ\\) and \\(360^\\circ\\). Check each with the calculator.",
+              "work": "\\(\\cos120^\\circ=-\\dfrac12\\ \\checkmark\\)\n\\(\\cos240^\\circ=-\\dfrac12\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\theta=60^\\circ\\text{ and }300^\\circ\\)): these are the angles with \\(\\cos\\theta=+\\dfrac12\\) (first and fourth quadrants). The sign of cosine here is negative.\nC (\\(\\theta=120^\\circ\\text{ only}\\)): this misses the second solution. Cosine is negative in TWO quadrants, so there is also \\(\\theta=240^\\circ\\).\nD (\\(\\theta=150^\\circ\\text{ and }210^\\circ\\)): these are the angles with \\(\\cos\\theta=-\\dfrac{\\sqrt3}{2}\\) (reference angle \\(30^\\circ\\)). The reference angle for \\(\\dfrac12\\) is \\(60^\\circ\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Find the values",
+              "note": "Cosine negative: quadrants II and III. Reference angle first."
+            }
+          ],
+          "options": [
+            "\\(\\theta=60^\\circ\\text{ and }300^\\circ\\)",
+            "\\(\\theta=120^\\circ\\text{ and }240^\\circ\\)",
+            "\\(\\theta=120^\\circ\\text{ only}\\)",
+            "\\(\\theta=150^\\circ\\text{ and }210^\\circ\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\theta=120^\\circ\\text{ and }240^\\circ\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q14b"
+          }
         }
       ]
     }

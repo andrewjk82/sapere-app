@@ -2794,6 +2794,240 @@
             "school": "North Sydney Boys High School",
             "number": "Q3c"
           }
+        },
+        {
+          "id": "scots2020-y10-q9a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Find the remainder when \\(P(x)=x^3-5x+2\\) is divided by \\((x+2)\\).",
+          "hint": "Use the remainder theorem: the remainder when dividing by \\((x-k)\\) is \\(P(k)\\). Rewrite \\(x+2\\) in the form \\(x-k\\) first.",
+          "steps": [
+            {
+              "explain": "The remainder theorem: when \\(P(x)\\) is divided by \\((x-k)\\), the remainder is \\(P(k)\\).",
+              "work": "\\(\\text{remainder}=P(k)\\)"
+            },
+            {
+              "explain": "Write the divisor in the form \\(x-k\\) to find \\(k\\). Note the sign change.",
+              "work": "\\(x+2=x-(-2)\\)\n\\(k=-2\\)"
+            },
+            {
+              "explain": "Substitute \\(x=-2\\) into \\(P(x)\\). Use brackets around the negative number.",
+              "work": "\\(P(-2)=(-2)^3-5(-2)+2\\)"
+            },
+            {
+              "explain": "Calculate each term: \\((-2)^3=-8\\) and \\(-5\\times(-2)=+10\\).",
+              "work": "\\(P(-2)=-8+10+2\\)\n\\(P(-2)=4\\)"
+            },
+            {
+              "explain": "The remainder is \\(4\\). Check by division: \\(x^3-5x+2=(x+2)(x^2-2x-1)+4\\).",
+              "work": "\\((x+2)(x^2-2x-1)=x^3-2x^2-x+2x^2-4x-2=x^3-5x-2\\)\n\\(x^3-5x-2+4=x^3-5x+2\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(0\\)): this is \\(P(2)=8-10+2=0\\): the sign of \\(k\\) is wrong. \\(x+2\\) means \\(k=-2\\).\nB (\\(-16\\)): this has a sign slip: \\(-5\\times(-2)=+10\\), not \\(-10\\), so \\(-8+10+2=4\\).\nC (\\(20\\)): this has \\((-2)^3=+8\\): a negative number cubed is negative, \\((-2)^3=-8\\).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Find the remainder",
+              "note": "Remainder theorem: divide by \\(x-k\\) and the remainder is \\(P(k)\\)."
+            }
+          ],
+          "options": [
+            "\\(0\\)",
+            "\\(-16\\)",
+            "\\(20\\)",
+            "\\(4\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(4\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q9a"
+          }
+        },
+        {
+          "id": "scots2020-y10-q9b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider \\(P(x)=6x^3-11x^2-4x+4\\).",
+          "parts": [
+            {
+              "id": "scots2020-y10-q9b-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the value of \\(P(1)\\) and \\(P(2)\\), hence write down a factor of \\(P(x)\\).",
+              "hint": "Substitute \\(x=1\\) and \\(x=2\\) into \\(P(x)\\). If \\(P(k)=0\\), then \\((x-k)\\) is a factor (factor theorem).",
+              "steps": [
+                {
+                  "explain": "Substitute \\(x=1\\) into \\(P(x)=6x^3-11x^2-4x+4\\).",
+                  "work": "\\(P(1)=6(1)^3-11(1)^2-4(1)+4\\)\n\\(=6-11-4+4=-5\\)"
+                },
+                {
+                  "explain": "Substitute \\(x=2\\). Calculate each power first: \\(2^3=8\\) and \\(2^2=4\\).",
+                  "work": "\\(P(2)=6(8)-11(4)-4(2)+4\\)\n\\(=48-44-8+4=0\\)"
+                },
+                {
+                  "explain": "The factor theorem: if \\(P(k)=0\\), then \\((x-k)\\) is a factor. \\(P(2)=0\\), so \\(k=2\\).",
+                  "work": "\\((x-2)\\text{ is a factor of }P(x)\\)"
+                },
+                {
+                  "explain": "Note that \\(P(1)=-5\\neq0\\), so \\((x-1)\\) is NOT a factor.",
+                  "work": "\\(P(1)\\neq0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(P(1)=-5,\\ P(2)=0;\\ (x+2)\\text{ is a factor}\\)): the sign of the factor is wrong: \\(P(2)=0\\) gives the factor \\((x-2)\\), not \\((x+2)\\). (To get \\((x+2)\\) you need \\(P(-2)=0\\).)\nC (\\(P(1)=-5,\\ P(2)=0;\\ (x-1)\\text{ is a factor}\\)): this chose the wrong value: \\(P(1)=-5\\) is not zero, so \\((x-1)\\) is not a factor.\nD (\\(P(1)=3,\\ P(2)=16;\\ \\text{no factor is found}\\)): the arithmetic is wrong. \\(P(1)=6-11-4+4=-5\\) and \\(P(2)=48-44-8+4=0\\) (the terms \\(-4x\\) subtract).\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "hence write down a factor",
+                  "note": "Factor theorem: if \\(P(k)=0\\) then \\((x-k)\\) is a factor."
+                }
+              ],
+              "options": [
+                "\\(P(1)=-5,\\ P(2)=0;\\ (x-2)\\text{ is a factor}\\)",
+                "\\(P(1)=-5,\\ P(2)=0;\\ (x+2)\\text{ is a factor}\\)",
+                "\\(P(1)=-5,\\ P(2)=0;\\ (x-1)\\text{ is a factor}\\)",
+                "\\(P(1)=3,\\ P(2)=16;\\ \\text{no factor is found}\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(P(1)=-5,\\ P(2)=0;\\ (x-2)\\text{ is a factor}\\)"
+            },
+            {
+              "id": "scots2020-y10-q9b-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Express the polynomial in its fully factorised form and then solve the equation \\(P(x)=0\\).",
+              "hint": "Divide \\(P(x)\\) by \\((x-2)\\) (long or synthetic division) to get a quadratic. Then factorise the quadratic completely and set each factor to zero.",
+              "steps": [
+                {
+                  "explain": "Divide \\(6x^3-11x^2-4x+4\\) by \\((x-2)\\) with synthetic division, using \\(2\\) and the coefficients \\(6,\\ -11,\\ -4,\\ 4\\).",
+                  "work": "\\(6\\to6\\)\n\\(-11+2\\times6=-11+12=1\\)\n\\(-4+2\\times1=-2\\)\n\\(4+2\\times(-2)=0\\quad(\\text{remainder }0)\\)"
+                },
+                {
+                  "explain": "The last number is the remainder (0, as expected). The other numbers are the coefficients of the quotient.",
+                  "work": "\\(6x^3-11x^2-4x+4=(x-2)(6x^2+x-2)\\)"
+                },
+                {
+                  "explain": "Factorise \\(6x^2+x-2\\): find two numbers that multiply to \\(6\\times(-2)=-12\\) and add to 1. They are 4 and \\(-3\\).",
+                  "work": "\\(6x^2+4x-3x-2\\)"
+                },
+                {
+                  "explain": "Group in pairs and take out common factors.",
+                  "work": "\\(2x(3x+2)-1(3x+2)=(3x+2)(2x-1)\\)"
+                },
+                {
+                  "explain": "Write the fully factorised form.",
+                  "work": "\\(P(x)=(x-2)(3x+2)(2x-1)\\)"
+                },
+                {
+                  "explain": "Solve \\(P(x)=0\\): a product is zero when a factor is zero. Set each factor equal to zero.",
+                  "work": "\\(x-2=0\\Rightarrow x=2\\)\n\\(3x+2=0\\Rightarrow x=-\\dfrac23\\)\n\\(2x-1=0\\Rightarrow x=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Check \\(x=\\dfrac12\\): \\(6\\times\\dfrac18-11\\times\\dfrac14-4\\times\\dfrac12+4=\\dfrac34-\\dfrac{11}{4}-2+4\\).",
+                  "work": "\\(=\\dfrac{3-11}{4}+2=-2+2=0\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\((x-2)(3x-2)(2x+1);\\ x=2,\\ \\dfrac23,\\ -\\dfrac12\\)): the signs inside the brackets are wrong: \\((3x-2)(2x+1)=6x^2-x-2\\) but the quotient is \\(6x^2+x-2\\).\nC (\\((x-2)(3x+2)(2x-1);\\ x=-2,\\ \\dfrac23,\\ -\\dfrac12\\)): the factors are right but the solutions have the wrong signs. \\(x-2=0\\) gives \\(x=2\\), not \\(-2\\); \\(3x+2=0\\) gives \\(x=-\\dfrac23\\).\nD (\\((x-2)(6x^2+x-2);\\ x=2\\)): the quadratic \\(6x^2+x-2\\) can be factorised further, and the equation has not been solved. The question wants the fully factorised form and ALL the solutions.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "fully factorised form",
+                  "note": "Divide by the known factor, then factorise the quadratic fully. Each factor gives a solution."
+                }
+              ],
+              "options": [
+                "\\((x-2)(3x-2)(2x+1);\\ x=2,\\ \\dfrac23,\\ -\\dfrac12\\)",
+                "\\((x-2)(3x+2)(2x-1);\\ x=2,\\ -\\dfrac23,\\ \\dfrac12\\)",
+                "\\((x-2)(3x+2)(2x-1);\\ x=-2,\\ \\dfrac23,\\ -\\dfrac12\\)",
+                "\\((x-2)(6x^2+x-2);\\ x=2\\)"
+              ],
+              "answer": 1,
+              "solution": "\\((x-2)(3x+2)(2x-1);\\ x=2,\\ -\\dfrac23,\\ \\dfrac12\\)"
+            }
+          ],
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q9b"
+          }
+        },
+        {
+          "id": "scots2020-y10-q10c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The graph below is of the form \\(y=a(x+b)(x+c)(x+d)\\).\nWrite down the values of \\(b\\), \\(c\\) and \\(d\\) and calculate the value of \\(a\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"313.2\" x2=\"24.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"313.2\" x2=\"68.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"313.2\" x2=\"112.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"313.2\" x2=\"156.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"313.2\" x2=\"200.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"313.2\" x2=\"244.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"313.2\" x2=\"288.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"332.0\" y1=\"313.2\" x2=\"332.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"313.2\" x2=\"376.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"294.0\" x2=\"393.6\" y2=\"294.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"262.0\" x2=\"393.6\" y2=\"262.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"230.0\" x2=\"393.6\" y2=\"230.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"198.0\" x2=\"393.6\" y2=\"198.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"166.0\" x2=\"393.6\" y2=\"166.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"134.0\" x2=\"393.6\" y2=\"134.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"102.0\" x2=\"393.6\" y2=\"102.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"70.0\" x2=\"393.6\" y2=\"70.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"38.0\" x2=\"393.6\" y2=\"38.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"6.0\" x2=\"393.6\" y2=\"6.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"262.0\" x2=\"388.0\" y2=\"262.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"393.6,262.0 386.6,264.8 386.6,259.2\" fill=\"#475569\"/><line x1=\"200.0\" y1=\"313.2\" x2=\"200.0\" y2=\"5.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,-0.4 202.8,6.6 197.2,6.6\" fill=\"#475569\"/><line x1=\"112.0\" y1=\"259.0\" x2=\"112.0\" y2=\"265.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"277.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"288.0\" y1=\"259.0\" x2=\"288.0\" y2=\"265.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"288.0\" y=\"277.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"197.0\" y1=\"198.0\" x2=\"203.0\" y2=\"198.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"202.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"197.0\" y1=\"134.0\" x2=\"203.0\" y2=\"134.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"138.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"197.0\" y1=\"70.0\" x2=\"203.0\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"391.6\" y=\"278.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"212.0\" y=\"7.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><path d=\"M62.3,305.6 L64.2,291.1 L66.0,277.1 L67.8,263.6 L69.6,250.6 L71.4,238.1 L73.2,226.0 L75.0,214.4 L76.9,203.3 L78.7,192.6 L80.5,182.4 L82.3,172.7 L84.1,163.3 L85.9,154.4 L87.7,146.0 L89.6,137.9 L91.4,130.2 L93.2,123.0 L95.0,116.1 L96.8,109.7 L98.6,103.6 L100.4,97.9 L102.3,92.6 L104.1,87.6 L105.9,83.0 L107.7,78.7 L109.5,74.8 L111.3,71.2 L113.2,68.0 L115.0,65.0 L116.8,62.4 L118.6,60.1 L120.4,58.1 L122.2,56.4 L124.0,55.0 L125.9,53.8 L127.7,53.0 L129.5,52.4 L131.3,52.0 L133.1,51.9 L134.9,52.1 L136.8,52.5 L138.6,53.2 L140.4,54.0 L142.2,55.1 L144.0,56.4 L145.8,58.0 L147.6,59.7 L149.5,61.6 L151.3,63.7 L153.1,66.0 L154.9,68.4 L156.7,71.1 L158.5,73.8 L160.3,76.8 L162.2,79.9 L164.0,83.1 L165.8,86.4 L167.6,89.9 L169.4,93.5 L171.2,97.3 L173.1,101.1 L174.9,105.0 L176.7,109.0 L178.5,113.1 L180.3,117.3 L182.1,121.6 L183.9,125.9 L185.8,130.3 L187.6,134.7 L189.4,139.2 L191.2,143.7 L193.0,148.3 L194.8,152.9 L196.6,157.5 L198.5,162.1 L200.3,166.7 L202.1,171.3 L203.9,175.9 L205.7,180.5 L207.5,185.1 L209.3,189.6 L211.2,194.2 L213.0,198.6 L214.8,203.1 L216.6,207.4 L218.4,211.7 L220.2,216.0 L222.1,220.1 L223.9,224.2 L225.7,228.2 L227.5,232.1 L229.3,235.9 L231.1,239.6 L232.9,243.1 L234.8,246.6 L236.6,249.9 L238.4,253.1 L240.2,256.1 L242.0,259.0 L243.8,261.8 L245.6,264.3 L247.5,266.7 L249.3,269.0 L251.1,271.0 L252.9,272.9 L254.7,274.5 L256.5,276.0 L258.4,277.2 L260.2,278.2 L262.0,279.0 L263.8,279.6 L265.6,280.0 L267.4,280.1 L269.2,279.9 L271.1,279.5 L272.9,278.8 L274.7,277.9 L276.5,276.6 L278.3,275.1 L280.1,273.3 L281.9,271.2 L283.8,268.8 L285.6,266.1 L287.4,263.1 L289.2,259.7 L291.0,256.0 L292.8,252.0 L294.7,247.6 L296.5,242.9 L298.3,237.9 L300.1,232.4 L301.9,226.6 L303.7,220.4 L305.5,213.8 L307.4,206.9 L309.2,199.5 L311.0,191.7 L312.8,183.5 L314.6,174.9 L316.4,165.9 L318.2,156.4 L320.1,146.5 L321.9,136.2 L323.7,125.4 L325.5,114.1 L327.3,102.4 L329.1,90.2 L331.0,77.5 L332.8,64.4 L334.6,50.7 L336.4,36.5\" fill=\"none\" stroke=\"#c81e1e\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "hint": "Read where the graph cuts the x-axis. A root at \\(x=r\\) gives the factor \\((x-r)\\). Then use the point where the graph cuts the y-axis to find \\(a\\).",
+          "steps": [
+            {
+              "explain": "Read the \\(x\\)-intercepts from the graph. The curve cuts the x-axis at \\(-3\\), \\(1\\) and \\(2\\).",
+              "work": "\\(x=-3,\\quad x=1,\\quad x=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"370.8\" x2=\"24.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"370.8\" x2=\"68.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"370.8\" x2=\"112.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"370.8\" x2=\"156.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"370.8\" x2=\"200.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"370.8\" x2=\"244.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"370.8\" x2=\"288.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"332.0\" y1=\"370.8\" x2=\"332.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"370.8\" x2=\"376.0\" y2=\"-0.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"358.0\" x2=\"393.6\" y2=\"358.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"326.0\" x2=\"393.6\" y2=\"326.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"294.0\" x2=\"393.6\" y2=\"294.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"262.0\" x2=\"393.6\" y2=\"262.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"230.0\" x2=\"393.6\" y2=\"230.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"198.0\" x2=\"393.6\" y2=\"198.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"166.0\" x2=\"393.6\" y2=\"166.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"134.0\" x2=\"393.6\" y2=\"134.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"102.0\" x2=\"393.6\" y2=\"102.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"70.0\" x2=\"393.6\" y2=\"70.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"38.0\" x2=\"393.6\" y2=\"38.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"6.0\" x2=\"393.6\" y2=\"6.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.4\" y1=\"262.0\" x2=\"388.0\" y2=\"262.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"393.6,262.0 386.6,264.8 386.6,259.2\" fill=\"#475569\"/><line x1=\"200.0\" y1=\"370.8\" x2=\"200.0\" y2=\"5.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,-0.4 202.8,6.6 197.2,6.6\" fill=\"#475569\"/><line x1=\"197.0\" y1=\"198.0\" x2=\"203.0\" y2=\"198.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"202.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"197.0\" y1=\"134.0\" x2=\"203.0\" y2=\"134.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"138.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"197.0\" y1=\"70.0\" x2=\"203.0\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"74.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"391.6\" y=\"278.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"212.0\" y=\"7.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><path d=\"M55.1,368.8 L56.9,352.2 L58.7,336.2 L60.5,320.6 L62.3,305.6 L64.2,291.1 L66.0,277.1 L67.8,263.6 L69.6,250.6 L71.4,238.1 L73.2,226.0 L75.0,214.4 L76.9,203.3 L78.7,192.6 L80.5,182.4 L82.3,172.7 L84.1,163.3 L85.9,154.4 L87.7,146.0 L89.6,137.9 L91.4,130.2 L93.2,123.0 L95.0,116.1 L96.8,109.7 L98.6,103.6 L100.4,97.9 L102.3,92.6 L104.1,87.6 L105.9,83.0 L107.7,78.7 L109.5,74.8 L111.3,71.2 L113.2,68.0 L115.0,65.0 L116.8,62.4 L118.6,60.1 L120.4,58.1 L122.2,56.4 L124.0,55.0 L125.9,53.8 L127.7,53.0 L129.5,52.4 L131.3,52.0 L133.1,51.9 L134.9,52.1 L136.8,52.5 L138.6,53.2 L140.4,54.0 L142.2,55.1 L144.0,56.4 L145.8,58.0 L147.6,59.7 L149.5,61.6 L151.3,63.7 L153.1,66.0 L154.9,68.4 L156.7,71.1 L158.5,73.8 L160.3,76.8 L162.2,79.9 L164.0,83.1 L165.8,86.4 L167.6,89.9 L169.4,93.5 L171.2,97.3 L173.1,101.1 L174.9,105.0 L176.7,109.0 L178.5,113.1 L180.3,117.3 L182.1,121.6 L183.9,125.9 L185.8,130.3 L187.6,134.7 L189.4,139.2 L191.2,143.7 L193.0,148.3 L194.8,152.9 L196.6,157.5 L198.5,162.1 L200.3,166.7 L202.1,171.3 L203.9,175.9 L205.7,180.5 L207.5,185.1 L209.3,189.6 L211.2,194.2 L213.0,198.6 L214.8,203.1 L216.6,207.4 L218.4,211.7 L220.2,216.0 L222.1,220.1 L223.9,224.2 L225.7,228.2 L227.5,232.1 L229.3,235.9 L231.1,239.6 L232.9,243.1 L234.8,246.6 L236.6,249.9 L238.4,253.1 L240.2,256.1 L242.0,259.0 L243.8,261.8 L245.6,264.3 L247.5,266.7 L249.3,269.0 L251.1,271.0 L252.9,272.9 L254.7,274.5 L256.5,276.0 L258.4,277.2 L260.2,278.2 L262.0,279.0 L263.8,279.6 L265.6,280.0 L267.4,280.1 L269.2,279.9 L271.1,279.5 L272.9,278.8 L274.7,277.9 L276.5,276.6 L278.3,275.1 L280.1,273.3 L281.9,271.2 L283.8,268.8 L285.6,266.1 L287.4,263.1 L289.2,259.7 L291.0,256.0 L292.8,252.0 L294.7,247.6 L296.5,242.9 L298.3,237.9 L300.1,232.4 L301.9,226.6 L303.7,220.4 L305.5,213.8 L307.4,206.9 L309.2,199.5 L311.0,191.7 L312.8,183.5 L314.6,174.9 L316.4,165.9 L318.2,156.4 L320.1,146.5 L321.9,136.2 L323.7,125.4 L325.5,114.1 L327.3,102.4 L329.1,90.2 L331.0,77.5 L332.8,64.4 L334.6,50.7 L336.4,36.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"68.0\" cy=\"262.0\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"244.0\" cy=\"262.0\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"288.0\" cy=\"262.0\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"200.0\" cy=\"166.0\" r=\"5.5\" fill=\"#2563eb\"/><text x=\"209.0\" y=\"160.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">(0, 3)</text><text x=\"200.0\" y=\"329.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x-intercepts: -3, 1, 2</text><text x=\"200.0\" y=\"354.8\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y-intercept: 3</text></svg>"
+              }
+            },
+            {
+              "explain": "A root \\(x=r\\) means \\((x-r)\\) is a factor. Compare each factor with the form \\((x+b)\\). The order of \\(b,c,d\\) does not matter.",
+              "work": "\\(x=-3:\\ (x-(-3))=(x+3)\\Rightarrow b=3\\)\n\\(x=1:\\ (x-1)=(x+(-1))\\Rightarrow c=-1\\)\n\\(x=2:\\ (x-2)=(x+(-2))\\Rightarrow d=-2\\)"
+            },
+            {
+              "explain": "So the equation has the form \\(y=a(x+3)(x-1)(x-2)\\). Now find \\(a\\) using the \\(y\\)-intercept. The graph cuts the \\(y\\)-axis at \\((0,\\ 3)\\).",
+              "work": "\\(x=0,\\ y=3\\)"
+            },
+            {
+              "explain": "Substitute \\(x=0\\) and \\(y=3\\).",
+              "work": "\\(3=a(0+3)(0-1)(0-2)\\)\n\\(3=a\\times3\\times(-1)\\times(-2)=6a\\)"
+            },
+            {
+              "explain": "Solve for \\(a\\).",
+              "work": "\\(a=\\dfrac{3}{6}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Check with the turning point near \\(x=-1.5\\): \\(y=\\dfrac12(1.5)(-2.5)(-3.5)=6.56\\), which matches the peak of the graph (just above 6).",
+              "work": "\\(y=\\dfrac12(x+3)(x-1)(x-2)\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(b=-3,\\ c=1,\\ d=2,\\ a=\\dfrac12\\)): the signs of \\(b,c,d\\) are reversed. The root \\(x=-3\\) gives \\((x+3)\\), so \\(b=3\\) (not \\(-3\\)).\nC (\\(b=3,\\ c=-1,\\ d=-2,\\ a=2\\)): the values of \\(b,c,d\\) are right but \\(6a=3\\) gives \\(a=\\dfrac12\\), not 2 (the 6 is divided into 3).\nD (\\(b=3,\\ c=-1,\\ d=-2,\\ a=3\\)): the \\(y\\)-intercept (3) is the value of \\(y\\) at \\(x=0\\), not the value of \\(a\\). Here \\(y=6a\\) at \\(x=0\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Write down the values",
+              "note": "A root at \\(x=r\\) gives the factor \\((x-r)\\), so \\(b\\) is the opposite of the root."
+            }
+          ],
+          "options": [
+            "\\(b=3,\\ c=-1,\\ d=-2,\\ a=\\dfrac12\\)",
+            "\\(b=-3,\\ c=1,\\ d=2,\\ a=\\dfrac12\\)",
+            "\\(b=3,\\ c=-1,\\ d=-2,\\ a=2\\)",
+            "\\(b=3,\\ c=-1,\\ d=-2,\\ a=3\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(b=3,\\ c=-1,\\ d=-2,\\ a=\\dfrac12\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q10c"
+          }
         }
       ]
     }

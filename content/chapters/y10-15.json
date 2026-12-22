@@ -8561,6 +8561,278 @@
             "school": "North Sydney Girls High School",
             "number": "Q17ciii"
           }
+        },
+        {
+          "id": "scots2020-y10-q17a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider the Venn diagram above and calculate in simplified form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "scots2020-y10-q17a-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "\\(P(A\\cap B)\\)",
+              "hint": "A \\(\\cap\\) B means in BOTH A and B: the overlap of the two circles. Write the number in the overlap over the total number of items, then simplify.",
+              "steps": [
+                {
+                  "explain": "Find the total number of items: add every number in the diagram, including the 9 outside both circles.",
+                  "work": "\\(14+6+11+9=40\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><defs><clipPath id=\"ca\"><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\"/></clipPath></defs><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#bfdbfe\" fill-opacity=\".95\" clip-path=\"url(#ca)\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the number in the overlap \\(A\\cap B\\) (in both circles).",
+                  "work": "\\(n(A\\cap B)=6\\)"
+                },
+                {
+                  "explain": "Probability = favourable outcomes over total outcomes.",
+                  "work": "\\(P(A\\cap B)=\\dfrac{6}{40}\\)"
+                },
+                {
+                  "explain": "Simplify by dividing the top and the bottom by 2.",
+                  "work": "\\(\\dfrac{6}{40}=\\dfrac{3}{20}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(\\dfrac{6}{40}\\)): this is correct but not simplified, and the question asks for the answer in simplified form. Divide the top and the bottom by 2.\nC (\\(\\dfrac{3}{10}\\)): this divides by 20 (the number of items in circle A) instead of by the total, 40.\nD (\\(\\dfrac{6}{17}\\)): this divides by 17 (the number of items in circle B). That is a different probability, \\(P(A|B)\\).\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "P(A\\cap B)",
+                  "note": "Intersection = the overlap of the circles."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{3}{20}\\)",
+                "\\(\\dfrac{6}{40}\\)",
+                "\\(\\dfrac{3}{10}\\)",
+                "\\(\\dfrac{6}{17}\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\dfrac{3}{20}\\)"
+            },
+            {
+              "id": "scots2020-y10-q17a-ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "\\(P(A\\cup B)\\)",
+              "hint": "A \\(\\cup\\) B means in A OR B (or both): everything inside either circle. Do not count the overlap twice.",
+              "steps": [
+                {
+                  "explain": "A \\(\\cup\\) B is everything inside the two circles together: the 14 (only A), the 6 (both) and the 11 (only B).",
+                  "work": "\\(n(A\\cup B)=14+6+11=31\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#bfdbfe\" fill-opacity=\".85\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#bfdbfe\" fill-opacity=\".85\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide by the total of 40.",
+                  "work": "\\(P(A\\cup B)=\\dfrac{31}{40}\\)"
+                },
+                {
+                  "explain": "It cannot be simplified (31 is prime). Check with the formula \\(P(A)+P(B)-P(A\\cap B)\\).",
+                  "work": "\\(\\dfrac{20}{40}+\\dfrac{17}{40}-\\dfrac{6}{40}=\\dfrac{31}{40}\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{5}{8}\\)): this is \\(\\dfrac{25}{40}\\): the overlap (6) was left out, so only \\(14+11=25\\) was counted. The union includes the overlap.\nB (\\(\\dfrac{37}{40}\\)): this counted the overlap twice: \\(20+17=37\\). The 6 in the overlap belongs to both circles but is only one item.\nD (\\(\\dfrac{9}{40}\\)): this is the probability of being outside both circles (the 9).\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "P(A\\cup B)",
+                  "note": "Union = everything in either circle. Count the overlap once."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{5}{8}\\)",
+                "\\(\\dfrac{37}{40}\\)",
+                "\\(\\dfrac{31}{40}\\)",
+                "\\(\\dfrac{9}{40}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\dfrac{31}{40}\\)"
+            },
+            {
+              "id": "scots2020-y10-q17a-iii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "\\(P(A|B)\\)",
+              "hint": "The bar means \\\"given\\\". P(A|B) is the probability of A given that B has happened, so the only items you consider are those inside B.",
+              "steps": [
+                {
+                  "explain": "The bar \\\"|\\\" means GIVEN. \\(P(A|B)\\) means: we already know the item is in B. So the sample space is just circle B.",
+                  "work": "\\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#bfdbfe\" fill-opacity=\".85\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Circle B contains \\(6+11=17\\) items. Of these, 6 are also in A.",
+                  "work": "\\(n(B)=17\\)\n\\(n(A\\cap B)=6\\)"
+                },
+                {
+                  "explain": "Divide the number of items in A and B by the number of items in B.",
+                  "work": "\\(P(A|B)=\\dfrac{6}{17}\\)"
+                },
+                {
+                  "explain": "Check with the formula and the probabilities out of 40.",
+                  "work": "\\(\\dfrac{\\dfrac{6}{40}}{\\dfrac{17}{40}}=\\dfrac{6}{17}\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{3}{10}\\)): this is \\(\\dfrac{6}{20}\\): it divides by the 20 items in A. The condition is B, so we divide by the 17 items in B.\nC (\\(\\dfrac{3}{20}\\)): this is \\(P(A\\cap B)\\) (divided by 40). A condition B means the sample space is only B.\nD (\\(\\dfrac{6}{31}\\)): this divides by 31 (the union). The sample space is the items in B, which is 17.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "P(A|B)",
+                  "note": "Given B: only look inside circle B. \\(P(A|B)=\\dfrac{n(A\\cap B)}{n(B)}\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{3}{10}\\)",
+                "\\(\\dfrac{6}{17}\\)",
+                "\\(\\dfrac{3}{20}\\)",
+                "\\(\\dfrac{6}{31}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\dfrac{6}{17}\\)"
+            },
+            {
+              "id": "scots2020-y10-q17a-iv",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "\\(P(\\overline{A}\\cup B)\\)",
+              "hint": "The bar over A means NOT A: everything outside circle A. Then you want items that are in NOT A, or in B, or both.",
+              "steps": [
+                {
+                  "explain": "Find \\(\\overline{A}\\) (not A): everything outside circle A. That is the 11 (only B) and the 9 (outside both).",
+                  "work": "\\(n(\\overline{A})=11+9=20\\)"
+                },
+                {
+                  "explain": "Find B: the 6 and the 11.",
+                  "work": "\\(n(B)=6+11=17\\)"
+                },
+                {
+                  "explain": "The union \\(\\overline{A}\\cup B\\) is everything in \\(\\overline{A}\\) or in B. Count each region once: the 11, the 9 and the 6. Only the 14 (in A but not in B) is left out.",
+                  "work": "\\(n(\\overline{A}\\cup B)=11+9+6=26\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"#fecaca\" fill-opacity=\".85\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#fff\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#fecaca\" fill-opacity=\".85\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide by 40 and simplify by dividing top and bottom by 2.",
+                  "work": "\\(P(\\overline{A}\\cup B)=\\dfrac{26}{40}=\\dfrac{13}{20}\\)"
+                },
+                {
+                  "explain": "Check by the complement: the only region left out is the 14 (A but not B).",
+                  "work": "\\(1-\\dfrac{14}{40}=\\dfrac{26}{40}=\\dfrac{13}{20}\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{17}{40}\\)): this is only B (\\(\\dfrac{17}{40}\\)). The union also includes everything outside A, including the 9.\nB (\\(\\dfrac{1}{2}\\)): this is only \\(\\overline{A}\\) (\\(\\dfrac{20}{40}\\)). The union also includes the overlap, 6, which is in B.\nC (\\(\\dfrac{37}{40}\\)): this counted the 11 twice: \\(20+17=37\\). The 11 (B only) is in both \\(\\overline{A}\\) and B, but is only one item.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "P(\\overline{A}\\cup B)",
+                  "note": "Not A = outside circle A. Union: count each region once."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{17}{40}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{37}{40}\\)",
+                "\\(\\dfrac{13}{20}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\dfrac{13}{20}\\)"
+            },
+            {
+              "id": "scots2020-y10-q17a-v",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Are the events \\(A\\) and \\(B\\) independent, justify your answer.",
+              "hint": "Events are independent when \\(P(A\\cap B)=P(A)\\times P(B)\\). Work out each side and compare them.",
+              "steps": [
+                {
+                  "explain": "The test for independence: \\(A\\) and \\(B\\) are independent if and only if \\(P(A\\cap B)=P(A)\\times P(B)\\).",
+                  "work": "\\(\\text{independent}\\iff P(A\\cap B)=P(A)\\times P(B)\\)"
+                },
+                {
+                  "explain": "Find \\(P(A)\\): circle A has \\(14+6=20\\) items.",
+                  "work": "\\(P(A)=\\dfrac{20}{40}=\\dfrac12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#bfdbfe\" fill-opacity=\".85\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find \\(P(B)\\): circle B has \\(6+11=17\\) items.",
+                  "work": "\\(P(B)=\\dfrac{17}{40}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"#bfdbfe\" fill-opacity=\".85\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"154\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"245\" cy=\"104\" rx=\"78\" ry=\"61\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"43.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"334.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"128.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">14</text><text x=\"196.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6</text><text x=\"289.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">11</text><text x=\"336.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply the two probabilities.",
+                  "work": "\\(P(A)\\times P(B)=\\dfrac12\\times\\dfrac{17}{40}=\\dfrac{17}{80}\\)"
+                },
+                {
+                  "explain": "Find \\(P(A\\cap B)\\) from part (i), and write it with the same denominator.",
+                  "work": "\\(P(A\\cap B)=\\dfrac{3}{20}=\\dfrac{12}{80}\\)"
+                },
+                {
+                  "explain": "Compare: \\(\\dfrac{17}{80}\\) is not equal to \\(\\dfrac{12}{80}\\). So the events are NOT independent.",
+                  "work": "\\(P(A)\\times P(B)=\\dfrac{17}{80}\\neq\\dfrac{12}{80}=P(A\\cap B)\\)"
+                },
+                {
+                  "explain": "Check another way: independent events satisfy \\(P(A|B)=P(A)\\). But \\(P(A|B)=\\dfrac{6}{17}\\approx0.35\\) and \\(P(A)=0.5\\).",
+                  "work": "\\(0.35\\neq0.5\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\text{Yes, because }P(A)\\times P(B)=P(A\\cap B)=\\dfrac{3}{20}\\)): the claim is false: \\(P(A)\\times P(B)=\\dfrac{17}{80}\\), which is not \\(\\dfrac{3}{20}\\).\nC (\\(\\text{Yes, because the circles overlap, so }A\\text{ and }B\\text{ affect each other}\\)): overlapping circles do NOT mean the events are independent. Independence is tested with the formula \\(P(A)\\times P(B)=P(A\\cap B)\\).\nD (\\(\\text{No, because }P(A\\cap B)\\neq0\\text{, so the circles overlap}\\)): the answer \\\"No\\\" is right, but the reason is wrong. Having an overlap does not decide independence. It is decided by comparing \\(P(A)\\times P(B)\\) with \\(P(A\\cap B)\\).\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "justify your answer",
+                  "note": "Independent only if \\(P(A\\cap B)=P(A)\\times P(B)\\). Calculate both sides."
+                }
+              ],
+              "options": [
+                "\\(\\text{Yes, because }P(A)\\times P(B)=P(A\\cap B)=\\dfrac{3}{20}\\)",
+                "\\(\\text{No, because }P(A)\\times P(B)=\\dfrac{17}{80}\\neq\\dfrac{3}{20}=P(A\\cap B)\\)",
+                "\\(\\text{Yes, because the circles overlap, so }A\\text{ and }B\\text{ affect each other}\\)",
+                "\\(\\text{No, because }P(A\\cap B)\\neq0\\text{, so the circles overlap}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\text{No, because }P(A)\\times P(B)=\\dfrac{17}{80}\\neq\\dfrac{3}{20}=P(A\\cap B)\\)"
+            }
+          ],
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q17a"
+          }
         }
       ]
     },
@@ -13574,6 +13846,162 @@
             "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
             "school": "North Sydney Boys High School",
             "number": "Q4a"
+          }
+        },
+        {
+          "id": "scots2020-y10-q17b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "An archer aims for the centre of the target (Gold). If it is windy when he fires his arrow, the probability that he hits Gold is \\(0.6\\). If it is not windy when he fires his arrow, the probability that he hits gold is \\(0.75\\).\n\nThe probability that it will be windy at any time is \\(0.8\\).",
+          "parts": [
+            {
+              "id": "scots2020-y10-q17b-tree",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Draw a tree diagram to illustrate this information.",
+              "hint": "A tree diagram has one set of branches for each stage. The first stage is the weather (windy or not windy), and the second stage is the result of the arrow (Gold or not Gold). The probabilities on each set of branches add to 1.",
+              "steps": [
+                {
+                  "explain": "The first stage is the weather. Windy has probability \\(0.8\\), so not windy has probability \\(1-0.8=0.2\\). The probabilities of the branches from one point always add to 1.",
+                  "work": "\\(P(\\text{windy})=0.8,\\qquad P(\\text{not windy})=1-0.8=0.2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 270\" width=\"100%\" height=\"auto\" style=\"max-width:530px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"94.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.8</text><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"183.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.2</text><circle cx=\"180.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"184.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Windy</text><text x=\"184.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not windy</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The second stage is the arrow. Windy, so Gold has probability \\(0.6\\) (given in the question) and not Gold has \\(1-0.6=0.4\\).",
+                  "work": "\\(P(\\text{Gold}\\mid\\text{windy})=0.6,\\qquad P(\\text{not Gold}\\mid\\text{windy})=0.4\\)"
+                },
+                {
+                  "explain": "Not windy, so Gold has probability \\(0.75\\) and not Gold has \\(1-0.75=0.25\\).",
+                  "work": "\\(P(\\text{Gold}\\mid\\text{not windy})=0.75,\\qquad P(\\text{not Gold}\\mid\\text{not windy})=0.25\\)"
+                },
+                {
+                  "explain": "Put it all together. Each end of the tree is labelled with its outcome.",
+                  "work": "\\(\\text{two stages, four outcomes}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 270\" width=\"100%\" height=\"auto\" style=\"max-width:530px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"94.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.8</text><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"183.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.2</text><line x1=\"180.0\" y1=\"70.0\" x2=\"380.0\" y2=\"38.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.6</text><line x1=\"180.0\" y1=\"70.0\" x2=\"380.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.4</text><line x1=\"180.0\" y1=\"200.0\" x2=\"380.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"176.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.75</text><line x1=\"180.0\" y1=\"200.0\" x2=\"380.0\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"232.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.25</text><circle cx=\"180.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"38.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"102.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"168.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"232.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"184.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Windy</text><text x=\"184.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not windy</text><text x=\"390.0\" y=\"43.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Gold</text><text x=\"390.0\" y=\"107.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not gold</text><text x=\"390.0\" y=\"173.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Gold</text><text x=\"390.0\" y=\"237.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not gold</text></svg>"
+                  }
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Draw a tree diagram",
+                  "note": "One set of branches per stage. The branches from each point add to 1."
+                }
+              ],
+              "answer": "A two-stage tree. First stage: Windy \\(0.8\\) and Not windy \\(0.2\\). Second stage from Windy: Gold \\(0.6\\), Not gold \\(0.4\\). Second stage from Not windy: Gold \\(0.75\\), Not gold \\(0.25\\).",
+              "solution": "A two-stage tree. First stage: Windy \\(0.8\\) and Not windy \\(0.2\\). Second stage from Windy: Gold \\(0.6\\), Not gold \\(0.4\\). Second stage from Not windy: Gold \\(0.75\\), Not gold \\(0.25\\).",
+              "manual": true
+            },
+            {
+              "id": "scots2020-y10-q17b-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "What is the probability that he hits Gold with any particular arrow?",
+              "hint": "There are two different ways to hit Gold: when it is windy, and when it is not. Find the probability of each path (multiply along the branches), then add them.",
+              "steps": [
+                {
+                  "explain": "List the paths on the tree that end in Gold: Windy then Gold, and Not windy then Gold.",
+                  "work": "\\(\\text{windy}\\to\\text{Gold}\\qquad\\text{not windy}\\to\\text{Gold}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 270\" width=\"100%\" height=\"auto\" style=\"max-width:530px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"94.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.8</text><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"183.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.2</text><line x1=\"180.0\" y1=\"70.0\" x2=\"380.0\" y2=\"38.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.6</text><line x1=\"180.0\" y1=\"70.0\" x2=\"380.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.4</text><line x1=\"180.0\" y1=\"200.0\" x2=\"380.0\" y2=\"168.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"176.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.75</text><line x1=\"180.0\" y1=\"200.0\" x2=\"380.0\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"232.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.25</text><circle cx=\"180.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"38.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"102.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"168.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"232.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"184.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Windy</text><text x=\"184.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not windy</text><text x=\"390.0\" y=\"43.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Gold</text><text x=\"390.0\" y=\"107.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not gold</text><text x=\"390.0\" y=\"173.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Gold</text><text x=\"390.0\" y=\"237.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not gold</text><text x=\"390.0\" y=\"60.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.8 × 0.6 = 0.48</text><text x=\"390.0\" y=\"190.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.2 × 0.75 = 0.15</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply along each path (AND means multiply).",
+                  "work": "\\(P(\\text{windy and Gold})=0.8\\times0.6=0.48\\)\n\\(P(\\text{not windy and Gold})=0.2\\times0.75=0.15\\)"
+                },
+                {
+                  "explain": "The two paths are different ways to get the same outcome (OR means add).",
+                  "work": "\\(P(\\text{Gold})=0.48+0.15=0.63\\)"
+                },
+                {
+                  "explain": "Check: all four outcomes add to 1. Not Gold is \\(0.8\\times0.4+0.2\\times0.25=0.32+0.05=0.37\\).",
+                  "work": "\\(0.63+0.37=1\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(0.675\\)): this is the average of \\(0.6\\) and \\(0.75\\). The two weather conditions do not have equal chances: windy has probability 0.8, so each path must be weighted.\nB (\\(0.48\\)): this is only the windy path (\\(0.8\\times0.6\\)). The not-windy path, \\(0.2\\times0.75=0.15\\), must be added.\nC (\\(1.35\\)): this added \\(0.6+0.75\\) without weighting by the weather. A probability cannot be greater than 1.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "hits Gold",
+                  "note": "Multiply along each path, then add the paths that end in Gold."
+                }
+              ],
+              "options": [
+                "\\(0.675\\)",
+                "\\(0.48\\)",
+                "\\(1.35\\)",
+                "\\(0.63\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(0.63\\)"
+            },
+            {
+              "id": "scots2020-y10-q17b-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "If the arrow has landed in the Gold, what is the probability that it was windy when he fired his arrow?",
+              "hint": "This is a conditional probability: \\\"given that it landed in the Gold\\\". Divide the probability of (windy AND Gold) by the probability of Gold from part (i).",
+              "steps": [
+                {
+                  "explain": "\\\"If the arrow has landed in the Gold\\\" is the condition. We want the probability of windy GIVEN Gold. Use the conditional probability formula.",
+                  "work": "\\(P(\\text{windy}\\mid\\text{Gold})=\\dfrac{P(\\text{windy and Gold})}{P(\\text{Gold})}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 270\" width=\"100%\" height=\"auto\" style=\"max-width:530px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"94.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.8</text><line x1=\"30.0\" y1=\"135.0\" x2=\"180.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"183.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.2</text><line x1=\"180.0\" y1=\"70.0\" x2=\"380.0\" y2=\"38.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.6</text><line x1=\"180.0\" y1=\"70.0\" x2=\"380.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.4</text><line x1=\"180.0\" y1=\"200.0\" x2=\"380.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"176.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.75</text><line x1=\"180.0\" y1=\"200.0\" x2=\"380.0\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"232.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.25</text><circle cx=\"180.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"38.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"102.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"168.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"380.0\" cy=\"232.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"184.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Windy</text><text x=\"184.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not windy</text><text x=\"390.0\" y=\"43.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Gold</text><text x=\"390.0\" y=\"107.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not gold</text><text x=\"390.0\" y=\"173.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Gold</text><text x=\"390.0\" y=\"237.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Not gold</text><text x=\"390.0\" y=\"60.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.8 × 0.6 = 0.48</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The top is the windy-then-Gold path from the tree.",
+                  "work": "\\(P(\\text{windy and Gold})=0.8\\times0.6=0.48\\)"
+                },
+                {
+                  "explain": "The bottom is the total probability of Gold from part (i).",
+                  "work": "\\(P(\\text{Gold})=0.63\\)"
+                },
+                {
+                  "explain": "Divide, then simplify the fraction by dividing the top and the bottom by 3.",
+                  "work": "\\(P(\\text{windy}\\mid\\text{Gold})=\\dfrac{0.48}{0.63}=\\dfrac{48}{63}=\\dfrac{16}{21}\\)"
+                },
+                {
+                  "explain": "Write it as a decimal and compare it with the original \\(P(\\text{windy})=0.8\\). It is a little lower: Gold is more likely when it is NOT windy (\\(0.75\\) against \\(0.6\\)), so a Gold arrow is slightly less likely to have been fired in the wind.",
+                  "work": "\\(\\dfrac{16}{21}=0.762\\ldots\\approx0.762\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(0.6\\)): this is \\(P(\\text{Gold}\\mid\\text{windy})\\): the other way round. Here Gold is the condition, so Gold goes in the denominator.\nC (\\(0.48\\)): this is \\(P(\\text{windy and Gold})\\). It must be divided by \\(P(\\text{Gold})=0.63\\), because we know the arrow landed in the Gold.\nD (\\(0.8\\)): this is the original probability of windy, \\(P(\\text{windy})\\). The new information (Gold) changes it to \\(\\dfrac{16}{21}\\).\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "what is the probability that it was windy",
+                  "note": "Given Gold: divide (windy and Gold) by P(Gold)."
+                }
+              ],
+              "options": [
+                "\\(0.6\\)",
+                "\\(\\dfrac{16}{21}\\approx0.762\\)",
+                "\\(0.48\\)",
+                "\\(0.8\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\dfrac{16}{21}\\approx0.762\\)"
+            }
+          ],
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q17b"
           }
         }
       ]

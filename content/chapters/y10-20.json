@@ -2493,6 +2493,60 @@
             "school": "North Sydney Girls High School",
             "number": "Q19b"
           }
+        },
+        {
+          "id": "scots2020-y10-q5",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The inverse of the expression \\(y=\\log_3(x+2)-4\\) is",
+          "hint": "To find an inverse, swap \\(x\\) and \\(y\\), then make \\(y\\) the subject again. Undo the logarithm last, with an exponential of base 3.",
+          "steps": [
+            {
+              "explain": "To find the inverse, swap \\(x\\) and \\(y\\).",
+              "work": "\\(y=\\log_3(x+2)-4\\)\n\\(x=\\log_3(y+2)-4\\)"
+            },
+            {
+              "explain": "Make \\(y\\) the subject. First add 4 to both sides to isolate the logarithm.",
+              "work": "\\(x+4=\\log_3(y+2)\\)"
+            },
+            {
+              "explain": "Undo the logarithm: \\(\\log_3 N=k\\) means \\(N=3^k\\).",
+              "work": "\\(y+2=3^{x+4}\\)"
+            },
+            {
+              "explain": "Subtract 2 from both sides.",
+              "work": "\\(y=3^{x+4}-2\\)"
+            },
+            {
+              "explain": "Check with a point. At \\(x=1\\) the original gives \\(y=\\log_3 3-4=1-4=-3\\), so \\((1,-3)\\) is on the original graph. The inverse must contain \\((-3,1)\\).",
+              "work": "\\(y=3^{-3+4}-2=3-2=1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(y=3^{x-4}-2\\)): the exponent is \\(x-4\\), but the 4 must be ADDED: \\(x=\\log_3(y+2)-4\\) gives \\(\\log_3(y+2)=x+4\\).\nB (\\(y=3^{x+4}+2\\)): the exponent \\(x+4\\) is right, but the last term is \\(+2\\). From \\(y+2=3^{x+4}\\) we subtract 2, so it is \\(-2\\).\nD (\\(y=3^{x-4}+2\\)): both signs are wrong. We get \\(3^{x+4}\\) (the 4 is added) and then subtract 2.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "The inverse of the expression",
+              "note": "Swap \\(x\\) and \\(y\\), isolate the log, then rewrite as an exponential."
+            }
+          ],
+          "options": [
+            "\\(y=3^{x-4}-2\\)",
+            "\\(y=3^{x+4}+2\\)",
+            "\\(y=3^{x+4}-2\\)",
+            "\\(y=3^{x-4}+2\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(y=3^{x+4}-2\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q5"
+          }
         }
       ]
     }

@@ -7689,6 +7689,60 @@
             "school": "Northern Beaches Christian School",
             "number": "Q30a"
           }
+        },
+        {
+          "id": "scots2020-y10-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "If \\(3x+y=9\\)\nand \\(4x-y=19\\) the value of \\(y\\) is:",
+          "hint": "The two equations have \\(+y\\) and \\(-y\\). What happens if you add the equations together?",
+          "steps": [
+            {
+              "explain": "Label the equations.",
+              "work": "\\(3x+y=9\\quad(1)\\)\n\\(4x-y=19\\quad(2)\\)"
+            },
+            {
+              "explain": "The \\(y\\) terms are \\(+y\\) and \\(-y\\), so adding the equations eliminates \\(y\\).",
+              "work": "\\((3x+y)+(4x-y)=9+19\\)\n\\(7x=28\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\).",
+              "work": "\\(x=\\dfrac{28}{7}=4\\)"
+            },
+            {
+              "explain": "Substitute \\(x=4\\) into equation (1) to find \\(y\\).",
+              "work": "\\(3(4)+y=9\\)\n\\(12+y=9\\)\n\\(y=-3\\)"
+            },
+            {
+              "explain": "Check in equation (2).",
+              "work": "\\(4(4)-(-3)=16+3=19\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(4\\)): this is \\(x\\), not \\(y\\). The question asks for \\(y\\): \\(3(4)+y=9\\) gives \\(y=-3\\).\nC (\\(7\\)): check in equation (1): \\(3x+y=9\\) with \\(y=7\\) gives \\(x=\\dfrac23\\), which does not satisfy equation (2).\nD (\\(5\\)): check in equation (1): \\(3x+5=9\\) gives \\(x=\\dfrac43\\), and then \\(4x-y=\\dfrac{16}{3}-5\\neq19\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "the value of",
+              "note": "Add or subtract the equations to eliminate one variable, then substitute back."
+            }
+          ],
+          "options": [
+            "\\(4\\)",
+            "\\(-3\\)",
+            "\\(7\\)",
+            "\\(5\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(-3\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q4"
+          }
         }
       ]
     },

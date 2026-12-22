@@ -6549,6 +6549,114 @@
               "work": "\\(\\dfrac{2\\sqrt{5}}{\\sqrt{5}} + \\dfrac{3}{\\sqrt{5}} = \\dfrac{2\\sqrt{5} + 3}{\\sqrt{5}}\\)"
             }
           ]
+        },
+        {
+          "id": "scots2020-y10-q6a",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Simplify fully.\n\\(\\sqrt3+2\\sqrt5-3\\sqrt3+6\\sqrt5\\)",
+          "hint": "Only like surds can be added: the \\(\\sqrt3\\) terms together and the \\(\\sqrt5\\) terms together.",
+          "steps": [
+            {
+              "explain": "Group the like surds. Keep the sign in front of each term.",
+              "work": "\\(\\sqrt3-3\\sqrt3+2\\sqrt5+6\\sqrt5\\)"
+            },
+            {
+              "explain": "Add the \\(\\sqrt3\\) terms. Remember \\(\\sqrt3=1\\sqrt3\\).",
+              "work": "\\(1\\sqrt3-3\\sqrt3=-2\\sqrt3\\)"
+            },
+            {
+              "explain": "Add the \\(\\sqrt5\\) terms.",
+              "work": "\\(2\\sqrt5+6\\sqrt5=8\\sqrt5\\)"
+            },
+            {
+              "explain": "Write the two results together. \\(\\sqrt3\\) and \\(\\sqrt5\\) are different surds, so they cannot be combined further.",
+              "work": "\\(-2\\sqrt3+8\\sqrt5\\)"
+            },
+            {
+              "explain": "Check with decimals: \\(1.732+4.472-5.196+13.416=14.424\\).",
+              "work": "\\(-3.464+17.889=14.425\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(4\\sqrt3+8\\sqrt5\\)): the sign was lost: \\(1\\sqrt3-3\\sqrt3\\) is \\(-2\\sqrt3\\), not \\(4\\sqrt3\\).\nC (\\(-2\\sqrt3+4\\sqrt5\\)): the \\(\\sqrt5\\) terms must be added: \\(2+6=8\\), not 4.\nD (\\(-2\\sqrt8\\)): different surds (\\(\\sqrt3\\) and \\(\\sqrt5\\)) cannot be added together into one surd.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify fully",
+              "note": "Add like surds only: \\(a\\sqrt3+b\\sqrt3=(a+b)\\sqrt3\\)."
+            }
+          ],
+          "options": [
+            "\\(-2\\sqrt3+8\\sqrt5\\)",
+            "\\(4\\sqrt3+8\\sqrt5\\)",
+            "\\(-2\\sqrt3+4\\sqrt5\\)",
+            "\\(-2\\sqrt8\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(-2\\sqrt3+8\\sqrt5\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q6a"
+          }
+        },
+        {
+          "id": "scots2020-y10-q6b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Simplify fully.\n\\(2\\sqrt{48}-4\\sqrt{75}-\\sqrt{27}\\)",
+          "hint": "Simplify each surd first, by taking out the largest perfect square factor. 48, 75 and 27 are all multiples of 3 with a perfect square.",
+          "steps": [
+            {
+              "explain": "Write each number as (perfect square) \\(\\times3\\).",
+              "work": "\\(48=16\\times3\\)\n\\(75=25\\times3\\)\n\\(27=9\\times3\\)"
+            },
+            {
+              "explain": "Simplify each surd using \\(\\sqrt{ab}=\\sqrt a\\times\\sqrt b\\).",
+              "work": "\\(\\sqrt{48}=\\sqrt{16}\\times\\sqrt3=4\\sqrt3\\)\n\\(\\sqrt{75}=5\\sqrt3\\)\n\\(\\sqrt{27}=3\\sqrt3\\)"
+            },
+            {
+              "explain": "Substitute back, multiplying by the numbers in front.",
+              "work": "\\(2\\sqrt{48}=2\\times4\\sqrt3=8\\sqrt3\\)\n\\(4\\sqrt{75}=4\\times5\\sqrt3=20\\sqrt3\\)"
+            },
+            {
+              "explain": "Now all three are like surds. Combine the numbers in front.",
+              "work": "\\(8\\sqrt3-20\\sqrt3-3\\sqrt3=(8-20-3)\\sqrt3\\)\n\\(=-15\\sqrt3\\)"
+            },
+            {
+              "explain": "Check with decimals: \\(13.856-34.641-5.196=-25.981\\).",
+              "work": "\\(-15\\sqrt3=-25.981\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(-17\\sqrt3\\)): this is \\((8-20-5)\\sqrt3\\): the last surd \\(\\sqrt{27}\\) is \\(3\\sqrt3\\), not \\(5\\sqrt3\\).\nB (\\(-9\\sqrt3\\)): this is \\((8-20+3)\\sqrt3\\): the sign of the last term was changed. It is \\(-\\sqrt{27}=-3\\sqrt3\\).\nD (\\(15\\sqrt3\\)): this has the opposite sign. \\(8-20-3=-15\\), so the answer is negative.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify fully",
+              "note": "Simplify each surd first (largest square factor), then combine like surds."
+            }
+          ],
+          "options": [
+            "\\(-17\\sqrt3\\)",
+            "\\(-9\\sqrt3\\)",
+            "\\(-15\\sqrt3\\)",
+            "\\(15\\sqrt3\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(-15\\sqrt3\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q6b"
+          }
         }
       ]
     },
@@ -15964,6 +16072,60 @@
             "school": "Northern Beaches Christian School",
             "number": "Q28c"
           }
+        },
+        {
+          "id": "scots2020-y10-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "\\((\\sqrt5-\\sqrt2)^2\\) is equal to",
+          "hint": "Write the square as two brackets multiplied together, then expand using FOIL. The middle terms are surds that do not cancel.",
+          "steps": [
+            {
+              "explain": "A square means the bracket is multiplied by itself. Write it out.",
+              "work": "\\((\\sqrt5-\\sqrt2)^2=(\\sqrt5-\\sqrt2)(\\sqrt5-\\sqrt2)\\)"
+            },
+            {
+              "explain": "Expand with FOIL: first, outer, inner, last.",
+              "work": "\\(=\\sqrt5\\times\\sqrt5-\\sqrt5\\times\\sqrt2-\\sqrt2\\times\\sqrt5+\\sqrt2\\times\\sqrt2\\)"
+            },
+            {
+              "explain": "Use \\(\\sqrt a\\times\\sqrt a=a\\) and \\(\\sqrt a\\times\\sqrt b=\\sqrt{ab}\\).",
+              "work": "\\(=5-\\sqrt{10}-\\sqrt{10}+2\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and collect the surds.",
+              "work": "\\(=7-2\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Check with decimals: \\(\\sqrt5-\\sqrt2=2.236-1.414=0.822\\) and \\(0.822^2=0.676\\).",
+              "work": "\\(7-2\\sqrt{10}=7-6.325=0.675\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(3\\)): this is \\(\\sqrt5\\times\\sqrt5-\\sqrt2\\times\\sqrt2=5-2\\) (the difference of squares). A square of a bracket has middle terms as well.\nB (\\(7\\)): this forgot the middle terms \\(-2\\sqrt{10}\\): \\((\\sqrt5-\\sqrt2)^2\\) is not \\(5+2\\).\nD (\\(3-2\\sqrt{10}\\)): the whole numbers must be \\(5+2=7\\), not \\(5-2=3\\): the last term \\((-\\sqrt2)(-\\sqrt2)\\) is positive.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "is equal to",
+              "note": "Special product: \\((a-b)^2=a^2-2ab+b^2\\)."
+            }
+          ],
+          "options": [
+            "\\(3\\)",
+            "\\(7\\)",
+            "\\(7-2\\sqrt{10}\\)",
+            "\\(3-2\\sqrt{10}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(7-2\\sqrt{10}\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q1"
+          }
         }
       ]
     },
@@ -19768,6 +19930,60 @@
             "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
             "school": "Northern Beaches Christian School",
             "number": "Q23"
+          }
+        },
+        {
+          "id": "scots2020-y10-q6c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Rationalise the denominator, expand and simplify your answer fully.\n\\(\\dfrac{\\sqrt3+\\sqrt2}{\\sqrt3-\\sqrt2}\\)",
+          "hint": "The denominator is a binomial surd. Multiply the top and bottom by its conjugate (change the sign between the terms). The denominator then becomes a difference of squares.",
+          "steps": [
+            {
+              "explain": "The denominator is \\(\\sqrt3-\\sqrt2\\). Its conjugate is \\(\\sqrt3+\\sqrt2\\). Multiply the top and bottom by it, which is multiplying by 1.",
+              "work": "\\(\\dfrac{\\sqrt3+\\sqrt2}{\\sqrt3-\\sqrt2}\\times\\dfrac{\\sqrt3+\\sqrt2}{\\sqrt3+\\sqrt2}\\)"
+            },
+            {
+              "explain": "Denominator: use the difference of two squares, \\((a-b)(a+b)=a^2-b^2\\).",
+              "work": "\\((\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt2)=3-2=1\\)"
+            },
+            {
+              "explain": "Numerator: it is a perfect square, \\((a+b)^2=a^2+2ab+b^2\\).",
+              "work": "\\((\\sqrt3+\\sqrt2)^2=3+2\\sqrt3\\sqrt2+2\\)\n\\(=5+2\\sqrt6\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\(\\dfrac{5+2\\sqrt6}{1}=5+2\\sqrt6\\)"
+            },
+            {
+              "explain": "Check with decimals: the original is \\(\\dfrac{1.732+1.414}{1.732-1.414}=\\dfrac{3.146}{0.318}=9.90\\).",
+              "work": "\\(5+2(2.449)=9.90\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(5-2\\sqrt6\\)): this has the wrong sign in the middle. The numerator is \\((\\sqrt3+\\sqrt2)^2\\), which has a \\(+\\) middle term.\nB (\\(1+2\\sqrt6\\)): this has \\(3-2=1\\) for the whole numbers. The numerator is a square of a SUM, so the numbers are added: \\(3+2=5\\).\nC (\\(5+\\sqrt6\\)): the middle term of \\((a+b)^2\\) is \\(2ab\\), so it is \\(2\\sqrt6\\), not \\(\\sqrt6\\).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply the top and bottom by the conjugate; the denominator becomes \\(a^2-b^2\\)."
+            }
+          ],
+          "options": [
+            "\\(5-2\\sqrt6\\)",
+            "\\(1+2\\sqrt6\\)",
+            "\\(5+\\sqrt6\\)",
+            "\\(5+2\\sqrt6\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(5+2\\sqrt6\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q6c"
           }
         }
       ]

@@ -4625,6 +4625,126 @@
             "school": "North Sydney Boys High School",
             "number": "Q10d"
           }
+        },
+        {
+          "id": "scots2020-y10-q7a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Simplify fully the expressions below with positive powers in the numerator and denominator.\n\\(\\dfrac{x^2y^{-3}}{x^{-2}z}\\)",
+          "hint": "Deal with each letter one at a time. For \\(x\\), divide, so subtract the indices. A negative index means the letter belongs on the other side of the fraction line.",
+          "steps": [
+            {
+              "explain": "Recall the rules. When dividing, subtract the indices. A negative index moves the letter to the other side of the fraction: \\(a^{-n}=\\dfrac{1}{a^n}\\).",
+              "work": "\\(\\dfrac{x^2y^{-3}}{x^{-2}z}\\)"
+            },
+            {
+              "explain": "The letter \\(x\\): divide \\(x^2\\) by \\(x^{-2}\\) by subtracting the indices. Take care with the double negative.",
+              "work": "\\(x^{2-(-2)}=x^{2+2}=x^4\\)"
+            },
+            {
+              "explain": "The letter \\(y\\): \\(y^{-3}\\) is in the numerator with a negative index, so it moves to the denominator with a positive index.",
+              "work": "\\(y^{-3}=\\dfrac{1}{y^3}\\)"
+            },
+            {
+              "explain": "The letter \\(z\\): it is in the denominator with a positive index, so it stays there.",
+              "work": "\\(\\dfrac{1}{z}\\)"
+            },
+            {
+              "explain": "Put the three results together: \\(x^4\\) on top, \\(y^3\\) and \\(z\\) underneath.",
+              "work": "\\(\\dfrac{x^2y^{-3}}{x^{-2}z}=\\dfrac{x^4}{y^3z}\\)"
+            },
+            {
+              "explain": "Check with \\(x=2,\\ y=1,\\ z=1\\).",
+              "work": "\\(\\dfrac{2^2\\times1}{2^{-2}\\times1}=\\dfrac{4}{\\dfrac14}=16\\)\n\\(\\dfrac{2^4}{1\\times1}=16\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{1}{y^3z}\\)): this subtracted \\(2-2=0\\) for \\(x\\). The index of \\(x^{-2}\\) is negative, so \\(2-(-2)=4\\).\nC (\\(\\dfrac{x^4y^3}{z}\\)): this left \\(y^{-3}\\) in the numerator as \\(y^3\\). A negative index in the numerator means \\(y^3\\) belongs in the denominator.\nD (\\(\\dfrac{x^4z}{y^3}\\)): this moved \\(z\\) to the numerator. \\(z\\) has a positive index in the denominator, so it stays in the denominator.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify fully",
+              "note": "Divide means subtract the indices; a negative index moves the letter across the fraction line."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{y^3z}\\)",
+            "\\(\\dfrac{x^4}{y^3z}\\)",
+            "\\(\\dfrac{x^4y^3}{z}\\)",
+            "\\(\\dfrac{x^4z}{y^3}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{x^4}{y^3z}\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q7a"
+          }
+        },
+        {
+          "id": "scots2020-y10-q7b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Simplify fully the expressions below with positive powers in the numerator and denominator.\n\\(\\left(\\dfrac{2a}{3b^2}\\right)^{-2}\\times\\left(\\dfrac{2a}{b^3}\\right)^3\\)",
+          "hint": "Flip the first bracket to get rid of the negative power. Then apply each power to EVERY part of its bracket, including the numbers, and multiply.",
+          "steps": [
+            {
+              "explain": "A negative power flips the fraction: \\(\\left(\\dfrac{p}{q}\\right)^{-2}=\\left(\\dfrac{q}{p}\\right)^{2}\\). Flip the first bracket.",
+              "work": "\\(\\left(\\dfrac{2a}{3b^2}\\right)^{-2}=\\left(\\dfrac{3b^2}{2a}\\right)^{2}\\)"
+            },
+            {
+              "explain": "Square the top and the bottom. Square the numbers too: \\(3^2=9\\) and \\(2^2=4\\), and \\(\\left(b^2\\right)^2=b^4\\).",
+              "work": "\\(\\left(\\dfrac{3b^2}{2a}\\right)^{2}=\\dfrac{3^2\\,(b^2)^2}{2^2a^2}=\\dfrac{9b^4}{4a^2}\\)"
+            },
+            {
+              "explain": "Cube the second bracket. Cube the 2 as well: \\(2^3=8\\), \\(a^3\\) and \\(\\left(b^3\\right)^3=b^9\\).",
+              "work": "\\(\\left(\\dfrac{2a}{b^3}\\right)^3=\\dfrac{8a^3}{b^9}\\)"
+            },
+            {
+              "explain": "Multiply the two fractions: top times top, bottom times bottom.",
+              "work": "\\(\\dfrac{9b^4}{4a^2}\\times\\dfrac{8a^3}{b^9}=\\dfrac{72a^3b^4}{4a^2b^9}\\)"
+            },
+            {
+              "explain": "Simplify the numbers, then each letter. Divide the numbers, and subtract the indices of \\(a\\) and \\(b\\).",
+              "work": "\\(\\dfrac{72}{4}=18\\)\n\\(\\dfrac{a^3}{a^2}=a^{3-2}=a\\)\n\\(\\dfrac{b^4}{b^9}=b^{4-9}=b^{-5}=\\dfrac{1}{b^5}\\)"
+            },
+            {
+              "explain": "Write the answer with positive powers.",
+              "work": "\\(\\dfrac{18a}{b^5}\\)"
+            },
+            {
+              "explain": "Check with \\(a=1,\\ b=1\\): the first bracket is \\(\\left(\\dfrac23\\right)^{-2}=\\dfrac94\\) and the second is \\(2^3=8\\).",
+              "work": "\\(\\dfrac94\\times8=18=\\dfrac{18\\times1}{1^5}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(\\dfrac{6a}{b^5}\\)): the first bracket was squared as \\(3^2=3\\) (the 3 was not squared). Then \\(\\dfrac{3\\times8}{4}=6\\) instead of \\(\\dfrac{9\\times8}{4}=18\\).\nC (\\(\\dfrac{18}{ab^5}\\)): the powers of \\(a\\) were subtracted the wrong way round: \\(\\dfrac{a^3}{a^2}=a\\), not \\(\\dfrac{1}{a}\\).\nD (\\(\\dfrac{9a}{2b^5}\\)): the 2 in the second bracket was not cubed (\\(2^3=8\\), not 2). Then \\(\\dfrac{9\\times2}{4}=\\dfrac92\\) instead of 18.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify fully",
+              "note": "Flip for a negative power, then raise the numbers AND the letters to the power."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{18a}{b^5}\\)",
+            "\\(\\dfrac{6a}{b^5}\\)",
+            "\\(\\dfrac{18}{ab^5}\\)",
+            "\\(\\dfrac{9a}{2b^5}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{18a}{b^5}\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q7b"
+          }
         }
       ]
     },
@@ -8047,6 +8167,64 @@
             "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
             "school": "North Sydney Girls High School",
             "number": "Q19a"
+          }
+        },
+        {
+          "id": "scots2020-y10-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "\\(3^{2x-1}=27^{x-3}\\) the value of \\(x\\) is:",
+          "hint": "The bases are different (3 and 27), but 27 is a power of 3. Rewrite both sides with the same base, then compare the indices.",
+          "steps": [
+            {
+              "explain": "Write 27 as a power of 3.",
+              "work": "\\(27=3\\times3\\times3=3^3\\)"
+            },
+            {
+              "explain": "Replace 27 on the right side.",
+              "work": "\\(3^{2x-1}=\\left(3^3\\right)^{x-3}\\)"
+            },
+            {
+              "explain": "Use the power of a power law: multiply the indices.",
+              "work": "\\(\\left(3^3\\right)^{x-3}=3^{3(x-3)}=3^{3x-9}\\)\n\\(3^{2x-1}=3^{3x-9}\\)"
+            },
+            {
+              "explain": "The bases are equal, so the indices must be equal.",
+              "work": "\\(2x-1=3x-9\\)"
+            },
+            {
+              "explain": "Solve. Subtract \\(2x\\) from both sides, then add 9.",
+              "work": "\\(-1=x-9\\)\n\\(x=8\\)"
+            },
+            {
+              "explain": "Check: left side \\(3^{2(8)-1}=3^{15}\\), right side \\(27^{8-3}=27^5=\\left(3^3\\right)^5=3^{15}\\).",
+              "work": "\\(3^{15}=3^{15}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(5\\)): check \\(x=5\\): the left side is \\(3^{9}\\) and the right side is \\(27^{2}=3^{6}\\), which are not equal.\nC (\\(2\\)): check \\(x=2\\): the left side is \\(3^{3}=27\\) and the right side is \\(27^{-1}=\\dfrac{1}{27}\\), which are not equal.\nD (\\(4\\)): check \\(x=4\\): the left side is \\(3^{7}\\) and the right side is \\(27^{1}=3^{3}\\), which are not equal.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "the value of",
+              "note": "Same base first: \\(27=3^3\\), then equate the indices."
+            }
+          ],
+          "options": [
+            "\\(5\\)",
+            "\\(8\\)",
+            "\\(2\\)",
+            "\\(4\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(8\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q2"
           }
         }
       ]

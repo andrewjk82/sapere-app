@@ -3292,6 +3292,152 @@
             "school": "Northern Beaches Christian School",
             "number": "Q13"
           }
+        },
+        {
+          "id": "scots2020-y10-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider the following ages of 17 people attending a concert.\n\n\\(16,\\ 23,\\ 23,\\ 28,\\ 35,\\ 36,\\ 45,\\ 45,\\ 46,\\ 48,\\ 50,\\ 50,\\ 50,\\ 55,\\ 57,\\ 59,\\ 65\\)",
+          "parts": [
+            {
+              "id": "scots2020-y10-q15b-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Calculate the median, lower and upper quartiles.",
+              "hint": "The data are already in order. Count them: with 17 values the median is the middle one. The quartiles are the medians of the lower half and the upper half (not including the median).",
+              "steps": [
+                {
+                  "explain": "The 17 values are in order. The median is the middle value: the \\(\\dfrac{17+1}{2}=9^{\\text{th}}\\) value.",
+                  "work": "\\(16,\\ 23,\\ 23,\\ 28,\\ 35,\\ 36,\\ 45,\\ 45,\\ \\mathbf{46},\\ 48,\\ 50,\\ 50,\\ 50,\\ 55,\\ 57,\\ 59,\\ 65\\)\n\\(\\text{median}=46\\)"
+                },
+                {
+                  "explain": "The lower quartile \\(Q_1\\) is the median of the LOWER half: the 8 values below the median.",
+                  "work": "\\(16,\\ 23,\\ 23,\\ \\mathbf{28},\\ \\mathbf{35},\\ 36,\\ 45,\\ 45\\)"
+                },
+                {
+                  "explain": "With 8 values the median is halfway between the 4th and 5th values.",
+                  "work": "\\(Q_1=\\dfrac{28+35}{2}=31.5\\)"
+                },
+                {
+                  "explain": "The upper quartile \\(Q_3\\) is the median of the UPPER half: the 8 values above the median.",
+                  "work": "\\(48,\\ 50,\\ 50,\\ \\mathbf{50},\\ \\mathbf{55},\\ 57,\\ 59,\\ 65\\)"
+                },
+                {
+                  "explain": "Again halfway between the 4th and 5th values.",
+                  "work": "\\(Q_3=\\dfrac{50+55}{2}=52.5\\)"
+                },
+                {
+                  "explain": "Check with the calculator's one-variable statistics: it gives the same values.",
+                  "work": "\\(\\text{median}=46,\\quad Q_1=31.5,\\quad Q_3=52.5\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(\\text{median}=45.5,\\ Q_1=31.5,\\ Q_3=52.5\\)): the median of 17 values is a single middle value, the 9th: 46. \\(45.5\\) would be the median of 16 values (halfway between the 8th and 9th).\nC (\\(\\text{median}=46,\\ Q_1=28,\\ Q_3=50\\)): these are single values (the 4th and the 13th). With 8 values in each half the quartile is halfway between the middle two values: \\(\\dfrac{28+35}{2}\\) and \\(\\dfrac{50+55}{2}\\).\nD (\\(\\text{median}=40.5,\\ Q_1=31.5,\\ Q_3=52.5\\)): this is \\(\\dfrac{16+65}{2}=40.5\\), halfway between the smallest and the largest, which is the middle of the RANGE, not the median.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "median, lower and upper quartiles",
+                  "note": "Median first, then the medians of the lower and upper halves (leave out the median)."
+                }
+              ],
+              "options": [
+                "\\(\\text{median}=46,\\ Q_1=31.5,\\ Q_3=52.5\\)",
+                "\\(\\text{median}=45.5,\\ Q_1=31.5,\\ Q_3=52.5\\)",
+                "\\(\\text{median}=46,\\ Q_1=28,\\ Q_3=50\\)",
+                "\\(\\text{median}=40.5,\\ Q_1=31.5,\\ Q_3=52.5\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\text{median}=46,\\ Q_1=31.5,\\ Q_3=52.5\\)"
+            },
+            {
+              "id": "scots2020-y10-q15b-ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Calculate the IQR.",
+              "hint": "The interquartile range is the spread of the middle half of the data: the upper quartile minus the lower quartile.",
+              "steps": [
+                {
+                  "explain": "IQR stands for the interquartile range.",
+                  "work": "\\(\\text{IQR}=Q_3-Q_1\\)"
+                },
+                {
+                  "explain": "Use the quartiles from part (i).",
+                  "work": "\\(\\text{IQR}=52.5-31.5=21\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(49\\)): this is the RANGE, \\(65-16=49\\). The IQR uses the quartiles, not the smallest and largest values.\nB (\\(10.5\\)): this is half of the IQR (the semi-interquartile range). The IQR is \\(Q_3-Q_1\\).\nC (\\(52.5\\)): this is the upper quartile on its own. You must subtract the lower quartile.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Calculate the IQR",
+                  "note": "IQR = upper quartile \\(-\\) lower quartile."
+                }
+              ],
+              "options": [
+                "\\(49\\)",
+                "\\(10.5\\)",
+                "\\(52.5\\)",
+                "\\(21\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(21\\)"
+            },
+            {
+              "id": "scots2020-y10-q15b-iii",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Draw a box plot to represent the data.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 130\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"6.0\" y1=\"24.0\" x2=\"420.0\" y2=\"24.0\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.0\" y1=\"40.1\" x2=\"420.0\" y2=\"40.1\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.0\" y1=\"56.2\" x2=\"420.0\" y2=\"56.2\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.0\" y1=\"72.2\" x2=\"420.0\" y2=\"72.2\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.0\" y1=\"88.3\" x2=\"420.0\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"14.0\" y1=\"24.0\" x2=\"14.0\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.1\" y1=\"24.0\" x2=\"30.1\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.2\" y1=\"24.0\" x2=\"46.2\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"62.2\" y1=\"24.0\" x2=\"62.2\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"78.3\" y1=\"24.0\" x2=\"78.3\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"94.4\" y1=\"24.0\" x2=\"94.4\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.5\" y1=\"24.0\" x2=\"110.5\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"126.6\" y1=\"24.0\" x2=\"126.6\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"142.6\" y1=\"24.0\" x2=\"142.6\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"158.7\" y1=\"24.0\" x2=\"158.7\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"174.8\" y1=\"24.0\" x2=\"174.8\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"190.9\" y1=\"24.0\" x2=\"190.9\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"207.0\" y1=\"24.0\" x2=\"207.0\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"223.0\" y1=\"24.0\" x2=\"223.0\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"239.1\" y1=\"24.0\" x2=\"239.1\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"255.2\" y1=\"24.0\" x2=\"255.2\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"271.3\" y1=\"24.0\" x2=\"271.3\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"287.4\" y1=\"24.0\" x2=\"287.4\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"303.4\" y1=\"24.0\" x2=\"303.4\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"319.5\" y1=\"24.0\" x2=\"319.5\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"335.6\" y1=\"24.0\" x2=\"335.6\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"351.7\" y1=\"24.0\" x2=\"351.7\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"367.8\" y1=\"24.0\" x2=\"367.8\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"383.8\" y1=\"24.0\" x2=\"383.8\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"399.9\" y1=\"24.0\" x2=\"399.9\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"416.0\" y1=\"24.0\" x2=\"416.0\" y2=\"88.3\" stroke=\"#6b7280\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"14.0\" y1=\"17.0\" x2=\"14.0\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"14.0\" y1=\"88.3\" x2=\"14.0\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"30.1\" y1=\"17.0\" x2=\"30.1\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"30.1\" y1=\"88.3\" x2=\"30.1\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"46.2\" y1=\"17.0\" x2=\"46.2\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"46.2\" y1=\"88.3\" x2=\"46.2\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"62.2\" y1=\"17.0\" x2=\"62.2\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"62.2\" y1=\"88.3\" x2=\"62.2\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"78.3\" y1=\"17.0\" x2=\"78.3\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"78.3\" y1=\"88.3\" x2=\"78.3\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"94.4\" y1=\"17.0\" x2=\"94.4\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"94.4\" y1=\"88.3\" x2=\"94.4\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.5\" y1=\"17.0\" x2=\"110.5\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.5\" y1=\"88.3\" x2=\"110.5\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"126.6\" y1=\"17.0\" x2=\"126.6\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"126.6\" y1=\"88.3\" x2=\"126.6\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"142.6\" y1=\"17.0\" x2=\"142.6\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"142.6\" y1=\"88.3\" x2=\"142.6\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"158.7\" y1=\"17.0\" x2=\"158.7\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"158.7\" y1=\"88.3\" x2=\"158.7\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"174.8\" y1=\"17.0\" x2=\"174.8\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"174.8\" y1=\"88.3\" x2=\"174.8\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"190.9\" y1=\"17.0\" x2=\"190.9\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"190.9\" y1=\"88.3\" x2=\"190.9\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"207.0\" y1=\"17.0\" x2=\"207.0\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"207.0\" y1=\"88.3\" x2=\"207.0\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"223.0\" y1=\"17.0\" x2=\"223.0\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"223.0\" y1=\"88.3\" x2=\"223.0\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"239.1\" y1=\"17.0\" x2=\"239.1\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"239.1\" y1=\"88.3\" x2=\"239.1\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"255.2\" y1=\"17.0\" x2=\"255.2\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"255.2\" y1=\"88.3\" x2=\"255.2\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"271.3\" y1=\"17.0\" x2=\"271.3\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"271.3\" y1=\"88.3\" x2=\"271.3\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"287.4\" y1=\"17.0\" x2=\"287.4\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"287.4\" y1=\"88.3\" x2=\"287.4\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"303.4\" y1=\"17.0\" x2=\"303.4\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"303.4\" y1=\"88.3\" x2=\"303.4\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"319.5\" y1=\"17.0\" x2=\"319.5\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"319.5\" y1=\"88.3\" x2=\"319.5\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"335.6\" y1=\"17.0\" x2=\"335.6\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"335.6\" y1=\"88.3\" x2=\"335.6\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"351.7\" y1=\"17.0\" x2=\"351.7\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"351.7\" y1=\"88.3\" x2=\"351.7\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"367.8\" y1=\"17.0\" x2=\"367.8\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"367.8\" y1=\"88.3\" x2=\"367.8\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"383.8\" y1=\"17.0\" x2=\"383.8\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"383.8\" y1=\"88.3\" x2=\"383.8\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"399.9\" y1=\"17.0\" x2=\"399.9\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"399.9\" y1=\"88.3\" x2=\"399.9\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"416.0\" y1=\"17.0\" x2=\"416.0\" y2=\"24.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"416.0\" y1=\"88.3\" x2=\"416.0\" y2=\"95.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>"
+              },
+              "hint": "A box plot needs five numbers: the smallest value, the lower quartile, the median, the upper quartile and the largest value. Choose a scale along the grid so that all five fit.",
+              "steps": [
+                {
+                  "explain": "Write the five-number summary: the smallest, \\(Q_1\\), the median, \\(Q_3\\) and the largest value.",
+                  "work": "\\(\\min=16,\\quad Q_1=31.5,\\quad \\text{median}=46,\\quad Q_3=52.5,\\quad \\max=65\\)"
+                },
+                {
+                  "explain": "Choose a scale along the grid. The data run from 16 to 65, so a number line from 10 to 70 fits. Mark the scale on the grid.",
+                  "work": "\\(\\text{number line: }10,\\ 20,\\ \\ldots,\\ 70\\)"
+                },
+                {
+                  "explain": "Draw a box from \\(Q_1=31.5\\) to \\(Q_3=52.5\\), with a vertical line through it at the median, \\(46\\).",
+                  "work": "\\(\\text{box: }31.5\\ \\text{to}\\ 52.5;\\ \\text{median line at }46\\)"
+                },
+                {
+                  "explain": "Draw the whiskers: a line from the left of the box to the smallest value, 16, and a line from the right of the box to the largest value, 65. Put a short upright line at each end.",
+                  "work": "\\(\\text{whiskers: }16\\ \\text{to}\\ 31.5\\ \\text{and}\\ 52.5\\ \\text{to}\\ 65\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 170\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"34.0\" y1=\"116.0\" x2=\"420.0\" y2=\"116.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"112.0\" x2=\"34.0\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">10</text><line x1=\"98.3\" y1=\"112.0\" x2=\"98.3\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"98.3\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">20</text><line x1=\"162.7\" y1=\"112.0\" x2=\"162.7\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"162.7\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">30</text><line x1=\"227.0\" y1=\"112.0\" x2=\"227.0\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"227.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">40</text><line x1=\"291.3\" y1=\"112.0\" x2=\"291.3\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"291.3\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"355.7\" y1=\"112.0\" x2=\"355.7\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"355.7\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60</text><line x1=\"420.0\" y1=\"112.0\" x2=\"420.0\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">70</text><line x1=\"34.0\" y1=\"113.5\" x2=\"34.0\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"113.5\" x2=\"66.2\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"98.3\" y1=\"113.5\" x2=\"98.3\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.5\" y1=\"113.5\" x2=\"130.5\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"162.7\" y1=\"113.5\" x2=\"162.7\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"194.8\" y1=\"113.5\" x2=\"194.8\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"227.0\" y1=\"113.5\" x2=\"227.0\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"259.2\" y1=\"113.5\" x2=\"259.2\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"291.3\" y1=\"113.5\" x2=\"291.3\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"323.5\" y1=\"113.5\" x2=\"323.5\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"355.7\" y1=\"113.5\" x2=\"355.7\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"387.8\" y1=\"113.5\" x2=\"387.8\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"420.0\" y1=\"113.5\" x2=\"420.0\" y2=\"118.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"72.6\" y1=\"65.0\" x2=\"172.3\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"307.4\" y1=\"65.0\" x2=\"387.8\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"72.6\" y1=\"55.0\" x2=\"72.6\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"387.8\" y1=\"55.0\" x2=\"387.8\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><rect x=\"172.3\" y=\"42\" width=\"135.1\" height=\"46\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"265.6\" y1=\"42.0\" x2=\"265.6\" y2=\"88.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"72.6\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">16</text><text x=\"172.3\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">31.5</text><text x=\"265.6\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">46</text><text x=\"307.4\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">52.5</text><text x=\"387.8\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">65</text></svg>"
+                  }
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Draw a box plot",
+                  "note": "Five numbers: min, \\(Q_1\\), median, \\(Q_3\\), max. Box from \\(Q_1\\) to \\(Q_3\\)."
+                }
+              ],
+              "answer": "A box plot on a scale that includes 16 to 65 with: minimum \\(16\\), \\(Q_1=31.5\\), median \\(46\\), \\(Q_3=52.5\\) and maximum \\(65\\). The box goes from \\(31.5\\) to \\(52.5\\) with a line at \\(46\\), and whiskers go to \\(16\\) and \\(65\\).",
+              "solution": "A box plot on a scale that includes 16 to 65 with: minimum \\(16\\), \\(Q_1=31.5\\), median \\(46\\), \\(Q_3=52.5\\) and maximum \\(65\\). The box goes from \\(31.5\\) to \\(52.5\\) with a line at \\(46\\), and whiskers go to \\(16\\) and \\(65\\).",
+              "manual": true
+            }
+          ],
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q15b"
+          }
         }
       ]
     },
@@ -9761,6 +9907,60 @@
             "school": "North Sydney Girls High School",
             "number": "Q17b"
           }
+        },
+        {
+          "id": "scots2020-y10-q15a",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The mean mass of 40 dogs is \\(14.7\\ \\text{kg}\\), when another dog is included the mean is \\(15\\ \\text{kg}\\), what was the mass of the \\(41^{\\text{st}}\\) dog?",
+          "hint": "Use \\(\\text{mean}=\\dfrac{\\text{total}}{\\text{number}}\\). Find the total mass of the 40 dogs, then the total mass of all 41 dogs. The difference is the 41st dog.",
+          "steps": [
+            {
+              "explain": "Rearrange the mean formula to find a total: \\(\\text{total}=\\text{mean}\\times\\text{number of dogs}\\).",
+              "work": "\\(\\text{total}=\\text{mean}\\times n\\)"
+            },
+            {
+              "explain": "Total mass of the first 40 dogs.",
+              "work": "\\(40\\times14.7=588\\ \\text{kg}\\)"
+            },
+            {
+              "explain": "Total mass of all 41 dogs, using the new mean.",
+              "work": "\\(41\\times15=615\\ \\text{kg}\\)"
+            },
+            {
+              "explain": "The 41st dog is the extra mass added to the total.",
+              "work": "\\(\\text{mass of the }41^{\\text{st}}\\text{ dog}=615-588\\)\n\\(=27\\ \\text{kg}\\)"
+            },
+            {
+              "explain": "Check: with 27 kg added, the new mean is \\(\\dfrac{588+27}{41}=\\dfrac{615}{41}=15\\).",
+              "work": "\\(15\\ \\text{kg}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(15\\ \\text{kg}\\)): this is the new MEAN, not the mass of the new dog. The dog is heavier than the mean, which is why the mean went up.\nB (\\(0.3\\ \\text{kg}\\)): this is only the change in the mean (\\(15-14.7\\)). The mass of the dog is found from the totals.\nD (\\(12.3\\ \\text{kg}\\)): this is the \\(0.3\\) increase times 41, which is only the EXTRA above the old mean. The dog's mass is \\(14.7+12.3=27\\).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "what was the mass",
+              "note": "Total = mean \\(\\times\\) number. The new dog is the difference between the two totals."
+            }
+          ],
+          "options": [
+            "\\(15\\ \\text{kg}\\)",
+            "\\(0.3\\ \\text{kg}\\)",
+            "\\(27\\ \\text{kg}\\)",
+            "\\(12.3\\ \\text{kg}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(27\\ \\text{kg}\\)",
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q15a"
+          }
         }
       ]
     },
@@ -15313,6 +15513,122 @@
             "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
             "school": "Northern Beaches Christian School",
             "number": "Q28b"
+          }
+        },
+        {
+          "id": "scots2020-y10-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Consider the table below which looks at IQ vs Time taken to do a puzzle",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 444 60\" width=\"100%\" height=\"auto\" style=\"max-width:444px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"2\" y=\"2\" width=\"150\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">x (IQ)</text><rect x=\"152\" y=\"2\" width=\"58\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"181.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">90</text><rect x=\"210\" y=\"2\" width=\"58\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"239.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">95</text><rect x=\"268\" y=\"2\" width=\"58\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"297.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">110</text><rect x=\"326\" y=\"2\" width=\"58\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"355.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">115</text><rect x=\"384\" y=\"2\" width=\"58\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"413.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">120</text><rect x=\"2\" y=\"30\" width=\"150\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">y (Time in seconds)</text><rect x=\"152\" y=\"30\" width=\"58\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"181.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">125</text><rect x=\"210\" y=\"30\" width=\"58\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"239.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">130</text><rect x=\"268\" y=\"30\" width=\"58\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"297.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">84</text><rect x=\"326\" y=\"30\" width=\"58\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"355.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">65</text><rect x=\"384\" y=\"30\" width=\"58\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"413.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">60</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "scots2020-y10-q16-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Use your calculator to find the equation of the regression line in the form \\(y=A+Bx\\).",
+              "hint": "Put the IQ values in one list and the times in another in your calculator's statistics mode, and choose linear regression. \\(A\\) is the constant and \\(B\\) is the number in front of \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Open the statistics (two-variable) mode of your calculator. Enter the \\(x\\) values (IQ) in one column and the \\(y\\) values (time) in the other.",
+                  "work": "\\(x:\\ 90,\\ 95,\\ 110,\\ 115,\\ 120\\)\n\\(y:\\ 125,\\ 130,\\ 84,\\ 65,\\ 60\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"252.0\" x2=\"56.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"252.0\" x2=\"98.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"252.0\" x2=\"140.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"182.0\" y1=\"252.0\" x2=\"182.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"252.0\" x2=\"224.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"252.0\" x2=\"266.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"308.0\" y1=\"252.0\" x2=\"308.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"252.0\" x2=\"350.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"392.0\" y1=\"252.0\" x2=\"392.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"392.0\" y2=\"252.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"219.6\" x2=\"392.0\" y2=\"219.6\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"187.2\" x2=\"392.0\" y2=\"187.2\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"154.8\" x2=\"392.0\" y2=\"154.8\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"122.4\" x2=\"392.0\" y2=\"122.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"90.0\" x2=\"392.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"402.4\" y2=\"252.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"408.0,252.0 401.0,254.8 401.0,249.2\" fill=\"#475569\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"56.0\" y2=\"79.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"56.0,74.0 58.8,81.0 53.2,81.0\" fill=\"#475569\"/><line x1=\"98.0\" y1=\"252.0\" x2=\"98.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"98.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">90</text><line x1=\"140.0\" y1=\"252.0\" x2=\"140.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">95</text><line x1=\"182.0\" y1=\"252.0\" x2=\"182.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">100</text><line x1=\"224.0\" y1=\"252.0\" x2=\"224.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">105</text><line x1=\"266.0\" y1=\"252.0\" x2=\"266.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">110</text><line x1=\"308.0\" y1=\"252.0\" x2=\"308.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"308.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">115</text><line x1=\"350.0\" y1=\"252.0\" x2=\"350.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120</text><line x1=\"56.0\" y1=\"219.6\" x2=\"51.0\" y2=\"219.6\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"223.6\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60</text><line x1=\"56.0\" y1=\"187.2\" x2=\"51.0\" y2=\"187.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"191.2\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">80</text><line x1=\"56.0\" y1=\"154.8\" x2=\"51.0\" y2=\"154.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"158.8\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">100</text><line x1=\"56.0\" y1=\"122.4\" x2=\"51.0\" y2=\"122.4\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"126.4\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120</text><line x1=\"56.0\" y1=\"90.0\" x2=\"51.0\" y2=\"90.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"94.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">140</text><text x=\"400.0\" y=\"271.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x (IQ)</text><text x=\"64.0\" y=\"70.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y (time, s)</text><circle cx=\"98.0\" cy=\"114.3\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"140.0\" cy=\"106.2\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"266.0\" cy=\"180.7\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"308.0\" cy=\"211.5\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"350.0\" cy=\"219.6\" r=\"5\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Choose the linear regression \\(y=A+Bx\\). Read the values from the calculator.",
+                  "work": "\\(A=356.85\\ldots\\)\n\\(B=-2.491\\ldots\\)"
+                },
+                {
+                  "explain": "Round to 2 decimal places and write the equation. \\(B\\) is negative, so the line slopes down.",
+                  "work": "\\(y=356.85-2.49x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"252.0\" x2=\"56.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"252.0\" x2=\"98.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"252.0\" x2=\"140.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"182.0\" y1=\"252.0\" x2=\"182.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"252.0\" x2=\"224.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"252.0\" x2=\"266.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"308.0\" y1=\"252.0\" x2=\"308.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"252.0\" x2=\"350.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"392.0\" y1=\"252.0\" x2=\"392.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"392.0\" y2=\"252.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"219.6\" x2=\"392.0\" y2=\"219.6\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"187.2\" x2=\"392.0\" y2=\"187.2\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"154.8\" x2=\"392.0\" y2=\"154.8\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"122.4\" x2=\"392.0\" y2=\"122.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"90.0\" x2=\"392.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"402.4\" y2=\"252.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"408.0,252.0 401.0,254.8 401.0,249.2\" fill=\"#475569\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"56.0\" y2=\"79.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"56.0,74.0 58.8,81.0 53.2,81.0\" fill=\"#475569\"/><line x1=\"98.0\" y1=\"252.0\" x2=\"98.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"98.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">90</text><line x1=\"140.0\" y1=\"252.0\" x2=\"140.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">95</text><line x1=\"182.0\" y1=\"252.0\" x2=\"182.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">100</text><line x1=\"224.0\" y1=\"252.0\" x2=\"224.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">105</text><line x1=\"266.0\" y1=\"252.0\" x2=\"266.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">110</text><line x1=\"308.0\" y1=\"252.0\" x2=\"308.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"308.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">115</text><line x1=\"350.0\" y1=\"252.0\" x2=\"350.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120</text><line x1=\"56.0\" y1=\"219.6\" x2=\"51.0\" y2=\"219.6\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"223.6\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60</text><line x1=\"56.0\" y1=\"187.2\" x2=\"51.0\" y2=\"187.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"191.2\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">80</text><line x1=\"56.0\" y1=\"154.8\" x2=\"51.0\" y2=\"154.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"158.8\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">100</text><line x1=\"56.0\" y1=\"122.4\" x2=\"51.0\" y2=\"122.4\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"126.4\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120</text><line x1=\"56.0\" y1=\"90.0\" x2=\"51.0\" y2=\"90.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"94.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">140</text><text x=\"400.0\" y=\"271.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x (IQ)</text><text x=\"64.0\" y=\"70.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y (time, s)</text><line x1=\"72.8\" y1=\"89.8\" x2=\"375.2\" y2=\"235.1\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"132.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y = 356.85 - 2.49x</text><circle cx=\"98.0\" cy=\"114.3\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"140.0\" cy=\"106.2\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"266.0\" cy=\"180.7\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"308.0\" cy=\"211.5\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"350.0\" cy=\"219.6\" r=\"5\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Check by hand. The means are \\(\\bar x=106\\) and \\(\\bar y=92.8\\). \\(S_{xx}=670\\) and \\(S_{xy}=-1669\\).",
+                  "work": "\\(B=\\dfrac{S_{xy}}{S_{xx}}=\\dfrac{-1669}{670}=-2.491\\)\n\\(A=\\bar y-B\\bar x=92.8+2.491(106)=356.85\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Another check: a regression line always passes through the point \\((\\bar x,\\bar y)=(106,\\ 92.8)\\).",
+                  "work": "\\(y=356.85-2.49(106)=92.91\\approx92.8\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(y=-2.49+356.85x\\)): None\nC (\\(y=356.85+2.49x\\)): the slope has the wrong sign. The times go down as the IQ goes up, so the line has a negative slope.\nD (\\(y=92.8-2.49x\\)): this used the mean of the times, \\(92.8\\), as the constant. The constant is the value of \\(y\\) where the line meets the \\(y\\)-axis: \\(A=\\bar y-B\\bar x=356.85\\).\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "regression line",
+                  "note": "The calculator gives \\(A\\) (the constant) and \\(B\\) (the slope). The line passes through the means."
+                }
+              ],
+              "options": [
+                "\\(y=-2.49+356.85x\\)",
+                "\\(y=356.85-2.49x\\)",
+                "\\(y=356.85+2.49x\\)",
+                "\\(y=92.8-2.49x\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(y=356.85-2.49x\\)"
+            },
+            {
+              "id": "scots2020-y10-q16-ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "How would you describe the correlation between IQ and time taken to do the puzzle?",
+              "hint": "Look at the scatter plot of the data. Do the times go up or down as the IQ goes up? Do the points lie close to a straight line?",
+              "steps": [
+                {
+                  "explain": "Look at the direction. As the IQ increases, the time taken DECREASES, so the correlation is negative. (The slope \\(B=-2.49\\) is negative as well.)",
+                  "work": "\\(B<0\\Rightarrow\\text{negative}\\)"
+                },
+                {
+                  "explain": "Look at how close the points are to the line. All five points lie very close to the regression line.",
+                  "work": "\\(r\\approx-0.98\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"56.0\" y1=\"252.0\" x2=\"56.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"252.0\" x2=\"98.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"252.0\" x2=\"140.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"182.0\" y1=\"252.0\" x2=\"182.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"252.0\" x2=\"224.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"252.0\" x2=\"266.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"308.0\" y1=\"252.0\" x2=\"308.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"252.0\" x2=\"350.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"392.0\" y1=\"252.0\" x2=\"392.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"392.0\" y2=\"252.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"219.6\" x2=\"392.0\" y2=\"219.6\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"187.2\" x2=\"392.0\" y2=\"187.2\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"154.8\" x2=\"392.0\" y2=\"154.8\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"122.4\" x2=\"392.0\" y2=\"122.4\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"90.0\" x2=\"392.0\" y2=\"90.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"402.4\" y2=\"252.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"408.0,252.0 401.0,254.8 401.0,249.2\" fill=\"#475569\"/><line x1=\"56.0\" y1=\"252.0\" x2=\"56.0\" y2=\"79.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"56.0,74.0 58.8,81.0 53.2,81.0\" fill=\"#475569\"/><line x1=\"98.0\" y1=\"252.0\" x2=\"98.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"98.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">90</text><line x1=\"140.0\" y1=\"252.0\" x2=\"140.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">95</text><line x1=\"182.0\" y1=\"252.0\" x2=\"182.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">100</text><line x1=\"224.0\" y1=\"252.0\" x2=\"224.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">105</text><line x1=\"266.0\" y1=\"252.0\" x2=\"266.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">110</text><line x1=\"308.0\" y1=\"252.0\" x2=\"308.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"308.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">115</text><line x1=\"350.0\" y1=\"252.0\" x2=\"350.0\" y2=\"257.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"271.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120</text><line x1=\"56.0\" y1=\"219.6\" x2=\"51.0\" y2=\"219.6\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"223.6\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60</text><line x1=\"56.0\" y1=\"187.2\" x2=\"51.0\" y2=\"187.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"191.2\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">80</text><line x1=\"56.0\" y1=\"154.8\" x2=\"51.0\" y2=\"154.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"158.8\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">100</text><line x1=\"56.0\" y1=\"122.4\" x2=\"51.0\" y2=\"122.4\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"126.4\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">120</text><line x1=\"56.0\" y1=\"90.0\" x2=\"51.0\" y2=\"90.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"94.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">140</text><text x=\"400.0\" y=\"271.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x (IQ)</text><text x=\"64.0\" y=\"70.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y (time, s)</text><line x1=\"72.8\" y1=\"89.8\" x2=\"375.2\" y2=\"235.1\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"132.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y = 356.85 - 2.49x</text><circle cx=\"98.0\" cy=\"114.3\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"140.0\" cy=\"106.2\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"266.0\" cy=\"180.7\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"308.0\" cy=\"211.5\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"350.0\" cy=\"219.6\" r=\"5\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "The correlation coefficient is very close to \\(-1\\), so the correlation is strong. Together: strong negative correlation.",
+                  "work": "\\(r=-0.978\\ \\text{(from the calculator)}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\text{Strong positive correlation}\\)): the direction is wrong. The time goes DOWN as the IQ goes up, so the correlation is negative.\nB (\\(\\text{Weak negative correlation}\\)): the direction is right but the points are very close to the line (\\(r=-0.978\\)), so the correlation is strong, not weak.\nD (\\(\\text{No correlation}\\)): there is a clear pattern (the points follow a line), so there is a correlation.\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "describe the correlation",
+                  "note": "Direction: sign of \\(r\\) or the slope. Strength: how close \\(r\\) is to \\(\\pm1\\)."
+                }
+              ],
+              "options": [
+                "\\(\\text{Strong positive correlation}\\)",
+                "\\(\\text{Weak negative correlation}\\)",
+                "\\(\\text{Strong negative correlation}\\)",
+                "\\(\\text{No correlation}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\text{Strong negative correlation}\\)"
+            }
+          ],
+          "meta": {
+            "source": "The Scots College 2020 Year 10 5.3 Mathematics Yearly Examination",
+            "school": "The Scots College",
+            "number": "Q16"
           }
         }
       ]
