@@ -2807,6 +2807,53 @@
             "\\(-\\sqrt2<x<\\sqrt2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "shore2022-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of \\(y=3\\cos^{-1}(2x+1)\\)?",
+          "hint": "The input of inverse cosine lies between negative one and one.",
+          "steps": [
+            {
+              "explain": "Condition.",
+              "work": "\\(-1\\le2x+1\\le1\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\).",
+              "work": "\\(-2\\le2x\\le0\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\).",
+              "work": "\\(-1\\le x\\le0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others are not the solution of this inequality."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Solve the double inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "Domain \\([-1,0]\\)",
+            "Domain \\((1,0)\\)",
+            "Domain \\([-\\dfrac{1}{2},0]\\)",
+            "Domain \\([\\dfrac{1}{2},0]\\)"
+          ],
+          "answer": 0
         }
       ]
     }

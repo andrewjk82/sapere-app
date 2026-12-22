@@ -1474,6 +1474,60 @@
             "\\(x\\ge5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2022-e1-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\dfrac{3}{2x-5}\\le-1\\)",
+          "hint": "Move everything to one side as a single fraction.",
+          "steps": [
+            {
+              "explain": "Add \\(1\\).",
+              "work": "\\(\\dfrac{3}{2x-5}+1\\le0\\)"
+            },
+            {
+              "explain": "Single fraction.",
+              "work": "\\(\\dfrac{2x-2}{2x-5}\\le0\\)"
+            },
+            {
+              "explain": "Critical values.",
+              "work": "\\(x=1,\\quad x=\\dfrac{5}{2}\\ (\\text{not allowed})\\)"
+            },
+            {
+              "explain": "The fraction is negative between them, and zero at \\(x=1\\).",
+              "work": "\\(1\\le x<\\dfrac{5}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 82\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"210.0\" y1=\"45.0\" x2=\"15.6\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"10.0,45.0 17.0,42.2 17.0,47.8\" fill=\"#1e293b\"/><line x1=\"210.0\" y1=\"45.0\" x2=\"404.4\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,45.0 403.0,47.8 403.0,42.2\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"45.0\" x2=\"255.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"45\" r=\"6\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"120.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><circle cx=\"255.0\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"255.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the other region; D has the wrong end points."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Do not multiply by \\(2x-5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\le x<\\dfrac{5}{2}\\)",
+            "\\(x\\le1\\) or \\(x>\\dfrac{5}{2}\\)",
+            "\\(x\\ge1\\)",
+            "\\(1<x\\le\\dfrac{5}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -3527,6 +3581,102 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the range of the function \\(\\dfrac{1}{x^2+1}\\)",
+          "hint": "Look at the smallest value of the denominator.",
+          "steps": [
+            {
+              "explain": "The denominator is at least \\(1\\).",
+              "work": "\\(x^2+1\\ge1\\)"
+            },
+            {
+              "explain": "So the function is at most \\(1\\), reached at \\(x=0\\).",
+              "work": "\\(y(0)=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"130.0\" x2=\"336.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"342.0,130.0 335.0,132.8 335.0,127.2\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"157.0\" x2=\"180.0\" y2=\"18.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"180.0,13.0 182.8,20.0 177.2,20.0\" fill=\"#1e293b\"/><text x=\"350.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"27.0,122.8 28.0,122.7 29.0,122.7 30.1,122.6 31.1,122.5 32.1,122.4 33.1,122.3 34.1,122.2 35.2,122.1 36.2,122.0 37.2,121.9 38.2,121.8 39.2,121.7 40.3,121.5 41.3,121.4 42.3,121.3 43.3,121.2 44.3,121.1 45.4,121.0 46.4,120.8 47.4,120.7 48.4,120.6 49.4,120.4 50.5,120.3 51.5,120.2 52.5,120.0 53.5,119.9 54.5,119.7 55.6,119.6 56.6,119.4 57.6,119.3 58.6,119.1 59.6,119.0 60.7,118.8 61.7,118.6 62.7,118.5 63.7,118.3 64.7,118.1 65.8,117.9 66.8,117.7 67.8,117.5 68.8,117.3 69.8,117.1 70.9,116.9 71.9,116.7 72.9,116.5 73.9,116.3 74.9,116.0 76.0,115.8 77.0,115.6 78.0,115.3 79.0,115.1 80.0,114.8 81.1,114.6 82.1,114.3 83.1,114.0 84.1,113.8 85.1,113.5 86.2,113.2 87.2,112.9 88.2,112.6 89.2,112.2 90.2,111.9 91.3,111.6 92.3,111.2 93.3,110.9 94.3,110.5 95.3,110.2 96.4,109.8 97.4,109.4 98.4,109.0 99.4,108.6 100.4,108.2 101.5,107.8 102.5,107.3 103.5,106.9 104.5,106.4 105.5,105.9 106.6,105.4 107.6,104.9 108.6,104.4 109.6,103.9 110.6,103.3 111.7,102.8 112.7,102.2 113.7,101.6 114.7,101.0 115.7,100.4 116.8,99.7 117.8,99.1 118.8,98.4 119.8,97.7 120.8,97.0 121.9,96.3 122.9,95.5 123.9,94.8 124.9,94.0 125.9,93.2 127.0,92.3 128.0,91.5 129.0,90.6 130.0,89.7 131.0,88.8 132.1,87.8 133.1,86.9 134.1,85.9 135.1,84.9 136.1,83.8 137.2,82.8 138.2,81.7 139.2,80.6 140.2,79.5 141.2,78.3 142.3,77.2 143.3,76.0 144.3,74.8 145.3,73.5 146.3,72.3 147.4,71.0 148.4,69.7 149.4,68.5 150.4,67.2 151.4,65.8 152.5,64.5 153.5,63.2 154.5,61.9 155.5,60.6 156.5,59.2 157.6,57.9 158.6,56.6 159.6,55.3 160.6,54.1 161.6,52.8 162.7,51.6 163.7,50.5 164.7,49.3 165.7,48.2 166.7,47.2 167.8,46.2 168.8,45.3 169.8,44.4 170.8,43.6 171.8,42.9 172.9,42.2 173.9,41.6 174.9,41.1 175.9,40.7 176.9,40.4 178.0,40.2 179.0,40.0 180.0,40.0 181.0,40.0 182.0,40.2 183.1,40.4 184.1,40.7 185.1,41.1 186.1,41.6 187.1,42.2 188.2,42.9 189.2,43.6 190.2,44.4 191.2,45.3 192.2,46.2 193.3,47.2 194.3,48.2 195.3,49.3 196.3,50.5 197.3,51.6 198.4,52.8 199.4,54.1 200.4,55.3 201.4,56.6 202.4,57.9 203.5,59.2 204.5,60.6 205.5,61.9 206.5,63.2 207.5,64.5 208.6,65.8 209.6,67.2 210.6,68.5 211.6,69.7 212.6,71.0 213.7,72.3 214.7,73.5 215.7,74.8 216.7,76.0 217.7,77.2 218.8,78.3 219.8,79.5 220.8,80.6 221.8,81.7 222.8,82.8 223.9,83.8 224.9,84.9 225.9,85.9 226.9,86.9 227.9,87.8 229.0,88.8 230.0,89.7 231.0,90.6 232.0,91.5 233.0,92.3 234.1,93.2 235.1,94.0 236.1,94.8 237.1,95.5 238.1,96.3 239.2,97.0 240.2,97.7 241.2,98.4 242.2,99.1 243.2,99.7 244.3,100.4 245.3,101.0 246.3,101.6 247.3,102.2 248.3,102.8 249.4,103.3 250.4,103.9 251.4,104.4 252.4,104.9 253.4,105.4 254.5,105.9 255.5,106.4 256.5,106.9 257.5,107.3 258.5,107.8 259.6,108.2 260.6,108.6 261.6,109.0 262.6,109.4 263.6,109.8 264.7,110.2 265.7,110.5 266.7,110.9 267.7,111.2 268.7,111.6 269.8,111.9 270.8,112.2 271.8,112.6 272.8,112.9 273.8,113.2 274.9,113.5 275.9,113.8 276.9,114.0 277.9,114.3 278.9,114.6 280.0,114.8 281.0,115.1 282.0,115.3 283.0,115.6 284.0,115.8 285.1,116.0 286.1,116.3 287.1,116.5 288.1,116.7 289.1,116.9 290.2,117.1 291.2,117.3 292.2,117.5 293.2,117.7 294.2,117.9 295.3,118.1 296.3,118.3 297.3,118.5 298.3,118.6 299.3,118.8 300.4,119.0 301.4,119.1 302.4,119.3 303.4,119.4 304.4,119.6 305.5,119.7 306.5,119.9 307.5,120.0 308.5,120.2 309.5,120.3 310.6,120.4 311.6,120.6 312.6,120.7 313.6,120.8 314.6,121.0 315.7,121.1 316.7,121.2 317.7,121.3 318.7,121.4 319.7,121.5 320.8,121.7 321.8,121.8 322.8,121.9 323.8,122.0 324.8,122.1 325.9,122.2 326.9,122.3 327.9,122.4 328.9,122.5 329.9,122.6 331.0,122.7 332.0,122.7 333.0,122.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"208.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 1)</text><line x1=\"180.0\" y1=\"130.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "It is always positive and approaches \\(0\\) but never equals it.",
+              "work": "\\(0<y\\le1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B allow negative values; D includes \\(0\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Positive, at most one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\infty,\\infty)\\)",
+            "\\((-\\infty,1]\\)",
+            "\\((0,1]\\)",
+            "\\([0,1]\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "shore2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A curve has an asymptote at \\(x=\\dfrac{\\pi}{3}\\). Which of the following could be the equation of the curve?",
+          "hint": "Substitute the value of x into each angle and see which function is undefined.",
+          "steps": [
+            {
+              "explain": "Cotangent is undefined when its angle is a multiple of \\(\\pi\\).",
+              "work": "\\(\\cot u=\\dfrac{\\cos u}{\\sin u}\\)"
+            },
+            {
+              "explain": "At \\(x=\\dfrac{\\pi}{3}\\) the angle in C is \\(0\\).",
+              "work": "\\(\\sin0=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 240\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"120.0\" x2=\"344.4\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,120.0 343.0,122.8 343.0,117.2\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"232.0\" x2=\"100.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"100.0,8.0 102.8,15.0 97.2,15.0\" fill=\"#1e293b\"/><text x=\"358.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"90.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"152.4\" y1=\"232.0\" x2=\"152.4\" y2=\"8.0\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"50.0,105.6 50.8,106.1 51.5,106.6 52.3,107.1 53.0,107.6 53.8,108.1 54.5,108.6 55.3,109.1 56.0,109.6 56.8,110.1 57.5,110.5 58.3,111.0 59.0,111.5 59.8,111.9 60.5,112.4 61.3,112.8 62.0,113.3 62.8,113.7 63.6,114.2 64.3,114.6 65.1,115.0 65.8,115.5 66.6,115.9 67.3,116.3 68.1,116.8 68.8,117.2 69.6,117.6 70.3,118.0 71.1,118.5 71.8,118.9 72.6,119.3 73.3,119.7 74.1,120.2 74.8,120.6 75.6,121.0 76.4,121.4 77.1,121.8 77.9,122.3 78.6,122.7 79.4,123.1 80.1,123.5 80.9,124.0 81.6,124.4 82.4,124.8 83.1,125.3 83.9,125.7 84.6,126.2 85.4,126.6 86.1,127.0 86.9,127.5 87.6,127.9 88.4,128.4 89.2,128.9 89.9,129.3 90.7,129.8 91.4,130.3 92.2,130.8 92.9,131.2 93.7,131.7 94.4,132.2 95.2,132.7 95.9,133.3 96.7,133.8 97.4,134.3 98.2,134.8 98.9,135.4 99.7,135.9 100.5,136.5 101.2,137.1 102.0,137.7 102.7,138.3 103.5,138.9 104.2,139.5 105.0,140.1 105.7,140.8 106.5,141.4 107.2,142.1 108.0,142.8 108.7,143.5 109.5,144.2 110.2,145.0 111.0,145.7 111.7,146.5 112.5,147.3 113.3,148.2 114.0,149.0 114.8,149.9 115.5,150.9 116.3,151.8 117.0,152.8 117.8,153.8 118.5,154.9 119.3,156.0 120.0,157.1 120.8,158.3 121.5,159.5 122.3,160.8 123.0,162.1 123.8,163.6 124.5,165.0 125.3,166.6 126.1,168.2 126.8,169.9 127.6,171.7 128.3,173.7 129.1,175.7 129.8,177.8 130.6,180.1 131.3,182.6 132.1,185.2 132.8,188.0 133.6,191.0 134.3,194.3 135.1,197.8 135.8,201.7 136.6,205.8 137.3,210.4 138.1,215.5 138.9,221.1 139.6,227.4 140.4,232.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"164.4,8.0 165.5,15.7 166.6,24.2 167.7,31.5 168.8,37.9 169.9,43.5 171.0,48.5 172.1,52.9 173.2,56.9 174.3,60.5 175.4,63.7 176.6,66.7 177.7,69.5 178.8,72.0 179.9,74.4 181.0,76.6 182.1,78.6 183.2,80.5 184.3,82.3 185.4,84.0 186.5,85.6 187.6,87.1 188.8,88.6 189.9,90.0 191.0,91.3 192.1,92.5 193.2,93.7 194.3,94.8 195.4,95.9 196.5,97.0 197.6,98.0 198.7,99.0 199.8,100.0 201.0,100.9 202.1,101.8 203.2,102.7 204.3,103.5 205.4,104.3 206.5,105.1 207.6,105.9 208.7,106.7 209.8,107.4 210.9,108.2 212.0,108.9 213.2,109.6 214.3,110.3 215.4,111.0 216.5,111.7 217.6,112.4 218.7,113.0 219.8,113.7 220.9,114.3 222.0,115.0 223.1,115.6 224.2,116.3 225.4,116.9 226.5,117.5 227.6,118.1 228.7,118.8 229.8,119.4 230.9,120.0 232.0,120.6 233.1,121.2 234.2,121.9 235.3,122.5 236.4,123.1 237.6,123.7 238.7,124.4 239.8,125.0 240.9,125.7 242.0,126.3 243.1,127.0 244.2,127.6 245.3,128.3 246.4,129.0 247.5,129.7 248.6,130.4 249.8,131.1 250.9,131.8 252.0,132.6 253.1,133.3 254.2,134.1 255.3,134.9 256.4,135.7 257.5,136.5 258.6,137.3 259.7,138.2 260.8,139.1 262.0,140.0 263.1,141.0 264.2,142.0 265.3,143.0 266.4,144.1 267.5,145.2 268.6,146.3 269.7,147.5 270.8,148.7 271.9,150.0 273.0,151.4 274.2,152.9 275.3,154.4 276.4,156.0 277.5,157.7 278.6,159.5 279.7,161.4 280.8,163.4 281.9,165.6 283.0,168.0 284.1,170.5 285.2,173.3 286.3,176.3 287.5,179.5 288.6,183.1 289.7,187.1 290.8,191.5 291.9,196.5 293.0,202.1 294.1,208.5 295.2,215.8 296.3,224.3 297.4,232.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"321.4,8.0 321.6,8.0 321.7,8.6 321.9,10.0 322.1,11.4 322.2,12.8 322.4,14.1 322.5,15.4 322.7,16.7 322.8,18.0 323.0,19.2 323.1,20.4 323.3,21.6 323.5,22.7 323.6,23.8 323.8,24.9 323.9,26.0 324.1,27.0 324.2,28.1 324.4,29.1 324.5,30.1 324.7,31.0 324.8,32.0 325.0,32.9 325.2,33.8 325.3,34.7 325.5,35.6 325.6,36.5 325.8,37.3 325.9,38.2 326.1,39.0 326.2,39.8 326.4,40.6 326.5,41.4 326.7,42.1 326.9,42.9 327.0,43.6 327.2,44.3 327.3,45.1 327.5,45.8 327.6,46.4 327.8,47.1 327.9,47.8 328.1,48.5 328.2,49.1 328.4,49.7 328.6,50.4 328.7,51.0 328.9,51.6 329.0,52.2 329.2,52.8 329.3,53.4 329.5,53.9 329.6,54.5 329.8,55.1 329.9,55.6 330.1,56.1 330.3,56.7 330.4,57.2 330.6,57.7 330.7,58.2 330.9,58.7 331.0,59.2 331.2,59.7 331.3,60.2 331.5,60.7 331.6,61.2 331.8,61.6 332.0,62.1 332.1,62.5 332.3,63.0 332.4,63.4 332.6,63.9 332.7,64.3 332.9,64.7 333.0,65.2 333.2,65.6 333.3,66.0 333.5,66.4 333.7,66.8 333.8,67.2 334.0,67.6 334.1,68.0 334.3,68.3 334.4,68.7 334.6,69.1 334.7,69.5 334.9,69.8 335.1,70.2 335.2,70.6 335.4,70.9 335.5,71.3 335.7,71.6 335.8,72.0 336.0,72.3 336.1,72.6 336.3,73.0 336.4,73.3 336.6,73.6 336.8,73.9 336.9,74.3 337.1,74.6 337.2,74.9 337.4,75.2 337.5,75.5 337.7,75.8 337.8,76.1 338.0,76.4 338.1,76.7 338.3,77.0 338.5,77.3 338.6,77.6 338.8,77.9 338.9,78.1 339.1,78.4 339.2,78.7 339.4,79.0 339.5,79.2 339.7,79.5 339.8,79.8 340.0,80.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"182.4\" y=\"20.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"186.0\" y=\"22.0\" text-anchor=\"end\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = </text><text x=\"192.4\" y=\"15.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"189.0\" y1=\"18.4\" x2=\"195.7\" y2=\"18.4\" stroke=\"#7c3aed\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"192.4\" y=\"30.6\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has angle \\(0\\) where secant equals \\(1\\); B and D have angle \\(\\dfrac{2\\pi}{3}\\), where both are defined."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "asymptote",
+              "note": "Where is it undefined?"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\sec\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(y=\\sec\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(y=\\cot\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(y=\\mathrm{cosec}\\left(x+\\dfrac{\\pi}{3}\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     },

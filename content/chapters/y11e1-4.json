@@ -2189,6 +2189,57 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-e1-q11f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values of \\(m\\) is the polynomial \\(x^2-(m+2)x+2(m+2)\\) positive for all \\(x\\)",
+          "hint": "A positive quadratic has no real roots.",
+          "steps": [
+            {
+              "explain": "Leading coefficient is positive, so we need a negative discriminant.",
+              "work": "\\(\\Delta<0\\)"
+            },
+            {
+              "explain": "Discriminant.",
+              "work": "\\((m+2)^2-8(m+2)<0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((m+2)(m-6)<0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(-2<m<6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is where there are two roots; D includes a repeated root, where it is zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "positive for all",
+              "note": "\\(\\Delta<0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2<m<6\\)",
+            "\\(m<-2\\) or \\(m>6\\)",
+            "\\(-6<m<2\\)",
+            "\\(-2\\le m\\le6\\)"
+          ],
+          "answer": 0
         }
       ]
     },

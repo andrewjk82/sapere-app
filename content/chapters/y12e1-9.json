@@ -3902,6 +3902,53 @@
             "\\(2\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2022-e1-q12e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The vectors \\(\\vec{u}=\\begin{pmatrix}a\\\\ 3\\end{pmatrix}\\) and \\(\\vec{v}=\\begin{pmatrix}2\\\\ 7\\end{pmatrix}\\) are parallel. Find the value of \\(a\\)",
+          "hint": "Parallel vectors are multiples of each other.",
+          "steps": [
+            {
+              "explain": "Parallel.",
+              "work": "\\(\\vec{u}=k\\vec{v}\\)"
+            },
+            {
+              "explain": "Second component.",
+              "work": "\\(3=7k\\Rightarrow k=\\dfrac{3}{7}\\)"
+            },
+            {
+              "explain": "First component.",
+              "work": "\\(a=2k=\\dfrac{6}{7}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(-\\dfrac{21}{2}\\) is the perpendicular case."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallel",
+              "note": "One is a multiple of the other."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{6}{7}\\)",
+            "\\(\\dfrac{7}{6}\\)",
+            "\\(-\\dfrac{21}{2}\\)",
+            "\\(\\dfrac{21}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7184,6 +7231,114 @@
             "\\(p=8,\\ q=-16\\) or \\(p=16,\\ q=8\\)",
             "\\(p=16,\\ q=8\\) only",
             "\\(p=6+2\\sqrt7,\\ q=2-6\\sqrt7\\) or \\(p=6-2\\sqrt7,\\ q=2+6\\sqrt7\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "shore2022-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the angle between the vectors \\(\\vec{a}=\\begin{pmatrix}3\\\\ 4\\end{pmatrix}\\) and \\(\\vec{b}=\\begin{pmatrix}-1\\\\ 2\\end{pmatrix}\\)",
+          "hint": "Use the dot product formula for the cosine of the angle.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(\\vec{a}\\cdot\\vec{b}=(3)(-1)+(4)(2)=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"46.0\" y1=\"190.0\" x2=\"232.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"238.0,190.0 231.0,192.8 231.0,187.2\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"206.0\" x2=\"110.0\" y2=\"35.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,30.0 112.8,37.0 107.2,37.0\" fill=\"#1e293b\"/><text x=\"246.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"110.0\" y1=\"190.0\" x2=\"201.7\" y2=\"67.8\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"206.0,62.0 203.5,71.4 197.7,67.0\" fill=\"#2563eb\"/><line x1=\"110.0\" y1=\"190.0\" x2=\"81.2\" y2=\"132.4\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"78.0,126.0 85.2,132.4 78.8,135.7\" fill=\"#16a34a\"/><text x=\"218.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"66.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(|\\vec{a}|=5,\\qquad|\\vec{b}|=\\sqrt5\\)"
+            },
+            {
+              "explain": "Cosine.",
+              "work": "\\(\\cos\\theta=\\dfrac{5}{5\\sqrt5}=\\dfrac{1}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(\\theta\\approx63^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"46.0\" y1=\"190.0\" x2=\"232.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"238.0,190.0 231.0,192.8 231.0,187.2\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"206.0\" x2=\"110.0\" y2=\"35.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,30.0 112.8,37.0 107.2,37.0\" fill=\"#1e293b\"/><text x=\"246.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"110.0\" y1=\"190.0\" x2=\"201.7\" y2=\"67.8\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"206.0,62.0 203.5,71.4 197.7,67.0\" fill=\"#2563eb\"/><line x1=\"110.0\" y1=\"190.0\" x2=\"81.2\" y2=\"132.4\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"78.0,126.0 85.2,132.4 78.8,135.7\" fill=\"#16a34a\"/><text x=\"218.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"66.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><polyline points=\"128.0,166.0 127.1,165.4 126.2,164.7 125.2,164.2 124.3,163.6 123.3,163.1 122.3,162.6 121.3,162.2 120.2,161.8 119.2,161.4 118.1,161.1 117.1,160.8 116.0,160.6 114.9,160.4 113.8,160.2 112.7,160.1 111.6,160.0 110.5,160.0 109.4,160.0 108.3,160.0 107.2,160.1 106.1,160.3 105.0,160.4 103.9,160.6 102.8,160.9 101.7,161.2 100.7,161.5 99.6,161.8 98.6,162.3 97.6,162.7 96.6,163.2\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(117^\\circ\\) comes from a wrong sign in the dot product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(10^\\circ\\)",
+            "\\(63^\\circ\\)",
+            "\\(140^\\circ\\)",
+            "\\(117^\\circ\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "shore2022-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values of \\(m\\) are the distinct vectors \\(\\begin{pmatrix}m\\\\ 2m+6\\end{pmatrix}\\) and \\(\\begin{pmatrix}m+1\\\\ -1\\end{pmatrix}\\) perpendicular?",
+          "hint": "Perpendicular vectors have zero dot product.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(m(m+1)-(2m+6)=0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(m^2-m-6=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((m-3)(m+2)=0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(m=3,\\ -2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These do not make the dot product zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=3\\) or \\(m=-2\\)",
+            "\\(m=-3\\) or \\(m=2\\)",
+            "\\(m=3\\) only",
+            "\\(m=6\\) or \\(m=-1\\)"
           ],
           "answer": 0
         }

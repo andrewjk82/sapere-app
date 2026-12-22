@@ -1076,6 +1076,57 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-e1-q11g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the expansion \\((2x-p)^9\\). The coefficient of \\(x^6\\) is \\(-344064\\).\nFind the value of \\(p\\)",
+          "hint": "Write the term containing that power.",
+          "steps": [
+            {
+              "explain": "Term in \\(x^6\\).",
+              "work": "\\(\\dbinom{9}{6}(2x)^6(-p)^3\\)"
+            },
+            {
+              "explain": "Coefficient.",
+              "work": "\\(84\\times64\\times(-p^3)=-5376p^3\\)"
+            },
+            {
+              "explain": "Equate.",
+              "work": "\\(-5376p^3=-344064\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p^3=64\\Rightarrow p=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These do not give this coefficient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient of \\(x^6\\)",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(-4\\)",
+            "\\(8\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7120,6 +7171,100 @@
           },
           "answer": "Both equal \\(\\dfrac{n!}{r!(n-r)!}\\).",
           "manual": true
+        },
+        {
+          "id": "shore2022-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In a Mathematics class a teacher can award one of 4 grades, A, B, C or D to each student.\nWhat is the minimum number of students required so that at least 8 students are guaranteed to receive the same grade?",
+          "hint": "Think of the worst case before the eighth student of one grade appears.",
+          "steps": [
+            {
+              "explain": "Worst case: each grade is given to \\(7\\) students.",
+              "work": "\\(4\\times7=28\\)"
+            },
+            {
+              "explain": "One more student must give some grade an eighth.",
+              "work": "\\(28+1=29\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(28\\) may give only \\(7\\) per grade; \\(32\\) and \\(33\\) are not the minimum."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimum",
+              "note": "Pigeonhole principle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(28\\)",
+            "\\(29\\)",
+            "\\(32\\)",
+            "\\(33\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "shore2022-e1-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A mixed volleyball team of eight players is selected from ten males and nine females\nIn how many ways can this be done if the team must have at least 2 female players",
+          "hint": "Count all teams, then remove the ones with too few females.",
+          "steps": [
+            {
+              "explain": "All teams.",
+              "work": "\\(\\dbinom{19}{8}=75\\,582\\)"
+            },
+            {
+              "explain": "No females.",
+              "work": "\\(\\dbinom{10}{8}=45\\)"
+            },
+            {
+              "explain": "Exactly one female.",
+              "work": "\\(\\dbinom{9}{1}\\dbinom{10}{7}=1080\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(75\\,582-45-1080=74\\,457\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These remove only one of the two cases or none."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least 2",
+              "note": "Use the complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(74\\,457\\)",
+            "\\(75\\,582\\)",
+            "\\(74\\,502\\)",
+            "\\(75\\,537\\)"
+          ],
+          "answer": 0
         }
       ]
     },

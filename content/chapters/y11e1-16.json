@@ -4026,6 +4026,111 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following equal to \\(\\cos\\theta\\)",
+          "hint": "Simplify each option using trigonometric identities.",
+          "steps": [
+            {
+              "explain": "Write tangent as sine over cosine.",
+              "work": "\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{\\sin\\theta}{\\tan\\theta}=\\sin\\theta\\times\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(=\\cos\\theta\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A equals \\(-\\cos\\theta\\); B would be \\(2\\cos^2\\dfrac{\\theta}{2}-1\\); C equals \\(-\\cos2\\theta\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Test each identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^2\\dfrac{\\theta}{2}-\\cos^2\\dfrac{\\theta}{2}\\)",
+            "\\(2\\cos^2\\dfrac{\\theta}{2}+1\\)",
+            "\\(1-2\\cos^2\\theta\\)",
+            "\\(\\dfrac{\\sin\\theta}{\\tan\\theta}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "shore2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(\\sin\\theta=\\dfrac{3}{4}\\) and \\(\\dfrac{\\pi}{2}\\le\\theta\\le\\pi\\) determine the exact value of \\(\\tan2\\theta\\)",
+          "hint": "Find tangent with a right triangle, watching the quadrant.",
+          "steps": [
+            {
+              "explain": "Reference triangle: opposite \\(3\\), hypotenuse \\(4\\).",
+              "work": "\\(\\text{adjacent}=\\sqrt{16-9}=\\sqrt7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 185\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"150.0\" x2=\"148.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"150.0\" x2=\"148.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"148.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"148.0,150.0 137.0,150.0 137.0,139.0 148.0,139.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"56.0,150.0 56.0,149.3 56.0,148.7 55.9,148.0 55.9,147.3 55.8,146.7 55.7,146.0 55.6,145.4 55.5,144.7 55.3,144.1 55.2,143.4 55.0,142.8 54.8,142.1 54.6,141.5 54.3,140.9 54.1,140.3 53.8,139.6 53.6,139.0 53.3,138.4 53.0,137.8 52.7,137.3 52.3,136.7 52.0,136.1 51.6,135.6 51.2,135.0 50.9,134.5 50.5,133.9 50.0,133.4 49.6,132.9 49.2,132.4 48.7,131.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"89.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√7</text><text x=\"164.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"78.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "Second quadrant, so tangent is negative.",
+              "work": "\\(\\tan\\theta=-\\dfrac{3}{\\sqrt7}\\)"
+            },
+            {
+              "explain": "Double angle.",
+              "work": "\\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{-\\dfrac{6}{\\sqrt7}}{1-\\dfrac{9}{7}}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(3\\sqrt7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have the wrong sign or are \\(\\sin2\\theta\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Check the quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\sqrt7\\)",
+            "\\(-3\\sqrt7\\)",
+            "\\(\\dfrac{3\\sqrt7}{8}\\)",
+            "\\(-\\dfrac{3\\sqrt7}{8}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9523,6 +9628,121 @@
             "school": "The Scots College",
             "grade": "12",
             "number": "11c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2022-e1-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(\\sqrt3\\cos x+\\sin x\\).",
+          "parts": [
+            {
+              "id": "shore2022-e1-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Express \\(\\sqrt3\\cos x+\\sin x\\) in the form \\(R\\cos(x-\\alpha)\\) where \\(R>0\\) and \\(\\alpha\\) is acute.",
+              "hint": "Expand the target form and compare.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(R\\cos x\\cos\\alpha+R\\sin x\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(R\\cos\\alpha=\\sqrt3,\\quad R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(R=2,\\quad\\alpha=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These have wrong \\(R\\) or \\(\\alpha\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "form",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos\\left(x-\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(2\\cos\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(\\sqrt2\\cos\\left(x-\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(4\\cos\\left(x-\\dfrac{\\pi}{6}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2022-e1-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence solve \\(\\sqrt3\\cos x+\\sin x=1\\) for \\(0\\le x\\le2\\pi\\).",
+              "hint": "Use part (i) and look at the range of the angle.",
+              "steps": [
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\cos\\left(x-\\dfrac{\\pi}{6}\\right)=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Range.",
+                  "work": "\\(-\\dfrac{\\pi}{6}\\le x-\\dfrac{\\pi}{6}\\le\\dfrac{11\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Solutions.",
+                  "work": "\\(x-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{11\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These do not satisfy the equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{11\\pi}{6}\\)",
+                "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{5\\pi}{6}\\)",
+                "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{3\\pi}{2}\\)",
+                "\\(x=\\dfrac{\\pi}{2}\\) only"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "13b",
             "origin": "teacher"
           }
         }

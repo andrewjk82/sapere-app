@@ -1029,6 +1029,60 @@
           },
           "answer": "\\(n=1\\): both sides \\(1\\). Adding \\((2k+1)2^k\\) to \\(3+2^k(2k-3)\\) gives \\(3+2^{k+1}(2k-1)\\). The printed third term should read \\(5\\times4\\).",
           "manual": true
+        },
+        {
+          "id": "shore2022-e1-q13c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the process of Mathematical induction to prove\n\\(2\\times1!+5\\times2!+10\\times3!+\\ldots+(n^2+1)n!=n(n+1)!\\) for all positive integers \\(n\\).",
+          "hint": "Add the next term to the assumption and take out a common factorial.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(\\text{LHS}=2\\times1!=2,\\quad\\text{RHS}=1\\times2!=2\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(S_k=k(k+1)!\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}=k(k+1)!+\\left((k+1)^2+1\\right)(k+1)!\\)"
+            },
+            {
+              "explain": "Factor out \\((k+1)!\\).",
+              "work": "\\(=(k+1)!\\,(k^2+3k+2)\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(=(k+1)!\\,(k+1)(k+2)\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(S_{k+1}=(k+1)(k+2)!\\)"
+            },
+            {
+              "explain": "Hence true for all positive integers \\(n\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Mathematical induction",
+              "note": "Use factorials."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore School 2022 HSC Trial Examination Mathematics Extension 1",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(2=1\\cdot2!\\). Adding \\(((k+1)^2+1)(k+1)!\\) to \\(k(k+1)!\\) gives \\((k+1)(k+2)!\\).",
+          "manual": true
         }
       ]
     },
