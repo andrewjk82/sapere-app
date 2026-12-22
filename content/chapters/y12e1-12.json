@@ -1846,6 +1846,100 @@
             "\\(-\\sin y\\tan y\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "northsydneyboys2020-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(x\\sin^{-1}3x\\) ?",
+          "hint": "It is a product of two functions.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\((uv)'=u'v+uv',\\quad u=x,\\ v=\\sin^{-1}3x\\)"
+            },
+            {
+              "explain": "Chain rule for \\(v\\).",
+              "work": "\\(v'=\\dfrac{3}{\\sqrt{1-9x^2}}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\sin^{-1}3x+\\dfrac{3x}{\\sqrt{1-9x^2}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others forget the factor \\(3\\) or the first term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Product and chain rules."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}3x+\\dfrac{3x}{\\sqrt{1-9x^2}}\\)",
+            "\\(\\sin^{-1}3x+\\dfrac{x}{\\sqrt{1-9x^2}}\\)",
+            "\\(\\dfrac{x}{\\sqrt{1-9x^2}}\\)",
+            "\\(\\dfrac{3x}{\\sqrt{1-9x^2}}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2020-e1-q12d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{1+4t^2}\\,dt\\)",
+          "hint": "Write it in the standard inverse tangent form.",
+          "steps": [
+            {
+              "explain": "Factor out \\(4\\).",
+              "work": "\\(\\dfrac{1}{4}\\int\\dfrac{dt}{\\dfrac{1}{4}+t^2}\\)"
+            },
+            {
+              "explain": "Standard integral with \\(a=\\dfrac{1}{2}\\).",
+              "work": "\\(\\dfrac{1}{4}\\times2\\tan^{-1}2t\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}2t+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others mishandle the constant in the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Inverse tangent form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\tan^{-1}2t+C\\)",
+            "\\(\\tan^{-1}2t+C\\)",
+            "\\(2\\tan^{-1}2t+C\\)",
+            "\\(\\dfrac{1}{4}\\tan^{-1}\\dfrac{t}{2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -3874,6 +3968,61 @@
             "\\(\\dfrac{2}{3}(x+3)^{\\frac{3}{2}}-3\\sqrt{x+3}+C\\)",
             "\\(\\dfrac{3}{2}(x+3)^{\\frac{3}{2}}-6\\sqrt{x+3}+C\\)",
             "\\(\\dfrac{2}{3}(x+3)^{\\frac{3}{2}}+6\\sqrt{x+3}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2020-e1-q12e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^3\\dfrac{(x^2+2x)}{\\sqrt{1+x}}\\,dx\\) using \\(u^2=1+x\\)",
+          "hint": "Note that \\(x^2+2x=(x+1)^2-1\\).",
+          "steps": [
+            {
+              "explain": "Substitution.",
+              "work": "\\(u^2=1+x,\\quad dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Rewrite the numerator.",
+              "work": "\\(x^2+2x=(x+1)^2-1=u^4-1\\)"
+            },
+            {
+              "explain": "Change limits.",
+              "work": "\\(x=0:u=1,\\qquad x=3:u=2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int_1^2\\dfrac{u^4-1}{u}\\cdot2u\\,du=2\\int_1^2(u^4-1)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[\\dfrac{u^5}{5}-u\\right]_1^2=2\\left(\\dfrac{22}{5}+\\dfrac{4}{5}\\right)=\\dfrac{52}{5}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These drop the factor \\(2\\) or the \\(-1\\) term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "using \\(u^2=1+x\\)",
+              "note": "Change the limits too."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{52}{5}\\)",
+            "\\(\\dfrac{26}{5}\\)",
+            "\\(\\dfrac{62}{5}\\)",
+            "\\(\\dfrac{72}{5}\\)"
           ],
           "answer": 0
         }
@@ -6999,6 +7148,53 @@
             "\\(\\dfrac{1}{2}(\\cos5x+\\cos x)+c\\)",
             "\\(\\dfrac{1}{10}\\cos5x+\\dfrac{1}{2}\\cos x+c\\)",
             "\\(\\dfrac{1}{2}(\\sin5x+\\sin x)+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2020-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\pi}\\sin^2\\dfrac{x}{2}\\,dx\\)",
+          "hint": "Use a double angle identity to remove the square.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(\\sin^2\\dfrac{x}{2}=\\dfrac{1}{2}(1-\\cos x)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\big[x-\\sin x\\big]_0^{\\pi}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{2}(\\pi-0)=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose the \\(\\dfrac{1}{2}\\) or mis-evaluate \\(\\sin\\pi\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Use \\(\\cos x=1-2\\sin^2\\dfrac{x}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\pi\\)",
+            "\\(\\dfrac{\\pi}{2}-1\\)",
+            "\\(\\dfrac{\\pi}{2}+1\\)"
           ],
           "answer": 0
         }

@@ -434,6 +434,40 @@
             "\\(\\dbinom{2n}{0}+\\dbinom{2n}{1}+\\dbinom{2n}{2}+\\cdots+\\dbinom{2n}{2n}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2020-e1-q14a",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Show that \\(\\dbinom{n}{0}+\\dbinom{n}{1}+\\dbinom{n}{2}+\\ldots+\\dbinom{n}{n}=2^n\\)",
+          "hint": "Start from a binomial expansion and choose a value of \\(x\\).",
+          "steps": [
+            {
+              "explain": "Binomial theorem.",
+              "work": "\\((1+x)^n=\\dbinom{n}{0}+\\dbinom{n}{1}x+\\dbinom{n}{2}x^2+\\ldots+\\dbinom{n}{n}x^n\\)"
+            },
+            {
+              "explain": "Put \\(x=1\\).",
+              "work": "\\(2^n=\\dbinom{n}{0}+\\dbinom{n}{1}+\\ldots+\\dbinom{n}{n}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use \\((1+x)^n\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "Put \\(x=1\\) in \\((1+x)^n\\).",
+          "manual": true
         }
       ]
     }

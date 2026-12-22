@@ -2450,6 +2450,57 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The domain and range of \\(y=4\\cos^{-1}\\left(\\dfrac{3x}{2}\\right)\\) is",
+          "hint": "The input of inverse cosine lies from \\(-1\\) to \\(1\\).",
+          "steps": [
+            {
+              "explain": "Domain: restrict the input.",
+              "work": "\\(-1\\le\\dfrac{3x}{2}\\le1\\)"
+            },
+            {
+              "explain": "Multiply by \\(\\dfrac{2}{3}\\).",
+              "work": "\\(-\\dfrac{2}{3}\\le x\\le\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Inverse cosine lies from \\(0\\) to \\(\\pi\\).",
+              "work": "\\(0\\le\\cos^{-1}\\left(\\dfrac{3x}{2}\\right)\\le\\pi\\)"
+            },
+            {
+              "explain": "Multiply by \\(4\\).",
+              "work": "\\(0\\le y\\le4\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first uses the inverse sine range, the third divides by \\(4\\), and the last inverts the fraction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Do each separately."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "Domain: \\(-\\dfrac{2}{3}\\le x\\le\\dfrac{2}{3}\\); Range: \\(-2\\pi\\le y\\le2\\pi\\)",
+            "Domain: \\(-\\dfrac{2}{3}\\le x\\le\\dfrac{2}{3}\\); Range: \\(0\\le y\\le4\\pi\\)",
+            "Domain: \\(-\\dfrac{2}{3}\\le x\\le\\dfrac{2}{3}\\); Range: \\(0\\le y\\le\\dfrac{\\pi}{4}\\)",
+            "Domain: \\(-\\dfrac{3}{2}\\le x\\le\\dfrac{3}{2}\\); Range: \\(0\\le y\\le4\\pi\\)"
+          ],
+          "answer": 1
         }
       ]
     }

@@ -3620,6 +3620,57 @@
           },
           "answer": "\\(P'(x)=(x-\\alpha)\\left[2Q(x)+(x-\\alpha)Q'(x)\\right]\\), so \\(P'(\\alpha)=0\\).",
           "manual": true
+        },
+        {
+          "id": "northsydneyboys2020-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise and solve \\(2x^3+x^2-7x-6=0\\)",
+          "hint": "Try small integers to find one factor.",
+          "steps": [
+            {
+              "explain": "Test \\(x=-1\\).",
+              "work": "\\(P(-1)=-2+1+7-6=0\\)"
+            },
+            {
+              "explain": "Divide by \\(x+1\\).",
+              "work": "\\(P(x)=(x+1)(2x^2-x-6)\\)"
+            },
+            {
+              "explain": "Factorise the quadratic.",
+              "work": "\\(2x^2-x-6=(2x+3)(x-2)\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x=-1,\\ -\\dfrac{3}{2},\\ 2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have wrong signs or invert \\(\\dfrac{3}{2}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Factor theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-1,\\ -\\dfrac{3}{2},\\ 2\\)",
+            "\\(x=1,\\ \\dfrac{3}{2},\\ -2\\)",
+            "\\(x=-1,\\ \\dfrac{3}{2},\\ -2\\)",
+            "\\(x=-1,\\ -\\dfrac{2}{3},\\ 2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6504,6 +6555,57 @@
             "\\(-\\sqrt{10}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2020-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If two of the roots of \\(2x^3+bx^2+cx+8=0\\) are \\(-1\\) and \\(2\\), find the values of \\(b\\) and \\(c\\).",
+          "hint": "Use the product of the roots to find the third root.",
+          "steps": [
+            {
+              "explain": "Product of roots.",
+              "work": "\\((-1)(2)r=-\\dfrac{8}{2}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(r=2\\)"
+            },
+            {
+              "explain": "Sum of roots.",
+              "work": "\\(-1+2+2=-\\dfrac{b}{2}\\ \\Rightarrow\\ b=-6\\)"
+            },
+            {
+              "explain": "Sum in pairs.",
+              "work": "\\((-1)(2)+(-1)(2)+(2)(2)=\\dfrac{c}{2}\\ \\Rightarrow\\ c=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong sign or third root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two of the roots",
+              "note": "Find the third."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(b=-1,\\ c=2\\)",
+            "\\(b=-6,\\ c=0\\)",
+            "\\(b=-6,\\ c=16\\)",
+            "\\(b=6,\\ c=0\\)"
+          ],
+          "answer": 1
         }
       ]
     }

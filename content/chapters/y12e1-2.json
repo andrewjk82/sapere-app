@@ -925,6 +925,56 @@
             "school": "Newcastle Grammar School",
             "number": "14a"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e1-q13d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by the Principle of Mathematical Induction for all integers \\(n\\ge1\\)\n\\(a+a^3+a^5+\\ldots+a^{2n-1}=\\dfrac{a(a^{2n}-1)}{(a+1)(a-1)}\\)",
+          "hint": "Add the next term to the assumed sum and use a common denominator.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(RHS=\\dfrac{a(a^2-1)}{a^2-1}=a=LHS\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(a+\\ldots+a^{2k-1}=\\dfrac{a(a^{2k}-1)}{a^2-1}\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(\\dfrac{a(a^{2k}-1)}{a^2-1}+a^{2k+1}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{a^{2k+1}-a+a^{2k+3}-a^{2k+1}}{a^2-1}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{a(a^{2k+2}-1)}{(a+1)(a-1)}\\)"
+            },
+            {
+              "explain": "This is the formula for \\(n=k+1\\), so it holds for all \\(n\\ge1\\) (with \\(a\\ne\\pm1\\)).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Base case, assumption, step."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "Base case gives \\(a\\); adding \\(a^{2k+1}\\) to the assumed sum gives \\(\\dfrac{a(a^{2k+2}-1)}{(a+1)(a-1)}\\).",
+          "manual": true
         }
       ]
     },

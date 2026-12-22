@@ -3697,6 +3697,106 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e1-q14ci",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A golf ball is hit at a velocity of \\(110\\) ms\\(^{-1}\\) at an angle \\(\\theta\\) to the horizontal.\nThe position vector \\(s(t)\\), from the starting point, of the ball after \\(t\\) seconds is given by\n\\(s=110t\\cos\\theta\\,\\underset{\\sim}{i}+(110t\\sin\\theta-4.9t^2)\\underset{\\sim}{j}\\)\n(i) Using gravity of \\(9.8\\) ms\\(^{-2}\\) show that the maximum horizontal range of the ball is \\(\\dfrac{12100\\sin2\\theta}{9.8}\\) metres.",
+          "hint": "The range is the value of \\(x\\) when the ball returns to the ground.",
+          "steps": [
+            {
+              "explain": "Set the height to zero.",
+              "work": "\\(t(110\\sin\\theta-4.9t)=0\\)"
+            },
+            {
+              "explain": "The non-zero time.",
+              "work": "\\(t=\\dfrac{110\\sin\\theta}{4.9}\\)"
+            },
+            {
+              "explain": "Substitute into \\(x\\).",
+              "work": "\\(x=110\\cos\\theta\\cdot\\dfrac{110\\sin\\theta}{4.9}=\\dfrac{12100\\sin\\theta\\cos\\theta}{4.9}\\)"
+            },
+            {
+              "explain": "Double angle.",
+              "work": "\\(x=\\dfrac{12100\\sin2\\theta}{9.8}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Set \\(y=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "14ci",
+            "origin": "teacher"
+          },
+          "answer": "\\(y=0\\) gives \\(t=\\dfrac{110\\sin\\theta}{4.9}\\); then \\(x=\\dfrac{12100\\sin2\\theta}{9.8}\\).",
+          "manual": true
+        },
+        {
+          "id": "northsydneyboys2020-e1-q14ciii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A golf ball is hit at a velocity of \\(110\\) ms\\(^{-1}\\) at an angle \\(\\theta\\) to the horizontal.\nThe position vector \\(s(t)\\), from the starting point, of the ball after \\(t\\) seconds is given by\n\\(s=110t\\cos\\theta\\,\\underset{\\sim}{i}+(110t\\sin\\theta-4.9t^2)\\underset{\\sim}{j}\\)\n(iii) The golfer aims accurately and hits the ball directly towards the green.\nAfter \\(3.4\\) seconds of flight, at a point \\(8\\) metres above the ground, the ball hits a low flying TV drone. If it had not hit the drone or any other obstacles, would the ball have landed on the green?",
+          "hint": "Use the height at \\(t=3.4\\) to find \\(\\theta\\), then the range.",
+          "steps": [
+            {
+              "explain": "Height at the drone.",
+              "work": "\\(8=110(3.4)\\sin\\theta-4.9(3.4)^2\\)"
+            },
+            {
+              "explain": "Solve for the sine.",
+              "work": "\\(\\sin\\theta=\\dfrac{8+56.644}{374}\\approx0.17285\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(\\theta\\approx9^\\circ57'\\)"
+            },
+            {
+              "explain": "Range.",
+              "work": "\\(x=\\dfrac{12100\\sin(19^\\circ54')}{9.8}\\approx420\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 205\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"170.0\" x2=\"440.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"170.0\" x2=\"390.0\" y2=\"170.0\" stroke=\"#16a34a\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"370.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">green: 400 m to 450 m</text><polyline points=\"30.0,170.0 34.2,165.4 38.4,161.0 42.6,156.7 46.8,152.5 51.0,148.4 55.2,144.4 59.4,140.5 63.6,136.8 67.8,133.2 72.0,129.7 76.2,126.3 80.4,123.0 84.7,119.8 88.9,116.7 93.1,113.8 97.3,111.0 101.5,108.3 105.7,105.7 109.9,103.2 114.1,100.8 118.3,98.6 122.5,96.5 126.7,94.4 130.9,92.5 135.1,90.8 139.3,89.1 143.5,87.5 147.7,86.1 151.9,84.8 156.1,83.6 160.3,82.5 164.5,81.5 168.7,80.6 172.9,79.9 177.1,79.2 181.3,78.7 185.5,78.3 189.7,78.0 194.0,77.8 198.2,77.8 202.4,77.8 206.6,78.0 210.8,78.3 215.0,78.7 219.2,79.2 223.4,79.9 227.6,80.6 231.8,81.5 236.0,82.5 240.2,83.6 244.4,84.8 248.6,86.1 252.8,87.5 257.0,89.1 261.2,90.8 265.4,92.5 269.6,94.4 273.8,96.5 278.0,98.6 282.2,100.8 286.4,103.2 290.6,105.7 294.8,108.3 299.0,111.0 303.3,113.8 307.5,116.7 311.7,119.8 315.9,123.0 320.1,126.3 324.3,129.7 328.5,133.2 332.7,136.8 336.9,140.5 341.1,144.4 345.3,148.4 349.5,152.5 353.7,156.7 357.9,161.0 362.1,165.4 366.3,170.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"324.7\" cy=\"130.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"328.7\" y=\"118.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">drone: t = 3.4 s, height 8 m</text><line x1=\"324.7\" y1=\"130.0\" x2=\"324.7\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"366.3\" cy=\"170.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"366.3\" y=\"156.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≈ 420 m</text><text x=\"30.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">tee</text></svg>"
+              }
+            },
+            {
+              "explain": "This is between \\(400\\) and \\(450\\).",
+              "work": "\\(400<420<450\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other distances come from using \\(110\\times3.4\\) or a wrong angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "would the ball have landed",
+              "note": "Compare the range with the green."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "14ciii",
+            "origin": "teacher"
+          },
+          "options": [
+            "Yes, it would have landed about \\(420\\) m away",
+            "No, it would have landed about \\(374\\) m away, short of the green",
+            "No, it would have landed about \\(469\\) m away, past the green",
+            "Yes, it would have landed about \\(448\\) m away"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4965,6 +5065,61 @@
           ],
           "answer": 0,
           "solution": "\\(8^{\\circ}37'<\\theta<9^{\\circ}44'\\) or \\(80^{\\circ}16'<\\theta<81^{\\circ}23'\\)"
+        },
+        {
+          "id": "northsydneyboys2020-e1-q14cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A golf ball is hit at a velocity of \\(110\\) ms\\(^{-1}\\) at an angle \\(\\theta\\) to the horizontal.\nThe position vector \\(s(t)\\), from the starting point, of the ball after \\(t\\) seconds is given by\n\\(s=110t\\cos\\theta\\,\\underset{\\sim}{i}+(110t\\sin\\theta-4.9t^2)\\underset{\\sim}{j}\\)\n(ii) To ensure that the ball lands on the green, it must travel between \\(400\\) and \\(450\\) metres.\nWhat values of \\(\\theta\\), correct to the nearest minute, would allow this to happen?",
+          "hint": "Solve the range inequality for \\(\\sin2\\theta\\); remember that sine is positive in two quadrants.",
+          "steps": [
+            {
+              "explain": "Inequality.",
+              "work": "\\(400\\le\\dfrac{12100\\sin2\\theta}{9.8}\\le450\\)"
+            },
+            {
+              "explain": "Isolate the sine.",
+              "work": "\\(0.3240\\le\\sin2\\theta\\le0.3645\\)"
+            },
+            {
+              "explain": "Acute solutions for \\(2\\theta\\).",
+              "work": "\\(18^\\circ54'\\le2\\theta\\le21^\\circ22'\\)"
+            },
+            {
+              "explain": "Obtuse solutions for \\(2\\theta\\).",
+              "work": "\\(158^\\circ38'\\le2\\theta\\le161^\\circ6'\\)"
+            },
+            {
+              "explain": "Halve both.",
+              "work": "\\(9^\\circ27'\\le\\theta\\le10^\\circ41'\\quad\\text{or}\\quad79^\\circ19'\\le\\theta\\le80^\\circ33'\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others include angles that overshoot the green, or give \\(2\\theta\\) instead of \\(\\theta\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "between \\(400\\) and \\(450\\)",
+              "note": "Both a flat and a high shot."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "14cii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(9^\\circ27'\\le\\theta\\le10^\\circ41'\\) or \\(79^\\circ19'\\le\\theta\\le80^\\circ33'\\)",
+            "\\(9^\\circ27'\\le\\theta\\le80^\\circ33'\\)",
+            "\\(18^\\circ54'\\le\\theta\\le21^\\circ22'\\)",
+            "\\(10^\\circ41'\\le\\theta\\le79^\\circ19'\\)"
+          ],
+          "answer": 0
         }
       ]
     }

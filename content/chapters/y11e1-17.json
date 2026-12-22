@@ -684,6 +684,100 @@
             "\\(-\\dfrac{729}{8}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2020-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The coefficient of \\(x^3\\) in the expansion of \\((a+x)^6\\) is \\(1280\\), what is the value of \\(a\\)?",
+          "hint": "Write the term containing \\(x^3\\).",
+          "steps": [
+            {
+              "explain": "General term with \\(x^3\\).",
+              "work": "\\(\\dbinom{6}{3}a^3x^3\\)"
+            },
+            {
+              "explain": "Coefficient.",
+              "work": "\\(20a^3=1280\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a^3=64,\\ a=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(64\\) is \\(a^3\\); \\(40\\) and \\(\\sqrt[3]{32}\\) come from a wrong binomial coefficient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient of \\(x^3\\)",
+              "note": "Use the binomial theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(64\\)",
+            "\\(4\\)",
+            "\\(40\\)",
+            "\\(\\sqrt[3]{32}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneyboys2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the term independent of \\(x\\) in the expansion \\(\\left(x^2-\\dfrac{1}{x^2}\\right)^{10}\\)",
+          "hint": "Set the power of \\(x\\) in the general term to zero.",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\(\\dbinom{10}{k}(x^2)^{10-k}\\left(-x^{-2}\\right)^k\\)"
+            },
+            {
+              "explain": "Power of \\(x\\).",
+              "work": "\\(20-4k=0\\ \\Rightarrow\\ k=5\\)"
+            },
+            {
+              "explain": "Coefficient.",
+              "work": "\\(\\dbinom{10}{5}(-1)^5=-252\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(252\\) loses the sign; \\(210\\) uses \\(\\dbinom{10}{4}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of",
+              "note": "Power \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-252\\)",
+            "\\(252\\)",
+            "\\(-210\\)",
+            "\\(210\\)"
+          ],
+          "answer": 0
         }
       ]
     },
