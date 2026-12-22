@@ -7967,6 +7967,330 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Robina threw an ordinary die numbered 1 to 6 twice. What is the probability that the second number shown on the die is more than the first?",
+          "hint": "List all the possible pairs (first throw, second throw). How many are there? Then count how many pairs have the second number bigger than the first, for each possible first number.",
+          "steps": [
+            {
+              "explain": "Count the equally likely outcomes. The die is thrown twice, and each throw has 6 possible results, so the number of ordered pairs is \\(6\\times6\\).",
+              "work": "\\(6\\times 6=36\\) equally likely outcomes"
+            },
+            {
+              "explain": "Count the favourable outcomes, one first number at a time. If the first number is 1, the second can be 2, 3, 4, 5 or 6; if the first is 2, the second can be 3, 4, 5 or 6; and so on. The ticked cells in the grid are the pairs with 'second more than first'.",
+              "work": "first = 1: \\(5\\) pairs\nfirst = 2: \\(4\\) pairs\nfirst = 3: \\(3\\) pairs\nfirst = 4: \\(2\\) pairs\nfirst = 5: \\(1\\) pair\nfirst = 6: \\(0\\) pairs",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 320\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"58.0\" y=\"224.0\" width=\"40.0\" height=\"40.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"58.0\" y=\"184.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"78.0\" y=\"209.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"58.0\" y=\"144.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"78.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"58.0\" y=\"104.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"78.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"58.0\" y=\"64.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"78.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"58.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"78.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"98.0\" y=\"224.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"98.0\" y=\"184.0\" width=\"40.0\" height=\"40.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"98.0\" y=\"144.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"118.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"98.0\" y=\"104.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"118.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"98.0\" y=\"64.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"118.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"98.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"118.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"138.0\" y=\"224.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"138.0\" y=\"184.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"138.0\" y=\"144.0\" width=\"40.0\" height=\"40.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"138.0\" y=\"104.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"158.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"138.0\" y=\"64.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"158.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"138.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"158.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"178.0\" y=\"224.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"178.0\" y=\"184.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"178.0\" y=\"144.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"178.0\" y=\"104.0\" width=\"40.0\" height=\"40.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"178.0\" y=\"64.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"198.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"178.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"198.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"218.0\" y=\"224.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"218.0\" y=\"184.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"218.0\" y=\"144.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"218.0\" y=\"104.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"218.0\" y=\"64.0\" width=\"40.0\" height=\"40.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"218.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" fill=\"#dcfce7\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"238.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">✓</text><rect x=\"258.0\" y=\"224.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"258.0\" y=\"184.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"258.0\" y=\"144.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"258.0\" y=\"104.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"258.0\" y=\"64.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><rect x=\"258.0\" y=\"24.0\" width=\"40.0\" height=\"40.0\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"78.0\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"118.0\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"158.0\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"198.0\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"238.0\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"278.0\" y=\"282.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"44.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"44.0\" y=\"209.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"44.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"44.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"44.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"44.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"178.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first throw</text><g transform=\"rotate(-90 14 144)\"><text x=\"14.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">second throw</text></g></svg>"
+              }
+            },
+            {
+              "explain": "Add the favourable outcomes.",
+              "work": "\\(5+4+3+2+1+0=15\\)"
+            },
+            {
+              "explain": "Check by a second method. In the grid the 6 grey cells on the diagonal are 'second = first'. The remaining \\(36-6=30\\) cells split equally into 'second more than first' and 'second less than first', by symmetry.",
+              "work": "\\(\\dfrac{36-6}{2}=15\\) favourable pairs (matches)"
+            },
+            {
+              "explain": "Write the probability as favourable over total and simplify by the common factor 3.",
+              "work": "\\(P(\\text{second}>\\text{first})=\\dfrac{15}{36}=\\dfrac{5}{12}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{5}{6}\\)): this is \\(\\dfrac{30}{36}\\), the probability that the two numbers are DIFFERENT. It forgets to split the 30 into 'more' and 'less'.\nB (\\(\\dfrac{1}{6}\\)): this is \\(\\dfrac{6}{36}\\), the probability that the two numbers are EQUAL.\nD (\\(\\dfrac{1}{2}\\)): this would be right only if a tie were impossible; the 6 'equal' pairs mean the probability is a little less than one half.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "ordinary die",
+              "note": "A fair die has 6 equally likely faces; two throws give \\(36\\) equally likely ordered pairs."
+            },
+            {
+              "text": "more than the first",
+              "note": "'More than' excludes ties. Use the symmetry: P(second more) = P(second less) = \\(\\dfrac{1-P(\\text{equal})}{2}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{5}{12}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{5}{12}\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q3"
+          }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "It is known for a large population that at the beginning of winter, \\(15\\%\\) of people will be infected with a particular virus.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 402 108\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"90\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"51.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"96\" y=\"6\" width=\"150\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"171.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Taking Medication</text><rect x=\"246\" y=\"6\" width=\"150\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"321.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Control Group</text><rect x=\"6\" y=\"38\" width=\"90\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"51.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Virus</text><rect x=\"96\" y=\"38\" width=\"150\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"171.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">204</text><rect x=\"246\" y=\"38\" width=\"150\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"321.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">205</text><rect x=\"6\" y=\"70\" width=\"90\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"51.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No Virus</text><rect x=\"96\" y=\"70\" width=\"150\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"171.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">212</text><rect x=\"246\" y=\"70\" width=\"150\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"321.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">209</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-adv-q31-a",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Four people are selected at random.\n\nFind the probability that at least one of them has the virus.",
+              "hint": "'At least one' is a hard thing to count directly (1, 2, 3 or 4 people). Use the complement: the only way NOT to have at least one is that NONE of the four has the virus. Find that probability, then subtract it from 1.",
+              "steps": [
+                {
+                  "explain": "Write the probability that a randomly selected person has the virus and the probability that they do not.",
+                  "work": "\\(P(\\text{virus})=0.15\\)\n\\(P(\\text{no virus})=1-0.15=0.85\\)"
+                },
+                {
+                  "explain": "Use the complement rule: \\(P(\\text{at least one})=1-P(\\text{none})\\).",
+                  "work": "\\(P(\\text{at least one has the virus})=1-P(\\text{none have the virus})\\)"
+                },
+                {
+                  "explain": "The population is large, so the four people are independent. Multiply the probabilities for four people.",
+                  "work": "\\(P(\\text{none})=0.85\\times0.85\\times0.85\\times0.85=0.85^4=0.52200625\\)"
+                },
+                {
+                  "explain": "Subtract from 1.",
+                  "work": "\\(1-0.52200625=0.47799375\\)\n\\(\\approx0.478\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(0.522\\)): this is the probability that NONE of the four has the virus. It still has to be subtracted from 1.\nB (\\(0.6\\)): this adds the probabilities (\\(4\\times0.15\\)). Adding overcounts: the events overlap, since more than one person can have the virus.\nD (\\(0.0005\\)): this is \\(0.15^4\\), the probability that ALL FOUR have the virus.\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "'At least one' = \\(1-P(\\text{none})\\)."
+                },
+                {
+                  "text": "selected at random",
+                  "note": "For a large population, selections are treated as independent, so multiply."
+                }
+              ],
+              "options": [
+                "\\(0.522\\)",
+                "\\(0.6\\)",
+                "\\(0.478\\)",
+                "\\(0.0005\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(0.478\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q31-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What is the smallest number of people a drug company would need to test to have a greater than 95% chance that at least one of the tested people has the virus?",
+              "hint": "Use the same idea as part (a): the probability that at least one of \\(n\\) people has the virus is \\(1-0.85^n\\). Set up the inequality \\(1-0.85^n>0.95\\) and solve it with logarithms. Remember that dividing by a NEGATIVE number reverses the inequality, and that the answer must be a whole number of people.",
+              "steps": [
+                {
+                  "explain": "Let \\(n\\) be the number of people tested. By the complement rule, \\(P(\\text{at least one})=1-0.85^n\\). We want this to be more than 95%, which is 0.95.",
+                  "work": "\\(1-0.85^n>0.95\\)"
+                },
+                {
+                  "explain": "Rearrange to isolate the power. Subtract 1 and multiply both sides by \\(-1\\) (this REVERSES the inequality).",
+                  "work": "\\(-0.85^n>-0.05\\)\n\\(0.85^n<0.05\\)"
+                },
+                {
+                  "explain": "Take logarithms of both sides (the log function keeps the inequality direction because it is increasing). Bring the power down using \\(\\log a^n=n\\log a\\).",
+                  "work": "\\(\\ln\\left(0.85^n\\right)<\\ln0.05\\)\n\\(n\\ln0.85<\\ln0.05\\)"
+                },
+                {
+                  "explain": "Divide by \\(\\ln0.85\\). Since \\(0.85<1\\), \\(\\ln0.85=-0.1625<0\\) is NEGATIVE, so the inequality reverses again.",
+                  "work": "\\(n>\\dfrac{\\ln0.05}{\\ln0.85}\\)\n\\(n>\\dfrac{-2.9957}{-0.1625}=18.43\\dots\\)"
+                },
+                {
+                  "explain": "The number of people must be a whole number bigger than 18.43, so the smallest is 19.",
+                  "work": "\\(n=19\\)"
+                },
+                {
+                  "explain": "Check both sides of the boundary. With 18 people the chance is just under 95%; with 19 it is over 95%.",
+                  "work": "\\(n=18:\\ 1-0.85^{18}=0.946\\)  (not enough)\n\\(n=19:\\ 1-0.85^{19}=0.954\\)  (enough)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (18): 18.43 was rounded down. At 18 people the chance is only about 94.6%, which is below 95%.\nC (20): 20 people would work (the chance is about 96.1%), but it is not the SMALLEST number that does.\nD (7): this assumes the chances add up (each person adds 15%, so \\(0.95\\div0.15\\approx6.3\\), rounded up to 7). The chances do not add: use the complement of \\(0.85^n\\).\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "smallest number",
+                  "note": "Solve \\(0.85^n<0.05\\) with logarithms and round UP to a whole number."
+                },
+                {
+                  "text": "greater than 95%",
+                  "note": "'Greater than' means a strict inequality; check the boundary values."
+                }
+              ],
+              "options": [
+                "19",
+                "18",
+                "20",
+                "7"
+              ],
+              "answer": 0,
+              "solution": "19"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q31-ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "As winter progresses the virus spreads further so the health authorities decide to trial a new medication to try and stop the spread of the virus. The two-way table shows the number of people in a trial. (Note: The trial consists of those taking the medication and those in a control group).\n\nWhat percentage of people in the trial had the virus?",
+              "hint": "'In the trial' means everyone in the table, both columns. Find the total number of people in the trial and the total number with the virus, then divide.",
+              "steps": [
+                {
+                  "explain": "Find the total number of people who had the virus, in both groups (the 'Virus' row).",
+                  "work": "\\(204+205=409\\)"
+                },
+                {
+                  "explain": "Find the total number of people in the trial: add all four numbers in the table.",
+                  "work": "\\(204+205+212+209=830\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486 140\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"90\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Taking Medication</text><rect x=\"220\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Control Group</text><rect x=\"350\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"6\" y=\"38\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Virus</text><rect x=\"90\" y=\"38\" width=\"130\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">204</text><rect x=\"220\" y=\"38\" width=\"130\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">205</text><rect x=\"350\" y=\"38\" width=\"130\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">409</text><rect x=\"6\" y=\"70\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No Virus</text><rect x=\"90\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">212</text><rect x=\"220\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">209</text><rect x=\"350\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">421</text><rect x=\"6\" y=\"102\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"90\" y=\"102\" width=\"130\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">416</text><rect x=\"220\" y=\"102\" width=\"130\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">414</text><rect x=\"350\" y=\"102\" width=\"130\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">830</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write the percentage as (number with the virus) \\(\\div\\) (total in the trial) \\(\\times100\\).",
+                  "work": "\\(\\dfrac{409}{830}\\times100=49.277\\dots\\%\\)\n\\(\\approx49.3\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(49.0\\%\\)): this is \\(\\dfrac{204}{416}\\), the percentage of the medication group only.\nB (\\(49.5\\%\\)): this is \\(\\dfrac{205}{414}\\), the percentage of the control group only.\nC (\\(24.6\\%\\)): this is \\(\\dfrac{204}{830}\\), the people with the virus who took the medication, as a share of the whole trial.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "percentage of people in the trial",
+                  "note": "Percentage = part \\(\\div\\) whole \\(\\times100\\). Here the whole is the entire trial (830)."
+                },
+                {
+                  "text": "two-way table",
+                  "note": "In a two-way table, row totals, column totals and the grand total each answer different questions."
+                }
+              ],
+              "options": [
+                "\\(49.0\\%\\)",
+                "\\(49.5\\%\\)",
+                "\\(24.6\\%\\)",
+                "\\(49.3\\%\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(49.3\\%\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q31-cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "What percentage of people in the control group had the virus?",
+              "hint": "The control group is one column of the table. Find the total of that column, then divide the number with the virus in that column by it.",
+              "steps": [
+                {
+                  "explain": "Find the control group's total (add the control column).",
+                  "work": "\\(205+209=414\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486 140\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"90\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Taking Medication</text><rect x=\"220\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Control Group</text><rect x=\"350\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"6\" y=\"38\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Virus</text><rect x=\"90\" y=\"38\" width=\"130\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">204</text><rect x=\"220\" y=\"38\" width=\"130\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">205</text><rect x=\"350\" y=\"38\" width=\"130\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">409</text><rect x=\"6\" y=\"70\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No Virus</text><rect x=\"90\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">212</text><rect x=\"220\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">209</text><rect x=\"350\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">421</text><rect x=\"6\" y=\"102\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"90\" y=\"102\" width=\"130\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">416</text><rect x=\"220\" y=\"102\" width=\"130\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">414</text><rect x=\"350\" y=\"102\" width=\"130\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">830</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The number with the virus in the control group is 205. Divide and multiply by 100.",
+                  "work": "\\(\\dfrac{205}{414}\\times100=49.516\\dots\\%\\)\n\\(\\approx49.5\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(49.0\\%\\)): this is the percentage of the MEDICATION group (\\(\\dfrac{204}{416}\\)).\nC (\\(24.7\\%\\)): this divides by the whole trial (830) instead of the control group (414): \\(\\dfrac{205}{830}\\).\nD (\\(49.3\\%\\)): this is the percentage for everyone in the trial (part (i)), not for the control group.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "control group",
+                  "note": "A control group does not receive the treatment. It is the group we compare with."
+                }
+              ],
+              "options": [
+                "\\(49.0\\%\\)",
+                "\\(49.5\\%\\)",
+                "\\(24.7\\%\\)",
+                "\\(49.3\\%\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(49.5\\%\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q31-ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Giving a reason, determine if it is worth the health authorities using this new medication.",
+              "hint": "To judge a medication, compare the PERCENTAGE with the virus in the medication group against the percentage in the control group (which received nothing). Raw counts can mislead if the groups are different sizes. You have the control percentage from part (ii); calculate the medication one.",
+              "steps": [
+                {
+                  "explain": "Find the percentage of the medication group who had the virus.",
+                  "work": "\\(\\dfrac{204}{204+212}=\\dfrac{204}{416}\\times100=49.038\\dots\\%\\)\n\\(\\approx49.0\\%\\)"
+                },
+                {
+                  "explain": "Take the percentage for the control group from part (ii).",
+                  "work": "\\(\\dfrac{205}{414}\\times100\\approx49.5\\%\\)"
+                },
+                {
+                  "explain": "Compare the two percentages. The difference is tiny.",
+                  "work": "\\(49.5\\%-49.0\\%=0.5\\%\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486 140\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"90\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Taking Medication</text><rect x=\"220\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Control Group</text><rect x=\"350\" y=\"6\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"6\" y=\"38\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Virus</text><rect x=\"90\" y=\"38\" width=\"130\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">204</text><rect x=\"220\" y=\"38\" width=\"130\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">205</text><rect x=\"350\" y=\"38\" width=\"130\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">409</text><rect x=\"6\" y=\"70\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No Virus</text><rect x=\"90\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">212</text><rect x=\"220\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">209</text><rect x=\"350\" y=\"70\" width=\"130\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">421</text><rect x=\"6\" y=\"102\" width=\"84\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"48.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"90\" y=\"102\" width=\"130\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"155.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">416</text><rect x=\"220\" y=\"102\" width=\"130\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"285.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">414</text><rect x=\"350\" y=\"102\" width=\"130\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"415.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">830</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Conclude with a reason. The medication barely lowers the chance of the virus compared with taking nothing, so it is NOT worth using. (Compare the two groups, not the trial as a whole.)",
+                  "work": "almost the same percentage with and without the medication \\(\\Rightarrow\\) not worth using"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (Yes: fewer people in the medication group had the virus (204 compared with 205 in the control group)): the groups have different sizes (416 and 414), so raw counts are not a fair comparison; and a difference of 1 person is far too small to matter anyway.\nC (Yes: more people in the medication group did not have the virus (212 compared with 209)): again this compares counts of groups of different size. As percentages the groups are almost identical.\nD (No: overall 49.3% of the people in the trial had the virus, which is too high for the medication to be worth using): the overall percentage mixes the two groups and compares nothing. The correct comparison is between the medication group and the control group.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Giving a reason",
+                  "note": "Always give a numerical reason: compare the two percentages (49.0% and 49.5%)."
+                },
+                {
+                  "text": "worth",
+                  "note": "Compare the treatment group with the control group, using percentages, not counts."
+                }
+              ],
+              "options": [
+                "No: about 49.0% of those taking the medication had the virus, compared with about 49.5% of the control group, so the medication makes almost no difference",
+                "Yes: fewer people in the medication group had the virus (204 compared with 205 in the control group)",
+                "Yes: more people in the medication group did not have the virus (212 compared with 209)",
+                "No: overall 49.3% of the people in the trial had the virus, which is too high for the medication to be worth using"
+              ],
+              "answer": 0,
+              "solution": "No: about 49.0% of those taking the medication had the virus, compared with about 49.5% of the control group, so the medication makes almost no difference"
+            }
+          ],
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q31"
+          }
         }
       ]
     },

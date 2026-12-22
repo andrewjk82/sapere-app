@@ -5142,6 +5142,66 @@
             "school": "Saint Ignatius College Riverview",
             "number": "b-q4"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "What is the amplitude and period for the curve \\(y=-1+3\\sin 2x\\) ?",
+          "hint": "Compare the equation with the general form \\(y=a+b\\sin(cx)\\). The amplitude depends only on \\(b\\) and the period depends only on \\(c\\); the number \\(a\\) only moves the graph up or down.",
+          "steps": [
+            {
+              "explain": "Match the equation to the general form \\(y=a+b\\sin(cx)\\) and read off the three numbers.",
+              "work": "\\(y=-1+3\\sin 2x\\):  \\(a=-1\\),  \\(b=3\\),  \\(c=2\\)"
+            },
+            {
+              "explain": "Find the amplitude. The amplitude is the distance from the centre line to the maximum, which is \\(|b|\\). The \\(-1\\) only moves the centre line down to \\(y=-1\\); it does not change the amplitude.",
+              "work": "amplitude \\(=|b|=3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 300\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"36.8\" y1=\"125.0\" x2=\"367.9\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"373.5,125.0 366.5,127.8 366.5,122.2\" fill=\"#475569\"/><line x1=\"44.0\" y1=\"257.0\" x2=\"44.0\" y2=\"34.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"44.0,29.0 46.8,36.0 41.2,36.0\" fill=\"#475569\"/><text x=\"377.5\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"56.0\" y=\"37.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"39.2\" y1=\"155.0\" x2=\"348.8\" y2=\"155.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"352.8\" y=\"159.0\" text-anchor=\"start\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><polyline points=\"44.0,155.0 45.9,147.9 47.8,140.9 49.6,134.0 51.5,127.2 53.4,120.6 55.2,114.1 57.1,108.0 59.0,102.1 60.9,96.5 62.8,91.4 64.6,86.6 66.5,82.2 68.4,78.3 70.2,74.8 72.1,71.9 74.0,69.4 75.9,67.5 77.8,66.1 79.6,65.3 81.5,65.0 83.4,65.3 85.2,66.1 87.1,67.5 89.0,69.4 90.9,71.9 92.8,74.8 94.6,78.3 96.5,82.2 98.4,86.6 100.2,91.4 102.1,96.5 104.0,102.1 105.9,108.0 107.8,114.1 109.6,120.6 111.5,127.2 113.4,134.0 115.2,140.9 117.1,147.9 119.0,155.0 120.9,162.1 122.8,169.1 124.6,176.0 126.5,182.8 128.4,189.4 130.2,195.9 132.1,202.0 134.0,207.9 135.9,213.5 137.8,218.6 139.6,223.4 141.5,227.8 143.4,231.7 145.2,235.2 147.1,238.1 149.0,240.6 150.9,242.5 152.8,243.9 154.6,244.7 156.5,245.0 158.4,244.7 160.2,243.9 162.1,242.5 164.0,240.6 165.9,238.1 167.8,235.2 169.6,231.7 171.5,227.8 173.4,223.4 175.2,218.6 177.1,213.5 179.0,207.9 180.9,202.0 182.8,195.9 184.6,189.4 186.5,182.8 188.4,176.0 190.2,169.1 192.1,162.1 194.0,155.0 195.9,147.9 197.7,140.9 199.6,134.0 201.5,127.2 203.4,120.6 205.2,114.1 207.1,108.0 209.0,102.1 210.9,96.5 212.8,91.4 214.6,86.6 216.5,82.2 218.4,78.3 220.2,74.8 222.1,71.9 224.0,69.4 225.9,67.5 227.7,66.1 229.6,65.3 231.5,65.0 233.4,65.3 235.2,66.1 237.1,67.5 239.0,69.4 240.9,71.9 242.8,74.8 244.6,78.3 246.5,82.2 248.4,86.6 250.2,91.4 252.1,96.5 254.0,102.1 255.9,108.0 257.8,114.1 259.6,120.6 261.5,127.2 263.4,134.0 265.2,140.9 267.1,147.9 269.0,155.0 270.9,162.1 272.8,169.1 274.6,176.0 276.5,182.8 278.4,189.4 280.2,195.9 282.1,202.0 284.0,207.9 285.9,213.5 287.8,218.6 289.6,223.4 291.5,227.8 293.4,231.7 295.2,235.2 297.1,238.1 299.0,240.6 300.9,242.5 302.8,243.9 304.6,244.7 306.5,245.0 308.4,244.7 310.2,243.9 312.1,242.5 314.0,240.6 315.9,238.1 317.7,235.2 319.6,231.7 321.5,227.8 323.4,223.4 325.2,218.6 327.1,213.5 329.0,207.9 330.9,202.0 332.8,195.9 334.6,189.4 336.5,182.8 338.4,176.0 340.2,169.1 342.1,162.1 344.0,155.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"155.0\" x2=\"81.5\" y2=\"65.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"81.5\" cy=\"65.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"90.5\" y=\"114.0\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"44.0\" y1=\"275.0\" x2=\"188.4\" y2=\"275.0\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"194.0,275.0 187.0,277.8 187.0,272.2\" fill=\"#d97706\"/><line x1=\"194.0\" y1=\"275.0\" x2=\"49.6\" y2=\"275.0\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"44.0,275.0 51.0,272.2 51.0,277.8\" fill=\"#d97706\"/><text x=\"119.0\" y=\"292.0\" text-anchor=\"middle\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">one period = π</text><line x1=\"44.0\" y1=\"257.0\" x2=\"44.0\" y2=\"275.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"194.0\" y1=\"248.0\" x2=\"194.0\" y2=\"275.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find the period. One full cycle of \\(\\sin(cx)\\) is complete when \\(cx\\) has gone through \\(2\\pi\\), so the period is \\(\\dfrac{2\\pi}{c}\\).",
+              "work": "period \\(=\\dfrac{2\\pi}{2}=\\pi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 300\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"36.8\" y1=\"125.0\" x2=\"367.9\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"373.5,125.0 366.5,127.8 366.5,122.2\" fill=\"#475569\"/><line x1=\"44.0\" y1=\"257.0\" x2=\"44.0\" y2=\"34.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"44.0,29.0 46.8,36.0 41.2,36.0\" fill=\"#475569\"/><text x=\"377.5\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"56.0\" y=\"37.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"39.2\" y1=\"155.0\" x2=\"348.8\" y2=\"155.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"352.8\" y=\"159.0\" text-anchor=\"start\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><polyline points=\"44.0,155.0 45.9,147.9 47.8,140.9 49.6,134.0 51.5,127.2 53.4,120.6 55.2,114.1 57.1,108.0 59.0,102.1 60.9,96.5 62.8,91.4 64.6,86.6 66.5,82.2 68.4,78.3 70.2,74.8 72.1,71.9 74.0,69.4 75.9,67.5 77.8,66.1 79.6,65.3 81.5,65.0 83.4,65.3 85.2,66.1 87.1,67.5 89.0,69.4 90.9,71.9 92.8,74.8 94.6,78.3 96.5,82.2 98.4,86.6 100.2,91.4 102.1,96.5 104.0,102.1 105.9,108.0 107.8,114.1 109.6,120.6 111.5,127.2 113.4,134.0 115.2,140.9 117.1,147.9 119.0,155.0 120.9,162.1 122.8,169.1 124.6,176.0 126.5,182.8 128.4,189.4 130.2,195.9 132.1,202.0 134.0,207.9 135.9,213.5 137.8,218.6 139.6,223.4 141.5,227.8 143.4,231.7 145.2,235.2 147.1,238.1 149.0,240.6 150.9,242.5 152.8,243.9 154.6,244.7 156.5,245.0 158.4,244.7 160.2,243.9 162.1,242.5 164.0,240.6 165.9,238.1 167.8,235.2 169.6,231.7 171.5,227.8 173.4,223.4 175.2,218.6 177.1,213.5 179.0,207.9 180.9,202.0 182.8,195.9 184.6,189.4 186.5,182.8 188.4,176.0 190.2,169.1 192.1,162.1 194.0,155.0 195.9,147.9 197.7,140.9 199.6,134.0 201.5,127.2 203.4,120.6 205.2,114.1 207.1,108.0 209.0,102.1 210.9,96.5 212.8,91.4 214.6,86.6 216.5,82.2 218.4,78.3 220.2,74.8 222.1,71.9 224.0,69.4 225.9,67.5 227.7,66.1 229.6,65.3 231.5,65.0 233.4,65.3 235.2,66.1 237.1,67.5 239.0,69.4 240.9,71.9 242.8,74.8 244.6,78.3 246.5,82.2 248.4,86.6 250.2,91.4 252.1,96.5 254.0,102.1 255.9,108.0 257.8,114.1 259.6,120.6 261.5,127.2 263.4,134.0 265.2,140.9 267.1,147.9 269.0,155.0 270.9,162.1 272.8,169.1 274.6,176.0 276.5,182.8 278.4,189.4 280.2,195.9 282.1,202.0 284.0,207.9 285.9,213.5 287.8,218.6 289.6,223.4 291.5,227.8 293.4,231.7 295.2,235.2 297.1,238.1 299.0,240.6 300.9,242.5 302.8,243.9 304.6,244.7 306.5,245.0 308.4,244.7 310.2,243.9 312.1,242.5 314.0,240.6 315.9,238.1 317.7,235.2 319.6,231.7 321.5,227.8 323.4,223.4 325.2,218.6 327.1,213.5 329.0,207.9 330.9,202.0 332.8,195.9 334.6,189.4 336.5,182.8 338.4,176.0 340.2,169.1 342.1,162.1 344.0,155.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"155.0\" x2=\"81.5\" y2=\"65.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"81.5\" cy=\"65.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"90.5\" y=\"114.0\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"44.0\" y1=\"275.0\" x2=\"188.4\" y2=\"275.0\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"194.0,275.0 187.0,277.8 187.0,272.2\" fill=\"#d97706\"/><line x1=\"194.0\" y1=\"275.0\" x2=\"49.6\" y2=\"275.0\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"44.0,275.0 51.0,272.2 51.0,277.8\" fill=\"#d97706\"/><text x=\"119.0\" y=\"292.0\" text-anchor=\"middle\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">one period = π</text><line x1=\"44.0\" y1=\"257.0\" x2=\"44.0\" y2=\"275.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"194.0\" y1=\"248.0\" x2=\"194.0\" y2=\"275.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check with the graph. The graph oscillates between \\(-1-3=-4\\) and \\(-1+3=2\\), so half the difference between the highest and lowest values is \\(\\dfrac{2-(-4)}{2}=3\\). The graph repeats every \\(\\pi\\) units along the \\(x\\)-axis.",
+              "work": "max \\(=2\\), min \\(=-4\\), amplitude \\(=3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (Amplitude = 3, Period = \\(2\\pi\\)): the amplitude is right but the period \\(2\\pi\\) would be correct for \\(\\sin x\\); the \\(2\\) in \\(\\sin 2x\\) halves the period.\nB (Amplitude = 2, Period = \\(2\\pi\\)): the amplitude is not 2 (2 is the highest value of the graph, not the amplitude) and the period ignores the \\(2\\) in \\(\\sin 2x\\).\nC (Amplitude = 2, Period = \\(\\pi\\)): the period is right but the amplitude is the number multiplying the sine, which is 3, not the highest value 2.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "amplitude and period",
+              "note": "For \\(y=a+b\\sin(cx)\\): amplitude \\(=|b|\\), period \\(=\\dfrac{2\\pi}{c}\\); the \\(a\\) only shifts the graph vertically."
+            },
+            {
+              "text": "curve",
+              "note": "Sketching the highest and lowest values is a good check: amplitude = half of (highest value minus lowest value)."
+            }
+          ],
+          "options": [
+            "Amplitude = 3, Period = \\(2\\pi\\)",
+            "Amplitude = 2, Period = \\(2\\pi\\)",
+            "Amplitude = 2, Period = \\(\\pi\\)",
+            "Amplitude = 3, Period = \\(\\pi\\)"
+          ],
+          "answer": 3,
+          "solution": "Amplitude = 3, Period = \\(\\pi\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q5"
+          }
         }
       ]
     },
@@ -12361,6 +12421,60 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "a-q3"
+          }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Find the derivative of \\(16\\sin 5x\\) .",
+          "hint": "This is a function of a function: the inside is \\(5x\\) and the outside is \\(16\\sin\\). Use the rule \\(\\dfrac{d}{dx}\\sin(ax)=a\\cos(ax)\\), and keep the constant multiplier 16.",
+          "steps": [
+            {
+              "explain": "Identify the structure: the constant \\(16\\) multiplies \\(\\sin 5x\\), and \\(\\sin 5x\\) is the sine of a linear function \\(5x\\).",
+              "work": "\\(y=16\\sin(5x)\\)"
+            },
+            {
+              "explain": "Recall the derivative of sine of a multiple of \\(x\\): the derivative of \\(\\sin(ax)\\) is \\(a\\cos(ax)\\) (the chain rule: the derivative of the inside, \\(a\\), multiplies the answer).",
+              "work": "\\(\\dfrac{d}{dx}\\sin(5x)=5\\cos(5x)\\)"
+            },
+            {
+              "explain": "A constant multiplier stays in place when we differentiate. Multiply the 16 by the 5.",
+              "work": "\\(\\dfrac{d}{dx}\\left(16\\sin 5x\\right)=16\\times5\\cos 5x\\)\n\\(=80\\cos 5x\\)"
+            },
+            {
+              "explain": "Check the sign and the function: the derivative of sine is cosine (positive), and the angle \\(5x\\) stays the same.",
+              "work": "\\(y'=80\\cos 5x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(16\\cos 5x\\)): the chain rule factor 5 is missing: the derivative of the inside \\(5x\\) must multiply the answer.\nB (\\(-80\\cos 5x\\)): the minus sign belongs to the derivative of \\(\\cos\\), not of \\(\\sin\\). The derivative of sine is positive cosine.\nD (\\(80\\sin 5x\\)): the derivative of sine is COSINE, so the function must change from sine to cosine.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Derivative of \\(\\sin(ax)\\) is \\(a\\cos(ax)\\). Do not forget the factor \\(a\\) from the chain rule."
+            },
+            {
+              "text": "Find",
+              "note": "A constant multiplier is carried through differentiation unchanged."
+            }
+          ],
+          "options": [
+            "\\(16\\cos 5x\\)",
+            "\\(-80\\cos 5x\\)",
+            "\\(80\\cos 5x\\)",
+            "\\(80\\sin 5x\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(80\\cos 5x\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q15"
           }
         }
       ]

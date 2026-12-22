@@ -4692,6 +4692,67 @@
             "school": "Shore School",
             "number": "Q5"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The discrete random variable \\(X\\) has the following probability distribution.\n\nGiven that \\(E(X)=0.8\\), then",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 80\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"110\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"116\" y=\"6\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"151.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"186\" y=\"6\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"221.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"256\" y=\"6\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"6\" y=\"40\" width=\"110\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"61.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"116\" y=\"40\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"151.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"186\" y=\"40\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"221.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><rect x=\"256\" y=\"40\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text></svg>"
+          },
+          "hint": "You have two unknowns, so you need two equations. One comes from the fact that all probabilities add to 1. The other comes from the formula \\(E(X)=\\sum x\\,P(X=x)\\).",
+          "steps": [
+            {
+              "explain": "The probabilities of all possible values add up to 1. This gives the first equation.",
+              "work": "\\(a+b+0.3=1\\)\n\\(a+b=0.7\\)   ...(1)"
+            },
+            {
+              "explain": "Use the expected value formula \\(E(X)=\\sum x\\,P(X=x)\\). Multiply each value of \\(X\\) by its probability and add. The value 0 contributes nothing.",
+              "work": "\\(E(X)=0\\times a+1\\times b+2\\times0.3\\)\n\\(E(X)=b+0.6\\)"
+            },
+            {
+              "explain": "Put in the given value \\(E(X)=0.8\\) and solve for \\(b\\).",
+              "work": "\\(b+0.6=0.8\\)\n\\(b=0.2\\)"
+            },
+            {
+              "explain": "Substitute \\(b=0.2\\) into equation (1) to find \\(a\\).",
+              "work": "\\(a+0.2=0.7\\)\n\\(a=0.5\\)"
+            },
+            {
+              "explain": "Check both conditions.",
+              "work": "\\(0.5+0.2+0.3=1\\)  (probabilities add to 1)\n\\(E(X)=0(0.5)+1(0.2)+2(0.3)=0.2+0.6=0.8\\)  (matches)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(a=0.2,\\ b=0.5\\)): the probabilities add to 1, but \\(E(X)=0.5+0.6=1.1\\ne0.8\\) (the values of \\(a\\) and \\(b\\) are swapped).\nC (\\(a=0.3,\\ b=0.4\\)): the probabilities add to 1, but \\(E(X)=0.4+0.6=1.0\\ne0.8\\).\nD (\\(a=0.3,\\ b=0.2\\)): the probabilities add to only \\(0.3+0.2+0.3=0.8\\), not 1, so it cannot be a distribution.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "discrete random variable",
+              "note": "For a discrete distribution all the probabilities add to 1 and \\(E(X)=\\sum x\\,P(X=x)\\)."
+            },
+            {
+              "text": "Given that",
+              "note": "Two unknowns need two equations: sum of probabilities \\(=1\\) and the expected value."
+            }
+          ],
+          "options": [
+            "\\(a=0.5\\) and \\(b=0.2\\)",
+            "\\(a=0.2\\) and \\(b=0.5\\)",
+            "\\(a=0.3\\) and \\(b=0.4\\)",
+            "\\(a=0.3\\) and \\(b=0.2\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(a=0.5\\) and \\(b=0.2\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q9"
+          }
         }
       ]
     },
@@ -6521,6 +6582,163 @@
             "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q14",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The random variable \\(X\\) has this probability distribution.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 80\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"110\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"166\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"222\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"278\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"334\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"6\" y=\"40\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><rect x=\"166\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"222\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><rect x=\"278\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"334\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-adv-q14-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find \\(P(1<X\\le3)\\).",
+              "hint": "Read the inequality carefully: strictly greater than 1 (so 1 is NOT included) and at most 3 (so 3 IS included). List the values of \\(X\\) that qualify, then add their probabilities.",
+              "steps": [
+                {
+                  "explain": "List the values of \\(X\\) that satisfy \\(1<X\\le3\\). The symbol \\(<\\) leaves out 1, and \\(\\le\\) keeps 3, so the values are 2 and 3.",
+                  "work": "\\(X=2\\) and \\(X=3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 80\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"110\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"166\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"222\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"278\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"334\" y=\"6\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"6\" y=\"40\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><rect x=\"166\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"222\" y=\"40\" width=\"56\" height=\"34\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><rect x=\"278\" y=\"40\" width=\"56\" height=\"34\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"334\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add the probabilities of those values.",
+                  "work": "\\(P(1<X\\le3)=P(X=2)+P(X=3)\\)\n\\(=0.4+0.2=0.6\\)"
+                },
+                {
+                  "explain": "Check with the complement. The values not included are 0, 1 and 4, with total probability \\(0.1+0.2+0.1=0.4\\).",
+                  "work": "\\(1-0.4=0.6\\)  \\(\\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(0.8\\)): this includes \\(X=1\\) (\\(0.2+0.4+0.2\\)). The symbol \\(<\\) means 1 is NOT included.\nC (\\(0.4\\)): this is just \\(P(X=2)\\); it leaves out \\(X=3\\), which is allowed because of \\(\\le\\).\nD (\\(0.7\\)): this is \\(P(X>1)=0.4+0.2+0.1\\); it ignores the upper limit and counts \\(X=4\\) too.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Strict inequality \\(<\\) leaves the end value out; \\(\\le\\) keeps it in."
+                }
+              ],
+              "options": [
+                "\\(0.8\\)",
+                "\\(0.6\\)",
+                "\\(0.4\\)",
+                "\\(0.7\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(0.6\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q14-b",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the expected value of \\(X\\), showing all working.",
+              "hint": "The expected value is the probability-weighted average: multiply each value of \\(X\\) by its probability, then add up all the products.",
+              "steps": [
+                {
+                  "explain": "Write the formula for the expected value of a discrete random variable.",
+                  "work": "\\(E(X)=\\sum x\\,P(X=x)\\)"
+                },
+                {
+                  "explain": "Multiply each value by its probability. Lay it out in a table so no term is missed.",
+                  "work": "\\(0\\times0.1=0\\)\n\\(1\\times0.2=0.2\\)\n\\(2\\times0.4=0.8\\)\n\\(3\\times0.2=0.6\\)\n\\(4\\times0.1=0.4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 80\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"110\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"166\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"222\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"278\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"334\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"6\" y=\"40\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><rect x=\"166\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"222\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><rect x=\"278\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"334\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add the products.",
+                  "work": "\\(E(X)=0+0.2+0.8+0.6+0.4=2\\)"
+                },
+                {
+                  "explain": "Check. The distribution is symmetric about \\(X=2\\) (the probabilities of 1 and 3 are equal, and of 0 and 4 are equal), so the mean must be the centre, 2.",
+                  "work": "\\(E(X)=2\\)  \\(\\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(5.2\\)): this is \\(E(X^2)\\), the mean of the SQUARES of the values, which is a step in finding the variance.\nB (\\(1.2\\)): this is the variance of \\(X\\), not its mean.\nC (\\(0.2\\)): this is the average of the five PROBABILITIES (\\(1\\div5\\)). The expected value must use the values of \\(X\\).\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "expected value",
+                  "note": "Expected value (mean): \\(\\mu=E(X)=\\sum x\\,P(X=x)\\)."
+                }
+              ],
+              "options": [
+                "\\(5.2\\)",
+                "\\(1.2\\)",
+                "\\(0.2\\)",
+                "\\(2\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(2\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q14-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the variance of \\(X\\), showing all working.",
+              "hint": "Use \\(\\mathrm{Var}(X)=E(X^2)-\\mu^2\\). You already have \\(\\mu\\) from part (b), so you need \\(E(X^2)=\\sum x^2P(X=x)\\): square each value of \\(X\\) before multiplying by its probability.",
+              "steps": [
+                {
+                  "explain": "Write the variance formula. The second part is the SQUARE of the mean.",
+                  "work": "\\(\\mathrm{Var}(X)=E(X^2)-\\mu^2\\)\n\\(\\mu=E(X)=2\\)  (from part (b))"
+                },
+                {
+                  "explain": "Find \\(E(X^2)\\). Square each value of \\(X\\), multiply by its probability, and add.",
+                  "work": "\\(0^2\\times0.1=0\\)\n\\(1^2\\times0.2=0.2\\)\n\\(2^2\\times0.4=1.6\\)\n\\(3^2\\times0.2=1.8\\)\n\\(4^2\\times0.1=1.6\\)\n\\(E(X^2)=0+0.2+1.6+1.8+1.6=5.2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 80\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"110\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"166\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"222\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"278\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"334\" y=\"6\" width=\"56\" height=\"34\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"6\" y=\"40\" width=\"104\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"58.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"138.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><rect x=\"166\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"222\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"250.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><rect x=\"278\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"334\" y=\"40\" width=\"56\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the square of the mean.",
+                  "work": "\\(\\mathrm{Var}(X)=5.2-2^2\\)\n\\(=5.2-4\\)\n\\(=1.2\\)"
+                },
+                {
+                  "explain": "Check that the variance is not negative and has a sensible size. The values spread about 1 to 2 units either side of the mean, so a standard deviation of \\(\\sqrt{1.2}\\approx1.1\\) is reasonable.",
+                  "work": "\\(\\mathrm{Var}(X)=1.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(5.2\\)): this is only \\(E(X^2)\\). The mean squared has not been subtracted.\nC (\\(3.2\\)): the mean was subtracted instead of the SQUARE of the mean: \\(5.2-2=3.2\\), but it must be \\(5.2-2^2\\).\nD (\\(1.1\\)): this is the standard deviation \\(\\sqrt{1.2}\\approx1.1\\), not the variance.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "variance",
+                  "note": "Variance: \\(\\mathrm{Var}(X)=E(X^2)-[E(X)]^2\\). Standard deviation is its square root."
+                }
+              ],
+              "options": [
+                "\\(1.2\\)",
+                "\\(5.2\\)",
+                "\\(3.2\\)",
+                "\\(1.1\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(1.2\\)"
+            }
+          ],
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q14"
           }
         }
       ]

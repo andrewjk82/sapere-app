@@ -7142,6 +7142,64 @@
             "school": "Roseville College",
             "number": "Q12"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following is the derivative of \\(y=\\dfrac{3x^2-4}{4x^2-3}\\) ?",
+          "hint": "The function is a quotient, so use the quotient rule \\(\\dfrac{d}{dx}\\left(\\dfrac{u}{v}\\right)=\\dfrac{u'v-uv'}{v^2}\\). Write down \\(u\\), \\(v\\), \\(u'\\) and \\(v'\\) first, and keep the SUBTRACTION in the numerator.",
+          "steps": [
+            {
+              "explain": "Name the top and bottom of the fraction and differentiate each separately.",
+              "work": "\\(u=3x^2-4\\)\n\\(v=4x^2-3\\)\n\\(u'=6x\\)\n\\(v'=8x\\)"
+            },
+            {
+              "explain": "Write the quotient rule and substitute the four pieces. Use brackets so that no sign is lost.",
+              "work": "\\(y'=\\dfrac{u'v-uv'}{v^2}\\)\n\\(y'=\\dfrac{6x\\,(4x^2-3)-(3x^2-4)(8x)}{(4x^2-3)^2}\\)"
+            },
+            {
+              "explain": "Expand the two products in the numerator separately.",
+              "work": "\\(6x(4x^2-3)=24x^3-18x\\)\n\\((3x^2-4)(8x)=24x^3-32x\\)"
+            },
+            {
+              "explain": "Subtract the second product from the first. Take care with the minus sign in front of the bracket: it changes the sign of BOTH terms.",
+              "work": "\\(24x^3-18x-(24x^3-32x)\\)\n\\(=24x^3-18x-24x^3+32x\\)\n\\(=14x\\)"
+            },
+            {
+              "explain": "Put the simplified numerator over the denominator. The denominator stays as \\(v^2=(4x^2-3)^2\\); it does not need expanding.",
+              "work": "\\(y'=\\dfrac{14x}{(4x^2-3)^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{14x}{16x^4+9}\\)): the numerator is right but the denominator has been expanded wrongly: \\((4x^2-3)^2=16x^4-24x^2+9\\), not \\(16x^4+9\\) (the middle term is missing).\nB (\\(\\dfrac{48x^3-50x}{16x^4+9}\\)): both the numerator and the denominator are wrong. The numerator comes from ADDING the products (\\(24x^3-18x+24x^3-32x=48x^3-50x\\)) instead of subtracting.\nD (\\(\\dfrac{48x^3-50x}{(4x^2-3)^2}\\)): the denominator is right but the numerator comes from ADDING the two products. The quotient rule has a MINUS: \\(u'v-uv'\\).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Quotient rule: \\(\\dfrac{u'v-uv'}{v^2}\\). Subtract; the order matters."
+            },
+            {
+              "text": "Which of the following",
+              "note": "Check the final answer by testing the numerator: the \\(x^3\\) terms cancel, which leaves a simple answer."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{14x}{16x^4+9}\\)",
+            "\\(\\dfrac{48x^3-50x}{16x^4+9}\\)",
+            "\\(\\dfrac{14x}{(4x^2-3)^2}\\)",
+            "\\(\\dfrac{48x^3-50x}{(4x^2-3)^2}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{14x}{(4x^2-3)^2}\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q8"
+          }
         }
       ]
     },
@@ -8917,6 +8975,178 @@
             "marks": 2,
             "origin": "teacher",
             "part": "c(iii)"
+          }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q26",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A swimming pool is to be emptied for maintenance. The quantity of water, \\(Q\\) litres, remaining in the pool at a time, \\(t\\) minutes after it starts to drain, is given by:\n\n\\(Q(t)=2000(25-t)^2,\\quad t\\ge0\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-adv-q26-a",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "At what rate (in litres/min) is the water being removed at any time (\\(t\\))?",
+              "hint": "A rate of change is a derivative. Differentiate \\(Q(t)=2000(25-t)^2\\) with the chain rule. Then think about the sign: \\(Q\\) is the water REMAINING, so it is going down; the rate of water REMOVED is the opposite.",
+              "steps": [
+                {
+                  "explain": "The rate of change of the quantity \\(Q\\) is its derivative \\(\\dfrac{dQ}{dt}\\). The function is a power of a bracket, so use the chain rule: bring the power down, reduce it by 1 and multiply by the derivative of the bracket.",
+                  "work": "\\(Q=2000(25-t)^2\\)"
+                },
+                {
+                  "explain": "Differentiate. The derivative of the bracket \\(25-t\\) is \\(-1\\).",
+                  "work": "\\(\\dfrac{dQ}{dt}=2000\\times2(25-t)^1\\times(-1)\\)\n\\(=-4000(25-t)\\)"
+                },
+                {
+                  "explain": "Interpret the sign. \\(Q\\) is the water REMAINING, which decreases, so \\(\\dfrac{dQ}{dt}\\) is negative. The rate at which water is REMOVED is the opposite of this.",
+                  "work": "\\(\\text{rate of removal}=-\\dfrac{dQ}{dt}=4000(25-t)\\) litres per minute"
+                },
+                {
+                  "explain": "Check with a value: at the start \\(t=0\\) the rate is \\(4000\\times25=100\\,000\\) litres per minute, and at \\(t=25\\) it is 0 (the pool is empty).",
+                  "work": "\\(t=25:\\ 4000(0)=0\\)  \\(\\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(-4000(25-t)\\)): this is the rate of change of the water REMAINING (negative because the quantity falls). The question asks for the rate of REMOVAL, which is positive.\nB (\\(2000(25-t)\\)): the power 2 was not brought down: the derivative of \\((25-t)^2\\) needs the factor \\(2\\) in front, and the \\(-1\\) from the bracket.\nD (\\(4000(25-t)^2\\)): the power of the bracket was kept at 2. Differentiating lowers the power by 1.\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "A rate is a derivative. Water REMOVED is the negative of the change in the water REMAINING."
+                },
+                {
+                  "text": "litres/min",
+                  "note": "Keep the units: litres per minute."
+                }
+              ],
+              "options": [
+                "\\(-4000(25-t)\\)",
+                "\\(2000(25-t)\\)",
+                "\\(4000(25-t)\\)",
+                "\\(4000(25-t)^2\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(4000(25-t)\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q26-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "If the pool is completely full before being emptied, how long will it take to remove half of the water from the pool to the nearest minute?",
+              "hint": "Completely full is at \\(t=0\\). Find \\(Q(0)\\), halve it, then solve \\(Q(t)=\\) that half-value for \\(t\\). You will get two possible values of \\(t\\); check each against the fact that the pool is empty at \\(t=25\\).",
+              "steps": [
+                {
+                  "explain": "Find the full quantity: the pool is completely full when \\(t=0\\).",
+                  "work": "\\(Q(0)=2000(25-0)^2=2000\\times625=1\\,250\\,000\\) litres"
+                },
+                {
+                  "explain": "Half of the water removed means half of the water is LEFT.",
+                  "work": "\\(\\dfrac{1}{2}\\times1\\,250\\,000=625\\,000\\) litres left"
+                },
+                {
+                  "explain": "Solve \\(Q(t)=625\\,000\\). Divide by 2000 first.",
+                  "work": "\\(2000(25-t)^2=625\\,000\\)\n\\((25-t)^2=312.5\\)"
+                },
+                {
+                  "explain": "Take the square root of both sides. Remember the plus AND minus roots.",
+                  "work": "\\(25-t=\\pm\\sqrt{312.5}\\approx\\pm17.68\\)"
+                },
+                {
+                  "explain": "Solve for \\(t\\) in each case.",
+                  "work": "\\(25-t=17.68\\ \\Rightarrow\\ t=7.32\\)  (valid)\n\\(25-t=-17.68\\ \\Rightarrow\\ t=42.68\\)  (rejected)"
+                },
+                {
+                  "explain": "Reject the second answer. The pool is completely empty at \\(t=25\\) (because \\(Q(25)=0\\)), so times after 25 minutes make no sense. The time to remove half is \\(t\\approx7.32\\), which is 7 minutes to the nearest minute.",
+                  "work": "\\(t\\approx7\\) minutes",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"222.0\" x2=\"414.4\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"420.0,222.0 413.0,224.8 413.0,219.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"222.0\" x2=\"70.0\" y2=\"36.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,30.6 72.8,37.6 67.2,37.6\" fill=\"#475569\"/><line x1=\"132.5\" y1=\"219.0\" x2=\"132.5\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"132.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"195.0\" y1=\"219.0\" x2=\"195.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"195.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"257.5\" y1=\"219.0\" x2=\"257.5\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"257.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"320.0\" y1=\"219.0\" x2=\"320.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"382.5\" y1=\"219.0\" x2=\"382.5\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"382.5\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"67.0\" y1=\"131.4\" x2=\"73.0\" y2=\"131.4\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"135.4\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">625 000</text><line x1=\"67.0\" y1=\"40.8\" x2=\"73.0\" y2=\"40.8\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"44.8\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 250 000</text><polyline points=\"70.0,40.8 73.1,44.4 76.2,47.9 79.4,51.5 82.5,55.0 85.6,58.4 88.8,61.8 91.9,65.2 95.0,68.6 98.1,71.9 101.2,75.2 104.4,78.4 107.5,81.6 110.6,84.8 113.8,87.9 116.9,91.0 120.0,94.1 123.1,97.1 126.2,100.1 129.4,103.1 132.5,106.0 135.6,108.9 138.8,111.7 141.9,114.5 145.0,117.3 148.1,120.0 151.2,122.7 154.4,125.4 157.5,128.0 160.6,130.6 163.8,133.2 166.9,135.7 170.0,138.2 173.1,140.6 176.2,143.0 179.4,145.4 182.5,147.8 185.6,150.1 188.8,152.3 191.9,154.6 195.0,156.8 198.1,158.9 201.2,161.0 204.4,163.1 207.5,165.2 210.6,167.2 213.8,169.1 216.9,171.1 220.0,173.0 223.1,174.9 226.2,176.7 229.4,178.5 232.5,180.2 235.6,182.0 238.8,183.6 241.9,185.3 245.0,186.9 248.1,188.5 251.2,190.0 254.4,191.5 257.5,193.0 260.6,194.4 263.8,195.8 266.9,197.2 270.0,198.5 273.1,199.8 276.2,201.0 279.4,202.3 282.5,203.4 285.6,204.6 288.8,205.7 291.9,206.8 295.0,207.8 298.1,208.8 301.2,209.7 304.4,210.7 307.5,211.6 310.6,212.4 313.8,213.2 316.9,214.0 320.0,214.8 323.1,215.5 326.2,216.1 329.4,216.8 332.5,217.4 335.6,217.9 338.8,218.4 341.9,218.9 345.0,219.4 348.1,219.8 351.2,220.2 354.4,220.5 357.5,220.8 360.6,221.1 363.8,221.3 366.9,221.5 370.0,221.7 373.1,221.8 376.2,221.9 379.4,222.0 382.5,222.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"131.4\" x2=\"161.5\" y2=\"131.4\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"161.5\" y1=\"131.4\" x2=\"161.5\" y2=\"222.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"161.5\" cy=\"131.4\" r=\"5\" fill=\"#16a34a\"/><text x=\"161.5\" y=\"254.0\" text-anchor=\"middle\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 7.3</text><text x=\"422.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"82.0\" y=\"38.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"275.0\" y=\"69.0\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(t) = 2000(25 − t)²</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (18 minutes): this is the value of \\(25-t\\) (17.68). The question asks for \\(t\\), so you must subtract from 25.\nC (13 minutes): this assumes the water drains at a steady rate (half of 25 minutes). The rate is fastest at the start, so half the water leaves sooner than that.\nD (43 minutes): this comes from the negative root, which is not possible because the pool is empty after 25 minutes.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "completely full",
+                  "note": "Completely full means \\(t=0\\): substitute 0 to find the full quantity."
+                },
+                {
+                  "text": "nearest minute",
+                  "note": "A quadratic-type equation gives two roots: check each against the domain of the problem."
+                }
+              ],
+              "options": [
+                "7 minutes",
+                "18 minutes",
+                "13 minutes",
+                "43 minutes"
+              ],
+              "answer": 0,
+              "solution": "7 minutes"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q26-c",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "At what time does the rate of flow of water from the pool reach 20 kL/minute?",
+              "hint": "Use your rate from part (a). Be careful with the units: the question uses kilolitres, the rate is in litres. \\(1\\ \\text{kL}=1000\\ \\text{L}\\).",
+              "steps": [
+                {
+                  "explain": "Convert the units. \\(20\\ \\text{kL}=20\\times1000=20\\,000\\) litres.",
+                  "work": "\\(20\\ \\text{kL per min}=20\\,000\\ \\text{L per min}\\)"
+                },
+                {
+                  "explain": "Set the rate from part (a) equal to 20 000.",
+                  "work": "\\(4000(25-t)=20\\,000\\)"
+                },
+                {
+                  "explain": "Divide by 4000, then solve for \\(t\\).",
+                  "work": "\\(25-t=5\\)\n\\(t=20\\)"
+                },
+                {
+                  "explain": "Check: at \\(t=20\\) the rate is \\(4000\\times5=20\\,000\\) L/min \\(=20\\) kL/min  \\(\\checkmark\\)",
+                  "work": "\\(t=20\\) minutes"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (5 minutes): 5 is the value of \\(25-t\\), not of \\(t\\).\nB (30 minutes): this comes from using the negative rate \\(-4000(25-t)=20\\,000\\). The pool is empty at 25 minutes, so 30 is impossible.\nC (25 minutes): the units were not converted: \\(4000(25-t)=20\\) gives \\(t\\approx25\\), which is the time the pool is empty (rate 0), not 20 kL per minute.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "20 kL/minute",
+                  "note": "Convert units first: \\(1\\ \\text{kL}=1000\\ \\text{L}\\)."
+                },
+                {
+                  "text": "rate of flow",
+                  "note": "Use the formula from part (a), because that is the rate of removal."
+                }
+              ],
+              "options": [
+                "5 minutes",
+                "30 minutes",
+                "25 minutes",
+                "20 minutes"
+              ],
+              "answer": 3,
+              "solution": "20 minutes"
+            }
+          ],
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q26"
           }
         }
       ]

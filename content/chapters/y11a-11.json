@@ -6573,6 +6573,71 @@
             "school": "Shore School",
             "number": "Q19"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q17",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Find the exact solutions to the equation \\(1+2\\sin3x=2\\) in the domain \\(0\\le x\\le\\pi\\).",
+          "hint": "First rearrange to \\(\\sin3x=\\) a number. Then work with the angle \\(3x\\): find ALL its solutions in the range that corresponds to the given domain for \\(x\\) (it is three times as long), and only at the end divide by 3.",
+          "steps": [
+            {
+              "explain": "Rearrange to isolate the sine. Subtract 1, then divide by 2.",
+              "work": "\\(1+2\\sin3x=2\\)\n\\(2\\sin3x=1\\)\n\\(\\sin3x=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Change the domain to suit the angle \\(3x\\). If \\(0\\le x\\le\\pi\\), then multiplying by 3 gives \\(0\\le3x\\le3\\pi\\): one and a half full turns. We must find every angle in this longer range.",
+              "work": "\\(0\\le x\\le\\pi\\ \\Rightarrow\\ 0\\le3x\\le3\\pi\\)"
+            },
+            {
+              "explain": "Find the first two angles in one turn. Sine is positive in the first and second quadrants, and the related acute angle is \\(\\dfrac{\\pi}{6}\\) (because \\(\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}\\)).",
+              "work": "\\(3x=\\dfrac{\\pi}{6}\\)  (1st quadrant)\n\\(3x=\\pi-\\dfrac{\\pi}{6}=\\dfrac{5\\pi}{6}\\)  (2nd quadrant)"
+            },
+            {
+              "explain": "Add one full turn (\\(2\\pi\\)) to each of them to get the angles in the next turn; they are still less than \\(3\\pi\\).",
+              "work": "\\(3x=\\dfrac{\\pi}{6}+2\\pi=\\dfrac{13\\pi}{6}\\)\n\\(3x=\\dfrac{5\\pi}{6}+2\\pi=\\dfrac{17\\pi}{6}\\)   (both less than \\(3\\pi=\\dfrac{18\\pi}{6}\\); adding another \\(2\\pi\\) would be too big)"
+            },
+            {
+              "explain": "Divide all four angles by 3 to get \\(x\\). Divide the numerator by 3 (the denominator is multiplied by 3).",
+              "work": "\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{13\\pi}{18},\\ \\dfrac{17\\pi}{18}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"29.5\" y1=\"115.0\" x2=\"390.7\" y2=\"115.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"396.3,115.0 389.3,117.8 389.3,112.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"40.0\" y2=\"15.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,10.0 42.8,17.0 37.2,17.0\" fill=\"#475569\"/><text x=\"399.3\" y=\"131.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"52.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"80.0\" x2=\"370.0\" y2=\"80.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"34.0\" y=\"84.0\" text-anchor=\"end\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><polyline points=\"40.0,115.0 41.4,112.3 42.8,109.5 44.1,106.8 45.5,104.0 46.9,101.3 48.2,98.7 49.6,96.0 51.0,93.4 52.4,90.8 53.8,88.2 55.1,85.7 56.5,83.2 57.9,80.8 59.2,78.4 60.6,76.1 62.0,73.9 63.4,71.7 64.8,69.5 66.1,67.5 67.5,65.5 68.9,63.6 70.2,61.8 71.6,60.0 73.0,58.4 74.4,56.8 75.8,55.3 77.1,53.9 78.5,52.6 79.9,51.4 81.2,50.3 82.6,49.3 84.0,48.4 85.4,47.6 86.8,46.9 88.1,46.3 89.5,45.9 90.9,45.5 92.2,45.2 93.6,45.1 95.0,45.0 96.4,45.1 97.8,45.2 99.1,45.5 100.5,45.9 101.9,46.3 103.2,46.9 104.6,47.6 106.0,48.4 107.4,49.3 108.8,50.3 110.1,51.4 111.5,52.6 112.9,53.9 114.2,55.3 115.6,56.8 117.0,58.4 118.4,60.0 119.8,61.8 121.1,63.6 122.5,65.5 123.9,67.5 125.2,69.5 126.6,71.7 128.0,73.9 129.4,76.1 130.8,78.4 132.1,80.8 133.5,83.2 134.9,85.7 136.2,88.2 137.6,90.8 139.0,93.4 140.4,96.0 141.8,98.7 143.1,101.3 144.5,104.0 145.9,106.8 147.2,109.5 148.6,112.3 150.0,115.0 151.4,117.7 152.8,120.5 154.1,123.2 155.5,126.0 156.9,128.7 158.2,131.3 159.6,134.0 161.0,136.6 162.4,139.2 163.8,141.8 165.1,144.3 166.5,146.8 167.9,149.2 169.2,151.6 170.6,153.9 172.0,156.1 173.4,158.3 174.8,160.5 176.1,162.5 177.5,164.5 178.9,166.4 180.2,168.2 181.6,170.0 183.0,171.6 184.4,173.2 185.8,174.7 187.1,176.1 188.5,177.4 189.9,178.6 191.3,179.7 192.6,180.7 194.0,181.6 195.4,182.4 196.8,183.1 198.1,183.7 199.5,184.1 200.9,184.5 202.3,184.8 203.6,184.9 205.0,185.0 206.4,184.9 207.8,184.8 209.1,184.5 210.5,184.1 211.9,183.7 213.2,183.1 214.6,182.4 216.0,181.6 217.4,180.7 218.8,179.7 220.1,178.6 221.5,177.4 222.9,176.1 224.2,174.7 225.6,173.2 227.0,171.6 228.4,170.0 229.8,168.2 231.1,166.4 232.5,164.5 233.9,162.5 235.3,160.5 236.6,158.3 238.0,156.1 239.4,153.9 240.8,151.6 242.1,149.2 243.5,146.8 244.9,144.3 246.2,141.8 247.6,139.2 249.0,136.6 250.4,134.0 251.8,131.3 253.1,128.7 254.5,126.0 255.9,123.2 257.2,120.5 258.6,117.7 260.0,115.0 261.4,112.3 262.8,109.5 264.1,106.8 265.5,104.0 266.9,101.3 268.2,98.7 269.6,96.0 271.0,93.4 272.4,90.8 273.8,88.2 275.1,85.7 276.5,83.2 277.9,80.8 279.2,78.4 280.6,76.1 282.0,73.9 283.4,71.7 284.8,69.5 286.1,67.5 287.5,65.5 288.9,63.6 290.2,61.8 291.6,60.0 293.0,58.4 294.4,56.8 295.8,55.3 297.1,53.9 298.5,52.6 299.9,51.4 301.3,50.3 302.6,49.3 304.0,48.4 305.4,47.6 306.8,46.9 308.1,46.3 309.5,45.9 310.9,45.5 312.2,45.2 313.6,45.1 315.0,45.0 316.4,45.1 317.8,45.2 319.1,45.5 320.5,45.9 321.9,46.3 323.2,46.9 324.6,47.6 326.0,48.4 327.4,49.3 328.8,50.3 330.1,51.4 331.5,52.6 332.9,53.9 334.2,55.3 335.6,56.8 337.0,58.4 338.4,60.0 339.8,61.8 341.1,63.6 342.5,65.5 343.9,67.5 345.2,69.5 346.6,71.7 348.0,73.9 349.4,76.1 350.8,78.4 352.1,80.8 353.5,83.2 354.9,85.7 356.3,88.2 357.6,90.8 359.0,93.4 360.4,96.0 361.8,98.7 363.1,101.3 364.5,104.0 365.9,106.8 367.2,109.5 368.6,112.3 370.0,115.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"58.3\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"58.3\" y1=\"80.0\" x2=\"58.3\" y2=\"115.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"131.7\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"131.7\" y1=\"80.0\" x2=\"131.7\" y2=\"115.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"278.3\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"278.3\" y1=\"80.0\" x2=\"278.3\" y2=\"115.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"351.7\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"351.7\" y1=\"80.0\" x2=\"351.7\" y2=\"115.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"58.3\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"58.3\" y=\"143.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"51.8\" y1=\"133.0\" x2=\"64.9\" y2=\"133.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"131.7\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><text x=\"131.7\" y=\"143.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"124.6\" y1=\"133.0\" x2=\"138.8\" y2=\"133.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"278.3\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13π</text><text x=\"278.3\" y=\"143.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"269.0\" y1=\"133.0\" x2=\"287.7\" y2=\"133.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"351.7\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17π</text><text x=\"351.7\" y=\"143.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"9.89\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"342.3\" y1=\"133.0\" x2=\"361.0\" y2=\"133.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"34.0\" y=\"49.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"34.0\" y=\"189.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text></svg>"
+              }
+            },
+            {
+              "explain": "Check one answer. Take \\(x=\\dfrac{13\\pi}{18}\\): \\(3x=\\dfrac{13\\pi}{6}\\), and \\(\\sin\\dfrac{13\\pi}{6}=\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}\\), so \\(1+2\\times\\dfrac{1}{2}=2\\)  \\(\\checkmark\\)",
+              "work": "the graph of \\(y=\\sin3x\\) meets the line \\(y=\\dfrac{1}{2}\\) four times on \\(0\\le x\\le\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)): these are the solutions of \\(\\sin x=\\dfrac{1}{2}\\). The angle is \\(3x\\), so the values must be divided by 3.\nC (\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{7\\pi}{18},\\ \\dfrac{11\\pi}{18}\\)): the later solutions were found by adding \\(\\dfrac{\\pi}{3}\\) to the first ones. The sine of \\(3x\\) repeats every \\(2\\pi\\) in \\(3x\\), which is a gap of \\(\\dfrac{2\\pi}{3}\\) in \\(x\\).\nD (\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{13\\pi}{18}\\)): one solution is missing: the angle \\(\\dfrac{17\\pi}{6}\\) (which gives \\(x=\\dfrac{17\\pi}{18}\\)) is also less than \\(3\\pi\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "exact solutions",
+              "note": "Exact means leave the answers in terms of \\(\\pi\\), not as decimals."
+            },
+            {
+              "text": "domain",
+              "note": "If the angle is \\(3x\\), the domain of \\(3x\\) is three times longer than the domain of \\(x\\); find every solution in it."
+            }
+          ],
+          "options": [
+            "\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{13\\pi}{18},\\ \\dfrac{17\\pi}{18}\\)",
+            "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)",
+            "\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{7\\pi}{18},\\ \\dfrac{11\\pi}{18}\\)",
+            "\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{13\\pi}{18}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{13\\pi}{18},\\ \\dfrac{17\\pi}{18}\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q17"
+          }
         }
       ]
     },
@@ -10628,6 +10693,70 @@
             "school": "Shore School",
             "number": "Q21"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A sector has a radius of 4 cm and an area of \\(\\dfrac{8\\pi}{3}\\ \\text{cm}^2\\).\n\nFind the angle \\(\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 176\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"88.0\" x2=\"215.5\" y2=\"27.7\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"88.0\" x2=\"215.5\" y2=\"148.3\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M215.5,27.7 A195,195 0 0 1 215.5,148.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M68.0,75.6 A40,40 0 0 1 68.0,100.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"90.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"118.7\" y=\"47.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 cm</text><text x=\"185.0\" y=\"171.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "hint": "Use the area of a sector formula \\(A=\\dfrac{1}{2}r^2\\theta\\), where \\(\\theta\\) is in RADIANS. Substitute \\(r=4\\) and the given area, then solve for \\(\\theta\\).",
+          "steps": [
+            {
+              "explain": "Write the formula for the area of a sector. The angle \\(\\theta\\) must be in radians.",
+              "work": "\\(A=\\dfrac{1}{2}r^2\\theta\\)"
+            },
+            {
+              "explain": "Substitute the two given values: the radius \\(r=4\\) and the area \\(A=\\dfrac{8\\pi}{3}\\).",
+              "work": "\\(\\dfrac{8\\pi}{3}=\\dfrac{1}{2}\\times4^2\\times\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 176\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M30.0,88.0 L215.5,27.7 A195,195 0 0 1 215.5,148.3 Z\" fill=\"#dbeafe\" stroke=\"none\"/><line x1=\"30.0\" y1=\"88.0\" x2=\"215.5\" y2=\"27.7\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"88.0\" x2=\"215.5\" y2=\"148.3\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M215.5,27.7 A195,195 0 0 1 215.5,148.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M68.0,75.6 A40,40 0 0 1 68.0,100.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"90.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"15\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"118.7\" y=\"47.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 cm</text><text x=\"185.0\" y=\"171.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text><text x=\"100.3\" y=\"90.4\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = </text><text x=\"161.1\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8π</text><text x=\"161.1\" y=\"97.7\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.18\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"153.4\" y1=\"86.0\" x2=\"168.9\" y2=\"86.0\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><text x=\"172.9\" y=\"90.4\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"> cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify the right-hand side: \\(\\dfrac{1}{2}\\times16=8\\).",
+              "work": "\\(\\dfrac{8\\pi}{3}=8\\theta\\)"
+            },
+            {
+              "explain": "Divide both sides by 8 to get \\(\\theta\\) on its own. The 8's cancel.",
+              "work": "\\(\\theta=\\dfrac{8\\pi}{3}\\div8=\\dfrac{8\\pi}{3\\times8}=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Check. The angle \\(\\dfrac{\\pi}{3}\\) is a fraction \\(\\dfrac{\\pi}{3}\\div2\\pi=\\dfrac{1}{6}\\) of a full turn, so the sector should have \\(\\dfrac{1}{6}\\) of the circle's area \\(\\pi\\times4^2=16\\pi\\).",
+              "work": "\\(\\dfrac{1}{6}\\times16\\pi=\\dfrac{16\\pi}{6}=\\dfrac{8\\pi}{3}\\)  \\(\\checkmark\\)   (and \\(\\dfrac{\\pi}{3}=60^\\circ\\))"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{\\pi}{6}\\)): this comes from using \\(A=r^2\\theta\\) and forgetting the \\(\\dfrac{1}{2}\\): \\(\\theta=\\dfrac{8\\pi}{3}\\div16=\\dfrac{\\pi}{6}\\).\nC (\\(\\dfrac{2\\pi}{3}\\)): this comes from using \\(8\\) instead of \\(16\\) for \\(r^2\\) (the radius doubled instead of squared): \\(\\theta=\\dfrac{16\\pi}{3}\\div8=\\dfrac{2\\pi}{3}\\).\nD (\\(\\dfrac{4\\pi}{3}\\)): this comes from forgetting to SQUARE the radius: \\(\\theta=\\dfrac{2A}{r}=\\dfrac{16\\pi}{3}\\div4=\\dfrac{4\\pi}{3}\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Sector area: \\(A=\\dfrac{1}{2}r^2\\theta\\) (radians). Arc length: \\(l=r\\theta\\)."
+            },
+            {
+              "text": "Find the angle",
+              "note": "The answer is in radians because the area is given in terms of \\(\\pi\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{2\\pi}{3}\\)",
+            "\\(\\dfrac{4\\pi}{3}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{\\pi}{3}\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q12"
+          }
         }
       ]
     },
@@ -11198,6 +11327,218 @@
           "meta": {
             "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
             "school": "Shore School",
+            "number": "Q33"
+          }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q33",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The height \\(h(t)\\) metres of the tide above the mean sea level on 1st April is given by the following rule: \\(h(t)=4\\sin\\left(\\dfrac{\\pi}{8}t\\right)\\) where \\(t\\) is the number of hours after midnight.",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-adv-q33-a",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Draw a graph of \\(y=h(t)\\) for \\(0\\le t\\le24\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"96.0\" y1=\"128.0\" x2=\"479.9\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"485.5,128.0 478.5,130.8 478.5,125.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"256.8\" x2=\"100.0\" y2=\"-0.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-6.4 102.8,0.6 97.2,0.6\" fill=\"#475569\"/><text x=\"493.5\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"112.0\" y=\"1.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"160.0\" y1=\"125.0\" x2=\"160.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"220.0\" y1=\"125.0\" x2=\"220.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"229.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"280.0\" y1=\"125.0\" x2=\"280.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"340.0\" y1=\"125.0\" x2=\"340.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"349.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"400.0\" y1=\"125.0\" x2=\"400.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"460.0\" y1=\"125.0\" x2=\"460.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"469.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"92.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"92.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"97.0\" y1=\"16.0\" x2=\"103.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"240.0\" x2=\"103.0\" y2=\"240.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"120.0\" text-anchor=\"end\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean sea level</text><line x1=\"70.0\" y1=\"124.0\" x2=\"98.0\" y2=\"127.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 2\"/></svg>"
+              },
+              "hint": "Find the amplitude (the number in front of the sine) and the period (\\(\\dfrac{2\\pi}{\\text{coefficient of }t}\\)). Then plot the five key points of one period (zero, maximum, zero, minimum, zero), repeat, and finish at \\(t=24\\).",
+              "steps": [
+                {
+                  "explain": "Find the amplitude. The number in front of the sine is 4, so the graph goes up to 4 and down to \\(-4\\).",
+                  "work": "amplitude \\(=4\\)"
+                },
+                {
+                  "explain": "Find the period. \\(\\sin(kt)\\) has period \\(\\dfrac{2\\pi}{k}\\). Here \\(k=\\dfrac{\\pi}{8}\\).",
+                  "work": "period \\(=2\\pi\\div\\dfrac{\\pi}{8}=2\\pi\\times\\dfrac{8}{\\pi}=16\\) hours"
+                },
+                {
+                  "explain": "Find the five key points of the first period, spaced one quarter of the period (4 hours) apart: starts at 0, maximum at 4, back to 0 at 8, minimum at 12, back to 0 at 16.",
+                  "work": "\\(h(0)=4\\sin0=0\\)\n\\(h(4)=4\\sin\\dfrac{\\pi}{2}=4\\)\n\\(h(8)=4\\sin\\pi=0\\)\n\\(h(12)=4\\sin\\dfrac{3\\pi}{2}=-4\\)\n\\(h(16)=4\\sin2\\pi=0\\)"
+                },
+                {
+                  "explain": "The domain goes up to \\(t=24\\), which is 8 more hours: half of another period. So the curve rises to the next maximum at \\(t=20\\) and comes back to 0 at \\(t=24\\).",
+                  "work": "\\(h(20)=4\\sin\\dfrac{5\\pi}{2}=4\\)\n\\(h(24)=4\\sin3\\pi=0\\)"
+                },
+                {
+                  "explain": "Draw axes labelled \\(t\\) (hours after midnight) and \\(h\\) (metres). Plot the seven points and join them with a smooth wave. Label the maximum 4 and minimum \\(-4\\).",
+                  "work": "smooth sine wave through \\((0,0),(4,4),(8,0),(12,-4),(16,0),(20,4),(24,0)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"96.0\" y1=\"128.0\" x2=\"479.9\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"485.5,128.0 478.5,130.8 478.5,125.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"256.8\" x2=\"100.0\" y2=\"-0.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-6.4 102.8,0.6 97.2,0.6\" fill=\"#475569\"/><text x=\"493.5\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"112.0\" y=\"1.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"100.0,128.0 101.5,123.6 103.0,119.2 104.5,114.8 106.0,110.5 107.5,106.1 109.0,101.9 110.5,97.6 112.0,93.4 113.5,89.2 115.0,85.1 116.5,81.1 118.0,77.2 119.5,73.3 121.0,69.5 122.5,65.8 124.0,62.2 125.5,58.7 127.0,55.3 128.5,52.0 130.0,48.8 131.5,45.8 133.0,42.8 134.5,40.0 136.0,37.4 137.5,34.9 139.0,32.5 140.5,30.3 142.0,28.2 143.5,26.3 145.0,24.5 146.5,22.9 148.0,21.5 149.5,20.2 151.0,19.1 152.5,18.2 154.0,17.4 155.5,16.8 157.0,16.3 158.5,16.1 160.0,16.0 161.5,16.1 163.0,16.3 164.5,16.8 166.0,17.4 167.5,18.2 169.0,19.1 170.5,20.2 172.0,21.5 173.5,22.9 175.0,24.5 176.5,26.3 178.0,28.2 179.5,30.3 181.0,32.5 182.5,34.9 184.0,37.4 185.5,40.0 187.0,42.8 188.5,45.8 190.0,48.8 191.5,52.0 193.0,55.3 194.5,58.7 196.0,62.2 197.5,65.8 199.0,69.5 200.5,73.3 202.0,77.2 203.5,81.1 205.0,85.1 206.5,89.2 208.0,93.4 209.5,97.6 211.0,101.9 212.5,106.1 214.0,110.5 215.5,114.8 217.0,119.2 218.5,123.6 220.0,128.0 221.5,132.4 223.0,136.8 224.5,141.2 226.0,145.5 227.5,149.9 229.0,154.1 230.5,158.4 232.0,162.6 233.5,166.8 235.0,170.9 236.5,174.9 238.0,178.8 239.5,182.7 241.0,186.5 242.5,190.2 244.0,193.8 245.5,197.3 247.0,200.7 248.5,204.0 250.0,207.2 251.5,210.2 253.0,213.2 254.5,216.0 256.0,218.6 257.5,221.1 259.0,223.5 260.5,225.7 262.0,227.8 263.5,229.7 265.0,231.5 266.5,233.1 268.0,234.5 269.5,235.8 271.0,236.9 272.5,237.8 274.0,238.6 275.5,239.2 277.0,239.7 278.5,239.9 280.0,240.0 281.5,239.9 283.0,239.7 284.5,239.2 286.0,238.6 287.5,237.8 289.0,236.9 290.5,235.8 292.0,234.5 293.5,233.1 295.0,231.5 296.5,229.7 298.0,227.8 299.5,225.7 301.0,223.5 302.5,221.1 304.0,218.6 305.5,216.0 307.0,213.2 308.5,210.2 310.0,207.2 311.5,204.0 313.0,200.7 314.5,197.3 316.0,193.8 317.5,190.2 319.0,186.5 320.5,182.7 322.0,178.8 323.5,174.9 325.0,170.9 326.5,166.8 328.0,162.6 329.5,158.4 331.0,154.1 332.5,149.9 334.0,145.5 335.5,141.2 337.0,136.8 338.5,132.4 340.0,128.0 341.5,123.6 343.0,119.2 344.5,114.8 346.0,110.5 347.5,106.1 349.0,101.9 350.5,97.6 352.0,93.4 353.5,89.2 355.0,85.1 356.5,81.1 358.0,77.2 359.5,73.3 361.0,69.5 362.5,65.8 364.0,62.2 365.5,58.7 367.0,55.3 368.5,52.0 370.0,48.8 371.5,45.8 373.0,42.8 374.5,40.0 376.0,37.4 377.5,34.9 379.0,32.5 380.5,30.3 382.0,28.2 383.5,26.3 385.0,24.5 386.5,22.9 388.0,21.5 389.5,20.2 391.0,19.1 392.5,18.2 394.0,17.4 395.5,16.8 397.0,16.3 398.5,16.1 400.0,16.0 401.5,16.1 403.0,16.3 404.5,16.8 406.0,17.4 407.5,18.2 409.0,19.1 410.5,20.2 412.0,21.5 413.5,22.9 415.0,24.5 416.5,26.3 418.0,28.2 419.5,30.3 421.0,32.5 422.5,34.9 424.0,37.4 425.5,40.0 427.0,42.8 428.5,45.8 430.0,48.8 431.5,52.0 433.0,55.3 434.5,58.7 436.0,62.2 437.5,65.8 439.0,69.5 440.5,73.3 442.0,77.2 443.5,81.1 445.0,85.1 446.5,89.2 448.0,93.4 449.5,97.6 451.0,101.9 452.5,106.1 454.0,110.5 455.5,114.8 457.0,119.2 458.5,123.6 460.0,128.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"125.0\" x2=\"160.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"220.0\" y1=\"125.0\" x2=\"220.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"229.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"280.0\" y1=\"125.0\" x2=\"280.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"340.0\" y1=\"125.0\" x2=\"340.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"349.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"400.0\" y1=\"125.0\" x2=\"400.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"460.0\" y1=\"125.0\" x2=\"460.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"469.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"92.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"92.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"97.0\" y1=\"16.0\" x2=\"103.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"240.0\" x2=\"103.0\" y2=\"240.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"120.0\" text-anchor=\"end\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean sea level</text><line x1=\"70.0\" y1=\"124.0\" x2=\"98.0\" y2=\"127.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 2\"/></svg>"
+                  }
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "graph",
+                  "note": "A sketch of a sine wave needs: the amplitude, the period and the key points (zeros, maxima, minima), labelled."
+                },
+                {
+                  "text": "Draw a graph",
+                  "note": "Label both axes and mark the scale."
+                }
+              ],
+              "answer": "A sine curve with amplitude 4 and period 16. The graph passes through \\((0,0)\\), \\((4,4)\\), \\((8,0)\\), \\((12,-4)\\), \\((16,0)\\), \\((20,4)\\) and \\((24,0)\\): maximum height 4 at \\(t=4\\) and \\(t=20\\), minimum height \\(-4\\) at \\(t=12\\).",
+              "solution": "A sine curve with amplitude 4 and period 16. The graph passes through \\((0,0)\\), \\((4,4)\\), \\((8,0)\\), \\((12,-4)\\), \\((16,0)\\), \\((20,4)\\) and \\((24,0)\\): maximum height 4 at \\(t=4\\) and \\(t=20\\), minimum height \\(-4\\) at \\(t=12\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q33-b",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "At which time(s) does the high tide occur?",
+              "hint": "High tide is when the height is at its greatest. For a sine graph, the maximum happens when the sine equals 1. Find the values of \\(t\\) for which \\(\\sin\\left(\\dfrac{\\pi}{8}t\\right)=1\\) in the 24 hours, then convert hours after midnight to clock times.",
+              "steps": [
+                {
+                  "explain": "High tide is when the height is greatest, so \\(\\sin\\left(\\dfrac{\\pi}{8}t\\right)=1\\).",
+                  "work": "\\(\\sin\\left(\\dfrac{\\pi}{8}t\\right)=1\\)"
+                },
+                {
+                  "explain": "The sine equals 1 at \\(\\dfrac{\\pi}{2}\\), and again one full turn later at \\(\\dfrac{5\\pi}{2}\\). Set the angle equal to each.",
+                  "work": "\\(\\dfrac{\\pi}{8}t=\\dfrac{\\pi}{2}\\ \\Rightarrow\\ t=4\\)\n\\(\\dfrac{\\pi}{8}t=\\dfrac{5\\pi}{2}\\ \\Rightarrow\\ t=20\\)"
+                },
+                {
+                  "explain": "Check that a further maximum \\(t=36\\) is outside the range \\(0\\le t\\le24\\). Convert to clock times: 4 hours after midnight is 4 am and 20 hours after midnight is 8 pm.",
+                  "work": "\\(t=4\\) is 4 am;  \\(t=20\\) is 8 pm",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"96.0\" y1=\"128.0\" x2=\"479.9\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"485.5,128.0 478.5,130.8 478.5,125.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"256.8\" x2=\"100.0\" y2=\"-0.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-6.4 102.8,0.6 97.2,0.6\" fill=\"#475569\"/><text x=\"493.5\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"112.0\" y=\"1.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"100.0,128.0 101.5,123.6 103.0,119.2 104.5,114.8 106.0,110.5 107.5,106.1 109.0,101.9 110.5,97.6 112.0,93.4 113.5,89.2 115.0,85.1 116.5,81.1 118.0,77.2 119.5,73.3 121.0,69.5 122.5,65.8 124.0,62.2 125.5,58.7 127.0,55.3 128.5,52.0 130.0,48.8 131.5,45.8 133.0,42.8 134.5,40.0 136.0,37.4 137.5,34.9 139.0,32.5 140.5,30.3 142.0,28.2 143.5,26.3 145.0,24.5 146.5,22.9 148.0,21.5 149.5,20.2 151.0,19.1 152.5,18.2 154.0,17.4 155.5,16.8 157.0,16.3 158.5,16.1 160.0,16.0 161.5,16.1 163.0,16.3 164.5,16.8 166.0,17.4 167.5,18.2 169.0,19.1 170.5,20.2 172.0,21.5 173.5,22.9 175.0,24.5 176.5,26.3 178.0,28.2 179.5,30.3 181.0,32.5 182.5,34.9 184.0,37.4 185.5,40.0 187.0,42.8 188.5,45.8 190.0,48.8 191.5,52.0 193.0,55.3 194.5,58.7 196.0,62.2 197.5,65.8 199.0,69.5 200.5,73.3 202.0,77.2 203.5,81.1 205.0,85.1 206.5,89.2 208.0,93.4 209.5,97.6 211.0,101.9 212.5,106.1 214.0,110.5 215.5,114.8 217.0,119.2 218.5,123.6 220.0,128.0 221.5,132.4 223.0,136.8 224.5,141.2 226.0,145.5 227.5,149.9 229.0,154.1 230.5,158.4 232.0,162.6 233.5,166.8 235.0,170.9 236.5,174.9 238.0,178.8 239.5,182.7 241.0,186.5 242.5,190.2 244.0,193.8 245.5,197.3 247.0,200.7 248.5,204.0 250.0,207.2 251.5,210.2 253.0,213.2 254.5,216.0 256.0,218.6 257.5,221.1 259.0,223.5 260.5,225.7 262.0,227.8 263.5,229.7 265.0,231.5 266.5,233.1 268.0,234.5 269.5,235.8 271.0,236.9 272.5,237.8 274.0,238.6 275.5,239.2 277.0,239.7 278.5,239.9 280.0,240.0 281.5,239.9 283.0,239.7 284.5,239.2 286.0,238.6 287.5,237.8 289.0,236.9 290.5,235.8 292.0,234.5 293.5,233.1 295.0,231.5 296.5,229.7 298.0,227.8 299.5,225.7 301.0,223.5 302.5,221.1 304.0,218.6 305.5,216.0 307.0,213.2 308.5,210.2 310.0,207.2 311.5,204.0 313.0,200.7 314.5,197.3 316.0,193.8 317.5,190.2 319.0,186.5 320.5,182.7 322.0,178.8 323.5,174.9 325.0,170.9 326.5,166.8 328.0,162.6 329.5,158.4 331.0,154.1 332.5,149.9 334.0,145.5 335.5,141.2 337.0,136.8 338.5,132.4 340.0,128.0 341.5,123.6 343.0,119.2 344.5,114.8 346.0,110.5 347.5,106.1 349.0,101.9 350.5,97.6 352.0,93.4 353.5,89.2 355.0,85.1 356.5,81.1 358.0,77.2 359.5,73.3 361.0,69.5 362.5,65.8 364.0,62.2 365.5,58.7 367.0,55.3 368.5,52.0 370.0,48.8 371.5,45.8 373.0,42.8 374.5,40.0 376.0,37.4 377.5,34.9 379.0,32.5 380.5,30.3 382.0,28.2 383.5,26.3 385.0,24.5 386.5,22.9 388.0,21.5 389.5,20.2 391.0,19.1 392.5,18.2 394.0,17.4 395.5,16.8 397.0,16.3 398.5,16.1 400.0,16.0 401.5,16.1 403.0,16.3 404.5,16.8 406.0,17.4 407.5,18.2 409.0,19.1 410.5,20.2 412.0,21.5 413.5,22.9 415.0,24.5 416.5,26.3 418.0,28.2 419.5,30.3 421.0,32.5 422.5,34.9 424.0,37.4 425.5,40.0 427.0,42.8 428.5,45.8 430.0,48.8 431.5,52.0 433.0,55.3 434.5,58.7 436.0,62.2 437.5,65.8 439.0,69.5 440.5,73.3 442.0,77.2 443.5,81.1 445.0,85.1 446.5,89.2 448.0,93.4 449.5,97.6 451.0,101.9 452.5,106.1 454.0,110.5 455.5,114.8 457.0,119.2 458.5,123.6 460.0,128.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"125.0\" x2=\"160.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"220.0\" y1=\"125.0\" x2=\"220.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"229.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"280.0\" y1=\"125.0\" x2=\"280.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"340.0\" y1=\"125.0\" x2=\"340.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"349.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"400.0\" y1=\"125.0\" x2=\"400.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"460.0\" y1=\"125.0\" x2=\"460.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"469.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"92.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"92.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"97.0\" y1=\"16.0\" x2=\"103.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"240.0\" x2=\"103.0\" y2=\"240.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"120.0\" text-anchor=\"end\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean sea level</text><line x1=\"70.0\" y1=\"124.0\" x2=\"98.0\" y2=\"127.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 2\"/><line x1=\"160.0\" y1=\"128.0\" x2=\"160.0\" y2=\"16.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"160.0\" cy=\"16.0\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"400.0\" y1=\"128.0\" x2=\"400.0\" y2=\"16.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"400.0\" cy=\"16.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"160.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 4)</text><text x=\"400.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(20, 4)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (4 am only): there are two maximums in the 24 hours, one in each period. The second is at \\(t=20\\), 8 pm.\nB (8 am and 4 pm): these are the times when the tide is at mean sea level (\\(t=8\\) and \\(t=16\\)), not at its highest.\nC (12 noon): at \\(t=12\\) the tide is at its LOWEST (\\(h=-4\\)), which is low tide.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "high tide",
+                  "note": "High tide = maximum height. For \\(h=4\\sin(\\dots)\\) that is when the sine is 1."
+                },
+                {
+                  "text": "time(s)",
+                  "note": "There can be more than one maximum in the domain. Check every period."
+                }
+              ],
+              "options": [
+                "4 am only",
+                "8 am and 4 pm",
+                "12 noon",
+                "4 am and 8 pm"
+              ],
+              "answer": 3,
+              "solution": "4 am and 8 pm"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q33-c",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "What was the height of the high tide?",
+              "hint": "The height of the high tide is the maximum value of \\(h(t)\\). The greatest value of a sine is 1. What does that make \\(4\\sin(\\dots)\\)?",
+              "steps": [
+                {
+                  "explain": "The maximum value of \\(\\sin(\\dots)\\) is 1.",
+                  "work": "\\(\\sin\\left(\\dfrac{\\pi}{8}t\\right)\\le1\\)"
+                },
+                {
+                  "explain": "Multiply by 4 to find the maximum height. This is the amplitude.",
+                  "work": "\\(h_{\\max}=4\\times1=4\\) metres"
+                },
+                {
+                  "explain": "Check with the high tide time from part (b): \\(h(4)=4\\sin\\dfrac{\\pi}{2}=4\\)  \\(\\checkmark\\)",
+                  "work": "the high tide is 4 metres above the mean sea level",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"96.0\" y1=\"128.0\" x2=\"479.9\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"485.5,128.0 478.5,130.8 478.5,125.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"256.8\" x2=\"100.0\" y2=\"-0.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-6.4 102.8,0.6 97.2,0.6\" fill=\"#475569\"/><text x=\"493.5\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"112.0\" y=\"1.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"100.0,128.0 101.5,123.6 103.0,119.2 104.5,114.8 106.0,110.5 107.5,106.1 109.0,101.9 110.5,97.6 112.0,93.4 113.5,89.2 115.0,85.1 116.5,81.1 118.0,77.2 119.5,73.3 121.0,69.5 122.5,65.8 124.0,62.2 125.5,58.7 127.0,55.3 128.5,52.0 130.0,48.8 131.5,45.8 133.0,42.8 134.5,40.0 136.0,37.4 137.5,34.9 139.0,32.5 140.5,30.3 142.0,28.2 143.5,26.3 145.0,24.5 146.5,22.9 148.0,21.5 149.5,20.2 151.0,19.1 152.5,18.2 154.0,17.4 155.5,16.8 157.0,16.3 158.5,16.1 160.0,16.0 161.5,16.1 163.0,16.3 164.5,16.8 166.0,17.4 167.5,18.2 169.0,19.1 170.5,20.2 172.0,21.5 173.5,22.9 175.0,24.5 176.5,26.3 178.0,28.2 179.5,30.3 181.0,32.5 182.5,34.9 184.0,37.4 185.5,40.0 187.0,42.8 188.5,45.8 190.0,48.8 191.5,52.0 193.0,55.3 194.5,58.7 196.0,62.2 197.5,65.8 199.0,69.5 200.5,73.3 202.0,77.2 203.5,81.1 205.0,85.1 206.5,89.2 208.0,93.4 209.5,97.6 211.0,101.9 212.5,106.1 214.0,110.5 215.5,114.8 217.0,119.2 218.5,123.6 220.0,128.0 221.5,132.4 223.0,136.8 224.5,141.2 226.0,145.5 227.5,149.9 229.0,154.1 230.5,158.4 232.0,162.6 233.5,166.8 235.0,170.9 236.5,174.9 238.0,178.8 239.5,182.7 241.0,186.5 242.5,190.2 244.0,193.8 245.5,197.3 247.0,200.7 248.5,204.0 250.0,207.2 251.5,210.2 253.0,213.2 254.5,216.0 256.0,218.6 257.5,221.1 259.0,223.5 260.5,225.7 262.0,227.8 263.5,229.7 265.0,231.5 266.5,233.1 268.0,234.5 269.5,235.8 271.0,236.9 272.5,237.8 274.0,238.6 275.5,239.2 277.0,239.7 278.5,239.9 280.0,240.0 281.5,239.9 283.0,239.7 284.5,239.2 286.0,238.6 287.5,237.8 289.0,236.9 290.5,235.8 292.0,234.5 293.5,233.1 295.0,231.5 296.5,229.7 298.0,227.8 299.5,225.7 301.0,223.5 302.5,221.1 304.0,218.6 305.5,216.0 307.0,213.2 308.5,210.2 310.0,207.2 311.5,204.0 313.0,200.7 314.5,197.3 316.0,193.8 317.5,190.2 319.0,186.5 320.5,182.7 322.0,178.8 323.5,174.9 325.0,170.9 326.5,166.8 328.0,162.6 329.5,158.4 331.0,154.1 332.5,149.9 334.0,145.5 335.5,141.2 337.0,136.8 338.5,132.4 340.0,128.0 341.5,123.6 343.0,119.2 344.5,114.8 346.0,110.5 347.5,106.1 349.0,101.9 350.5,97.6 352.0,93.4 353.5,89.2 355.0,85.1 356.5,81.1 358.0,77.2 359.5,73.3 361.0,69.5 362.5,65.8 364.0,62.2 365.5,58.7 367.0,55.3 368.5,52.0 370.0,48.8 371.5,45.8 373.0,42.8 374.5,40.0 376.0,37.4 377.5,34.9 379.0,32.5 380.5,30.3 382.0,28.2 383.5,26.3 385.0,24.5 386.5,22.9 388.0,21.5 389.5,20.2 391.0,19.1 392.5,18.2 394.0,17.4 395.5,16.8 397.0,16.3 398.5,16.1 400.0,16.0 401.5,16.1 403.0,16.3 404.5,16.8 406.0,17.4 407.5,18.2 409.0,19.1 410.5,20.2 412.0,21.5 413.5,22.9 415.0,24.5 416.5,26.3 418.0,28.2 419.5,30.3 421.0,32.5 422.5,34.9 424.0,37.4 425.5,40.0 427.0,42.8 428.5,45.8 430.0,48.8 431.5,52.0 433.0,55.3 434.5,58.7 436.0,62.2 437.5,65.8 439.0,69.5 440.5,73.3 442.0,77.2 443.5,81.1 445.0,85.1 446.5,89.2 448.0,93.4 449.5,97.6 451.0,101.9 452.5,106.1 454.0,110.5 455.5,114.8 457.0,119.2 458.5,123.6 460.0,128.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"125.0\" x2=\"160.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"220.0\" y1=\"125.0\" x2=\"220.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"229.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"280.0\" y1=\"125.0\" x2=\"280.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"340.0\" y1=\"125.0\" x2=\"340.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"349.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"400.0\" y1=\"125.0\" x2=\"400.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"460.0\" y1=\"125.0\" x2=\"460.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"469.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"92.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"92.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"97.0\" y1=\"16.0\" x2=\"103.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"240.0\" x2=\"103.0\" y2=\"240.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"120.0\" text-anchor=\"end\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean sea level</text><line x1=\"70.0\" y1=\"124.0\" x2=\"98.0\" y2=\"127.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 2\"/><line x1=\"160.0\" y1=\"128.0\" x2=\"160.0\" y2=\"16.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"160.0\" cy=\"16.0\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"400.0\" y1=\"128.0\" x2=\"400.0\" y2=\"16.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"400.0\" cy=\"16.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"160.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 4)</text><text x=\"400.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(20, 4)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (8 metres): this is the RANGE (the difference between the high tide, 4, and the low tide, \\(-4\\)). The height of the high tide is measured from mean sea level.\nC (2 metres): this is half of the amplitude. The amplitude is the number multiplying the sine, which is 4.\nD (0 metres): this is the mean sea level, where the tide crosses the axis. The high tide is the top of the wave.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "height of the high tide",
+                  "note": "Height of the high tide = amplitude = the number multiplying the sine (measured from mean sea level)."
+                },
+                {
+                  "text": "What was",
+                  "note": "Include the units (metres)."
+                }
+              ],
+              "options": [
+                "8 metres",
+                "4 metres",
+                "2 metres",
+                "0 metres"
+              ],
+              "answer": 1,
+              "solution": "4 metres"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q33-d",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "What was the height of the tide at 10 a.m.?\n\n(Answer correct to 1 decimal place)",
+              "hint": "Turn 10 a.m. into a value of \\(t\\) (hours after midnight). Substitute it into \\(h(t)\\), with the calculator in RADIAN mode because the angle contains \\(\\pi\\). A negative answer means below mean sea level.",
+              "steps": [
+                {
+                  "explain": "Convert the time. 10 a.m. is 10 hours after midnight.",
+                  "work": "\\(t=10\\)"
+                },
+                {
+                  "explain": "Substitute \\(t=10\\) into the rule.",
+                  "work": "\\(h(10)=4\\sin\\left(\\dfrac{\\pi}{8}\\times10\\right)\\)\n\\(=4\\sin\\dfrac{5\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Evaluate the sine. The angle \\(\\dfrac{5\\pi}{4}\\) is in the third quadrant, where sine is negative, and its related acute angle is \\(\\dfrac{\\pi}{4}\\). So \\(\\sin\\dfrac{5\\pi}{4}=-\\sin\\dfrac{\\pi}{4}=-\\dfrac{\\sqrt{2}}{2}\\).",
+                  "work": "\\(h(10)=4\\times\\left(-\\dfrac{\\sqrt{2}}{2}\\right)=-2\\sqrt{2}\\)\n\\(=-2.828\\dots\\)"
+                },
+                {
+                  "explain": "Round to 1 decimal place and interpret. The negative sign means the tide is BELOW mean sea level. This agrees with the graph: at 10 a.m. the curve is between the zero at 8 am and the low tide at noon.",
+                  "work": "\\(h(10)\\approx-2.8\\) metres",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"96.0\" y1=\"128.0\" x2=\"479.9\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"485.5,128.0 478.5,130.8 478.5,125.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"256.8\" x2=\"100.0\" y2=\"-0.8\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-6.4 102.8,0.6 97.2,0.6\" fill=\"#475569\"/><text x=\"493.5\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"112.0\" y=\"1.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"100.0,128.0 101.5,123.6 103.0,119.2 104.5,114.8 106.0,110.5 107.5,106.1 109.0,101.9 110.5,97.6 112.0,93.4 113.5,89.2 115.0,85.1 116.5,81.1 118.0,77.2 119.5,73.3 121.0,69.5 122.5,65.8 124.0,62.2 125.5,58.7 127.0,55.3 128.5,52.0 130.0,48.8 131.5,45.8 133.0,42.8 134.5,40.0 136.0,37.4 137.5,34.9 139.0,32.5 140.5,30.3 142.0,28.2 143.5,26.3 145.0,24.5 146.5,22.9 148.0,21.5 149.5,20.2 151.0,19.1 152.5,18.2 154.0,17.4 155.5,16.8 157.0,16.3 158.5,16.1 160.0,16.0 161.5,16.1 163.0,16.3 164.5,16.8 166.0,17.4 167.5,18.2 169.0,19.1 170.5,20.2 172.0,21.5 173.5,22.9 175.0,24.5 176.5,26.3 178.0,28.2 179.5,30.3 181.0,32.5 182.5,34.9 184.0,37.4 185.5,40.0 187.0,42.8 188.5,45.8 190.0,48.8 191.5,52.0 193.0,55.3 194.5,58.7 196.0,62.2 197.5,65.8 199.0,69.5 200.5,73.3 202.0,77.2 203.5,81.1 205.0,85.1 206.5,89.2 208.0,93.4 209.5,97.6 211.0,101.9 212.5,106.1 214.0,110.5 215.5,114.8 217.0,119.2 218.5,123.6 220.0,128.0 221.5,132.4 223.0,136.8 224.5,141.2 226.0,145.5 227.5,149.9 229.0,154.1 230.5,158.4 232.0,162.6 233.5,166.8 235.0,170.9 236.5,174.9 238.0,178.8 239.5,182.7 241.0,186.5 242.5,190.2 244.0,193.8 245.5,197.3 247.0,200.7 248.5,204.0 250.0,207.2 251.5,210.2 253.0,213.2 254.5,216.0 256.0,218.6 257.5,221.1 259.0,223.5 260.5,225.7 262.0,227.8 263.5,229.7 265.0,231.5 266.5,233.1 268.0,234.5 269.5,235.8 271.0,236.9 272.5,237.8 274.0,238.6 275.5,239.2 277.0,239.7 278.5,239.9 280.0,240.0 281.5,239.9 283.0,239.7 284.5,239.2 286.0,238.6 287.5,237.8 289.0,236.9 290.5,235.8 292.0,234.5 293.5,233.1 295.0,231.5 296.5,229.7 298.0,227.8 299.5,225.7 301.0,223.5 302.5,221.1 304.0,218.6 305.5,216.0 307.0,213.2 308.5,210.2 310.0,207.2 311.5,204.0 313.0,200.7 314.5,197.3 316.0,193.8 317.5,190.2 319.0,186.5 320.5,182.7 322.0,178.8 323.5,174.9 325.0,170.9 326.5,166.8 328.0,162.6 329.5,158.4 331.0,154.1 332.5,149.9 334.0,145.5 335.5,141.2 337.0,136.8 338.5,132.4 340.0,128.0 341.5,123.6 343.0,119.2 344.5,114.8 346.0,110.5 347.5,106.1 349.0,101.9 350.5,97.6 352.0,93.4 353.5,89.2 355.0,85.1 356.5,81.1 358.0,77.2 359.5,73.3 361.0,69.5 362.5,65.8 364.0,62.2 365.5,58.7 367.0,55.3 368.5,52.0 370.0,48.8 371.5,45.8 373.0,42.8 374.5,40.0 376.0,37.4 377.5,34.9 379.0,32.5 380.5,30.3 382.0,28.2 383.5,26.3 385.0,24.5 386.5,22.9 388.0,21.5 389.5,20.2 391.0,19.1 392.5,18.2 394.0,17.4 395.5,16.8 397.0,16.3 398.5,16.1 400.0,16.0 401.5,16.1 403.0,16.3 404.5,16.8 406.0,17.4 407.5,18.2 409.0,19.1 410.5,20.2 412.0,21.5 413.5,22.9 415.0,24.5 416.5,26.3 418.0,28.2 419.5,30.3 421.0,32.5 422.5,34.9 424.0,37.4 425.5,40.0 427.0,42.8 428.5,45.8 430.0,48.8 431.5,52.0 433.0,55.3 434.5,58.7 436.0,62.2 437.5,65.8 439.0,69.5 440.5,73.3 442.0,77.2 443.5,81.1 445.0,85.1 446.5,89.2 448.0,93.4 449.5,97.6 451.0,101.9 452.5,106.1 454.0,110.5 455.5,114.8 457.0,119.2 458.5,123.6 460.0,128.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"125.0\" x2=\"160.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"220.0\" y1=\"125.0\" x2=\"220.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"229.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"280.0\" y1=\"125.0\" x2=\"280.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"340.0\" y1=\"125.0\" x2=\"340.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"349.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"400.0\" y1=\"125.0\" x2=\"400.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"460.0\" y1=\"125.0\" x2=\"460.0\" y2=\"131.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"469.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><text x=\"92.0\" y=\"20.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"92.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"97.0\" y1=\"16.0\" x2=\"103.0\" y2=\"16.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"240.0\" x2=\"103.0\" y2=\"240.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"120.0\" text-anchor=\"end\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean sea level</text><line x1=\"70.0\" y1=\"124.0\" x2=\"98.0\" y2=\"127.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 2\"/><line x1=\"250.0\" y1=\"128.0\" x2=\"250.0\" y2=\"207.2\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"250.0\" cy=\"207.2\" r=\"5.5\" fill=\"#d97706\"/><text x=\"260.0\" y=\"221.2\" text-anchor=\"start\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(10, −2.8)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(2.8\\) metres): the sign has been lost. At 10 am the tide is on its way down to low tide at noon, so it is below mean sea level (negative).\nC (\\(0.3\\) metres): this comes from a calculator in DEGREE mode: the angle \\(\\dfrac{5\\pi}{4}\\approx3.93\\) was read as 3.93 degrees, giving \\(4\\sin3.93^\\circ\\approx0.3\\). Always use RADIAN mode when the angle contains \\(\\pi\\).\nD (\\(-4.0\\) metres): this is the height at 12 noon (low tide), not at 10 am.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "height of the tide",
+                  "note": "Substitute the time into \\(h(t)\\); a negative height means below mean sea level."
+                },
+                {
+                  "text": "10 a.m.",
+                  "note": "Convert clock time to hours after midnight: 10 a.m. is \\(t=10\\)."
+                }
+              ],
+              "options": [
+                "\\(-2.8\\) metres (2.8 metres below mean sea level)",
+                "\\(2.8\\) metres",
+                "\\(0.3\\) metres",
+                "\\(-4.0\\) metres"
+              ],
+              "answer": 0,
+              "solution": "\\(-2.8\\) metres (2.8 metres below mean sea level)"
+            }
+          ],
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
             "number": "Q33"
           }
         }

@@ -3284,6 +3284,267 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The displacement of a particle is described by the equation \\(x=4te^{-t}+3\\), where \\(x\\) is the displacement from the origin in cm and \\(t\\) is the time in seconds.",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-adv-q30-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the particle's initial displacement.",
+              "hint": "'Initial' means at the very start, when the time is zero. Substitute \\(t=0\\) into the formula.",
+              "steps": [
+                {
+                  "explain": "'Initial' means at the start, when \\(t=0\\).",
+                  "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "Substitute \\(t=0\\) into \\(x=4te^{-t}+3\\). Note that \\(e^0=1\\) and that anything multiplied by \\(0\\) is 0.",
+                  "work": "\\(x=4(0)e^{0}+3\\)\n\\(=0+3=3\\)"
+                },
+                {
+                  "explain": "State the answer with units.",
+                  "work": "initial displacement \\(=3\\) cm"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (0 cm): the constant \\(+3\\) was left out: at \\(t=0\\) the first term is 0 but the 3 remains.\nB (7 cm): this treats \\(4te^{-t}\\) as 4 at \\(t=0\\). Since \\(t=0\\), the whole first term is 0.\nD (4 cm): this takes \\(4te^{-t}\\) as \\(4\\times1\\) (using \\(e^0\\) but not the factor \\(t=0\\)), and then ignores the 3.\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "initial displacement",
+                  "note": "Initial means \\(t=0\\)."
+                },
+                {
+                  "text": "Find",
+                  "note": "Include the units (cm)."
+                }
+              ],
+              "options": [
+                "0 cm",
+                "7 cm",
+                "3 cm",
+                "4 cm"
+              ],
+              "answer": 2,
+              "solution": "3 cm"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q30-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find an equation for the particle's velocity.",
+              "hint": "Velocity is the derivative of displacement with respect to time. The term \\(4te^{-t}\\) is a PRODUCT of \\(4t\\) and \\(e^{-t}\\), so use the product rule, and remember that the derivative of \\(e^{-t}\\) is \\(-e^{-t}\\).",
+              "steps": [
+                {
+                  "explain": "Velocity is the derivative of displacement: \\(v=\\dfrac{dx}{dt}\\).",
+                  "work": "\\(v=\\dfrac{d}{dt}\\left(4te^{-t}+3\\right)\\)"
+                },
+                {
+                  "explain": "Name the two factors of the product and differentiate each.",
+                  "work": "\\(u=4t,\\quad u'=4\\)\n\\(w=e^{-t},\\quad w'=-e^{-t}\\)"
+                },
+                {
+                  "explain": "Apply the product rule \\((uw)'=u'w+uw'\\). The derivative of the constant 3 is 0.",
+                  "work": "\\(v=4\\cdot e^{-t}+4t\\cdot\\left(-e^{-t}\\right)+0\\)\n\\(=4e^{-t}-4te^{-t}\\)"
+                },
+                {
+                  "explain": "Factorise by taking out the common factor \\(4e^{-t}\\).",
+                  "work": "\\(v=4e^{-t}(1-t)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(v=4e^{-t}(1+t)\\)): the derivative of \\(e^{-t}\\) was taken as \\(+e^{-t}\\), missing the factor \\(-1\\) from the chain rule.\nC (\\(v=-4te^{-t}\\)): only the second part of the product rule has been used. The first part \\(4e^{-t}\\) is missing.\nD (\\(v=4e^{-t}-4t\\)): the factor \\(e^{-t}\\) has been dropped from the second term. The product rule gives \\(4t\\cdot(-e^{-t})\\).\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "velocity",
+                  "note": "Velocity \\(=\\dfrac{dx}{dt}\\); acceleration \\(=\\dfrac{d^2x}{dt^2}\\)."
+                },
+                {
+                  "text": "equation",
+                  "note": "Product rule: \\((uw)'=u'w+uw'\\)."
+                }
+              ],
+              "options": [
+                "\\(v=4e^{-t}(1-t)\\)",
+                "\\(v=4e^{-t}(1+t)\\)",
+                "\\(v=-4te^{-t}\\)",
+                "\\(v=4e^{-t}-4t\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(v=4e^{-t}(1-t)\\)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q30-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find when the particle is at maximum distance from the origin and what its displacement is at that time.",
+              "hint": "The displacement is largest where the velocity is zero. Solve \\(v=0\\) using your answer to part (b). Then test that it is a maximum (for example with the second derivative) and substitute that time into the displacement formula.",
+              "steps": [
+                {
+                  "explain": "At a maximum of the displacement the velocity is 0. Set the velocity from part (b) equal to 0.",
+                  "work": "\\(4e^{-t}(1-t)=0\\)"
+                },
+                {
+                  "explain": "Solve. The exponential \\(e^{-t}\\) is never 0, so the only way for the product to be 0 is for the bracket to be 0.",
+                  "work": "\\(1-t=0\\)\n\\(t=1\\)"
+                },
+                {
+                  "explain": "Show it is a maximum with the second derivative. Differentiate \\(v=4e^{-t}-4te^{-t}\\) again (product rule on the second term).",
+                  "work": "\\(a=\\dfrac{dv}{dt}=-4e^{-t}-\\left[4e^{-t}-4te^{-t}\\right]=-8e^{-t}+4te^{-t}=4e^{-t}(t-2)\\)\n\\(t=1:\\ a=4e^{-1}(1-2)=-\\dfrac{4}{e}<0\\)  (maximum)"
+                },
+                {
+                  "explain": "Find the displacement at \\(t=1\\) by substituting into \\(x=4te^{-t}+3\\).",
+                  "work": "\\(x=4(1)e^{-1}+3=\\dfrac{4}{e}+3\\approx4.47\\) cm",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 290\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"236.0\" x2=\"433.8\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"439.4,236.0 432.4,238.8 432.4,233.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"236.0\" x2=\"50.0\" y2=\"46.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,40.8 52.8,47.8 47.2,47.8\" fill=\"#475569\"/><text x=\"442.4\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"48.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"116.0\" y1=\"233.0\" x2=\"116.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"182.0\" y1=\"233.0\" x2=\"182.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"248.0\" y1=\"233.0\" x2=\"248.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"314.0\" y1=\"233.0\" x2=\"314.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"380.0\" y1=\"233.0\" x2=\"380.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"140.0\" x2=\"53.0\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"47.0\" y1=\"108.0\" x2=\"53.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"112.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"47.0\" y1=\"76.0\" x2=\"53.0\" y2=\"76.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polyline points=\"50.0,140.0 51.9,136.5 53.8,133.1 55.6,130.0 57.5,127.0 59.4,124.2 61.3,121.6 63.2,119.1 65.0,116.8 66.9,114.6 68.8,112.6 70.7,110.7 72.6,108.9 74.5,107.3 76.3,105.7 78.2,104.3 80.1,103.0 82.0,101.8 83.9,100.7 85.7,99.7 87.6,98.7 89.5,97.9 91.4,97.1 93.3,96.4 95.1,95.8 97.0,95.3 98.9,94.8 100.8,94.4 102.7,94.0 104.5,93.7 106.4,93.5 108.3,93.3 110.2,93.1 112.1,93.0 114.0,92.9 115.8,92.9 117.7,92.9 119.6,93.0 121.5,93.1 123.4,93.2 125.2,93.3 127.1,93.5 129.0,93.7 130.9,93.9 132.8,94.2 134.6,94.5 136.5,94.8 138.4,95.1 140.3,95.4 142.2,95.8 144.1,96.1 145.9,96.5 147.8,96.9 149.7,97.3 151.6,97.7 153.5,98.2 155.3,98.6 157.2,99.0 159.1,99.5 161.0,99.9 162.9,100.4 164.7,100.9 166.6,101.4 168.5,101.8 170.4,102.3 172.3,102.8 174.1,103.3 176.0,103.8 177.9,104.3 179.8,104.8 181.7,105.3 183.6,105.8 185.4,106.3 187.3,106.7 189.2,107.2 191.1,107.7 193.0,108.2 194.8,108.7 196.7,109.2 198.6,109.7 200.5,110.1 202.4,110.6 204.2,111.1 206.1,111.6 208.0,112.0 209.9,112.5 211.8,113.0 213.6,113.4 215.5,113.9 217.4,114.3 219.3,114.7 221.2,115.2 223.1,115.6 224.9,116.0 226.8,116.5 228.7,116.9 230.6,117.3 232.5,117.7 234.3,118.1 236.2,118.5 238.1,118.9 240.0,119.3 241.9,119.7 243.7,120.0 245.6,120.4 247.5,120.8 249.4,121.1 251.3,121.5 253.1,121.9 255.0,122.2 256.9,122.5 258.8,122.9 260.7,123.2 262.6,123.5 264.4,123.9 266.3,124.2 268.2,124.5 270.1,124.8 272.0,125.1 273.8,125.4 275.7,125.7 277.6,126.0 279.5,126.2 281.4,126.5 283.2,126.8 285.1,127.1 287.0,127.3 288.9,127.6 290.8,127.8 292.6,128.1 294.5,128.3 296.4,128.6 298.3,128.8 300.2,129.0 302.1,129.3 303.9,129.5 305.8,129.7 307.7,129.9 309.6,130.1 311.5,130.3 313.3,130.6 315.2,130.8 317.1,130.9 319.0,131.1 320.9,131.3 322.7,131.5 324.6,131.7 326.5,131.9 328.4,132.0 330.3,132.2 332.2,132.4 334.0,132.6 335.9,132.7 337.8,132.9 339.7,133.0 341.6,133.2 343.4,133.3 345.3,133.5 347.2,133.6 349.1,133.8 351.0,133.9 352.8,134.0 354.7,134.2 356.6,134.3 358.5,134.4 360.4,134.5 362.2,134.7 364.1,134.8 366.0,134.9 367.9,135.0 369.8,135.1 371.7,135.2 373.5,135.3 375.4,135.4 377.3,135.5 379.2,135.6 381.1,135.7 382.9,135.8 384.8,135.9 386.7,136.0 388.6,136.1 390.5,136.2 392.3,136.3 394.2,136.4 396.1,136.5 398.0,136.5 399.9,136.6 401.7,136.7 403.6,136.8 405.5,136.8 407.4,136.9 409.3,137.0 411.2,137.1 413.0,137.1 414.9,137.2 416.8,137.3 418.7,137.3 420.6,137.4 422.4,137.4 424.3,137.5 426.2,137.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"140.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"58.0\" y=\"158.0\" text-anchor=\"start\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><line x1=\"116.0\" y1=\"236.0\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"92.9\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"116.0\" cy=\"92.9\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"126.0\" y=\"82.9\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">maximum (1, 4/e + 3)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check the sign: since the particle starts at 3 cm and moves out to 4.47 cm, then comes back, the maximum distance from the origin is 4.47 cm.",
+                  "work": "\\(t=1\\) s,  \\(x=\\dfrac{4}{e}+3\\) cm"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (At \\(t=1\\) s, when the displacement is \\(\\dfrac{4}{e}\\) cm (about 1.47 cm)): the constant 3 has been left out of the displacement. The formula is \\(x=4te^{-t}+3\\).\nB (At \\(t=0\\) s, when the displacement is 3 cm): the particle starts at 3 cm, but the displacement increases after that (the velocity at \\(t=0\\) is \\(4\\) cm/s), so the maximum is later.\nC (At \\(t=1\\) s, when the displacement is \\(4e+3\\) cm (about 13.87 cm)): the exponent was lost: \\(e^{-1}=\\dfrac{1}{e}\\), so the first term is \\(\\dfrac{4}{e}\\), not \\(4e\\).\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "maximum distance",
+                  "note": "Maximum or minimum of displacement: set velocity \\(=0\\), then test with the second derivative or a sign table."
+                },
+                {
+                  "text": "displacement",
+                  "note": "Substitute the time back into the ORIGINAL displacement formula, not into the velocity."
+                }
+              ],
+              "options": [
+                "At \\(t=1\\) s, when the displacement is \\(\\dfrac{4}{e}\\) cm (about 1.47 cm)",
+                "At \\(t=0\\) s, when the displacement is 3 cm",
+                "At \\(t=1\\) s, when the displacement is \\(4e+3\\) cm (about 13.87 cm)",
+                "At \\(t=1\\) s, when the displacement is \\(\\dfrac{4}{e}+3\\) cm (about 4.47 cm)"
+              ],
+              "answer": 3,
+              "solution": "At \\(t=1\\) s, when the displacement is \\(\\dfrac{4}{e}+3\\) cm (about 4.47 cm)"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q30-d",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Describe what happens to the particle eventually, given that as \\(t\\to\\infty\\), \\(\\dfrac{t}{e^t}\\to0\\).",
+              "hint": "Write the displacement so that it contains \\(\\dfrac{t}{e^t}\\): \\(4te^{-t}=4\\dfrac{t}{e^t}\\). The question tells you what that fraction does as time grows, so decide what \\(x\\) does.",
+              "steps": [
+                {
+                  "explain": "Rewrite the displacement using the given fraction. \\(e^{-t}=\\dfrac{1}{e^t}\\), so \\(4te^{-t}=4\\times\\dfrac{t}{e^t}\\).",
+                  "work": "\\(x=4\\times\\dfrac{t}{e^t}+3\\)"
+                },
+                {
+                  "explain": "Use the given limit: as \\(t\\to\\infty\\), \\(\\dfrac{t}{e^t}\\to0\\).",
+                  "work": "\\(x\\to4\\times0+3=3\\)"
+                },
+                {
+                  "explain": "Describe in words. The displacement gets closer and closer to 3 cm but never actually reaches it (the term \\(\\dfrac{4t}{e^t}\\) is always positive). The particle slows down and settles near 3 cm from the origin. We say that the line \\(x=3\\) is a horizontal asymptote of the graph.",
+                  "work": "\\(x\\to3\\) as \\(t\\to\\infty\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 290\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"236.0\" x2=\"433.8\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"439.4,236.0 432.4,238.8 432.4,233.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"236.0\" x2=\"50.0\" y2=\"46.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,40.8 52.8,47.8 47.2,47.8\" fill=\"#475569\"/><text x=\"442.4\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"48.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"116.0\" y1=\"233.0\" x2=\"116.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"182.0\" y1=\"233.0\" x2=\"182.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"248.0\" y1=\"233.0\" x2=\"248.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"314.0\" y1=\"233.0\" x2=\"314.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"380.0\" y1=\"233.0\" x2=\"380.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"140.0\" x2=\"53.0\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"47.0\" y1=\"108.0\" x2=\"53.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"112.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"47.0\" y1=\"76.0\" x2=\"53.0\" y2=\"76.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"50.0\" y1=\"140.0\" x2=\"426.2\" y2=\"140.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"426.2\" y=\"156.0\" text-anchor=\"end\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 3</text><polyline points=\"50.0,140.0 51.9,136.5 53.8,133.1 55.6,130.0 57.5,127.0 59.4,124.2 61.3,121.6 63.2,119.1 65.0,116.8 66.9,114.6 68.8,112.6 70.7,110.7 72.6,108.9 74.5,107.3 76.3,105.7 78.2,104.3 80.1,103.0 82.0,101.8 83.9,100.7 85.7,99.7 87.6,98.7 89.5,97.9 91.4,97.1 93.3,96.4 95.1,95.8 97.0,95.3 98.9,94.8 100.8,94.4 102.7,94.0 104.5,93.7 106.4,93.5 108.3,93.3 110.2,93.1 112.1,93.0 114.0,92.9 115.8,92.9 117.7,92.9 119.6,93.0 121.5,93.1 123.4,93.2 125.2,93.3 127.1,93.5 129.0,93.7 130.9,93.9 132.8,94.2 134.6,94.5 136.5,94.8 138.4,95.1 140.3,95.4 142.2,95.8 144.1,96.1 145.9,96.5 147.8,96.9 149.7,97.3 151.6,97.7 153.5,98.2 155.3,98.6 157.2,99.0 159.1,99.5 161.0,99.9 162.9,100.4 164.7,100.9 166.6,101.4 168.5,101.8 170.4,102.3 172.3,102.8 174.1,103.3 176.0,103.8 177.9,104.3 179.8,104.8 181.7,105.3 183.6,105.8 185.4,106.3 187.3,106.7 189.2,107.2 191.1,107.7 193.0,108.2 194.8,108.7 196.7,109.2 198.6,109.7 200.5,110.1 202.4,110.6 204.2,111.1 206.1,111.6 208.0,112.0 209.9,112.5 211.8,113.0 213.6,113.4 215.5,113.9 217.4,114.3 219.3,114.7 221.2,115.2 223.1,115.6 224.9,116.0 226.8,116.5 228.7,116.9 230.6,117.3 232.5,117.7 234.3,118.1 236.2,118.5 238.1,118.9 240.0,119.3 241.9,119.7 243.7,120.0 245.6,120.4 247.5,120.8 249.4,121.1 251.3,121.5 253.1,121.9 255.0,122.2 256.9,122.5 258.8,122.9 260.7,123.2 262.6,123.5 264.4,123.9 266.3,124.2 268.2,124.5 270.1,124.8 272.0,125.1 273.8,125.4 275.7,125.7 277.6,126.0 279.5,126.2 281.4,126.5 283.2,126.8 285.1,127.1 287.0,127.3 288.9,127.6 290.8,127.8 292.6,128.1 294.5,128.3 296.4,128.6 298.3,128.8 300.2,129.0 302.1,129.3 303.9,129.5 305.8,129.7 307.7,129.9 309.6,130.1 311.5,130.3 313.3,130.6 315.2,130.8 317.1,130.9 319.0,131.1 320.9,131.3 322.7,131.5 324.6,131.7 326.5,131.9 328.4,132.0 330.3,132.2 332.2,132.4 334.0,132.6 335.9,132.7 337.8,132.9 339.7,133.0 341.6,133.2 343.4,133.3 345.3,133.5 347.2,133.6 349.1,133.8 351.0,133.9 352.8,134.0 354.7,134.2 356.6,134.3 358.5,134.4 360.4,134.5 362.2,134.7 364.1,134.8 366.0,134.9 367.9,135.0 369.8,135.1 371.7,135.2 373.5,135.3 375.4,135.4 377.3,135.5 379.2,135.6 381.1,135.7 382.9,135.8 384.8,135.9 386.7,136.0 388.6,136.1 390.5,136.2 392.3,136.3 394.2,136.4 396.1,136.5 398.0,136.5 399.9,136.6 401.7,136.7 403.6,136.8 405.5,136.8 407.4,136.9 409.3,137.0 411.2,137.1 413.0,137.1 414.9,137.2 416.8,137.3 418.7,137.3 420.6,137.4 422.4,137.4 424.3,137.5 426.2,137.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"140.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"58.0\" y=\"158.0\" text-anchor=\"start\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><line x1=\"116.0\" y1=\"236.0\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"92.9\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"116.0\" cy=\"92.9\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"126.0\" y=\"82.9\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">maximum (1, 4/e + 3)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (The particle moves further and further from the origin without limit): the term \\(\\dfrac{4t}{e^t}\\) tends to 0, so the displacement does not grow.\nC (The particle returns to the origin (displacement 0 cm)): the displacement tends to 3 cm, not 0. The constant 3 stays when the first term fades away.\nD (The particle gets closer and closer to a displacement of 4 cm from the origin): 4 is the coefficient of the first term, which tends to 0, not the limit of the displacement. The limit is \\(0+3=3\\).\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Describe what happens",
+                  "note": "Describe a limit in words and give the number it approaches."
+                },
+                {
+                  "text": "eventually",
+                  "note": "'Eventually' means as \\(t\\to\\infty\\)."
+                }
+              ],
+              "options": [
+                "The particle moves further and further from the origin without limit",
+                "The particle gets closer and closer to a displacement of 3 cm from the origin",
+                "The particle returns to the origin (displacement 0 cm)",
+                "The particle gets closer and closer to a displacement of 4 cm from the origin"
+              ],
+              "answer": 1,
+              "solution": "The particle gets closer and closer to a displacement of 3 cm from the origin"
+            },
+            {
+              "id": "stgeorgegirls2020-adv-q30-e",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Sketch the curve of the displacement \\(x=4te^{-t}+3\\) below, showing the maximum, any asymptotes and any intercepts.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 290\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"236.0\" x2=\"433.8\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"439.4,236.0 432.4,238.8 432.4,233.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"236.0\" x2=\"50.0\" y2=\"46.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,40.8 52.8,47.8 47.2,47.8\" fill=\"#475569\"/><text x=\"442.4\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"48.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"116.0\" y1=\"233.0\" x2=\"116.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"182.0\" y1=\"233.0\" x2=\"182.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"248.0\" y1=\"233.0\" x2=\"248.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"314.0\" y1=\"233.0\" x2=\"314.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"380.0\" y1=\"233.0\" x2=\"380.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"204.0\" x2=\"53.0\" y2=\"204.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"208.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"47.0\" y1=\"172.0\" x2=\"53.0\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"176.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"47.0\" y1=\"140.0\" x2=\"53.0\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"47.0\" y1=\"108.0\" x2=\"53.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"112.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"47.0\" y1=\"76.0\" x2=\"53.0\" y2=\"76.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"42.0\" y=\"250.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text></svg>"
+              },
+              "hint": "Gather the key facts from parts (a) to (d): where the curve starts, where it has its maximum, and what it does as time goes on. Then draw only for \\(t\\ge0\\) and label those features.",
+              "steps": [
+                {
+                  "explain": "List the key features from the earlier parts.",
+                  "work": "intercept on the vertical axis: \\((0,3)\\)  (part (a))\nmaximum at \\(\\left(1,\\ \\dfrac{4}{e}+3\\right)\\approx(1,4.47)\\)  (part (c))\nhorizontal asymptote \\(x=3\\) as \\(t\\to\\infty\\)  (part (d))"
+                },
+                {
+                  "explain": "Check for intercepts on the horizontal (time) axis. These would need \\(x=0\\), but \\(x=4te^{-t}+3\\ge3>0\\) for \\(t\\ge0\\), so there are none.",
+                  "work": "\\(x\\ge3\\) for all \\(t\\ge0\\), so no \\(t\\)-intercept"
+                },
+                {
+                  "explain": "Draw axes, start at \\((0,3)\\), and plot the maximum. The curve rises quickly for the first second.",
+                  "work": "\\((0,3)\\ \\to\\ \\left(1,\\dfrac{4}{e}+3\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 290\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"236.0\" x2=\"433.8\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"439.4,236.0 432.4,238.8 432.4,233.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"236.0\" x2=\"50.0\" y2=\"46.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,40.8 52.8,47.8 47.2,47.8\" fill=\"#475569\"/><text x=\"442.4\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"48.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"116.0\" y1=\"233.0\" x2=\"116.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"182.0\" y1=\"233.0\" x2=\"182.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"248.0\" y1=\"233.0\" x2=\"248.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"314.0\" y1=\"233.0\" x2=\"314.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"380.0\" y1=\"233.0\" x2=\"380.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"140.0\" x2=\"53.0\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"47.0\" y1=\"108.0\" x2=\"53.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"112.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"47.0\" y1=\"76.0\" x2=\"53.0\" y2=\"76.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polyline points=\"50.0,140.0 51.9,136.5 53.8,133.1 55.6,130.0 57.5,127.0 59.4,124.2 61.3,121.6 63.2,119.1 65.0,116.8 66.9,114.6 68.8,112.6 70.7,110.7 72.6,108.9 74.5,107.3 76.3,105.7 78.2,104.3 80.1,103.0 82.0,101.8 83.9,100.7 85.7,99.7 87.6,98.7 89.5,97.9 91.4,97.1 93.3,96.4 95.1,95.8 97.0,95.3 98.9,94.8 100.8,94.4 102.7,94.0 104.5,93.7 106.4,93.5 108.3,93.3 110.2,93.1 112.1,93.0 114.0,92.9 115.8,92.9 117.7,92.9 119.6,93.0 121.5,93.1 123.4,93.2 125.2,93.3 127.1,93.5 129.0,93.7 130.9,93.9 132.8,94.2 134.6,94.5 136.5,94.8 138.4,95.1 140.3,95.4 142.2,95.8 144.1,96.1 145.9,96.5 147.8,96.9 149.7,97.3 151.6,97.7 153.5,98.2 155.3,98.6 157.2,99.0 159.1,99.5 161.0,99.9 162.9,100.4 164.7,100.9 166.6,101.4 168.5,101.8 170.4,102.3 172.3,102.8 174.1,103.3 176.0,103.8 177.9,104.3 179.8,104.8 181.7,105.3 183.6,105.8 185.4,106.3 187.3,106.7 189.2,107.2 191.1,107.7 193.0,108.2 194.8,108.7 196.7,109.2 198.6,109.7 200.5,110.1 202.4,110.6 204.2,111.1 206.1,111.6 208.0,112.0 209.9,112.5 211.8,113.0 213.6,113.4 215.5,113.9 217.4,114.3 219.3,114.7 221.2,115.2 223.1,115.6 224.9,116.0 226.8,116.5 228.7,116.9 230.6,117.3 232.5,117.7 234.3,118.1 236.2,118.5 238.1,118.9 240.0,119.3 241.9,119.7 243.7,120.0 245.6,120.4 247.5,120.8 249.4,121.1 251.3,121.5 253.1,121.9 255.0,122.2 256.9,122.5 258.8,122.9 260.7,123.2 262.6,123.5 264.4,123.9 266.3,124.2 268.2,124.5 270.1,124.8 272.0,125.1 273.8,125.4 275.7,125.7 277.6,126.0 279.5,126.2 281.4,126.5 283.2,126.8 285.1,127.1 287.0,127.3 288.9,127.6 290.8,127.8 292.6,128.1 294.5,128.3 296.4,128.6 298.3,128.8 300.2,129.0 302.1,129.3 303.9,129.5 305.8,129.7 307.7,129.9 309.6,130.1 311.5,130.3 313.3,130.6 315.2,130.8 317.1,130.9 319.0,131.1 320.9,131.3 322.7,131.5 324.6,131.7 326.5,131.9 328.4,132.0 330.3,132.2 332.2,132.4 334.0,132.6 335.9,132.7 337.8,132.9 339.7,133.0 341.6,133.2 343.4,133.3 345.3,133.5 347.2,133.6 349.1,133.8 351.0,133.9 352.8,134.0 354.7,134.2 356.6,134.3 358.5,134.4 360.4,134.5 362.2,134.7 364.1,134.8 366.0,134.9 367.9,135.0 369.8,135.1 371.7,135.2 373.5,135.3 375.4,135.4 377.3,135.5 379.2,135.6 381.1,135.7 382.9,135.8 384.8,135.9 386.7,136.0 388.6,136.1 390.5,136.2 392.3,136.3 394.2,136.4 396.1,136.5 398.0,136.5 399.9,136.6 401.7,136.7 403.6,136.8 405.5,136.8 407.4,136.9 409.3,137.0 411.2,137.1 413.0,137.1 414.9,137.2 416.8,137.3 418.7,137.3 420.6,137.4 422.4,137.4 424.3,137.5 426.2,137.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"140.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"58.0\" y=\"158.0\" text-anchor=\"start\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><line x1=\"116.0\" y1=\"236.0\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"92.9\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"116.0\" cy=\"92.9\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"126.0\" y=\"82.9\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">maximum (1, 4/e + 3)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Draw the curve decreasing after the maximum towards the dashed line \\(x=3\\). Label the asymptote.",
+                  "work": "the curve stays above \\(x=3\\) and gets closer to it",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 290\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"236.0\" x2=\"433.8\" y2=\"236.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"439.4,236.0 432.4,238.8 432.4,233.2\" fill=\"#475569\"/><line x1=\"50.0\" y1=\"236.0\" x2=\"50.0\" y2=\"46.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,40.8 52.8,47.8 47.2,47.8\" fill=\"#475569\"/><text x=\"442.4\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"48.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"116.0\" y1=\"233.0\" x2=\"116.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"182.0\" y1=\"233.0\" x2=\"182.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"248.0\" y1=\"233.0\" x2=\"248.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"314.0\" y1=\"233.0\" x2=\"314.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"380.0\" y1=\"233.0\" x2=\"380.0\" y2=\"239.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"140.0\" x2=\"53.0\" y2=\"140.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"144.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"47.0\" y1=\"108.0\" x2=\"53.0\" y2=\"108.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"112.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"47.0\" y1=\"76.0\" x2=\"53.0\" y2=\"76.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"50.0\" y1=\"140.0\" x2=\"426.2\" y2=\"140.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"426.2\" y=\"156.0\" text-anchor=\"end\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 3</text><polyline points=\"50.0,140.0 51.9,136.5 53.8,133.1 55.6,130.0 57.5,127.0 59.4,124.2 61.3,121.6 63.2,119.1 65.0,116.8 66.9,114.6 68.8,112.6 70.7,110.7 72.6,108.9 74.5,107.3 76.3,105.7 78.2,104.3 80.1,103.0 82.0,101.8 83.9,100.7 85.7,99.7 87.6,98.7 89.5,97.9 91.4,97.1 93.3,96.4 95.1,95.8 97.0,95.3 98.9,94.8 100.8,94.4 102.7,94.0 104.5,93.7 106.4,93.5 108.3,93.3 110.2,93.1 112.1,93.0 114.0,92.9 115.8,92.9 117.7,92.9 119.6,93.0 121.5,93.1 123.4,93.2 125.2,93.3 127.1,93.5 129.0,93.7 130.9,93.9 132.8,94.2 134.6,94.5 136.5,94.8 138.4,95.1 140.3,95.4 142.2,95.8 144.1,96.1 145.9,96.5 147.8,96.9 149.7,97.3 151.6,97.7 153.5,98.2 155.3,98.6 157.2,99.0 159.1,99.5 161.0,99.9 162.9,100.4 164.7,100.9 166.6,101.4 168.5,101.8 170.4,102.3 172.3,102.8 174.1,103.3 176.0,103.8 177.9,104.3 179.8,104.8 181.7,105.3 183.6,105.8 185.4,106.3 187.3,106.7 189.2,107.2 191.1,107.7 193.0,108.2 194.8,108.7 196.7,109.2 198.6,109.7 200.5,110.1 202.4,110.6 204.2,111.1 206.1,111.6 208.0,112.0 209.9,112.5 211.8,113.0 213.6,113.4 215.5,113.9 217.4,114.3 219.3,114.7 221.2,115.2 223.1,115.6 224.9,116.0 226.8,116.5 228.7,116.9 230.6,117.3 232.5,117.7 234.3,118.1 236.2,118.5 238.1,118.9 240.0,119.3 241.9,119.7 243.7,120.0 245.6,120.4 247.5,120.8 249.4,121.1 251.3,121.5 253.1,121.9 255.0,122.2 256.9,122.5 258.8,122.9 260.7,123.2 262.6,123.5 264.4,123.9 266.3,124.2 268.2,124.5 270.1,124.8 272.0,125.1 273.8,125.4 275.7,125.7 277.6,126.0 279.5,126.2 281.4,126.5 283.2,126.8 285.1,127.1 287.0,127.3 288.9,127.6 290.8,127.8 292.6,128.1 294.5,128.3 296.4,128.6 298.3,128.8 300.2,129.0 302.1,129.3 303.9,129.5 305.8,129.7 307.7,129.9 309.6,130.1 311.5,130.3 313.3,130.6 315.2,130.8 317.1,130.9 319.0,131.1 320.9,131.3 322.7,131.5 324.6,131.7 326.5,131.9 328.4,132.0 330.3,132.2 332.2,132.4 334.0,132.6 335.9,132.7 337.8,132.9 339.7,133.0 341.6,133.2 343.4,133.3 345.3,133.5 347.2,133.6 349.1,133.8 351.0,133.9 352.8,134.0 354.7,134.2 356.6,134.3 358.5,134.4 360.4,134.5 362.2,134.7 364.1,134.8 366.0,134.9 367.9,135.0 369.8,135.1 371.7,135.2 373.5,135.3 375.4,135.4 377.3,135.5 379.2,135.6 381.1,135.7 382.9,135.8 384.8,135.9 386.7,136.0 388.6,136.1 390.5,136.2 392.3,136.3 394.2,136.4 396.1,136.5 398.0,136.5 399.9,136.6 401.7,136.7 403.6,136.8 405.5,136.8 407.4,136.9 409.3,137.0 411.2,137.1 413.0,137.1 414.9,137.2 416.8,137.3 418.7,137.3 420.6,137.4 422.4,137.4 424.3,137.5 426.2,137.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"140.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"58.0\" y=\"158.0\" text-anchor=\"start\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><line x1=\"116.0\" y1=\"236.0\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"92.9\" x2=\"116.0\" y2=\"92.9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"116.0\" cy=\"92.9\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"126.0\" y=\"82.9\" text-anchor=\"start\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">maximum (1, 4/e + 3)</text></svg>"
+                  }
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "A good sketch shows intercepts, turning points and asymptotes, each labelled with its coordinates or equation."
+                },
+                {
+                  "text": "asymptotes",
+                  "note": "The horizontal asymptote is the limit of the function as \\(t\\to\\infty\\)."
+                }
+              ],
+              "answer": "Axes \\(t\\) (horizontal) and \\(x\\) (vertical), for \\(t\\ge0\\) only. The curve starts at the intercept \\((0,3)\\) on the \\(x\\)-axis, rises to a maximum at \\(\\left(1,\\ \\dfrac{4}{e}+3\\right)\\) (about \\((1,4.47)\\)), then decreases towards the horizontal asymptote \\(x=3\\) without touching it. There is no \\(t\\)-intercept.",
+              "solution": "Axes \\(t\\) (horizontal) and \\(x\\) (vertical), for \\(t\\ge0\\) only. The curve starts at the intercept \\((0,3)\\) on the \\(x\\)-axis, rises to a maximum at \\(\\left(1,\\ \\dfrac{4}{e}+3\\right)\\) (about \\((1,4.47)\\)), then decreases towards the horizontal asymptote \\(x=3\\) without touching it. There is no \\(t\\)-intercept.",
+              "manual": true
+            }
+          ],
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q30"
+          }
         }
       ]
     },

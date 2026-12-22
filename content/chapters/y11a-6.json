@@ -22062,6 +22062,60 @@
             "school": "Shore School",
             "number": "Q27"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Simplify \\(\\dfrac{\\tan\\theta\\,\\sec\\theta}{1+\\tan^2\\theta}\\).",
+          "hint": "The bottom is a famous identity: \\(1+\\tan^2\\theta\\) can be replaced by one single trigonometric function. After that, cancel and then write everything in terms of \\(\\sin\\theta\\) and \\(\\cos\\theta\\).",
+          "steps": [
+            {
+              "explain": "Replace the denominator using the Pythagorean identity \\(1+\\tan^2\\theta=\\sec^2\\theta\\) (this comes from dividing \\(\\sin^2\\theta+\\cos^2\\theta=1\\) by \\(\\cos^2\\theta\\)).",
+              "work": "\\(\\dfrac{\\tan\\theta\\sec\\theta}{1+\\tan^2\\theta}=\\dfrac{\\tan\\theta\\sec\\theta}{\\sec^2\\theta}\\)"
+            },
+            {
+              "explain": "Cancel one factor of \\(\\sec\\theta\\) from the top and the bottom.",
+              "work": "\\(=\\dfrac{\\tan\\theta}{\\sec\\theta}\\)"
+            },
+            {
+              "explain": "Write \\(\\tan\\theta\\) and \\(\\sec\\theta\\) using sine and cosine: \\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\) and \\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\).",
+              "work": "\\(=\\dfrac{\\sin\\theta}{\\cos\\theta}\\div\\dfrac{1}{\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Dividing by a fraction means multiplying by its reciprocal. The \\(\\cos\\theta\\) cancels.",
+              "work": "\\(=\\dfrac{\\sin\\theta}{\\cos\\theta}\\times\\cos\\theta\\)\n\\(=\\sin\\theta\\)"
+            },
+            {
+              "explain": "Check with a value. Take \\(\\theta=45^\\circ\\): \\(\\tan45^\\circ=1\\), \\(\\sec45^\\circ=\\sqrt{2}\\), so the expression is \\(\\dfrac{1\\times\\sqrt{2}}{1+1}=\\dfrac{\\sqrt{2}}{2}\\), and \\(\\sin45^\\circ=\\dfrac{\\sqrt{2}}{2}\\)  \\(\\checkmark\\)",
+              "work": "\\(\\dfrac{\\tan\\theta\\sec\\theta}{1+\\tan^2\\theta}=\\sin\\theta\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\cos\\theta\\)): this comes from forgetting the \\(\\tan\\theta\\): \\(\\dfrac{\\sec\\theta}{\\sec^2\\theta}=\\cos\\theta\\). The \\(\\tan\\theta\\) cannot be dropped.\nC (\\(\\tan\\theta\\)): this happens when the identity is misquoted as \\(1+\\tan^2\\theta=\\sec\\theta\\) (the square is missing). Then \\(\\sec\\theta\\) cancels completely.\nD (\\(\\mathrm{cosec}\\,\\theta\\)): this is the reciprocal of the right answer: the fraction \\(\\dfrac{\\tan\\theta}{\\sec\\theta}\\) has been turned upside down.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Use \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and, when stuck, write everything in sine and cosine. Check with a value like \\(\\theta=45^\\circ\\)."
+            }
+          ],
+          "options": [
+            "\\(\\cos\\theta\\)",
+            "\\(\\sin\\theta\\)",
+            "\\(\\tan\\theta\\)",
+            "\\(\\mathrm{cosec}\\,\\theta\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\sin\\theta\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q20"
+          }
         }
       ]
     },
@@ -40533,6 +40587,74 @@
             "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
             "school": "Shore School",
             "number": "Q18"
+          }
+        },
+        {
+          "id": "stgeorgegirls2020-adv-q29",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A drone is used during the filming of a television show. The drone leaves its base station, at point \\(O\\), and flies 50 m on a bearing of \\(045^\\circ\\text{T}\\) to point \\(A\\). It then changes direction to \\(130^\\circ\\text{T}\\) and flies a further 90 m to point \\(B\\).\n\nTo the nearest metre, calculate how far the drone is from base when it reaches point \\(B\\).",
+          "hint": "Sketch the journey with a North line at each of \\(O\\) and \\(A\\). Bearings are measured clockwise from North. Find the angle \\(OAB\\) inside the triangle (it is NOT the difference of the two bearings), then use the cosine rule to find \\(OB\\).",
+          "steps": [
+            {
+              "explain": "Draw the path. At \\(O\\) draw a North line and the leg \\(OA\\) of length 50 on a bearing of \\(045^\\circ\\). At \\(A\\) draw a new North line and the leg \\(AB\\) of length 90 on a bearing of \\(130^\\circ\\).",
+              "work": "\\(OA=50\\ \\text{m},\\ \\ AB=90\\ \\text{m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"190.0\" x2=\"70.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"66.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"151.3\" y1=\"114.7\" x2=\"151.3\" y2=\"43.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"147.3\" y=\"38.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"70.0\" y1=\"170.0\" x2=\"151.3\" y2=\"88.7\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"151.3\" y1=\"88.7\" x2=\"309.9\" y2=\"221.7\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"170.0\" x2=\"309.9\" y2=\"221.7\" stroke=\"#64748b\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"70.0\" cy=\"170.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.3\" cy=\"88.7\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"309.9\" cy=\"221.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"56.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"139.3\" y=\"76.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"321.9\" y=\"235.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M70.0,170.0 L70.0,136.0 A34,34 0 0 1 94.0,146.0 Z\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M70.0,136.0 A34,34 0 0 1 94.0,146.0\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"93.0\" y=\"118.6\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">045°</text><path d=\"M151.3,88.7 L151.3,56.7 A32,32 0 0 1 175.8,109.3 Z\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M151.3,56.7 A32,32 0 0 1 175.8,109.3\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"185.3\" y=\"80.7\" text-anchor=\"start\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">130°</text><text x=\"112.7\" y=\"159.3\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 m</text><text x=\"238.6\" y=\"147.2\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the angle \\(OAB\\) at \\(A\\). The North lines are parallel, so the direction of \\(A\\) back to \\(O\\) has bearing \\(045^\\circ+180^\\circ=225^\\circ\\) (co-interior angles with the first leg). The angle between the bearings \\(225^\\circ\\) (towards \\(O\\)) and \\(130^\\circ\\) (towards \\(B\\)) is the angle we want.",
+              "work": "\\(\\angle OAB=225^\\circ-130^\\circ=95^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"70.0,170.0 151.3,88.7 309.9,221.7\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"70.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"66.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"151.3\" y1=\"114.7\" x2=\"151.3\" y2=\"43.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"147.3\" y=\"38.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"70.0\" y1=\"170.0\" x2=\"151.3\" y2=\"88.7\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"151.3\" y1=\"88.7\" x2=\"309.9\" y2=\"221.7\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"170.0\" x2=\"309.9\" y2=\"221.7\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"170.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.3\" cy=\"88.7\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"309.9\" cy=\"221.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"56.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"139.3\" y=\"76.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"321.9\" y=\"235.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M70.0,170.0 L70.0,136.0 A34,34 0 0 1 94.0,146.0 Z\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M70.0,136.0 A34,34 0 0 1 94.0,146.0\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"93.0\" y=\"118.6\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">045°</text><path d=\"M151.3,88.7 L151.3,56.7 A32,32 0 0 1 175.8,109.3 Z\" fill=\"#16a34a\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M151.3,56.7 A32,32 0 0 1 175.8,109.3\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"185.3\" y=\"80.7\" text-anchor=\"start\" fill=\"#15803d\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">130°</text><text x=\"112.7\" y=\"159.3\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 m</text><text x=\"238.6\" y=\"147.2\" text-anchor=\"start\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><path d=\"M130.1,109.9 A30,30 0 0 0 174.3,108.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"153.5\" y=\"142.6\" text-anchor=\"middle\" fill=\"#b91c1c\" font-size=\"13\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">95°</text><text x=\"185.9\" y=\"217.9\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the angle in a second way. The drone turns at \\(A\\) from bearing \\(045^\\circ\\) to bearing \\(130^\\circ\\), which is a turn of \\(130^\\circ-45^\\circ=85^\\circ\\) to the right. A turn of \\(85^\\circ\\) means the interior angle of the path is \\(180^\\circ-85^\\circ=95^\\circ\\).",
+              "work": "\\(\\angle OAB=180^\\circ-85^\\circ=95^\\circ\\)  (same answer)"
+            },
+            {
+              "explain": "Use the cosine rule, because we know two sides and the angle between them (SAS) and want the third side \\(OB\\).",
+              "work": "\\(OB^2=OA^2+AB^2-2\\times OA\\times AB\\times\\cos\\angle OAB\\)"
+            },
+            {
+              "explain": "Substitute the values. Use your calculator in degrees mode.",
+              "work": "\\(OB^2=50^2+90^2-2\\times50\\times90\\times\\cos95^\\circ\\)\n\\(=2500+8100-9000\\times(-0.08716)\\)\n\\(=10\\,600+784.4=11\\,384.4\\)"
+            },
+            {
+              "explain": "Take the square root and round to the nearest metre.",
+              "work": "\\(OB=\\sqrt{11\\,384.4}\\approx106.7\\)\n\\(OB\\approx107\\ \\text{m}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(99\\ \\text{m}\\)): the angle was taken as \\(130^\\circ-45^\\circ=85^\\circ\\) instead of \\(95^\\circ\\). The interior angle is \\(225^\\circ-130^\\circ\\).\nC (\\(103\\ \\text{m}\\)): this assumes a right angle at \\(A\\) and uses Pythagoras (\\(\\sqrt{50^2+90^2}\\)). The angle is \\(95^\\circ\\), not \\(90^\\circ\\).\nD (\\(140\\ \\text{m}\\)): this is \\(50+90\\), which would be right only if the drone flew in a straight line. The two legs make a \\(95^\\circ\\) angle.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "bearing",
+              "note": "Bearings are measured clockwise from North, always written with three digits."
+            },
+            {
+              "text": "calculate how far",
+              "note": "Two sides and the included angle (SAS): use the cosine rule."
+            }
+          ],
+          "options": [
+            "\\(99\\ \\text{m}\\)",
+            "\\(107\\ \\text{m}\\)",
+            "\\(103\\ \\text{m}\\)",
+            "\\(140\\ \\text{m}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(107\\ \\text{m}\\)",
+          "meta": {
+            "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "number": "Q29"
           }
         }
       ]
