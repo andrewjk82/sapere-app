@@ -14,16 +14,18 @@ const STR = {
   en: {
     intro: (n) => `Hi, here is a summary of ${n}'s week.`,
     kicker: (r) => `Weekly report · ${r}`,
-    tLessons: 'Lessons', tHw: 'Homework due', tDays: 'Practice days', tAcc: 'Accuracy',
-    sLessons: 'Lessons & what we covered', sHw: 'Homework', sPrac: 'Online practice', sBook: 'Textbook progress', sNext: 'Next week',
-    due: (d) => `Due ${d}`, checked: 'Checked', submitted: 'Submitted · marking', excused: 'Excused',
+    tLessons: 'Lessons', tHw: 'Homework to do', tDays: 'Practice days', tAcc: 'Accuracy',
+    sLessons: 'Lessons & what we covered', sHw: 'Homework', sPrac: 'Online practice', sTest: 'Test scores', sBook: 'Textbook progress', sNext: 'Next week',
+    due: (d) => `Due ${d}`, overdue: (d) => `Not handed in online · was due ${d}`, noDue: 'To do', checked: 'Checked', submitted: 'Submitted · marking', excused: 'Excused',
     goal: (n) => `Questions answered each day · daily set is ${n}`,
     answered: 'Questions answered', correct: (n) => `(${n} correct)`, byDay: 'Accuracy by day', study: 'Study time logged',
     min: (m) => (m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`),
     most: 'Most practised topics',
     week: (n) => `+${n} topics this week`, ofBook: 'of the book covered', topics: (a, b) => `${a} of ${b} topics`,
     chapter: (n) => `Ch ${n}`, bookNote: 'Topics covered in lessons so far, per textbook. Current chapter in bold.',
-    nHw: (items) => `Hand in homework ${items} by ${'{d}'}.`,
+    nLesson: (d, t) => `Next lesson: <b>${d}</b>${t ? `, ${t}` : ''}.`,
+    nHw: (items, d) => (d ? `Hand in homework ${items} by ${d}.` : `Hand in homework ${items}.`),
+    nLate: (items) => `Still to hand in: ${items}.`,
     nPrac: 'Daily practice: keep going with the daily set.',
     nBest: (p, d) => `${d}'s ${p}% was the best day of the week.`,
     noLessons: 'No lessons this week.', noPractice: 'No online practice recorded this week.',
@@ -39,16 +41,18 @@ const STR = {
   ko: {
     intro: (n) => `안녕하세요, ${n}의 이번 주 학습 내용을 정리해 드립니다.`,
     kicker: (r) => `주간 리포트 · ${r}`,
-    tLessons: '수업', tHw: '마감 숙제', tDays: '연습한 날', tAcc: '정답률',
-    sLessons: '수업 & 배운 내용', sHw: '숙제', sPrac: '온라인 연습', sBook: '교재 진도', sNext: '다음 주',
-    due: (d) => `${d} 마감`, checked: '채점 완료', submitted: '제출 · 채점 중', excused: '면제',
+    tLessons: '수업', tHw: '남은 숙제', tDays: '연습한 날', tAcc: '정답률',
+    sLessons: '수업 & 배운 내용', sHw: '숙제', sPrac: '온라인 연습', sTest: '시험 점수', sBook: '교재 진도', sNext: '다음 주',
+    due: (d) => `${d} 마감`, overdue: (d) => `온라인 미제출 · ${d} 마감`, noDue: '할 숙제', checked: '채점 완료', submitted: '제출 · 채점 중', excused: '면제',
     goal: (n) => `하루에 푼 문제 수 · 하루 기본 세트는 ${n}문제`,
     answered: '푼 문제 수', correct: (n) => `(정답 ${n})`, byDay: '요일별 정답률', study: '기록된 학습 시간',
     min: (m) => (m >= 60 ? `${Math.floor(m / 60)}시간 ${m % 60}분` : `${m}분`),
     most: '가장 많이 푼 단원',
     week: (n) => `이번 주 +${n}개 단원`, ofBook: '교재 진행률', topics: (a, b) => `전체 ${b}개 중 ${a}개 완료`,
     chapter: (n) => `${n}장`, bookNote: '지금까지 수업에서 다룬 단원 기준, 교재별 진도입니다. 현재 진행 중인 장은 굵게 표시됩니다.',
-    nHw: (items) => `숙제 ${items}를 {d}까지 제출해 주세요.`,
+    nLesson: (d, t) => `다음 수업: <b>${d}</b>${t ? ` ${t}` : ''}`,
+    nHw: (items, d) => (d ? `${d}까지 낼 숙제: ${items}` : `낼 숙제: ${items}`),
+    nLate: (items) => `아직 온라인으로 제출하지 않은 숙제: ${items}`,
     nPrac: '매일 연습: 기본 세트를 계속 이어가세요.',
     nBest: (p, d) => `${d}요일 ${p}%가 이번 주 최고 기록이었습니다.`,
     noLessons: '이번 주 수업이 없었습니다.', noPractice: '이번 주 온라인 연습 기록이 없습니다.',
@@ -97,12 +101,17 @@ const isCancelled = (s) => /cancel/i.test(String(s.attendance || s.status || '')
  * @param {object[]} a.allSessions every session of the student (for textbook progress)
  * @param {object} a.curricula   { 'Year 12|Extension 1': curriculumDoc, ... }
  * @param {number} [a.dailyGoal]
+ * @param {object} [a.testScores] users/{id}.testScores map; only this week's are shown
+ * @param {string} [a.today]     Sydney YYYY-MM-DD; lessons after it are upcoming, not "covered"
+ * @returns {{subject: string, html: string, hasContent: boolean}} hasContent false = nothing happened this week
  */
-export function buildParentReport({ lang = 'en', name, subtitle = '', days, dailyByDate = {}, sessions = [], allSessions = [], curricula = {}, dailyGoal = 10 }) {
+export function buildParentReport({ lang = 'en', name, subtitle = '', days, dailyByDate = {}, sessions = [], allSessions = [], curricula = {}, dailyGoal = 10, testScores = {}, today = days[6] }) {
   const L = STR[lang] || STR.en;
   const first = String(name || '').trim().split(/\s+/)[0] || name;
   const range = L.rangeFmt(utc(days[0]), utc(days[6]));
-  const live = sessions.filter((s) => !isCancelled(s));
+  // A lesson later than today, or today with nothing recorded yet, has not been taught.
+  const isUpcoming = (s) => s.date > today || (s.date === today && !(s.learnedTopics || []).length);
+  const live = sessions.filter((s) => !isCancelled(s) && !isUpcoming(s));
 
   // ── lessons ──
   const lessonHtml = live.length ? live.map((s, i) => {
@@ -123,13 +132,27 @@ export function buildParentReport({ lang = 'en', name, subtitle = '', days, dail
   }).join('') : `<div style="font-size:14px;color:#94a3b8;">${L.noLessons}</div>`;
 
   // ── homework (one line per session's set) ──
+  // Set, due or marked this week, plus earlier work still open, so a result is reported once even when it was marked later.
+  const inWeek = (d) => Boolean(d) && d >= days[0] && d <= days[6];
+  const lateFrom = new Date(utc(days[0]).getTime() - 14 * 864e5).toISOString().slice(0, 10);
+  const belongs = (s, status) => {
+    const marked = s.homeworkCompletedAt ? new Date(s.homeworkCompletedAt) : null;
+    if (status === 'checked' && marked && !Number.isNaN(marked.getTime())) {
+      return marked.toLocaleDateString('en-CA', { timeZone: 'Australia/Sydney' }) >= days[0];
+    }
+    if (inWeek(s.date) || inWeek(s.homeworkDueDate)) return true;
+    return (status === 'todo' || status === 'submitted') && s.date >= lateFrom;
+  };
   const hwItems = [];
-  for (const s of live) {
+  const hwSessions = [...new Map([...allSessions, ...sessions].map((s) => [s.id || s, s])).values()]
+    .filter((s) => !isCancelled(s) && s.date <= days[6] && !isUpcoming(s))
+    .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  for (const s of hwSessions) {
     const lines = String(s.homework || '').split('\n').map((x) => x.trim()).filter(Boolean);
     if (!lines.length) continue;
     const status = s.isHomeworkCompleted === true || s.homeworkStatus === 'checked' ? 'checked' : s.homeworkStatus === 'submitted' ? 'submitted' : s.homeworkStatus === 'excused' ? 'excused' : s.homeworkStatus === 'deleted' ? 'deleted' : 'todo';
-    if (status === 'deleted') continue;
-    hwItems.push({ lines, status, due: s.homeworkDueDate, score: s.homeworkScore, total: s.homeworkTotal });
+    if (status === 'deleted' || !belongs(s, status)) continue;
+    hwItems.push({ lines, status, late: status === 'todo' && Boolean(s.homeworkDueDate) && s.homeworkDueDate < today, due: s.homeworkDueDate, score: s.homeworkScore, total: s.homeworkTotal });
   }
   const hwHtml = hwItems.length ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;color:#334155;">${hwItems.map((h, i) => {
     const codes = h.lines.map((l) => l.split('·')[0].trim()).join(', ');
@@ -137,7 +160,8 @@ export function buildParentReport({ lang = 'en', name, subtitle = '', days, dail
     const badge = h.status === 'checked' ? `${h.score != null && h.total ? `<span style="font-weight:800;color:#0f172a;">${esc(h.score)}/${esc(h.total)}</span> &nbsp;` : ''}${chip(L.checked, '#dcfce7', '#166534')}`
       : h.status === 'submitted' ? chip(L.submitted, '#dbeafe', '#1e40af')
         : h.status === 'excused' ? chip(L.excused, '#f1f5f9', '#475569')
-          : chip(L.due(h.due ? L.dueFmt(utc(h.due)) : '—'), '#fef3c7', '#92400e');
+          : h.late ? chip(L.overdue(L.dueFmt(utc(h.due))), '#fee2e2', '#991b1b')
+            : chip(h.due ? L.due(L.dueFmt(utc(h.due))) : L.noDue, '#fef3c7', '#92400e');
     return `<tr><td style="padding:9px 0;${i < hwItems.length - 1 ? 'border-bottom:1px solid #f1f5f9;' : ''}"><b style="color:#0f172a;">${esc(codes)}</b><br><span style="font-size:12.5px;color:#64748b;">${esc(sub)}</span></td><td align="right" valign="top" style="padding:9px 0;${i < hwItems.length - 1 ? 'border-bottom:1px solid #f1f5f9;' : ''}white-space:nowrap;">${badge}</td></tr>`;
   }).join('')}</table>` : '';
   const pendingTopics = hwItems.filter((h) => h.status === 'todo').reduce((n, h) => n + h.lines.length, 0);
@@ -171,6 +195,19 @@ ${studyMin ? `<tr><td style="padding:8px 0;">${L.study}</td><td align="right" st
 ${topTopics.length ? `<div style="margin-top:20px;font-size:12px;font-weight:800;color:#64748b;letter-spacing:0.04em;">${L.most}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;font-size:13px;color:#334155;">${topTopics.map((t) => { const p = Math.round((100 * t.correct) / t.total); const [c, vc] = pctColor(p); return row(t.label, p, `${t.correct}/${t.total}`, c, vc); }).join('')}</table>` : ''}`
     : `<div style="font-size:14px;color:#94a3b8;">${L.noPractice}</div>`;
+
+  // ── test scores typed in this week (key = 't' + timestamp), so one entered late still appears once; else by test date ──
+  const testFrom = new Date(utc(days[0]).getTime() - 28 * 864e5).toISOString().slice(0, 10);
+  const tests = Object.entries(testScores || {})
+    .filter(([key, t]) => {
+      if (!t || !t.date || !(Number(t.total) > 0)) return false;
+      const typed = /^t(\d{13})$/.exec(key);
+      if (!typed) return inWeek(t.date);
+      return t.date >= testFrom && inWeek(new Date(Number(typed[1])).toLocaleDateString('en-CA', { timeZone: 'Australia/Sydney' }));
+    })
+    .map(([, t]) => t)
+    .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const testHtml = tests.length ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;color:#334155;">${tests.map((t) => `<tr><td style="padding:8px 0;"><b style="color:#0f172a;">${esc(t.title)}</b><br><span style="font-size:12.5px;color:#64748b;">${esc(L.dateFmt(utc(t.date)))}</span></td><td align="right" valign="top" style="padding:8px 0;font-weight:800;color:#0f172a;white-space:nowrap;">${esc(t.score)}/${esc(t.total)} &nbsp;<span style="color:#6d4ed8;">${Math.round((100 * t.score) / t.total)}%</span></td></tr>`).join('')}</table>` : '';
 
   // ── textbook progress ──
   const weekIds = new Set(live.flatMap((s) => (s.learnedTopics || []).map((t) => t.id)));
@@ -212,10 +249,16 @@ ${topTopics.length ? `<div style="margin-top:20px;font-size:12px;font-weight:800
   }).join('');
 
   // ── next week ──
-  const dueDates = [...new Set(hwItems.filter((h) => h.status === 'todo' && h.due).map((h) => h.due))].sort();
-  const pendCodes = hwItems.filter((h) => h.status === 'todo').flatMap((h) => h.lines.map((l) => l.split('·')[0].trim()));
+  const codesOf = (list) => `<b>${esc(list.flatMap((h) => h.lines.map((l) => l.split('·')[0].trim())).join(', '))}</b>`;
+  const open = hwItems.filter((h) => h.status === 'todo' && !h.late);
+  const late = hwItems.filter((h) => h.late);
+  const nextLesson = [...allSessions, ...sessions].filter((s) => s.date && !isCancelled(s) && isUpcoming(s))
+    .sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
   const next = [];
-  if (pendCodes.length) next.push(L.nHw(`<b>${esc(pendCodes.join(', '))}</b>`).replace('{d}', dueDates.length ? L.dueFmt(utc(dueDates[0])) : '—'));
+  if (nextLesson) next.push(L.nLesson(esc(L.dateFmt(utc(nextLesson.date))), nextLesson.startTime ? esc(L.time(nextLesson.startTime)) : ''));
+  // one line per due date, so each piece of work keeps its own date
+  for (const due of [...new Set(open.map((h) => h.due || ''))].sort()) next.push(L.nHw(codesOf(open.filter((h) => (h.due || '') === due)), due ? L.dueFmt(utc(due)) : ''));
+  if (late.length) next.push(L.nLate(codesOf(late)));
   if (active.length) next.push(L.nPrac + (bestDay && bestDay.correct / bestDay.total >= 0.5 ? ` ${L.nBest(Math.round((100 * bestDay.correct) / bestDay.total), L.dayShort[days.indexOf(bestDay.d)])}` : ''));
   const nextHtml = next.length ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;line-height:1.65;color:#334155;">${next.map((t, i) => `<tr><td width="22" valign="top" style="color:#ff6b4a;font-weight:800;">${i + 1}.</td><td style="padding-bottom:6px;">${t}</td></tr>`).join('')}</table>` : '';
 
@@ -225,7 +268,7 @@ ${topTopics.length ? `<div style="margin-top:20px;font-size:12px;font-weight:800
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(L.intro(first))}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fdeedd"><tr><td align="center" style="padding:32px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
-<tr><td style="padding:0 4px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="width:34px;height:34px;background:#6d4ed8;border-radius:12px;box-shadow:0 3px 6px rgba(80,50,180,0.35);text-align:center;vertical-align:middle;color:#fff;font-weight:800;font-size:16px;">S</td><td style="padding-left:10px;font-weight:800;font-size:13px;letter-spacing:0.18em;color:#1d1747;">SECRET STUDY</td></tr></table></td></tr>
+<tr><td style="padding:0 4px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle"><img src="https://sapere-app.vercel.app/email/logo-mark.png" width="56" height="34" alt="" style="display:block;border:0;"></td><td style="padding-left:10px;font-weight:800;font-size:13px;letter-spacing:0.18em;color:#1d1747;">SECRET STUDY</td></tr></table></td></tr>
 <tr><td style="background:#fffaf3;border-radius:32px;overflow:hidden;box-shadow:0 14px 34px rgba(150,100,50,0.18),inset 0 2px 0 #ffffff;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#7c5ce0;background-image:linear-gradient(160deg,#9276ec,#6a49d6);padding:30px 32px 30px;border-radius:32px 32px 28px 28px;box-shadow:inset 0 3px 0 rgba(255,255,255,0.25),inset 0 -6px 12px rgba(60,30,140,0.25);">
 <div style="font-size:11.5px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#e4dbff;">${esc(L.kicker(range))}</div>
@@ -237,11 +280,13 @@ ${subtitle ? `<div style="font-size:14px;color:#efe9ff;margin-top:4px;">${esc(su
 ${sec(L.sLessons)}${lessonHtml}
 ${hwHtml ? sec(L.sHw) + hwHtml : ''}
 ${sec(L.sPrac)}${practiceHtml}
+${testHtml ? sec(L.sTest) + testHtml : ''}
 ${bookHtml ? sec(L.sBook) + bookHtml + `<div style="font-size:12px;color:#94a3b8;">${L.bookNote}</div>` : ''}
 ${nextHtml ? sec(L.sNext) + nextHtml : ''}
 </div></td></tr>
 <tr><td style="padding:22px 8px 0;text-align:center;color:#9890b5;font-size:12px;line-height:1.6;font-weight:500;">${L.foot}</td></tr>
 </table></td></tr></table></body></html>`;
 
-  return { subject: L.subject(name, range), html };
+  const hasContent = live.length > 0 || hwItems.length > 0 || active.length > 0 || studyMin > 0 || tests.length > 0;
+  return { subject: L.subject(name, range), html, hasContent };
 }

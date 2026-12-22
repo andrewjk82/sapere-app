@@ -4,7 +4,7 @@ import { buildStudentParentReport, parentRecipients, studentDisplayName } from '
 import { buildParentGreeting } from './_lib/parentGreeting.js';
 
 /**
- * Parent weekly report — sent by the teacher from a student's profile (cron-unified also sends it on Sundays).
+ * Parent weekly report — sent by the teacher from a student's profile (cron-unified also sends it on Monday mornings).
  * POST { studentId, lang?: 'en' | 'ko', preview?: boolean, type?: 'greeting' }
  *   - type: 'greeting' + test: true → both languages to the teacher's own address only; nothing is recorded.
  *   - type: 'greeting' → the one-time welcome email instead; refused once parent_contacts/{id}.greetingSentAt is set.

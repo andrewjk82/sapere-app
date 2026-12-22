@@ -7788,7 +7788,7 @@
           "difficulty": "hard",
           "stem": "Which is the next country in this series?\n\nJAPAN  KENYA  LIBYA  ?",
           "options": [
-            "MALTA",
+            "MILAN",
             "MOSCOW",
             "MONTREAL",
             "MOROCCO"
@@ -7798,22 +7798,15 @@
           "steps": [
             {
               "explain": "Write the first letter of each country.",
-              "work": "<p>JAPAN → J, KENYA → K, LIBYA → L.</p>",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 52\" width=\"45%\" height=\"auto\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"40\" height=\"40\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.2\" /><text x=\"24.0\" y=\"30.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\" >J</text><rect x=\"48\" y=\"4\" width=\"40\" height=\"40\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.2\" /><text x=\"68.0\" y=\"30.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\" >K</text><rect x=\"92\" y=\"4\" width=\"40\" height=\"40\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.2\" /><text x=\"112.0\" y=\"30.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\" >L</text><rect x=\"136\" y=\"4\" width=\"40\" height=\"40\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\" /><text x=\"156.0\" y=\"30.0\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\" >?</text></svg>"
-              }
+              "work": "\\(\\text{J, K, L}\\)"
             },
             {
-              "explain": "The first letters are J, K, L: three letters next to each other in the alphabet. The next is M, so the country must start with M.",
-              "work": "<p>The next country starts with M.</p>"
+              "explain": "The next letter in the alphabet is M, so the country starts with M.",
+              "work": ""
             },
             {
-              "explain": "Take away the options that are not countries.",
-              "work": "<p>MOSCOW is a city (the capital of Russia). MONTREAL is a city in Canada. That leaves MALTA and MOROCCO, which are both countries.</p>"
-            },
-            {
-              "explain": "Both MALTA and MOROCCO start with M. The answer key of this book chooses MOROCCO (option D).",
-              "work": "<p>Note: MALTA also fits the pattern, so this question is ambiguous. The answer key gives D, so choose MOROCCO.</p>"
+              "explain": "All four options start with M, but Milan, Moscow and Montreal are cities. Morocco is the only country.",
+              "work": ""
             }
           ],
           "keyPoints": [
@@ -18356,7 +18349,7 @@
           "id": "sch-oc-t7-q17",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "Look at this sum. Each letter stands for a number. Which number stands for the letter M?\n\nMU × 4 = CU8",
+          "stem": "Look at this sum. Each letter stands for a number. Which of these numbers could the letter M stand for?\n\nMU × 4 = CU8",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 148\" width=\"28%\" height=\"auto\"><image href=\"/oc/t7-q17.jpg\" x=\"0\" y=\"0\" width=\"176\" height=\"148\"/></svg>"
           },
@@ -42803,7 +42796,7 @@
             },
             {
               "explain": "Jacob reads the rule backwards: cookies do not always mean a house is for sale. John follows the rule correctly. Only John is right.",
-              "work": "Answer from the logic: A (John only). Source-key discrepancy: printed key D."
+              "work": "Answer from the logic: A (John only)."
             }
           ],
           "keyPoints": [
@@ -43096,27 +43089,27 @@
           "id": "sch-oc-book1-ts4-q21",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Solar, Moon, Star, Nebi and Sunny are part of the debate team. A usual debate only allows for three members, so two members must sit out per debate. Their debate coach told them: “If Moon will sit out then Sunny will debate. If Nebi debates then Solar will sit out instead of Star. If Solar doesn’t debate then Moon will debate.”\n\nSo if Sunny sits out for the next debate, who else will also be sitting out?",
+          "stem": "Solar, Moon, Star, Nebi and Sunny are part of the debate team. A usual debate only allows for three members, so two members must sit out per debate. Their debate coach told them: “If Moon will sit out then Sunny will debate. If Nebi debates then Solar will sit out instead of Star. If Solar doesn’t debate then Moon will debate.”\n\nSunny sits out for the next debate and Nebi debates. Who else will also be sitting out?",
           "options": [
             "Nebi.",
             "Solar.",
-            "Sunny.",
+            "Moon.",
             "Star."
           ],
           "answer": 1,
           "hint": "First use the contrapositive to establish that Moon debates. Then test whether the remaining rules force one unique second person to sit out; do not reverse a conditional.",
           "steps": [
             {
-              "explain": "There are 5 people and 3 debate, so 2 sit out. Sunny sits out. If Moon sat out, Sunny would debate. Since Sunny sits out, Moon must debate.",
-              "work": "Sunny sits out → Moon debates."
+              "explain": "Sunny sits out. If Moon sat out, Sunny would have to debate, so Moon debates.",
+              "work": ""
             },
             {
-              "explain": "The clue does not say that Solar must sit out whenever Moon debates. So check all the clues instead of turning that rule around.",
-              "work": "Do not turn “Solar sits out → Moon debates” around."
+              "explain": "Nebi debates, so Solar sits out instead of Star.",
+              "work": ""
             },
             {
-              "explain": "Two groups fit the clues: Sunny and Nebi sit out, or Sunny and Solar sit out. So the clues do not choose one second person. The printed answer is B, but A also fits the written clues.",
-              "work": "Both listed teams fit the rules; the question has two possible answers."
+              "explain": "Check: Moon, Star and Nebi debate. If Solar does not debate, Moon must debate, and Moon does.",
+              "work": "\\(\\text{Sitting out: Sunny and Solar}\\)"
             }
           ],
           "keyPoints": [
