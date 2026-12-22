@@ -1,7 +1,7 @@
 /** Weekly OC / Selective / Scholarship summary: collection, week boundaries, one-write upload patch. Run via npm run test:homework. */
 import assert from 'node:assert';
 import {
-  parseTestKey, collectAttempts, buildWeeks, pendingWeeks, buildUploadPatch, mergeWeek, weeksForTeacher, weekKey, weekIdFromKey, deviceKey, MAX_WRONG_IDS, KEEP_WEEKS,
+  parseTestKey, collectAttempts, buildWeeks, latestByWeek, pendingWeeks, buildUploadPatch, mergeWeek, weeksForTeacher, weekKey, weekIdFromKey, deviceKey, MAX_WRONG_IDS, KEEP_WEEKS,
 } from '../src/utils/specialWeekly.js';
 
 let passed = 0;
@@ -67,15 +67,20 @@ test('the missed-question list is capped so the profile document stays small', (
   assert.equal(w.exams['sch-oc'].wrong.length, MAX_WRONG_IDS);
 });
 
-test('only finished weeks that have not been sent go up — nothing while the week is still running', () => {
-  const weeks = buildWeeks([
+test('weeks holding an unsent result go up, the running week included; nothing when all is sent', () => {
+  const items = [
     { kind: 'topic', examId: 'sch-oc', attempt: att('2026-10-20T10:00:00+11:00', 5, 10) },
     { kind: 'topic', examId: 'sch-oc', attempt: att('2026-10-27T10:00:00+11:00', 5, 10) },
-  ]);
-  assert.deepEqual(pendingWeeks(weeks, {}, new Date('2026-10-28T10:00:00+11:00')), ['2026-10-19']);       // 26 Oct week is current
-  assert.deepEqual(pendingWeeks(weeks, {}, new Date('2026-11-02T10:00:00+11:00')), ['2026-10-19', '2026-10-26']);
-  assert.deepEqual(pendingWeeks(weeks, { '2026-10-19': 'sent' }, new Date('2026-11-02T10:00:00+11:00')), ['2026-10-26']);
-  assert.deepEqual(pendingWeeks({}, {}, new Date('2026-11-02T10:00:00+11:00')), []);
+    { kind: 'topic', examId: 'sch-oc', attempt: att('2026-10-28T10:00:00+11:00', 7, 10) },
+  ];
+  const weeks = buildWeeks(items);
+  const latest = latestByWeek(items);
+  assert.deepEqual(latest, { '2026-10-19': at('2026-10-20T10:00:00+11:00'), '2026-10-26': at('2026-10-28T10:00:00+11:00') });
+  assert.deepEqual(pendingWeeks(weeks, {}, latest), ['2026-10-19', '2026-10-26']);                        // never sent
+  const sent = { '2026-10-19': '2026-10-20T00:00:00.000Z', '2026-10-26': '2026-10-27T00:00:00.000Z' };    // = 11:00 Sydney on 20 and 27 Oct
+  assert.deepEqual(pendingWeeks(weeks, sent, latest), ['2026-10-26']);                                    // a test was done after it was sent
+  assert.deepEqual(pendingWeeks(weeks, { ...sent, '2026-10-26': '2026-10-28T00:00:00.000Z' }, latest), []);
+  assert.deepEqual(pendingWeeks({}, {}, {}), []);
 });
 
 test('the upload is one patch: this device\'s week, plus removal of weeks past the keep window', () => {
