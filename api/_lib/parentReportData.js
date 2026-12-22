@@ -1,5 +1,5 @@
 // One student's parent weekly report: who gets it and what it says. Shared by the teacher's button
-// (api/send-parent-report) and the Sunday run (api/cron-unified).
+// (api/send-parent-report) and the Monday-morning run (api/_lib/parentWeeklySend.js).
 import { getWeekRangeSydney, gatherStudentWeek } from './weeklyReport.js';
 import { buildParentReport } from './parentWeeklyReport.js';
 
@@ -16,10 +16,14 @@ export function parentRecipients(contact = {}) {
 export const studentDisplayName = (student) => `${student.firstName || ''} ${student.lastName || ''}`.trim()
   || student.name || student.displayName || 'Student';
 
-export async function buildStudentParentReport(db, studentId, student, lang) {
-  // Sent on a Monday (the week has just started) → report the week that just ended.
-  let week = getWeekRangeSydney(new Date());
-  if (week.dow === 1) week = getWeekRangeSydney(new Date(Date.now() - 24 * 3600 * 1000));
+/** The week a report sent now covers: on a Monday (the week has just started) the one that just ended. */
+export function reportWeek(now = new Date()) {
+  const week = getWeekRangeSydney(now);
+  return week.dow === 1 ? getWeekRangeSydney(new Date(now.getTime() - 24 * 3600 * 1000)) : week;
+}
+
+export async function buildStudentParentReport(db, studentId, student, lang, now = new Date()) {
+  const week = reportWeek(now);
   const { dailyByDate, sessions } = await gatherStudentWeek(db, studentId, week.days, student.email || '');
 
   // Textbook progress: every lesson the student has had, per book (one bounded query on their own sessions).
@@ -43,5 +47,7 @@ export async function buildStudentParentReport(db, studentId, student, lang) {
     allSessions,
     curricula,
     dailyGoal: Number(student.dailyQuestionCount) || 10,
+    testScores: student.testScores || {},
+    today: getWeekRangeSydney(now).todayStr,
   });
 }

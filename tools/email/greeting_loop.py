@@ -10,7 +10,7 @@ CX, CY, R = 200, 222, 92
 LABELS = [(262, 66, 'start'), (306, 262, 'start'), (200, 352, 'middle'), (94, 262, 'end'), (138, 66, 'end')]  # one per arc, clockwise
 ARCS = ['#1f3a8a', '#3552a8', '#5670bd', '#c0392b', '#7e93d1']  # 4th = mistake notes, in red
 STEPS = {
-    'ko': [('수업', ['1학년 선행', '개념 학습과 연습']), ('숙제', ['배운 내용을', '스스로 풀기']), ('채점과 피드백', ['선생님이 직접', '온라인 피드백']),
+    'ko': [('수업', ['한 학년 앞서', '개념 학습과 연습']), ('숙제', ['배운 내용을', '스스로 풀기']), ('채점과 피드백', ['선생님이 직접', '온라인 피드백']),
            ('오답노트', ['틀린 문제를', '다시 복습']), ('매일 연습', ['이전 학년', '과정 복습'])],
     'en': [('Lesson', ['One year ahead:', 'concepts + practice']), ('Homework', ['Try it on', 'their own']), ('Feedback', ['Online, from', 'me personally']),
            ('Mistake notes', ['Redo what', 'went wrong']), ('Daily practice', ['Revision of the', 'previous year'])],
