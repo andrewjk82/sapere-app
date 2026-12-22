@@ -11,7 +11,7 @@ const scoreEntries = (scores) => Object.entries(scores || {})
   .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
 const dayOf = (k) => new Date(`${k}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
 
-export default function TestScoresChart({ scores, color = '#7a5fd0', intro = false }) {
+export default function TestScoresChart({ scores, color = 'var(--h-ac)', intro = false }) {
   const dialog = useRef(null);
   const entries = scoreEntries(scores);
   if (entries.length === 0) return null;
@@ -41,10 +41,10 @@ export default function TestScoresChart({ scores, color = '#7a5fd0', intro = fal
       <header><h2>My test scores</h2><button type="button" onClick={() => dialog.current?.close()} aria-label="Close"><X size={20} /></button></header>
       <p>{latest.title}: {latest.score}/{latest.total}</p>
       <div style={{ overflowX: 'auto' }}>
-        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Test scores over time, in percent" style={{ display: 'block', width: '100%', height: 'auto', minWidth: W, fontSize: 11, fill: '#64748b' }}>
+        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Test scores over time, in percent" style={{ display: 'block', width: '100%', height: 'auto', minWidth: W, fontSize: 11, fill: 'var(--h-mut)' }}>
           {[0, 25, 50, 75, 100].map((p) => (
             <g key={p}>
-              <line x1={left} x2={W - 8} y1={y(p)} y2={y(p)} stroke="#ebe9f6" />
+              <line x1={left} x2={W - 8} y1={y(p)} y2={y(p)} stroke="var(--h-soft)" />
               <text x={left - 8} y={y(p) + 4} textAnchor="end">{p}%</text>
             </g>
           ))}
@@ -52,7 +52,7 @@ export default function TestScoresChart({ scores, color = '#7a5fd0', intro = fal
           {entries.map((e, i) => (
             <g key={e.id}>
               <circle cx={x(i)} cy={y(percentOf(e))} r="5" fill={color} stroke="#fff" strokeWidth="2"><title>{`${e.title}: ${e.score}/${e.total} (${percentOf(e)}%)`}</title></circle>
-              <text x={x(i)} y={y(percentOf(e)) - 10} textAnchor="middle" style={{ fill: '#0f172a', fontWeight: 800 }}>{percentOf(e)}</text>
+              <text x={x(i)} y={y(percentOf(e)) - 10} textAnchor="middle" style={{ fill: 'var(--h-ink)', fontWeight: 800 }}>{percentOf(e)}</text>
               <text x={x(i)} y={H - 8} textAnchor="middle">{dayOf(e.date)}</text>
             </g>
           ))}

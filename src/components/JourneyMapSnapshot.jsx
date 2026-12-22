@@ -76,6 +76,8 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
+    const off = getComputedStyle(canvas).getPropertyValue('--h-map-off') || 'rgba(74,47,42,0.18)'; // years not done yet
+    const core = getComputedStyle(canvas).color; // the theme's accent, set in student-home.css
 
     const completedCount = (profile?.completedChapters?.length || 0);
     const rawYear   = Array.isArray(profile?.assignedYear) ? profile.assignedYear[0] : profile?.assignedYear;
@@ -118,7 +120,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
         ctx.lineTo(gx(l.x2, l.yi), gy(l.y2, l.yi));
         ctx.strokeStyle = l.done
           ? l.color + 'cc'
-          : '#ffffff30';
+          : off;
         ctx.lineWidth = l.done ? 1.2 : 0.7;
         ctx.stroke();
       });
@@ -127,7 +129,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
       graph.subjNodes.forEach(n => {
         ctx.beginPath();
         ctx.arc(gx(n.x, n.yi), gy(n.y, n.yi), n.r * grown[n.yi], 0, Math.PI * 2);
-        ctx.fillStyle = n.done ? n.color + 'cc' : '#ffffff38';
+        ctx.fillStyle = n.done ? n.color + 'cc' : off;
         ctx.fill();
       });
 
@@ -147,7 +149,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
         }
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-        ctx.fillStyle = n.done ? n.color : '#ffffff55';
+        ctx.fillStyle = n.done ? n.color : off;
         ctx.fill();
       });
 
@@ -166,7 +168,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
 
       ctx.beginPath();
       ctx.arc(graph.student.x, graph.student.y, graph.student.r, 0, Math.PI * 2);
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = core;
       ctx.fill();
 
       tick++;

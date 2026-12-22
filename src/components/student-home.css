@@ -1,14 +1,14 @@
-/* Student Dashboard. Default look = lavender; a colour theme picked in Settings recolours it from the theme's own palette. */
+/* Student Dashboard. Every colour comes from the app's own palette (clay-app.css, clay-themes.css), so the page matches the
+   rest of the app in the default cream look and in each theme picked in Settings. */
 .home {
-  --h-bg: #ece8fb; --h-ink: #2c2350; --h-card: #fff; --h-ac: #6a4fc4; --h-panel: #4a33a0; --h-done: #c9bbfa; --h-soft: #ddd6f6; --h-mut: #5e5680; --h-gold: #ffce4f;
+  --h-bg: var(--clay-bg); --h-card: var(--clay-card); --h-soft: var(--clay-inset); --h-ink: var(--clay-ink); --h-mut: var(--clay-soft);
+  --h-done: var(--clay-active, #d9cbf6); --h-panel: color-mix(in srgb, var(--clay-purple) 90%, #000); --h-ac: color-mix(in srgb, var(--clay-purple) 82%, #000);
+  --h-on: #fff; --h-gold: #ffce4f;
   font-family: 'Nunito', var(--font-sans); color: var(--h-ink); display: grid; gap: 18px;
 }
-html[data-theme] .home {
-  --h-bg: var(--clay-bg); --h-card: var(--clay-card); --h-ac: color-mix(in srgb, var(--clay-purple) 82%, #000); --h-panel: color-mix(in srgb, var(--clay-purple) 62%, #101030);
-  --h-done: var(--clay-active); --h-soft: var(--clay-inset);
-}
-.app-shell:has(.home) { background: #ece8fb; }
-html[data-theme] .app-shell:has(.home) { background: var(--clay-bg); }
+/* Lemon's accent is too light for white text and thin lines. */
+html[data-theme="lemon"] .home { --h-panel: #f0cf55; --h-on: var(--clay-ink); --h-gold: #ffb92e; --h-ac: #8a6800; }
+.app-shell:has(.home) { background: var(--clay-bg); }
 .home button { font-family: inherit; color: inherit; }
 .home button:focus-visible, .home a:focus-visible { outline: 3px solid var(--h-gold); outline-offset: 2px; }
 
@@ -27,7 +27,7 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
 .home-open { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; font-size: 1rem; font-weight: 600; }
 .home-join { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; margin-top: 12px; border-radius: 16px; background: #047857; color: #fff; font-size: 1.05rem; font-weight: 900; text-decoration: none; }
 .home-feedback { background: var(--h-ink); color: #fff !important; }
-.home-feedback .home-label { color: #d5cdf3; }
+.home-feedback .home-label { color: #f3e3cf; }
 .home-exam-row { display: flex; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; align-items: center; padding: 0; border: 0; border-top: 1px solid var(--h-soft); background: none; text-align: left; font-size: 0.9rem; font-weight: 700; }
 .home-open + .home-exam-row { margin-top: 10px; }
 .home-exam-row b { flex: none; font-weight: 900; }
@@ -60,10 +60,10 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
 .home .todo-addbtn, .home .todo-close { margin-top: 4px; min-height: 40px; justify-content: flex-start; border: 0; padding: 4px 0; font-size: 0.95rem; color: var(--h-ac); }
 
 /* Bingo card */
-.home .bingo { box-sizing: border-box; background: var(--h-panel); border-radius: 34px; padding: 18px; color: #fff; }
+.home .bingo { box-sizing: border-box; background: var(--h-panel); border-radius: 34px; padding: 18px; color: var(--h-on); }
 .home .bingo-head { flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin: 0 6px 12px; text-align: left; }
-.home .bingo-head h2 { font-size: 1.5rem; color: #fff; }
-.home .bingo-sub { font-size: 1rem; color: #ece6ff; }
+.home .bingo-head h2 { font-size: 1.5rem; color: var(--h-on); }
+.home .bingo-sub { font-size: 1rem; color: var(--h-on); }
 .home .bingo-body { width: 100%; }
 .home .bingo-board { gap: 12px; }
 .home .bingo-cell { gap: 4px; border-radius: 18px; background: var(--h-card); color: var(--h-ink); box-shadow: none; }
@@ -75,27 +75,29 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
 .home .bingo-cell.is-done { background: var(--h-done); }
 .home .bingo-cell.is-done small { color: var(--h-ink); }
 .home .bingo-check { width: auto; height: auto; background: none; line-height: 0; }
-.home .bingo-check svg { width: clamp(24px, 6.4cqw, 38px); height: clamp(24px, 6.4cqw, 38px); color: var(--h-panel) !important; }
+.home .bingo-check svg { width: clamp(24px, 6.4cqw, 38px); height: clamp(24px, 6.4cqw, 38px); color: var(--h-ac) !important; }
 .home .bingo-cell.is-free { background: var(--h-gold); }
 .home .bingo-cell.is-won { box-shadow: 0 0 0 5px var(--h-gold); }
 
 /* Last test */
 .home-test { display: flex; flex-direction: column; }
 .home-test svg { display: block; width: 100%; margin-top: 8px; }
-.home-scores { width: min(680px, calc(100vw - 32px)); margin: auto; border: 0; border-radius: 26px; padding: 22px; background: #fff; color: #2c2350; font-family: 'Nunito', var(--font-sans); }
-.home-scores::backdrop { background: rgba(35, 25, 70, 0.5); }
+.home-scores { width: min(680px, calc(100vw - 32px)); margin: auto; border: 0; border-radius: 26px; padding: 22px; background: var(--h-card); color: var(--h-ink); font-family: 'Nunito', var(--font-sans); }
+.home-scores::backdrop { background: rgba(60, 40, 35, 0.45); }
 .home-scores header { display: flex; align-items: center; justify-content: space-between; }
 .home-scores h2 { margin: 0; color: inherit; font-size: 1.4rem; font-weight: 900; }
-.home-scores header button { width: 44px; height: 44px; border: 0; border-radius: 14px; background: #ece8fb; color: inherit; display: grid; place-items: center; cursor: pointer; }
-.home-scores p { margin: 6px 0 10px; font-weight: 700; color: #5e5680; }
+.home-scores header button { width: 44px; height: 44px; border: 0; border-radius: 14px; background: var(--h-soft); color: inherit; display: grid; place-items: center; cursor: pointer; }
+.home-scores p { margin: 6px 0 10px; font-weight: 700; color: var(--h-mut); }
 
 /* Study room, Journey map (takes the room left in the right column), medals */
 .home-room__joins { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .home-room__joins button { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 0 8px; border: 0; border-radius: 14px; background: var(--h-ac); color: #fff; font-size: 0.95rem; font-weight: 800; white-space: nowrap; cursor: pointer; }
-.home-map { position: relative; min-height: 150px; background: var(--h-panel); }
-.home-map .home-label { position: absolute; top: 16px; left: 18px; margin: 0; color: #fff; }
-.home-map__graph { position: absolute; inset: 6px; }
-.home-map canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.home-map { position: relative; min-height: 150px; }
+.home-map .home-label { position: absolute; top: 16px; left: 18px; margin: 0; }
+.home-map__graph { position: absolute; inset: 34px 6px 6px; }
+.home { --h-map-off: rgba(74, 47, 42, 0.18); }
+html[data-theme="dark"] .home { --h-map-off: rgba(255, 255, 255, 0.24); } /* the canvas is not inverted */
+.home-map canvas { color: var(--clay-purple); position: absolute; inset: 0; width: 100%; height: 100%; }
 .home-medals { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: -10px 0; padding: 0; border: 0; background: none; font: inherit; white-space: nowrap; cursor: pointer; }
 
 @media (max-width: 719px) {
@@ -143,7 +145,7 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
   .home-right > .home-map { flex: 1 0 auto; min-height: 64px; container-type: size; }
   .home-test svg { height: 42px; margin-top: 4px; }
   /* Little room left: a slim row, name on the left and the map on the right. */
-  @container (max-height: 130px) { .home-map__graph { left: auto; width: 84px; } .home-map .home-label { top: calc(50% - 0.75em); } }
+  @container (max-height: 130px) { .home-map__graph { top: 6px; left: auto; width: 84px; } .home-map .home-label { top: calc(50% - 0.75em); } }
 }
 
 /* Opening animation: once per app start (.is-intro is removed when it is over) */
