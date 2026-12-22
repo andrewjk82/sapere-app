@@ -1,6 +1,6 @@
 // When does a student see the Join button, and with which link?
 import assert from 'node:assert/strict';
-import { isOnlineFor, joinLinkFor } from '../src/utils/meetLink.js';
+import { isOnlineFor, joinLinkFor, roomFor } from '../src/utils/meetLink.js';
 
 const A = 'https://meet.google.com/aaa-bbbb-ccc'; const D = 'https://meet.google.com/ddd-eeee-fff';
 const now = Date.parse('2026-12-22T09:00:00Z'); const h = 3600000;
@@ -19,4 +19,8 @@ assert.equal(joinLinkFor([L(-1), L(1, { online: true, meetLink: A })], {}, now),
 assert.equal(joinLinkFor([], always, now), ''); assert.equal(joinLinkFor([L(1)], null, now), '');
 assert.equal(joinLinkFor([L(1)], { alwaysOnline: true, onlineLink: 'https://evil.example/x' }, now), '', 'Meet links only');
 assert.equal(isOnlineFor({ online: false }, always), false); assert.equal(isOnlineFor({}, undefined), false);
+// Teacher's Start meeting opens the same room the student joins.
+for (const [s, acc] of [[{}, always], [{ online: true, meetLink: A }, {}], [{ online: true, meetLink: A }, always], [{ online: false }, always], [{}, {}]]) {
+  assert.equal(roomFor(s, acc), joinLinkFor([L(1, s)], acc, now));
+}
 console.log('online lesson: all checks passed');
