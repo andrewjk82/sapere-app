@@ -12,7 +12,7 @@
 .hub-side .cs__panel { flex: 1 1 auto; min-width: 0; }
 
 .hub-row, .hub-view { --hub: var(--clay-purple, #7c6ad6); background: var(--clay-card, #fff); box-shadow: var(--clay-puff, 0 6px 16px rgba(60,50,110,.1)); }
-.hub-tone--practice { --hub: #8b6cf0; }
+.hub-tone--practice { --hub: var(--clay-accent, #8b6cf0); }
 .hub-tone--calc { --hub: #d98f12; }
 .hub-tone--done { --hub: #2f9e6e; }
 

@@ -222,7 +222,7 @@ const ChallengeResultView = ({
         <div className="cr__eyebrow">
           {challengeType === 'calc'
             ? 'Daily Calculation Complete'
-            : challengeType === 'extra' ? 'Extra Round Complete' : 'Daily Challenge Complete'}
+            : challengeType === 'extra' ? 'Extra Round Complete' : 'Daily Practice Complete'}
         </div>
         <h1 className="cr__title">
           {userName ? `Well done, ${userName}` : 'Well done!'}

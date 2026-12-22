@@ -132,11 +132,11 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
   const grandTotalSec = useMemo(() => days.reduce((s, d) => s + d.totalSec, 0), [days]);
 
   return (
-    <div style={{ borderRadius: 32, background: '#fff', border: '1px solid #eceaf6', padding: '24px 26px', boxShadow: '0 12px 30px rgba(99,102,241,0.08)' }}>
+    <div style={{ borderRadius: 32, background: '#fff', border: '1px solid transparent', padding: '24px 26px', boxShadow: '0 12px 30px color-mix(in srgb, var(--clay-purple) 8%, transparent)' }}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, marginBottom: 18 }}>
         <div>
-          <div style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#94a3b8' }}>Study Stats</div>
-          <div style={{ fontSize: '1.3rem', fontWeight: 900, color: '#1e1b4b' }}>{formatHours(grandTotalSec)} total</div>
+          <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#94a3b8' }}>Study Stats</div>
+          <div style={{ fontSize: '1.3rem', fontWeight: 900, color: 'var(--clay-ink)' }}>{formatHours(grandTotalSec)} total</div>
         </div>
         <div style={{ display: 'flex', gap: 6, background: '#f8fafc', borderRadius: 999, padding: 4 }}>
           {Object.keys(RANGE_DAYS).map((r) => (
@@ -146,7 +146,7 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
               onClick={() => setRange(r)}
               style={{
                 padding: '7px 14px', borderRadius: 999, border: 'none', cursor: 'pointer',
-                background: r === range ? '#4338ca' : 'transparent',
+                background: r === range ? 'var(--clay-accent)' : 'transparent',
                 color: r === range ? '#fff' : '#64748b',
                 fontWeight: 800, fontSize: '0.76rem', transition: 'all .2s',
               }}
@@ -160,7 +160,7 @@ const StudyStatsCharts = ({ uid, lastFlush = null, subjectColors = {} }) => {
       {failed && days.length === 0 ? (
         <div style={{ height: 160, display: 'grid', placeItems: 'center', alignContent: 'center', gap: 10, color: '#64748b', fontWeight: 700, fontSize: '0.85rem' }}>
           Couldn’t load your study stats.
-          <button type="button" onClick={() => setAttempt((n) => n + 1)} style={{ padding: '8px 16px', borderRadius: 999, border: 'none', background: '#4338ca', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>Try again</button>
+          <button type="button" onClick={() => setAttempt((n) => n + 1)} style={{ padding: '8px 16px', borderRadius: 999, border: 'none', background: 'var(--clay-accent)', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>Try again</button>
         </div>
       ) : loading && days.length === 0 ? (
         <div style={{ height: 160, display: 'grid', placeItems: 'center', color: '#94a3b8', fontWeight: 700, fontSize: '0.85rem' }}>Loading…</div>
@@ -213,7 +213,7 @@ const DailyBarChart = ({ days, subjectOrder, subjectColors }) => {
 
         return (
           <div key={d.dateStr} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, flex: days.length > 14 ? '0 0 18px' : 1, minWidth: days.length > 14 ? 18 : 0 }}>
-            <span style={{ fontSize: '0.66rem', fontWeight: 900, color: d.totalSec > 0 ? '#1e1b4b' : '#cbd5e1' }}>
+            <span style={{ fontSize: '0.75rem', fontWeight: 900, color: d.totalSec > 0 ? 'var(--clay-ink)' : '#cbd5e1' }}>
               {formatHours(d.totalSec)}
             </span>
             <div style={{ position: 'relative', width: '100%', height: BAR_AREA_HEIGHT, display: 'flex', alignItems: 'flex-end' }}>
@@ -242,7 +242,7 @@ const DailyBarChart = ({ days, subjectOrder, subjectColors }) => {
                       }}
                     >
                       {segPx >= 16 && (
-                        <span style={{ fontSize: '0.6rem', fontWeight: 800, color: '#fff', textShadow: '0 1px 2px rgba(0,0,0,0.25)' }}>
+                        <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#fff', textShadow: '0 1px 2px rgba(0,0,0,0.25)' }}>
                           {formatHours(seg.sec)}
                         </span>
                       )}
@@ -252,7 +252,7 @@ const DailyBarChart = ({ days, subjectOrder, subjectColors }) => {
               </motion.div>
             </div>
             {days.length <= 14 && (
-              <span style={{ fontSize: '0.62rem', fontWeight: 800, color: '#94a3b8' }}>{d.label}</span>
+              <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8' }}>{d.label}</span>
             )}
           </div>
         );

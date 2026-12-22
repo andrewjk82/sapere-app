@@ -73,7 +73,7 @@ const PhoneDock = ({ activeTab, setActiveTab, isLocked, profile, onShowLeaderboa
   const main = [
     { tab: 'Dashboard', label: 'Home', Icon: LayoutDashboard },
     { tab: 'Challenge', label: 'Study', Icon: Trophy },
-    { tab: 'TimesTableSprint', label: 'Challenge', Icon: Timer },
+    { tab: 'TimesTableSprint', label: 'Sprint', Icon: Timer },
     { tab: 'StudyTimer', label: 'Planner', Icon: Clock },
   ];
   const more = [
@@ -212,7 +212,7 @@ const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowN
         {/* Student-facing name for the Times Table Sprint tab (renamed from
             "Times Table", 2026-10). Visible to the teacher too — admin runs are
             a practice mode and are never recorded (see TimesTableSprint). */}
-        <SidebarItem icon={Timer} label="Daily Challenge" active={activeTab === 'TimesTableSprint'} onClick={() => setActiveTab('TimesTableSprint')} disabled={isLocked && activeTab !== 'TimesTableSprint'} />
+        <SidebarItem icon={Timer} label="Daily Sprint" active={activeTab === 'TimesTableSprint'} onClick={() => setActiveTab('TimesTableSprint')} disabled={isLocked && activeTab !== 'TimesTableSprint'} />
 
         {!isAdmin && (
           <SidebarItem icon={Clock} label="Study Planner" active={activeTab === 'StudyTimer'} onClick={() => setActiveTab('StudyTimer')} disabled={isLocked} />

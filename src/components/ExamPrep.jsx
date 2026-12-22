@@ -344,7 +344,7 @@ const QuizView = ({
   const header = (
     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
       <div>
-        <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Exam Prep · endless practice</div>
+        <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Exam Prep · endless practice</div>
         <div style={{ fontSize: '1.1rem', fontWeight: 900, color: '#1e1b4b' }}>
           Question {sessionNum}
           <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#94a3b8', marginLeft: '8px' }}>
@@ -396,11 +396,11 @@ const QuizView = ({
     <div style={{ background: '#fff', padding: '24px', borderRadius: '24px', border: '1px solid #e2e8f0' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
-          <span style={{ fontSize: '0.68rem', fontWeight: 900, background: '#e0e7ff', color: '#4f46e5', padding: '5px 11px', borderRadius: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+          <span style={{ fontSize: '0.75rem', fontWeight: 900, background: '#e0e7ff', color: '#4f46e5', padding: '5px 11px', borderRadius: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
             {q.topicTitle || (q.chapterTitle?.startsWith('Search:') ? null : q.chapterTitle) || q.topicId}
           </span>
           {q.source && (
-            <span style={{ fontSize: '0.65rem', fontWeight: 900, background: '#fef3c7', color: '#92400e', padding: '5px 10px', borderRadius: '8px', letterSpacing: '0.03em' }}>
+            <span style={{ fontSize: '0.75rem', fontWeight: 900, background: '#fef3c7', color: '#92400e', padding: '5px 10px', borderRadius: '8px', letterSpacing: '0.03em' }}>
               📄 {q.source}
             </span>
           )}
@@ -478,7 +478,7 @@ const QuizView = ({
                 <Lightbulb size={14} style={{ color: '#fff' }} fill="#fff" />
               </div>
               <div style={{ flex: 1, minWidth: 0 }}>
-                <div style={{ fontSize: '0.62rem', fontWeight: 900, color: '#b45309', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '6px' }}>
+                <div style={{ fontSize: '0.75rem', fontWeight: 900, color: '#b45309', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '6px' }}>
                   Hint
                 </div>
                 <MathView content={q.hint} style={{ color: '#78350f', fontSize: '0.95rem', fontWeight: 600, lineHeight: 1.65 }} />
@@ -866,7 +866,7 @@ const ReviewView = ({ questions, answers, onDone }) => {
           <ArrowLeft size={16} />
         </button>
         <div style={{ flex: 1 }}>
-          <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Review</div>
+          <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Review</div>
           <div style={{ fontWeight: 900, color: '#1e1b4b', fontSize: '1rem' }}>Question {idx + 1} of {total}</div>
         </div>
         <div style={{ display: 'flex', gap: '8px' }}>
@@ -893,7 +893,7 @@ const ReviewView = ({ questions, answers, onDone }) => {
       {/* question card */}
       <div className="app-panel" style={{ padding: '22px', borderRadius: '22px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
-          <span style={{ fontSize: '0.7rem', fontWeight: 800, background: '#e0e7ff', color: '#6366f1', padding: '4px 10px', borderRadius: '8px', textTransform: 'uppercase' }}>
+          <span style={{ fontSize: '0.75rem', fontWeight: 800, background: '#e0e7ff', color: '#6366f1', padding: '4px 10px', borderRadius: '8px', textTransform: 'uppercase' }}>
             {q.topicTitle || (q.chapterTitle?.startsWith('Search:') ? null : q.chapterTitle) || q.topicId}
           </span>
           <span style={{
@@ -929,11 +929,11 @@ const ReviewView = ({ questions, answers, onDone }) => {
                 ) : (
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
                     <div style={{ padding: '10px 12px', borderRadius: '12px', background: subOK ? '#f0fdf4' : '#fef2f2', border: `1px solid ${subOK ? '#bbf7d0' : '#fecaca'}` }}>
-                      <div style={{ fontSize: '0.62rem', fontWeight: 800, color: subOK ? '#16a34a' : '#dc2626', textTransform: 'uppercase', marginBottom: '4px' }}>Your answer</div>
+                      <div style={{ fontSize: '0.75rem', fontWeight: 800, color: subOK ? '#16a34a' : '#dc2626', textTransform: 'uppercase', marginBottom: '4px' }}>Your answer</div>
                       <MathView content={givenText || '—'} style={{ fontSize: '0.95rem', fontWeight: 700, color: '#1e293b' }} />
                     </div>
                     <div style={{ padding: '10px 12px', borderRadius: '12px', background: '#f0fdf4', border: '1px solid #bbf7d0' }}>
-                      <div style={{ fontSize: '0.62rem', fontWeight: 800, color: '#16a34a', textTransform: 'uppercase', marginBottom: '4px' }}>Correct answer</div>
+                      <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#16a34a', textTransform: 'uppercase', marginBottom: '4px' }}>Correct answer</div>
                       <MathView content={correctText} style={{ fontSize: '0.95rem', fontWeight: 700, color: '#166534' }} />
                     </div>
                   </div>
@@ -945,7 +945,7 @@ const ReviewView = ({ questions, answers, onDone }) => {
       ) : (
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
         <div style={{ padding: '16px', borderRadius: '18px', background: isPending ? '#fffbeb' : isCorrect ? '#f0fdf4' : '#fef2f2', border: `1px solid ${isPending ? '#fde68a' : isCorrect ? '#bbf7d0' : '#fecaca'}` }}>
-          <div style={{ fontSize: '0.68rem', fontWeight: 800, color: isPending ? '#b45309' : isCorrect ? '#16a34a' : '#dc2626', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '8px' }}>Your answer</div>
+          <div style={{ fontSize: '0.75rem', fontWeight: 800, color: isPending ? '#b45309' : isCorrect ? '#16a34a' : '#dc2626', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '8px' }}>Your answer</div>
           <MathView
             content={
               q.type === 'multiple_choice'
@@ -956,7 +956,7 @@ const ReviewView = ({ questions, answers, onDone }) => {
           />
         </div>
         <div style={{ padding: '16px', borderRadius: '18px', background: '#f0fdf4', border: '1px solid #bbf7d0' }}>
-          <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#16a34a', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '8px' }}>Correct answer</div>
+          <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#16a34a', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '8px' }}>Correct answer</div>
           <MathView
             content={
               q.type === 'multiple_choice'
@@ -982,7 +982,7 @@ const ReviewView = ({ questions, answers, onDone }) => {
       {/* hint (if any) */}
       {q.hint && (
         <div style={{ padding: '14px 18px', borderRadius: '16px', background: '#fffbeb', border: '1px solid #fef3c7' }}>
-          <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#d97706', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '6px' }}>Hint</div>
+          <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#d97706', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '6px' }}>Hint</div>
           <MathView content={q.hint} style={{ color: '#92400e', fontSize: '0.9rem', fontWeight: 600 }} />
         </div>
       )}
@@ -1234,14 +1234,14 @@ const TopicStatRing = ({
     >
       <AnimatedRing pct={show} size={48} stroke={5} color={color} track="rgba(15,23,42,0.06)" delay={delay}>
         <span style={{
-          fontSize: '0.62rem', fontWeight: 900, color: empty ? '#94a3b8' : '#0f172a',
+          fontSize: '0.75rem', fontWeight: 900, color: empty ? '#94a3b8' : '#0f172a',
           fontVariantNumeric: 'tabular-nums', lineHeight: 1,
         }}>
           {empty ? '—' : `${Math.round(show)}%`}
         </span>
       </AnimatedRing>
       <span style={{
-        fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.06em',
+        fontSize: '0.75rem', fontWeight: 800, letterSpacing: '0.06em',
         textTransform: 'uppercase', color: '#94a3b8',
       }}>
         {label}
@@ -1348,7 +1348,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
         }}>
           {/* Left: goal + deck bar + metrics */}
           <div style={{ minWidth: 0 }}>
-            <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8', marginBottom: '6px' }}>
+            <div style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8', marginBottom: '6px' }}>
               This cycle
             </div>
             <div style={{ fontSize: isNarrow ? '1.25rem' : '1.4rem', fontWeight: 800, color: '#0f172a', letterSpacing: '-0.02em', lineHeight: 1.25 }}>
@@ -1389,7 +1389,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
                   </div>
                 </AnimatedRing>
                 <div>
-                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#94a3b8', letterSpacing: '0.04em', textTransform: 'uppercase' }}>Accuracy</div>
+                  <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#94a3b8', letterSpacing: '0.04em', textTransform: 'uppercase' }}>Accuracy</div>
                   <div style={{ fontSize: '0.8rem', fontWeight: 600, color: '#64748b', marginTop: '2px' }}>Lifetime</div>
                 </div>
               </div>
@@ -1397,7 +1397,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
               <div style={{ width: '1px', height: '40px', background: 'rgba(15,23,42,0.08)', display: isNarrow ? 'none' : 'block' }} />
 
               <div>
-                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#94a3b8', letterSpacing: '0.04em', textTransform: 'uppercase' }}>Remaining</div>
+                <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#94a3b8', letterSpacing: '0.04em', textTransform: 'uppercase' }}>Remaining</div>
                 <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#0f172a', lineHeight: 1.1, fontVariantNumeric: 'tabular-nums', marginTop: '2px' }}>
                   {poolTotal > 0 ? remN : '—'}
                 </div>
@@ -1406,7 +1406,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
               <div style={{ width: '1px', height: '40px', background: 'rgba(15,23,42,0.08)', display: isNarrow ? 'none' : 'block' }} />
 
               <div>
-                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#94a3b8', letterSpacing: '0.04em', textTransform: 'uppercase' }}>Sessions</div>
+                <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#94a3b8', letterSpacing: '0.04em', textTransform: 'uppercase' }}>Sessions</div>
                 <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#0f172a', lineHeight: 1.1, fontVariantNumeric: 'tabular-nums', marginTop: '2px' }}>
                   {stats.sessions || 0}
                 </div>
@@ -1478,7 +1478,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
                           color: '#b45309',
                           borderRadius: '999px',
                           padding: '2px 8px',
-                          fontSize: '0.72rem',
+                          fontSize: '0.75rem',
                           fontWeight: 800,
                         }}>
                           {dueCount} due
@@ -1500,7 +1500,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
           gap: '12px', marginBottom: '14px', flexWrap: 'wrap',
         }}>
           <div>
-            <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8' }}>
+            <div style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8' }}>
               Focus
             </div>
             <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#0f172a', marginTop: '2px' }}>
@@ -1509,7 +1509,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
           </div>
           {focusTopic && (
             <span style={{
-              fontSize: '0.72rem', fontWeight: 700, color: '#7c3aed',
+              fontSize: '0.75rem', fontWeight: 700, color: '#7c3aed',
               background: 'rgba(139,92,246,0.1)', padding: '5px 10px', borderRadius: '999px',
             }}>
               Start with {focusTopic.title}
@@ -1551,7 +1551,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                       {isTop && (
                         <span style={{
-                          fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.06em',
+                          fontSize: '0.75rem', fontWeight: 800, letterSpacing: '0.06em',
                           textTransform: 'uppercase', color: '#7c3aed',
                           background: 'rgba(139,92,246,0.12)', padding: '2px 7px', borderRadius: '6px',
                         }}>
@@ -1612,7 +1612,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
       {(hasTopics || topicRows.length > 0) && (
         <div style={{ ...card, padding: isNarrow ? '18px' : '22px 24px', marginBottom: '8px' }}>
           <div style={{ marginBottom: '16px' }}>
-            <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8' }}>
+            <div style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8' }}>
               Assigned
             </div>
             <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#0f172a', marginTop: '2px' }}>
@@ -1673,7 +1673,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
                       </div>
                       {t.chapterTitle && t.chapterTitle !== t.title && (
                         <div style={{
-                          fontSize: '0.72rem', fontWeight: 600, color: '#94a3b8', marginTop: '2px',
+                          fontSize: '0.75rem', fontWeight: 600, color: '#94a3b8', marginTop: '2px',
                           overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
                         }}>
                           {t.chapterTitle}
@@ -2108,7 +2108,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
             <motion.div initial={{ scale: 0.94, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.94, opacity: 0 }} style={{ position: 'relative', maxWidth: '480px', width: '100%', background: '#fff', borderRadius: '24px', padding: '24px', boxShadow: '0 25px 50px -12px rgba(0,0,0,0.4)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '12px' }}>
                 <div>
-                  <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#94a3b8', letterSpacing: '0.1em', textTransform: 'uppercase' }}>Report a problem</div>
+                  <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8', letterSpacing: '0.1em', textTransform: 'uppercase' }}>Report a problem</div>
                   <h3 style={{ margin: '4px 0 0', fontWeight: 900, color: '#1e1b4b' }}>Ask the teacher</h3>
                 </div>
                 <button onClick={() => setReportTarget(null)} style={{ border: 'none', background: '#f1f5f9', width: '32px', height: '32px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}><X size={16} /></button>

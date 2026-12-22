@@ -22,7 +22,7 @@ const SprintHub = ({ uid, onPick }) => {
     <div className="tts-hub">
       <div className="tts-hub__head">
         <div>
-          <h2>Daily Challenge</h2>
+          <h2>Daily Sprint</h2>
           <p>Five weekly sprints</p>
         </div>
         <span className="tts-hub__reset">Resets in {formatResetCountdown(msLeft)}</span>

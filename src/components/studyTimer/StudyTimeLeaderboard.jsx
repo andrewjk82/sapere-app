@@ -58,10 +58,10 @@ const StudyTimeLeaderboard = ({ uid, profile, myTotalSec = null, lastFlush = nul
   }, [effectiveTotalSec, inTop10, lastFlush]);
 
   return (
-    <div style={{ borderRadius: 26, background: 'linear-gradient(180deg, #ffffff, #faf8ff)', border: '1px solid #e9e4f7', padding: '20px 18px', color: '#1e1b4b', boxShadow: '0 12px 32px rgba(79,70,229,0.08)' }}>
+    <div style={{ borderRadius: 22, background: 'var(--clay-card)', border: '1px solid transparent', padding: '20px 18px', color: 'var(--clay-ink)', boxShadow: 'none' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
-        <Crown size={18} color="#7c3aed" />
-        <span style={{ fontSize: '0.72rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#77728f' }}>
+        <Crown size={18} color="var(--clay-accent)" />
+        <span style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#77728f' }}>
           Study Time Leaders
         </span>
       </div>
@@ -114,7 +114,7 @@ const StudyTimeLeaderboard = ({ uid, profile, myTotalSec = null, lastFlush = nul
 const RankBadge = ({ rank }) => (
   <span style={{
     width: 24, height: 24, borderRadius: '50%', display: 'grid', placeItems: 'center', flexShrink: 0,
-    fontSize: '0.72rem', fontWeight: 900,
+    fontSize: '0.75rem', fontWeight: 900,
     background: rank === 1 ? '#fef3c7' : rank === 2 ? '#f1f5f9' : rank === 3 ? '#ffedd5' : '#eeeafd',
     color: '#554b82',
   }}>

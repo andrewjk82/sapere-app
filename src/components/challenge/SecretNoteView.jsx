@@ -1111,7 +1111,7 @@ const SecretNoteView = ({ kind, uid, user, studentProfile, studentName, onClose,
                         </div>
                         {feedbackCorrect && phase === 'feedback' && kind !== 'exam_prep' && !(graded?.xpAwarded > 0) && (
                           <div className="sn__fb-answer" style={{ color: '#64748b', fontWeight: 600 }}>
-                            Review only — Secret Note does not award XP. Keep practising Daily Challenge for points.
+                            Review only — Secret Note does not award XP. Keep doing Daily Practice for points.
                           </div>
                         )}
                       </div>
@@ -1181,7 +1181,7 @@ const SecretNoteView = ({ kind, uid, user, studentProfile, studentName, onClose,
                     </div>
                     {feedbackCorrect && phase === 'feedback' && kind !== 'exam_prep' && !(graded?.xpAwarded > 0) && (
                       <div className="sn__fb-answer" style={{ color: '#64748b', fontWeight: 600 }}>
-                        Review only — Secret Note does not award XP. Keep practising Daily Challenge for points.
+                        Review only — Secret Note does not award XP. Keep doing Daily Practice for points.
                       </div>
                     )}
                     {!feedbackCorrect && activePrep?.mode !== 'mc' && (

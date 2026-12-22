@@ -114,7 +114,7 @@ const DailyHourRing = ({ day, subjectColors = {}, size = 240 }) => {
             <span style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.6rem', fontWeight: 900, color: '#0f172a' }}>
               {formatDuration(day?.totalSec || 0)}
             </span>
-            <span style={{ fontSize: '0.66rem', fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8', marginTop: 2 }}>
+            <span style={{ fontSize: '0.75rem', fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#94a3b8', marginTop: 2 }}>
               {day?.label || 'Today'}
             </span>
           </div>
@@ -122,10 +122,10 @@ const DailyHourRing = ({ day, subjectColors = {}, size = 240 }) => {
       </div>
       {compact && (
         <div style={{ textAlign: 'center' }}>
-          <div style={{ fontSize: '0.68rem', fontWeight: 900, color: (day?.totalSec || 0) > 0 ? '#1e1b4b' : '#cbd5e1' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 900, color: (day?.totalSec || 0) > 0 ? 'var(--clay-ink)' : '#cbd5e1' }}>
             {formatDuration(day?.totalSec || 0)}
           </div>
-          <div style={{ fontSize: '0.6rem', fontWeight: 800, color: '#94a3b8' }}>{day?.label}</div>
+          <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8' }}>{day?.label}</div>
         </div>
       )}
     </div>

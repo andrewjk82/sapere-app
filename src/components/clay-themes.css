@@ -1,6 +1,8 @@
 /* ───────── Colour themes (students pick one in Settings) ─────────
    Default (no data-theme) is the original cream + purple. A theme only re-declares the palette; the rules below swap the
    few colours that clay-app.css / clay-sidebar.css hard-code. Inline indigo accents inside some pages keep their colour. */
+/* --clay-accent: buttons and marks (dark enough for white text). --clay-tint: soft fill of the same colour. */
+html[data-clay="1"] { --clay-accent: color-mix(in srgb, var(--clay-purple) 82%, #000); --clay-tint: var(--clay-active, #d9cbf6); }
 html[data-clay="1"][data-theme="mint"] {
   --clay-bg: #eaf7ef; --clay-card: #f7fdf9; --clay-inset: #dcf0e4; --clay-purple: #2f9e6e; --clay-active: #bfe8d0; --clay-active-ink: #1d5c40;
 }
@@ -39,3 +41,5 @@ html[data-theme="dark"] canvas,
 html[data-theme="dark"] picture,
 html[data-theme="dark"] iframe,
 html[data-theme="dark"] [data-no-invert] { filter: invert(1) hue-rotate(180deg); }
+
+html[data-clay="1"][data-theme="lemon"] { --clay-accent: #8a6800; }

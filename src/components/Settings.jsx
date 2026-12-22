@@ -832,7 +832,7 @@ const Settings = () => {
                     }}
                   >
                     <Sparkles size={16} />
-                    Preview Daily Challenge payout modal
+                    Preview Daily Sprint payout modal
                   </button>
                 </div>
               </div>

@@ -2,12 +2,12 @@
    rest of the app in the default cream look and in each theme picked in Settings. */
 .home {
   --h-bg: var(--clay-bg); --h-card: var(--clay-card); --h-soft: var(--clay-inset); --h-ink: var(--clay-ink); --h-mut: var(--clay-soft);
-  --h-done: var(--clay-active, #d9cbf6); --h-panel: color-mix(in srgb, var(--clay-purple) 90%, #000); --h-ac: color-mix(in srgb, var(--clay-purple) 82%, #000);
+  --h-done: var(--clay-active, #d9cbf6); --h-panel: color-mix(in srgb, var(--clay-purple) 90%, #000); --h-ac: var(--clay-accent);
   --h-on: #fff; --h-gold: #ffce4f;
   font-family: 'Nunito', var(--font-sans); color: var(--h-ink); display: grid; gap: 18px;
 }
 /* Lemon's accent is too light for white text and thin lines. */
-html[data-theme="lemon"] .home { --h-panel: #f0cf55; --h-on: var(--clay-ink); --h-gold: #ffb92e; --h-ac: #8a6800; }
+html[data-theme="lemon"] .home { --h-panel: #f0cf55; --h-on: var(--clay-ink); --h-gold: #ffb92e; }
 .app-shell:has(.home) { background: var(--clay-bg); }
 .home button { font-family: inherit; color: inherit; }
 .home button:focus-visible, .home a:focus-visible { outline: 3px solid var(--h-gold); outline-offset: 2px; }

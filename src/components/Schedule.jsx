@@ -1007,7 +1007,7 @@ const Schedule = ({ students = [] }) => {
                   display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
                   width: '30px', height: '30px', borderRadius: '10px',
                   fontSize: '0.95rem', fontWeight: 900,
-                  backgroundColor: isToday ? '#4f46e5' : '#fff',
+                  backgroundColor: isToday ? 'var(--clay-accent)' : '#fff',
                   color: isToday ? '#fff' : '#334155',
                   border: isToday ? 'none' : '1px solid #e2e8f0',
                   boxShadow: isToday ? '0 8px 18px rgba(79,70,229,0.3)' : 'none'

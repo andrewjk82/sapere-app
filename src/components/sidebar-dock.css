@@ -1,8 +1,8 @@
 /* ───────── Student menu = floating pill dock at the bottom (wide screens only) ─────────
-   Same Sidebar component and same items; below 920px the existing phone layout is untouched. The teacher keeps the
+   Same Sidebar component and same items; 720px and below use the phone dock. The teacher keeps the
    left sidebar. Only the open page shows its name, the rest are icons (hover/long-press shows the name). */
 .app-sidebar__dock-avatar { display: none; }
-@media (min-width: 921px) {
+@media (min-width: 721px) {
   .app-sidebar--dock .app-sidebar__dock-avatar {
     display: block; flex: 0 0 auto; width: 44px; height: 44px; padding: 0; margin-right: 4px; border: 2px solid #fff; border-radius: 50%;
     overflow: hidden; background: #e9ddff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); cursor: pointer;
@@ -28,6 +28,17 @@
   .app-sidebar--dock .app-sidebar__footer > div:not(:first-child) { display: none; }
   /* room for the dock under the page */
   html.has-dock .app-shell .app-shell__main { padding-bottom: 104px; }
+}
+
+/* iPad portrait: the round profile button at the top already holds leaderboard, notifications and sign-out */
+@media (min-width: 721px) and (max-width: 920px) {
+  .app-sidebar--dock .app-sidebar__footer { display: none; }
+  /* a student with every exam page has 12 tabs: the icons share the width evenly */
+  html[data-clay="1"] .app-sidebar.app-sidebar--dock { width: calc(100vw - 32px); max-width: 780px; }
+  .app-sidebar--dock .app-sidebar__nav { display: flex; flex: 1; min-width: 0; }
+  .app-sidebar--dock .app-sidebar__item { flex: 1 1 0; justify-content: center; min-height: 44px; min-width: 0; padding: 10px 2px; }
+  .app-sidebar--dock .app-sidebar__item.is-active { flex: 0 0 auto; padding: 10px 13px; }
+  .app-sidebar--dock .app-sidebar__item-inner { flex-direction: row !important; }
 }
 
 /* ───────── Phone (≤720px): floating pill dock with 4 pages + More sheet (students) ───────── */

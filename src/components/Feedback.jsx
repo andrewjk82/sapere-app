@@ -176,16 +176,18 @@ const Feedback = ({ setActiveTab }) => {
       <div className="app-page__header">
         <div className="app-page__title" style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           {setActiveTab && (
-            <button onClick={() => setActiveTab('Dashboard')} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#64748b', display: 'flex', alignItems: 'center' }}>
+            <button type="button" aria-label="Back to Dashboard" onClick={() => setActiveTab('Dashboard')} style={{ minWidth: 44, minHeight: 44, justifyContent: 'center', background: 'none', border: 'none', cursor: 'pointer', color: '#64748b', display: 'flex', alignItems: 'center' }}>
               <ArrowLeft size={22} />
             </button>
           )}
-          <h2>Teacher Feedback</h2>
+          <div>
+            <h2>Teacher Feedback</h2>
+            <p>Comments your teacher sent on your work</p>
+          </div>
         </div>
-        <p>Comments your teacher sent on your work</p>
       </div>
 
-      <div style={{ maxWidth: '640px', margin: '0 auto', width: '100%', paddingBottom: '40px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
+      <div style={{ maxWidth: '640px', margin: 0, width: '100%', paddingBottom: '40px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
         {loading ? (
           <div style={{ textAlign: 'center', padding: '60px', color: '#94a3b8' }}>
             <div className="app-spinner" style={{ margin: '0 auto 12px' }} />

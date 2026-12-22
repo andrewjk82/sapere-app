@@ -57,7 +57,7 @@ const SprintDashboardCard = ({ uid, onClick }) => {
         <p className="tts-watermark" style={{ fontSize: '2.3rem', right: '-4px' }} aria-hidden="true">SPRINT</p>
 
         <label className="tts-eyebrow" style={{ position: 'relative', color: '#8b84a5', marginBottom: '2px' }}>
-          Daily Challenge
+          Daily Sprint
         </label>
 
         <div style={{ position: 'relative', display: 'flex', gap: '6px', marginTop: '4px' }}>

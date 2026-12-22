@@ -150,7 +150,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
     )}
     <div style={{
       borderRadius: 32, padding: '32px 28px', background: '#fff',
-      border: '1px solid #eceaf6', boxShadow: '0 12px 30px rgba(99,102,241,0.08)', position: 'relative', overflow: 'visible',
+      border: '1px solid transparent', boxShadow: '0 12px 30px color-mix(in srgb, var(--clay-purple) 8%, transparent)', position: 'relative', overflow: 'visible',
     }}>
       <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20 }}>
         <div style={{ position: 'relative', width: RING_SIZE, height: RING_SIZE }}>
@@ -178,7 +178,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
             <span style={{ fontFamily: "'Outfit', sans-serif", fontSize: '2rem', fontWeight: 900, letterSpacing: '-0.02em', zIndex: 1, color: activeColor }}>
               {formatElapsed(displayElapsedSec)}
             </span>
-            <span style={{ fontSize: '0.7rem', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', color: activeColor, marginTop: 4, zIndex: 1 }}>
+            <span style={{ fontSize: '0.75rem', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', color: activeColor, marginTop: 4, zIndex: 1 }}>
               {normalizeSubjectLabel(subject)}{phase === 'paused' ? ' · Paused' : ''}
             </span>
           </div>
@@ -186,7 +186,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
 
         <div style={{ display: 'flex', gap: 12 }}>
           {!isRunning ? (
-            <button type="button" onClick={handleStart} disabled={timer.starting} style={{ ...btnStyle('#22c55e'), opacity: timer.starting ? 0.7 : 1, cursor: timer.starting ? 'wait' : 'pointer' }}>
+            <button type="button" onClick={handleStart} disabled={timer.starting} style={{ ...btnStyle('var(--clay-accent)'), opacity: timer.starting ? 0.7 : 1, cursor: timer.starting ? 'wait' : 'pointer' }}>
               <Play size={18} fill="#fff" /> {timer.starting ? 'Starting…' : phase === 'paused' ? 'Resume' : 'Start'}
             </button>
           ) : (
@@ -290,7 +290,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
                   style={{
                     position: 'absolute', top: 'calc(100% + 8px)', left: 0, zIndex: 20,
                     background: '#fff', borderRadius: 16, padding: 10, boxShadow: '0 16px 40px rgba(30,27,75,0.25)',
-                    border: '1px solid #eceaf6', display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 6,
+                    border: '1px solid transparent', display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 6,
                   }}
                 >
                   {SUBJECT_COLOR_PALETTE.map((paletteColor) => (
@@ -301,7 +301,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
                       aria-label={`Set color ${paletteColor}`}
                       style={{
                         width: 22, height: 22, borderRadius: '50%', background: paletteColor, cursor: 'pointer',
-                        border: paletteColor === c ? '2px solid #1e1b4b' : '2px solid transparent', padding: 0,
+                        border: paletteColor === c ? '2px solid var(--clay-ink)' : '2px solid transparent', padding: 0,
                       }}
                     />
                   ))}
@@ -357,7 +357,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
           <span style={{ fontSize: '0.85rem', fontWeight: 800, letterSpacing: '0.12em', textTransform: 'uppercase', color: activeColor, marginTop: 12 }}>
             {normalizeSubjectLabel(subject)}{phase === 'paused' ? ' · Paused' : ''}
           </span>
-          <span style={{ fontSize: '0.7rem', fontWeight: 600, color: 'rgba(255,255,255,0.35)', marginTop: 28 }}>
+          <span style={{ fontSize: '0.75rem', fontWeight: 600, color: 'rgba(255,255,255,0.35)', marginTop: 28 }}>
             Tap anywhere to end session
           </span>
           {/* Keep the clock running and go back to the app (homework, curriculum…); the pill shows the time. */}
@@ -398,7 +398,7 @@ const SubjectStopwatch = ({ uid, subjectColors = {}, onSetSubjectColor, onAddSub
 const btnStyle = (bg) => ({
   display: 'inline-flex', alignItems: 'center', gap: 8, padding: '12px 22px', borderRadius: 16,
   border: 'none', background: bg, color: '#fff', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer',
-  boxShadow: `0 10px 24px ${bg}55`, transition: 'transform .15s',
+  boxShadow: 'none', transition: 'transform .15s',
 });
 
 export default SubjectStopwatch;

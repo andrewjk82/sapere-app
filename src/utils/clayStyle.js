@@ -2,6 +2,7 @@ import '../components/clay-app.css';
 import '../components/clay-themes.css';
 import '../components/page-header.css';
 import '../components/page-cards.css';
+import '../components/student-theme.css';
 import '../components/font-unify.css';
 import { initTheme } from './themeStyle';
 

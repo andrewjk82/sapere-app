@@ -17,7 +17,7 @@ const CATEGORIES = ['All', 'Maths', 'English', 'Science', 'General', 'Exam Prep'
 const getCategoryColor = (cat) => {
   const colors = {
     Maths: '#6366f1', English: '#ec4899', Science: '#10b981',
-    'Exam Prep': '#f59e0b', General: '#8b7aa7'
+    'Exam Prep': '#f59e0b', General: 'var(--clay-soft)'
   };
   return colors[cat] || '#8b5cf6';
 };
@@ -124,17 +124,17 @@ const Library = () => {
       </div>
 
       {/* Search */}
-      <div style={{ marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px', padding: '0 14px', height: '46px', background: 'white', borderRadius: '16px', border: '1px solid rgba(167,139,250,0.18)', boxShadow: '0 2px 8px rgba(91,33,182,0.06)' }}>
-        <Search size={15} style={{ color: '#a78bfa', flexShrink: 0 }} />
+      <div style={{ marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px', padding: '0 14px', height: '46px', background: 'var(--clay-card)', borderRadius: '16px', border: '1px solid color-mix(in srgb, var(--clay-purple) 18%, transparent)', boxShadow: '0 2px 8px rgba(91,33,182,0.06)' }}>
+        <Search size={15} style={{ color: 'var(--clay-soft)', flexShrink: 0 }} />
         <input
           type="text"
           placeholder="Search resources..."
           value={searchTerm}
           onChange={e => setSearchTerm(e.target.value)}
-          style={{ border: 'none', background: 'none', outline: 'none', fontSize: '0.92rem', fontWeight: 600, color: '#24163f', width: '100%' }}
+          style={{ border: 'none', background: 'none', outline: 'none', fontSize: '0.92rem', fontWeight: 600, color: 'var(--clay-ink)', width: '100%' }}
         />
         {searchTerm && (
-          <button onClick={() => setSearchTerm('')} style={{ border: 'none', background: 'none', cursor: 'pointer', padding: 0, display: 'flex', color: '#a78bfa' }}>
+          <button onClick={() => setSearchTerm('')} style={{ border: 'none', background: 'none', cursor: 'pointer', padding: 0, display: 'flex', color: 'var(--clay-soft)' }}>
             <X size={14} />
           </button>
         )}
@@ -150,9 +150,9 @@ const Library = () => {
               padding: '7px 14px', borderRadius: '20px', fontWeight: 700, fontSize: '0.8rem',
               border: 'none', cursor: 'pointer', whiteSpace: 'nowrap', transition: 'all 0.18s',
               flexShrink: 0,
-              background: activeCategory === cat ? '#7c3aed' : 'rgba(167,139,250,0.1)',
-              color: activeCategory === cat ? 'white' : '#8b7aa7',
-              boxShadow: activeCategory === cat ? '0 4px 12px rgba(124,58,237,0.3)' : 'none',
+              background: activeCategory === cat ? 'var(--clay-accent)' : 'color-mix(in srgb, var(--clay-purple) 10%, transparent)',
+              color: activeCategory === cat ? 'white' : 'var(--clay-soft)',
+              boxShadow: activeCategory === cat ? '0 4px 12px color-mix(in srgb, var(--clay-purple) 30%, transparent)' : 'none',
             }}
           >
             {cat}
@@ -162,24 +162,24 @@ const Library = () => {
 
       {/* Count */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', padding: '0 2px' }}>
-        <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#8b7aa7', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+        <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--clay-soft)', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
           Resources
         </span>
-        <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#8b7aa7' }}>
+        <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--clay-soft)' }}>
           {loading ? '—' : `${filtered.length} item${filtered.length !== 1 ? 's' : ''}`}
         </span>
       </div>
 
       {/* List */}
       {loading ? (
-        <div className="app-panel" style={{ padding: '48px', textAlign: 'center', color: '#a78bfa', fontWeight: 600 }}>
+        <div className="app-panel" style={{ padding: '48px', textAlign: 'center', color: 'var(--clay-soft)', fontWeight: 600 }}>
           Loading...
         </div>
       ) : filtered.length === 0 ? (
         <div className="app-panel" style={{ padding: '56px 24px', textAlign: 'center' }}>
           <FolderOpen size={40} style={{ color: '#e2e8f0', margin: '0 auto 12px', display: 'block' }} />
-          <h4 style={{ margin: '0 0 6px', fontWeight: 800, color: '#24163f' }}>No resources found</h4>
-          <p style={{ margin: '0 0 20px', color: '#a78bfa', fontSize: '0.88rem' }}>
+          <h4 style={{ margin: '0 0 6px', fontWeight: 800, color: 'var(--clay-ink)' }}>No resources found</h4>
+          <p style={{ margin: '0 0 20px', color: 'var(--clay-soft)', fontSize: '0.88rem' }}>
             {searchTerm ? 'Try a different search term.' : 'No resources have been added yet.'}
           </p>
           {isAdmin && !searchTerm && (
@@ -203,9 +203,8 @@ const Library = () => {
                 style={{
                   display: 'flex', alignItems: 'center', gap: '14px',
                   padding: '14px 16px',
-                  background: 'white', borderRadius: '16px',
-                  border: '1px solid rgba(167,139,250,0.14)',
-                  boxShadow: '0 2px 8px rgba(91,33,182,0.05)',
+                  background: 'var(--clay-card)', borderRadius: '22px',
+                  border: 0,
                   textDecoration: 'none', cursor: 'pointer',
                 }}
               >
@@ -222,11 +221,11 @@ const Library = () => {
                 {/* Text */}
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '3px', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#24163f', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '100%' }}>
+                    <span style={{ fontSize: '0.92rem', fontWeight: 800, color: 'var(--clay-ink)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '100%' }}>
                       {m.title}
                     </span>
                     <span style={{
-                      fontSize: '0.68rem', fontWeight: 800, flexShrink: 0,
+                      fontSize: '0.75rem', fontWeight: 800, flexShrink: 0,
                       color: catColor, background: `${catColor}14`,
                       padding: '2px 7px', borderRadius: '6px',
                     }}>
@@ -235,11 +234,11 @@ const Library = () => {
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                     {m.description && (
-                      <span style={{ fontSize: '0.78rem', color: '#a78bfa', fontWeight: 500, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                      <span style={{ fontSize: '0.78rem', color: 'var(--clay-soft)', fontWeight: 500, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {m.description}
                       </span>
                     )}
-                    <span style={{ fontSize: '0.72rem', color: '#c4b5d4', fontWeight: 600, flexShrink: 0, display: 'flex', alignItems: 'center', gap: '3px' }}>
+                    <span style={{ fontSize: '0.75rem', color: 'var(--clay-soft)', fontWeight: 600, flexShrink: 0, display: 'flex', alignItems: 'center', gap: '3px' }}>
                       <Calendar size={10} /> {formatDate(m.createdAt)}
                     </span>
                   </div>
@@ -255,7 +254,7 @@ const Library = () => {
                       <Trash2 size={13} />
                     </button>
                   )}
-                  <div style={{ width: '36px', height: '36px', borderRadius: '12px', background: 'rgba(124,58,237,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#7c3aed', flexShrink: 0 }}>
+                  <div style={{ width: '36px', height: '36px', borderRadius: '12px', background: 'color-mix(in srgb, var(--clay-purple) 10%, transparent)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--clay-accent)', flexShrink: 0 }}>
                     <ExternalLink size={15} />
                   </div>
                 </div>
@@ -281,12 +280,12 @@ const Library = () => {
               style={{ position: 'relative', width: '100%', maxWidth: '600px', padding: '28px 24px 40px', borderRadius: '24px 24px 0 0', boxShadow: '0 -12px 48px rgba(91,33,182,0.18)' }}
             >
               {/* Handle */}
-              <div style={{ width: '36px', height: '4px', borderRadius: '2px', background: 'rgba(167,139,250,0.3)', margin: '0 auto 24px' }} />
+              <div style={{ width: '36px', height: '4px', borderRadius: '2px', background: 'color-mix(in srgb, var(--clay-purple) 30%, transparent)', margin: '0 auto 24px' }} />
 
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px' }}>
                 <div>
-                  <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 900, color: '#24163f' }}>Add Resource</h3>
-                  <p style={{ margin: '4px 0 0', fontSize: '0.82rem', color: '#a78bfa' }}>Paste a Google Drive or external URL</p>
+                  <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 900, color: 'var(--clay-ink)' }}>Add Resource</h3>
+                  <p style={{ margin: '4px 0 0', fontSize: '0.82rem', color: 'var(--clay-soft)' }}>Paste a Google Drive or external URL</p>
                 </div>
                 <button onClick={() => setShowModal(false)} className="app-icon-button"><X size={18} /></button>
               </div>
@@ -297,31 +296,31 @@ const Library = () => {
                   { label: 'URL', type: 'url', placeholder: 'https://drive.google.com/...', value: linkUrl, onChange: e => setLinkUrl(e.target.value), required: true },
                 ].map(f => (
                   <div key={f.label}>
-                    <label style={{ display: 'block', marginBottom: '6px', fontSize: '0.72rem', fontWeight: 700, color: '#a78bfa', textTransform: 'uppercase', letterSpacing: '0.06em' }}>{f.label}</label>
+                    <label style={{ display: 'block', marginBottom: '6px', fontSize: '0.75rem', fontWeight: 700, color: 'var(--clay-soft)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>{f.label}</label>
                     <input
                       type={f.type} placeholder={f.placeholder} value={f.value} onChange={f.onChange} required={f.required}
-                      style={{ width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1px solid rgba(167,139,250,0.22)', background: 'rgba(167,139,250,0.05)', outline: 'none', fontSize: '0.95rem', fontWeight: 600, color: '#24163f', boxSizing: 'border-box' }}
+                      style={{ width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1px solid color-mix(in srgb, var(--clay-purple) 22%, transparent)', background: 'color-mix(in srgb, var(--clay-purple) 5%, transparent)', outline: 'none', fontSize: '0.95rem', fontWeight: 600, color: 'var(--clay-ink)', boxSizing: 'border-box' }}
                     />
                   </div>
                 ))}
 
                 <div>
-                  <label style={{ display: 'block', marginBottom: '6px', fontSize: '0.72rem', fontWeight: 700, color: '#a78bfa', textTransform: 'uppercase', letterSpacing: '0.06em' }}>Category</label>
+                  <label style={{ display: 'block', marginBottom: '6px', fontSize: '0.75rem', fontWeight: 700, color: 'var(--clay-soft)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>Category</label>
                   <select
                     value={linkCategory} onChange={e => setLinkCategory(e.target.value)}
-                    style={{ width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1px solid rgba(167,139,250,0.22)', background: 'rgba(167,139,250,0.05)', outline: 'none', fontSize: '0.95rem', fontWeight: 600, color: '#24163f' }}
+                    style={{ width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1px solid color-mix(in srgb, var(--clay-purple) 22%, transparent)', background: 'color-mix(in srgb, var(--clay-purple) 5%, transparent)', outline: 'none', fontSize: '0.95rem', fontWeight: 600, color: 'var(--clay-ink)' }}
                   >
                     {CATEGORIES.filter(c => c !== 'All').map(c => <option key={c} value={c}>{c}</option>)}
                   </select>
                 </div>
 
                 <div>
-                  <label style={{ display: 'block', marginBottom: '6px', fontSize: '0.72rem', fontWeight: 700, color: '#a78bfa', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                  <label style={{ display: 'block', marginBottom: '6px', fontSize: '0.75rem', fontWeight: 700, color: 'var(--clay-soft)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
                     Description <span style={{ textTransform: 'none', opacity: 0.5, fontWeight: 500 }}>(optional)</span>
                   </label>
                   <input
                     type="text" placeholder="Brief description" value={linkDescription} onChange={e => setLinkDescription(e.target.value)}
-                    style={{ width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1px solid rgba(167,139,250,0.22)', background: 'rgba(167,139,250,0.05)', outline: 'none', fontSize: '0.95rem', fontWeight: 600, color: '#24163f', boxSizing: 'border-box' }}
+                    style={{ width: '100%', padding: '13px 16px', borderRadius: '14px', border: '1px solid color-mix(in srgb, var(--clay-purple) 22%, transparent)', background: 'color-mix(in srgb, var(--clay-purple) 5%, transparent)', outline: 'none', fontSize: '0.95rem', fontWeight: 600, color: 'var(--clay-ink)', boxSizing: 'border-box' }}
                   />
                 </div>
 

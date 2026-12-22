@@ -69,9 +69,9 @@ const isTabletDevice = () => {
 
 const worksheetNavBtn = (enabled) => ({
   display: 'inline-flex', alignItems: 'center', gap: 4, height: 36, padding: '0 12px', borderRadius: 999, border: 0, flexShrink: 0,
-  background: enabled ? '#7c3aed' : '#e2e8f0', color: enabled ? '#fff' : '#94a3b8',
+  background: enabled ? 'var(--clay-accent)' : '#e2e8f0', color: enabled ? '#fff' : '#94a3b8',
   fontWeight: 800, fontSize: '0.82rem', cursor: enabled ? 'pointer' : 'default',
-  boxShadow: enabled ? '0 2px 8px rgba(124,58,237,0.35)' : 'none',
+  boxShadow: enabled ? '0 2px 8px color-mix(in srgb, var(--clay-purple) 35%, transparent)' : 'none',
 });
 
 const LearningPath = ({ profile }) => {
@@ -493,7 +493,7 @@ const LearningPath = ({ profile }) => {
 
   const STATE = {
     done:    { label: 'Mastered',    accent: '#10b981', soft: '#ecfdf5', border: '#a7f3d0', cta: 'Review',   Icon: CheckCircle2, CtaIcon: RotateCcw },
-    current: { label: 'In progress', accent: '#7c3aed', soft: '#f5f3ff', border: '#ddd6fe', cta: 'Continue', Icon: BookMarked,   CtaIcon: Play },
+    current: { label: 'In progress', accent: 'var(--clay-accent)', soft: 'var(--clay-inset)', border: 'var(--clay-tint)', cta: 'Continue', Icon: BookMarked,   CtaIcon: Play },
     next:    { label: 'Up next',     accent: '#0ea5e9', soft: '#f0f9ff', border: '#bae6fd', cta: 'Start',    Icon: BookOpen,     CtaIcon: Play },
     locked:  { label: 'Locked',      accent: '#94a3b8', soft: '#f8fafc', border: '#e2e8f0', cta: 'Locked',   Icon: Lock,         CtaIcon: Lock },
   };
@@ -501,24 +501,23 @@ const LearningPath = ({ profile }) => {
   // ── Overview pill ──────────────────────────────────────────────────────
   const pill = (label, value, sub, { lead = false, icon = null } = {}) => (
     <div style={{
-      padding: '18px 20px', borderRadius: '20px', position: 'relative', overflow: 'hidden', minWidth: 0,
-      background: lead ? '#efeaff' : 'rgba(255,255,255,0.9)',
-      border: lead ? 'none' : '1px solid rgba(167,139,250,0.18)',
-      boxShadow: '0 8px 24px rgba(91,33,182,0.07)',
+      padding: '18px 20px', borderRadius: '22px', position: 'relative', overflow: 'hidden', minWidth: 0,
+      background: lead ? 'var(--clay-tint)' : 'var(--clay-card)',
+      border: 'none',
     }}>
-      {icon && <div style={{ position: 'absolute', right: '16px', top: '14px', color: 'rgba(139,92,246,0.4)' }}>{icon}</div>}
-      <div style={{ fontSize: '0.64rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#8b7aa7' }}>{label}</div>
-      <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '2rem', fontWeight: 800, lineHeight: 1.05, marginTop: '4px', color: '#1e1b4b' }}>{value}</div>
+      {icon && <div style={{ position: 'absolute', right: '16px', top: '14px', color: 'var(--clay-accent)', opacity: 0.5 }}>{icon}</div>}
+      <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--clay-soft)' }}>{label}</div>
+      <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '2rem', fontWeight: 800, lineHeight: 1.05, marginTop: '4px', color: 'var(--clay-ink)' }}>{value}</div>
       <div style={{ fontSize: '0.8rem', fontWeight: 700, marginTop: '6px', color: '#6d6a85' }}>{sub}</div>
     </div>
   );
 
   // Course accent colours
   const COURSE_ACCENTS = {
-    'Advanced':    { active: 'linear-gradient(135deg, #6366f1, #8b5cf6)', color: '#fff', inactive: 'transparent', inactiveColor: '#8b7aa7' },
-    'Extension 1': { active: 'linear-gradient(135deg, #0ea5e9, #6366f1)', color: '#fff', inactive: 'transparent', inactiveColor: '#8b7aa7' },
-    'Extension 2': { active: 'linear-gradient(135deg, #f59e0b, #ef4444)', color: '#fff', inactive: 'transparent', inactiveColor: '#8b7aa7' },
-    'Standard':    { active: 'linear-gradient(135deg, #10b981, #0ea5e9)', color: '#fff', inactive: 'transparent', inactiveColor: '#8b7aa7' },
+    'Advanced':    { active: 'linear-gradient(135deg, var(--clay-accent), var(--clay-accent))', color: '#fff', inactive: 'transparent', inactiveColor: 'var(--clay-soft)' },
+    'Extension 1': { active: 'linear-gradient(135deg, #0ea5e9, var(--clay-accent))', color: '#fff', inactive: 'transparent', inactiveColor: 'var(--clay-soft)' },
+    'Extension 2': { active: 'linear-gradient(135deg, #f59e0b, #ef4444)', color: '#fff', inactive: 'transparent', inactiveColor: 'var(--clay-soft)' },
+    'Standard':    { active: 'linear-gradient(135deg, #10b981, #0ea5e9)', color: '#fff', inactive: 'transparent', inactiveColor: 'var(--clay-soft)' },
   };
 
   return (
@@ -527,7 +526,7 @@ const LearningPath = ({ profile }) => {
       {(tracks.length > 1 || availableSubjects.length > 1) && (
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px', flexWrap: 'wrap' }}>
           {tracks.length > 1 && (
-            <div style={{ display: 'inline-flex', flexWrap: 'wrap', padding: '4px', borderRadius: '14px', background: 'rgba(99,102,241,0.08)', gap: '4px', border: '1px solid rgba(99,102,241,0.15)' }}>
+            <div style={{ display: 'inline-flex', flexWrap: 'wrap', padding: '4px', borderRadius: '14px', background: 'color-mix(in srgb, var(--clay-purple) 8%, transparent)', gap: '4px', border: '1px solid color-mix(in srgb, var(--clay-purple) 15%, transparent)' }}>
               {tracks.map((t) => {
                 const c = trackLabel(t);
                 const isActive = activeTrack.key === t.key;
@@ -541,7 +540,7 @@ const LearningPath = ({ profile }) => {
                       fontSize: '0.82rem', fontWeight: 800, letterSpacing: '0.01em',
                       background: isActive ? accent.active : accent.inactive,
                       color: isActive ? accent.color : accent.inactiveColor,
-                      boxShadow: isActive ? '0 2px 12px rgba(99,102,241,0.28)' : 'none',
+                      boxShadow: isActive ? '0 2px 12px color-mix(in srgb, var(--clay-purple) 28%, transparent)' : 'none',
                       transition: 'all 0.18s ease',
                     }}
                   >
@@ -554,7 +553,7 @@ const LearningPath = ({ profile }) => {
 
           {/* Subject switch — only when the student studies more than one subject */}
           {availableSubjects.length > 1 && (
-            <div style={{ display: 'inline-flex', padding: '4px', borderRadius: '12px', background: 'rgba(167,139,250,0.12)', gap: '4px' }}>
+            <div style={{ display: 'inline-flex', padding: '4px', borderRadius: '12px', background: 'color-mix(in srgb, var(--clay-purple) 12%, transparent)', gap: '4px' }}>
               {availableSubjects.map((s) => (
                 <button
                   key={s}
@@ -563,7 +562,7 @@ const LearningPath = ({ profile }) => {
                     padding: '7px 14px', borderRadius: '9px', border: 'none', cursor: 'pointer',
                     fontSize: '0.8rem', fontWeight: 800,
                     background: activeSubject === s ? '#fff' : 'transparent',
-                    color: activeSubject === s ? '#1e1b4b' : '#8b7aa7',
+                    color: activeSubject === s ? 'var(--clay-ink)' : 'var(--clay-soft)',
                   }}
                 >
                   {s}
@@ -584,14 +583,14 @@ const LearningPath = ({ profile }) => {
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px', maxWidth: '100%',
               padding: '8px 16px', borderRadius: '12px', cursor: 'pointer',
-              background: '#fff', color: '#5b21b6', border: '1.5px solid #c4b5fd',
+              background: '#fff', color: 'var(--clay-accent)', border: '1.5px solid var(--clay-tint)',
               fontSize: '0.82rem', fontWeight: 800,
-              boxShadow: '0 2px 10px rgba(124,58,237,0.12)',
+              boxShadow: '0 2px 10px color-mix(in srgb, var(--clay-purple) 12%, transparent)',
             }}
           >
-            <Play size={14} fill="#7c3aed" color="#7c3aed" />
+            <Play size={14} fill="var(--clay-accent)" color="var(--clay-accent)" />
             <span>Continue studying</span>
-            <span style={{ fontWeight: 700, color: '#8b7aa7', fontSize: '0.74rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+            <span style={{ fontWeight: 700, color: 'var(--clay-soft)', fontSize: '0.75rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
               {shortChapterLabel(resumeTarget.chapterTitle)}{resumeTarget.topicCode ? ` · ${resumeTarget.topicCode}` : ''}{resumeTarget.pdfUrl ? ' worksheet' : ''}
             </span>
           </button>
@@ -601,8 +600,8 @@ const LearningPath = ({ profile }) => {
           style={{
             display: 'inline-flex', alignItems: 'center', gap: '7px',
             padding: '8px 16px', borderRadius: '12px', border: 'none', cursor: 'pointer',
-            background: '#ddd6fe',
-            color: '#4c1d95', fontSize: '0.82rem', fontWeight: 800,
+            background: 'var(--clay-tint)',
+            color: 'var(--clay-accent)', fontSize: '0.82rem', fontWeight: 800,
             boxShadow: 'none',
           }}
         >
@@ -642,7 +641,7 @@ const LearningPath = ({ profile }) => {
       {/* Vertical path */}
       <div style={{ position: 'relative', paddingLeft: '34px' }}>
         {/* The spine */}
-        <div style={{ position: 'absolute', left: '13px', top: '12px', bottom: '12px', width: '3px', borderRadius: '999px', background: 'linear-gradient(180deg, #ddd6fe, #f1f5f9)' }} />
+        <div style={{ position: 'absolute', left: '13px', top: '12px', bottom: '12px', width: '3px', borderRadius: '999px', background: 'linear-gradient(180deg, var(--clay-tint), #f1f5f9)' }} />
 
         {nodes.map((n) => {
           const s = STATE[n.state];
@@ -671,7 +670,7 @@ const LearningPath = ({ profile }) => {
                 padding: '16px 18px', borderRadius: '18px',
                 background: n.state === 'locked' ? '#fbfbfd' : '#fff',
                 border: `1px solid ${s.border}`,
-                boxShadow: n.state === 'current' ? '0 14px 32px rgba(124,58,237,0.12)' : '0 6px 18px rgba(15,23,42,0.04)',
+                boxShadow: n.state === 'current' ? '0 14px 32px color-mix(in srgb, var(--clay-purple) 12%, transparent)' : '0 6px 18px rgba(15,23,42,0.04)',
                 opacity: n.state === 'locked' ? 0.72 : 1,
               }}>
                 <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '12px' }}>
@@ -679,11 +678,11 @@ const LearningPath = ({ profile }) => {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                       <span style={{ fontFamily: '"Outfit", sans-serif', fontSize: '0.78rem', fontWeight: 900, color: '#cbd5e1' }}>{num}</span>
                       <span style={{
-                        fontSize: '0.6rem', fontWeight: 900, letterSpacing: '0.08em', textTransform: 'uppercase',
+                        fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.08em', textTransform: 'uppercase',
                         padding: '3px 8px', borderRadius: '999px', background: s.soft, color: s.accent,
                       }}>{s.label}</span>
                     </div>
-                    <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.05rem', fontWeight: 800, color: '#1e1b4b', margin: '7px 0 0' }}>
+                    <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.05rem', fontWeight: 800, color: 'var(--clay-ink)', margin: '7px 0 0' }}>
                       {n.title}
                     </h3>
                   </div>
@@ -729,7 +728,7 @@ const LearningPath = ({ profile }) => {
                         display: 'inline-flex', alignItems: 'center', gap: '3px',
                         padding: '2px 7px', borderRadius: '999px',
                         background: chipColor, color: textColor,
-                        fontSize: '0.65rem', fontWeight: 800,
+                        fontSize: '0.75rem', fontWeight: 800,
                       };
                       if (pdfUrl) {
                         return (
@@ -743,9 +742,9 @@ const LearningPath = ({ profile }) => {
                             }}
                             style={{
                               ...chipStyle,
-                              border: '1.5px solid #8b5cf6', cursor: 'pointer',
-                              color: done || started ? textColor : '#6d28d9',
-                              background: done || started ? chipColor : '#f5f3ff',
+                              border: '1.5px solid var(--clay-accent)', cursor: 'pointer',
+                              color: done || started ? textColor : 'var(--clay-accent)',
+                              background: done || started ? chipColor : 'var(--clay-inset)',
                             }}
                           >
                             <FileText size={10} />
@@ -787,7 +786,7 @@ const LearningPath = ({ profile }) => {
                           style={{ width: '22px', height: '22px', borderRadius: '50%', objectFit: 'cover', flexShrink: 0, background: '#fde68a' }}
                           onError={(e) => { e.currentTarget.style.display = 'none'; }}
                         />
-                        <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#92400e', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#92400e', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {sheet.label || 'Cheat Sheet'}
                         </span>
                       </div>
@@ -801,7 +800,7 @@ const LearningPath = ({ profile }) => {
                     <motion.div
                       initial={{ width: 0 }}
                       animate={{ width: `${n.pct}%` }}
-                      style={{ height: '100%', borderRadius: '999px', background: 'linear-gradient(90deg, #a78bfa, #7c3aed)' }}
+                      style={{ height: '100%', borderRadius: '999px', background: 'linear-gradient(90deg, var(--clay-soft), var(--clay-accent))' }}
                     />
                   </div>
                 )}
@@ -822,13 +821,13 @@ const LearningPath = ({ profile }) => {
         <div style={{ position: 'fixed', inset: 0, zIndex: 10000, background: '#fff', display: 'flex' }}>
           <div style={{ width: '100%', height: '100%', background: '#fff', overflow: 'hidden', position: 'relative', display: 'flex', flexDirection: 'column' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 16px', borderBottom: '1px solid #e2e8f0' }}>
-              <FileText size={18} color="#7c3aed" />
+              <FileText size={18} color="var(--clay-accent)" />
               {worksheetIndex >= 0 && worksheetSequence.length > 1 && (
                 <button type="button" aria-label="Previous topic" title="Previous topic" disabled={worksheetIndex === 0} onClick={() => stepWorksheet(-1)} style={worksheetNavBtn(worksheetIndex > 0)}>
                   <ChevronLeft size={18} strokeWidth={3} /> Prev
                 </button>
               )}
-              <div style={{ flex: 1, minWidth: 0, fontWeight: 800, color: '#1e1b4b', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{pdfPreview.title || 'Worksheet'}</div>
+              <div style={{ flex: 1, minWidth: 0, fontWeight: 800, color: 'var(--clay-ink)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{pdfPreview.title || 'Worksheet'}</div>
               {worksheetIndex >= 0 && worksheetSequence.length > 1 && (
                 <button type="button" aria-label="Next topic" title="Next topic" disabled={worksheetIndex === worksheetSequence.length - 1} onClick={() => stepWorksheet(1)} style={worksheetNavBtn(worksheetIndex < worksheetSequence.length - 1)}>
                   Next <ChevronRight size={18} strokeWidth={3} />
@@ -838,13 +837,13 @@ const LearningPath = ({ profile }) => {
                 type="button"
                 onClick={() => setAnswersFor((cur) => (cur === pdfPreview.topicId ? null : pdfPreview.topicId))}
                 aria-pressed={answersFor === pdfPreview.topicId}
-                style={{ display: 'inline-flex', alignItems: 'center', gap: 5, border: 0, borderRadius: 10, padding: '7px 12px', background: answersFor === pdfPreview.topicId ? '#7c3aed' : '#f5f3ff', color: answersFor === pdfPreview.topicId ? '#fff' : '#6d28d9', fontWeight: 800, fontSize: '0.8rem', cursor: 'pointer', whiteSpace: 'nowrap' }}
+                style={{ display: 'inline-flex', alignItems: 'center', gap: 5, border: 0, borderRadius: 10, padding: '7px 12px', background: answersFor === pdfPreview.topicId ? 'var(--clay-accent)' : 'var(--clay-inset)', color: answersFor === pdfPreview.topicId ? '#fff' : 'var(--clay-accent)', fontWeight: 800, fontSize: '0.8rem', cursor: 'pointer', whiteSpace: 'nowrap' }}
               >
                 <CheckCircle2 size={15} /> Check answer
               </button>
               <StudyTimerStartButton />
               {isTablet && <SplitLayoutToggle layout={notesLayout} onChange={setLayoutChoice} />}
-              <a href={pdfPreview.openUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.8rem', fontWeight: 700, color: '#6d28d9', textDecoration: 'none' }}>
+              <a href={pdfPreview.openUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.8rem', fontWeight: 700, color: 'var(--clay-accent)', textDecoration: 'none' }}>
                 <ExternalLink size={14} /> Open in Google Drive
               </a>
               <button type="button" aria-label="Close" onClick={() => { saveCurriculumNoteNow(); setPdfPreview(null); }} style={{ border: 0, background: 'transparent', cursor: 'pointer', padding: 4, display: 'flex', color: '#64748b' }}>
@@ -866,12 +865,12 @@ const LearningPath = ({ profile }) => {
                     <div style={{ flex: 1, minHeight: 0, display: 'flex', position: 'relative', pointerEvents: curriculumNoteReady ? 'auto' : 'none' }}>
                       <WorkingOutCanvas ref={curriculumCanvasRef} isSubmitted={false} hideTitle onInkChange={onCurriculumInk} />
                       {!curriculumNoteReady && (
-                        <span style={{ position: 'absolute', right: 14, bottom: 12, fontSize: '0.72rem', fontWeight: 700, color: '#64748b' }}>Loading notes…</span>
+                        <span style={{ position: 'absolute', right: 14, bottom: 12, fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>Loading notes…</span>
                       )}
                       {curriculumNoteReady && curriculumNoteUnsaved && (
-                        <span role="alert" style={{ position: 'absolute', right: 14, bottom: 12, display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: '0.72rem', fontWeight: 700, color: '#b45309', background: 'rgba(255,251,235,0.97)', border: '1px solid #fdba74', borderRadius: 10, padding: '4px 4px 4px 10px' }}>
+                        <span role="alert" style={{ position: 'absolute', right: 14, bottom: 12, display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: '0.75rem', fontWeight: 700, color: '#b45309', background: 'rgba(255,251,235,0.97)', border: '1px solid #fdba74', borderRadius: 10, padding: '4px 4px 4px 10px' }}>
                           Couldn’t open your saved notes — writing here isn’t saved yet
-                          <button type="button" onClick={retryCurriculumNote} style={{ border: 0, borderRadius: 8, padding: '5px 10px', background: '#ea580c', color: '#fff', fontWeight: 800, fontSize: '0.72rem', cursor: 'pointer' }}>Try again</button>
+                          <button type="button" onClick={retryCurriculumNote} style={{ border: 0, borderRadius: 8, padding: '5px 10px', background: '#ea580c', color: '#fff', fontWeight: 800, fontSize: '0.75rem', cursor: 'pointer' }}>Try again</button>
                         </span>
                       )}
                     </div>

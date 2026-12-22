@@ -70,7 +70,7 @@ const buildStudySteps = (calculationEnabled) => {
       icon: BookOpen,
       color: PRACTICE_COLOR,
       phase: 'Practice',
-      title: 'Do Daily practice',
+      title: 'Do Daily Practice',
       body: "Answer today's practice questions yourself first — no peeking — before checking anything.",
     },
     {
@@ -161,8 +161,8 @@ const StudyGuideModal = ({ calculationEnabled, onClose }) => {
         <div style={{ padding: '22px 24px 16px', borderBottom: '1px solid #f1f5f9' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '12px' }}>
             <div>
-              <div style={{ fontSize: '0.66rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.14em', color: '#7c3aed', marginBottom: '5px' }}>How to study</div>
-              <h3 style={{ margin: 0, fontFamily: '"Outfit", sans-serif', fontSize: '1.28rem', fontWeight: 800, color: '#1e1b4b', letterSpacing: '-0.01em' }}>Practice. Review. Repeat.</h3>
+              <div style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--clay-accent)', marginBottom: '5px' }}>How to study</div>
+              <h3 style={{ margin: 0, fontFamily: '"Outfit", sans-serif', fontSize: '1.28rem', fontWeight: 800, color: 'var(--clay-ink)', letterSpacing: '-0.01em' }}>Practice. Review. Repeat.</h3>
             </div>
             <button
               type="button"
@@ -180,7 +180,7 @@ const StudyGuideModal = ({ calculationEnabled, onClose }) => {
               <React.Fragment key={`${c.label}-${i}`}>
                 {i > 0 && <ArrowRight size={11} color="#cbd5e1" style={{ flexShrink: 0 }} />}
                 <span style={{
-                  fontSize: '0.66rem', fontWeight: 800, padding: '3px 9px', borderRadius: '999px',
+                  fontSize: '0.75rem', fontWeight: 800, padding: '3px 9px', borderRadius: '999px',
                   background: `${c.color}17`, color: c.color, whiteSpace: 'nowrap',
                 }}>
                   {c.label === 'Tomorrow' ? '↻ Repeat' : c.label}
@@ -230,10 +230,10 @@ const StudyGuideModal = ({ calculationEnabled, onClose }) => {
                   )}
                 </div>
                 <div style={{ paddingBottom: isLast ? 0 : '20px', paddingTop: '2px' }}>
-                  <div style={{ fontSize: '0.64rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: s.color, marginBottom: '3px' }}>
+                  <div style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: s.color, marginBottom: '3px' }}>
                     {s.phase}
                   </div>
-                  <div style={{ fontWeight: 800, fontSize: '0.92rem', color: '#1e1b4b', marginBottom: '3px' }}>{s.title}</div>
+                  <div style={{ fontWeight: 800, fontSize: '0.92rem', color: 'var(--clay-ink)', marginBottom: '3px' }}>{s.title}</div>
                   <div style={{ fontSize: '0.81rem', color: '#64748b', lineHeight: 1.5 }}>{s.body}</div>
                 </div>
               </motion.div>
@@ -332,12 +332,12 @@ const WeeklyBars = ({ data, kind }) => {
           todayText: '#b45309',
         }
       : {
-          bar: 'linear-gradient(180deg, #c4b5fd 0%, #8b5cf6 100%)',
+          bar: 'linear-gradient(180deg, var(--clay-tint) 0%, var(--clay-accent) 100%)',
           shadow: 'inset 0 -8px 16px rgba(91,33,182,0.18)',
           text: '#ffffff',
           todayBg:
-            'repeating-linear-gradient(45deg, rgba(167,139,250,0.18), rgba(167,139,250,0.18) 6px, rgba(167,139,250,0.08) 6px, rgba(167,139,250,0.08) 12px)',
-          todayText: '#8b5cf6',
+            'repeating-linear-gradient(45deg, color-mix(in srgb, var(--clay-purple) 18%, transparent), color-mix(in srgb, var(--clay-purple) 18%, transparent) 6px, color-mix(in srgb, var(--clay-purple) 8%, transparent) 6px, color-mix(in srgb, var(--clay-purple) 8%, transparent) 12px)',
+          todayText: 'var(--clay-accent)',
         };
 
   const numberThreshold = kind === 'calc' ? 18 : 5;
@@ -377,7 +377,7 @@ const WeeklyBars = ({ data, kind }) => {
                   className="cs__day-bar cs__day-bar--today-empty"
                   style={{ background: palette.todayBg, color: palette.todayText }}
                 >
-                  DO IT
+                  GO
                 </div>
               ) : (
                 <div className="cs__day-bar cs__day-bar--empty" />
@@ -622,7 +622,7 @@ const ChallengeStartView = ({
                   <span className="cs__week-ico cs__week-ico--daily">
                     <BookOpen size={13} />
                   </span>
-                  Daily practice
+                  Daily Practice
                 </span>
                 {dailyAvg && (
                   <span className="cs__week-avg">
@@ -664,7 +664,7 @@ const ChallengeStartView = ({
                   <svg viewBox="0 0 240 240" aria-hidden="true">
                     <defs>
                       <linearGradient id="csRingGrad" x1="0" x2="1" y1="0" y2="1">
-                        <stop offset="0%" stopColor="#a78bfa" />
+                        <stop offset="0%" stopColor="var(--clay-soft)" />
                         <stop offset="100%" stopColor="#f472b6" />
                       </linearGradient>
                     </defs>
@@ -672,7 +672,7 @@ const ChallengeStartView = ({
                       cx="120"
                       cy="120"
                       r="100"
-                      stroke="rgba(167,139,250,0.18)"
+                      stroke="color-mix(in srgb, var(--clay-purple) 18%, transparent)"
                       strokeWidth="16"
                       fill="none"
                     />
@@ -717,7 +717,7 @@ const ChallengeStartView = ({
                 <TrendingUp size={36} />
                 <h5>Personalized insights pending</h5>
                 <p>
-                  Complete a few daily challenges to unlock your accuracy and
+                  Finish Daily Practice a few times to unlock your accuracy and
                   progress trend.
                 </p>
               </div>
@@ -749,7 +749,7 @@ const ChallengeStartView = ({
                 onClick={() => setShowStudyGuide(true)}
                 title="How to study this section"
                 aria-label="How to study this section"
-                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '22px', height: '22px', borderRadius: '50%', border: 'none', background: '#ede9fe', color: '#7c3aed', cursor: 'pointer', flexShrink: 0 }}
+                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '22px', height: '22px', borderRadius: '50%', border: 'none', background: 'var(--clay-inset)', color: 'var(--clay-accent)', cursor: 'pointer', flexShrink: 0 }}
               >
                 <HelpCircle size={14} />
               </button>
@@ -782,7 +782,7 @@ const ChallengeStartView = ({
             <div className="hub-list">
               <TestItem
                 kind="daily"
-                title="Daily practice"
+                title="Daily Practice"
                 state={dailyState}
                 onBegin={onStartDailyQuiz}
                 onReview={() => onViewHistory?.('daily')}
@@ -794,10 +794,10 @@ const ChallengeStartView = ({
                     type="button"
                     onClick={onStartExtraRound}
                     disabled={extraRoundBusy}
-                    style={{ width: '100%', padding: '14px 18px', borderRadius: 18, border: '1.5px solid #ddd6fe', background: '#f5f3ff', color: '#5b21b6', fontWeight: 800, fontSize: '0.95rem', cursor: extraRoundBusy ? 'wait' : 'pointer', textAlign: 'left' }}
+                    style={{ width: '100%', padding: '14px 18px', borderRadius: 18, border: '1.5px solid var(--clay-tint)', background: 'var(--clay-inset)', color: 'var(--clay-accent)', fontWeight: 800, fontSize: '0.95rem', cursor: extraRoundBusy ? 'wait' : 'pointer', textAlign: 'left' }}
                   >
                     {extraRoundBusy ? 'Loading…' : 'Extra round'}
-                    <span style={{ display: 'block', marginTop: 2, fontWeight: 600, fontSize: '0.8rem', color: '#7c3aed' }}>
+                    <span style={{ display: 'block', marginTop: 2, fontWeight: 600, fontSize: '0.8rem', color: 'var(--clay-accent)' }}>
                       Keep practising for bonus XP, as many rounds as you like
                     </span>
                   </button>
@@ -901,7 +901,7 @@ const ChallengeStartView = ({
 const challengeStartStyles = `
   .cs { display: flex; flex-direction: column; gap: 18px; max-width: 1240px; margin: 0 auto; width: 100%; padding-bottom: 32px; }
   .cs__head { display: flex; justify-content: space-between; align-items: flex-end; }
-  .cs__head h2 { font-size: 1.8rem; margin: 0; font-weight: 900; color: #1e1b4b; }
+  .cs__head h2 { font-size: 1.8rem; margin: 0; font-weight: 900; color: var(--clay-ink); }
   .cs__head p { color: #6d6a85; margin: 4px 0 0; font-size: 0.92rem; }
   .cs__streak {
     display: inline-flex; align-items: center; gap: 8px;
@@ -913,7 +913,7 @@ const challengeStartStyles = `
   .cs__chip {
     display: inline-flex; align-items: center; gap: 4px;
     padding: 4px 10px; border-radius: 999px;
-    font-weight: 800; font-size: 0.7rem;
+    font-weight: 800; font-size: 0.75rem;
   }
 
   /* Uniform full-card actions */
@@ -941,22 +941,22 @@ const challengeStartStyles = `
   .cs__test-card--pending .cs__tile-watermark, .cs__test-card--ended .cs__tile-watermark { color: #bd756d; opacity: .13; }
   .cs__test-card--completed .cs__tile-watermark { color: #578b5d; opacity: .14; }
   .cs__test-card--neutral .cs__tile-watermark { color: #785fd1; opacity: .1; }
-  .cs__tile-status { position: absolute; z-index: 1; left: 14px; top: 14px; max-width: calc(100% - 92px); padding: 5px 8px; border: 1px solid rgba(180,112,104,.2); border-radius: 999px; background: rgba(255,255,255,.72); color: #9e625c; font-size: .65rem; font-weight: 750; line-height: 1; white-space: nowrap; }
+  .cs__tile-status { position: absolute; z-index: 1; left: 14px; top: 14px; max-width: calc(100% - 92px); padding: 5px 8px; border: 1px solid rgba(180,112,104,.2); border-radius: 999px; background: rgba(255,255,255,.72); color: #9e625c; font-size: 0.75rem; font-weight: 750; line-height: 1; white-space: nowrap; }
   .cs__test-card--completed .cs__tile-status { color: #4b7952; border-color: rgba(92,142,99,.2); }
   .cs__test-card--neutral .cs__tile-status { color: #6d5baf; border-color: rgba(109,91,175,.18); }
   .cs__note-strip {
     appearance: none; display: flex; align-items: center; justify-content: center; gap: 8px;
     width: 100%; height: 58px; flex: 0 0 58px; padding: 8px 12px; border: 0;
-    border-top: 1px solid rgba(98,80,150,.16); background: rgba(124,58,237,.07); color: #57439d;
+    border-top: 1px solid rgba(98,80,150,.16); background: color-mix(in srgb, var(--clay-purple) 7%, transparent); color: var(--clay-accent);
     font: inherit; text-align: center; cursor: pointer; transition: background .15s ease, box-shadow .15s ease;
   }
-  .cs__note-strip:hover { background: rgba(124,58,237,.14); box-shadow: inset 0 2px 0 rgba(124,58,237,.22); }
-  .cs__note-strip:active { background: rgba(124,58,237,.2); }
-  .cs__note-strip:focus-visible { outline: 2px solid #7c3aed; outline-offset: -4px; }
+  .cs__note-strip:hover { background: color-mix(in srgb, var(--clay-purple) 14%, transparent); box-shadow: inset 0 2px 0 color-mix(in srgb, var(--clay-purple) 22%, transparent); }
+  .cs__note-strip:active { background: color-mix(in srgb, var(--clay-purple) 20%, transparent); }
+  .cs__note-strip:focus-visible { outline: 2px solid var(--clay-accent); outline-offset: -4px; }
   .cs__note-strip > svg { width: 16px; height: 16px; flex: 0 0 auto; }
   .cs__note-main { display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; column-gap: 7px; min-width: 0; line-height: 1.2; }
-  .cs__note-main strong { font-size: .76rem; font-weight: 800; color: #57439d; }
-  .cs__note-sub { font-size: .66rem; font-weight: 600; color: #77718b; }
+  .cs__note-main strong { font-size: .76rem; font-weight: 800; color: var(--clay-accent); }
+  .cs__note-sub { font-size: 0.75rem; font-weight: 600; color: #77718b; }
   .cs__note-strip--calc { color: #6650b1; }
   .cs__homework-wrap { min-width: 0; }
   .cs__homework-extra { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
@@ -975,9 +975,9 @@ const challengeStartStyles = `
   .cs__lessons-head {
     display: flex; align-items: center; gap: 8px;
     margin-bottom: 12px;
-    color: #6d28d9;
+    color: var(--clay-accent);
   }
-  .cs__lessons-title { font-weight: 800; font-size: 0.98rem; color: #1e1b4b; }
+  .cs__lessons-title { font-weight: 800; font-size: 0.98rem; color: var(--clay-ink); }
   .cs__lessons-sub { font-weight: 700; font-size: 0.95rem; color: #8b7cc8; }
   .cs__lessons-grid {
     display: grid;
@@ -996,42 +996,42 @@ const challengeStartStyles = `
   }
   .cs__lesson-tile:hover {
     transform: translateY(-2px);
-    border-color: #c4b5fd;
-    box-shadow: 0 10px 24px rgba(124, 58, 237, 0.12);
+    border-color: var(--clay-tint);
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--clay-purple) 12%, transparent);
   }
   .cs__lesson-toprow { display: flex; align-items: center; gap: 12px; }
   .cs__lesson-play {
     display: inline-flex; align-items: center; justify-content: center;
     width: 46px; height: 46px; border-radius: 14px;
-    background: linear-gradient(135deg, #a78bfa, #7c3aed);
+    background: linear-gradient(135deg, var(--clay-soft), var(--clay-accent));
     color: #fff;
-    box-shadow: 0 8px 18px rgba(124, 58, 237, 0.3);
+    box-shadow: 0 8px 18px color-mix(in srgb, var(--clay-purple) 30%, transparent);
   }
   .cs__lesson-play svg { margin-left: 2px; }
-  .cs__lesson-mins { font-weight: 800; font-size: 1rem; color: #7c3aed; }
-  .cs__lesson-name { font-weight: 800; font-size: 1.05rem; color: #1e1b4b; line-height: 1.35; }
+  .cs__lesson-mins { font-weight: 800; font-size: 1rem; color: var(--clay-accent); }
+  .cs__lesson-name { font-weight: 800; font-size: 1.05rem; color: var(--clay-ink); line-height: 1.35; }
 
 
   /* Panels */
   .cs__row2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; }
   .cs__panel { padding: 15px 16px; border-radius: 22px; background: white; border: 1px solid #f1f5f9; box-shadow: 0 10px 28px rgba(0,0,0,0.04); }
   .cs__phead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 11px; }
-  .cs__phead h4 { font-size: 1rem; font-weight: 900; color: #1e1b4b; margin: 0; }
+  .cs__phead h4 { font-size: 1rem; font-weight: 900; color: var(--clay-ink); margin: 0; }
 
   /* Weekly block */
   .cs__week-block { padding: 3px 2px 0; }
   .cs__week-block--divider { margin-top: 12px; padding-top: 12px; border-top: 1px solid #f1f5f9; }
   .cs__week-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
-  .cs__week-label { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; font-weight: 800; color: #1e1b4b; }
+  .cs__week-label { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; font-weight: 800; color: var(--clay-ink); }
   .cs__week-ico { width: 22px; height: 22px; border-radius: 7px; display: grid; place-items: center; }
-  .cs__week-ico--daily { background: #e0e7ff; color: #4338ca; }
+  .cs__week-ico--daily { background: var(--clay-inset); color: var(--clay-accent); }
   .cs__week-ico--calc { background: #fde68a; color: #b45309; }
   .cs__week-avg { font-size: 0.78rem; color: #6d6a85; font-weight: 700; }
-  .cs__week-avg strong { color: #1e1b4b; font-weight: 900; }
+  .cs__week-avg strong { color: var(--clay-ink); font-weight: 900; }
 
   .cs__week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; }
   .cs__day { display: flex; flex-direction: column; align-items: center; gap: 5px; }
-  .cs__day-score { font-size: 0.68rem; font-weight: 800; color: #475569; height: 12px; }
+  .cs__day-score { font-size: 0.75rem; font-weight: 800; color: #475569; height: 12px; }
   .cs__day-score.is-empty { color: #cbd5e1; }
   .cs__day-bar-wrap {
     width: 100%; height: 60px; border-radius: 11px;
@@ -1051,12 +1051,12 @@ const challengeStartStyles = `
   .cs__day-bar--today-empty {
     box-shadow: none;
     min-height: 18px; height: 20% !important;
-    padding-top: 2px;
-    font-size: 0.62rem;
-    letter-spacing: 0.08em;
+    padding-top: 1px;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
   }
-  .cs__day-d { font-size: 0.7rem; color: #94a3b8; font-weight: 800; letter-spacing: 0.04em; }
-  .cs__day-d.is-today { color: #8b5cf6; }
+  .cs__day-d { font-size: 0.75rem; color: #94a3b8; font-weight: 800; letter-spacing: 0.04em; }
+  .cs__day-d.is-today { color: var(--clay-accent); }
 
   /* Accuracy ring */
   .cs__ring-panel { display: flex; flex-direction: column; align-items: center; gap: 15px; }
@@ -1064,21 +1064,21 @@ const challengeStartStyles = `
   .cs__ring { position: relative; width: 150px; height: 150px; display: grid; place-items: center; }
   .cs__ring svg { position: absolute; inset: 0; transform: rotate(-90deg); width: 100%; height: 100%; }
   .cs__ring-center { display: flex; flex-direction: column; align-items: center; }
-  .cs__ring-num { font-size: 2.35rem; font-weight: 900; color: #1e1b4b; line-height: 1; letter-spacing: -0.02em; }
-  .cs__ring-lbl { font-size: 0.66rem; color: #8b7aa7; font-weight: 800; text-transform: uppercase; letter-spacing: 0.16em; margin-top: 5px; }
+  .cs__ring-num { font-size: 2.35rem; font-weight: 900; color: var(--clay-ink); line-height: 1; letter-spacing: -0.02em; }
+  .cs__ring-lbl { font-size: 0.75rem; color: var(--clay-soft); font-weight: 800; text-transform: uppercase; letter-spacing: 0.16em; margin-top: 5px; }
   .cs__ring-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; padding-top: 12px; border-top: 1px solid #f1f5f9; }
   .cs__ring-item { text-align: center; }
-  .cs__ring-v { font-size: 1.3rem; font-weight: 900; color: #1e1b4b; line-height: 1; }
-  .cs__ring-v--accent { color: #8b5cf6; }
-  .cs__ring-l { font-size: 0.6rem; color: #94a3b8; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 5px; }
+  .cs__ring-v { font-size: 1.3rem; font-weight: 900; color: var(--clay-ink); line-height: 1; }
+  .cs__ring-v--accent { color: var(--clay-accent); }
+  .cs__ring-l { font-size: 0.75rem; color: #94a3b8; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 5px; }
   .cs__ring-empty { padding: 16px 8px; text-align: center; color: #94a3b8; }
-  .cs__ring-empty svg { color: #c4b5fd; margin-bottom: 10px; }
-  .cs__ring-empty h5 { font-size: 0.95rem; color: #1e1b4b; margin: 0 0 6px; font-weight: 800; }
+  .cs__ring-empty svg { color: var(--clay-tint); margin-bottom: 10px; }
+  .cs__ring-empty h5 { font-size: 0.95rem; color: var(--clay-ink); margin: 0 0 6px; font-weight: 800; }
   .cs__ring-empty p { color: #6d6a85; font-size: 0.85rem; margin: 0; line-height: 1.5; max-width: 240px; margin-left: auto; margin-right: auto; }
 
   /* Focus + recommendation */
   .cs__row3 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .cs__focus h4 { font-size: 1rem; font-weight: 900; color: #1e1b4b; margin: 0 0 14px; }
+  .cs__focus h4 { font-size: 1rem; font-weight: 900; color: var(--clay-ink); margin: 0 0 14px; }
   .cs__focus-row {
     display: flex; justify-content: space-between; align-items: center;
     padding: 12px 14px; border-radius: 12px;
@@ -1087,19 +1087,19 @@ const challengeStartStyles = `
   }
   .cs__focus-row:last-of-type { margin-bottom: 14px; }
   .cs__focus-t { font-size: 0.88rem; color: #92400e; font-weight: 700; }
-  .cs__focus-v { background: #fef3c7; color: #b45309; padding: 3px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
+  .cs__focus-v { background: #fef3c7; color: #b45309; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 800; }
   .cs__strong-row { display: flex; gap: 6px; flex-wrap: wrap; }
-  .cs__strong-chip { padding: 4px 10px; border-radius: 999px; background: #dcfce7; color: #166534; font-size: 0.72rem; font-weight: 700; border: 1px solid #bbf7d0; }
+  .cs__strong-chip { padding: 4px 10px; border-radius: 999px; background: #dcfce7; color: #166534; font-size: 0.75rem; font-weight: 700; border: 1px solid #bbf7d0; }
   .cs__rec {
     padding: 22px 24px; border-radius: 22px;
-    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
-    border: 1px solid #ddd6fe;
+    background: linear-gradient(135deg, var(--clay-inset), var(--clay-inset));
+    border: 1px solid var(--clay-tint);
   }
   .cs__rec h4 {
-    font-size: 1rem; font-weight: 900; color: #4c1d95;
+    font-size: 1rem; font-weight: 900; color: var(--clay-accent);
     margin: 0 0 6px; display: flex; align-items: center; gap: 8px;
   }
-  .cs__rec p { margin: 0; color: #5b21b6; font-size: 0.88rem; line-height: 1.55; }
+  .cs__rec p { margin: 0; color: var(--clay-accent); font-size: 0.88rem; line-height: 1.55; }
 
   /* Mobile */
   @media (max-width: 900px) {

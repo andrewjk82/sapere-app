@@ -102,7 +102,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
 
   // ── Toggle ──────────────────────────────────────────────────────────────
   const toggle = (
-    <div style={{ display: 'inline-flex', padding: '5px', borderRadius: '14px', background: 'rgba(167,139,250,0.12)', gap: '4px', flexShrink: 0 }}>
+    <div style={{ display: 'inline-flex', padding: '5px', borderRadius: '14px', background: 'color-mix(in srgb, var(--clay-purple) 12%, transparent)', gap: '4px', flexShrink: 0 }}>
       {[...(showPapers ? [['papers', 'Past papers']] : []), ['curriculum', 'Curriculum'], ['roadmap', 'Learning path']].map(([key, label]) => (
         <button
           key={key}
@@ -111,7 +111,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
             padding: '9px 16px', borderRadius: '10px', border: 'none', cursor: 'pointer',
             fontSize: '0.84rem', fontWeight: 800,
             background: view === key ? '#fff' : 'transparent',
-            color: view === key ? '#1e1b4b' : '#8b7aa7',
+            color: view === key ? 'var(--clay-ink)' : 'var(--clay-soft)',
             boxShadow: view === key ? '0 2px 8px rgba(91,33,182,0.10)' : 'none',
           }}
         >
@@ -172,7 +172,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
           background: 'linear-gradient(135deg, #f8fafc, #eef2ff)', border: '1px dashed #c7d2fe',
         }}>
           <FileText size={40} style={{ color: '#a5b4fc', marginBottom: '12px' }} />
-          <div style={{ fontWeight: 900, color: '#1e1b4b', fontSize: '1.1rem' }}>No past papers yet</div>
+          <div style={{ fontWeight: 900, color: 'var(--clay-ink)', fontSize: '1.1rem' }}>No past papers yet</div>
           <div style={{ color: '#64748b', fontWeight: 600, marginTop: '6px', fontSize: '0.9rem' }}>
             Once your teacher logs your first HSC past paper, your score journey will appear here.
           </div>
@@ -189,20 +189,19 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
   // ── KPI strip ───────────────────────────────────────────────────────────
   const kpiCard = (children, lead = false) => (
     <div style={{
-      padding: '18px 20px', borderRadius: '20px', position: 'relative', overflow: 'hidden',
-      background: lead ? '#efeaff' : 'rgba(255,255,255,0.9)',
-      border: lead ? 'none' : '1px solid rgba(167,139,250,0.18)',
-      boxShadow: '0 8px 24px rgba(91,33,182,0.07)',
-      color: '#1e1b4b',
+      padding: '18px 20px', borderRadius: '22px', position: 'relative', overflow: 'hidden',
+      background: lead ? 'var(--clay-tint)' : 'var(--clay-card)',
+      border: 'none',
+      color: 'var(--clay-ink)',
     }}>
       {children}
     </div>
   );
   const lbl = (text) => (
-    <div style={{ fontSize: '0.64rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#8b7aa7' }}>{text}</div>
+    <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--clay-soft)' }}>{text}</div>
   );
   const val = (text) => (
-    <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '2rem', fontWeight: 800, lineHeight: 1.05, marginTop: '4px', color: '#1e1b4b' }}>{text}</div>
+    <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '2rem', fontWeight: 800, lineHeight: 1.05, marginTop: '4px', color: 'var(--clay-ink)' }}>{text}</div>
   );
 
   const kpiStrip = (
@@ -217,7 +216,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
               : displayBand >= 6 ? 'Top band — hold it steady' : `Band ${displayBand + 1} in reach`}
           </div>
           {modResult && (
-            <div style={{ fontSize: '0.72rem', color: '#8b7aa7', fontWeight: 600, marginTop: '2px' }}>
+            <div style={{ fontSize: '0.75rem', color: 'var(--clay-soft)', fontWeight: 600, marginTop: '2px' }}>
               Internal {modResult.moderatedInternal.toFixed(0)} · External {modResult.externalEstimate.toFixed(0)}
               {modResult.rawExternalPct !== modResult.externalEstimate && (
                 <span style={{ opacity: 0.7 }}> (raw {modResult.rawExternalPct.toFixed(0)}%)</span>
@@ -228,11 +227,11 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
             {[3, 4, 5, 6].map((b) => (
               <div key={b} style={{
                 width: '26px', height: '26px', borderRadius: '8px', display: 'grid', placeItems: 'center',
-                fontFamily: '"Outfit", sans-serif', fontSize: '0.72rem', fontWeight: 800,
+                fontFamily: '"Outfit", sans-serif', fontSize: '0.75rem', fontWeight: 800,
                 background: b === displayBand
-                  ? '#c4b5fd'
-                  : b < displayBand ? 'rgba(124,58,237,0.16)' : 'rgba(124,58,237,0.06)',
-                color: b === displayBand ? '#4c1d95' : b < displayBand ? '#5b43a8' : '#a89bd0',
+                  ? 'var(--clay-tint)'
+                  : b < displayBand ? 'color-mix(in srgb, var(--clay-purple) 16%, transparent)' : 'color-mix(in srgb, var(--clay-purple) 6%, transparent)',
+                color: b === displayBand ? 'var(--clay-accent)' : b < displayBand ? 'var(--clay-accent)' : '#a89bd0',
               }}>{b}</div>
             ))}
           </div>
@@ -242,7 +241,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         <>
           <Target size={20} style={{ position: 'absolute', right: '16px', top: '14px', color: 'rgba(139,92,246,0.35)' }} />
           {lbl('Latest score')}
-          {val(<>{Number(latest.score)}<span style={{ fontSize: '1rem', fontWeight: 700, color: '#8b7aa7' }}> / {Number(latest.total)}</span></>)}
+          {val(<>{Number(latest.score)}<span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--clay-soft)' }}> / {Number(latest.total)}</span></>)}
           {delta != null && (
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: '4px', marginTop: '6px',
@@ -259,7 +258,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         <>
           <TrendingUp size={20} style={{ position: 'absolute', right: '16px', top: '14px', color: 'rgba(139,92,246,0.35)' }} />
           {lbl('Term average')}
-          {val(<>{avg.toFixed(0)}<span style={{ fontSize: '1rem', fontWeight: 700, color: '#8b7aa7' }}>%</span></>)}
+          {val(<>{avg.toFixed(0)}<span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--clay-soft)' }}>%</span></>)}
           <div style={{ fontSize: '0.8rem', color: '#6d6a85', fontWeight: 600, marginTop: '6px' }}>over {papers.length} paper{papers.length === 1 ? '' : 's'}</div>
         </>,
       )}
@@ -267,7 +266,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         <>
           <Award size={20} style={{ position: 'absolute', right: '16px', top: '14px', color: 'rgba(139,92,246,0.35)' }} />
           {lbl('Personal best')}
-          {val(<>{best.percentage.toFixed(0)}<span style={{ fontSize: '1rem', fontWeight: 700, color: '#8b7aa7' }}>%</span></>)}
+          {val(<>{best.percentage.toFixed(0)}<span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--clay-soft)' }}>%</span></>)}
           <div style={{ fontSize: '0.8rem', color: '#6d6a85', fontWeight: 600, marginTop: '6px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
             {best.paper} · {fmtDate(best.examDate)}
           </div>
@@ -307,10 +306,10 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
   const projectedPath = projectedPoints.map((v, i) => `${i === 0 ? 'M' : 'L'} ${xFor(i)} ${yFor(v)}`).join(' ');
 
   const chart = (
-    <div style={{ height: '100%', padding: '24px 26px', borderRadius: '24px', background: 'rgba(255,255,255,0.92)', border: '1px solid rgba(167,139,250,0.18)', boxShadow: '0 22px 50px rgba(91,33,182,0.06)' }}>
+    <div style={{ height: '100%', padding: '24px 26px', borderRadius: '24px', background: 'var(--clay-card)', border: '1px solid color-mix(in srgb, var(--clay-purple) 18%, transparent)', boxShadow: '0 22px 50px rgba(91,33,182,0.06)' }}>
       <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px', marginBottom: '12px' }}>
         <div>
-          <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.2rem', color: '#1e1b4b', margin: 0 }}>Score trend</h3>
+          <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.2rem', color: 'var(--clay-ink)', margin: 0 }}>Score trend</h3>
           <div style={{ fontSize: '0.84rem', color: '#6d6a85', fontWeight: 600, marginTop: '2px' }}>
             Every saved past paper, plotted against HSC band thresholds.
           </div>
@@ -318,8 +317,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         {projectedPoints.length > 0 && (
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '0.78rem', fontWeight: 800 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-              <svg width="28" height="10"><circle cx="6" cy="5" r="4" fill="#fff" stroke="#7c3aed" strokeWidth="2" /><line x1="10" y1="5" x2="28" y2="5" stroke="#7c3aed" strokeWidth="2.5" /></svg>
-              <span style={{ color: '#4c1d95' }}>Raw score</span>
+              <svg width="28" height="10"><circle cx="6" cy="5" r="4" fill="#fff" stroke="var(--clay-accent)" strokeWidth="2" /><line x1="10" y1="5" x2="28" y2="5" stroke="var(--clay-accent)" strokeWidth="2.5" /></svg>
+              <span style={{ color: 'var(--clay-accent)' }}>Raw score</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
               <svg width="28" height="10"><circle cx="6" cy="5" r="4" fill="#fef3c7" stroke="#f59e0b" strokeWidth="2" /><line x1="10" y1="5" x2="28" y2="5" stroke="#f59e0b" strokeWidth="2.5" strokeDasharray="5 3" /></svg>
@@ -331,10 +330,10 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
       <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', height: 'auto', display: 'block' }} role="img" aria-label="HSC score trend">
         <defs>
           <linearGradient id="hscJourneyLine" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#7c3aed" /><stop offset="100%" stopColor="#a78bfa" />
+            <stop offset="0%" stopColor="var(--clay-accent)" /><stop offset="100%" stopColor="var(--clay-soft)" />
           </linearGradient>
           <linearGradient id="hscJourneyArea" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#a78bfa" stopOpacity="0.22" /><stop offset="100%" stopColor="#a78bfa" stopOpacity="0.01" />
+            <stop offset="0%" stopColor="var(--clay-soft)" stopOpacity="0.22" /><stop offset="100%" stopColor="var(--clay-soft)" stopOpacity="0.01" />
           </linearGradient>
         </defs>
         {[90, 80, 70].map((th) => (
@@ -368,8 +367,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         {linePath && <path d={linePath} fill="none" stroke="url(#hscJourneyLine)" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />}
         {papers.map((p, i) => (
           <g key={i}>
-            <circle cx={xFor(i)} cy={yFor(p.percentage)} r="5" fill="#fff" stroke="#7c3aed" strokeWidth="2.5" />
-            <text x={xFor(i)} y={yFor(p.percentage) - 12} textAnchor="middle" fontSize="11" fontWeight="900" fill="#4c1d95">
+            <circle cx={xFor(i)} cy={yFor(p.percentage)} r="5" fill="#fff" stroke="var(--clay-accent)" strokeWidth="2.5" />
+            <text x={xFor(i)} y={yFor(p.percentage) - 12} textAnchor="middle" fontSize="11" fontWeight="900" fill="var(--clay-accent)">
               {p.percentage.toFixed(0)}
             </text>
             <text x={xFor(i)} y={H - 10} textAnchor="middle" fontSize="10" fontWeight="700" fill="#94a3b8">
@@ -391,32 +390,32 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
   const studentSchoolNorm = (profile?.school || '').toLowerCase().trim();
 
   const moderationCard = (
-    <div style={{ height: '100%', padding: '22px 24px', borderRadius: '24px', background: 'rgba(255,255,255,0.92)', border: '1px solid rgba(167,139,250,0.18)', boxShadow: '0 8px 24px rgba(91,33,182,0.05)' }}>
+    <div style={{ height: '100%', padding: '22px 24px', borderRadius: '24px', background: 'var(--clay-card)', border: '1px solid color-mix(in srgb, var(--clay-purple) 18%, transparent)', boxShadow: '0 8px 24px rgba(91,33,182,0.05)' }}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px', marginBottom: '16px' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.15rem', color: '#1e1b4b', margin: 0 }}>
+          <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.15rem', color: 'var(--clay-ink)', margin: 0 }}>
             HSC Moderation Analysis
           </h3>
-          <Info size={15} style={{ color: '#a78bfa' }} />
+          <Info size={15} style={{ color: 'var(--clay-soft)' }} />
         </div>
         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
           {profile?.school && (
             <span
               onClick={() => setShowRankModal(true)}
               style={{
-                padding: '4px 12px', borderRadius: '999px', background: '#ede9fe',
-                fontSize: '0.76rem', fontWeight: 800, color: '#4c1d95',
+                padding: '4px 12px', borderRadius: '999px', background: 'var(--clay-inset)',
+                fontSize: '0.76rem', fontWeight: 800, color: 'var(--clay-accent)',
                 cursor: 'pointer', transition: 'background 0.15s',
                 display: 'inline-flex', alignItems: 'center', gap: '6px',
               }}
-              onMouseEnter={(e) => e.currentTarget.style.background = '#ddd6fe'}
-              onMouseLeave={(e) => e.currentTarget.style.background = '#ede9fe'}
+              onMouseEnter={(e) => e.currentTarget.style.background = 'var(--clay-tint)'}
+              onMouseLeave={(e) => e.currentTarget.style.background = 'var(--clay-inset)'}
               title="Click to view NSW school rankings"
             >
               {profile.school}
               {effectiveSchoolRank ? ` · #${effectiveSchoolRank}` : ''}
               {autoRank && !profile?.schoolSubjectRank && (
-                <span style={{ fontSize: '0.65rem', opacity: 0.7 }}>auto</span>
+                <span style={{ fontSize: '0.75rem', opacity: 0.7 }}>auto</span>
               )}
             </span>
           )}
@@ -432,13 +431,13 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
       ) : (
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '12px' }}>
           {/* School rank */}
-          <div style={{ padding: '16px', borderRadius: '16px', background: '#f5f3ff', border: '1px solid #ddd6fe' }}>
-            <div style={{ fontSize: '0.65rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#7c3aed', marginBottom: '4px' }}>School Rank</div>
-            <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.6rem', fontWeight: 800, color: '#4c1d95', lineHeight: 1 }}>
+          <div style={{ padding: '16px', borderRadius: '16px', background: 'var(--clay-inset)', border: '1px solid var(--clay-tint)' }}>
+            <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--clay-accent)', marginBottom: '4px' }}>School Rank</div>
+            <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.6rem', fontWeight: 800, color: 'var(--clay-accent)', lineHeight: 1 }}>
               #{profile.schoolSubjectRank || '—'}
             </div>
             {cohortAvg && (
-              <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#6d28d9', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--clay-accent)', marginTop: '4px' }}>
                 Cohort avg ~{cohortAvg}%
               </div>
             )}
@@ -446,7 +445,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
 
           {/* Internal rank */}
           <div style={{ padding: '16px', borderRadius: '16px', background: '#f0fdf4', border: '1px solid #bbf7d0' }}>
-            <div style={{ fontSize: '0.65rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#16a34a', marginBottom: '4px' }}>Internal Rank</div>
+            <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#16a34a', marginBottom: '4px' }}>Internal Rank</div>
             <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.6rem', fontWeight: 800, color: '#15803d', lineHeight: 1 }}>
               {profile.internalRank || '—'}
               {profile.internalTotal ? <span style={{ fontSize: '0.9rem', color: '#4ade80' }}>/{profile.internalTotal}</span> : ''}
@@ -461,7 +460,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
           {/* Moderated internal */}
           {modResult && (
             <div style={{ padding: '16px', borderRadius: '16px', background: '#eff6ff', border: '1px solid #bfdbfe' }}>
-              <div style={{ fontSize: '0.65rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#2563eb', marginBottom: '4px' }}>Moderated Internal</div>
+              <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#2563eb', marginBottom: '4px' }}>Moderated Internal</div>
               <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.6rem', fontWeight: 800, color: '#1d4ed8', lineHeight: 1 }}>
                 {modResult.moderatedInternal.toFixed(0)}%
               </div>
@@ -474,7 +473,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
           {/* External estimate */}
           {modResult && (
             <div style={{ padding: '16px', borderRadius: '16px', background: '#fdf4ff', border: '1px solid #f0abfc' }}>
-              <div style={{ fontSize: '0.65rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#a21caf', marginBottom: '4px' }}>External Estimate</div>
+              <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#a21caf', marginBottom: '4px' }}>External Estimate</div>
               <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.6rem', fontWeight: 800, color: '#86198f', lineHeight: 1 }}>
                 {modResult.externalEstimate.toFixed(0)}%
               </div>
@@ -487,8 +486,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
       )}
 
       {modResult && (
-        <div style={{ marginTop: '14px', padding: '12px 16px', borderRadius: '12px', background: 'linear-gradient(135deg, #1e1b4b, #312e81)', color: '#fff' }}>
-          <div style={{ fontSize: '0.72rem', fontWeight: 900, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: '4px' }}>
+        <div style={{ marginTop: '14px', padding: '12px 16px', borderRadius: '12px', background: 'linear-gradient(135deg, var(--clay-ink), #312e81)', color: '#fff' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: '4px' }}>
             Projected HSC Mark (50/50 formula)
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
@@ -507,8 +506,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
 
   // ── Saved papers list ───────────────────────────────────────────────────
   const list = (
-    <div style={{ padding: '22px', borderRadius: '24px', background: 'rgba(255,255,255,0.92)', border: '1px solid rgba(167,139,250,0.18)' }}>
-      <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.15rem', color: '#1e1b4b', margin: '0 0 14px' }}>
+    <div style={{ padding: '22px', borderRadius: '24px', background: 'var(--clay-card)', border: '1px solid color-mix(in srgb, var(--clay-purple) 18%, transparent)' }}>
+      <h3 style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.15rem', color: 'var(--clay-ink)', margin: '0 0 14px' }}>
         Saved papers
       </h3>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -523,29 +522,29 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
                 <div style={{ fontSize: '0.78rem', fontWeight: 900, color: '#64748b' }}>{fmtDate(p.examDate)}</div>
               </div>
               <div style={{ flex: '1 1 160px', minWidth: 0 }}>
-                <div style={{ fontWeight: 800, color: '#1e1b4b', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{p.paper}</div>
+                <div style={{ fontWeight: 800, color: 'var(--clay-ink)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{p.paper}</div>
                 {p.notes && <div style={{ fontSize: '0.76rem', color: '#94a3b8', fontWeight: 600, marginTop: '2px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{p.notes}</div>}
               </div>
               {p.topics.length > 0 && (
                 <div style={{ display: 'flex', gap: '10px', flex: '1 1 200px', flexWrap: 'wrap' }}>
                   {p.topics.map((t, ti) => (
                     <div key={ti} style={{ minWidth: '54px' }}>
-                      <div style={{ fontSize: '0.6rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>{t.name}</div>
+                      <div style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>{t.name}</div>
                       <div style={{ height: '5px', borderRadius: '999px', background: '#eef2ff', marginTop: '3px', overflow: 'hidden' }}>
                         <div style={{ height: '100%', width: `${Math.max(0, Math.min(100, Number(t.pct) || 0))}%`, background: BAND_COLOR[bandFor(Number(t.pct) || 0)], borderRadius: '999px' }} />
                       </div>
-                      <div style={{ fontSize: '0.66rem', fontWeight: 800, color: '#64748b', marginTop: '2px' }}>{Math.round(Number(t.pct) || 0)}%</div>
+                      <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#64748b', marginTop: '2px' }}>{Math.round(Number(t.pct) || 0)}%</div>
                     </div>
                   ))}
                 </div>
               )}
               <div style={{ textAlign: 'right', flexShrink: 0 }}>
-                <div style={{ fontWeight: 900, color: '#4f46e5', fontSize: '1rem' }}>{Number(p.score)}/{Number(p.total)}</div>
-                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#7c3aed' }}>{p.percentage.toFixed(0)}%</div>
+                <div style={{ fontWeight: 900, color: 'var(--clay-accent)', fontSize: '1rem' }}>{Number(p.score)}/{Number(p.total)}</div>
+                <div style={{ fontSize: '0.75rem', fontWeight: 800, color: 'var(--clay-accent)' }}>{p.percentage.toFixed(0)}%</div>
               </div>
               <div style={{
                 flexShrink: 0, padding: '5px 11px', borderRadius: '999px',
-                fontSize: '0.72rem', fontWeight: 900, color: '#fff', background: BAND_COLOR[band],
+                fontSize: '0.75rem', fontWeight: 900, color: '#fff', background: BAND_COLOR[band],
               }}>
                 Band {band}
               </div>
@@ -613,8 +612,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         margin: '22px 0 0',
         padding: '22px',
         borderRadius: '24px',
-        background: 'linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%)',
-        border: '1px solid rgba(167,139,250,0.3)',
+        background: 'linear-gradient(135deg, var(--clay-inset) 0%, var(--clay-inset) 100%)',
+        border: '1px solid color-mix(in srgb, var(--clay-purple) 30%, transparent)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
@@ -622,7 +621,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
         gap: '16px',
       }}>
         <div>
-          <div style={{ fontFamily: '"Outfit", sans-serif', fontWeight: 900, color: '#1e1b4b', fontSize: '1.05rem', marginBottom: '4px' }}>
+          <div style={{ fontFamily: '"Outfit", sans-serif', fontWeight: 900, color: 'var(--clay-ink)', fontSize: '1.05rem', marginBottom: '4px' }}>
             Generate Practice Paper
           </div>
           <div style={{ fontSize: '0.82rem', color: '#6d5fbd', fontWeight: 600 }}>
@@ -637,14 +636,14 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
             style={{
               display: 'flex', alignItems: 'center', gap: '8px',
               padding: '10px 20px', borderRadius: '999px',
-              background: '#4f46e5', color: '#fff',
+              background: 'var(--clay-accent)', color: '#fff',
               border: 'none', cursor: 'pointer',
               fontFamily: '"Outfit", sans-serif', fontWeight: 800, fontSize: '0.88rem',
-              boxShadow: '0 4px 14px rgba(79,70,229,0.35)',
+              boxShadow: '0 4px 14px color-mix(in srgb, var(--clay-purple) 35%, transparent)',
               transition: 'transform 0.1s, box-shadow 0.1s',
             }}
-            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-1px)'; e.currentTarget.style.boxShadow = '0 6px 20px rgba(79,70,229,0.45)'; }}
-            onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.boxShadow = '0 4px 14px rgba(79,70,229,0.35)'; }}
+            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-1px)'; e.currentTarget.style.boxShadow = '0 6px 20px color-mix(in srgb, var(--clay-purple) 45%, transparent)'; }}
+            onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.boxShadow = '0 4px 14px color-mix(in srgb, var(--clay-purple) 35%, transparent)'; }}
           >
             <FileText size={15} />
             Question Paper
@@ -656,8 +655,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
             style={{
               display: 'flex', alignItems: 'center', gap: '8px',
               padding: '10px 20px', borderRadius: '999px',
-              background: '#fff', color: '#4f46e5',
-              border: '2px solid #4f46e5', cursor: 'pointer',
+              background: '#fff', color: 'var(--clay-accent)',
+              border: '2px solid var(--clay-accent)', cursor: 'pointer',
               fontFamily: '"Outfit", sans-serif', fontWeight: 800, fontSize: '0.88rem',
               transition: 'transform 0.1s',
             }}
@@ -681,7 +680,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
               fontFamily: '"Outfit", sans-serif', fontWeight: 700, fontSize: '0.82rem',
               transition: 'color 0.15s, border-color 0.15s',
             }}
-            onMouseEnter={e => { e.currentTarget.style.color = '#4f46e5'; e.currentTarget.style.borderColor = '#4f46e5'; }}
+            onMouseEnter={e => { e.currentTarget.style.color = 'var(--clay-accent)'; e.currentTarget.style.borderColor = 'var(--clay-accent)'; }}
             onMouseLeave={e => { e.currentTarget.style.color = '#9ca3af'; e.currentTarget.style.borderColor = '#d1d5db'; }}
             title="Generate a new random paper"
           >
@@ -717,10 +716,10 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
               <div style={{ padding: '24px 24px 16px', borderBottom: '1px solid #eef2ff', flexShrink: 0 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
                   <div>
-                    <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.25rem', fontWeight: 900, color: '#1e1b4b' }}>
+                    <div style={{ fontFamily: '"Outfit", sans-serif', fontSize: '1.25rem', fontWeight: 900, color: 'var(--clay-ink)' }}>
                       NSW HSC School Rankings
                     </div>
-                    <div style={{ fontSize: '0.76rem', color: '#8b7aa7', fontWeight: 600, marginTop: '2px' }}>
+                    <div style={{ fontSize: '0.76rem', color: 'var(--clay-soft)', fontWeight: 600, marginTop: '2px' }}>
                       2026 · Overall Band 6 success rate
                     </div>
                   </div>
@@ -733,7 +732,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
                 </div>
                 {/* Search */}
                 <div style={{ position: 'relative' }}>
-                  <Search size={15} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: '#a78bfa' }} />
+                  <Search size={15} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--clay-soft)' }} />
                   <input
                     autoFocus
                     placeholder="Search school…"
@@ -741,8 +740,8 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
                     onChange={(e) => setRankSearch(e.target.value)}
                     style={{
                       width: '100%', padding: '10px 12px 10px 34px', borderRadius: '12px',
-                      border: '1.5px solid #ddd6fe', fontWeight: 700, fontSize: '0.88rem',
-                      color: '#1e1b4b', outline: 'none', boxSizing: 'border-box',
+                      border: '1.5px solid var(--clay-tint)', fontWeight: 700, fontSize: '0.88rem',
+                      color: 'var(--clay-ink)', outline: 'none', boxSizing: 'border-box',
                     }}
                   />
                 </div>
@@ -752,10 +751,10 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
               {profile?.school && effectiveSchoolRank && (
                 <div style={{
                   margin: '12px 16px 0', padding: '10px 16px', borderRadius: '14px',
-                  background: 'linear-gradient(135deg, #1e1b4b, #312e81)',
+                  background: 'linear-gradient(135deg, var(--clay-ink), #312e81)',
                   display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexShrink: 0,
                 }}>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#c4b5fd' }}>Your student's school</div>
+                  <div style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--clay-tint)' }}>Your student's school</div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                     <span style={{ fontWeight: 900, color: '#fff', fontSize: '0.9rem' }}>{profile.school}</span>
                     <span style={{ padding: '2px 10px', borderRadius: '999px', background: 'rgba(196,181,253,0.3)', fontSize: '0.78rem', fontWeight: 900, color: '#e9d5ff' }}>
@@ -776,26 +775,26 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
                       style={{
                         display: 'flex', alignItems: 'center', gap: '12px',
                         padding: '10px 12px', borderRadius: '12px', marginBottom: '4px',
-                        background: isStudent ? 'linear-gradient(135deg, #f5f3ff, #ede9fe)' : 'transparent',
-                        border: isStudent ? '1.5px solid #c4b5fd' : '1.5px solid transparent',
+                        background: isStudent ? 'linear-gradient(135deg, var(--clay-inset), var(--clay-inset))' : 'transparent',
+                        border: isStudent ? '1.5px solid var(--clay-tint)' : '1.5px solid transparent',
                         transition: 'background 0.1s',
                       }}
                     >
                       <div style={{
                         width: '36px', height: '36px', borderRadius: '10px', flexShrink: 0,
                         display: 'grid', placeItems: 'center',
-                        background: isStudent ? '#7c3aed' : s.rank <= 10 ? '#1e1b4b' : s.rank <= 50 ? '#312e81' : '#f1f5f9',
+                        background: isStudent ? 'var(--clay-accent)' : s.rank <= 10 ? 'var(--clay-ink)' : s.rank <= 50 ? '#312e81' : '#f1f5f9',
                         fontFamily: '"Outfit", sans-serif', fontSize: '0.8rem', fontWeight: 900,
                         color: isStudent || s.rank <= 50 ? '#fff' : '#64748b',
                       }}>
                         {s.rank}
                       </div>
-                      <div style={{ flex: 1, fontWeight: isStudent ? 900 : 700, color: isStudent ? '#4c1d95' : '#1e1b4b', fontSize: '0.88rem' }}>
+                      <div style={{ flex: 1, fontWeight: isStudent ? 900 : 700, color: isStudent ? 'var(--clay-accent)' : 'var(--clay-ink)', fontSize: '0.88rem' }}>
                         {s.school}
                       </div>
                       {s.change !== null && s.change !== undefined && s.change !== 0 && (
                         <span style={{
-                          fontSize: '0.68rem', fontWeight: 800, flexShrink: 0,
+                          fontSize: '0.75rem', fontWeight: 800, flexShrink: 0,
                           padding: '2px 6px', borderRadius: '999px',
                           background: s.change > 0 ? '#dcfce7' : '#fee2e2',
                           color: s.change > 0 ? '#15803d' : '#dc2626',
@@ -804,7 +803,7 @@ const HscJourney = ({ hscRecords = [], profile = {}, curriculumSlot = null, onPr
                         </span>
                       )}
                       {isStudent && (
-                        <span style={{ fontSize: '0.7rem', fontWeight: 900, padding: '2px 8px', borderRadius: '999px', background: '#7c3aed', color: '#fff', flexShrink: 0 }}>
+                        <span style={{ fontSize: '0.75rem', fontWeight: 900, padding: '2px 8px', borderRadius: '999px', background: 'var(--clay-accent)', color: '#fff', flexShrink: 0 }}>
                           Your student
                         </span>
                       )}
