@@ -179,6 +179,7 @@ export const PAPERS = [
   ['nbcs2021-y10', 'Northern Beaches Christian School', 2021, 10, 'Yearly'],
   ['nbsc2021y10', 'NBSC Manly Campus', 2021, 10, 'Task 4'],
   ['nsbhs2006-y10', 'North Sydney Boys High School', 2006, 10, 'Yearly'],
+  ['nsbhs2020-y10', 'North Sydney Boys High School', 2020, 10, 'Yearly'],
   ['nsghs2002-y10', 'North Sydney Girls High School', 2002, 10, 'Term 4 Examination'],
   ['penrith2024-y10', 'Penrith Selective High School', 2024, 10, 'Task 4'],
   ['pymble2021-y10', "Pymble Ladies' College", 2021, 10, 'Yearly'],

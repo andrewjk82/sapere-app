@@ -4278,6 +4278,64 @@
               "work": "\\(x = -\\dfrac{1}{2}\\text{ or }x = \\dfrac{5}{3}\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q10a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Solve by factoring: \\(4x^2-20x+21=0\\)",
+          "hint": "This quadratic is not monic (the number in front of \\(x^2\\) is 4). Find two numbers that multiply to \\(4\\times21=84\\) and add to \\(-20\\), or use the cross method with factors of 4 and of 21.",
+          "steps": [
+            {
+              "explain": "Multiply the coefficient of \\(x^2\\) by the constant: \\(4\\times21=84\\). Find two numbers that multiply to 84 and add to \\(-20\\). Both must be negative because the sum is negative and the product is positive.",
+              "work": "\\(-6\\times-14=84\\)\n\\(-6+(-14)=-20\\)"
+            },
+            {
+              "explain": "Split the middle term using these two numbers.",
+              "work": "\\(4x^2-6x-14x+21=0\\)"
+            },
+            {
+              "explain": "Factorise in two pairs: take out the common factor of each pair.",
+              "work": "\\(2x(2x-3)-7(2x-3)=0\\)"
+            },
+            {
+              "explain": "Take out the common bracket \\((2x-3)\\).",
+              "work": "\\((2x-3)(2x-7)=0\\)"
+            },
+            {
+              "explain": "Check the factorisation by expanding.",
+              "work": "\\((2x-3)(2x-7)=4x^2-14x-6x+21=4x^2-20x+21\\ \\checkmark\\)"
+            },
+            {
+              "explain": "A product is zero when one of the factors is zero (null factor law). Solve each factor.",
+              "work": "\\(2x-3=0\\ \\Rightarrow\\ x=\\dfrac{3}{2}\\)\n\\(2x-7=0\\ \\Rightarrow\\ x=\\dfrac{7}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(x=-\\dfrac{3}{2}\\ \\text{or}\\ -\\dfrac{7}{2}\\)): the signs are wrong. If \\(x=-\\dfrac{3}{2}\\), then \\(4\\left(\\dfrac{9}{4}\\right)+30+21=60\\neq0\\).\nC (\\(x=3\\ \\text{or}\\ 7\\)): the factor \\(2x-3\\) was solved as \\(x=3\\): the 2 in front of \\(x\\) was ignored. \\(2x=3\\) gives \\(x=\\dfrac{3}{2}\\).\nD (\\(x=\\dfrac{2}{3}\\ \\text{or}\\ \\dfrac{2}{7}\\)): each equation was solved upside down. \\(2x-3=0\\) gives \\(x=\\dfrac{3}{2}\\), not \\(\\dfrac{2}{3}\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve by factoring",
+              "note": "Find two numbers that multiply to \\(4\\times21=84\\) and add to \\(-20\\), split the middle term, factorise in pairs."
+            }
+          ],
+          "options": [
+            "\\(x=\\dfrac{3}{2}\\ \\text{or}\\ \\dfrac{7}{2}\\)",
+            "\\(x=-\\dfrac{3}{2}\\ \\text{or}\\ -\\dfrac{7}{2}\\)",
+            "\\(x=3\\ \\text{or}\\ 7\\)",
+            "\\(x=\\dfrac{2}{3}\\ \\text{or}\\ \\dfrac{2}{7}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x=\\dfrac{3}{2}\\ \\text{or}\\ \\dfrac{7}{2}\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q10a"
+          }
         }
       ]
     },

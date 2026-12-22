@@ -4317,6 +4317,168 @@
               "work": "\\(3\\log_a 2 + 4(2\\log_a 2) = 3\\log_a 2 + 8\\log_a 2 = 11\\log_a 2\\ (= \\log_a 2048)\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q9ai",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "If \\(\\log_23=1.6\\) and \\(\\log_25=2.3\\) evaluate without using a calculator: \\(\\log_21.8\\)",
+          "hint": "Write 1.8 as a fraction of whole numbers, then split it into numbers whose logarithms you are given (3 and 5). Use the log laws for a quotient and a power.",
+          "steps": [
+            {
+              "explain": "Write the decimal as a fraction, and then as numbers built from 3 and 5, because only \\(\\log_23\\) and \\(\\log_25\\) are known.",
+              "work": "\\(1.8=\\dfrac{18}{10}=\\dfrac{9}{5}=\\dfrac{3^2}{5}\\)"
+            },
+            {
+              "explain": "Put the fraction inside the logarithm.",
+              "work": "\\(\\log_21.8=\\log_2\\dfrac{3^2}{5}\\)"
+            },
+            {
+              "explain": "Quotient law: \\(\\log_2\\dfrac{a}{b}=\\log_2a-\\log_2b\\).",
+              "work": "\\(=\\log_23^2-\\log_25\\)"
+            },
+            {
+              "explain": "Power law: \\(\\log_2a^n=n\\log_2a\\). Bring the 2 to the front.",
+              "work": "\\(=2\\log_23-\\log_25\\)"
+            },
+            {
+              "explain": "Substitute the given values and calculate.",
+              "work": "\\(=2(1.6)-2.3\\)\n\\(=3.2-2.3=0.9\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(-0.7\\)): this is \\(\\log_23-\\log_25=1.6-2.3\\), the log of \\(\\dfrac{3}{5}=0.6\\). The 3 is squared in \\(\\dfrac{9}{5}\\), so it needs a factor of 2.\nC (\\(5.5\\)): the 5 was ADDED: \\(2(1.6)+2.3=5.5\\) is the log of \\(9\\times5=45\\), not of \\(\\dfrac{9}{5}\\).\nD (\\(3.68\\)): the two logs were MULTIPLIED. The log law for a quotient subtracts.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "without using a calculator",
+              "note": "Break 1.8 into \\(\\dfrac{3^2}{5}\\) so the given logs can be used."
+            }
+          ],
+          "options": [
+            "\\(0.9\\)",
+            "\\(-0.7\\)",
+            "\\(5.5\\)",
+            "\\(3.68\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(0.9\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q9ai"
+          }
+        },
+        {
+          "id": "nsbhs2020-y10-q9aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "If \\(\\log_23=1.6\\) and \\(\\log_25=2.3\\) evaluate without using a calculator: \\(\\log_275\\)",
+          "hint": "Factorise 75 into numbers built from 3 and 5. Then use the product law and the power law.",
+          "steps": [
+            {
+              "explain": "Write 75 using only the numbers 3 and 5.",
+              "work": "\\(75=3\\times25=3\\times5^2\\)"
+            },
+            {
+              "explain": "Put this inside the logarithm.",
+              "work": "\\(\\log_275=\\log_2(3\\times5^2)\\)"
+            },
+            {
+              "explain": "Product law: \\(\\log_2(ab)=\\log_2a+\\log_2b\\).",
+              "work": "\\(=\\log_23+\\log_25^2\\)"
+            },
+            {
+              "explain": "Power law: bring the 2 in front of \\(\\log_25\\).",
+              "work": "\\(=\\log_23+2\\log_25\\)"
+            },
+            {
+              "explain": "Substitute the given values.",
+              "work": "\\(=1.6+2(2.3)\\)\n\\(=1.6+4.6=6.2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(3.9\\)): this is \\(\\log_23+\\log_25=\\log_215\\). The factor 5 appears TWICE in 75, so \\(\\log_25\\) is counted twice.\nB (\\(8.5\\)): this treats 75 as \\(3\\times5^3\\): the power was taken as 3. Check: \\(5^2=25\\), and \\(3\\times25=75\\).\nD (\\(5.5\\)): this is \\(2\\log_23+\\log_25=\\log_245\\): the 2 is on the wrong logarithm. It belongs to the 5.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "without using a calculator",
+              "note": "Write 75 as \\(3\\times5^2\\) and use the product and power laws."
+            }
+          ],
+          "options": [
+            "\\(3.9\\)",
+            "\\(8.5\\)",
+            "\\(6.2\\)",
+            "\\(5.5\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(6.2\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q9aii"
+          }
+        },
+        {
+          "id": "nsbhs2020-y10-q9cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Simplify \\(2\\log_{10}2+4\\log_{10}5-2\\log_{10}50\\)",
+          "hint": "Use the power law to move each coefficient up as an exponent: \\(n\\log a=\\log a^n\\). Then use the product and quotient laws to write a single logarithm.",
+          "steps": [
+            {
+              "explain": "Power law: \\(n\\log_{10}a=\\log_{10}a^n\\). Move each coefficient up as a power.",
+              "work": "\\(2\\log_{10}2=\\log_{10}2^2=\\log_{10}4\\)\n\\(4\\log_{10}5=\\log_{10}5^4=\\log_{10}625\\)\n\\(2\\log_{10}50=\\log_{10}50^2=\\log_{10}2500\\)"
+            },
+            {
+              "explain": "Rewrite the expression with these three logarithms.",
+              "work": "\\(\\log_{10}4+\\log_{10}625-\\log_{10}2500\\)"
+            },
+            {
+              "explain": "Addition becomes multiplication, and subtraction becomes division.",
+              "work": "\\(=\\log_{10}\\dfrac{4\\times625}{2500}\\)"
+            },
+            {
+              "explain": "Multiply the top: \\(4\\times625=2500\\).",
+              "work": "\\(=\\log_{10}\\dfrac{2500}{2500}=\\log_{10}1\\)"
+            },
+            {
+              "explain": "Any logarithm of 1 is 0, because \\(10^0=1\\).",
+              "work": "\\(=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\log_{10}2500\\)): the last term was not subtracted: \\(\\log_{10}4+\\log_{10}625=\\log_{10}2500\\). The term \\(-2\\log_{10}50\\) must be included.\nB (\\(\\log_{10}25\\)): the last term was taken as \\(\\log_{10}(2\\times50)=\\log_{10}100\\): but \\(2\\log_{10}50=\\log_{10}50^2=\\log_{10}2500\\), not \\(\\log_{10}100\\).\nC (\\(\\log_{10}\\dfrac{1}{5}\\)): the coefficients 2 and 4 were ignored, giving \\(\\log_{10}\\dfrac{2\\times5}{50}\\). Coefficients become powers.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Move coefficients up as powers, then combine: add logs = multiply, subtract logs = divide."
+            }
+          ],
+          "options": [
+            "\\(\\log_{10}2500\\)",
+            "\\(\\log_{10}25\\)",
+            "\\(\\log_{10}\\dfrac{1}{5}\\)",
+            "\\(0\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(0\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q9cii"
+          }
         }
       ]
     },
@@ -5379,6 +5541,68 @@
               "work": "\\(2 + 4 = 6\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q9bi",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Solve for \\(x\\): \\(\\log_5x=\\dfrac{\\log_564}{\\log_516}\\)",
+          "hint": "The right side is a quotient of two logs with the SAME base. The change-of-base law reads this as a single log of 64 to a different base. Find that value first, then use the definition of a log.",
+          "steps": [
+            {
+              "explain": "The change-of-base law says \\(\\dfrac{\\log_cA}{\\log_cB}=\\log_BA\\). Here the base is 5 for both logs, so the right side is a single logarithm.",
+              "work": "\\(\\dfrac{\\log_564}{\\log_516}=\\log_{16}64\\)"
+            },
+            {
+              "explain": "Let \\(y=\\log_{16}64\\). By the definition of a logarithm, \\(16^y=64\\).",
+              "work": "\\(16^y=64\\)"
+            },
+            {
+              "explain": "Write 16 and 64 as powers of 2 so that the bases match.",
+              "work": "\\((2^4)^y=2^6\\)\n\\(2^{4y}=2^6\\)"
+            },
+            {
+              "explain": "Equal bases mean equal powers.",
+              "work": "\\(4y=6\\)\n\\(y=\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Now the equation is \\(\\log_5x=\\dfrac{3}{2}\\). Use the definition of a logarithm to rewrite it as a power of 5.",
+              "work": "\\(x=5^{\\frac{3}{2}}\\)"
+            },
+            {
+              "explain": "Rewrite the power with a root: \\(5^{\\frac{3}{2}}=5^1\\times5^{\\frac{1}{2}}\\).",
+              "work": "\\(x=5\\sqrt{5}\\approx11.18\\)"
+            },
+            {
+              "explain": "Check: \\(\\log_5\\left(5\\sqrt5\\right)=1+\\dfrac{1}{2}=\\dfrac{3}{2}\\)\\(\\ \\checkmark\\)",
+              "work": "\\(x=5\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(x=4\\)): the quotient of logs was treated like a log of a quotient: \\(\\log_564-\\log_516=\\log_54\\). The expression is a DIVISION of logs, not a subtraction.\nC (\\(x=\\dfrac{3}{2}\\)): this is the value of the right side, \\(\\log_{16}64=\\dfrac{3}{2}\\). It is the value of \\(\\log_5x\\), so \\(x=5^{\\frac{3}{2}}\\).\nD (\\(x=25\\)): the right side was taken as 2: but \\(16^2=256\\neq64\\). The correct value is \\(\\dfrac{3}{2}\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve for",
+              "note": "Quotient of logs with the same base: use the change-of-base law first."
+            }
+          ],
+          "options": [
+            "\\(x=4\\)",
+            "\\(x=5\\sqrt{5}\\)",
+            "\\(x=\\dfrac{3}{2}\\)",
+            "\\(x=25\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(x=5\\sqrt{5}\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q9bi"
+          }
         }
       ]
     },

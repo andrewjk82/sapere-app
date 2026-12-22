@@ -4563,6 +4563,68 @@
             "school": "Northern Beaches Christian School",
             "number": "Q1"
           }
+        },
+        {
+          "id": "nsbhs2020-y10-q10d",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "If \\(\\dfrac{8^{m-n}\\times14^{m+n}}{21^{m+n}\\times3^{m-2n}}=a^p\\) find the values of \\(a\\) and \\(p\\).",
+          "hint": "Write every base as a product of the primes 2, 3 and 7. Then use the index laws to collect the powers of 2, 3 and 7 separately. The 7s should cancel.",
+          "steps": [
+            {
+              "explain": "Write each base using prime numbers: \\(8=2^3\\), \\(14=2\\times7\\), \\(21=3\\times7\\).",
+              "work": "\\(8^{m-n}=(2^3)^{m-n}=2^{3m-3n}\\)\n\\(14^{m+n}=2^{m+n}\\times7^{m+n}\\)\n\\(21^{m+n}=3^{m+n}\\times7^{m+n}\\)"
+            },
+            {
+              "explain": "Put these into the fraction.",
+              "work": "\\(\\dfrac{2^{3m-3n}\\times2^{m+n}\\times7^{m+n}}{3^{m+n}\\times7^{m+n}\\times3^{m-2n}}\\)"
+            },
+            {
+              "explain": "Powers of 7 are the same on the top and the bottom, so they cancel.",
+              "work": "\\(\\dfrac{2^{3m-3n}\\times2^{m+n}}{3^{m+n}\\times3^{m-2n}}\\)"
+            },
+            {
+              "explain": "Multiplying with the same base: ADD the indices.",
+              "work": "\\(2^{(3m-3n)+(m+n)}=2^{4m-2n}\\)\n\\(3^{(m+n)+(m-2n)}=3^{2m-n}\\)"
+            },
+            {
+              "explain": "Now the fraction is \\(\\dfrac{2^{4m-2n}}{3^{2m-n}}\\). Notice that \\(4m-2n=2(2m-n)\\), so write the power of 2 as a power of 2 squared.",
+              "work": "\\(2^{4m-2n}=2^{2(2m-n)}=(2^2)^{2m-n}=4^{2m-n}\\)"
+            },
+            {
+              "explain": "Both powers have the same index \\(2m-n\\), so combine: \\(\\dfrac{A^k}{B^k}=\\left(\\dfrac{A}{B}\\right)^k\\).",
+              "work": "\\(\\dfrac{4^{2m-n}}{3^{2m-n}}=\\left(\\dfrac{4}{3}\\right)^{2m-n}\\)"
+            },
+            {
+              "explain": "Compare with \\(a^p\\).",
+              "work": "\\(a=\\dfrac{4}{3},\\quad p=2m-n\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(a=\\dfrac{2}{3},\\ p=2m-n\\)): the 2 and 3 were left as bases: \\(\\dfrac{2^{4m-2n}}{3^{2m-n}}\\) is only equal to \\(\\left(\\dfrac{2}{3}\\right)^{2m-n}\\) if the power of 2 were \\(2m-n\\). It is \\(4m-2n=2(2m-n)\\), so the base is \\(2^2=4\\).\nB (\\(a=\\dfrac{4}{3},\\ p=2m+n\\)): a sign slip in the index. The index of the bottom is \\((m+n)+(m-2n)=2m-n\\), not \\(2m+n\\).\nC (\\(a=\\dfrac{4}{3},\\ p=m-n\\)): the index was taken as \\(m-n\\), but adding the indices gives \\(2m-n\\).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "find the values of",
+              "note": "Break every base into primes (2, 3, 7); the 7s cancel, and \\(2^{4m-2n}=4^{2m-n}\\)."
+            }
+          ],
+          "options": [
+            "\\(a=\\dfrac{2}{3},\\ p=2m-n\\)",
+            "\\(a=\\dfrac{4}{3},\\ p=2m+n\\)",
+            "\\(a=\\dfrac{4}{3},\\ p=m-n\\)",
+            "\\(a=\\dfrac{4}{3},\\ p=2m-n\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(a=\\dfrac{4}{3},\\ p=2m-n\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q10d"
+          }
         }
       ]
     },
@@ -7823,6 +7885,52 @@
             "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
             "school": "Northern Beaches Christian School",
             "number": "Q31c"
+          }
+        },
+        {
+          "id": "nsbhs2020-y10-q10c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "If \\(5^x=1000\\), evaluate \\(5^{x-3}\\).",
+          "hint": "You cannot find \\(x\\) nicely, so do not try. Use an index law to split \\(5^{x-3}\\) into a part containing \\(5^x\\).",
+          "steps": [
+            {
+              "explain": "Index law: \\(a^{m-n}=\\dfrac{a^m}{a^n}\\). Split the power of \\(x-3\\).",
+              "work": "\\(5^{x-3}=\\dfrac{5^x}{5^3}\\)"
+            },
+            {
+              "explain": "Substitute the given value \\(5^x=1000\\) and work out \\(5^3\\).",
+              "work": "\\(=\\dfrac{1000}{5^3}=\\dfrac{1000}{125}\\)"
+            },
+            {
+              "explain": "Divide: \\(125\\times8=1000\\).",
+              "work": "\\(=8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(997\\)): the 3 was subtracted from 1000. The 3 is in the INDEX, so it means dividing by \\(5^3\\).\nC (\\(200\\)): 1000 was divided by 5 only. A power of 3 means dividing by \\(5^3=125\\).\nD (\\(\\dfrac{1000}{3}\\)): 1000 was divided by 3. The index \\(-3\\) means dividing by \\(5^3\\), not by 3.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Do NOT solve for \\(x\\): split \\(5^{x-3}=\\dfrac{5^x}{5^3}\\) and substitute."
+            }
+          ],
+          "options": [
+            "\\(997\\)",
+            "\\(8\\)",
+            "\\(200\\)",
+            "\\(\\dfrac{1000}{3}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(8\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q10c"
           }
         }
       ]

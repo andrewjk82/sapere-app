@@ -4490,6 +4490,155 @@
               "work": "\\(\\bar{x}_B = 12,\\ \\sigma_B = \\sqrt{17.2} \\approx 4.15 \\implies x_B = 12 + 1(4.15) = 16.15 \\approx 16\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q8a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The table shows the mean and standard deviation of the class marks in Mathematics and English, and Chris’ mark in each.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 88\" width=\"100%\" height=\"auto\" style=\"max-width:414px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"2\" y=\"2\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"2\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"172\" y=\"2\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard Deviation</text><rect x=\"312\" y=\"2\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Chris’ Mark</text><rect x=\"2\" y=\"30\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mathematics</text><rect x=\"102\" y=\"30\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">61</text><rect x=\"172\" y=\"30\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">12</text><rect x=\"312\" y=\"30\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">83</text><rect x=\"2\" y=\"58\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">English</text><rect x=\"102\" y=\"58\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">72</text><rect x=\"172\" y=\"58\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">5</text><rect x=\"312\" y=\"58\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">83</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "nsbhs2020-y10-q8a-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Using the table above, calculate Chris’ z-scores for both English and Mathematics.",
+              "hint": "A z-score tells you how many standard deviations a mark is above (or below) the mean: \\(z=\\dfrac{x-\\mu}{\\sigma}\\). Do it once for each subject.",
+              "steps": [
+                {
+                  "explain": "Write the z-score formula. \\(x\\) is Chris' mark, \\(\\mu\\) the mean and \\(\\sigma\\) the standard deviation.",
+                  "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)"
+                },
+                {
+                  "explain": "Mathematics: \\(x=83,\\ \\mu=61,\\ \\sigma=12\\).",
+                  "work": "\\(z=\\dfrac{83-61}{12}=\\dfrac{22}{12}=1.83\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 88\" width=\"100%\" height=\"auto\" style=\"max-width:414px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"2\" y=\"2\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"2\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"172\" y=\"2\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard Deviation</text><rect x=\"312\" y=\"2\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Chris’ Mark</text><rect x=\"2\" y=\"30\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mathematics</text><rect x=\"102\" y=\"30\" width=\"70\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">61</text><rect x=\"172\" y=\"30\" width=\"140\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">12</text><rect x=\"312\" y=\"30\" width=\"100\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">83</text><rect x=\"2\" y=\"58\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">English</text><rect x=\"102\" y=\"58\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">72</text><rect x=\"172\" y=\"58\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">5</text><rect x=\"312\" y=\"58\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">83</text></svg>"
+                  }
+                },
+                {
+                  "explain": "English: \\(x=83,\\ \\mu=72,\\ \\sigma=5\\).",
+                  "work": "\\(z=\\dfrac{83-72}{5}=\\dfrac{11}{5}=2.2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 88\" width=\"100%\" height=\"auto\" style=\"max-width:414px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"2\" y=\"2\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"2\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"172\" y=\"2\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard Deviation</text><rect x=\"312\" y=\"2\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"20.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Chris’ Mark</text><rect x=\"2\" y=\"30\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mathematics</text><rect x=\"102\" y=\"30\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">61</text><rect x=\"172\" y=\"30\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">12</text><rect x=\"312\" y=\"30\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">83</text><rect x=\"2\" y=\"58\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">English</text><rect x=\"102\" y=\"58\" width=\"70\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">72</text><rect x=\"172\" y=\"58\" width=\"140\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">5</text><rect x=\"312\" y=\"58\" width=\"100\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"362.0\" y=\"76.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">83</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Both z-scores are positive, because 83 is above both class means.",
+                  "work": "\\(z_{\\text{Maths}}\\approx1.83,\\quad z_{\\text{English}}=2.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(\\text{Maths }22,\\ \\text{English }11\\)): the mark minus the mean was NOT divided by the standard deviation (22 and 11).\nC (\\(\\text{Maths }0.55,\\ \\text{English }0.45\\)): the fraction was upside down: \\(\\dfrac{12}{22}\\) instead of \\(\\dfrac{22}{12}\\).\nD (\\(\\text{Maths }6.9,\\ \\text{English }16.6\\)): the mean was not subtracted: \\(\\dfrac{83}{12}\\) and \\(\\dfrac{83}{5}\\).\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "z-scores",
+                  "note": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\): mark minus mean, divided by the standard deviation."
+                }
+              ],
+              "options": [
+                "\\(\\text{Maths }1.83,\\ \\text{English }2.2\\)",
+                "\\(\\text{Maths }22,\\ \\text{English }11\\)",
+                "\\(\\text{Maths }0.55,\\ \\text{English }0.45\\)",
+                "\\(\\text{Maths }6.9,\\ \\text{English }16.6\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\text{Maths }1.83,\\ \\text{English }2.2\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q8a-ii",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "It said in the report that Chris performed better in English than Mathematics. Chris could not understand this statement. Explain it to him.",
+              "hint": "Chris got 83 in both. Think about how well the rest of the class did in each subject. What does the z-score measure?",
+              "steps": [
+                {
+                  "explain": "Chris's marks are the same (83 in each subject), so the raw marks cannot show which subject he did better in. We compare how far each mark is above the class AVERAGE, measured in standard deviations: the z-score.",
+                  "work": "\\(z_{\\text{Maths}}=1.83,\\quad z_{\\text{English}}=2.2\\)"
+                },
+                {
+                  "explain": "The English class mean (72) is higher than the Mathematics mean (61), but the English standard deviation is much smaller (5 compared with 12). The English marks are bunched closely around their mean, so a mark well above the mean stands out more.",
+                  "work": "\\(\\text{English: mean }72,\\ \\text{SD }5\\)\n\\(\\text{Maths: mean }61,\\ \\text{SD }12\\)"
+                },
+                {
+                  "explain": "Chris' English mark is 2.2 standard deviations above the mean, a higher position than 1.83 standard deviations for Mathematics. Only a few students would score as high as he did in English, so relative to the class he performed better in English.",
+                  "work": "\\(2.2>1.83\\ \\Rightarrow\\ \\text{better relative to the class in English}\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Compare z-scores, not marks: a higher z-score means further above the class mean in standard-deviation units."
+                }
+              ],
+              "answer": "Although Chris scored 83 in both subjects, his z-score in English (\\(2.2\\)) is higher than in Mathematics (\\(1.83\\)). The English marks of the class were more closely bunched (a small standard deviation of 5) around a lower mean (72), so 83 is 2.2 standard deviations above the English mean but only 1.83 above the Mathematics mean. Compared with his classmates, he did better in English.",
+              "solution": "Although Chris scored 83 in both subjects, his z-score in English (\\(2.2\\)) is higher than in Mathematics (\\(1.83\\)). The English marks of the class were more closely bunched (a small standard deviation of 5) around a lower mean (72), so 83 is 2.2 standard deviations above the English mean but only 1.83 above the Mathematics mean. Compared with his classmates, he did better in English.",
+              "manual": true
+            },
+            {
+              "id": "nsbhs2020-y10-q8a-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What should be the minimum marks in Mathematics that Chris should get, so that his performance in Mathematics is better than in English?",
+              "hint": "To be better in Mathematics his z-score there must be bigger than his English z-score (2.2). Solve \\(\\dfrac{x-61}{12}>2.2\\) and then think about whole marks.",
+              "steps": [
+                {
+                  "explain": "His performance is 'better' in Mathematics when the Mathematics z-score is greater than the English z-score of 2.2.",
+                  "work": "\\(z_{\\text{Maths}}>2.2\\)"
+                },
+                {
+                  "explain": "Write the z-score for a Mathematics mark \\(x\\) and set up the inequality.",
+                  "work": "\\(\\dfrac{x-61}{12}>2.2\\)"
+                },
+                {
+                  "explain": "Multiply both sides by 12 (a positive number, so the inequality sign stays the same).",
+                  "work": "\\(x-61>26.4\\)"
+                },
+                {
+                  "explain": "Add 61 to both sides.",
+                  "work": "\\(x>87.4\\)"
+                },
+                {
+                  "explain": "Marks are whole numbers. 87 is below 87.4, so it is not enough: \\(z=\\dfrac{87-61}{12}=2.17<2.2\\). The smallest whole mark above 87.4 is 88.",
+                  "work": "\\(z=\\dfrac{88-61}{12}=2.25>2.2\\ \\checkmark\\)\n\\(\\text{minimum mark}=88\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(87\\)): 87 gives a z-score of \\(2.17\\), which is still lower than 2.2. Marks must be higher than 87.4.\nC (\\(83\\)): 83 is the mark he already has, which gives \\(z=1.83\\), lower than English.\nD (\\(84\\)): 84 gives \\(z=\\dfrac{23}{12}=1.92\\), still less than 2.2. He needs more than 87.4.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "minimum marks in Mathematics",
+                  "note": "Solve \\(\\dfrac{x-61}{12}>2.2\\) to get \\(x>87.4\\), then round UP to a whole mark."
+                }
+              ],
+              "options": [
+                "\\(87\\)",
+                "\\(88\\)",
+                "\\(83\\)",
+                "\\(84\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(88\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q8a"
+          }
         }
       ]
     },
@@ -9214,6 +9363,68 @@
               "work": "\\(\\sigma = \\sqrt{\\dfrac{16 + 9 + 9 + 9 + 1 + 1 + 9 + 25 + 25}{9}} = \\sqrt{\\dfrac{104}{9}} \\approx 3.399 \\approx 3.40\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q8b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The petrol price, in cents per litre, is recorded eight days at two petrol stations in one suburb.\n\nMobil: \\(93.9\\quad97.9\\quad92.4\\quad93.9\\quad98.5\\quad92.3\\quad97.9\\quad99.9\\)\n\nAmpol: \\(95.9\\quad94.9\\quad96.9\\quad93.9\\quad97.9\\quad93.5\\quad96.9\\quad98.9\\)\n\nAt which petrol station is the price of petrol more consistent? Explain.",
+          "hint": "'Consistent' means the prices do not vary much. Which measure tells you how spread out data are? Use the statistics mode on your calculator for each station.",
+          "steps": [
+            {
+              "explain": "Consistency means how much the prices vary. The measure of spread that uses every value is the standard deviation: the smaller it is, the more consistent the prices.",
+              "work": "smaller standard deviation = more consistent"
+            },
+            {
+              "explain": "Enter the 8 Mobil prices into the calculator's statistics mode.",
+              "work": "\\(\\text{Mobil mean}=\\dfrac{93.9+97.9+92.4+93.9+98.5+92.3+97.9+99.9}{8}=\\dfrac{766.7}{8}=95.84\\)"
+            },
+            {
+              "explain": "Read the standard deviation (population, key \\(\\sigma_x\\)) for Mobil.",
+              "work": "\\(\\sigma_{\\text{Mobil}}\\approx2.83\\)"
+            },
+            {
+              "explain": "Enter the 8 Ampol prices.",
+              "work": "\\(\\text{Ampol mean}=\\dfrac{95.9+94.9+96.9+93.9+97.9+93.5+96.9+98.9}{8}=\\dfrac{768.8}{8}=96.1\\)"
+            },
+            {
+              "explain": "Read the standard deviation for Ampol.",
+              "work": "\\(\\sigma_{\\text{Ampol}}\\approx1.78\\)"
+            },
+            {
+              "explain": "Compare. The means are almost the same (95.84 and 96.10), so the means cannot decide it. The standard deviations can.",
+              "work": "\\(1.78<2.83\\)"
+            },
+            {
+              "explain": "Ampol's prices are closer together, so Ampol is more consistent. (The sample standard deviation gives \\(1.91<3.02\\), the same conclusion.)",
+              "work": "\\(\\text{Ampol is more consistent}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\text{Mobil: its mean price is lower}\\)): the mean price measures how expensive the petrol is, not how much the price varies. Mobil's mean is lower, but its standard deviation (2.83) is larger.\nB (\\(\\text{Ampol: its mean price is higher}\\)): the mean price is not a measure of consistency, and a higher mean does not make it more consistent.\nC (\\(\\text{Equal: the two means are almost the same}\\)): the means are close, but consistency depends on the SPREAD. The standard deviations differ (1.78 and 2.83).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "more consistent",
+              "note": "More consistent = smaller standard deviation. Compare SDs, not means."
+            }
+          ],
+          "options": [
+            "\\(\\text{Mobil: its mean price is lower}\\)",
+            "\\(\\text{Ampol: its mean price is higher}\\)",
+            "\\(\\text{Equal: the two means are almost the same}\\)",
+            "\\(\\text{Ampol: its standard deviation (about 1.8) is smaller than Mobil's (about 2.8)}\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(\\text{Ampol: its standard deviation (about 1.8) is smaller than Mobil's (about 2.8)}\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q8b"
+          }
         }
       ]
     },

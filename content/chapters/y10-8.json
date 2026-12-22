@@ -4707,6 +4707,132 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 300 174\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:290px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><polygon points=\"45,140 255,140 255,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"140\" x2=\"135\" y2=\"95.4\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"125\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"245\" y=\"130\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"90\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">9</text><text x=\"195\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\">12</text><text x=\"144\" y=\"122\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">6</text><text x=\"266\" y=\"92\" font-size=\"13\" font-style=\"italic\" font-weight=\"500\" fill=\"#1e293b\">x</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs2020-y10-q7a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "ABC is an isosceles triangle with \\(\\angle BCA=\\angle BAC=72^\\circ\\). And sides \\(AB=BC=1\\) unit.\n\nCD bisects \\(\\angle BCA\\) and \\(AC=x\\) units.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"219.8,91.3 40.0,265.0 287.6,230.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"151.1\" y1=\"157.7\" x2=\"287.6\" y2=\"230.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"219.8\" cy=\"91.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"40.0\" cy=\"265.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"287.6\" cy=\"230.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.1\" cy=\"157.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"219.8\" y=\"81.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"30.0\" y=\"273.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"297.6\" y=\"236.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"139.1\" y=\"159.7\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text><text x=\"229.8\" y=\"127.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "nsbhs2020-y10-q7a-i",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Show that \\(\\triangle ABC\\) is similar to \\(\\triangle DCA\\).",
+              "hint": "Find the angles of both triangles. You know \\(\\angle BAC=72^\\circ\\), and the angle sum of ABC gives you the third angle. Then find two angles that match.",
+              "steps": [
+                {
+                  "explain": "Find the third angle of \\(\\triangle ABC\\). The angles of a triangle add to \\(180^\\circ\\), and \\(\\angle BCA=\\angle BAC=72^\\circ\\).",
+                  "work": "\\(\\angle ABC=180^\\circ-72^\\circ-72^\\circ=36^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"219.8,91.3 40.0,265.0 287.6,230.2\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"219.8,91.3 40.0,265.0 287.6,230.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"151.1\" y1=\"157.7\" x2=\"287.6\" y2=\"230.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"219.8\" cy=\"91.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"40.0\" cy=\"265.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"287.6\" cy=\"230.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.1\" cy=\"157.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"219.8\" y=\"81.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"30.0\" y=\"273.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"297.6\" y=\"236.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"139.1\" y=\"159.7\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text><text x=\"229.8\" y=\"127.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text><path d=\"M40.0,265.0 L79.6,259.4 A40,40 0 0 0 68.8,237.2 Z\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M79.6,259.4 A40,40 0 0 0 68.8,237.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"102.0\" y=\"253.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M287.6,230.2 L255.8,213.3 A36,36 0 0 1 271.8,197.9 Z\" fill=\"#dcfce7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M255.8,213.3 A36,36 0 0 1 271.8,197.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"225.6\" y=\"200.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M274.4,203.2 A30,30 0 0 0 257.9,234.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"241.6\" y=\"224.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find an angle of \\(\\triangle DCA\\). CD bisects \\(\\angle BCA\\), so it cuts the angle of \\(72^\\circ\\) into two equal parts.",
+                  "work": "\\(\\angle DCA=\\dfrac{72^\\circ}{2}=36^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"151.1,157.7 287.6,230.2 219.8,91.3\" fill=\"#dcfce7\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"219.8,91.3 40.0,265.0 287.6,230.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"151.1\" y1=\"157.7\" x2=\"287.6\" y2=\"230.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"219.8\" cy=\"91.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"40.0\" cy=\"265.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"287.6\" cy=\"230.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.1\" cy=\"157.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"219.8\" y=\"81.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"30.0\" y=\"273.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"297.6\" y=\"236.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"139.1\" y=\"159.7\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text><text x=\"229.8\" y=\"127.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text><path d=\"M40.0,265.0 L79.6,259.4 A40,40 0 0 0 68.8,237.2 Z\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M79.6,259.4 A40,40 0 0 0 68.8,237.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"102.0\" y=\"253.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M287.6,230.2 L255.8,213.3 A36,36 0 0 1 271.8,197.9 Z\" fill=\"#dcfce7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M255.8,213.3 A36,36 0 0 1 271.8,197.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"225.6\" y=\"200.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M274.4,203.2 A30,30 0 0 0 257.9,234.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"241.6\" y=\"224.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Compare the first pair of angles. \\(\\angle ABC\\) in the first triangle and \\(\\angle DCA\\) in the second.",
+                  "work": "\\(\\angle ABC=36^\\circ=\\angle DCA\\)"
+                },
+                {
+                  "explain": "The angle at A is shared by both triangles (\\(\\angle BAC\\) and \\(\\angle DAC\\) are the same angle because D lies on AB). This gives a second pair of equal angles.",
+                  "work": "\\(\\angle BAC=72^\\circ=\\angle DAC\\)"
+                },
+                {
+                  "explain": "Two pairs of equal angles are enough: the third pair must also be equal (both are \\(72^\\circ\\)). By the AA test, the triangles are similar. Write the vertices in matching order.",
+                  "work": "\\(\\triangle ABC\\sim\\triangle DCA\\quad(\\text{AA})\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "AA test: two pairs of equal angles prove similar triangles; write the vertices in matching order."
+                }
+              ],
+              "answer": "In \\(\\triangle ABC\\): \\(\\angle ABC=36^\\circ\\), \\(\\angle BAC=72^\\circ\\). In \\(\\triangle DCA\\): \\(\\angle DCA=36^\\circ\\) (CD bisects \\(\\angle BCA\\)) and \\(\\angle CAD=72^\\circ\\) (common angle). Two pairs of equal angles, so \\(\\triangle ABC\\sim\\triangle DCA\\) (AA).",
+              "solution": "In \\(\\triangle ABC\\): \\(\\angle ABC=36^\\circ\\), \\(\\angle BAC=72^\\circ\\). In \\(\\triangle DCA\\): \\(\\angle DCA=36^\\circ\\) (CD bisects \\(\\angle BCA\\)) and \\(\\angle CAD=72^\\circ\\) (common angle). Two pairs of equal angles, so \\(\\triangle ABC\\sim\\triangle DCA\\) (AA).",
+              "manual": true
+            },
+            {
+              "id": "nsbhs2020-y10-q7a-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "By using part (i), find the value of \\(x\\), giving your answer in exact form.",
+              "hint": "Triangle DCA is isosceles, and so is triangle DBC. Find BD and AD in terms of \\(x\\). Then write the ratio of corresponding sides in the similar triangles ABC and DCA.",
+              "steps": [
+                {
+                  "explain": "In \\(\\triangle DCA\\): \\(\\angle CDA=180^\\circ-36^\\circ-72^\\circ=72^\\circ\\), the same as \\(\\angle CAD\\). Equal angles mean equal opposite sides, so \\(CD=CA=x\\).",
+                  "work": "\\(CD=CA=x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"151.1,157.7 287.6,230.2 219.8,91.3\" fill=\"#dcfce7\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"219.8,91.3 40.0,265.0 287.6,230.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"151.1\" y1=\"157.7\" x2=\"287.6\" y2=\"230.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"219.8\" cy=\"91.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"40.0\" cy=\"265.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"287.6\" cy=\"230.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.1\" cy=\"157.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"219.8\" y=\"81.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"30.0\" y=\"273.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"297.6\" y=\"236.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"139.1\" y=\"159.7\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text><text x=\"229.8\" y=\"127.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text><path d=\"M40.0,265.0 L79.6,259.4 A40,40 0 0 0 68.8,237.2 Z\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M79.6,259.4 A40,40 0 0 0 68.8,237.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"102.0\" y=\"253.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M287.6,230.2 L255.8,213.3 A36,36 0 0 1 271.8,197.9 Z\" fill=\"#dcfce7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M255.8,213.3 A36,36 0 0 1 271.8,197.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"225.6\" y=\"200.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M274.4,203.2 A30,30 0 0 0 257.9,234.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"241.6\" y=\"224.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "In \\(\\triangle DBC\\): \\(\\angle DBC=36^\\circ=\\angle DCB\\). Equal angles mean equal sides, so \\(BD=CD=x\\).",
+                  "work": "\\(BD=x\\)"
+                },
+                {
+                  "explain": "D lies on AB, and \\(AB=1\\), so find AD by subtraction.",
+                  "work": "\\(AD=AB-BD=1-x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"219.8,91.3 40.0,265.0 287.6,230.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"151.1\" y1=\"157.7\" x2=\"287.6\" y2=\"230.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"219.8\" cy=\"91.3\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"40.0\" cy=\"265.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"287.6\" cy=\"230.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"151.1\" cy=\"157.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"219.8\" y=\"81.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><text x=\"30.0\" y=\"273.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><text x=\"297.6\" y=\"236.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"139.1\" y=\"159.7\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text><text x=\"229.8\" y=\"127.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text><path d=\"M40.0,265.0 L79.6,259.4 A40,40 0 0 0 68.8,237.2 Z\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M79.6,259.4 A40,40 0 0 0 68.8,237.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"102.0\" y=\"253.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M287.6,230.2 L255.8,213.3 A36,36 0 0 1 271.8,197.9 Z\" fill=\"#dcfce7\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M255.8,213.3 A36,36 0 0 1 271.8,197.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"225.6\" y=\"200.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">36°</text><path d=\"M274.4,203.2 A30,30 0 0 0 257.9,234.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"241.6\" y=\"224.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">72°</text><text x=\"85.6\" y=\"225.3\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"173.5\" y=\"120.5\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">1 − x</text><text x=\"265.7\" y=\"160.8\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"219.4\" y=\"183.9\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the similar triangles \\(\\triangle ABC\\sim\\triangle DCA\\). Matching sides: \\(BC\\leftrightarrow CA\\) and \\(CA\\leftrightarrow AD\\). The ratios are equal.",
+                  "work": "\\(\\dfrac{BC}{CA}=\\dfrac{CA}{AD}\\)\n\\(\\dfrac{1}{x}=\\dfrac{x}{1-x}\\)"
+                },
+                {
+                  "explain": "Cross-multiply, then rearrange to a quadratic equation.",
+                  "work": "\\(1-x=x^2\\)\n\\(x^2+x-1=0\\)"
+                },
+                {
+                  "explain": "Use the quadratic formula with \\(a=1,\\ b=1,\\ c=-1\\).",
+                  "work": "\\(x=\\dfrac{-1\\pm\\sqrt{1^2-4(1)(-1)}}{2}=\\dfrac{-1\\pm\\sqrt5}{2}\\)"
+                },
+                {
+                  "explain": "A length must be positive, so reject the negative root \\(\\dfrac{-1-\\sqrt5}{2}\\).",
+                  "work": "\\(x=\\dfrac{\\sqrt5-1}{2}\\approx0.618\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(x=\\dfrac{1+\\sqrt5}{2}\\)): the quadratic was set up as \\(x^2-x-1=0\\) (a sign error). The correct equation from \\(1-x=x^2\\) is \\(x^2+x-1=0\\).\nC (\\(x=\\dfrac{-1-\\sqrt5}{2}\\)): this is the NEGATIVE root of the equation. A length cannot be negative, so it must be rejected.\nD (\\(x=\\dfrac{3-\\sqrt5}{2}\\)): this is \\(1-x=AD\\), not \\(x=AC\\). It is the length of the other part of AB.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "find the value of",
+                  "note": "Similar triangles give \\(\\dfrac{BC}{CA}=\\dfrac{CA}{AD}\\); find the sides in terms of \\(x\\) first."
+                }
+              ],
+              "options": [
+                "\\(x=\\dfrac{1+\\sqrt5}{2}\\)",
+                "\\(x=\\dfrac{\\sqrt5-1}{2}\\)",
+                "\\(x=\\dfrac{-1-\\sqrt5}{2}\\)",
+                "\\(x=\\dfrac{3-\\sqrt5}{2}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(x=\\dfrac{\\sqrt5-1}{2}\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q7a"
+          }
         }
       ]
     },

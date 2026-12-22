@@ -5245,6 +5245,311 @@
             "school": "Northern Beaches Christian School",
             "number": "Q30b"
           }
+        },
+        {
+          "id": "nsbhs2020-y10-q5a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The diagram shows the points \\(A(-2,0)\\), \\(B(1,4)\\) and the point C lies on the x-axis.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"338.0\" y=\"214.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "nsbhs2020-y10-q5a-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the gradient of AB",
+              "hint": "Gradient = rise over run. Subtract the coordinates of A from the coordinates of B in the same order for y and for x.",
+              "steps": [
+                {
+                  "explain": "Read the coordinates: \\(A(-2,0)\\) and \\(B(1,4)\\). Use \\(m=\\dfrac{y_2-y_1}{x_2-x_1}\\) with B as the second point.",
+                  "work": "\\((x_1,y_1)=(-2,0)\\)\n\\((x_2,y_2)=(1,4)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"28.0\" y1=\"222.0\" x2=\"136.0\" y2=\"222.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"222.0\" x2=\"136.0\" y2=\"78.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">run = 3</text><text x=\"144.0\" y=\"154.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">rise = 4</text><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"338.0\" y=\"214.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Rise (change in y) and run (change in x). Be careful with the double negative in the run.",
+                  "work": "\\(\\text{rise}=4-0=4\\)\n\\(\\text{run}=1-(-2)=3\\)"
+                },
+                {
+                  "explain": "Divide the rise by the run. The gradient is positive, which matches the line going UP from left to right.",
+                  "work": "\\(m_{AB}=\\dfrac{4}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{3}{4}\\)): rise and run are swapped: the gradient is rise over run \\(\\dfrac{4}{3}\\), not run over rise.\nB (\\(-\\dfrac{4}{3}\\)): the line goes UP from left to right, so the gradient is positive.\nC (\\(4\\)): the run was taken as 1 (the x-coordinate of B only). The run is \\(1-(-2)=3\\).\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "gradient of AB",
+                  "note": "Gradient = rise \\(\\div\\) run; \\(1-(-2)=3\\), not \\(-1\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{3}{4}\\)",
+                "\\(-\\dfrac{4}{3}\\)",
+                "\\(4\\)",
+                "\\(\\dfrac{4}{3}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\dfrac{4}{3}\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q5a-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the equation of the line AB",
+              "hint": "Use the point-gradient form with the gradient from part (i) and one of the points. Clear the fraction, then move everything to one side.",
+              "steps": [
+                {
+                  "explain": "Use the point-gradient form \\(y-y_1=m(x-x_1)\\) with \\(m=\\dfrac{4}{3}\\) and point \\(A(-2,0)\\).",
+                  "work": "\\(y-0=\\dfrac{4}{3}(x-(-2))\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"338.0\" y=\"214.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify the brackets. \\(x-(-2)=x+2\\).",
+                  "work": "\\(y=\\dfrac{4}{3}(x+2)\\)"
+                },
+                {
+                  "explain": "Multiply both sides by 3 to clear the fraction.",
+                  "work": "\\(3y=4(x+2)\\)\n\\(3y=4x+8\\)"
+                },
+                {
+                  "explain": "Move everything to the left, keeping the \\(x\\) term positive: subtract \\(3y\\) from both sides.",
+                  "work": "\\(0=4x-3y+8\\)\n\\(4x-3y+8=0\\)"
+                },
+                {
+                  "explain": "Check with both points: A gives \\(4(-2)-3(0)+8=0\\) and B gives \\(4(1)-3(4)+8=4-12+8=0\\)\\(\\ \\checkmark\\)",
+                  "work": "\\(4x-3y+8=0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(4x-3y-8=0\\)): the constant has the wrong sign. At A, \\(4(-2)-0-8=-16\\neq0\\).\nC (\\(3x-4y+8=0\\)): the gradient was inverted: \\(3x-4y+8=0\\) has gradient \\(\\dfrac{3}{4}\\).\nD (\\(4x+3y+8=0\\)): the sign of the \\(y\\) term is wrong: \\(4x+3y+8=0\\) has a negative gradient, but the line AB rises.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "equation of the line AB",
+                  "note": "Point-gradient form, then clear fractions: the answer must pass through BOTH A and B."
+                }
+              ],
+              "options": [
+                "\\(4x-3y+8=0\\)",
+                "\\(4x-3y-8=0\\)",
+                "\\(3x-4y+8=0\\)",
+                "\\(4x+3y+8=0\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(4x-3y+8=0\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q5a-iii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "BC is perpendicular to AB. Find the gradient of BC.",
+              "hint": "For perpendicular lines \\(m_1\\times m_2=-1\\). Flip the fraction and change the sign.",
+              "steps": [
+                {
+                  "explain": "Perpendicular lines have gradients whose product is \\(-1\\): \\(m_{AB}\\times m_{BC}=-1\\).",
+                  "work": "\\(\\dfrac{4}{3}\\times m_{BC}=-1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"136.0,78.0 129.4,86.8 138.2,93.4 144.8,84.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"338.0\" y=\"214.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for \\(m_{BC}\\): multiply both sides by \\(\\dfrac{3}{4}\\) (the reciprocal).",
+                  "work": "\\(m_{BC}=-1\\times\\dfrac{3}{4}=-\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "Check: the product of the gradients is \\(\\dfrac{4}{3}\\times\\left(-\\dfrac{3}{4}\\right)=-1\\)\\(\\ \\checkmark\\)",
+                  "work": "\\(m_{BC}=-\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{3}{4}\\)): the sign was not changed. This is the reciprocal \\(\\dfrac{3}{4}\\) of AB's gradient with the wrong sign, and \\(\\dfrac{4}{3}\\times\\dfrac{3}{4}=1\\), not \\(-1\\).\nB (\\(-\\dfrac{4}{3}\\)): the sign was changed but the fraction was not flipped: this is the NEGATIVE of AB's gradient, which gives a product of \\(-\\dfrac{16}{9}\\).\nD (\\(\\dfrac{4}{3}\\)): this is the gradient of AB itself (parallel to AB, not perpendicular).\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Perpendicular: flip the fraction AND change the sign."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{3}{4}\\)",
+                "\\(-\\dfrac{4}{3}\\)",
+                "\\(-\\dfrac{3}{4}\\)",
+                "\\(\\dfrac{4}{3}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(-\\dfrac{3}{4}\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q5a-iv",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the equation of the line BC",
+              "hint": "Use the gradient of BC from part (iii) and the point B. Multiply to clear the fraction, then collect everything on the left.",
+              "steps": [
+                {
+                  "explain": "Use the point-gradient form with \\(m=-\\dfrac{3}{4}\\) and point \\(B(1,4)\\).",
+                  "work": "\\(y-4=-\\dfrac{3}{4}(x-1)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"338.0\" y=\"214.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply both sides by 4 to clear the fraction.",
+                  "work": "\\(4(y-4)=-3(x-1)\\)\n\\(4y-16=-3x+3\\)"
+                },
+                {
+                  "explain": "Move the \\(x\\) term and the constant to the left. Add \\(3x\\) and subtract 3 from both sides.",
+                  "work": "\\(3x+4y-16-3=0\\)\n\\(3x+4y-19=0\\)"
+                },
+                {
+                  "explain": "Check with B: \\(3(1)+4(4)-19=3+16-19=0\\)\\(\\ \\checkmark\\)",
+                  "work": "\\(3x+4y-19=0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(3x-4y+13=0\\)): this line has gradient \\(+\\dfrac{3}{4}\\) - the sign of the gradient was lost, so it is not perpendicular to AB.\nC (\\(4x+3y-16=0\\)): this has gradient \\(-\\dfrac{4}{3}\\) (the negative of AB's gradient, not the negative reciprocal).\nD (\\(3x+4y+19=0\\)): the constant has the wrong sign: at B, \\(3(1)+4(4)+19=38\\neq0\\).\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "equation of the line BC",
+                  "note": "Use the perpendicular gradient and the point B, then clear the fraction."
+                }
+              ],
+              "options": [
+                "\\(3x-4y+13=0\\)",
+                "\\(3x+4y-19=0\\)",
+                "\\(4x+3y-16=0\\)",
+                "\\(3x+4y+19=0\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(3x+4y-19=0\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q5a-v",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the co-ordinates of C. (Exact Value)",
+              "hint": "C is on the x-axis, so its y-coordinate is 0. Put \\(y=0\\) into the equation of BC.",
+              "steps": [
+                {
+                  "explain": "C lies on the x-axis, so its y-coordinate is \\(0\\).",
+                  "work": "\\(C=(x,\\,0)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><circle cx=\"328.0\" cy=\"222.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"342.0\" y=\"208.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C(19/3, 0)</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "C is also on the line BC. Substitute \\(y=0\\) into \\(3x+4y-19=0\\).",
+                  "work": "\\(3x+4(0)-19=0\\)\n\\(3x=19\\)"
+                },
+                {
+                  "explain": "Divide by 3 and keep the answer as an exact fraction.",
+                  "work": "\\(x=\\dfrac{19}{3}\\)"
+                },
+                {
+                  "explain": "The coordinates of C.",
+                  "work": "\\(C=\\left(\\dfrac{19}{3},\\,0\\right)\\)"
+                },
+                {
+                  "explain": "Check: \\(\\dfrac{19}{3}=6.33\\), which agrees with the picture (C is a little past 6 on the x-axis).",
+                  "work": "\\(C=\\left(\\dfrac{19}{3},\\,0\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\left(\\dfrac{19}{4},\\,0\\right)\\)): 3x = 19 was divided by 4 instead of 3. The coefficient of \\(x\\) is 3.\nB (\\(\\left(0,\\,\\dfrac{19}{4}\\right)\\)): this is the y-INTERCEPT: it puts \\(x=0\\). C is on the x-axis, so \\(y=0\\).\nC (\\(\\left(-\\dfrac{13}{3},\\,0\\right)\\)): this comes from the wrong line \\(3x-4y+13=0\\) (positive gradient). Line BC goes DOWN to the right, so C is to the right of B.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "co-ordinates of C",
+                  "note": "A point on the x-axis has \\(y=0\\): substitute it into the line equation."
+                }
+              ],
+              "options": [
+                "\\(\\left(\\dfrac{19}{4},\\,0\\right)\\)",
+                "\\(\\left(0,\\,\\dfrac{19}{4}\\right)\\)",
+                "\\(\\left(-\\dfrac{13}{3},\\,0\\right)\\)",
+                "\\(\\left(\\dfrac{19}{3},\\,0\\right)\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\left(\\dfrac{19}{3},\\,0\\right)\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q5a-vi",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Calculate the area of \\(\\triangle ABC\\).(Exact value)",
+              "hint": "Take AC along the x-axis as the base. The height is the perpendicular distance from B to the x-axis, which is B's y-coordinate.",
+              "steps": [
+                {
+                  "explain": "AC lies along the x-axis, so use AC as the base. The height is the vertical distance from B to the x-axis, which is the y-coordinate of B.",
+                  "work": "\\(\\text{height}=4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-22.4\" y1=\"222.0\" x2=\"396.8\" y2=\"222.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"402.4,222.0 395.4,224.8 395.4,219.2\" fill=\"#475569\"/><line x1=\"100.0\" y1=\"330.0\" x2=\"100.0\" y2=\"-67.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,-73.2 102.8,-66.2 97.2,-66.2\" fill=\"#475569\"/><line x1=\"172.0\" y1=\"219.0\" x2=\"172.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"172.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"244.0\" y1=\"219.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"316.0\" y1=\"219.0\" x2=\"316.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"150.0\" x2=\"103.0\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"154.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"97.0\" y1=\"78.0\" x2=\"103.0\" y2=\"78.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"82.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"97.0\" y1=\"6.0\" x2=\"103.0\" y2=\"6.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"10.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"97.0\" y1=\"-66.0\" x2=\"103.0\" y2=\"-66.0\" stroke=\"#475569\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"93.0\" y=\"-62.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"400.4\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"112.0\" y=\"-65.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"28.0,222.0 136.0,78.0 328.0,222.0\" fill=\"#fde68a\" fill-opacity=\"0.55\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"136.0\" y1=\"222.0\" x2=\"136.0\" y2=\"78.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"-9.8\" y1=\"272.4\" x2=\"190.0\" y2=\"6.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"68.8\" y1=\"27.6\" x2=\"376.0\" y2=\"258.0\" stroke=\"#1f2937\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"16.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"136.0\" cy=\"78.0\" r=\"4.5\" fill=\"#111827\"/><text x=\"146.0\" y=\"68.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B (1, 4)</text><circle cx=\"328.0\" cy=\"222.0\" r=\"4.5\" fill=\"#111827\"/><circle cx=\"328.0\" cy=\"222.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"342.0\" y=\"208.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C(19/3, 0)</text><text x=\"144.0\" y=\"154.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">height 4</text><line x1=\"28.0\" y1=\"276.0\" x2=\"328.0\" y2=\"276.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"268.8\" x2=\"28.0\" y2=\"283.2\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"328.0\" y1=\"268.8\" x2=\"328.0\" y2=\"283.2\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"179.2\" y=\"294.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">base AC = 19/3 + 2 = 25/3</text><text x=\"32.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the base AC: the distance between \\(x=-2\\) and \\(x=\\dfrac{19}{3}\\).",
+                  "work": "\\(AC=\\dfrac{19}{3}-(-2)=\\dfrac{19}{3}+\\dfrac{6}{3}=\\dfrac{25}{3}\\)"
+                },
+                {
+                  "explain": "Use \\(A=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\).",
+                  "work": "\\(A=\\dfrac{1}{2}\\times\\dfrac{25}{3}\\times4\\)"
+                },
+                {
+                  "explain": "Multiply: \\(\\dfrac{1}{2}\\times4=2\\).",
+                  "work": "\\(A=2\\times\\dfrac{25}{3}=\\dfrac{50}{3}\\ \\text{units}^2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(\\dfrac{100}{3}\\ \\text{units}^2\\)): the \\(\\dfrac{1}{2}\\) was forgotten. A triangle is half of base times height.\nC (\\(\\dfrac{38}{3}\\ \\text{units}^2\\)): the base was taken as \\(\\dfrac{19}{3}\\) (the x-coordinate of C only). The base starts at A, so AC is \\(\\dfrac{19}{3}+2=\\dfrac{25}{3}\\).\nD (\\(\\dfrac{25}{6}\\ \\text{units}^2\\)): the height was left out: \\(\\dfrac{1}{2}\\times\\dfrac{25}{3}=\\dfrac{25}{6}\\). The height 4 must be multiplied in.\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Calculate the area",
+                  "note": "Base AC on the x-axis, height = 4 (the y-coordinate of B); do not forget the \\(\\dfrac{1}{2}\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{50}{3}\\ \\text{units}^2\\)",
+                "\\(\\dfrac{100}{3}\\ \\text{units}^2\\)",
+                "\\(\\dfrac{38}{3}\\ \\text{units}^2\\)",
+                "\\(\\dfrac{25}{6}\\ \\text{units}^2\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\dfrac{50}{3}\\ \\text{units}^2\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q5a"
+          }
         }
       ]
     },

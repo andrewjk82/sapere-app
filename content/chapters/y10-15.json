@@ -6206,6 +6206,147 @@
             "school": "Northern Beaches Christian School",
             "number": "Q7"
           }
+        },
+        {
+          "id": "nsbhs2020-y10-q4c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The two-way table below shows the results of the people taking a lie detector test. Some people are known to be telling the truth while others are known to be lying.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 138\" width=\"100%\" height=\"auto\" style=\"max-width:352px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"176.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Test Results</text><rect x=\"2\" y=\"24\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"94\" y=\"24\" width=\"86\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Accurate</text><rect x=\"180\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Not Accurate</text><rect x=\"280\" y=\"24\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"2\" y=\"52\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Truth teller</text><rect x=\"94\" y=\"52\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">776</text><rect x=\"180\" y=\"52\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">24</text><rect x=\"280\" y=\"52\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\"></text><rect x=\"2\" y=\"80\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Liar</text><rect x=\"94\" y=\"80\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">153</text><rect x=\"180\" y=\"80\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">47</text><rect x=\"280\" y=\"80\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\"></text><rect x=\"2\" y=\"108\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"94\" y=\"108\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\"></text><rect x=\"180\" y=\"108\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\"></text><rect x=\"280\" y=\"108\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\"></text></svg>"
+          },
+          "parts": [
+            {
+              "id": "nsbhs2020-y10-q4c-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "How many people did the lie detector indicate were lying?",
+              "hint": "The detector says 'lying' in two situations: when a liar is caught (accurate) and when a truth teller is wrongly flagged (not accurate). Which two cells is that?",
+              "steps": [
+                {
+                  "explain": "The detector indicates someone is lying in two cases: (1) a LIAR whose test was ACCURATE, and (2) a TRUTH TELLER whose test was NOT accurate (the detector wrongly said 'lying').",
+                  "work": "\\(\\text{Liar, Accurate}=153\\)\n\\(\\text{Truth teller, Not Accurate}=24\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 138\" width=\"100%\" height=\"auto\" style=\"max-width:352px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"176.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Test Results</text><rect x=\"2\" y=\"24\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"94\" y=\"24\" width=\"86\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Accurate</text><rect x=\"180\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Not Accurate</text><rect x=\"280\" y=\"24\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"2\" y=\"52\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Truth teller</text><rect x=\"94\" y=\"52\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">776</text><rect x=\"180\" y=\"52\" width=\"100\" height=\"28\" fill=\"#fecaca\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">24</text><rect x=\"280\" y=\"52\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">800</text><rect x=\"2\" y=\"80\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Liar</text><rect x=\"94\" y=\"80\" width=\"86\" height=\"28\" fill=\"#fecaca\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">153</text><rect x=\"180\" y=\"80\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">47</text><rect x=\"280\" y=\"80\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">200</text><rect x=\"2\" y=\"108\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"94\" y=\"108\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">929</text><rect x=\"180\" y=\"108\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">71</text><rect x=\"280\" y=\"108\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">1000</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add the two numbers.",
+                  "work": "\\(153+24=177\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(153\\)): this is only the liars who were caught. Truth tellers wrongly flagged as lying (24) were also 'indicated as lying'.\nB (\\(71\\)): this is the total of 'not accurate' results \\(24+47=71\\). Not accurate is not the same as 'indicated lying'.\nD (\\(200\\)): this is the total number of liars. The question asks how many the detector INDICATED were lying.\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "lie detector indicate were lying",
+                  "note": "The detector says 'lying' for accurate liars AND for truth tellers it got wrong."
+                }
+              ],
+              "options": [
+                "\\(153\\)",
+                "\\(71\\)",
+                "\\(177\\)",
+                "\\(200\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(177\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q4c-ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "What percentage of tests were accurate?",
+              "hint": "An accurate test is either a truth teller found truthful or a liar found lying. Add those two and divide by everybody tested.",
+              "steps": [
+                {
+                  "explain": "Accurate tests are in the first column: truth tellers 776 and liars 153. Work out the total number of people tested.",
+                  "work": "\\(776+153=929\\ \\text{accurate}\\)\n\\(800+200=1000\\ \\text{people}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 138\" width=\"100%\" height=\"auto\" style=\"max-width:352px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"176.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Test Results</text><rect x=\"2\" y=\"24\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"94\" y=\"24\" width=\"86\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Accurate</text><rect x=\"180\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Not Accurate</text><rect x=\"280\" y=\"24\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"2\" y=\"52\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Truth teller</text><rect x=\"94\" y=\"52\" width=\"86\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">776</text><rect x=\"180\" y=\"52\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">24</text><rect x=\"280\" y=\"52\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">800</text><rect x=\"2\" y=\"80\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Liar</text><rect x=\"94\" y=\"80\" width=\"86\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">153</text><rect x=\"180\" y=\"80\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">47</text><rect x=\"280\" y=\"80\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">200</text><rect x=\"2\" y=\"108\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"94\" y=\"108\" width=\"86\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">929</text><rect x=\"180\" y=\"108\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">71</text><rect x=\"280\" y=\"108\" width=\"70\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">1000</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Percentage = accurate tests divided by the total, times 100.",
+                  "work": "\\(\\dfrac{929}{1000}\\times100=92.9\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(77.6\\%\\)): this is only the truth tellers' accurate tests \\(\\dfrac{776}{1000}\\). The 153 accurate liars also count.\nC (\\(15.3\\%\\)): this is only the liars' accurate tests \\(\\dfrac{153}{1000}\\).\nD (\\(7.1\\%\\)): this is the percentage that was NOT accurate \\(\\dfrac{71}{1000}\\).\nThe correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "percentage of tests were accurate",
+                  "note": "Accurate = 776 + 153; divide by the grand total 1000."
+                }
+              ],
+              "options": [
+                "\\(92.9\\%\\)",
+                "\\(77.6\\%\\)",
+                "\\(15.3\\%\\)",
+                "\\(7.1\\%\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(92.9\\%\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q4c-iii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "What is the probability of a person who is lying successfully ‘fooling’ the lie detector? Express your answer as a percentage.",
+              "hint": "The person is KNOWN to be lying, so the total is just the Liar row. 'Fooling' the detector means the test was NOT accurate.",
+              "steps": [
+                {
+                  "explain": "We only look at people who are lying: the Liar row. In that row, 'fooling' the detector means the test is not accurate.",
+                  "work": "\\(\\text{Liars fooling the detector}=47\\)\n\\(\\text{All liars}=153+47=200\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 138\" width=\"100%\" height=\"auto\" style=\"max-width:352px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"176.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Test Results</text><rect x=\"2\" y=\"24\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"94\" y=\"24\" width=\"86\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Accurate</text><rect x=\"180\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Not Accurate</text><rect x=\"280\" y=\"24\" width=\"70\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"2\" y=\"52\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Truth teller</text><rect x=\"94\" y=\"52\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">776</text><rect x=\"180\" y=\"52\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">24</text><rect x=\"280\" y=\"52\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">800</text><rect x=\"2\" y=\"80\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Liar</text><rect x=\"94\" y=\"80\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">153</text><rect x=\"180\" y=\"80\" width=\"100\" height=\"28\" fill=\"#fecaca\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">47</text><rect x=\"280\" y=\"80\" width=\"70\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">200</text><rect x=\"2\" y=\"108\" width=\"92\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Total</text><rect x=\"94\" y=\"108\" width=\"86\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">929</text><rect x=\"180\" y=\"108\" width=\"100\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">71</text><rect x=\"280\" y=\"108\" width=\"70\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"315.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">1000</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Probability = fooled liars divided by ALL liars.",
+                  "work": "\\(\\text{P}=\\dfrac{47}{200}\\)"
+                },
+                {
+                  "explain": "Convert to a percentage by multiplying by 100.",
+                  "work": "\\(\\dfrac{47}{200}\\times100=23.5\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(4.7\\%\\)): 47 was divided by all 1000 people. We are told the person IS lying, so only the 200 liars count.\nB (\\(76.5\\%\\)): this is the chance that a liar is caught \\(\\dfrac{153}{200}\\). 'Fooling' means the detector was wrong.\nC (\\(66.2\\%\\)): this is \\(\\dfrac{47}{71}\\): of all the wrong tests, the fraction that are liars. That is a different question.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "successfully ‘fooling’ the lie detector",
+                  "note": "The person is known to be a liar, so divide by the liar total (200), not by 1000."
+                }
+              ],
+              "options": [
+                "\\(4.7\\%\\)",
+                "\\(76.5\\%\\)",
+                "\\(66.2\\%\\)",
+                "\\(23.5\\%\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(23.5\\%\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q4c"
+          }
         }
       ]
     },
@@ -8202,6 +8343,70 @@
               "work": "\\(P(\\text{Year 10} \\mid \\text{In favour}) = \\dfrac{50}{130} = \\dfrac{5}{13}\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q4b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Serena and Venus are competing in a tennis tournament final. Records indicate that whenever they play a series of matches, Serena’s probability of winning is \\(0.6\\) and that in subsequent matches in the series, Serena’s probability of winning is \\(0.7\\) if she won the preceding match but only \\(0.5\\) if she lost the preceding match.\n\nA match cannot be drawn and the first player to win two matches wins the championship.\n\nWhat is the probability that Serena wins the championship?",
+          "hint": "Draw a tree of the matches. The probabilities on the second and third branches depend on whether Serena won the match before. List every path where Serena gets two wins first, multiply along each path and add.",
+          "steps": [
+            {
+              "explain": "Draw the tree. Match 1: Serena wins (W) with probability 0.6 or loses (L) with 0.4. After a win her chance is 0.7; after a loss it is 0.5. The series stops as soon as someone has two wins.",
+              "work": "WW: Serena has two wins - stop\nLL: Venus has two wins - stop",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"165.0\" x2=\"125.0\" y2=\"80.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"65.5\" y=\"116.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.6</text><line x1=\"18.0\" y1=\"165.0\" x2=\"125.0\" y2=\"250.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"77.5\" y=\"221.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.4</text><line x1=\"125.0\" y1=\"80.0\" x2=\"255.0\" y2=\"38.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"53.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.7</text><line x1=\"125.0\" y1=\"80.0\" x2=\"255.0\" y2=\"122.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.3</text><line x1=\"125.0\" y1=\"250.0\" x2=\"255.0\" y2=\"208.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"223.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"125.0\" y1=\"250.0\" x2=\"255.0\" y2=\"292.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"285.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"255.0\" y1=\"122.0\" x2=\"385.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"105.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"255.0\" y1=\"122.0\" x2=\"385.0\" y2=\"144.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"326.0\" y=\"147.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"255.0\" y1=\"208.0\" x2=\"385.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.7</text><line x1=\"255.0\" y1=\"208.0\" x2=\"385.0\" y2=\"228.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"326.0\" y=\"232.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.3</text><circle cx=\"125.0\" cy=\"80.0\" r=\"4\" fill=\"#334155\"/><circle cx=\"125.0\" cy=\"250.0\" r=\"4\" fill=\"#334155\"/><circle cx=\"255.0\" cy=\"122.0\" r=\"4\" fill=\"#334155\"/><circle cx=\"255.0\" cy=\"208.0\" r=\"4\" fill=\"#334155\"/><text x=\"121.0\" y=\"70.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">W</text><text x=\"121.0\" y=\"266.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">L</text><text x=\"269.0\" y=\"42.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WW</text><text x=\"269.0\" y=\"296.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LL</text><text x=\"399.0\" y=\"104.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WLW</text><text x=\"399.0\" y=\"148.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WLL</text><text x=\"399.0\" y=\"192.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LWW</text><text x=\"399.0\" y=\"232.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LWL</text><text x=\"251.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WL</text><text x=\"251.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LW</text></svg>"
+              }
+            },
+            {
+              "explain": "List the paths where Serena wins the championship (two wins before Venus gets two). There are three: WW, WLW and LWW.",
+              "work": "WW\nW, L, W\nL, W, W",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.0\" y1=\"165.0\" x2=\"125.0\" y2=\"80.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"65.5\" y=\"116.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.6</text><line x1=\"18.0\" y1=\"165.0\" x2=\"125.0\" y2=\"250.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"77.5\" y=\"221.5\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.4</text><line x1=\"125.0\" y1=\"80.0\" x2=\"255.0\" y2=\"38.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"53.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.7</text><line x1=\"125.0\" y1=\"80.0\" x2=\"255.0\" y2=\"122.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.3</text><line x1=\"125.0\" y1=\"250.0\" x2=\"255.0\" y2=\"208.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"223.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"125.0\" y1=\"250.0\" x2=\"255.0\" y2=\"292.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"285.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"255.0\" y1=\"122.0\" x2=\"385.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"105.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"255.0\" y1=\"122.0\" x2=\"385.0\" y2=\"144.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"326.0\" y=\"147.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.5</text><line x1=\"255.0\" y1=\"208.0\" x2=\"385.0\" y2=\"188.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.7</text><line x1=\"255.0\" y1=\"208.0\" x2=\"385.0\" y2=\"228.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"326.0\" y=\"232.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0.3</text><circle cx=\"255\" cy=\"38\" r=\"9\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><circle cx=\"385\" cy=\"100\" r=\"9\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><circle cx=\"385\" cy=\"188\" r=\"9\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"292\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"385\" cy=\"144\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"385\" cy=\"228\" r=\"6\" fill=\"#e5e7eb\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"125.0\" cy=\"80.0\" r=\"4\" fill=\"#334155\"/><circle cx=\"125.0\" cy=\"250.0\" r=\"4\" fill=\"#334155\"/><circle cx=\"255.0\" cy=\"122.0\" r=\"4\" fill=\"#334155\"/><circle cx=\"255.0\" cy=\"208.0\" r=\"4\" fill=\"#334155\"/><text x=\"121.0\" y=\"70.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">W</text><text x=\"121.0\" y=\"266.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">L</text><text x=\"269.0\" y=\"42.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WW</text><text x=\"269.0\" y=\"296.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LL</text><text x=\"399.0\" y=\"104.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WLW</text><text x=\"399.0\" y=\"148.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WLL</text><text x=\"399.0\" y=\"192.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LWW</text><text x=\"399.0\" y=\"232.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LWL</text><text x=\"251.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">WL</text><text x=\"251.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">LW</text></svg>"
+              }
+            },
+            {
+              "explain": "Path WW: win, then win again (after a win her chance is 0.7).",
+              "work": "\\(0.6\\times0.7=0.42\\)"
+            },
+            {
+              "explain": "Path WLW: win (0.6), lose after a win (0.3), then win after a loss (0.5).",
+              "work": "\\(0.6\\times0.3\\times0.5=0.09\\)"
+            },
+            {
+              "explain": "Path LWW: lose (0.4), win after a loss (0.5), then win after a win (0.7).",
+              "work": "\\(0.4\\times0.5\\times0.7=0.14\\)"
+            },
+            {
+              "explain": "These paths are different ways to the same result, so ADD them.",
+              "work": "\\(0.42+0.09+0.14=0.65\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(0.51\\)): this misses the path \\(L,W,W\\) (she loses the first match but wins the next two): \\(0.42+0.09=0.51\\).\nC (\\(0.42\\)): this is only the path WW, a straight two-match win. Serena can also win after losing a match, as in WLW and LWW.\nD (\\(0.72\\)): in this answer \\(0.6\\times0.5=0.3\\) (win then lose) was counted as a win. Losing one match does not end the series.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "What is the probability that Serena wins the championship?",
+              "note": "Tree diagram: the chance on each branch depends on the previous match; add the three winning paths."
+            }
+          ],
+          "options": [
+            "\\(0.51\\)",
+            "\\(0.65\\)",
+            "\\(0.42\\)",
+            "\\(0.72\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(0.65\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q4b"
+          }
         }
       ]
     },
@@ -13016,6 +13221,159 @@
             "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
             "school": "Northern Beaches Christian School",
             "number": "Q27a"
+          }
+        },
+        {
+          "id": "nsbhs2020-y10-q4a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "John bought 5 raffle tickets. 100 tickets are sold altogether. Two tickets are drawn in succession without replacement. Find the probability that John wins, All answers in simplest form.",
+          "parts": [
+            {
+              "id": "nsbhs2020-y10-q4a-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "The first prize",
+              "hint": "John holds some of the tickets. How many of the 100 tickets are his? The first ticket drawn gives the first prize.",
+              "steps": [
+                {
+                  "explain": "John owns 5 of the 100 tickets, and the first prize is given to the first ticket drawn.",
+                  "work": "\\(\\text{favourable}=5,\\quad\\text{total}=100\\)"
+                },
+                {
+                  "explain": "Probability = favourable outcomes over total outcomes.",
+                  "work": "\\(\\text{P}(\\text{first prize})=\\dfrac{5}{100}\\)"
+                },
+                {
+                  "explain": "Simplify by dividing top and bottom by 5 (the question asks for simplest form).",
+                  "work": "\\(\\dfrac{5}{100}=\\dfrac{1}{20}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{1}{100}\\)): this is the chance of ONE particular ticket winning. John has 5 tickets, so the numerator is 5.\nB (\\(\\dfrac{5}{99}\\)): 99 is only the number of tickets left AFTER the first draw. The first prize is drawn from all 100 tickets.\nD (\\(\\dfrac{1}{5}\\)): 5 and 100 were divided the wrong way round. \\(\\dfrac{5}{100}=\\dfrac{1}{20}\\).\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "The first prize",
+                  "note": "First draw: 5 of the 100 tickets are John's."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{1}{100}\\)",
+                "\\(\\dfrac{5}{99}\\)",
+                "\\(\\dfrac{1}{20}\\)",
+                "\\(\\dfrac{1}{5}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\dfrac{1}{20}\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q4a-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Both prizes",
+              "hint": "John must win the first prize AND the second prize. After the first draw the ticket is not put back, so both the numerator and the denominator change.",
+              "steps": [
+                {
+                  "explain": "Winning both prizes means John wins the first draw AND the second draw. Multiply the two probabilities.",
+                  "work": "\\(\\text{P}(\\text{both})=\\text{P}(\\text{1st})\\times\\text{P}(\\text{2nd}\\mid\\text{1st})\\)"
+                },
+                {
+                  "explain": "First draw: 5 of 100 tickets are John's.",
+                  "work": "\\(\\text{P}(\\text{1st})=\\dfrac{5}{100}\\)"
+                },
+                {
+                  "explain": "Without replacement. If John won the first prize he has 4 tickets left, and only 99 tickets remain.",
+                  "work": "\\(\\text{P}(\\text{2nd}\\mid\\text{1st})=\\dfrac{4}{99}\\)"
+                },
+                {
+                  "explain": "Multiply the fractions, then simplify by cancelling 20.",
+                  "work": "\\(\\dfrac{5}{100}\\times\\dfrac{4}{99}=\\dfrac{20}{9900}=\\dfrac{1}{495}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{1}{400}\\)): this is the 'with replacement' answer \\(\\dfrac{5}{100}\\times\\dfrac{5}{100}=\\dfrac{1}{400}\\). The ticket is not put back, so the second fraction is \\(\\dfrac{4}{99}\\).\nC (\\(\\dfrac{4}{99}\\)): this is only the second fraction. You must multiply by the chance of winning the first prize, \\(\\dfrac{5}{100}\\).\nD (\\(\\dfrac{1}{99}\\)): the second fraction was taken as \\(\\dfrac{1}{99}\\) (one winning ticket among the 99 left). John still holds 4 of them.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Both prizes",
+                  "note": "Without replacement: after one win, John has 4 tickets out of 99."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{1}{400}\\)",
+                "\\(\\dfrac{1}{495}\\)",
+                "\\(\\dfrac{4}{99}\\)",
+                "\\(\\dfrac{1}{99}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\dfrac{1}{495}\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q4a-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Only one prize",
+              "hint": "'Only one prize' can happen in two ways: wins the first and loses the second, OR loses the first and wins the second. Find each and add.",
+              "steps": [
+                {
+                  "explain": "Only one prize means exactly one of the two draws is John's. There are two separate ways.",
+                  "work": "Way 1: wins the 1st, loses the 2nd\nWay 2: loses the 1st, wins the 2nd"
+                },
+                {
+                  "explain": "Way 1. John wins the 1st: 5 of 100 tickets. Then he must LOSE the 2nd, so the 2nd prize goes to one of the 95 tickets that are not his. All 95 are still in the drawer, out of 99 tickets left.",
+                  "work": "\\(\\text{P}(\\text{win, lose})=\\dfrac{5}{100}\\times\\dfrac{95}{99}\\)"
+                },
+                {
+                  "explain": "Way 2. John loses the 1st: 95 of 100 tickets are not his. Then he wins the 2nd: all 5 of his tickets are still among the 99 left.",
+                  "work": "\\(\\text{P}(\\text{lose, win})=\\dfrac{95}{100}\\times\\dfrac{5}{99}\\)"
+                },
+                {
+                  "explain": "Both ways have the same numbers, so they have the same probability.",
+                  "work": "\\(\\dfrac{5}{100}\\times\\dfrac{95}{99}=\\dfrac{475}{9900}\\)\n\\(\\dfrac{95}{100}\\times\\dfrac{5}{99}=\\dfrac{475}{9900}\\)"
+                },
+                {
+                  "explain": "The two ways cannot both happen, so ADD them.",
+                  "work": "\\(\\dfrac{475}{9900}+\\dfrac{475}{9900}=\\dfrac{950}{9900}\\)"
+                },
+                {
+                  "explain": "Simplify: divide the top and bottom by 50.",
+                  "work": "\\(\\dfrac{950}{9900}=\\dfrac{19}{198}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{19}{200}\\)): this is the 'with replacement' answer \\(2\\times\\dfrac{5}{100}\\times\\dfrac{95}{100}=\\dfrac{19}{200}\\). Here the first ticket is not put back, so the second fraction has 99 in the denominator.\nB (\\(\\dfrac{19}{396}\\)): only ONE of the two ways was counted. The prize can be won first OR second, so double it.\nC (\\(\\dfrac{97}{990}\\)): this is the probability of winning AT LEAST one prize: \\(\\dfrac{19}{198}+\\dfrac{1}{495}=\\dfrac{97}{990}\\). 'Only one' leaves out winning both.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Only one prize",
+                  "note": "Two ways (win-lose and lose-win): find each by multiplying, then add."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{19}{200}\\)",
+                "\\(\\dfrac{19}{396}\\)",
+                "\\(\\dfrac{97}{990}\\)",
+                "\\(\\dfrac{19}{198}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\dfrac{19}{198}\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q4a"
           }
         }
       ]

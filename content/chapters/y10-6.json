@@ -3670,6 +3670,167 @@
             "school": "Northern Beaches Christian School",
             "number": "Q26b"
           }
+        },
+        {
+          "id": "nsbhs2020-y10-q10f",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A family has a large back yard and decides to construct a swimming pool. Here is a plan of the yard which measures 40 metres by 30 metres; and the proposed swimming pool, which is to measure 12 metres by 10 metres, with a depth of 2 metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 300\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"58\" y=\"34\" width=\"320\" height=\"240\" fill=\"#ecfccb\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"170\" y=\"114\" width=\"96\" height=\"80\" fill=\"#bae6fd\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"218.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">40 m</text><text x=\"50.0\" y=\"158.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">30 m</text><text x=\"218.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">pool</text><text x=\"218.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">12 m</text><text x=\"162.0\" y=\"158.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">10 m</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "nsbhs2020-y10-q10f-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "How much earth will need to be removed from the hole?",
+              "hint": "The hole is a rectangular prism. Volume = length \\(\\times\\) width \\(\\times\\) depth.",
+              "steps": [
+                {
+                  "explain": "The hole is the same size as the pool: 12 m long, 10 m wide and 2 m deep.",
+                  "work": "\\(\\text{length}=12,\\quad\\text{width}=10,\\quad\\text{depth}=2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 300\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"58\" y=\"34\" width=\"320\" height=\"240\" fill=\"#ecfccb\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"170\" y=\"114\" width=\"96\" height=\"80\" fill=\"#7dd3fc\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"218.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">40 m</text><text x=\"50.0\" y=\"158.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">30 m</text><text x=\"218.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">pool</text><text x=\"218.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">12 m</text><text x=\"162.0\" y=\"158.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">10 m</text><text x=\"218.0\" y=\"212.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">depth 2 m</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Volume of a rectangular prism: length \\(\\times\\) width \\(\\times\\) depth.",
+                  "work": "\\(V=12\\times10\\times2=240\\ \\text{m}^3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(120\\ \\text{m}^3\\)): this is only \\(12\\times10=120\\), the AREA of the hole. The depth of 2 m was left out.\nB (\\(2400\\ \\text{m}^3\\)): the dimensions of the whole yard (\\(40\\times30\\times2\\)) were used. Only the pool-sized hole is dug.\nD (\\(24\\ \\text{m}^3\\)): only two of the three lengths were multiplied (\\(12\\times2=24\\)).\nThe correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "How much earth",
+                  "note": "Volume = length \\(\\times\\) width \\(\\times\\) depth."
+                }
+              ],
+              "options": [
+                "\\(120\\ \\text{m}^3\\)",
+                "\\(2400\\ \\text{m}^3\\)",
+                "\\(240\\ \\text{m}^3\\)",
+                "\\(24\\ \\text{m}^3\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(240\\ \\text{m}^3\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q10f-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "If the earth is spread evenly over the rest of the yard, by how much would the height of the yard increase?",
+              "hint": "The earth is spread over the yard WITHOUT the pool. Find that area, then height = volume \\(\\div\\) area.",
+              "steps": [
+                {
+                  "explain": "The rest of the yard is the whole yard with the pool taken out. Find both areas.",
+                  "work": "\\(\\text{yard}=40\\times30=1200\\ \\text{m}^2\\)\n\\(\\text{pool}=12\\times10=120\\ \\text{m}^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 300\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"58\" y=\"34\" width=\"320\" height=\"240\" fill=\"#ecfccb\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"170\" y=\"114\" width=\"96\" height=\"80\" fill=\"#bae6fd\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"218.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">40 m</text><text x=\"50.0\" y=\"158.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">30 m</text><text x=\"218.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">pool</text><text x=\"218.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">12 m</text><text x=\"162.0\" y=\"158.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">10 m</text><text x=\"330.0\" y=\"98.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#365314\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">rest of the yard</text><text x=\"330.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#365314\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">1200 − 120 = 1080</text><text x=\"330.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#365314\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">square metres</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Area to be covered with earth.",
+                  "work": "\\(1200-120=1080\\ \\text{m}^2\\)"
+                },
+                {
+                  "explain": "The earth forms a flat layer of height \\(h\\): volume = area \\(\\times\\) height, so height = volume \\(\\div\\) area.",
+                  "work": "\\(h=\\dfrac{240}{1080}\\)"
+                },
+                {
+                  "explain": "Simplify by dividing top and bottom by 120.",
+                  "work": "\\(h=\\dfrac{2}{9}\\ \\text{m}\\approx0.22\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\dfrac{1}{5}\\ \\text{m}\\)): this spreads the earth over the WHOLE yard \\(\\dfrac{240}{1200}\\). The pool is empty, so the earth goes only on the rest.\nC (\\(2\\ \\text{m}\\)): this spreads the earth over the pool's area \\(\\dfrac{240}{120}\\).\nD (\\(\\dfrac{9}{2}\\ \\text{m}\\)): the division is upside down: \\(\\dfrac{1080}{240}\\). Height = volume \\(\\div\\) area.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "by how much would the height of the yard increase",
+                  "note": "Height of the layer = volume of earth \\(\\div\\) area of the REST of the yard (not including the pool)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{1}{5}\\ \\text{m}\\)",
+                "\\(\\dfrac{2}{9}\\ \\text{m}\\)",
+                "\\(2\\ \\text{m}\\)",
+                "\\(\\dfrac{9}{2}\\ \\text{m}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\dfrac{2}{9}\\ \\text{m}\\)"
+            },
+            {
+              "id": "nsbhs2020-y10-q10f-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "How deep should the hole be, If the homeowner insists that the depth of the pool should be 2 metres and that the earth should be spread over the rest of the yard.",
+              "hint": "Let the hole be \\(x\\) m deep. The yard rises by \\(\\dfrac{\\text{volume}}{1080}\\), and the water depth is measured from the NEW ground level. Write an equation for the pool depth.",
+              "steps": [
+                {
+                  "explain": "Let the depth of the hole be \\(x\\) metres (measured from the ORIGINAL ground). Then the volume of earth removed is:",
+                  "work": "\\(V=12\\times10\\times x=120x\\ \\text{m}^3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 250\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"84\" width=\"140\" height=\"16\" fill=\"#d9f99d\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"270\" y=\"84\" width=\"140\" height=\"16\" fill=\"#d9f99d\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"100\" width=\"140\" height=\"120\" fill=\"#e7d5b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"270\" y=\"100\" width=\"140\" height=\"120\" fill=\"#e7d5b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"160\" y=\"100\" width=\"110\" height=\"120\" fill=\"#bae6fd\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"410.0\" y2=\"100.0\" stroke=\"#6b7280\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"26.0\" y=\"116.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#4b5563\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">original ground level</text><line x1=\"215.0\" y1=\"100.0\" x2=\"215.0\" y2=\"220.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"223.0\" y=\"166.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><line x1=\"390.0\" y1=\"84.0\" x2=\"390.0\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"97.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#b91c1c\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">h</text><text x=\"300.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#4d7c0f\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">raised ground</text><line x1=\"248.0\" y1=\"84.0\" x2=\"248.0\" y2=\"220.0\" stroke=\"#15803d\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"242.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">pool depth = x + h = 2 m</text><text x=\"215.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">pool</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Spread this earth over the rest of the yard (1080 \\(\\text{m}^2\\)). The yard rises by:",
+                  "work": "\\(h=\\dfrac{120x}{1080}=\\dfrac{x}{9}\\)"
+                },
+                {
+                  "explain": "The ground around the pool is now \\(h\\) higher. The pool depth is measured from this NEW ground level to the bottom, so it is the depth of the hole PLUS the rise.",
+                  "work": "\\(\\text{pool depth}=x+h=x+\\dfrac{x}{9}\\)"
+                },
+                {
+                  "explain": "The pool depth must be 2 m. Write the equation and combine the terms in \\(x\\).",
+                  "work": "\\(x+\\dfrac{x}{9}=2\\)\n\\(\\dfrac{10x}{9}=2\\)"
+                },
+                {
+                  "explain": "Multiply both sides by 9, then divide by 10.",
+                  "work": "\\(10x=18\\)\n\\(x=1.8\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Check: earth removed \\(120\\times1.8=216\\ \\text{m}^3\\), rise \\(\\dfrac{216}{1080}=0.2\\ \\text{m}\\), pool depth \\(1.8+0.2=2\\ \\text{m}\\)\\(\\ \\checkmark\\)",
+                  "work": "\\(x=1.8\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(2.25\\ \\text{m}\\)): the rise was SUBTRACTED: \\(x-\\dfrac{x}{9}=2\\) gives 2.25. The ground is raised, so the water is deeper than the hole.\nB (\\(2\\ \\text{m}\\)): the rise of the yard was ignored. The depth of the pool is measured from the raised ground, so the hole must be shallower than 2 m.\nC (\\(\\dfrac{16}{9}\\ \\text{m}\\)): the rise \\(\\dfrac{2}{9}\\) from part (ii) was reused: but that rise was for a 2 m deep hole. With a shallower hole the rise is smaller.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "How deep should the hole be",
+                  "note": "Pool depth = depth of the hole + the rise of the yard; the rise depends on the hole's depth, so use \\(x\\)."
+                }
+              ],
+              "options": [
+                "\\(2.25\\ \\text{m}\\)",
+                "\\(2\\ \\text{m}\\)",
+                "\\(\\dfrac{16}{9}\\ \\text{m}\\)",
+                "\\(1.8\\ \\text{m}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(1.8\\ \\text{m}\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q10f"
+          }
         }
       ]
     },
@@ -5480,6 +5641,64 @@
               "work": "\\(SA_B = 45 \\times \\dfrac{4}{9} = 20\\text{ cm}^2\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q7b",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A cube is enlarged to a bigger size. If the surface area of the larger cube is \\(6\\dfrac{1}{4}\\) times the surface area of the smaller cube, find the ratio of volume of the smaller cube to that of the larger cube. Give your answer in simplest form.",
+          "hint": "Areas scale with the SQUARE of the scale factor and volumes with the CUBE. Go from area ratio to scale factor (square root), then to volume ratio (cube).",
+          "steps": [
+            {
+              "explain": "Write the area ratio as an improper fraction.",
+              "work": "\\(6\\dfrac{1}{4}=\\dfrac{25}{4}\\)"
+            },
+            {
+              "explain": "The ratio of surface areas, smaller : larger, is the reciprocal.",
+              "work": "\\(\\text{area ratio (small : large)}=4:25\\)"
+            },
+            {
+              "explain": "Area is length \\(\\times\\) length, so the area ratio is the SQUARE of the length ratio. Take the square root of each part.",
+              "work": "\\(\\text{length ratio}=\\sqrt{4}:\\sqrt{25}=2:5\\)"
+            },
+            {
+              "explain": "Volume is length \\(\\times\\) length \\(\\times\\) length, so the volume ratio is the CUBE of the length ratio.",
+              "work": "\\(\\text{volume ratio}=2^3:5^3\\)"
+            },
+            {
+              "explain": "Work out the cubes. The ratio is already in simplest form because 8 and 125 have no common factor.",
+              "work": "\\(2^3=8,\\quad5^3=125\\)\n\\(8:125\\)"
+            },
+            {
+              "explain": "Check with a cube of side 2 (surface area 24) enlarged to side 5 (surface area 150): \\(\\dfrac{150}{24}=6.25=6\\dfrac{1}{4}\\)\\(\\ \\checkmark\\). Volumes \\(8:125\\).",
+              "work": "\\(\\text{volume small : large}=8:125\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(4:25\\)): this is the AREA ratio. Volume uses the cube of the length ratio, not the square.\nB (\\(2:5\\)): this is the LENGTH ratio. The volume ratio is its cube.\nC (\\(64:15625\\)): the area ratio \\(4:25\\) was cubed. Volume is the cube of the LENGTH ratio \\(2:5\\), not the area ratio.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "find the ratio of volume",
+              "note": "Area ratio = (length ratio) squared, volume ratio = (length ratio) cubed."
+            }
+          ],
+          "options": [
+            "\\(4:25\\)",
+            "\\(2:5\\)",
+            "\\(64:15625\\)",
+            "\\(8:125\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(8:125\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q7b"
+          }
         }
       ]
     },

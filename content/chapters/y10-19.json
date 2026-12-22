@@ -2056,6 +2056,64 @@
               "work": "\\(\\theta = 30^\\circ,\\ 150^\\circ,\\ 210^\\circ,\\ 330^\\circ\\)"
             }
           ]
+        },
+        {
+          "id": "nsbhs2020-y10-q2c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Solve \\(\\cos\\theta=-0.2351\\) for \\(0^\\circ\\le\\theta\\le360^\\circ\\). Answer to the nearest minute.",
+          "hint": "Cosine is negative in quadrants 2 and 3. Find the acute reference angle by ignoring the minus sign, then place it in those two quadrants.",
+          "steps": [
+            {
+              "explain": "Use the ASTC diagram: cosine is positive in quadrants 1 and 4, so it is NEGATIVE in quadrants 2 and 3. There are two solutions between \\(0^\\circ\\) and \\(360^\\circ\\).",
+              "work": "cosine negative: quadrant 2 and quadrant 3"
+            },
+            {
+              "explain": "Find the acute reference angle by ignoring the minus sign.",
+              "work": "\\(\\cos\\alpha=0.2351\\)\n\\(\\alpha=\\cos^{-1}(0.2351)=76.40^\\circ\\)"
+            },
+            {
+              "explain": "Convert the decimal part to minutes: \\(0.40^\\circ\\times60=24'\\).",
+              "work": "\\(\\alpha=76^\\circ24'\\)"
+            },
+            {
+              "explain": "Quadrant 2: subtract the reference angle from \\(180^\\circ\\).",
+              "work": "\\(\\theta=180^\\circ-76^\\circ24'=103^\\circ36'\\)"
+            },
+            {
+              "explain": "Quadrant 3: add the reference angle to \\(180^\\circ\\).",
+              "work": "\\(\\theta=180^\\circ+76^\\circ24'=256^\\circ24'\\)"
+            },
+            {
+              "explain": "Check by calculator: \\(\\cos103^\\circ36'=-0.2351\\) and \\(\\cos256^\\circ24'=-0.2351\\)\\(\\ \\checkmark\\)",
+              "work": "\\(\\theta=103^\\circ36'\\ \\text{or}\\ 256^\\circ24'\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(103^\\circ36'\\ \\text{and}\\ 283^\\circ36'\\)): \\(283^\\circ36'\\) is in quadrant 4, where cosine is POSITIVE. In quadrant 3 the angle is \\(180^\\circ+76^\\circ24'=256^\\circ24'\\).\nB (\\(76^\\circ24'\\ \\text{and}\\ 283^\\circ36'\\)): these are the answers for \\(\\cos\\theta=+0.2351\\) (quadrants 1 and 4). The minus sign was ignored.\nC (\\(76^\\circ24'\\ \\text{and}\\ 103^\\circ36'\\)): the angle \\(76^\\circ24'\\) is in quadrant 1, where cosine is positive, so it cannot be a solution. Both solutions must be in quadrants 2 and 3.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "nearest minute",
+              "note": "Reference angle first, then place it in the two quadrants where cosine is negative (2 and 3)."
+            }
+          ],
+          "options": [
+            "\\(103^\\circ36'\\ \\text{and}\\ 283^\\circ36'\\)",
+            "\\(76^\\circ24'\\ \\text{and}\\ 283^\\circ36'\\)",
+            "\\(76^\\circ24'\\ \\text{and}\\ 103^\\circ36'\\)",
+            "\\(103^\\circ36'\\ \\text{and}\\ 256^\\circ24'\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(103^\\circ36'\\ \\text{and}\\ 256^\\circ24'\\)",
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Boys High School",
+            "number": "Q2c"
+          }
         }
       ]
     }
