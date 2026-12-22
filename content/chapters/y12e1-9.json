@@ -2237,6 +2237,65 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2025-e1-q14d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "PQR is a triangle and S is the midpoint of QR.\nLet \\(\\overrightarrow{PQ}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{PR}=\\underset{\\sim}{b}\\).\nShow that \\(2\\left(|\\overrightarrow{PS}|^2+|\\overrightarrow{QS}|^2\\right)=|\\overrightarrow{PQ}|^2+|\\overrightarrow{PR}|^2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"219.2\" y2=\"34.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"225.0,30.0 219.8,38.2 215.6,32.3\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"322.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330.0,170.0 321.0,173.6 321.0,166.4\" fill=\"#1e293b\"/><line x1=\"225.0\" y1=\"30.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"277.5\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"18.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"225.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"343.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"290.5\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"112.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"112.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"180.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"180.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+          },
+          "hint": "Write both vectors in terms of a and b, then use dot products.",
+          "steps": [
+            {
+              "explain": "Side \\(QR\\).",
+              "work": "\\(\\overrightarrow{QR}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"219.2\" y2=\"34.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"225.0,30.0 219.8,38.2 215.6,32.3\" fill=\"#2563eb\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"322.8\" y2=\"170.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"330.0,170.0 321.0,173.6 321.0,166.4\" fill=\"#16a34a\"/><line x1=\"225.0\" y1=\"30.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"277.5\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"18.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"225.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"343.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"290.5\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"112.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"112.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"180.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"180.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(S\\) is the midpoint.",
+              "work": "\\(\\overrightarrow{QS}=\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"219.2\" y2=\"34.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"225.0,30.0 219.8,38.2 215.6,32.3\" fill=\"#2563eb\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"322.8\" y2=\"170.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"330.0,170.0 321.0,173.6 321.0,166.4\" fill=\"#16a34a\"/><line x1=\"225.0\" y1=\"30.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"277.5\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"30.0\" x2=\"277.5\" y2=\"100.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"18.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"225.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"343.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"290.5\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"112.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"112.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"180.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"180.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+              }
+            },
+            {
+              "explain": "Median.",
+              "work": "\\(\\overrightarrow{PS}=\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "Square the lengths.",
+              "work": "\\(|PS|^2+|QS|^2=\\dfrac{1}{4}\\left(|a+b|^2+|b-a|^2\\right)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(=\\dfrac{1}{2}\\left(|a|^2+|b|^2\\right)\\)"
+            },
+            {
+              "explain": "Multiply by \\(2\\).",
+              "work": "\\(2(|PS|^2+|QS|^2)=|PQ|^2+|PR|^2\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Halve \\(QR\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "answer": "\\(PS=\\dfrac{1}{2}(a+b)\\), \\(QS=\\dfrac{1}{2}(b-a)\\); expand with dot products.",
+          "manual": true
         }
       ]
     },
@@ -7339,6 +7398,108 @@
             "\\(m=-3\\) or \\(m=2\\)",
             "\\(m=3\\) only",
             "\\(m=6\\) or \\(m=-1\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "smithshill2025-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the angle between the vectors \\(\\begin{pmatrix}1\\\\ -1\\end{pmatrix}\\) and \\(\\begin{pmatrix}1\\\\ 0\\end{pmatrix}\\) ?",
+          "hint": "Use the dot product.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\((1)(1)+(-1)(0)=1\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(\\sqrt2\\text{ and }1\\)"
+            },
+            {
+              "explain": "Cosine.",
+              "work": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\theta=45^\\circ\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These do not have this cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(75^\\circ\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "smithshill2025-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the angle between the vectors \\(\\begin{pmatrix}-12\\\\ 5\\end{pmatrix}\\) and \\(\\begin{pmatrix}8\\\\ 6\\end{pmatrix}\\), correct to the nearest degree.",
+          "hint": "Use the dot product and keep its sign.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\((-12)(8)+(5)(6)=-66\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(13\\text{ and }10\\)"
+            },
+            {
+              "explain": "Cosine.",
+              "work": "\\(\\cos\\theta=-\\dfrac{66}{130}\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(\\theta\\approx120.5^\\circ\\approx121^\\circ\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(59^\\circ\\) drops the negative sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "nearest degree",
+              "note": "Round at the end."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(121^\\circ\\)",
+            "\\(59^\\circ\\)",
+            "\\(120^\\circ\\)",
+            "\\(31^\\circ\\)"
           ],
           "answer": 0
         }

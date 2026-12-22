@@ -1083,6 +1083,52 @@
           },
           "answer": "\\(n=1\\): \\(2=1\\cdot2!\\). Adding \\(((k+1)^2+1)(k+1)!\\) to \\(k(k+1)!\\) gives \\((k+1)(k+2)!\\).",
           "manual": true
+        },
+        {
+          "id": "smithshill2025-e1-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove for all integers \\(n\\ge1\\) that \\(3^{2n}-1\\) is divisible by 8.",
+          "hint": "Use the assumption to replace the power of three.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(3^2-1=8\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(3^{2k}=8P+1\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(3^{2k+2}-1=9(8P+1)-1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=72P+8=8(9P+1)\\)"
+            },
+            {
+              "explain": "So it holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 8",
+              "note": "Factor out \\(8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(8\\). If \\(3^{2k}-1=8P\\) then \\(3^{2k+2}-1=8(9P+1)\\).",
+          "manual": true
         }
       ]
     },

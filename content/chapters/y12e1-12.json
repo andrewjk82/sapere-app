@@ -2766,6 +2766,100 @@
             "\\(\\dfrac{1}{20}\\tan^{-1}\\dfrac{2x}{5}+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "smithshill2025-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the derivative of \\(y=3x\\cos^{-1}(3x)\\)?",
+          "hint": "Use the product rule, and the chain rule on inverse cosine.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\(y'=(3x)'\\cos^{-1}3x+3x(\\cos^{-1}3x)'\\)"
+            },
+            {
+              "explain": "Derivatives.",
+              "work": "\\((3x)'=3,\\qquad(\\cos^{-1}3x)'=-\\dfrac{3}{\\sqrt{1-9x^2}}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(3\\cos^{-1}3x-\\dfrac{9x}{\\sqrt{1-9x^2}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has the wrong sign; C and D do not differentiate \\(3x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Product and chain rules."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\cos^{-1}(3x)+\\dfrac{9x}{\\sqrt{1-9x^2}}\\)",
+            "\\(3\\cos^{-1}(3x)-\\dfrac{9x}{\\sqrt{1-9x^2}}\\)",
+            "\\(3x\\cos^{-1}(3x)+\\dfrac{9x}{\\sqrt{1-9x^2}}\\)",
+            "\\(3x\\cos^{-1}(3x)-\\dfrac{9x}{\\sqrt{1-9x^2}}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "smithshill2025-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the value of \\(\\displaystyle\\int_0^1\\dfrac{dx}{4+4x^2}\\) ?",
+          "hint": "Take the common factor out first.",
+          "steps": [
+            {
+              "explain": "Factor out \\(\\dfrac{1}{4}\\).",
+              "work": "\\(\\dfrac{1}{4}\\int_0^1\\dfrac{dx}{1+x^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{4}\\left[\\tan^{-1}x\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{4}\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{16}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These miss the factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of",
+              "note": "Inverse tangent."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{16}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -5470,6 +5564,57 @@
             "\\(-\\dfrac{16}{5}\\)",
             "\\(\\dfrac{144}{5}\\)",
             "\\(\\dfrac{64}{5}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "smithshill2025-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(u=5x^3-1\\), or otherwise, find\n\\(\\displaystyle\\int x^2(5x^3-1)^5\\,dx\\).",
+          "hint": "Differentiate u and replace the other factor.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=15x^2\\,dx\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{1}{15}\\int u^5\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{u^6}{90}+C\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac{(5x^3-1)^6}{90}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These miss the factor \\(\\dfrac{1}{15}\\) or use a wrong rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Find \\(du\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{(5x^3-1)^6}{90}+C\\)",
+            "\\(\\dfrac{(5x^3-1)^6}{6}+C\\)",
+            "\\(\\dfrac{(5x^3-1)^6}{30}+C\\)",
+            "\\(\\dfrac{x^3(5x^3-1)^6}{18}+C\\)"
           ],
           "answer": 0
         }
@@ -9095,6 +9240,53 @@
             "\\(\\dfrac{x}{2}+\\dfrac{\\sin8x}{8}+c\\)",
             "\\(\\dfrac{x}{2}-\\dfrac{\\sin8x}{16}+c\\)",
             "\\(\\dfrac{\\cos^34x}{12}+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "smithshill2025-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate\n\\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\sin^23x\\,dx\\).",
+          "hint": "Use the double angle formula.",
+          "steps": [
+            {
+              "explain": "Double angle.",
+              "work": "\\(\\sin^23x=\\dfrac{1-\\cos6x}{2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\left[x-\\dfrac{\\sin6x}{6}\\right]_0^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{2}\\left(\\dfrac{\\pi}{3}-0\\right)=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These miss the half or keep a term that is zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Reduce the power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill High School 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{6}-\\dfrac{1}{12}\\)"
           ],
           "answer": 0
         }
