@@ -778,6 +778,53 @@
             "\\(210\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2020-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the term independent of \\(x\\) in the expansion of \\(\\left(2x^2-\\dfrac{3}{x}\\right)^9\\).",
+          "hint": "Set the power of \\(x\\) in the general term to zero.",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\(\\dbinom{9}{k}(2x^2)^{9-k}\\left(-\\dfrac{3}{x}\\right)^k\\)"
+            },
+            {
+              "explain": "Power of \\(x\\).",
+              "work": "\\(18-3k=0\\ \\Rightarrow\\ k=6\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dbinom{9}{6}\\times2^3\\times(-3)^6=84\\times8\\times729=489888\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\((-3)^6\\) is positive; the others miss a factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of",
+              "note": "Power \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(489888\\)",
+            "\\(-489888\\)",
+            "\\(145152\\)",
+            "\\(5832\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -3813,6 +3860,53 @@
             "\\(19\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "northsydneygirls2020-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Donald, Melania and five other people get on a bus one at a time.\nIn how many ways can the seven people board the bus if Melania refuses to get on immediately following Donald?",
+          "hint": "Count all orders and subtract the forbidden ones.",
+          "steps": [
+            {
+              "explain": "All orders.",
+              "work": "\\(7!=5040\\)"
+            },
+            {
+              "explain": "Forbidden: treat Donald then Melania as one block.",
+              "work": "\\(6!=720\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(5040-720=4320\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(720\\) is the forbidden count; \\(3600\\) forbids both orders."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "immediately following",
+              "note": "Only the order Donald then Melania."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4320\\)",
+            "\\(720\\)",
+            "\\(3600\\)",
+            "\\(5039\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6284,6 +6378,167 @@
             "\\(8\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "northsydneygirls2020-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A \\(4\\)-digit number begins with \\(1\\) and has exactly one pair of identical digits (not necessarily adjacent).",
+          "parts": [
+            {
+              "id": "northsydneygirls2020-e1-q13ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) How many such numbers can be formed if the repeated digit is \\(1\\)?",
+              "hint": "Place the second \\(1\\) first.",
+              "steps": [
+                {
+                  "explain": "Position of the second \\(1\\).",
+                  "work": "\\(3\\)"
+                },
+                {
+                  "explain": "Fill the other two places with different digits from the other nine, in order.",
+                  "work": "\\(9\\times8=72\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(3\\times72=216\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(72\\) forgets the position; \\(243\\) allows the other two digits to match."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "repeated digit is \\(1\\)",
+                  "note": "One more \\(1\\) only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(216\\)",
+                "\\(72\\)",
+                "\\(243\\)",
+                "\\(432\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2020-e1-q13cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) How many such numbers can be formed in total?",
+              "hint": "Add the case where the repeated digit is not \\(1\\).",
+              "steps": [
+                {
+                  "explain": "Repeated digit not \\(1\\): choose it and its two places.",
+                  "work": "\\(9\\times\\dbinom{3}{2}=27\\)"
+                },
+                {
+                  "explain": "Fill the last place with a digit other than \\(1\\) and the repeated one.",
+                  "work": "\\(8\\)"
+                },
+                {
+                  "explain": "Case total.",
+                  "work": "\\(27\\times8=216\\)"
+                },
+                {
+                  "explain": "Add the case from part (i).",
+                  "work": "\\(216+216=432\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(216\\) counts one case only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in total",
+                  "note": "Two cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(432\\)",
+                "\\(216\\)",
+                "\\(648\\)",
+                "\\(504\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e1-q14c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "By considering a group of students consisting of \\(n\\) boys and \\(n\\) girls, or otherwise, prove the identity: \\(\\dbinom{2n}{3}=2\\dbinom{n}{3}+2n\\dbinom{n}{2}\\).",
+          "hint": "Count the groups of three in two different ways.",
+          "steps": [
+            {
+              "explain": "Left side: groups of \\(3\\) from \\(2n\\) students.",
+              "work": "\\(\\dbinom{2n}{3}\\)"
+            },
+            {
+              "explain": "All boys or all girls.",
+              "work": "\\(2\\dbinom{n}{3}\\)"
+            },
+            {
+              "explain": "Two boys and one girl.",
+              "work": "\\(\\dbinom{n}{2}\\times n\\)"
+            },
+            {
+              "explain": "Two girls and one boy.",
+              "work": "\\(\\dbinom{n}{2}\\times n\\)"
+            },
+            {
+              "explain": "The cases cover every group exactly once.",
+              "work": "\\(\\dbinom{2n}{3}=2\\dbinom{n}{3}+2n\\dbinom{n}{2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove the identity",
+              "note": "Count in two ways."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "Choose 3 from 2n: all of one gender in \\(2\\binom n3\\) ways, or two of one gender and one of the other in \\(2n\\binom n2\\) ways.",
+          "manual": true
         }
       ]
     },
@@ -7506,6 +7761,112 @@
             "\\(\\dfrac{13}{25}\\)",
             "\\(\\dfrac{4}{5}\\)",
             "\\(\\dfrac{12}{161}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneygirls2020-e1-q6",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "From the set of integers \\(1, 2, 3, \\ldots, 999\\), numbers are selected one at a time without repetition. How many numbers need to be chosen to guarantee that we have chosen at least four multiples of \\(9\\)?",
+          "hint": "Think of the worst case.",
+          "steps": [
+            {
+              "explain": "Count the multiples of \\(9\\).",
+              "work": "\\(999\\div9=111\\)"
+            },
+            {
+              "explain": "Count the other numbers.",
+              "work": "\\(999-111=888\\)"
+            },
+            {
+              "explain": "Worst case: all of these are chosen first, then four multiples.",
+              "work": "\\(888+4=892\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not allow for the worst case."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "guarantee",
+              "note": "Consider the worst case."
+            },
+            {
+              "text": "at least four",
+              "note": "Four multiples are needed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(37\\)",
+            "\\(444\\)",
+            "\\(445\\)",
+            "\\(892\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "northsydneygirls2020-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "An exam sat by \\(130\\) students was marked out of \\(25\\) marks. No half marks were awarded and exactly four students scored full marks.\nA total of \\(N\\) students received the modal mark. What is the smallest value of \\(N\\) ? Justify your answer.",
+          "hint": "Use the pigeonhole principle on the other marks.",
+          "steps": [
+            {
+              "explain": "Remove the four full marks.",
+              "work": "\\(130-4=126\\)"
+            },
+            {
+              "explain": "The other possible marks are \\(0\\) to \\(24\\).",
+              "work": "\\(25\\text{ marks}\\)"
+            },
+            {
+              "explain": "Pigeonhole principle.",
+              "work": "\\(126=5\\times25+1\\)"
+            },
+            {
+              "explain": "So some mark is received by at least \\(6\\) students, and \\(6\\) can be achieved.",
+              "work": "\\(N=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(5\\) only covers \\(125\\) students."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest value",
+              "note": "Spread the students evenly."
+            },
+            {
+              "text": "Justify your answer",
+              "note": "Pigeonhole principle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(6\\)",
+            "\\(5\\)",
+            "\\(4\\)",
+            "\\(7\\)"
           ],
           "answer": 0
         }

@@ -3535,6 +3535,53 @@
           },
           "answer": "Put \\(x=\\dfrac{\\pi}{8}\\); the right side is \\(\\tan\\left(\\dfrac{\\pi}{4}-\\dfrac{\\pi}{8}\\right)=\\tan\\dfrac{\\pi}{8}\\).",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2020-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\tan\\left(2\\cos^{-1}\\dfrac{12}{13}\\right)\\).",
+          "hint": "Let \\(A=\\cos^{-1}\\dfrac{12}{13}\\) and draw a right triangle.",
+          "steps": [
+            {
+              "explain": "Triangle.",
+              "work": "\\(\\cos A=\\dfrac{12}{13},\\quad\\tan A=\\dfrac{5}{12}\\)"
+            },
+            {
+              "explain": "Double angle.",
+              "work": "\\(\\tan2A=\\dfrac{2\\tan A}{1-\\tan^2A}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{\\dfrac{5}{6}}{1-\\dfrac{25}{144}}=\\dfrac{120}{119}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(\\dfrac{5}{6}\\) is only \\(2\\tan A\\); \\(\\dfrac{120}{169}\\) is \\(\\sin2A\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Use a triangle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{120}{119}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{120}{169}\\)",
+            "\\(\\dfrac{119}{120}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5790,6 +5837,53 @@
             "\\(2\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "northsydneygirls2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find a general solution to \\(\\sin x=\\dfrac{\\sqrt3}{2}\\).",
+          "hint": "Sine is positive in two quadrants.",
+          "steps": [
+            {
+              "explain": "Acute solution.",
+              "work": "\\(x=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Second quadrant solution.",
+              "work": "\\(x=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Add whole turns, \\(k\\) an integer.",
+              "work": "\\(x=\\dfrac{\\pi}{3}+2k\\pi,\\ \\dfrac{2\\pi}{3}+2k\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others include angles with a negative sine or use the wrong base angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "general solution",
+              "note": "All turns."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\pi}{3}+2k\\pi\\) or \\(\\dfrac{2\\pi}{3}+2k\\pi\\)",
+            "\\(x=\\dfrac{\\pi}{3}+2k\\pi\\) or \\(-\\dfrac{\\pi}{3}+2k\\pi\\)",
+            "\\(x=\\dfrac{\\pi}{6}+2k\\pi\\) or \\(\\dfrac{5\\pi}{6}+2k\\pi\\)",
+            "\\(x=\\dfrac{\\pi}{3}+k\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8494,6 +8588,61 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By writing \\(4\\sin\\theta+5\\cos\\theta\\) in the form \\(R\\sin(\\theta+\\alpha)\\), or otherwise, find all solutions to \\(4\\sin\\theta+5\\cos\\theta=3\\) in the interval \\([0,2\\pi]\\).",
+          "hint": "Find \\(R\\) and \\(\\alpha\\), then widen the interval by \\(\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Find \\(R\\) and \\(\\alpha\\).",
+              "work": "\\(R=\\sqrt{41},\\quad\\tan\\alpha=\\dfrac{5}{4},\\ \\alpha\\approx0.8961\\)"
+            },
+            {
+              "explain": "Equation.",
+              "work": "\\(\\sin(\\theta+\\alpha)=\\dfrac{3}{\\sqrt{41}}\\)"
+            },
+            {
+              "explain": "Interval for \\(\\theta+\\alpha\\).",
+              "work": "\\(0.8961\\le\\theta+\\alpha\\le7.1793\\)"
+            },
+            {
+              "explain": "Solutions there.",
+              "work": "\\(\\theta+\\alpha\\approx\\pi-0.4876,\\ 2\\pi+0.4876\\)"
+            },
+            {
+              "explain": "Subtract \\(\\alpha\\).",
+              "work": "\\(\\theta\\approx1.76,\\ 5.87\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(0.49\\) and \\(2.65\\) are values of \\(\\theta+\\alpha\\); the others use a wrong \\(\\alpha\\) or miss a root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "all solutions",
+              "note": "Check the interval."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\theta\\approx1.76,\\ 5.87\\)",
+            "\\(\\theta\\approx0.49,\\ 2.65\\)",
+            "\\(\\theta\\approx1.76\\) only",
+            "\\(\\theta\\approx1.38,\\ 6.25\\)"
+          ],
+          "answer": 0
         }
       ]
     }

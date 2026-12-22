@@ -1304,6 +1304,53 @@
             "\\(\\dfrac{9}{8}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneygirls2020-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "When the polynomial \\(P(x)\\) is divided by \\(x^2-16\\) the remainder is \\(3x-1\\).\nWhat is the remainder when \\(P(x)\\) is divided by \\(x-4\\) ?",
+          "hint": "Write the division identity and substitute a suitable value.",
+          "steps": [
+            {
+              "explain": "Division identity.",
+              "work": "\\(P(x)=(x^2-16)Q(x)+3x-1\\)"
+            },
+            {
+              "explain": "Remainder theorem.",
+              "work": "\\(\\text{remainder}=P(4)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(P(4)=0\\cdot Q(4)+12-1=11\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(-13\\) is \\(P(-4)\\); the remainder on a linear divisor is a constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divided by \\(x-4\\)",
+              "note": "Find \\(P(4)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(11\\)",
+            "\\(-13\\)",
+            "\\(3x-1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -3671,6 +3718,57 @@
             "\\(x=-1,\\ -\\dfrac{2}{3},\\ 2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2020-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(x=2\\) is a zero of multiplicity \\(r>1\\) of the polynomial \\(P(x)=(x-2)Q(x)\\), where \\(Q(x)\\) is a polynomial.\nWhich of the following statements need not be true?",
+          "hint": "Multiplicity \\(r>1\\) means at least a double zero.",
+          "steps": [
+            {
+              "explain": "\\(2\\) is a zero of \\(P\\).",
+              "work": "\\(P(2)=0\\)"
+            },
+            {
+              "explain": "It is at least a double zero, so \\(Q\\) also has the factor.",
+              "work": "\\(Q(2)=0\\)"
+            },
+            {
+              "explain": "A repeated zero is also a zero of the derivative.",
+              "work": "\\(P'(2)=0\\)"
+            },
+            {
+              "explain": "\\(Q'(2)=0\\) needs \\(r\\ge3\\), so it need not be true.",
+              "work": "\\(r=2:\\ Q'(2)\\ne0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other three always hold."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "need not be true",
+              "note": "Test \\(r=2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(P(2)=0\\)",
+            "\\(Q(2)=0\\)",
+            "\\(P'(2)=0\\)",
+            "\\(Q'(2)=0\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -6604,6 +6702,53 @@
             "\\(b=-6,\\ c=0\\)",
             "\\(b=-6,\\ c=16\\)",
             "\\(b=6,\\ c=0\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneygirls2020-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the equation \\(x^2+2x+3=0\\).\nWhat is the sum of the reciprocals of the roots of this equation?",
+          "hint": "Write the sum of reciprocals with a common denominator.",
+          "steps": [
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}\\)"
+            },
+            {
+              "explain": "Sum and product of roots.",
+              "work": "\\(\\alpha+\\beta=-2,\\quad\\alpha\\beta=3\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose the sign or invert the fraction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reciprocals",
+              "note": "Use sum and product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(-\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)"
           ],
           "answer": 1
         }

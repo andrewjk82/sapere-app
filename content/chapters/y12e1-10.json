@@ -3797,6 +3797,176 @@
             "Yes, it would have landed about \\(448\\) m away"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2020-e1-q13d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A projectile is fired from a point \\(20\\) metres above level ground, with a velocity of \\(30\\) ms\\(^{-1}\\) and at an angle of \\(\\alpha^\\circ\\) above the horizontal.\n\nThe displacement, velocity and acceleration of the projectile at any time are given by the displacement vector \\(\\underset{\\sim}{r}\\), the velocity vector \\(\\underset{\\sim}{v}\\) and the acceleration vector \\(\\underset{\\sim}{a}\\) respectively. The initial velocity of the projectile is represented by the vector \\(\\underset{\\sim}{u}\\).\n\nThe acceleration vector is \\(\\underset{\\sim}{a}=-10\\underset{\\sim}{j}\\) and has units of ms\\(^{-2}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"322.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,170.0 321.0,173.6 321.0,166.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"195.0\" x2=\"60.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"60.0,10.0 63.6,19.0 56.4,19.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,120.0 61.9,117.6 63.9,115.3 65.8,113.0 67.8,110.7 69.7,108.6 71.7,106.5 73.6,104.4 75.6,102.4 77.5,100.5 79.5,98.6 81.4,96.8 83.3,95.0 85.3,93.3 87.2,91.7 89.2,90.1 91.1,88.6 93.1,87.1 95.0,85.7 97.0,84.4 98.9,83.1 100.8,81.9 102.8,80.7 104.7,79.6 106.7,78.5 108.6,77.5 110.6,76.6 112.5,75.7 114.5,74.9 116.4,74.2 118.3,73.4 120.3,72.8 122.2,72.2 124.2,71.7 126.1,71.2 128.1,70.8 130.0,70.5 132.0,70.2 133.9,69.9 135.9,69.8 137.8,69.7 139.7,69.6 141.7,69.6 143.6,69.7 145.6,69.8 147.5,70.0 149.5,70.2 151.4,70.5 153.4,70.8 155.3,71.3 157.2,71.7 159.2,72.3 161.1,72.9 163.1,73.5 165.0,74.2 167.0,75.0 168.9,75.8 170.9,76.7 172.8,77.6 174.8,78.6 176.7,79.7 178.6,80.8 180.6,82.0 182.5,83.2 184.5,84.5 186.4,85.8 188.4,87.2 190.3,88.7 192.3,90.2 194.2,91.8 196.1,93.5 198.1,95.2 200.0,96.9 202.0,98.8 203.9,100.6 205.9,102.6 207.8,104.6 209.8,106.6 211.7,108.7 213.7,110.9 215.6,113.1 217.5,115.4 219.5,117.8 221.4,120.2 223.4,122.6 225.3,125.2 227.3,127.8 229.2,130.4 231.2,133.1 233.1,135.9 235.1,138.7 237.0,141.5 238.9,144.5 240.9,147.5 242.8,150.5 244.8,153.6 246.7,156.8 248.7,160.0 250.6,163.3 252.6,166.7 254.5,170.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"107.5\" y2=\"59.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"112.0,54.0 109.3,63.3 103.6,58.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"122.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"82.0,120.0 82.0,119.3 82.0,118.7 81.9,118.0 81.8,117.4 81.8,116.7 81.7,116.1 81.5,115.5 81.4,114.8 81.2,114.2 81.0,113.6 80.8,112.9 80.6,112.3 80.4,111.7 80.1,111.1 79.9,110.5 79.6,109.9 79.3,109.4 78.9,108.8 78.6,108.2 78.2,107.7 77.9,107.2 77.5,106.6 77.1,106.1 76.7,105.6 76.2,105.1 75.8,104.7 75.3,104.2 74.8,103.8 74.3,103.3 73.8,102.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"118.0\" y=\"48.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 ms⁻¹</text><text x=\"36.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><circle cx=\"60.0\" cy=\"120.0\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneygirls2020-e1-q13di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write down, in component form, the initial velocity vector \\(\\underset{\\sim}{u}\\).",
+              "hint": "Resolve the speed of \\(30\\) into two components.",
+              "steps": [
+                {
+                  "explain": "Horizontal and vertical components.",
+                  "work": "\\(\\underset{\\sim}{u}=30\\cos\\alpha\\,\\underset{\\sim}{i}+30\\sin\\alpha\\,\\underset{\\sim}{j}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"322.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,170.0 321.0,173.6 321.0,166.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"195.0\" x2=\"60.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"60.0,10.0 63.6,19.0 56.4,19.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,120.0 61.9,117.6 63.9,115.3 65.8,113.0 67.8,110.7 69.7,108.6 71.7,106.5 73.6,104.4 75.6,102.4 77.5,100.5 79.5,98.6 81.4,96.8 83.3,95.0 85.3,93.3 87.2,91.7 89.2,90.1 91.1,88.6 93.1,87.1 95.0,85.7 97.0,84.4 98.9,83.1 100.8,81.9 102.8,80.7 104.7,79.6 106.7,78.5 108.6,77.5 110.6,76.6 112.5,75.7 114.5,74.9 116.4,74.2 118.3,73.4 120.3,72.8 122.2,72.2 124.2,71.7 126.1,71.2 128.1,70.8 130.0,70.5 132.0,70.2 133.9,69.9 135.9,69.8 137.8,69.7 139.7,69.6 141.7,69.6 143.6,69.7 145.6,69.8 147.5,70.0 149.5,70.2 151.4,70.5 153.4,70.8 155.3,71.3 157.2,71.7 159.2,72.3 161.1,72.9 163.1,73.5 165.0,74.2 167.0,75.0 168.9,75.8 170.9,76.7 172.8,77.6 174.8,78.6 176.7,79.7 178.6,80.8 180.6,82.0 182.5,83.2 184.5,84.5 186.4,85.8 188.4,87.2 190.3,88.7 192.3,90.2 194.2,91.8 196.1,93.5 198.1,95.2 200.0,96.9 202.0,98.8 203.9,100.6 205.9,102.6 207.8,104.6 209.8,106.6 211.7,108.7 213.7,110.9 215.6,113.1 217.5,115.4 219.5,117.8 221.4,120.2 223.4,122.6 225.3,125.2 227.3,127.8 229.2,130.4 231.2,133.1 233.1,135.9 235.1,138.7 237.0,141.5 238.9,144.5 240.9,147.5 242.8,150.5 244.8,153.6 246.7,156.8 248.7,160.0 250.6,163.3 252.6,166.7 254.5,170.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"107.5\" y2=\"59.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"112.0,54.0 109.3,63.3 103.6,58.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"122.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"82.0,120.0 82.0,119.3 82.0,118.7 81.9,118.0 81.8,117.4 81.8,116.7 81.7,116.1 81.5,115.5 81.4,114.8 81.2,114.2 81.0,113.6 80.8,112.9 80.6,112.3 80.4,111.7 80.1,111.1 79.9,110.5 79.6,109.9 79.3,109.4 78.9,108.8 78.6,108.2 78.2,107.7 77.9,107.2 77.5,106.6 77.1,106.1 76.7,105.6 76.2,105.1 75.8,104.7 75.3,104.2 74.8,103.8 74.3,103.3 73.8,102.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"118.0\" y=\"48.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 ms⁻¹</text><text x=\"36.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><circle cx=\"60.0\" cy=\"120.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"104.0\" y2=\"120.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"120.0\" x2=\"104.0\" y2=\"64.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 cos α</text><text x=\"110.0\" y=\"94.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 sin α</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The third is the velocity at time \\(t\\), not the initial velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial velocity",
+                  "note": "At \\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(30\\cos\\alpha\\,\\underset{\\sim}{i}+30\\sin\\alpha\\,\\underset{\\sim}{j}\\)",
+                "\\(30\\sin\\alpha\\,\\underset{\\sim}{i}+30\\cos\\alpha\\,\\underset{\\sim}{j}\\)",
+                "\\(30\\cos\\alpha\\,\\underset{\\sim}{i}+(30\\sin\\alpha-10t)\\underset{\\sim}{j}\\)",
+                "\\(\\cos\\alpha\\,\\underset{\\sim}{i}+\\sin\\alpha\\,\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2020-e1-q13dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Derive the displacement vector \\(\\underset{\\sim}{r}\\) in component form.",
+              "hint": "Integrate the acceleration twice, using the initial conditions.",
+              "steps": [
+                {
+                  "explain": "Integrate the acceleration.",
+                  "work": "\\(\\underset{\\sim}{v}=-10t\\underset{\\sim}{j}+c_1\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\) the velocity is \\(u\\).",
+                  "work": "\\(\\underset{\\sim}{v}=30\\cos\\alpha\\,\\underset{\\sim}{i}+(30\\sin\\alpha-10t)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Integrate again.",
+                  "work": "\\(\\underset{\\sim}{r}=30t\\cos\\alpha\\,\\underset{\\sim}{i}+(30t\\sin\\alpha-5t^2)\\underset{\\sim}{j}+c_2\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\), the height is \\(20\\).",
+                  "work": "\\(\\underset{\\sim}{r}=30t\\cos\\alpha\\,\\underset{\\sim}{i}+(30t\\sin\\alpha-5t^2+20)\\underset{\\sim}{j}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Derive",
+                  "note": "Start from the acceleration."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\underset{\\sim}{r}=30t\\cos\\alpha\\,\\underset{\\sim}{i}+(30t\\sin\\alpha-5t^2+20)\\underset{\\sim}{j}\\)",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2020-e1-q13diii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) By showing that the Cartesian equation of the trajectory is \\(y=x\\tan\\alpha-\\dfrac{x^2}{180}\\sec^2\\alpha+20\\), or otherwise, find the value(s) of \\(\\alpha\\) for which the projectile will hit a target \\(90\\) metres down-range and \\(1\\) metre above the ground.",
+              "hint": "Eliminate \\(t\\), then solve a quadratic in \\(\\tan\\alpha\\).",
+              "steps": [
+                {
+                  "explain": "Time from the horizontal motion.",
+                  "work": "\\(t=\\dfrac{x}{30\\cos\\alpha}\\)"
+                },
+                {
+                  "explain": "Substitute into \\(y\\).",
+                  "work": "\\(y=x\\tan\\alpha-\\dfrac{x^2}{180}\\sec^2\\alpha+20\\)"
+                },
+                {
+                  "explain": "Use \\((90,1)\\) and \\(\\sec^2\\alpha=1+\\tan^2\\alpha\\).",
+                  "work": "\\(1=90\\tan\\alpha-45(1+\\tan^2\\alpha)+20\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"322.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,170.0 321.0,173.6 321.0,166.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"195.0\" x2=\"60.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"60.0,10.0 63.6,19.0 56.4,19.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,120.0 61.9,117.6 63.9,115.3 65.8,113.0 67.8,110.7 69.7,108.6 71.7,106.5 73.6,104.4 75.6,102.4 77.5,100.5 79.5,98.6 81.4,96.8 83.3,95.0 85.3,93.3 87.2,91.7 89.2,90.1 91.1,88.6 93.1,87.1 95.0,85.7 97.0,84.4 98.9,83.1 100.8,81.9 102.8,80.7 104.7,79.6 106.7,78.5 108.6,77.5 110.6,76.6 112.5,75.7 114.5,74.9 116.4,74.2 118.3,73.4 120.3,72.8 122.2,72.2 124.2,71.7 126.1,71.2 128.1,70.8 130.0,70.5 132.0,70.2 133.9,69.9 135.9,69.8 137.8,69.7 139.7,69.6 141.7,69.6 143.6,69.7 145.6,69.8 147.5,70.0 149.5,70.2 151.4,70.5 153.4,70.8 155.3,71.3 157.2,71.7 159.2,72.3 161.1,72.9 163.1,73.5 165.0,74.2 167.0,75.0 168.9,75.8 170.9,76.7 172.8,77.6 174.8,78.6 176.7,79.7 178.6,80.8 180.6,82.0 182.5,83.2 184.5,84.5 186.4,85.8 188.4,87.2 190.3,88.7 192.3,90.2 194.2,91.8 196.1,93.5 198.1,95.2 200.0,96.9 202.0,98.8 203.9,100.6 205.9,102.6 207.8,104.6 209.8,106.6 211.7,108.7 213.7,110.9 215.6,113.1 217.5,115.4 219.5,117.8 221.4,120.2 223.4,122.6 225.3,125.2 227.3,127.8 229.2,130.4 231.2,133.1 233.1,135.9 235.1,138.7 237.0,141.5 238.9,144.5 240.9,147.5 242.8,150.5 244.8,153.6 246.7,156.8 248.7,160.0 250.6,163.3 252.6,166.7 254.5,170.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"107.5\" y2=\"59.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"112.0,54.0 109.3,63.3 103.6,58.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"122.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"82.0,120.0 82.0,119.3 82.0,118.7 81.9,118.0 81.8,117.4 81.8,116.7 81.7,116.1 81.5,115.5 81.4,114.8 81.2,114.2 81.0,113.6 80.8,112.9 80.6,112.3 80.4,111.7 80.1,111.1 79.9,110.5 79.6,109.9 79.3,109.4 78.9,108.8 78.6,108.2 78.2,107.7 77.9,107.2 77.5,106.6 77.1,106.1 76.7,105.6 76.2,105.1 75.8,104.7 75.3,104.2 74.8,103.8 74.3,103.3 73.8,102.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"118.0\" y=\"48.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 ms⁻¹</text><text x=\"36.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><circle cx=\"60.0\" cy=\"120.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"240.0\" cy=\"162.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"240.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">target (90, 1)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Quadratic.",
+                  "work": "\\(45\\tan^2\\alpha-90\\tan\\alpha+26=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\tan\\alpha\\approx1.6498\\ \\text{or}\\ 0.3502\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(\\alpha\\approx58^\\circ47'\\ \\text{or}\\ 19^\\circ18'\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Both roots give a valid path."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value(s)",
+                  "note": "There may be two angles."
+                },
+                {
+                  "text": "\\(1\\) metre above the ground",
+                  "note": "Use \\(y=1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "13diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\alpha=19^\\circ18'\\) or \\(58^\\circ47'\\)",
+                "\\(\\alpha=58^\\circ47'\\) only",
+                "\\(\\alpha=19^\\circ18'\\) only",
+                "\\(\\alpha=31^\\circ13'\\) or \\(70^\\circ42'\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },

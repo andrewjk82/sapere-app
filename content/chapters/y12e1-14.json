@@ -7499,6 +7499,112 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The rate at which water evaporates from a pool is proportional to the volume of water remaining in the pool, that is \\(\\dfrac{dV}{dt}=k(V_0-V)\\), where \\(V\\) is the volume of water in litres which has evaporated, \\(V_0\\) is the initial volume of water in the pool, \\(k\\) is a constant, and \\(t\\) is the time in days since evaporation began.",
+          "parts": [
+            {
+              "id": "northsydneygirls2020-e1-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(V=V_0\\left(1-e^{-kt}\\right)\\) satisfies the above differential equation.",
+              "hint": "Differentiate and replace the exponential.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dV}{dt}=kV_0e^{-kt}\\)"
+                },
+                {
+                  "explain": "From the function.",
+                  "work": "\\(V_0e^{-kt}=V_0-V\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(\\dfrac{dV}{dt}=k(V_0-V)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Differentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dV}{dt}=kV_0e^{-kt}=k(V_0-V)\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2020-e1-q14bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) It takes \\(5\\) days for one quarter of the original volume of water to evaporate. Determine how much longer it will take for the second quarter of the original volume to evaporate. Give your answer in days, correct to one decimal place.",
+              "hint": "Find \\(k\\), then find when half has evaporated.",
+              "steps": [
+                {
+                  "explain": "After \\(5\\) days.",
+                  "work": "\\(\\dfrac{1}{4}=1-e^{-5k}\\ \\Rightarrow\\ e^{-5k}=\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "Value of \\(k\\).",
+                  "work": "\\(k=-\\dfrac{1}{5}\\ln\\dfrac{3}{4}\\approx0.05754\\)"
+                },
+                {
+                  "explain": "Half evaporated.",
+                  "work": "\\(e^{-kt}=\\dfrac{1}{2}\\ \\Rightarrow\\ t=\\dfrac{\\ln2}{k}\\approx12.0\\)"
+                },
+                {
+                  "explain": "Extra time.",
+                  "work": "\\(12.047-5\\approx7.0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(12.0\\) is the total time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "how much longer",
+                  "note": "Subtract the first \\(5\\) days."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(7.0\\) days",
+                "\\(12.0\\) days",
+                "\\(5.0\\) days",
+                "\\(3.5\\) days"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     }

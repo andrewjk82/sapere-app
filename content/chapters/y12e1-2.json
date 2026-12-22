@@ -2058,6 +2058,52 @@
           },
           "answer": "\\(n=1\\) gives \\(35\\); the step gives \\(5(27M-5\\times2^{k+2})\\).",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2020-e1-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\(4^n+14\\) is divisible by \\(6\\) for all positive integers \\(n\\).",
+          "hint": "Replace \\(4^k\\) using the assumption.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(4+14=18=6\\times3\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(4^k+14=6M\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(4^{k+1}+14=4(6M-14)+14\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=24M-42=6(4M-7)\\)"
+            },
+            {
+              "explain": "So it holds for all positive integers \\(n\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(6\\)",
+              "note": "Factor out \\(6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\) gives \\(18\\); the step gives \\(4^{k+1}+14=6(4M-7)\\).",
+          "manual": true
         }
       ]
     }
