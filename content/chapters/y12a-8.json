@@ -24283,6 +24283,146 @@
             "school": "Ravenswood",
             "number": "18"
           }
+        },
+        {
+          "id": "shore2023-adv-q16",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Sophie retires from being a teacher, with a superannuation balance of \\(\\$775\\,320\\). She decides on receiving a monthly annuity of \\(\\$7000\\), with 7.5 % per annum interest paid on the balance, before the annuity is paid at the end of each month.\n\nThe annuity can be modelled by the recurrence relation\n\n\\(T_{n+1}=(1+r)T_{n}-7000,\\qquad T_{0}=775320\\)\n\nwhere \\(T_{n}\\) represents the balance in the superannuation fund after \\(n\\) months.",
+          "parts": [
+            {
+              "id": "shore2023-adv-q16-a",
+              "type": "review",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Show that \\(r=0.00625\\).",
+              "hint": "The interest is quoted per year but paid every month. Divide the annual rate by the number of months in a year (as a decimal).",
+              "steps": [
+                {
+                  "explain": "Convert the annual rate from a percentage to a decimal.",
+                  "work": "\\(7.5\\%=\\dfrac{7.5}{100}=0.075\\)"
+                },
+                {
+                  "explain": "The interest is paid every month, and there are 12 months in a year, so the monthly rate is one twelfth of the annual rate.",
+                  "work": "\\(r=\\dfrac{0.075}{12}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(r=0.00625\\)"
+                },
+                {
+                  "explain": "Check: twelve months of \\(0.00625\\) add up to the annual rate, and the monthly growth multiplier is \\(1+r=1.00625\\).",
+                  "work": "\\(12\\times0.00625=0.075=7.5\\%\\ \\checkmark\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Say clearly what you divide by and why: 12 months in a year."
+                }
+              ],
+              "answer": "The annual interest rate is 7.5% = 0.075. It is paid monthly, so the monthly rate is \\(r=\\dfrac{0.075}{12}=0.00625\\).",
+              "solution": "The annual interest rate is 7.5% = 0.075. It is paid monthly, so the monthly rate is \\(r=\\dfrac{0.075}{12}=0.00625\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-adv-q16-b",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "After 3 months, what is the balance remaining in the fund?",
+              "hint": "Use the recurrence relation three times: each time multiply the previous balance by 1.00625 and then subtract 7000. Keep the full calculator value until the end.",
+              "steps": [
+                {
+                  "explain": "Use the recurrence relation with \\(1+r=1.00625\\) for the first month: multiply, then subtract the annuity.",
+                  "work": "\\(T_{1}=1.00625\\times775320-7000=773\\,165.75\\)"
+                },
+                {
+                  "explain": "Second month.",
+                  "work": "\\(T_{2}=1.00625\\times773165.75-7000=770\\,998.04\\)"
+                },
+                {
+                  "explain": "Third month.",
+                  "work": "\\(T_{3}=1.00625\\times770998.04-7000=768\\,816.77\\)"
+                },
+                {
+                  "explain": "State the answer with units.",
+                  "work": "The balance after 3 months is \\(\\$768\\,816.77\\)."
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(\\$754\\,320.00\\)): this ignores the interest (\\(775320-3\\times7000\\)).\nC (\\(\\$770\\,998.04\\)) is the balance after only 2 months, \\(T_{2}\\).\nD (\\(\\$773\\,165.75\\)) is the balance after 1 month, \\(T_{1}\\). The correct answer is A, \\(T_{3}\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "After 3 months",
+                  "note": "Three months means \\(T_{3}\\): apply the recurrence three times."
+                }
+              ],
+              "options": [
+                "\\(\\$768\\,816.77\\)",
+                "\\(\\$754\\,320.00\\)",
+                "\\(\\$770\\,998.04\\)",
+                "\\(\\$773\\,165.75\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\$768\\,816.77\\)"
+            },
+            {
+              "id": "shore2023-adv-q16-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Sophie received \\(\\$7000\\) per month for 189 months, in addition to a single payment of \\(\\$1000.40\\) to bring the balance to zero. Determine the interest component of the total amount Sophie received.",
+              "hint": "Work out everything Sophie received in total. Part of it was her own starting balance coming back to her; the rest must be interest. Subtract the starting balance.",
+              "steps": [
+                {
+                  "explain": "Find the total amount Sophie received: 189 monthly payments plus the final single payment.",
+                  "work": "\\(7000\\times189=1\\,323\\,000\\)\n\\(\\text{total}=1\\,323\\,000+1000.40=1\\,324\\,000.40\\)"
+                },
+                {
+                  "explain": "The starting balance of \\(\\$775\\,320\\) was her own money. The rest of what she received must come from interest.",
+                  "work": "\\(\\text{interest}=\\text{total received}-\\text{starting balance}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(1\\,324\\,000.40-775\\,320=548\\,680.40\\)"
+                },
+                {
+                  "explain": "State the answer.",
+                  "work": "interest component \\(=\\$548\\,680.40\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(\\$1\\,324\\,000.40\\)): this is the TOTAL received, which includes the principal.\nB (\\(\\$775\\,320\\)): this is the starting balance only.\nD (\\(\\$547\\,680\\)): this leaves out the final payment of \\(\\$1000.40\\). The correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "interest component",
+                  "note": "Interest = total received − the money she started with."
+                }
+              ],
+              "options": [
+                "\\(\\$1\\,324\\,000.40\\)",
+                "\\(\\$775\\,320.00\\)",
+                "\\(\\$548\\,680.40\\)",
+                "\\(\\$547\\,680.00\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\$548\\,680.40\\)"
+            }
+          ],
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q16"
+          }
         }
       ]
     },

@@ -8597,6 +8597,68 @@
             "origin": "teacher",
             "part": "b(i)"
           }
+        },
+        {
+          "id": "shore2023-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "For what values of \\(m\\) does the quadratic equation \\(x^{2}+mx+(m+1)^{2}=0\\) have two equal roots?",
+          "hint": "Two equal roots means the discriminant is zero. Identify \\(a\\), \\(b\\) and \\(c\\) in terms of \\(m\\), set \\(b^{2}-4ac=0\\) and solve the new quadratic in \\(m\\).",
+          "steps": [
+            {
+              "explain": "State the condition for two equal roots: the discriminant is zero.",
+              "work": "\\(\\Delta=b^{2}-4ac=0\\)"
+            },
+            {
+              "explain": "Identify the coefficients of \\(x^{2}+mx+(m+1)^{2}=0\\).",
+              "work": "\\(a=1\\)\n\\(b=m\\)\n\\(c=(m+1)^{2}\\)"
+            },
+            {
+              "explain": "Substitute into the discriminant and expand \\((m+1)^{2}\\) carefully.",
+              "work": "\\(\\Delta=m^{2}-4(1)(m+1)^{2}\\)\n\\(=m^{2}-4(m^{2}+2m+1)\\)\n\\(=m^{2}-4m^{2}-8m-4\\)\n\\(=-3m^{2}-8m-4\\)"
+            },
+            {
+              "explain": "Set \\(\\Delta=0\\) and multiply by \\(-1\\) to make the leading coefficient positive.",
+              "work": "\\(-3m^{2}-8m-4=0\\)\n\\(3m^{2}+8m+4=0\\)"
+            },
+            {
+              "explain": "Solve by factorising (two numbers that multiply to \\(3\\times4=12\\) and add to \\(8\\) are 2 and 6).",
+              "work": "\\(3m^{2}+6m+2m+4=0\\)\n\\(3m(m+2)+2(m+2)=0\\)\n\\((3m+2)(m+2)=0\\)\n\\(m=-\\dfrac{2}{3}\\quad\\text{or}\\quad m=-2\\)"
+            },
+            {
+              "explain": "Check one value. For \\(m=-2\\): \\(x^{2}-2x+1=(x-1)^{2}=0\\), a repeated root, as required.",
+              "work": "\\(m=-2:\\ (m+1)^{2}=1,\\ \\ \\Delta=4-4=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, B and C each have at least one wrong sign. They come from slips such as \\(\\Delta=3m^{2}-8m+4\\) (which gives \\(m=\\dfrac{2}{3},2\\)) or from expanding \\(-4(m+1)^{2}\\) without the minus sign.\nOnly D has both roots correct: \\(m=-\\dfrac{2}{3}\\) and \\(m=-2\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "two equal roots",
+              "note": "Equal roots mean \\(\\Delta=0\\)."
+            },
+            {
+              "text": "quadratic equation",
+              "note": "Expand \\((m+1)^{2}\\) fully before collecting terms."
+            }
+          ],
+          "options": [
+            "\\(m=\\dfrac{2}{3},\\ m=2\\)",
+            "\\(m=\\dfrac{2}{3},\\ m=-2\\)",
+            "\\(m=-\\dfrac{2}{3},\\ m=2\\)",
+            "\\(m=-\\dfrac{2}{3},\\ m=-2\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(m=-\\dfrac{2}{3},\\ m=-2\\)",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q10"
+          }
         }
       ]
     },

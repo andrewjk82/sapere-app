@@ -124,6 +124,7 @@ export const PAPERS = [
   ['roseville2022-adv', 'Roseville College', 2022, 12, 'Trial', A],
   ['scots2021-ext2', 'The Scots College', 2021, 12, 'Trial', E2],
   ['shore2022-ext2', 'Shore School', 2022, 12, 'Trial', E2],
+  ['shore2023-adv', 'Shore School', 2023, 12, 'Trial', A],
   ['smithshill2021-ext2', 'Smiths Hill High School', 2021, 12, 'Trial', E2],
   ['stgeorgegirls2020-ext2', 'St George Girls High School', 2020, 12, 'Trial', E2],
   ['sydneyboys2020-ext2', 'Sydney Boys High School', 2020, 12, 'Trial', E2],

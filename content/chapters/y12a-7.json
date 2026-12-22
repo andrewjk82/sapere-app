@@ -5361,6 +5361,68 @@
             "school": "Roseville College",
             "number": "Q32"
           }
+        },
+        {
+          "id": "shore2023-adv-q30",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A particle moves in a straight line with an initial displacement equal to 1 metre and initial velocity equal to \\(1\\ \\text{ms}^{-1}\\). Find the exact position of the particle after 5 seconds if its acceleration in \\(\\text{ms}^{-2}\\) is given by \\(a=2\\sin t\\). Give your answer to the nearest metre.",
+          "hint": "Acceleration is the derivative of velocity, and velocity is the derivative of displacement. Integrate twice, and use the two starting values (velocity 1 and displacement 1 at \\(t=0\\)) to find each constant. Your calculator must be in radians.",
+          "steps": [
+            {
+              "explain": "Integrate the acceleration to find the velocity. Do not forget the constant of integration.",
+              "work": "\\(a=2\\sin t\\)\n\\(v=\\int 2\\sin t\\,dt=-2\\cos t+C\\)"
+            },
+            {
+              "explain": "Use the initial velocity: at \\(t=0\\), \\(v=1\\).",
+              "work": "\\(1=-2\\cos0+C=-2+C\\)\n\\(C=3\\)\n\\(v=3-2\\cos t\\)"
+            },
+            {
+              "explain": "Integrate the velocity to find the displacement, with a new constant \\(D\\).",
+              "work": "\\(d=\\int(3-2\\cos t)\\,dt=3t-2\\sin t+D\\)"
+            },
+            {
+              "explain": "Use the initial displacement: at \\(t=0\\), \\(d=1\\).",
+              "work": "\\(1=0-0+D\\)\n\\(D=1\\)\n\\(d(t)=3t-2\\sin t+1\\)"
+            },
+            {
+              "explain": "Find the position after 5 seconds. Put the calculator in RADIAN mode: \\(\\sin5=-0.9589\\ldots\\).",
+              "work": "\\(d(5)=3(5)-2\\sin5+1=16-2(-0.9589)\\)\n\\(=16+1.9178=17.9178\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest metre. The exact position is \\(16-2\\sin5\\) metres.",
+              "work": "\\(d(5)\\approx18\\text{ m}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (16 m): the calculator was in DEGREE mode (\\(\\sin5^\\circ=0.087\\)).\nB (17 m): the \\(+1\\) from the initial displacement was forgotten (\\(15-2\\sin5=16.9\\)).\nC (8 m): the velocity constant was taken as \\(C=1\\) instead of 3 (\\(d=t-2\\sin t+1\\)). The correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "initial displacement",
+              "note": "Each integration gives a constant. Use the initial values to find both constants."
+            },
+            {
+              "text": "acceleration",
+              "note": "Acceleration → velocity → displacement: integrate each time."
+            }
+          ],
+          "options": [
+            "16 m",
+            "17 m",
+            "8 m",
+            "18 m"
+          ],
+          "answer": 3,
+          "solution": "18 m",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q30"
+          }
         }
       ]
     },
@@ -6887,6 +6949,158 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "d-q1"
+          }
+        },
+        {
+          "id": "shore2023-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Professor Smith has a colony of bacteria. Initially there are 1000 bacteria.\n\nThe number of bacteria \\(N(t)\\), after \\(t\\) minutes is given by \\(N(t)=1000e^{kt}\\).",
+          "parts": [
+            {
+              "id": "shore2023-adv-q23-a",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "After 20 minutes there are 2000 bacteria. Find the value of \\(k\\) correct to four decimal places.",
+              "hint": "Substitute \\(t=20\\) and \\(N=2000\\), divide by 1000, then take the natural log of both sides. Divide by 20 only AFTER you have taken the log.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(t=20\\) and \\(N=2000\\) into the formula.",
+                  "work": "\\(2000=1000e^{20k}\\)"
+                },
+                {
+                  "explain": "Divide both sides by 1000.",
+                  "work": "\\(2=e^{20k}\\)"
+                },
+                {
+                  "explain": "Take the natural logarithm of both sides. \\(\\ln e^{20k}=20k\\).",
+                  "work": "\\(\\ln2=20k\\)"
+                },
+                {
+                  "explain": "Divide by 20 and round to four decimal places.",
+                  "work": "\\(k=\\dfrac{\\ln2}{20}=0.034657\\ldots\\approx0.0347\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (0.6931): this is \\(\\ln2\\) itself, with the division by 20 forgotten.\nB (0.1000): this is \\(\\dfrac{2}{20}\\) (the logarithm was forgotten).\nD (0.3801): this is \\(\\dfrac{\\ln2000}{20}\\) (the division by 1000 was forgotten). The correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find the value of",
+                  "note": "Take natural logs to get the exponent down: \\(\\ln e^{x}=x\\)."
+                }
+              ],
+              "options": [
+                "0.6931",
+                "0.1000",
+                "0.0347",
+                "0.3801"
+              ],
+              "answer": 2,
+              "solution": "0.0347"
+            },
+            {
+              "id": "shore2023-adv-q23-b",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the amount of bacteria when \\(t=120\\).",
+              "hint": "Use the formula with \\(k\\) from part (a) and \\(t=120\\). Multiply \\(k\\) by \\(t\\) first, then use the \\(e^{x}\\) button, and do not forget the 1000.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(k=0.0347\\) and \\(t=120\\).",
+                  "work": "\\(N(120)=1000e^{0.0347\\times120}\\)"
+                },
+                {
+                  "explain": "Work out the exponent first.",
+                  "work": "\\(0.0347\\times120=4.164\\)\n\\(N(120)=1000e^{4.164}\\)"
+                },
+                {
+                  "explain": "Evaluate. \\(e^{4.164}=64.328\\ldots\\).",
+                  "work": "\\(N(120)=64\\,328\\)\nabout 64 328 bacteria.",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"200.0\" x2=\"440.0\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"58\" y=\"190.9\" width=\"44\" height=\"9.1\" fill=\"#2563eb\" fill-opacity=\".35\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"80.0\" y=\"184.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 000</text><text x=\"80.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"110\" y=\"164.9\" width=\"44\" height=\"35.1\" fill=\"#2563eb\" fill-opacity=\".35\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"132.0\" y=\"158.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 000</text><text x=\"132.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><rect x=\"162\" y=\"138.9\" width=\"44\" height=\"61.1\" fill=\"#2563eb\" fill-opacity=\".35\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"184.0\" y=\"132.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 000</text><text x=\"184.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><rect x=\"214\" y=\"112.89999999999999\" width=\"44\" height=\"87.10000000000001\" fill=\"#2563eb\" fill-opacity=\".35\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"236.0\" y=\"106.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 000</text><text x=\"236.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><rect x=\"266\" y=\"86.9\" width=\"44\" height=\"113.1\" fill=\"#2563eb\" fill-opacity=\".35\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"288.0\" y=\"80.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16 000</text><text x=\"288.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><rect x=\"318\" y=\"60.900000000000006\" width=\"44\" height=\"139.1\" fill=\"#2563eb\" fill-opacity=\".35\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"340.0\" y=\"54.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32 000</text><text x=\"340.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><rect x=\"370\" y=\"34.900000000000006\" width=\"44\" height=\"165.1\" fill=\"#16a34a\" fill-opacity=\".35\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"392.0\" y=\"28.9\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 000</text><text x=\"392.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120</text><text x=\"232.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t (minutes)</text><text x=\"232.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">the colony doubles every 20 minutes</text><text x=\"232.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 minutes = 6 doublings, 2⁶ = 64</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check with doubling: the colony doubles every 20 minutes, and 120 minutes is 6 doublings, so \\(1000\\times2^{6}=64\\,000\\). The slightly different value 64 328 comes from rounding \\(k\\) to 0.0347. (Using the exact \\(k=\\dfrac{\\ln2}{20}\\) would give 64 000.)",
+                  "work": "\\(1000\\times2^{6}=64\\,000\\approx64\\,328\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (64): the factor 1000 was forgotten (\\(e^{4.164}=64.3\\)).\nC (1035): the exponent was \\(0.0347\\) instead of \\(0.0347\\times120\\) (\\(t\\) was forgotten).\nD (4164): this is \\(1000\\times0.0347\\times120\\) (the exponential was forgotten). The correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find the amount",
+                  "note": "Put \\(t=120\\) into \\(N(t)=1000e^{kt}\\) using your value of \\(k\\)."
+                }
+              ],
+              "options": [
+                "64",
+                "64 328",
+                "1035",
+                "4164"
+              ],
+              "answer": 1,
+              "solution": "64 328"
+            },
+            {
+              "id": "shore2023-adv-q23-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "What is the rate of change of the number of bacteria per minute, when \\(t=120\\)?",
+              "hint": "The rate of change is the derivative \\(\\dfrac{dN}{dt}\\). For \\(N=1000e^{kt}\\) the derivative is \\(k\\) times \\(N\\). Use the value of \\(N\\) you found in part (b).",
+              "steps": [
+                {
+                  "explain": "The rate of change is the derivative of \\(N\\) with respect to \\(t\\).",
+                  "work": "\\(N(t)=1000e^{kt}\\)\n\\(N'(t)=1000k\\,e^{kt}=k\\,N(t)\\)"
+                },
+                {
+                  "explain": "Substitute \\(k=0.0347\\) and \\(N(120)=64\\,328\\) from part (b).",
+                  "work": "\\(N'(120)=0.0347\\times64\\,328\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(N'(120)=2232.2\\ldots\\approx2232\\) bacteria per minute"
+                },
+                {
+                  "explain": "(If the exact value \\(k=\\dfrac{\\ln2}{20}\\) were used the answer would be 2218. Both come from the same method; with the \\(k\\) from part (a) the result is 2232.)",
+                  "work": "\\(\\dfrac{\\ln2}{20}\\times64\\,000=2218.1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (64 328): this is \\(N(120)\\) itself, not its rate of change.\nC (34.7): this is \\(N'(0)=1000k\\), the rate at the START.\nD (527.7): this is the AVERAGE rate over 120 minutes \\(\\dfrac{64328-1000}{120}\\), not the instantaneous rate. The correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "rate of change",
+                  "note": "Rate of change = derivative. For exponential growth \\(N'=kN\\)."
+                }
+              ],
+              "options": [
+                "2232 bacteria per minute",
+                "64 328 bacteria per minute",
+                "34.7 bacteria per minute",
+                "527.7 bacteria per minute"
+              ],
+              "answer": 0,
+              "solution": "2232 bacteria per minute"
+            }
+          ],
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q23"
           }
         }
       ]

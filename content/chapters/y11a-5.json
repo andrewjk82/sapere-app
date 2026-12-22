@@ -27137,6 +27137,63 @@
             "school": "Roseville College",
             "number": "Q19"
           }
+        },
+        {
+          "id": "shore2023-adv-q25",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The graph \\(y=f(x)\\) of \\(f(x)=x^{3}\\) is translated 3 units right and 5 units up, then horizontally dilated by a scale factor of \\(\\dfrac{1}{2}\\) to produce \\(y=g(x)\\). Find the equation of the transformed function \\(g(x)\\).",
+          "hint": "Do the transformations IN ORDER. First write the equation after the translation. Then, for a horizontal dilation by a factor of \\(\\dfrac12\\), replace \\(x\\) by \\(2x\\) everywhere \\(x\\) appears.",
+          "steps": [
+            {
+              "explain": "Translate 3 units RIGHT (replace \\(x\\) by \\(x-3\\)) and 5 units UP (add 5).",
+              "work": "\\(y=(x-3)^{3}+5\\)"
+            },
+            {
+              "explain": "A horizontal dilation by a scale factor of \\(\\dfrac12\\) squashes the graph towards the \\(y\\)-axis, halving every \\(x\\)-distance. To do this replace \\(x\\) by \\(x\\div\\dfrac12=2x\\).",
+              "work": "\\(y=(2x-3)^{3}+5\\)"
+            },
+            {
+              "explain": "Write the answer.",
+              "work": "\\(g(x)=(2x-3)^{3}+5\\)"
+            },
+            {
+              "explain": "Check with the centre point. The point \\((0,0)\\) on \\(y=x^{3}\\) moves to \\((3,5)\\) after the translation, then to \\((1.5,\\ 5)\\) after the dilation (its \\(x\\) is halved).",
+              "work": "\\(g(1.5)=(2\\times1.5-3)^{3}+5=0+5=5\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-25.0\" y1=\"265.0\" x2=\"353.4\" y2=\"265.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"359.0,265.0 352.0,267.8 352.0,262.2\" fill=\"#475569\"/><line x1=\"95.0\" y1=\"288.2\" x2=\"95.0\" y2=\"-14.6\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"95.0,-20.2 97.8,-13.2 92.2,-13.2\" fill=\"#475569\"/><text x=\"367.0\" y=\"269.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"107.0\" y=\"-16.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"53.0,282.9 54.7,280.9 56.3,279.0 58.0,277.2 59.7,275.7 61.4,274.2 63.0,272.9 64.7,271.7 66.4,270.7 68.1,269.7 69.8,268.9 71.4,268.2 73.1,267.5 74.8,267.0 76.4,266.5 78.1,266.2 79.8,265.9 81.5,265.6 83.1,265.4 84.8,265.3 86.5,265.1 88.2,265.1 89.8,265.0 91.5,265.0 93.2,265.0 94.9,265.0 96.5,265.0 98.2,265.0 99.9,265.0 101.6,264.9 103.2,264.9 104.9,264.8 106.6,264.6 108.3,264.4 109.9,264.2 111.6,263.9 113.3,263.5 115.0,263.1 116.6,262.5 118.3,261.9 120.0,261.2 121.7,260.4 123.3,259.5 125.0,258.4 126.7,257.3 128.4,256.0 130.1,254.6 131.7,253.0 133.4,251.3 135.1,249.4 136.7,247.4 138.4,245.2 140.1,242.8 141.8,240.2 143.4,237.5 145.1,234.5 146.8,231.3 148.5,228.0 150.2,224.4 151.8,220.6 153.5,216.5 155.2,212.2 156.8,207.7 158.5,202.9 160.2,197.9 161.9,192.6 163.5,187.0 165.2,181.1 166.9,175.0 168.6,168.5 170.2,161.8 171.9,154.8 173.6,147.4 175.3,139.7 176.9,131.7 178.6,123.4 180.3,114.7 182.0,105.7 183.6,96.3 185.3,86.5 187.0,76.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"173.0,205.4 174.6,203.5 176.1,201.8 177.7,200.1 179.2,198.6 180.8,197.2 182.3,196.0 183.8,194.8 185.4,193.8 186.9,192.8 188.5,192.0 190.0,191.3 191.6,190.6 193.1,190.0 194.7,189.5 196.2,189.1 197.8,188.7 199.3,188.4 200.9,188.2 202.4,188.0 204.0,187.8 205.6,187.7 207.1,187.6 208.7,187.6 210.2,187.5 211.8,187.5 213.3,187.5 214.8,187.5 216.4,187.5 217.9,187.5 219.5,187.5 221.1,187.4 222.6,187.4 224.1,187.3 225.7,187.2 227.2,187.1 228.8,186.9 230.3,186.6 231.9,186.3 233.4,186.0 235.0,185.6 236.5,185.1 238.1,184.5 239.7,183.9 241.2,183.1 242.8,182.3 244.3,181.4 245.8,180.4 247.4,179.3 248.9,178.0 250.5,176.7 252.0,175.2 253.6,173.6 255.2,171.8 256.7,169.9 258.2,167.9 259.8,165.7 261.3,163.4 262.9,160.9 264.4,158.2 266.0,155.4 267.5,152.4 269.1,149.2 270.6,145.8 272.2,142.2 273.8,138.4 275.3,134.4 276.9,130.2 278.4,125.8 279.9,121.1 281.5,116.3 283.1,111.2 284.6,105.8 286.1,100.3 287.7,94.4 289.2,88.4 290.8,82.0 292.4,75.4 293.9,68.5 295.4,61.4 297.0,54.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"133.0,208.1 133.8,205.9 134.7,203.8 135.5,201.9 136.3,200.1 137.2,198.5 138.0,197.0 138.8,195.7 139.7,194.5 140.5,193.4 141.3,192.4 142.2,191.6 143.0,190.8 143.9,190.2 144.7,189.6 145.5,189.1 146.4,188.7 147.2,188.4 148.0,188.2 148.9,187.9 149.7,187.8 150.5,187.7 151.4,187.6 152.2,187.5 153.0,187.5 153.9,187.5 154.7,187.5 155.5,187.5 156.4,187.5 157.2,187.5 158.1,187.4 158.9,187.4 159.7,187.3 160.6,187.2 161.4,187.0 162.2,186.8 163.1,186.5 163.9,186.1 164.7,185.7 165.6,185.2 166.4,184.6 167.2,184.0 168.1,183.2 168.9,182.3 169.7,181.3 170.6,180.2 171.4,178.9 172.2,177.6 173.1,176.0 173.9,174.4 174.8,172.6 175.6,170.6 176.4,168.5 177.3,166.1 178.1,163.6 178.9,161.0 179.8,158.1 180.6,155.0 181.4,151.7 182.3,148.2 183.1,144.5 183.9,140.6 184.8,136.4 185.6,132.0 186.4,127.3 187.3,122.4 188.1,117.2 188.9,111.7 189.8,106.0 190.6,100.0 191.4,93.7 192.3,87.1 193.1,80.2 194.0,73.0 194.8,65.4 195.6,57.6 196.5,49.4 197.3,40.9 198.1,32.1 199.0,22.8 199.8,13.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95.0\" cy=\"265.0\" r=\"4.5\" fill=\"#64748b\"/><circle cx=\"215.0\" cy=\"187.5\" r=\"4.5\" fill=\"#b45309\"/><circle cx=\"155.0\" cy=\"187.5\" r=\"4.5\" fill=\"#2563eb\"/><line x1=\"95.0\" y1=\"265.0\" x2=\"215.0\" y2=\"187.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"101.0\" y=\"282.9\" text-anchor=\"start\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0)</text><text x=\"223.0\" y=\"205.5\" text-anchor=\"start\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 5)</text><text x=\"151.8\" y=\"167.4\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1.5, 5)</text><text x=\"174.2\" y=\"94.5\" text-anchor=\"end\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x³</text><text x=\"283.0\" y=\"72.8\" text-anchor=\"end\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = (x − 3)³ + 5</text><text x=\"206.2\" y=\"23.2\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = (2x − 3)³ + 5</text><line x1=\"135.0\" y1=\"262.0\" x2=\"135.0\" y2=\"268.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"262.0\" x2=\"175.0\" y2=\"268.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"262.0\" x2=\"215.0\" y2=\"268.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"262.0\" x2=\"255.0\" y2=\"268.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"295.0\" y1=\"262.0\" x2=\"295.0\" y2=\"268.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"335.0\" y1=\"262.0\" x2=\"335.0\" y2=\"268.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A: \\((2x-6)^{3}+5=\\left(2(x-3)\\right)^{3}+5\\) does the dilation FIRST and then the translation (wrong order).\nB: the factor \\(\\dfrac12\\) has been put in front, which is a VERTICAL dilation.\nD: \\(\\dfrac{x}{2}\\) is a horizontal dilation by a factor of 2, not \\(\\dfrac12\\). The correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "horizontally dilated",
+              "note": "Horizontal dilation by a factor of \\(k\\): replace \\(x\\) by \\(\\dfrac{x}{k}\\)."
+            },
+            {
+              "text": "translated",
+              "note": "Apply the transformations in the order given."
+            }
+          ],
+          "options": [
+            "\\(g(x)=(2x-6)^{3}+5\\)",
+            "\\(g(x)=\\dfrac{1}{2}(x-3)^{3}+5\\)",
+            "\\(g(x)=(2x-3)^{3}+5\\)",
+            "\\(g(x)=\\left(\\dfrac{x}{2}-3\\right)^{3}+5\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(g(x)=(2x-3)^{3}+5\\)",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q25"
+          }
         }
       ]
     },

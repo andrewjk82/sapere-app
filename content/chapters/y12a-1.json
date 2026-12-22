@@ -32065,6 +32065,159 @@
             "school": "Roseville College",
             "number": "Q21"
           }
+        },
+        {
+          "id": "shore2023-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Susannah is competing in a card building competition where the number of cards to build each level follows an arithmetic sequence. She builds the fifth level of the stack using 200 cards. For the first four levels, she uses a combined total of 1200 cards.",
+          "parts": [
+            {
+              "id": "shore2023-adv-q26-a",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the common difference between the number of cards used to build each level.",
+              "hint": "Write the two facts as equations: the 5th term is 200, and the sum of the first 4 terms is 1200. Eliminate the first term a and solve for d.",
+              "steps": [
+                {
+                  "explain": "Write the first fact: the 5th term is 200. Use \\(T_{n}=a+(n-1)d\\).",
+                  "work": "\\(T_{5}=a+4d=200\\)\n\\(a=200-4d\\)"
+                },
+                {
+                  "explain": "Write the second fact: the sum of the first 4 terms is 1200. Use \\(S_{n}=\\dfrac{n}{2}\\left(2a+(n-1)d\\right)\\).",
+                  "work": "\\(S_{4}=\\dfrac{4}{2}(2a+3d)=1200\\)\n\\(2a+3d=600\\)"
+                },
+                {
+                  "explain": "Substitute \\(a=200-4d\\) into the second equation.",
+                  "work": "\\(2(200-4d)+3d=600\\)\n\\(400-8d+3d=600\\)\n\\(400-5d=600\\)"
+                },
+                {
+                  "explain": "Solve for \\(d\\).",
+                  "work": "\\(-5d=200\\)\n\\(d=-40\\)"
+                },
+                {
+                  "explain": "Interpret: each level up uses 40 fewer cards than the one below it.",
+                  "work": "common difference \\(d=-40\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (\\(d=40\\)): the sign is wrong. With \\(d=40\\) we would get \\(a=40\\) and \\(S_{4}=400\\ne1200\\).\nC (\\(d=-50\\)): this uses \\(S_{4}=2(2a+4d)\\) (with \\(n\\) in place of \\(n-1\\)).\nD: this treats the average 300 and the fifth level 200 as neighbouring levels. The correct answer is A."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "common difference",
+                  "note": "The common difference \\(d\\) is the same between any two consecutive levels."
+                }
+              ],
+              "options": [
+                "\\(d=-40\\)",
+                "\\(d=40\\)",
+                "\\(d=-50\\)",
+                "\\(d=-100\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(d=-40\\)"
+            },
+            {
+              "id": "shore2023-adv-q26-b",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "How many cards were used to create the base level?",
+              "hint": "The base level is the first level, so it is the first term a. Use the 5th term and the common difference you found.",
+              "steps": [
+                {
+                  "explain": "The base level is level 1, which is the first term \\(a\\). From part (a), \\(d=-40\\). Use the 5th term.",
+                  "work": "\\(T_{5}=a+4d=200\\)"
+                },
+                {
+                  "explain": "Substitute \\(d=-40\\).",
+                  "work": "\\(a+4(-40)=200\\)\n\\(a-160=200\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(a=360\\)"
+                },
+                {
+                  "explain": "Check the first four levels: \\(360+320+280+240=1200\\ \\checkmark\\)",
+                  "work": "\\(S_{4}=\\dfrac42(2\\times360+3\\times(-40))=2\\times600=1200\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (40): this uses \\(d=+40\\) or the last level.\nB (200): this is the fifth level, not the base level.\nC (400): this uses \\(T_{5}=a+5d\\) (n used instead of n−1). The correct answer is D (360)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "base level",
+                  "note": "The base level is the first term of the sequence."
+                }
+              ],
+              "options": [
+                "40",
+                "200",
+                "400",
+                "360"
+              ],
+              "answer": 3,
+              "solution": "360"
+            },
+            {
+              "id": "shore2023-adv-q26-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "How many levels will Susannah be able to make?",
+              "hint": "Write the general term and ask when the number of cards runs out. A level must use a positive number of cards. Check the term for the last level you can build and the next one.",
+              "steps": [
+                {
+                  "explain": "Write the number of cards in level \\(n\\).",
+                  "work": "\\(T_{n}=360+(n-1)(-40)=400-40n\\)"
+                },
+                {
+                  "explain": "A level needs a positive number of cards, so we need \\(T_{n}>0\\).",
+                  "work": "\\(400-40n>0\\)\n\\(n<10\\)"
+                },
+                {
+                  "explain": "List the last few levels to be sure.",
+                  "work": "\\(T_{9}=400-360=40\\ \\text{cards (possible)}\\)\n\\(T_{10}=400-400=0\\ \\text{cards (no level)}\\)"
+                },
+                {
+                  "explain": "So the largest number of levels is 9.",
+                  "work": "\\(n=9\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (10): level 10 would need 0 cards, so it cannot be built.\nC (8): level 9 still has 40 cards, so it can be built.\nD (11): level 11 would need \\(-40\\) cards, which is impossible. The correct answer is B (9)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "How many levels",
+                  "note": "A level exists only if it uses a positive number of cards."
+                }
+              ],
+              "options": [
+                "10",
+                "9",
+                "8",
+                "11"
+              ],
+              "answer": 1,
+              "solution": "9"
+            }
+          ],
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q26"
+          }
         }
       ]
     },

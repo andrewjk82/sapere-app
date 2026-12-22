@@ -5863,6 +5863,63 @@
             "origin": "teacher",
             "part": "a"
           }
+        },
+        {
+          "id": "shore2023-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The histogram below shows the distribution of spleen weight for a sample of 32 seals. The histogram has a \\(\\log_{10}\\) scale.\n\nFind the number of seals in this sample with a spleen weight of more than 1000 grams.",
+          "hint": "The horizontal axis shows \\(\\log_{10}\\) of the weight, not the weight itself. Convert 1000 grams to a value on that scale first, then count the seals to the right of it.",
+          "steps": [
+            {
+              "explain": "The horizontal axis is \\(\\log_{10}\\) of the weight. So change 1000 g into the same scale.",
+              "work": "\\(\\log_{10}1000=3\\)\n'More than 1000 g' means the bars to the right of \\(3.0\\)."
+            },
+            {
+              "explain": "Read the heights of the bars to the right of \\(3.0\\) from the histogram.",
+              "work": "\\(3.0\\text{ to }3.25:\\ 8\\)\n\\(3.25\\text{ to }3.5:\\ 9\\)\n\\(3.5\\text{ to }3.75:\\ 7\\)\n\\(3.75\\text{ to }4.0:\\ 1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 265\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"58.0\" y1=\"205.0\" x2=\"442.0\" y2=\"205.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"188.0\" x2=\"442.0\" y2=\"188.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"171.0\" x2=\"442.0\" y2=\"171.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"154.0\" x2=\"442.0\" y2=\"154.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"137.0\" x2=\"442.0\" y2=\"137.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"120.0\" x2=\"442.0\" y2=\"120.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"103.0\" x2=\"442.0\" y2=\"103.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"86.0\" x2=\"442.0\" y2=\"86.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"69.0\" x2=\"442.0\" y2=\"69.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"52.0\" x2=\"442.0\" y2=\"52.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"35.0\" x2=\"442.0\" y2=\"35.0\" stroke=\"#d9dee7\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><rect x=\"58.0\" y=\"154.0\" width=\"64\" height=\"51\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"90.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"122.0\" y=\"137.0\" width=\"64\" height=\"68\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"154.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"186.0\" y=\"69.0\" width=\"64\" height=\"136\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"218.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"250.0\" y=\"52.0\" width=\"64\" height=\"153\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"282.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><rect x=\"314.0\" y=\"86.0\" width=\"64\" height=\"119\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"346.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"378.0\" y=\"188.0\" width=\"64\" height=\"17\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"410.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"58.0\" y1=\"205.0\" x2=\"58.0\" y2=\"35.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"205.0\" x2=\"442.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"205.0\" x2=\"58.0\" y2=\"205.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"209.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"55.0\" y1=\"188.0\" x2=\"58.0\" y2=\"188.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"192.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"55.0\" y1=\"171.0\" x2=\"58.0\" y2=\"171.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"175.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"55.0\" y1=\"154.0\" x2=\"58.0\" y2=\"154.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"158.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"55.0\" y1=\"137.0\" x2=\"58.0\" y2=\"137.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"141.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"55.0\" y1=\"120.0\" x2=\"58.0\" y2=\"120.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"124.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"103.0\" x2=\"58.0\" y2=\"103.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"107.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"55.0\" y1=\"86.0\" x2=\"58.0\" y2=\"86.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"90.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><line x1=\"55.0\" y1=\"69.0\" x2=\"58.0\" y2=\"69.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"73.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"55.0\" y1=\"52.0\" x2=\"58.0\" y2=\"52.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"56.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"55.0\" y1=\"35.0\" x2=\"58.0\" y2=\"35.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"39.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"58.0\" y1=\"205.0\" x2=\"58.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text><line x1=\"122.0\" y1=\"205.0\" x2=\"122.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.75</text><line x1=\"186.0\" y1=\"205.0\" x2=\"186.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"186.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0</text><line x1=\"250.0\" y1=\"205.0\" x2=\"250.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.25</text><line x1=\"314.0\" y1=\"205.0\" x2=\"314.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><line x1=\"378.0\" y1=\"205.0\" x2=\"378.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"378.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.75</text><line x1=\"442.0\" y1=\"205.0\" x2=\"442.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"442.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.0</text><text x=\"250.0\" y=\"239.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Spleen Weight (log₁₀, in grams)</text><g transform=\"rotate(-90 20 120.0)\"><text x=\"20.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Frequency</text></g><line x1=\"186.0\" y1=\"205.0\" x2=\"186.0\" y2=\"31.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"180.0\" y=\"25.6\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">log₁₀ 1000 = 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the counts.",
+              "work": "\\(8+9+7+1=25\\)"
+            },
+            {
+              "explain": "Check against the total: the two bars to the left of 3.0 contain \\(3+4=7\\) seals, and \\(25+7=32\\), the sample size.",
+              "work": "\\(25+7=32\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (7): these are the seals BELOW 1000 g (the two left bars), not above.\nC (32): this is every seal in the sample.\nD (8): this counts only the first bar after 3.0. The correct answer is A (25)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "more than 1000 grams",
+              "note": "'More than' means the bars to the RIGHT of \\(\\log_{10}1000=3\\)."
+            },
+            {
+              "text": "32 seals",
+              "note": "The bars must add to the sample size (32): a good check."
+            }
+          ],
+          "options": [
+            "25",
+            "7",
+            "32",
+            "8"
+          ],
+          "answer": 0,
+          "solution": "25",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q12"
+          }
         }
       ]
     },
@@ -8855,6 +8912,64 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "a-q6"
+          }
+        },
+        {
+          "id": "shore2023-adv-q22",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Solve the equation \\(\\ln(x^{2}-5)=2\\ln x-\\ln 5\\).",
+          "hint": "Use the log laws to write the right-hand side as ONE logarithm. Then you can drop 'ln' from both sides. At the end, check every solution against the domain of the original logarithms.",
+          "steps": [
+            {
+              "explain": "Use the power law \\(n\\ln a=\\ln a^{n}\\) on the right-hand side.",
+              "work": "\\(2\\ln x=\\ln x^{2}\\)\n\\(\\ln(x^{2}-5)=\\ln x^{2}-\\ln5\\)"
+            },
+            {
+              "explain": "Use the quotient law \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(\\ln(x^{2}-5)=\\ln\\left(\\dfrac{x^{2}}{5}\\right)\\)"
+            },
+            {
+              "explain": "Both sides are a single logarithm, so the insides must be equal.",
+              "work": "\\(x^{2}-5=\\dfrac{x^{2}}{5}\\)"
+            },
+            {
+              "explain": "Multiply by 5 and solve for \\(x^{2}\\).",
+              "work": "\\(5x^{2}-25=x^{2}\\)\n\\(4x^{2}=25\\)\n\\(x^{2}=\\dfrac{25}{4}\\)\n\\(x=\\pm\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Check the domain. The original equation has \\(\\ln x\\), which needs \\(x>0\\), so \\(x=-\\dfrac52\\) is rejected.",
+              "work": "\\(x=-\\dfrac{5}{2}\\ \\text{is rejected}\\)"
+            },
+            {
+              "explain": "Check \\(x=\\dfrac52\\): \\(x^{2}-5=1.25>0\\) so \\(\\ln(x^{2}-5)\\) is defined.",
+              "work": "\\(\\text{LHS}=\\ln1.25\\)\n\\(\\text{RHS}=2\\ln2.5-\\ln5=\\ln6.25-\\ln5=\\ln1.25\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A: it keeps the negative root, but \\(\\ln x\\) is not defined for negative \\(x\\).\nB: \\(\\dfrac{25}{4}\\) is \\(x^{2}\\), not \\(x\\).\nC: \\(x=2\\) comes from the wrong rule \\(\\ln a-\\ln b=\\ln(a-b)\\); also \\(\\ln(2^{2}-5)=\\ln(-1)\\) is undefined. The correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve the equation",
+              "note": "Combine the logs into one log, equate the insides, then check the domain."
+            }
+          ],
+          "options": [
+            "\\(x=\\dfrac{5}{2}\\ \\text{or}\\ x=-\\dfrac{5}{2}\\)",
+            "\\(x=\\dfrac{25}{4}\\)",
+            "\\(x=2\\)",
+            "\\(x=\\dfrac{5}{2}\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(x=\\dfrac{5}{2}\\)",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q22"
           }
         }
       ]

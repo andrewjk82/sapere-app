@@ -2858,6 +2858,72 @@
             "origin": "teacher",
             "part": "c(iii)"
           }
+        },
+        {
+          "id": "shore2023-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Two sets \\(A\\) and \\(B\\) are represented in the Venn diagram below.\n\nThe shaded region can be described by which of the following?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"v2qa\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#bfbfbf\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#ffffff\" clip-path=\"url(#v2qa)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+          },
+          "hint": "Say in words which part of the diagram is shaded: is it inside circle B, outside circle A, or both at once? Then translate each word: 'inside' is the set itself, 'outside' is the complement \\(A'\\), and 'and' is \\(\\cap\\).",
+          "steps": [
+            {
+              "explain": "Name the four regions of the Venn diagram so we can talk about the shaded one.",
+              "work": "inside A only, inside both A and B (the lens), inside B only, outside both circles.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"v2ra\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"#fef3c7\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#dbeafe\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#fee2e2\" clip-path=\"url(#v2ra)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"97.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A only</text><text x=\"165.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"165.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">and B</text><text x=\"233.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B only</text><text x=\"165.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">outside both</text></svg>"
+              }
+            },
+            {
+              "explain": "Say in words which region is shaded: the part of circle \\(B\\) that is NOT in circle \\(A\\). The lens in the middle is unshaded.",
+              "work": "shaded = inside \\(B\\) AND outside \\(A\\)"
+            },
+            {
+              "explain": "Translate 'outside \\(A\\)' into set notation. The complement \\(A'\\) is everything that is not in \\(A\\), so it contains the 'B only' region and the area outside both circles.",
+              "work": "\\(A'=\\text{everything outside circle }A\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"v2ca\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"#ffffff\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#dcfce7\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#ffffff\" clip-path=\"url(#v2ca)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"165.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#166534\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A' = everything outside circle A</text></svg>"
+              }
+            },
+            {
+              "explain": "Translate 'and' into the intersection symbol and combine the two conditions.",
+              "work": "\\(\\text{inside }B\\ \\text{and}\\ \\text{outside }A=B\\cap A'=A'\\cap B\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"14\" y=\"10\" width=\"302\" height=\"170\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><defs><clipPath id=\"v2aa\"><circle cx=\"125\" cy=\"95\" r=\"62\"/></clipPath></defs><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"#ffffff\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#93c5fd\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"#ffffff\" clip-path=\"url(#v2aa)\"/><circle cx=\"125\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><circle cx=\"205\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"165.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A' ∩ B = inside B and outside A</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(B\\)): the whole circle \\(B\\) includes the lens, but the lens is not shaded.\nB (\\(A\\cap B\\)): this is only the lens in the middle, which is the one part that is NOT shaded.\nC (\\(A'\\)): this also includes the area outside both circles, which is not shaded. The correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Venn diagram",
+              "note": "Describe the shaded region in words first, then convert to symbols: \\(A'\\cap B\\) means 'not in \\(A\\) and in \\(B\\)'."
+            },
+            {
+              "text": "shaded region",
+              "note": "Check every region you rule out: the lens (in both sets) is unshaded."
+            }
+          ],
+          "options": [
+            "\\(B\\)",
+            "\\(A\\cap B\\)",
+            "\\(A'\\)",
+            "\\(A'\\cap B\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(A'\\cap B\\)",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q2"
+          }
         }
       ]
     },
@@ -12929,6 +12995,116 @@
             "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
             "school": "Roseville College",
             "number": "Q33"
+          }
+        },
+        {
+          "id": "shore2023-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "600 students at a primary school were asked whether they preferred Rugby, Soccer or AFL. The results are given in the following table.\n\nA student is chosen at random.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 114\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"96\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"54.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"102\" y=\"6\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"150.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Rugby</text><rect x=\"198\" y=\"6\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"246.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Soccer</text><rect x=\"294\" y=\"6\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AFL</text><rect x=\"6\" y=\"40\" width=\"96\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"54.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Female</text><rect x=\"102\" y=\"40\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"150.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52</text><rect x=\"198\" y=\"40\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"246.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">130</text><rect x=\"294\" y=\"40\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">88</text><rect x=\"6\" y=\"74\" width=\"96\" height=\"34\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"54.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Male</text><rect x=\"102\" y=\"74\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"150.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104</text><rect x=\"198\" y=\"74\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"246.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><rect x=\"294\" y=\"74\" width=\"96\" height=\"34\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">71</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "shore2023-adv-q24-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the probability that the student prefers Rugby.",
+              "hint": "Add up ALL the students who prefer Rugby (females and males) and divide by the total number of students.",
+              "steps": [
+                {
+                  "explain": "Add the Rugby column to find how many students prefer Rugby.",
+                  "work": "\\(52+104=156\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 140\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"86\" y=\"6\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"121.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Rugby</text><rect x=\"156\" y=\"6\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"191.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Soccer</text><rect x=\"226\" y=\"6\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"261.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AFL</text><rect x=\"296\" y=\"6\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"331.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"6\" y=\"38\" width=\"80\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Female</text><rect x=\"86\" y=\"38\" width=\"70\" height=\"32\" fill=\"#fee2e2\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"121.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52</text><rect x=\"156\" y=\"38\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"191.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">130</text><rect x=\"226\" y=\"38\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"261.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">88</text><rect x=\"296\" y=\"38\" width=\"70\" height=\"32\" fill=\"#dcfce7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"331.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">270</text><rect x=\"6\" y=\"70\" width=\"80\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Male</text><rect x=\"86\" y=\"70\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"121.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104</text><rect x=\"156\" y=\"70\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"191.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><rect x=\"226\" y=\"70\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"261.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">71</text><rect x=\"296\" y=\"70\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"331.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">330</text><rect x=\"6\" y=\"102\" width=\"80\" height=\"32\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Total</text><rect x=\"86\" y=\"102\" width=\"70\" height=\"32\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"121.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">156</text><rect x=\"156\" y=\"102\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"191.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">285</text><rect x=\"226\" y=\"102\" width=\"70\" height=\"32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"261.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">159</text><rect x=\"296\" y=\"102\" width=\"70\" height=\"32\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.4\"/><text x=\"331.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">600</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The total number of students is 600.",
+                  "work": "\\(P(R)=\\dfrac{156}{600}\\)"
+                },
+                {
+                  "explain": "Simplify by dividing top and bottom by 12.",
+                  "work": "\\(P(R)=\\dfrac{13}{50}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A: \\(\\dfrac{52}{600}=\\dfrac{13}{150}\\) counts only the FEMALES who prefer Rugby.\nB: \\(\\dfrac{52}{270}=\\dfrac{26}{135}\\) is the probability of Rugby among females only.\nC: \\(\\dfrac{104}{330}=\\dfrac{26}{165}\\) is the probability of Rugby among males only. The correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "prefers Rugby",
+                  "note": "Use the Rugby column total (both rows) over 600."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{13}{150}\\)",
+                "\\(\\dfrac{26}{135}\\)",
+                "\\(\\dfrac{26}{165}\\)",
+                "\\(\\dfrac{13}{50}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\dfrac{13}{50}\\)"
+            },
+            {
+              "id": "shore2023-adv-q24-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Determine whether the events “the student is Female” and “the student prefers Rugby” are independent, justifying your answer with mathematical reasoning.",
+              "hint": "Events are independent when \\(P(F\\cap R)=P(F)\\times P(R)\\). Work out both sides from the table and compare. Do not confuse independent with 'can happen together'.",
+              "steps": [
+                {
+                  "explain": "State the test for independence.",
+                  "work": "\\(\\text{independent}\\iff P(F\\cap R)=P(F)\\times P(R)\\)"
+                },
+                {
+                  "explain": "Find the left-hand side: females who prefer Rugby are 52 out of 600.",
+                  "work": "\\(P(F\\cap R)=\\dfrac{52}{600}=\\dfrac{13}{150}=0.0867\\ldots\\)"
+                },
+                {
+                  "explain": "Find the right-hand side: \\(P(F)=\\dfrac{270}{600}=\\dfrac{9}{20}\\) and \\(P(R)=\\dfrac{13}{50}\\) from part (a).",
+                  "work": "\\(P(F)\\times P(R)=\\dfrac{9}{20}\\times\\dfrac{13}{50}=\\dfrac{117}{1000}=0.117\\)"
+                },
+                {
+                  "explain": "Compare the two values.",
+                  "work": "\\(\\dfrac{13}{150}\\neq\\dfrac{117}{1000}\\)\n\\(P(F\\cap R)\\neq P(F)\\times P(R)\\)"
+                },
+                {
+                  "explain": "State the conclusion with a reason.",
+                  "work": "The events are NOT independent."
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A: the two sides are not equal, so the claimed equality is false.\nC: two events can happen together and still be dependent. Independence needs the product rule to hold.\nD: \\(P(F)+P(R)\\) has nothing to do with independence. The correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "independent",
+                  "note": "Independent: \\(P(A\\cap B)=P(A)\\,P(B)\\). Always show both sides."
+                }
+              ],
+              "options": [
+                "Independent, because \\(P(F\\cap R)=P(F)\\times P(R)=\\dfrac{13}{150}\\)",
+                "Not independent, because \\(P(F\\cap R)=\\dfrac{13}{150}\\) but \\(P(F)\\times P(R)=\\dfrac{117}{1000}\\)",
+                "Independent, because \\(P(F\\cap R)\\neq0\\), so the events can happen together",
+                "Not independent, because \\(P(F)+P(R)\\neq1\\)"
+              ],
+              "answer": 1,
+              "solution": "Not independent, because \\(P(F\\cap R)=\\dfrac{13}{150}\\) but \\(P(F)\\times P(R)=\\dfrac{117}{1000}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q24"
           }
         }
       ]

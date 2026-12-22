@@ -22013,6 +22013,55 @@
             "school": "Roseville College",
             "number": "Q26"
           }
+        },
+        {
+          "id": "shore2023-adv-q27",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Show that \\(\\dfrac{1+\\cot\\theta}{\\operatorname{cosec}\\theta}-\\dfrac{\\sec\\theta}{\\tan\\theta+\\cot\\theta}=\\cos\\theta\\).",
+          "hint": "Rewrite everything in terms of \\(\\sin\\theta\\) and \\(\\cos\\theta\\). Simplify each of the two fractions on the left separately (the second one needs \\(\\sin^{2}\\theta+\\cos^{2}\\theta=1\\)), then subtract.",
+          "steps": [
+            {
+              "explain": "Write the reciprocal and quotient identities we will use.",
+              "work": "\\(\\operatorname{cosec}\\theta=\\dfrac{1}{\\sin\\theta},\\quad\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\)\n\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta},\\quad\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Simplify the first fraction. Dividing by \\(\\operatorname{cosec}\\theta\\) is the same as multiplying by \\(\\sin\\theta\\).",
+              "work": "\\(\\dfrac{1+\\cot\\theta}{\\operatorname{cosec}\\theta}=\\sin\\theta\\,(1+\\cot\\theta)\\)\n\\(=\\sin\\theta+\\sin\\theta\\cdot\\dfrac{\\cos\\theta}{\\sin\\theta}\\)\n\\(=\\sin\\theta+\\cos\\theta\\)"
+            },
+            {
+              "explain": "Simplify the denominator of the second fraction using a common denominator.",
+              "work": "\\(\\tan\\theta+\\cot\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta}\\)\n\\(=\\dfrac{\\sin^{2}\\theta+\\cos^{2}\\theta}{\\sin\\theta\\cos\\theta}\\)\n\\(=\\dfrac{1}{\\sin\\theta\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Use the identity \\(\\sin^{2}\\theta+\\cos^{2}\\theta=1\\) (already used above). Now simplify the second fraction: dividing by \\(\\dfrac{1}{\\sin\\theta\\cos\\theta}\\) is multiplying by \\(\\sin\\theta\\cos\\theta\\).",
+              "work": "\\(\\dfrac{\\sec\\theta}{\\tan\\theta+\\cot\\theta}=\\dfrac{1}{\\cos\\theta}\\times\\sin\\theta\\cos\\theta=\\sin\\theta\\)"
+            },
+            {
+              "explain": "Subtract the two simplified parts.",
+              "work": "\\(\\text{LHS}=(\\sin\\theta+\\cos\\theta)-\\sin\\theta\\)\n\\(=\\cos\\theta=\\text{RHS}\\)\nas required."
+            },
+            {
+              "explain": "Check with a number, \\(\\theta=45^\\circ\\): the first part is \\(\\dfrac{1+1}{\\sqrt2}=\\sqrt2\\) and the second part is \\(\\dfrac{\\sqrt2}{1+1}=\\dfrac{\\sqrt2}{2}\\).",
+              "work": "\\(\\sqrt2-\\dfrac{\\sqrt2}{2}=\\dfrac{\\sqrt2}{2}=\\cos45^\\circ\\ \\checkmark\\)"
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Work on the LEFT-hand side only and finish with exactly the right-hand side."
+            }
+          ],
+          "answer": "First fraction: \\(\\dfrac{1+\\cot\\theta}{\\operatorname{cosec}\\theta}=(1+\\cot\\theta)\\sin\\theta=\\sin\\theta+\\cos\\theta\\). Second fraction: \\(\\tan\\theta+\\cot\\theta=\\dfrac{\\sin^{2}\\theta+\\cos^{2}\\theta}{\\sin\\theta\\cos\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}\\), so \\(\\dfrac{\\sec\\theta}{\\tan\\theta+\\cot\\theta}=\\dfrac{1}{\\cos\\theta}\\times\\sin\\theta\\cos\\theta=\\sin\\theta\\). Hence \\(\\text{LHS}=\\sin\\theta+\\cos\\theta-\\sin\\theta=\\cos\\theta=\\text{RHS}\\), as required.",
+          "solution": "First fraction: \\(\\dfrac{1+\\cot\\theta}{\\operatorname{cosec}\\theta}=(1+\\cot\\theta)\\sin\\theta=\\sin\\theta+\\cos\\theta\\). Second fraction: \\(\\tan\\theta+\\cot\\theta=\\dfrac{\\sin^{2}\\theta+\\cos^{2}\\theta}{\\sin\\theta\\cos\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}\\), so \\(\\dfrac{\\sec\\theta}{\\tan\\theta+\\cot\\theta}=\\dfrac{1}{\\cos\\theta}\\times\\sin\\theta\\cos\\theta=\\sin\\theta\\). Hence \\(\\text{LHS}=\\sin\\theta+\\cos\\theta-\\sin\\theta=\\cos\\theta=\\text{RHS}\\), as required.",
+          "manual": true,
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q27"
+          }
         }
       ]
     },
@@ -40269,6 +40318,221 @@
             "marks": 3,
             "origin": "teacher",
             "part": "c(iii)"
+          }
+        },
+        {
+          "id": "shore2023-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Consider the diagram below.\n\nWhat is the true bearing of \\(A\\) from \\(B\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"17.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,12.0 122.8,19.0 117.2,19.0\" fill=\"#475569\"/><text x=\"120.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"144.4\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,150.0 117.2,143.0 122.8,143.0\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"73.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.0,70.0 75.0,67.2 75.0,72.8\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"166.4\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"172.0,70.0 165.0,72.8 165.0,67.2\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"180.2\" y2=\"149.9\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"108.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"192.2\" y=\"159.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M120.0,104.0 A34,34 0 0 0 140.5,97.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"145.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37°</text></svg>"
+          },
+          "hint": "First find the bearing of B from A (measured clockwise from North at A). A bearing of A from B is the 'return trip' so it points the opposite way: add or subtract 180°.",
+          "steps": [
+            {
+              "explain": "Find the bearing of \\(B\\) from \\(A\\). Bearings are measured clockwise from North. The line \\(AB\\) makes \\(37^\\circ\\) with the SOUTH direction, so from North it is \\(180^\\circ-37^\\circ\\).",
+              "work": "\\(180^\\circ-37^\\circ=143^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"17.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,12.0 122.8,19.0 117.2,19.0\" fill=\"#475569\"/><text x=\"120.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"144.4\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,150.0 117.2,143.0 122.8,143.0\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"73.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.0,70.0 75.0,67.2 75.0,72.8\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"166.4\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"172.0,70.0 165.0,72.8 165.0,67.2\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"180.2\" y2=\"149.9\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"108.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"192.2\" y=\"159.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M120.0,70.0 L120.0,104.0 A34,34 0 0 0 140.5,97.2 Z\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M120.0,104.0 A34,34 0 0 0 140.5,97.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"146.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37°</text><path d=\"M120.0,22.0 A48,48 0 0 1 148.9,108.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"186.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">143°</text><text x=\"198.0\" y=\"22.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bearing of B from A</text><text x=\"198.0\" y=\"36.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(clockwise from N)</text></svg>"
+              }
+            },
+            {
+              "explain": "The bearing of \\(A\\) from \\(B\\) is the opposite direction (the return trip), so it differs by \\(180^\\circ\\).",
+              "work": "\\(143^\\circ+180^\\circ=323^\\circ\\)"
+            },
+            {
+              "explain": "Check by drawing North at \\(B\\). The North lines at \\(A\\) and \\(B\\) are parallel, so the \\(37^\\circ\\) at \\(A\\) (between South and \\(AB\\)) equals the angle at \\(B\\) between North and \\(BA\\) (alternate angles). The bearing is the clockwise angle the long way round.",
+              "work": "\\(360^\\circ-37^\\circ=323^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"17.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,12.0 122.8,19.0 117.2,19.0\" fill=\"#475569\"/><text x=\"120.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"120.0\" y1=\"70.0\" x2=\"120.0\" y2=\"144.4\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,150.0 117.2,143.0 122.8,143.0\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"73.6\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.0,70.0 75.0,67.2 75.0,72.8\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"166.4\" y2=\"70.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"172.0,70.0 165.0,72.8 165.0,67.2\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"180.2\" y2=\"149.9\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"108.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"192.2\" y=\"159.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M120.0,70.0 L120.0,104.0 A34,34 0 0 0 140.5,97.2 Z\" fill=\"#2563eb\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M120.0,104.0 A34,34 0 0 0 140.5,97.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"146.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37°</text><line x1=\"180.2\" y1=\"149.9\" x2=\"180.2\" y2=\"49.9\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"180.2\" y1=\"79.9\" x2=\"180.2\" y2=\"55.5\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"180.2,49.9 183.0,56.9 177.4,56.9\" fill=\"#475569\"/><text x=\"190.2\" y=\"57.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><path d=\"M180.2,149.9 L180.2,119.9 A30,30 0 0 0 162.1,125.9 Z\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M180.2,119.9 A30,30 0 0 0 162.1,125.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"165.2\" y=\"111.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37°</text><path d=\"M180.2,97.9 A52,52 0 1 1 148.9,108.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"254.2\" y=\"157.9\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">323°</text><text x=\"254.2\" y=\"172.9\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bearing of A from B</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (037°): this is just the 37° from the diagram and is not measured from North.\nB (143°): this is the bearing of \\(B\\) from \\(A\\), not of \\(A\\) from \\(B\\).\nC (307°): this comes from adding 37° to 270° (West), but the angle is measured from North, not from West. The correct answer is D (323°)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "true bearing",
+              "note": "Measure clockwise from North and write three digits."
+            },
+            {
+              "text": "Consider the diagram",
+              "note": "Mark North at the second point as well and use parallel lines (alternate angles)."
+            }
+          ],
+          "options": [
+            "037°",
+            "143°",
+            "307°",
+            "323°"
+          ],
+          "answer": 3,
+          "solution": "323°",
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q4"
+          }
+        },
+        {
+          "id": "shore2023-adv-q18",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The angle of elevation of a tower \\(QR\\) of height \\(h\\) metres from a point \\(Y\\) due east of it is \\(45^{\\circ}\\). From another point \\(X\\), the bearing of the tower is \\(030^{\\circ}\\) and the angle of elevation is \\(28^{\\circ}\\). The points \\(X\\), \\(Y\\) and \\(R\\) are on the same level ground. The distance between \\(X\\) and \\(Y\\) is 1000 metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"39.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"130.1\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"292.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"234.1\" y=\"135.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"131.4\" y=\"30.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"142.4\" y=\"123.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"137.4\" y=\"88.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><path d=\"M194.1,130.1 A26,26 0 0 1 201.8,111.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"185.0\" y=\"119.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M61.0,248.6 A34,34 0 0 0 55.5,246.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"85.0\" y=\"234.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">28°</text><line x1=\"44.0\" y1=\"278.0\" x2=\"44.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"44.0\" y1=\"228.0\" x2=\"44.0\" y2=\"211.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,206.0 46.8,213.0 41.2,213.0\" fill=\"#475569\"/><text x=\"40.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><path d=\"M44.0,232.0 A46,46 0 0 1 67.0,238.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"38.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">030°</text><text x=\"146.1\" y=\"226.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "shore2023-adv-q18-a",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Show that \\(\\angle XRY=120^{\\circ}\\).",
+              "hint": "Draw a north-south line through R and use parallel lines. How many degrees is it from South to East? How many degrees is it between South and R→X?",
+              "steps": [
+                {
+                  "explain": "Mark the bearing at \\(X\\). A bearing of \\(030^\\circ\\) means the line \\(XR\\) makes \\(30^\\circ\\) with the north line at \\(X\\).",
+                  "work": "angle between north (at \\(X\\)) and \\(XR\\): \\(30^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"44.0,278.0 129.4,130.1 220.1,130.1\" fill=\"#dc2626\" fill-opacity=\"0.12\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"39.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"130.1\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"292.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"234.1\" y=\"135.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"131.4\" y=\"30.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"142.4\" y=\"123.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"137.4\" y=\"88.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"129.4\" y1=\"130.1\" x2=\"129.4\" y2=\"178.5\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"129.4,184.1 126.6,177.1 132.2,177.1\" fill=\"#475569\"/><path d=\"M220.1,130.1 L194.1,130.1 A26,26 0 0 1 201.8,111.8 Z\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M194.1,130.1 A26,26 0 0 1 201.8,111.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"185.0\" y=\"119.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M61.0,248.6 A34,34 0 0 0 55.5,246.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"85.0\" y=\"234.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">28°</text><path d=\"M129.4,154.1 A24,24 0 0 1 117.4,150.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"120.6\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"146.1\" y=\"226.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text><line x1=\"44.0\" y1=\"278.0\" x2=\"44.0\" y2=\"208.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"44.0\" y1=\"228.0\" x2=\"44.0\" y2=\"211.6\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,206.0 46.8,213.0 41.2,213.0\" fill=\"#475569\"/><text x=\"40.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><path d=\"M44.0,278.0 L44.0,232.0 A46,46 0 0 1 67.0,238.2 Z\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M44.0,232.0 A46,46 0 0 1 67.0,238.2\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"38.0\" y=\"244.0\" text-anchor=\"end\" fill=\"#b45309\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">030°</text><path d=\"M129.4,130.1 L129.4,154.1 A24,24 0 0 1 117.4,150.9 Z\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M129.4,154.1 A24,24 0 0 1 117.4,150.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><path d=\"M129.4,130.1 L129.4,154.1 A24,24 0 0 0 153.4,130.1 Z\" fill=\"#16a34a\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M129.4,154.1 A24,24 0 0 0 153.4,130.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"165.4\" y=\"162.1\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90°</text><path d=\"M97.4,185.6 A64,64 0 0 0 193.4,130.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"59.4\" y=\"188.1\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The north-south lines at \\(X\\) and \\(R\\) are parallel. The line \\(XR\\) is a transversal, so the angle between \\(XR\\) and the SOUTH line at \\(R\\) equals the \\(30^\\circ\\) at \\(X\\) (alternate angles).",
+                  "work": "angle between south (at \\(R\\)) and \\(RX\\): \\(30^\\circ\\)"
+                },
+                {
+                  "explain": "The point \\(Y\\) is due EAST of \\(R\\), and east is \\(90^\\circ\\) from south, so the angle between the south line and \\(RY\\) is a right angle.",
+                  "work": "angle between south and \\(RY\\): \\(90^\\circ\\)"
+                },
+                {
+                  "explain": "The angle \\(XRY\\) is made of these two angles side by side.",
+                  "work": "\\(\\angle XRY=30^\\circ+90^\\circ=120^\\circ\\)\nas required."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Give a reason for each angle: alternate angles on parallel north lines, and 90° from south to east."
+                }
+              ],
+              "answer": "The bearing of R from X is \\(030^\\circ\\), so the angle between the north line at X and XR is \\(30^\\circ\\). The north-south lines at X and R are parallel, so the angle between XR and the south line at R is also \\(30^\\circ\\) (alternate angles). The angle from south to east (RY) is \\(90^\\circ\\). Hence \\(\\angle XRY=30^\\circ+90^\\circ=120^\\circ\\).",
+              "solution": "The bearing of R from X is \\(030^\\circ\\), so the angle between the north line at X and XR is \\(30^\\circ\\). The north-south lines at X and R are parallel, so the angle between XR and the south line at R is also \\(30^\\circ\\) (alternate angles). The angle from south to east (RY) is \\(90^\\circ\\). Hence \\(\\angle XRY=30^\\circ+90^\\circ=120^\\circ\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-adv-q18-b",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find an expression for \\(XR\\).",
+              "hint": "Look at the right-angled triangle QRX (the tower is vertical and R is on the ground). Which side is 'opposite' the 28° angle and which is 'adjacent'? Choose the trig ratio that uses just those two sides.",
+              "steps": [
+                {
+                  "explain": "Identify the right-angled triangle \\(QRX\\): the tower \\(QR\\) is vertical and the ground is horizontal, so the angle at \\(R\\) is \\(90^\\circ\\). The angle at \\(X\\) is \\(28^\\circ\\).",
+                  "work": "\\(\\angle QXR=28^\\circ,\\quad \\angle QRX=90^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"129.4,39.4 129.4,130.1 44.0,278.0\" fill=\"#2563eb\" fill-opacity=\"0.2\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"39.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"130.1\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"292.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"234.1\" y=\"135.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"131.4\" y=\"30.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"142.4\" y=\"123.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"137.4\" y=\"88.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><path d=\"M220.1,130.1 L194.1,130.1 A26,26 0 0 1 201.8,111.8 Z\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M194.1,130.1 A26,26 0 0 1 201.8,111.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"185.0\" y=\"119.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M61.0,248.6 A34,34 0 0 0 55.5,246.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"85.0\" y=\"234.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">28°</text><text x=\"146.1\" y=\"226.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Label the sides from the \\(28^\\circ\\) angle: \\(QR=h\\) is OPPOSITE, \\(XR\\) is ADJACENT.",
+                  "work": "opposite \\(=h\\), adjacent \\(=XR\\)"
+                },
+                {
+                  "explain": "Opposite and adjacent go with tangent.",
+                  "work": "\\(\\tan28^\\circ=\\dfrac{\\text{opposite}}{\\text{adjacent}}=\\dfrac{h}{XR}\\)"
+                },
+                {
+                  "explain": "Rearrange to make \\(XR\\) the subject.",
+                  "work": "\\(XR=\\dfrac{h}{\\tan28^\\circ}\\)   (this equals \\(h\\tan62^\\circ\\) and \\(h\\cot28^\\circ\\))"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A: this is the inverse ratio (\\(h\\tan28^\\circ\\) would be the OPPOSITE side if \\(XR\\) were known).\nB: \\(h\\sin28^\\circ\\) does not match any side of the triangle.\nD: \\(\\dfrac{h}{\\cos28^\\circ}\\) mixes up the sides. The correct answer is C."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find an expression",
+                  "note": "Opposite/adjacent from the angle at \\(X\\): use tangent."
+                }
+              ],
+              "options": [
+                "\\(XR=h\\tan28^{\\circ}\\)",
+                "\\(XR=h\\sin28^{\\circ}\\)",
+                "\\(XR=\\dfrac{h}{\\tan28^{\\circ}}\\)",
+                "\\(XR=\\dfrac{h}{\\cos28^{\\circ}}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(XR=\\dfrac{h}{\\tan28^{\\circ}}\\)"
+            },
+            {
+              "id": "shore2023-adv-q18-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Hence find the height of the tower \\(QR\\). Give you answer to the nearest metre.",
+              "hint": "Use the cosine rule in triangle XRY. You need all three sides: \\(XY=1000\\), XR from part (b), and RY. For RY use the 45° angle at Y in the right-angled triangle QRY.",
+              "steps": [
+                {
+                  "explain": "Find \\(RY\\). In triangle \\(QRY\\) the angle at \\(R\\) is \\(90^\\circ\\) and the angle at \\(Y\\) is \\(45^\\circ\\), so it is isosceles right-angled and \\(RY=QR=h\\).",
+                  "work": "\\(\\tan45^\\circ=\\dfrac{h}{RY}=1\\ \\Rightarrow\\ RY=h\\)"
+                },
+                {
+                  "explain": "Write \\(XR\\) in a convenient form: \\(XR=\\dfrac{h}{\\tan28^\\circ}=h\\tan62^\\circ\\) (because \\(\\tan(90^\\circ-28^\\circ)=\\dfrac{1}{\\tan28^\\circ}\\)).",
+                  "work": "\\(XR=h\\tan62^\\circ,\\quad RY=h,\\quad XY=1000,\\quad \\angle XRY=120^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"44.0,278.0 129.4,130.1 220.1,130.1\" fill=\"#16a34a\" fill-opacity=\"0.2\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"39.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"130.1\" x2=\"220.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"129.4\" y1=\"39.4\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"278.0\" x2=\"129.4\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"292.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"234.1\" y=\"135.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"131.4\" y=\"30.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"142.4\" y=\"123.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"137.4\" y=\"88.7\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><path d=\"M194.1,130.1 A26,26 0 0 1 201.8,111.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"185.0\" y=\"119.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12.5\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><path d=\"M61.0,248.6 A34,34 0 0 0 55.5,246.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"85.0\" y=\"234.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">28°</text><text x=\"146.1\" y=\"226.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the cosine rule in triangle \\(XRY\\) with the angle \\(120^\\circ\\) at \\(R\\).",
+                  "work": "\\(XY^{2}=XR^{2}+RY^{2}-2\\,(XR)(RY)\\cos120^\\circ\\)\n\\(1000^{2}=h^{2}\\tan^{2}62^\\circ+h^{2}-2h^{2}\\tan62^\\circ\\cos120^\\circ\\)"
+                },
+                {
+                  "explain": "Factor out \\(h^{2}\\) and use \\(\\cos120^\\circ=-\\dfrac12\\) (so \\(-2\\cos120^\\circ=+1\\)).",
+                  "work": "\\(1000^{2}=h^{2}\\left(\\tan^{2}62^\\circ+1+\\tan62^\\circ\\right)\\)\n\\(1000^{2}=h^{2}\\left(3.5372+1+1.8807\\right)=6.4179\\,h^{2}\\)"
+                },
+                {
+                  "explain": "Solve for \\(h\\) and round to the nearest metre.",
+                  "work": "\\(h^{2}=\\dfrac{1000^{2}}{6.4179}\\approx155\\,815\\)\n\\(h=\\sqrt{155\\,815}\\approx394.7\\approx395\\text{ m}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (614 m): the cosine of 120° was replaced by the cosine of 60° (sign error), giving \\(6.4179\\) replaced by \\(2.6565\\).\nC (742 m): \\(XR=h\\tan28^\\circ\\) was used (the inverse ratio from part (b)).\nD (470 m): the triangle was treated as right-angled (Pythagoras) instead of using the cosine rule. The correct answer is B (395 m)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Hence find the height",
+                  "note": "Use part (b)'s expression for \\(XR\\) in the cosine rule: \\(RY=h\\)."
+                }
+              ],
+              "options": [
+                "614 m",
+                "395 m",
+                "742 m",
+                "470 m"
+              ],
+              "answer": 1,
+              "solution": "395 m"
+            }
+          ],
+          "meta": {
+            "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore School",
+            "number": "Q18"
           }
         }
       ]
