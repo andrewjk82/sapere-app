@@ -200,7 +200,7 @@ const buildScheduleUpdateHtml = (session, updatePayload) => {
   const learned = formatLearnedTopics(updatePayload.learnedTopics);
   return `
     <p style="margin:0 0 16px;">Your <strong>${subjectLabel}</strong> session has been updated.</p>
-    <div style="margin:0 0 18px; padding:14px 16px; border-radius:14px; background:#eef2ff; color:#312e81; font-weight:800;">
+    <div style="margin:0 0 18px; padding:14px 16px; border-radius:14px; background:var(--clay-inset, #eef2ff); color:#312e81; font-weight:800;">
       ${stripHtml(updatePayload.date)} · ${stripHtml(updatePayload.startTime)} - ${stripHtml(updatePayload.endTime)}
     </div>
     ${learned.length ? `<h3 style="margin:18px 0 8px; color:#1e1b4b;">Today we covered</h3><ul style="margin:0 0 16px; padding-left:20px;">${learned.map(item => `<li>${stripHtml(item)}</li>`).join('')}</ul>` : ''}
@@ -876,7 +876,7 @@ const Schedule = ({ students = [] }) => {
           <p style={{ margin: '0 0 4px', fontSize: '0.75rem', color: '#64748b', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em' }}>Agenda</p>
           <h3 style={{ margin: 0, fontSize: '1.35rem', fontWeight: 900, color: '#0f172a' }}>Upcoming Classes</h3>
         </div>
-        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', color: '#4f46e5', fontWeight: 800, background: '#eef2ff', padding: '8px 10px', borderRadius: '12px' }}>
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, background: 'var(--clay-inset, #eef2ff)', padding: '8px 10px', borderRadius: '12px' }}>
           <List size={14} /> {upcomingSessions.length}
         </span>
       </div>
@@ -956,7 +956,7 @@ const Schedule = ({ students = [] }) => {
                 backgroundColor: '#f1f5f9', 
                 border: 'none', 
                 borderRadius: '16px', 
-                color: '#6366f1', 
+                color: 'var(--clay-accent, #6366f1)', 
                 fontWeight: 800, 
                 fontSize: '0.9rem', 
                 cursor: 'pointer',
@@ -998,7 +998,7 @@ const Schedule = ({ students = [] }) => {
           const dateStr = formatDateKey(day);
           const dayCount = sessions.filter(s => s.date === dateStr).length;
           return (
-            <div key={i} style={{ padding: '8px 6px', textAlign: 'center', borderRight: i < 6 ? '1px solid #e2e8f0' : 'none', backgroundColor: isToday ? '#eef2ff' : 'transparent' }}>
+            <div key={i} style={{ padding: '8px 6px', textAlign: 'center', borderRight: i < 6 ? '1px solid #e2e8f0' : 'none', backgroundColor: isToday ? 'var(--clay-inset, #eef2ff)' : 'transparent' }}>
               <span style={{ display: 'block', fontSize: '10px', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '2px' }}>
                 {day.toLocaleDateString('en-US', { weekday: 'short' })}
               </span>
@@ -1159,8 +1159,8 @@ const Schedule = ({ students = [] }) => {
                     title={event.title}
                     style={{
                       position: 'absolute', top: `${3 + i * 30}px`, height: '28px', left: '4px', right: '4px',
-                      background: '#eef2ff', border: '1.5px dashed #6366f1', borderRadius: '8px', padding: '1px 5px',
-                      zIndex: 6, overflow: 'hidden', fontSize: '9px', lineHeight: '11.5px', fontWeight: 900, color: '#4338ca',
+                      background: 'var(--clay-inset, #eef2ff)', border: '1.5px dashed var(--clay-accent, #6366f1)', borderRadius: '8px', padding: '1px 5px',
+                      zIndex: 6, overflow: 'hidden', fontSize: '9px', lineHeight: '11.5px', fontWeight: 900, color: 'var(--clay-accent, #6366f1)',
                       display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', wordBreak: 'break-word',
                     }}
                   >
@@ -1216,7 +1216,7 @@ const Schedule = ({ students = [] }) => {
 
   return (
     <div
-      className="app-page"
+      className="app-page sched-page"
       style={{
         // Fill the shell main pane (100vh shell − 32px top/bottom padding) so the
         // week grid can size hour rows to fit without page scroll.
@@ -1234,11 +1234,11 @@ const Schedule = ({ students = [] }) => {
       <div className="app-page__header" style={{ marginBottom: 0, flexShrink: 0 }}>
         <div className="app-page__title">
           <h2>Schedule</h2>
-          <p>{weekRangeLabel}</p>
+          <p>{weekRangeLabel}{isAdmin && !isMobile ? ` · ${selectedWeekSessions.length} lesson${selectedWeekSessions.length === 1 ? '' : 's'} this week, ${todaySessions.length} today` : ''}</p>
         </div>
 
         <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: isMobile ? 'wrap' : 'nowrap' }}>
-          {!isMobile && (
+          {!isMobile && !isAdmin && (
             <>
               <div style={{ height: isMobile ? '48px' : '54px', display: 'flex', alignItems: 'center', gap: '12px', background: '#fff', border: '1px solid #e2e8f0', borderRadius: '18px', padding: '0 20px', boxShadow: '0 4px 15px rgba(15,23,42,0.03)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: '#0891b2' }}>
@@ -1280,25 +1280,14 @@ const Schedule = ({ students = [] }) => {
           
           {isAdmin && (
             <button 
-              className="app-button"
-              onClick={() => setShowScheduleModal(true)} 
-              style={{ 
-                background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', 
-                color: 'white', 
-                border: 'none', 
-                padding: isMobile ? '0 16px' : '0 24px', 
-                borderRadius: '18px', 
-                height: isMobile ? '48px' : '54px', 
-                fontWeight: 800, 
-                display: 'flex', 
-                alignItems: 'center', 
-                gap: '8px', 
-                cursor: 'pointer', 
-                boxShadow: '0 8px 20px rgba(99, 102, 241, 0.25)' 
-              }}
+              type="button"
+              className="app-button app-button--primary"
+              aria-label="Schedule lesson"
+              onClick={() => setShowScheduleModal(true)}
+              style={{ whiteSpace: 'nowrap' }}
             >
               <Calendar size={18} /> 
-              {!isMobile && <span>Schedule Lesson</span>}
+              {!isMobile && <span>Schedule lesson</span>}
             </button>
           )}
         </div>
@@ -1332,7 +1321,7 @@ const Schedule = ({ students = [] }) => {
                 overflowY: 'auto'
               }}
             >
-              <div style={{ background: 'linear-gradient(135deg, #6366f1, #4f46e5)', padding: '32px', color: '#fff' }}>
+              <div style={{ background: 'var(--clay-accent, #6366f1)', padding: '32px', color: '#fff' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                   <div style={{ flex: 1 }}>
                     <h3 style={{ margin: '0 0 6px', fontSize: '1.8rem', fontWeight: 900, fontFamily: 'var(--font-heading)', letterSpacing: '-0.02em' }}>
@@ -1349,7 +1338,7 @@ const Schedule = ({ students = [] }) => {
                       <button
                         type="button"
                         onClick={() => setLessonSession(selectedSession)}
-                        style={{ marginTop: 14, display: 'inline-flex', alignItems: 'center', gap: 8, padding: '10px 16px', borderRadius: 12, border: 0, background: '#fff', color: '#4f46e5', fontWeight: 900, fontSize: '0.88rem', cursor: 'pointer', boxShadow: '0 6px 16px rgba(15,23,42,0.18)' }}
+                        style={{ marginTop: 14, display: 'inline-flex', alignItems: 'center', gap: 8, padding: '10px 16px', borderRadius: 12, border: 0, background: '#fff', color: 'var(--clay-accent, #6366f1)', fontWeight: 900, fontSize: '0.88rem', cursor: 'pointer', boxShadow: '0 6px 16px rgba(15,23,42,0.18)' }}
                       >
                         <BookOpen size={17} /> Open lesson
                       </button>
@@ -1478,14 +1467,14 @@ const Schedule = ({ students = [] }) => {
                                 {[['once', 'Just this lesson'], ['weekly', 'Every week']].map(([v, label]) => (
                                   <button key={v} type="button" onClick={() => setAddMode(v)}
                                     style={{ padding: '8px 14px', borderRadius: '10px', border: 'none', cursor: 'pointer', fontWeight: 800, fontSize: '0.8rem',
-                                      background: addMode === v ? '#fff' : 'rgba(255,255,255,0.2)', color: addMode === v ? '#4f46e5' : '#fff' }}>
+                                      background: addMode === v ? '#fff' : 'rgba(255,255,255,0.2)', color: addMode === v ? 'var(--clay-accent, #6366f1)' : '#fff' }}>
                                     {label}
                                   </button>
                                 ))}
                               </div>
                               <div style={{ display: 'flex', gap: '8px' }}>
                                 <button type="button" disabled={!addId || addBusy} onClick={handleAddStudent}
-                                  style={{ padding: '9px 16px', borderRadius: '10px', border: 'none', fontWeight: 800, fontSize: '0.85rem', cursor: !addId || addBusy ? 'not-allowed' : 'pointer', background: '#fff', color: '#4f46e5', opacity: !addId || addBusy ? 0.6 : 1 }}>
+                                  style={{ padding: '9px 16px', borderRadius: '10px', border: 'none', fontWeight: 800, fontSize: '0.85rem', cursor: !addId || addBusy ? 'not-allowed' : 'pointer', background: '#fff', color: 'var(--clay-accent, #6366f1)', opacity: !addId || addBusy ? 0.6 : 1 }}>
                                   {addBusy ? 'Adding…' : 'Add student'}
                                 </button>
                                 <button type="button" onClick={() => { setAddOpen(false); setAddId(''); }}
@@ -1704,12 +1693,12 @@ const Schedule = ({ students = [] }) => {
                     <button 
                       disabled={isSaving}
                       onClick={() => selectedSession.groupId ? setSaveChoiceOpen(selectedSession) : handleSaveDetails('single')} 
-                      style={{ flex: 1, backgroundColor: isSaving ? '#94a3b8' : '#6366f1', color: '#fff', padding: '18px', borderRadius: '18px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: isSaving ? 'not-allowed' : 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
+                      style={{ flex: 1, backgroundColor: isSaving ? '#94a3b8' : 'var(--clay-accent, #6366f1)', color: '#fff', padding: '18px', borderRadius: '18px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: isSaving ? 'not-allowed' : 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
                     >
                       <Save size={20} /> {isSaving ? 'Saving...' : 'Save Changes'}
                     </button>
                     {!selectedSession.isGroupedClass && (
-                      <button type="button" disabled={isSaving} onClick={() => handleMakeup(selectedSession)} style={{ padding: '18px', backgroundColor: '#eef2ff', color: '#4f46e5', borderRadius: '18px', border: 'none', fontWeight: 800, display: 'flex', alignItems: 'center', gap: '6px', cursor: isSaving ? 'not-allowed' : 'pointer' }}>
+                      <button type="button" disabled={isSaving} onClick={() => handleMakeup(selectedSession)} style={{ padding: '18px', backgroundColor: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', borderRadius: '18px', border: 'none', fontWeight: 800, display: 'flex', alignItems: 'center', gap: '6px', cursor: isSaving ? 'not-allowed' : 'pointer' }}>
                         <RotateCcw size={18} /> Make-up
                       </button>
                     )}
@@ -1748,7 +1737,7 @@ const Schedule = ({ students = [] }) => {
                 boxShadow: '0 25px 50px rgba(0,0,0,0.15)'
               }}
             >
-              <div style={{ width: '64px', height: '64px', backgroundColor: '#eef2ff', color: '#6366f1', borderRadius: '22px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 20px' }}>
+              <div style={{ width: '64px', height: '64px', backgroundColor: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', borderRadius: '22px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 20px' }}>
                 <Save size={32} />
               </div>
               <h3 style={{ margin: '0 0 12px', fontSize: '1.4rem', fontWeight: 900, color: '#1e1b4b' }}>
@@ -1768,7 +1757,7 @@ const Schedule = ({ students = [] }) => {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <button 
                   onClick={() => handleSaveDetails('single')}
-                  style={{ width: '100%', backgroundColor: '#6366f1', color: '#fff', padding: '16px', borderRadius: '16px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: 'pointer' }}
+                  style={{ width: '100%', backgroundColor: 'var(--clay-accent, #6366f1)', color: '#fff', padding: '16px', borderRadius: '16px', border: 'none', fontWeight: 800, fontSize: '1rem', cursor: 'pointer' }}
                 >
                   {saveChoiceOpen.isGroupedClass ? 'This group session only' : 'Only this session'}
                 </button>

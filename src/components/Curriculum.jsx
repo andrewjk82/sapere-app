@@ -1026,7 +1026,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
       <div className="app-page" style={{ padding: 'clamp(16px, 3vw, 28px) clamp(12px, 3vw, 28px) 80px' }}>
         <button
           onClick={() => setShowPracticeByType(false)}
-          style={{ display: 'flex', alignItems: 'center', gap: '6px', background: 'none', border: 'none', cursor: 'pointer', color: '#7c3aed', fontWeight: 800, fontSize: '0.88rem', marginBottom: '20px', padding: 0 }}
+          style={{ display: 'flex', alignItems: 'center', gap: '6px', background: 'none', border: 'none', cursor: 'pointer', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, fontSize: '0.88rem', marginBottom: '20px', padding: 0 }}
         >
           ← Back to Journey
         </button>
@@ -1092,7 +1092,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                     >
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                          <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#6366f1', textTransform: 'uppercase', letterSpacing: '0.1em' }}>{t.code || `Topic ${idx + 1}`}</span>
+                          <span style={{ fontSize: '0.7rem', fontWeight: 800, color: 'var(--clay-accent, #6366f1)', textTransform: 'uppercase', letterSpacing: '0.1em' }}>{t.code || `Topic ${idx + 1}`}</span>
                           {hasUnreadInTopic && (
                             <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#ef4444' }} title="New questions inside" />
                           )}
@@ -1112,8 +1112,8 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                     {hasLesson(t.id) && (
                       <button
                         onClick={() => setPreviewLesson(getLesson(t.id))}
-                        style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', padding: '9px', borderTop: '1px solid #f1f0fe', background: '#faf8ff', border: 'none', borderTop: '1px solid #ede9fe', cursor: 'pointer', fontSize: '0.75rem', fontWeight: 800, color: '#7c3aed', letterSpacing: '0.02em', transition: 'background 0.15s', width: '100%' }}
-                        onMouseEnter={(e) => { e.currentTarget.style.background = '#f5f3ff'; }}
+                        style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', padding: '9px', borderTop: '1px solid #f1f0fe', background: '#faf8ff', border: 'none', borderTop: '1px solid var(--clay-inset, #eef2ff)', cursor: 'pointer', fontSize: '0.75rem', fontWeight: 800, color: 'var(--clay-accent, #6366f1)', letterSpacing: '0.02em', transition: 'background 0.15s', width: '100%' }}
+                        onMouseEnter={(e) => { e.currentTarget.style.background = 'var(--clay-inset, #eef2ff)'; }}
                         onMouseLeave={(e) => { e.currentTarget.style.background = '#faf8ff'; }}
                       >
                         <GraduationCap size={14} />
@@ -1170,7 +1170,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                     }, 0);
                     if (total === 0) return null;
                     return (
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '4px 10px', borderRadius: '999px', background: '#ede9fe', color: '#5b21b6', fontSize: '0.75rem', fontWeight: 800, letterSpacing: '0.02em' }}>
+                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '4px 10px', borderRadius: '999px', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #5b21b6)', fontSize: '0.75rem', fontWeight: 800, letterSpacing: '0.02em' }}>
                         {total.toLocaleString()} questions
                       </span>
                     );
@@ -1410,7 +1410,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                             {type.description}
                           </div>
                         </div>
-                        <span style={{ background: '#f5f3ff', color: '#7c3aed', fontWeight: 800, fontSize: '0.7rem', padding: '3px 10px', borderRadius: '8px', flexShrink: 0 }}>
+                        <span style={{ background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, fontSize: '0.7rem', padding: '3px 10px', borderRadius: '8px', flexShrink: 0 }}>
                           {type.count || 0} Q
                         </span>
                       </div>
@@ -1418,7 +1418,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                         <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#94a3b8', background: '#f8fafc', padding: '3px 8px', borderRadius: '6px' }}>
                           {type.examLevel || 'Both'}
                         </span>
-                        <span style={{ marginLeft: 'auto', fontSize: '0.72rem', fontWeight: 700, color: '#7c3aed' }}>
+                        <span style={{ marginLeft: 'auto', fontSize: '0.72rem', fontWeight: 700, color: 'var(--clay-accent, #6366f1)' }}>
                           Edit questions →
                         </span>
                       </div>
@@ -1538,7 +1538,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
               className="app-panel app-modal__card"
               style={{ maxWidth: '580px', width: '92%', maxHeight: '90vh', padding: 0, overflow: 'hidden', borderRadius: '28px', display: 'flex', flexDirection: 'column' }}
             >
-              <div style={{ flexShrink: 0, background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', padding: '28px 28px 24px', color: '#fff', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <div style={{ flexShrink: 0, background: 'var(--clay-accent, #6366f1)', padding: '28px 28px 24px', color: '#fff', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <div>
                   <div style={{ fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.1em', opacity: 0.75, marginBottom: '4px' }}>Chapter Editor</div>
                   <h3 style={{ margin: 0, fontSize: '1.5rem', fontWeight: 900 }}>{editingChapter.mode === 'add' ? 'New Chapter' : 'Edit Chapter'}</h3>
@@ -1614,7 +1614,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                         onClick={handleAddOrUpdateCheatSheet}
                         style={{
                           padding: '8px 12px',
-                          background: editingCheatSheetIndex >= 0 ? '#10b981' : '#6366f1',
+                          background: editingCheatSheetIndex >= 0 ? '#10b981' : 'var(--clay-accent, #6366f1)',
                           color: '#fff',
                           border: 'none',
                           borderRadius: '8px',
@@ -1656,7 +1656,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                         <div key={index} style={{ padding: '10px 14px', background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', overflow: 'hidden' }}>
-                            <span style={{ background: '#e0e7ff', color: '#4f46e5', fontWeight: 800, fontSize: '0.75rem', padding: '2px 8px', borderRadius: '6px' }}>
+                            <span style={{ background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, fontSize: '0.75rem', padding: '2px 8px', borderRadius: '6px' }}>
                               {sub.code}
                             </span>
                             <span style={{ fontSize: '0.85rem', fontWeight: 600, color: '#334155', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
@@ -1667,7 +1667,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                                 (p. {sub.page})
                               </span>
                             )}
-                            {sub.homeworkPdfUrl && <span style={{ marginLeft: 6, fontSize: '0.65rem', fontWeight: 800, color: '#7c3aed' }}>PDF</span>}
+                            {sub.homeworkPdfUrl && <span style={{ marginLeft: 6, fontSize: '0.65rem', fontWeight: 800, color: 'var(--clay-accent, #6366f1)' }}>PDF</span>}
                           </div>
                           <div style={{ display: 'flex', gap: '4px' }}>
                             <button type="button" onClick={() => handleEditSubtopicClick(index, sub)} style={{ background: 'none', border: 'none', color: '#64748b', cursor: 'pointer', padding: '4px', borderRadius: '4px', display: 'flex', alignItems: 'center' }}>
@@ -1723,7 +1723,7 @@ const Curriculum = ({ initialSearchId = null, onInitialSearchConsumed } = {}) =>
                         onClick={handleAddOrUpdateSubtopic} 
                         style={{ 
                           padding: '8px 12px', 
-                          background: editingSubtopicIndex >= 0 ? '#10b981' : '#6366f1', 
+                          background: editingSubtopicIndex >= 0 ? '#10b981' : 'var(--clay-accent, #6366f1)', 
                           color: '#fff', 
                           border: 'none', 
                           borderRadius: '8px', 

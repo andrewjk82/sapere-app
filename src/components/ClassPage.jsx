@@ -13,7 +13,9 @@ import ExamMistakesButton from './class/ExamMistakes';
 import StudentColumn from './class/TestScores';
 import SpecialTests from './class/SpecialTests';
 import { subscribeScheduleSessions, subscribeSessionHistory, resetSessionHistory } from '../services/teacherSessions';
+import { CalendarPlus, Link, ListOrdered, MessageSquare } from 'lucide-react';
 import WaitingList from './WaitingList';
+import PageMenu from './PageMenu';
 import LessonWorkspace from './LessonWorkspace';
 import { readLessonResume } from '../utils/lessonResume';
 import ErrorBoundary from './ErrorBoundary';
@@ -380,6 +382,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
   const [now, setNow] = useState(() => new Date());
   const [makeupOpen, setMakeupOpen] = useState(false);
   const [waitingOpen, setWaitingOpen] = useState(false);
+  const [linkOpen, setLinkOpen] = useState(false); // the default Meet link field under the header
   useEffect(() => {
     const tick = () => setNow(new Date());
     const t = window.setInterval(tick, 30000);
@@ -500,11 +503,15 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
 
   if (makeupOpen) return <MakeupClasses students={students} onBack={() => setMakeupOpen(false)} />;
   if (waitingOpen) return <WaitingList onBack={() => setWaitingOpen(false)} />;
+  const listItems = [
+    { label: 'Make-up classes', icon: CalendarPlus, onClick: () => setMakeupOpen(true) },
+    { label: 'Waiting list', icon: ListOrdered, onClick: () => setWaitingOpen(true) },
+  ];
   if (upcoming === null) return <div className="cls"><div className="cls-empty">Loading lessons…</div></div>;
   if (!unit) {
     return (
       <div className="cls">
-        <header className="cls-top"><h2 className="cls-title">Class</h2><button type="button" className="cls-pad-btn" onClick={() => setMakeupOpen(true)}>Make-up</button><button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button></header>
+        <header className="cls-top"><h2 className="cls-title">Class</h2><PageMenu items={listItems} /></header>
         <div className="cls-empty">No lessons in the next 7 days.</div>
       </div>
     );
@@ -595,10 +602,12 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
         <button type="button" className={`cls-pad-btn${padOpen ? ' is-on' : ''}${note.exists ? ' has-notes' : ''}`} onClick={() => setPadOpen((v) => !v)}>
           Notes
         </button>
-        <OnlineToggle unit={unit} teacherUid={user?.uid} accountOf={(s) => findStudent(sessionStudentId(s))} />
-        <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setSmsOpen(true)}>Message</button>
-        <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setMakeupOpen(true)}>Make-up</button>
-        <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button>
+        <OnlineToggle unit={unit} teacherUid={user?.uid} accountOf={(s) => findStudent(sessionStudentId(s))} linkOpen={linkOpen} setLinkOpen={setLinkOpen} />
+        <PageMenu items={[
+          { label: 'Message', icon: MessageSquare, onClick: () => setSmsOpen(true) },
+          ...listItems,
+          { label: 'Meet link', icon: Link, onClick: () => setLinkOpen((v) => !v) },
+        ]} />
       </header>
 
       {smsOpen && (

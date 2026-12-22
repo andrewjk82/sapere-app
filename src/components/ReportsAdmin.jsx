@@ -8,6 +8,7 @@ import { gradeSubmission } from '../services/gradingService';
 import { upsertRegisteredUserLeaderboard, upsertManualStudentLeaderboard } from '../services/leaderboardService';
 import { useToast } from '../context/ToastContext';
 import { AlertCircle, CheckCircle, ExternalLink, X, BookOpen, Trash2, ClipboardCheck, MessageSquare, ArrowRight, User, Calendar, Award, Wrench, Search } from 'lucide-react';
+import PageMenu from './PageMenu';
 import QuestionBankModal from './QuestionBankModal';
 import AnnotationModal from './AnnotationModal';
 import MathView from './MathView';
@@ -193,18 +194,18 @@ const getReportSource = (r) => {
   switch (r?.source) {
     case 'secret_note':
       return r.message?.startsWith('⚠️')
-        ? { label: 'Secret Note · Issue', bg: '#f5f3ff', color: '#6d28d9' }
-        : { label: 'Secret Note · Review', bg: '#f5f3ff', color: '#6d28d9' };
+        ? { label: 'Secret Note · Issue', bg: 'var(--clay-inset, #eef2ff)', color: '#6d28d9' }
+        : { label: 'Secret Note · Review', bg: 'var(--clay-inset, #eef2ff)', color: '#6d28d9' };
     case 'review': return { label: 'Challenge Review', bg: '#eff6ff', color: '#1d4ed8' };
     case 'topic_practice': return { label: 'Topic Practice', bg: '#f0fdf4', color: '#15803d' };
     case 'exam_prep': return { label: 'Exam Prep', bg: '#fff7ed', color: '#c2410c' };
     case 'extra': return { label: 'Extra round', bg: '#fdf4ff', color: '#a21caf' };
     case 'calc': return { label: 'Daily Calculation', bg: '#fffbeb', color: '#b45309' };
-    case 'daily': return { label: 'Daily Challenge', bg: '#eef2ff', color: '#4338ca' };
+    case 'daily': return { label: 'Daily Challenge', bg: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)' };
     default:
       return r?.statCollection === 'calc_stats'
         ? { label: 'Daily Calculation', bg: '#fffbeb', color: '#b45309' }
-        : { label: 'Daily Challenge', bg: '#eef2ff', color: '#4338ca' };
+        : { label: 'Daily Challenge', bg: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)' };
   }
 };
 
@@ -999,14 +1000,14 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   <SourceBadge report={report} />
                   <span style={{ padding: '2px 8px', background: '#f1f5f9', borderRadius: '12px', fontWeight: 600 }}>{report.questionData?.type || 'Multiple Choice'}</span>
                   {(report.questionId || report.questionData?.id) && (
-                    <span {...idChipProps(report.questionId || report.questionData?.id)} style={{ padding: '2px 10px', background: '#ede9fe', color: '#6d28d9', borderRadius: '12px', fontWeight: 700, fontFamily: 'monospace', fontSize: '0.78rem', ...(onOpenInBank ? { cursor: 'pointer', textDecoration: 'underline dotted' } : {}) }}>
+                    <span {...idChipProps(report.questionId || report.questionData?.id)} style={{ padding: '2px 10px', background: 'var(--clay-inset, #eef2ff)', color: '#6d28d9', borderRadius: '12px', fontWeight: 700, fontFamily: 'monospace', fontSize: '0.78rem', ...(onOpenInBank ? { cursor: 'pointer', textDecoration: 'underline dotted' } : {}) }}>
                       ID: {report.questionId || report.questionData?.id}
                     </span>
                   )}
                 </div>
               </div>
               <div style={{ display: 'flex', gap: '8px' }}>
-                <button onClick={() => handleGoToQuestion(report)} style={{ padding: '8px 16px', borderRadius: '12px', border: '1px solid #e0e7ff', background: 'white', color: '#6366f1', fontWeight: 700, cursor: 'pointer' }}>Go to Question</button>
+                <button onClick={() => handleGoToQuestion(report)} style={{ padding: '8px 16px', borderRadius: '12px', border: '1px solid var(--clay-inset, #eef2ff)', background: 'white', color: 'var(--clay-accent, #6366f1)', fontWeight: 700, cursor: 'pointer' }}>Go to Question</button>
                 {!report.creditRestored && isCreditable(report) && (
                   <button
                     onClick={() => handleRestoreCredit(report)}
@@ -1022,7 +1023,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   <button
                     onClick={() => handleApproveSecretNote(report)}
                     disabled={!!processingId}
-                    style={{ padding: '8px 16px', borderRadius: '12px', border: '1px solid #ddd6fe', background: '#f5f3ff', color: '#6d28d9', fontWeight: 800, cursor: processingId ? 'wait' : 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }}
+                    style={{ padding: '8px 16px', borderRadius: '12px', border: '1px solid #ddd6fe', background: 'var(--clay-inset, #eef2ff)', color: '#6d28d9', fontWeight: 800, cursor: processingId ? 'wait' : 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }}
                   >
                     <CheckCircle size={15} /> {processingId === report.id ? 'Approving...' : 'Approve & Graduate Note'}
                   </button>
@@ -1069,8 +1070,8 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   && Array.isArray(report.questionData.subQuestions) && report.questionData.subQuestions.length > 0 && (
                   <div style={{ marginTop: '12px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
                     {report.questionData.subQuestions.map((sq, idx) => (
-                      <div key={sq.id ?? idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', padding: '12px 14px', borderRadius: '12px', background: '#fff', border: '1px solid #eef2ff' }}>
-                        <span style={{ width: '24px', height: '24px', borderRadius: '7px', background: '#eef2ff', color: '#4f46e5', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.78rem', flexShrink: 0, marginTop: '1px' }}>
+                      <div key={sq.id ?? idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', padding: '12px 14px', borderRadius: '12px', background: '#fff', border: '1px solid var(--clay-inset, #eef2ff)' }}>
+                        <span style={{ width: '24px', height: '24px', borderRadius: '7px', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.78rem', flexShrink: 0, marginTop: '1px' }}>
                           {String.fromCharCode(97 + idx)}
                         </span>
                         <div style={{ flex: 1 }}>
@@ -1114,7 +1115,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
           <div key={item.id} style={{ background: 'white', borderRadius: '28px', overflow: 'hidden', boxShadow: '0 12px 24px rgba(0,0,0,0.03)', border: '1px solid #e2e8f0' }}>
             <div style={{ padding: '24px', borderBottom: '1px solid #f1f5f9', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#f8fafc' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: '#6366f1', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: 'var(--clay-accent, #6366f1)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <User size={20} />
                 </div>
                 <div>
@@ -1122,7 +1123,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap', marginTop: '2px' }}>
                     <span style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: 600 }}>{item.year} • {item.chapterTitle}</span>
                     {item.questionId && (
-                      <span {...idChipProps(item.questionId)} style={{ padding: '1px 8px', background: '#ede9fe', color: '#6d28d9', borderRadius: '10px', fontWeight: 700, fontFamily: 'monospace', fontSize: '0.72rem', ...(onOpenInBank ? { cursor: 'pointer', textDecoration: 'underline dotted' } : {}) }}>
+                      <span {...idChipProps(item.questionId)} style={{ padding: '1px 8px', background: 'var(--clay-inset, #eef2ff)', color: '#6d28d9', borderRadius: '10px', fontWeight: 700, fontFamily: 'monospace', fontSize: '0.72rem', ...(onOpenInBank ? { cursor: 'pointer', textDecoration: 'underline dotted' } : {}) }}>
                         ID: {item.questionId}
                       </span>
                     )}
@@ -1134,10 +1135,10 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   <Calendar size={14} />
                   {item.submittedAt?.toDate ? item.submittedAt.toDate().toLocaleString() : 'Just now'}
                 </div>
-                <span style={{ padding: '4px 10px', background: '#e0e7ff', color: '#6366f1', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', display: 'inline-block' }}>
+                <span style={{ padding: '4px 10px', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', display: 'inline-block' }}>
                   {item.requiresManualGrading ? 'Manual Grade Required' : item.type}
                 </span>
-                <span style={{ padding: '4px 10px', background: item.challengeType === 'calc' ? '#fffbeb' : item.challengeType === 'exam_prep' ? '#fff7ed' : item.challengeType === 'curriculum' ? '#ecfdf5' : '#eef2ff', color: item.challengeType === 'calc' ? '#b45309' : item.challengeType === 'exam_prep' ? '#c2410c' : item.challengeType === 'curriculum' ? '#047857' : '#4338ca', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', marginLeft: '6px', display: 'inline-block' }}>
+                <span style={{ padding: '4px 10px', background: item.challengeType === 'calc' ? '#fffbeb' : item.challengeType === 'exam_prep' ? '#fff7ed' : item.challengeType === 'curriculum' ? '#ecfdf5' : 'var(--clay-inset, #eef2ff)', color: item.challengeType === 'calc' ? '#b45309' : item.challengeType === 'exam_prep' ? '#c2410c' : item.challengeType === 'curriculum' ? '#047857' : 'var(--clay-accent, #6366f1)', borderRadius: '8px', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', marginTop: '4px', marginLeft: '6px', display: 'inline-block' }}>
                   {item.challengeType === 'calc' ? 'Daily Calculation' : item.challengeType === 'exam_prep' ? 'Exam Prep' : item.challengeType === 'curriculum' ? 'Curriculum' : 'Daily Challenge'}
                 </span>
               </div>
@@ -1185,7 +1186,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                       {item.subQuestions.map((sq, idx) => (
                         <div key={sq.id ?? idx} style={{ padding: '12px 14px', borderRadius: '14px', background: '#fff', border: '1px solid #e2e8f0' }}>
                           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                            <span style={{ width: '26px', height: '26px', borderRadius: '8px', background: '#eef2ff', color: '#4f46e5', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.82rem', flexShrink: 0 }}>
+                            <span style={{ width: '26px', height: '26px', borderRadius: '8px', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.82rem', flexShrink: 0 }}>
                               {String.fromCharCode(97 + idx)}
                             </span>
                             <MathView content={sq.question || sq.text || ''} graphData={sq.graphData} style={{ fontSize: '0.98rem', fontWeight: 700, color: '#1e1b4b', lineHeight: 1.5, flex: 1 }} />
@@ -1217,7 +1218,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                           <div key={i} style={{ ...GRID_BG, borderBottom: i < validImages.length - 1 ? '1px dashed #cbd5e1' : 'none', padding: '16px' }}>
                             {validImages.length > 1 && (
                               <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: '10px' }}>
-                                <span style={{ padding: '4px 9px', borderRadius: '999px', background: '#eef2ff', color: '#4f46e5', fontSize: '0.72rem', fontWeight: 800 }}>
+                                <span style={{ padding: '4px 9px', borderRadius: '999px', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', fontSize: '0.72rem', fontWeight: 800 }}>
                                   Page {i + 1} of {validImages.length}
                                 </span>
                               </div>
@@ -1255,7 +1256,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   // show a message that the drawing exists but is pending display
                   if (isSketchQuestion && item.answerText === 'Graph Submitted') {
                     return (
-                      <div style={{ padding: '24px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', margin: 'auto', color: '#6366f1', minHeight: '200px' }}>
+                      <div style={{ padding: '24px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', margin: 'auto', color: 'var(--clay-accent, #6366f1)', minHeight: '200px' }}>
                         <div style={{ fontSize: '2.4rem', marginBottom: '12px' }}>✏️</div>
                         <p style={{ margin: '0 0 8px', fontWeight: 700, fontSize: '1rem', color: '#1e1b4b' }}>Graph Drawing Submitted</p>
                         <p style={{ margin: 0, fontSize: '0.9rem', color: '#64748b', textAlign: 'center', lineHeight: 1.5 }}>
@@ -1290,7 +1291,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                         <span style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                           Student Answer{studentImageCount > 1 ? ` · ${studentImageCount} pages` : ''}
                         </span>
-                        <div style={{ marginTop: '10px', minHeight: '120px', background: '#fff', border: '2.5px solid #6366f1', borderRadius: '20px', overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
+                        <div style={{ marginTop: '10px', minHeight: '120px', background: '#fff', border: '2.5px solid var(--clay-accent, #6366f1)', borderRadius: '20px', overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
                           {renderStudentPane()}
                         </div>
                       </div>
@@ -1381,7 +1382,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                       <span style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                         Student Answer{studentImageCount > 1 ? ` · ${studentImageCount} pages` : ''}
                       </span>
-                      <div style={{ marginTop: '10px', minHeight: '150px', background: '#fff', border: '2.5px solid #6366f1', borderRadius: '20px', overflow: 'hidden', position: 'relative', display: 'flex', flexDirection: 'column' }}>
+                      <div style={{ marginTop: '10px', minHeight: '150px', background: '#fff', border: '2.5px solid var(--clay-accent, #6366f1)', borderRadius: '20px', overflow: 'hidden', position: 'relative', display: 'flex', flexDirection: 'column' }}>
                         {renderStudentPane()}
                       </div>
                     </div>
@@ -1455,7 +1456,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   <button
                     onClick={() => handleRunAi(item)}
                     disabled={!!aiBusy[item.id]}
-                    style={{ padding: '10px 18px', borderRadius: '12px', border: 'none', background: aiBusy[item.id] ? '#c7d2fe' : 'linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%)', color: '#fff', fontWeight: 800, fontSize: '0.82rem', cursor: aiBusy[item.id] ? 'wait' : 'pointer', whiteSpace: 'nowrap' }}
+                    style={{ padding: '10px 18px', borderRadius: '12px', border: 'none', background: aiBusy[item.id] ? '#c7d2fe' : 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 800, fontSize: '0.82rem', cursor: aiBusy[item.id] ? 'wait' : 'pointer', whiteSpace: 'nowrap' }}
                   >
                     {aiBusy[item.id] ? 'Running…' : '✨ Run AI grading'}
                   </button>
@@ -1487,7 +1488,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
               <div style={{ marginTop: '16px', display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
                 <button
                   onClick={() => setAnnotatingItem(item)}
-                  style={{ padding: '14px 20px', borderRadius: '20px', border: '2px solid #e0e7ff', background: '#fff', color: '#6366f1', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}
+                  style={{ padding: '14px 20px', borderRadius: '20px', border: '2px solid var(--clay-inset, #eef2ff)', background: '#fff', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}
                 >
                   ✏️ {item.teacherAnnotation ? 'Re-mark' : 'Mark Up'}
                 </button>
@@ -1534,66 +1535,44 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
               type="button"
               onClick={() => onClearStudentFilter?.()}
               title="Show everyone again"
-              style={{ marginLeft: 12, border: 0, borderRadius: 999, background: '#ede9fe', color: '#5b3fc4', padding: '6px 14px', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}
+              style={{ marginLeft: 12, border: 0, borderRadius: 999, background: 'var(--clay-inset, #eef2ff)', color: '#5b3fc4', padding: '6px 14px', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}
             >
               {studentFilter.name || 'Student'} only ✕
             </button>
           )}
         </div>
 
-        <div style={{ position: 'relative', marginLeft: 'auto' }}>
-          <Search size={16} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: '#94a3b8', pointerEvents: 'none' }} />
-          <input
-            type="text"
-            placeholder="Search student..."
-            value={searchQuery}
-            onChange={e => setSearchQuery(e.target.value)}
-            style={{ height: '44px', paddingLeft: '36px', paddingRight: '12px', borderRadius: '14px', border: '1.5px solid #e2e8f0', background: 'white', fontSize: '0.9rem', fontWeight: 600, color: '#1e293b', outline: 'none', width: '180px' }}
-          />
-        </div>
-
-        <div style={{ display: 'flex', background: '#f1f5f9', padding: '6px', borderRadius: '18px', gap: '4px', marginLeft: '12px' }}>
-          <button 
-            onClick={() => handleSetViewMode('reports')}
-            style={{ padding: '10px 20px', borderRadius: '14px', border: 'none', background: viewMode === 'reports' ? 'white' : 'transparent', color: viewMode === 'reports' ? '#6366f1' : '#64748b', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: viewMode === 'reports' ? '0 4px 12px rgba(0,0,0,0.05)' : 'none', transition: 'all 0.2s' }}
-          >
-            <MessageSquare size={18} /> Reports 
-            {reports.filter(r => r.status !== 'resolved').length > 0 && (
-              <span style={{ background: '#ef4444', color: 'white', fontSize: '0.7rem', padding: '2px 6px', borderRadius: '8px', marginLeft: '4px' }}>
-                {reports.filter(r => r.status !== 'resolved').length}
-              </span>
-            )}
-          </button>
-          <button 
-            onClick={() => handleSetViewMode('grading')}
-            style={{ padding: '10px 20px', borderRadius: '14px', border: 'none', background: viewMode === 'grading' ? 'white' : 'transparent', color: viewMode === 'grading' ? '#6366f1' : '#64748b', fontWeight: 800, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: viewMode === 'grading' ? '0 4px 12px rgba(0,0,0,0.05)' : 'none', transition: 'all 0.2s' }}
-          >
-            <ClipboardCheck size={18} /> Grading Queue
-            {gradingQueue.length > 0 && (
-              <span style={{ background: '#6366f1', color: 'white', fontSize: '0.7rem', padding: '2px 6px', borderRadius: '8px', marginLeft: '4px' }}>
-                {gradingQueue.length}
-              </span>
-            )}
-          </button>
-        </div>
-
         {viewMode === 'reports' && reports.length > 0 && (
-          <button
-            onClick={handleDeleteAllReports}
-            disabled={isDeletingAll}
-            style={{ marginLeft: '16px', height: '44px', padding: '0 16px', borderRadius: '14px', border: '1.5px solid #fecdd3', background: '#fff1f2', color: '#e11d48', fontWeight: 900, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}
-          >
-            <Trash2 size={16} /> Delete All
-          </button>
+          <div className="page-actions">
+            {isDeletingAll && <span className="page-actions__busy" role="status">Deleting…</span>}
+            <PageMenu items={[{ label: 'Delete all reports', icon: Trash2, onClick: handleDeleteAllReports, disabled: isDeletingAll, danger: true }]} />
+          </div>
         )}
       </div>
 
-      <div style={{ padding: '0 24px 40px', maxWidth: '900px' }}>
+      <div className="page-tools">
+        <div className="app-input">
+          <Search size={18} />
+          <input type="text" placeholder="Search student..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} />
+        </div>
+        <div className="page-tabs">
+          <button type="button" className={viewMode === 'reports' ? 'is-on' : ''} aria-pressed={viewMode === 'reports'} onClick={() => handleSetViewMode('reports')}>
+            <MessageSquare size={18} /> Reports
+            {reports.filter((r) => r.status !== 'resolved').length > 0 && <b>{reports.filter((r) => r.status !== 'resolved').length}</b>}
+          </button>
+          <button type="button" className={viewMode === 'grading' ? 'is-on' : ''} aria-pressed={viewMode === 'grading'} onClick={() => handleSetViewMode('grading')}>
+            <ClipboardCheck size={18} /> Grading Queue
+            {gradingQueue.length > 0 && <b>{gradingQueue.length}</b>}
+          </button>
+        </div>
+      </div>
+
+      <div style={{ paddingBottom: '40px' }}>
         {viewMode === 'reports' && !loading && reportsError && reports.length === 0 ? (
           <div style={{ textAlign: 'center', padding: '80px 0' }}>
             <p style={{ color: '#be123c', fontWeight: 800, marginBottom: 6 }}>{reportsError}</p>
             <p style={{ color: '#94a3b8', fontWeight: 600, fontSize: '0.85rem', marginBottom: 16 }}>Check the connection, then try again.</p>
-            <button type="button" onClick={() => { resetReports(); setReportsError(''); setReportsLoading(true); setReportsTry((n) => n + 1); }} style={{ height: 40, padding: '0 20px', borderRadius: 12, border: 0, background: '#6366f1', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>Retry</button>
+            <button type="button" onClick={() => { resetReports(); setReportsError(''); setReportsLoading(true); setReportsTry((n) => n + 1); }} style={{ height: 40, padding: '0 20px', borderRadius: 12, border: 0, background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>Retry</button>
           </div>
         ) : loading ? (
           <div style={{ textAlign: 'center', padding: '100px 0' }}>
@@ -1663,7 +1642,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   )}
                   <button
                     onClick={handleFixPreviewQuestion}
-                    style={{ padding: '10px 20px', borderRadius: '14px', border: 'none', background: '#6366f1', color: '#fff', fontWeight: 900, fontSize: '0.88rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 6px 16px rgba(99,102,241,0.3)' }}
+                    style={{ padding: '10px 20px', borderRadius: '14px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 900, fontSize: '0.88rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 6px 16px rgba(99,102,241,0.3)' }}
                   >
                     <Wrench size={16} /> Fix Question
                   </button>
@@ -1708,9 +1687,9 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                   {/* Student's answer — single-answer questions only.
                       Sub-question answers are shown per-part in the Sub-questions block below. */}
                   {!hasSubs && (
-                  <div style={{ padding: '20px 22px', borderRadius: '20px', background: '#eef2ff', border: '1px solid #c7d2fe' }}>
+                  <div style={{ padding: '20px 22px', borderRadius: '20px', background: 'var(--clay-inset, #eef2ff)', border: '1px solid #c7d2fe' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
-                      <span style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#4f46e5' }}>Student's Answer</span>
+                      <span style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--clay-accent, #6366f1)' }}>Student's Answer</span>
                     </div>
                     {previewAttemptLoading && !studentAnswer ? (
                       <div style={{ color: '#64748b', fontWeight: 700 }}>Loading…</div>
@@ -1743,7 +1722,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                         return (
                           <div key={sq.id ?? idx} style={{ padding: '20px 22px', borderRadius: '20px', background: '#fff', border: '1px solid rgba(15,23,42,0.06)', boxShadow: '0 12px 28px rgba(15,23,42,0.04)' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
-                              <span style={{ width: '26px', height: '26px', borderRadius: '8px', background: '#eef2ff', color: '#4f46e5', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.82rem', flexShrink: 0 }}>
+                              <span style={{ width: '26px', height: '26px', borderRadius: '8px', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.82rem', flexShrink: 0 }}>
                                 {String.fromCharCode(97 + idx)}
                               </span>
                               <MathView content={sq.question || sq.text || ''} graphData={sq.graphData} style={{ fontSize: '0.98rem', fontWeight: 700, color: '#1e1b4b', lineHeight: 1.5 }} />
@@ -1751,8 +1730,8 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
 
                             {/* Student's answer + correct side by side for readability */}
                             <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '10px', marginBottom: '12px' }}>
-                              <div style={{ padding: '12px 14px', borderRadius: '14px', background: '#eef2ff', border: '1px solid #c7d2fe', minWidth: 0 }}>
-                                <div style={{ fontSize: '0.62rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#4f46e5', marginBottom: '6px' }}>Student's Answer</div>
+                              <div style={{ padding: '12px 14px', borderRadius: '14px', background: 'var(--clay-inset, #eef2ff)', border: '1px solid #c7d2fe', minWidth: 0 }}>
+                                <div style={{ fontSize: '0.62rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--clay-accent, #6366f1)', marginBottom: '6px' }}>Student's Answer</div>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
                                   {hasAns && isCorrect && <CheckCircle size={16} style={{ color: '#10b981' }} />}
                                   {hasAns && !isCorrect && <X size={16} style={{ color: '#ef4444' }} />}
@@ -1821,7 +1800,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                     if (images.length === 0) return null;
                     return (
                       <div style={{ padding: '18px 22px', borderRadius: '20px', background: '#faf5ff', border: '1.5px solid #e9d5ff' }}>
-                        <div style={{ fontSize: '0.68rem', fontWeight: 900, color: '#7c3aed', textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: '10px' }}>
+                        <div style={{ fontSize: '0.68rem', fontWeight: 900, color: 'var(--clay-accent, #6366f1)', textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: '10px' }}>
                           Student's Sketch / Working Out{images.length > 1 ? ` (${images.length} pages)` : ''}
                         </div>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -1862,7 +1841,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                       </div>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                         <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#64748b' }}>Source</span>
-                        <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: '999px', background: previewReport.source === 'review' ? '#faf5ff' : '#f0f9ff', color: previewReport.source === 'review' ? '#7c3aed' : '#0369a1' }}>
+                        <span style={{ fontSize: '0.78rem', fontWeight: 800, padding: '3px 10px', borderRadius: '999px', background: previewReport.source === 'review' ? '#faf5ff' : '#f0f9ff', color: previewReport.source === 'review' ? 'var(--clay-accent, #6366f1)' : '#0369a1' }}>
                           {previewReport.source === 'review' ? 'Post-quiz review' : 'During quiz'}
                         </span>
                       </div>
@@ -1907,14 +1886,14 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                       <button
                         onClick={() => handleApproveSecretNote(previewReport)}
                         disabled={!!processingId}
-                        style={{ width: '100%', padding: '16px', borderRadius: '18px', border: 'none', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', color: '#fff', fontWeight: 900, fontSize: '0.95rem', cursor: processingId ? 'wait' : 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', boxShadow: '0 8px 20px rgba(124,58,237,0.28)' }}
+                        style={{ width: '100%', padding: '16px', borderRadius: '18px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 900, fontSize: '0.95rem', cursor: processingId ? 'wait' : 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', boxShadow: '0 8px 20px rgba(124,58,237,0.28)' }}
                       >
                         <CheckCircle size={18} /> {processingId === previewReport.id ? 'Approving…' : 'Approve & Graduate Note'}
                       </button>
                     )}
                     <button
                       onClick={handleFixPreviewQuestion}
-                      style={{ width: '100%', padding: '16px', borderRadius: '18px', border: 'none', background: 'linear-gradient(135deg, #818cf8, #6366f1)', color: '#fff', fontWeight: 900, fontSize: '0.95rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', boxShadow: '0 8px 20px rgba(99,102,241,0.28)' }}
+                      style={{ width: '100%', padding: '16px', borderRadius: '18px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 900, fontSize: '0.95rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', boxShadow: '0 8px 20px rgba(99,102,241,0.28)' }}
                     >
                       <Wrench size={18} /> Fix Question
                     </button>

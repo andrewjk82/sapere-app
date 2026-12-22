@@ -117,14 +117,14 @@
 .sd-tab { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: transparent; color: #7a6a64; font: 800 0.95rem 'Nunito', var(--font-sans); cursor: pointer; }
 .sd-tab:hover { background: rgba(255,255,255,0.6); }
 .sd-tab.is-on { background: #c9b8f4; color: #3b2a78; box-shadow: inset 0 2px 3px rgba(255,255,255,.8), inset 0 -4px 6px rgba(90,60,40,.09), 0 5px 11px rgba(140,100,170,.16); }
-.sd-tab--action { background: #fffaf2; color: #4a2f2a; box-shadow: inset 0 2px 3px rgba(255,255,255,.8), inset 0 -4px 6px rgba(90,60,40,.09), 0 5px 11px rgba(140,100,170,.16); }
+.sd-tab--action { background: var(--clay-card, #fffaf2); color: #4a2f2a; box-shadow: inset 0 2px 3px rgba(255,255,255,.8), inset 0 -4px 6px rgba(90,60,40,.09), 0 5px 11px rgba(140,100,170,.16); }
 .sd-tab-gap { flex: 1 0 8px; }
 .sd-tab-count { background: #c2412f; color: #fff; border-radius: 999px; padding: 0 7px; font-size: 0.72rem; }
 .sd-tab:focus-visible, .sd-btn:focus-visible, .sd-todo button:focus-visible, .sd-term-main:focus-visible, .sd-icon-btn:focus-visible { outline: 3px solid #b9a6f0; outline-offset: 2px; }
 
 .sd-overview { display: grid; gap: 16px; }
 .sd-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.sd-kpi, .sd-tile { background: #fffaf2; border-radius: 24px; padding: 18px 20px; min-width: 0; box-shadow: inset 0 3px 5px rgba(255,255,255,.75), inset 0 -6px 9px rgba(90,60,40,.08), 0 12px 22px rgba(140,100,170,.14); font-family: 'Nunito', var(--font-sans); color: #4a2f2a; }
+.sd-kpi, .sd-tile { background: var(--clay-card, #fffaf2); border-radius: 24px; padding: 18px 20px; min-width: 0; box-shadow: inset 0 3px 5px rgba(255,255,255,.75), inset 0 -6px 9px rgba(90,60,40,.08), 0 12px 22px rgba(140,100,170,.14); font-family: 'Nunito', var(--font-sans); color: #4a2f2a; }
 .sd-kpi span { font-size: 0.8rem; font-weight: 800; color: #7a6a64; }
 .sd-kpi b { display: block; font-size: 1.65rem; font-weight: 900; margin: 2px 0; font-variant-numeric: tabular-nums; }
 .sd-kpi em { font-style: normal; font-size: 0.8rem; font-weight: 800; color: #7a6a64; }
@@ -137,7 +137,7 @@
 .sd-todo-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .sd-go { color: #8a70d4; font-weight: 900; white-space: nowrap; font-size: 0.82rem; }
 .sd-tag { flex: none; border-radius: 10px; padding: 2px 8px; font-size: 0.72rem; font-weight: 900; }
-.sd-tag--r { background: #fde2dc; color: #c2412f; } .sd-tag--a { background: #ffe9a6; color: #7a5300; } .sd-tag--p { background: #ece5fb; color: #3b2a78; }
+.sd-tag--r { background: #fde2dc; color: #c2412f; } .sd-tag--a { background: #ffe9a6; color: #7a5300; } .sd-tag--p { background: var(--clay-inset, #ece5fb); color: #3b2a78; }
 
 .sd-term-group + .sd-term-group { margin-top: 16px; }
 .sd-term-label { font-size: 0.75rem; font-weight: 900; color: #8a70d4; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
@@ -148,7 +148,7 @@
 .sd-term-main b { font-size: 1rem; font-weight: 900; }
 .sd-term-meta { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 0.82rem; }
 .sd-term-score { font-weight: 900; color: #6d4fc4; }
-.sd-dday { border-radius: 999px; padding: 1px 8px; font-weight: 900; font-size: 0.78rem; background: #ece5fb; color: #3b2a78; }
+.sd-dday { border-radius: 999px; padding: 1px 8px; font-weight: 900; font-size: 0.78rem; background: var(--clay-inset, #ece5fb); color: #3b2a78; }
 .sd-dday.is-soon { background: #ffe9a6; color: #7a5300; } .sd-dday.is-today { background: #fde2dc; color: #c2412f; }
 .sd-link { color: #8a70d4; font-weight: 900; }
 .sd-icon-btn { border: 0; background: none; color: #7a6a64; cursor: pointer; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 10px; }
@@ -157,16 +157,16 @@
 .sd-term-edit-head { display: flex; justify-content: space-between; align-items: center; }
 .sd-term--edit label { display: grid; gap: 4px; font-size: 0.75rem; font-weight: 800; color: #7a6a64; }
 .sd-term--edit input { min-height: 42px; border: 0; border-radius: 12px; background: #fff; box-shadow: inset 0 2px 5px rgba(90,60,40,.14); padding: 0 12px; font: 700 16px 'Nunito', var(--font-sans); color: #4a2f2a; width: 100%; min-width: 0; box-sizing: border-box; }
-.sd-btn { border: 0; border-radius: 999px; min-height: 42px; padding: 0 18px; font: 800 0.9rem 'Nunito', var(--font-sans); cursor: pointer; background: #fffaf2; color: #4a2f2a; }
-.sd-btn--primary { background: #8a70d4; color: #fff; }
+.sd-btn { border: 0; border-radius: 999px; min-height: 42px; padding: 0 18px; font: 800 0.9rem 'Nunito', var(--font-sans); cursor: pointer; background: var(--clay-card, #fffaf2); color: #4a2f2a; }
+.sd-btn--primary { background: var(--clay-accent, #8a70d4); color: #fff; }
 @media (max-width: 860px) {
   .sd-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sd-terms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.sd-head { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; background: #fffaf2; border-radius: 28px; padding: 18px 22px; font-family: 'Nunito', var(--font-sans); color: #4a2f2a; box-shadow: inset 0 3px 5px rgba(255,255,255,.75), inset 0 -6px 9px rgba(90,60,40,.08), 0 12px 22px rgba(140,100,170,.14); }
+.sd-head { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; background: var(--clay-card, #fffaf2); border-radius: 28px; padding: 18px 22px; font-family: 'Nunito', var(--font-sans); color: #4a2f2a; box-shadow: inset 0 3px 5px rgba(255,255,255,.75), inset 0 -6px 9px rgba(90,60,40,.08), 0 12px 22px rgba(140,100,170,.14); }
 .sd-back { flex: none; }
-.sd-av { flex: none; width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; background: #ece5fb; color: #4b2fa8; font-weight: 900; font-size: 1.4rem; }
+.sd-av { flex: none; width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; background: var(--clay-inset, #ece5fb); color: #4b2fa8; font-weight: 900; font-size: 1.4rem; }
 .sd-who { flex: 1; min-width: 200px; }
 .sd-who h1 { margin: 0; font-size: 1.7rem; font-weight: 900; color: #4a2f2a; overflow-wrap: anywhere; }
 .sd-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
@@ -176,7 +176,7 @@
 .sd-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .sd-acts .sd-btn { box-shadow: inset 0 2px 3px rgba(255,255,255,.8), inset 0 -4px 6px rgba(90,60,40,.09), 0 5px 11px rgba(140,100,170,.16); display: inline-flex; align-items: center; gap: 6px; }
 .sd-more { position: relative; }
-.sd-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 50; width: min(300px, 86vw); background: #fffaf2; border-radius: 20px; padding: 8px; display: grid; gap: 2px; box-shadow: 0 18px 40px rgba(74,47,42,.22); }
+.sd-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 50; width: min(300px, 86vw); background: var(--clay-card, #fffaf2); border-radius: 20px; padding: 8px; display: grid; gap: 2px; box-shadow: 0 18px 40px rgba(74,47,42,.22); }
 .sd-menu button { text-align: left; border: 0; background: none; border-radius: 14px; padding: 10px 12px; cursor: pointer; font: 800 0.92rem 'Nunito', var(--font-sans); color: #4a2f2a; display: grid; gap: 2px; }
 .sd-menu button span { display: inline-flex; align-items: center; gap: 6px; }
 .sd-menu button:hover:not(:disabled) { background: #fff; }
@@ -201,13 +201,13 @@
 .sd-hw-date { font-weight: 900; font-variant-numeric: tabular-nums; }
 .sd-hw-score { margin-left: auto; font-weight: 900; color: #6d4fc4; font-variant-numeric: tabular-nums; }
 .sd-hw-topics { display: flex; flex-wrap: wrap; gap: 6px; }
-.sd-hw-topics span { background: #ece5fb; color: #3b2a78; border-radius: 10px; padding: 2px 9px; font-size: 0.8rem; font-weight: 800; }
+.sd-hw-topics span { background: var(--clay-inset, #ece5fb); color: #3b2a78; border-radius: 10px; padding: 2px 9px; font-size: 0.8rem; font-weight: 800; }
 .sd-hw-toggle { justify-self: start; border: 0; background: none; padding: 2px 0; color: #8a70d4; font: 900 0.82rem 'Nunito', var(--font-sans); cursor: pointer; }
 .sd-hw-detail { display: grid; gap: 8px; }
 .sd-hw-text { margin: 0; white-space: pre-wrap; line-height: 1.55; font-weight: 600; overflow-wrap: anywhere; }
 .sd-hw-note { margin: 0; background: #fff8ee; border-radius: 12px; padding: 8px 10px; color: #7a6a64; font-weight: 600; font-size: 0.88rem; }
 .sd-hw-acts { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
-.sd-btn--soft { background: #ece5fb; color: #3b2a78; display: inline-flex; align-items: center; gap: 6px; }
+.sd-btn--soft { background: var(--clay-inset, #ece5fb); color: #3b2a78; display: inline-flex; align-items: center; gap: 6px; }
 .sd-btn--done { background: #d8f1de; color: #1f6b43; display: inline-flex; align-items: center; gap: 6px; }
 .sd-btn--primary { display: inline-flex; align-items: center; gap: 6px; }
 .sd-tag--g { background: #d8f1de; color: #1f6b43; } .sd-tag--n { background: #f3ebdf; color: #7a6a64; }
@@ -232,7 +232,7 @@
 button.sd-t { cursor: pointer; min-height: 32px; }
 .sd-t.is-done { background: #d8f1de; color: #1f6b43; }
 .sd-t.is-mistakes { background: #ffe9a6; color: #7a5300; }
-.sd-t.is-check { background: #ece5fb; color: #3b2a78; }
+.sd-t.is-check { background: var(--clay-inset, #ece5fb); color: #3b2a78; }
 .sd-t.is-notin { background: #fde2dc; color: #c2412f; }
 .sd-t.is-taught { background: #dfeefe; color: #1d4f86; }
 .sd-t.is-none { background: #f3ebdf; color: #7a6a64; }
@@ -250,7 +250,7 @@ button.sd-t { cursor: pointer; min-height: 32px; }
 .sd-ch-bar i { display: block; height: 100%; background: #3fae6c; }
 .sd-ch-num { text-align: right; color: #7a6a64; font-weight: 800; font-variant-numeric: tabular-nums; }
 .sd-ch-pill { flex: none; border: 1px solid #f0e2cc; background: #fff; border-radius: 999px; min-height: 32px; padding: 0 12px; font: 800 0.78rem 'Nunito', var(--font-sans); color: #7a6a64; cursor: pointer; }
-.sd-ch-pill.is-active { background: #ece5fb; border-color: transparent; color: #3b2a78; }
+.sd-ch-pill.is-active { background: var(--clay-inset, #ece5fb); border-color: transparent; color: #3b2a78; }
 .sd-ch-pill.is-done { background: #d8f1de; border-color: transparent; color: #1f6b43; }
 .sd-topics { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 4px 14px 30px; }
 .sd-topic-wrap { position: relative; }
@@ -259,12 +259,12 @@ button.sd-t { cursor: pointer; min-height: 32px; }
 .sd-topic-menu small { display: block; color: #7a6a64; font-weight: 700; }
 .sd-topic-menu > span:first-child { min-width: 0; flex: 1 1 200px; }
 .sd-topic-menu > span:last-child { display: flex; gap: 6px; }
-.sd-topic-menu button { padding: 0 14px; background: #fffaf2; border: 0; border-radius: 10px; min-height: 34px; background: #fff; font: 800 0.8rem 'Nunito', var(--font-sans); color: #4a2f2a; cursor: pointer; box-shadow: inset 0 0 0 1px #f0e2cc; }
+.sd-topic-menu button { padding: 0 14px; background: var(--clay-card, #fffaf2); border: 0; border-radius: 10px; min-height: 34px; background: #fff; font: 800 0.8rem 'Nunito', var(--font-sans); color: #4a2f2a; cursor: pointer; box-shadow: inset 0 0 0 1px #f0e2cc; }
 .sd-topic-menu button:disabled { color: #c8bbb3; cursor: default; }
 .sd-ch-title:focus-visible, .sd-ch-pill:focus-visible, button.sd-t:focus-visible, .sd-topic-menu button:focus-visible { outline: 3px solid #b9a6f0; outline-offset: 2px; }
 @media (max-width: 600px) { .sd-ch-title { grid-template-columns: 16px minmax(0, 1fr) 40px; gap: 8px; font-size: 0.9rem; } .sd-ch-bar { display: none; } .sd-topics { padding-left: 4px; } .sd-ch-pill { padding: 0 10px; } }
 
-.sd-acc { background: #fffaf2; border-radius: 24px; overflow: hidden; font-family: 'Nunito', var(--font-sans); box-shadow: inset 0 3px 5px rgba(255,255,255,.75), inset 0 -6px 9px rgba(90,60,40,.08), 0 12px 22px rgba(140,100,170,.14); }
+.sd-acc { background: var(--clay-card, #fffaf2); border-radius: 24px; overflow: hidden; font-family: 'Nunito', var(--font-sans); box-shadow: inset 0 3px 5px rgba(255,255,255,.75), inset 0 -6px 9px rgba(90,60,40,.08), 0 12px 22px rgba(140,100,170,.14); }
 .sd-acc-head { width: 100%; display: flex; align-items: center; gap: 14px; padding: 16px 20px; background: none; border: 0; cursor: pointer; text-align: left; font-family: inherit; }
 .sd-acc-head:focus-visible { outline: 3px solid #b9a6f0; outline-offset: -3px; border-radius: 24px; }
 .sd-acc-title { font-size: 1rem; font-weight: 900; color: #4a2f2a; }

@@ -1,28 +1,29 @@
-/* ───────── One look for every student page ─────────
+/* ───────── One look for every page (student and teacher) ─────────
    The Dashboard sets the style: flat cards with 22px corners in the theme's card colour, one accent colour for buttons,
-   one title size. html.has-dock = a student is signed in, so the teacher's screens are not touched. */
-html.has-dock[data-clay="1"] .app-shell__main { --clay-puff: 0 0 transparent; --clay-puff-sm: 0 0 transparent; }
+   one title size. html.has-dock = a student is signed in,
+   html.is-teacher = the teacher (teacher-only layout: teacher-theme.css). */
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main { --clay-puff: 0 0 transparent; --clay-puff-sm: 0 0 transparent; }
 
-html.has-dock[data-clay="1"] .app-shell__main :is(.app-panel, .dashboard-card, .page-card, .settings-profile, .cs__panel, .cs__rec, .hub-view, .hub-row, .xh-hero, .xh-sec, .xh-card, .xh-stat, .xh-next, .tts-hub-card, .tts-gate, .hero-panel, .hero-stage, .chapter-card, .chapter-card-premium) {
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is(.app-panel, .dashboard-card, .page-card, .settings-profile, .cs__panel, .cs__rec, .hub-view, .hub-row, .xh-hero, .xh-sec, .xh-card, .xh-stat, .xh-next, .tts-hub-card, .tts-gate, .hero-panel, .hero-stage, .chapter-card, .chapter-card-premium) {
   border-radius: 22px; box-shadow: none;
 }
-html.has-dock[data-clay="1"] .app-shell__main :is(.app-panel, .page-card, .cs__panel, .tts-gate, .xh-next) { background: var(--clay-card); }
-html.has-dock[data-clay="1"] .app-shell__main .tts-gate { border: 0; }
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is(.app-panel, .page-card, .cs__panel, .tts-gate, .xh-next) { background: var(--clay-card); }
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main .tts-gate { border: 0; }
 /* the same for cards styled inline */
-html.has-dock[data-clay="1"] .app-shell__main :is([style*="background: rgb(255, 255, 255)"], [style*="background: white"]):is([style*="border-radius: 20px"], [style*="border-radius: 22px"], [style*="border-radius: 24px"], [style*="border-radius: 26px"], [style*="border-radius: 28px"], [style*="border-radius: 32px"]) {
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is([style*="background: rgb(255, 255, 255)"], [style*="background: white"]):is([style*="border-radius: 20px"], [style*="border-radius: 22px"], [style*="border-radius: 24px"], [style*="border-radius: 26px"], [style*="border-radius: 28px"], [style*="border-radius: 32px"]) {
   background: var(--clay-card) !important; border-radius: 22px !important; box-shadow: none !important;
 }
 
 /* Titles: the Dashboard's size and weight */
-html.has-dock[data-clay="1"] .app-shell__main :is(.app-page__title h2, .cs__head h2, .tts-hub__head h2, .hero-top h1) {
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is(.app-page__title h2, .cs__head h2, .tts-hub__head h2, .hero-top h1, .tdash-top h2, .cls-title) {
   font-size: clamp(1.6rem, 2.7vw, 2rem); font-weight: 900; line-height: 1.15; color: var(--clay-ink);
 }
 
 /* Main buttons */
-html.has-dock[data-clay="1"] .app-shell__main :is(.app-button--primary, .xh-btn--primary, .tts-gate__go) { background: var(--clay-accent); color: #fff; border-radius: 16px; }
-html.has-dock[data-clay="1"] .app-shell__main .exam-prep-start:not(:disabled) { background: var(--clay-accent) !important; border-radius: 16px !important; }
-html.has-dock[data-clay="1"] .app-shell__main :is(.hub-btn, .hero-btn, .hero-mode) { border-radius: 16px; }
-html.has-dock[data-clay="1"] .app-shell__main .page-pill { background: var(--clay-inset) !important; border-color: transparent; color: var(--clay-ink) !important; }
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is(.app-button--primary, .xh-btn--primary, .tts-gate__go) { background: var(--clay-accent); color: #fff; border-radius: 16px; }
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main .exam-prep-start:not(:disabled) { background: var(--clay-accent) !important; border-radius: 16px !important; }
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is(.hub-btn, .hero-btn, .hero-mode) { border-radius: 16px; }
+html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main .page-pill { background: var(--clay-inset) !important; border-color: transparent; color: var(--clay-ink) !important; }
 
 /* My Hero uses the full page width like the others */
 @media (min-width: 721px) {
@@ -34,5 +35,5 @@ html.has-dock[data-clay="1"] .app-sidebar--dock .app-sidebar__footer button { co
 
 /* Phone: every title starts at the left */
 @media (max-width: 720px) {
-  html.has-dock[data-clay="1"] .app-shell__main :is(.app-page__header, .cs__head) { align-items: flex-start; }
+  html:is(.has-dock, .is-teacher)[data-clay="1"] .app-shell__main :is(.app-page__header, .cs__head) { align-items: flex-start; }
 }

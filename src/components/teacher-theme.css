@@ -1,0 +1,81 @@
+/* ───────── Teacher app: one frame for every page ─────────
+   Title on the left, one main button and a "⋯" menu on the right; under it one row with search and tabs; then the content at
+   the full page width. Cards, titles and buttons share the student app's look (student-theme.css). */
+html.is-teacher .app-sidebar { width: 248px; padding-left: 12px; padding-right: 12px; gap: 14px; overflow-y: auto; }
+html.is-teacher .app-sidebar__group { display: flex; flex-direction: column; gap: 2px; }
+html.is-teacher .app-sidebar__group + .app-sidebar__group { margin-top: 10px; }
+html.is-teacher .app-sidebar__group-title { margin: 0; padding: 4px 14px; color: var(--clay-soft, #7a6a64); font-size: 0.8rem; font-weight: 800; }
+html.is-teacher[data-clay="1"] .app-sidebar__item { padding: 10px 14px; border-radius: 16px; }
+html.is-teacher[data-clay="1"] .app-sidebar__footer button { color: var(--clay-accent) !important; }
+html.is-teacher .app-sidebar__item-inner { gap: 11px; white-space: nowrap; }
+html.is-teacher .app-sidebar__item svg { flex: none; }
+html.is-teacher .app-sidebar__item span, html.is-teacher .app-sidebar__brand h1 { display: inline; }
+
+/* header */
+.page-actions { display: flex; align-items: center; gap: 10px; margin-left: auto; flex: none; }
+.page-actions .app-button { white-space: nowrap; }
+.page-actions__busy { color: var(--clay-soft, #7a6a64); font-weight: 800; }
+.page-menu { position: relative; flex: none; }
+.page-menu__button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 16px; background: var(--clay-card, #fffaf2); color: var(--clay-ink, #4a2f2a); cursor: pointer; }
+.page-menu__list { position: absolute; right: 0; top: calc(100% + 8px); z-index: 90; min-width: 220px; padding: 8px; border-radius: 20px; background: var(--clay-card, #fffaf2); box-shadow: 0 14px 34px rgba(60, 40, 30, 0.24); }
+.page-menu__item { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 46px; padding: 0 14px; border: 0; border-radius: 13px; background: none; color: var(--clay-ink, #4a2f2a); font: 800 0.95rem 'Nunito', var(--font-sans); text-align: left; white-space: nowrap; cursor: pointer; }
+.page-menu__item:hover { background: var(--clay-inset, #ffefd9); }
+.page-menu__item.is-danger { color: #b42318; }
+.page-menu__item:not(.is-danger) + .is-danger { margin-top: 6px; }
+.page-menu__item:disabled { opacity: 0.5; cursor: default; }
+.page-menu button:focus-visible, .page-tabs button:focus-visible { outline: 3px solid var(--clay-accent, #6f55c8); outline-offset: 2px; }
+
+/* search + tabs row */
+.page-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.page-tools .app-input { flex: 0 1 340px; }
+.page-tabs { display: inline-flex; gap: 4px; padding: 5px; border-radius: 16px; background: var(--clay-inset, #ffefd9); }
+.page-tabs button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px; border: 0; border-radius: 12px; background: none; color: var(--clay-soft, #7a6a64); font: 800 0.95rem 'Nunito', var(--font-sans); white-space: nowrap; cursor: pointer; }
+.page-tabs button.is-on { background: var(--clay-card, #fffaf2); color: var(--clay-ink, #4a2f2a); }
+.page-tabs b { padding: 1px 8px; border-radius: 9px; background: var(--clay-accent, #6f55c8); color: #fff; font-size: 0.8rem; }
+
+/* full width, same gaps */
+html.is-teacher .app-shell__main .app-page { gap: 18px; max-width: none; }
+html.is-teacher .app-shell__main .cls { max-width: none; padding: 0 0 24px; }
+html.is-teacher .cls-top { gap: 10px; }
+html.is-teacher .cls-top .cls-pad-btn { margin-left: 0; min-height: 48px; border-radius: 16px; box-shadow: none; }
+html.is-teacher .cls-top > .cls-title { margin-right: auto; }
+html.is-teacher .cls-top > .cls-day { order: -1; }
+html.is-teacher .cls-top > .cls-title { order: -2; }
+html.is-teacher .cls-meet-link { order: 9; flex-basis: 100%; }
+html.is-teacher .cls--clay :is(.cls-card, .cls-student, .cls-pad) { border-radius: 22px; box-shadow: none; }
+/* sub-pages: Back comes first, like on a student's page */
+html.is-teacher .mk .cls-top > .mk-back-btn { order: -3; box-shadow: none; }
+html.is-teacher .mk .mk-btn--primary { background: var(--clay-accent); border-radius: 16px; box-shadow: none; }
+/* Curriculum: the year bar is part of the page, not a coloured band */
+html.is-teacher .curriculum-topbar { margin: 0; padding: 0 0 8px; background: var(--clay-bg, #fff4e4); border-bottom: 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+html.is-teacher .curriculum-topbar__inner { padding: 0; }
+html.is-teacher .curriculum-year-tabs { margin: 0; padding: 0; }
+html.is-teacher .curriculum-topbar ~ * { padding-left: 0 !important; padding-right: 0 !important; max-width: none; }
+/* Library: search and categories in one row */
+@media (min-width: 921px) {
+  html.is-teacher .library-search { width: 340px; margin-bottom: 0 !important; }
+  html.is-teacher .library-filter { margin: -64px 0 0 356px !important; height: 46px; align-items: center; padding: 0 !important; }
+}
+/* a student's page */
+html.is-teacher .student-detail-container { max-width: none; padding: 0 0 40px !important; }
+html.is-teacher .app-shell__main :is(.sd-tile, .sd-kpi, .sd-head) { border-radius: 22px; box-shadow: none !important; }
+html.is-teacher .sd-acts .sd-btn { box-shadow: none; }
+
+@media (max-width: 920px) {
+  html.is-teacher .app-shell .app-shell__main { padding: 72px 20px 112px !important; }
+  html.is-teacher .mobile-user-capsule__version { display: none !important; }
+  /* the week grid fills the screen between the top and the bottom bar */
+  html.is-teacher .app-page.sched-page { height: calc(100dvh - 184px) !important; max-height: none !important; }
+  .phone-dock__item { position: relative; white-space: nowrap; }
+  .phone-dock__badge { position: absolute; top: 2px; right: 2px; min-width: 18px; padding: 0 5px; border-radius: 9px; background: #c62828; color: #fff; font-size: 0.72rem; line-height: 18px; text-align: center; }
+}
+@media (min-width: 721px) and (max-width: 920px) {
+  html.is-teacher .phone-dock { left: 50%; right: auto; width: min(640px, calc(100vw - 40px)); transform: translateX(-50%); }
+}
+@media (max-width: 720px) {
+  html.is-teacher .app-page__header { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px; }
+  html.is-teacher .page-tools .app-input { flex: 1 1 100%; max-width: none; }
+  html.is-teacher .app-page__header .app-button { padding: 0 14px; min-height: 48px; font-size: 0.92rem; }
+  html.is-teacher .phone-dock__item { min-width: 40px; padding: 0 8px; }
+  html.is-teacher .phone-dock__item.is-active { padding: 0 12px; }
+}

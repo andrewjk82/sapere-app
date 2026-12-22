@@ -9,10 +9,10 @@ import { isOnlineFor, roomFor } from '../../utils/meetLink';
 const studentOf = (s) => s.studentId || s.groupStudents?.[0]?.studentId || '';
 
 // Class header: choose whether this lesson is online. Only online lessons show students a Join button.
+// linkOpen: the default Meet link field (opened from the page's ⋯ menu, or here when no link is saved yet).
 // accountOf(session) → the student's record, so an "always online" student's lesson already reads Online.
-export default function OnlineToggle({ unit, teacherUid, accountOf }) {
+export default function OnlineToggle({ unit, teacherUid, accountOf, linkOpen, setLinkOpen }) {
   const [busy, setBusy] = useState(false);
-  const [open, setOpen] = useState(false);
   const [accounts, setAccounts] = useState({});
   // The class list can be a little old. For "always online" students read the account itself, or the teacher could open the
   // previous room after a link change. Lessons with their own link need no read.
@@ -39,7 +39,7 @@ export default function OnlineToggle({ unit, teacherUid, accountOf }) {
     try {
       await setLessonOnline(unit, !on, teacherUid);
     } catch (err) {
-      if (err.message === 'no-link') setOpen(true);
+      if (err.message === 'no-link') setLinkOpen(true);
       else window.alert('Couldn’t save. Try again.');
     } finally {
       setBusy(false);
@@ -56,9 +56,8 @@ export default function OnlineToggle({ unit, teacherUid, accountOf }) {
           <Video size={16} aria-hidden="true" /> Start meeting{rooms.size > 1 ? `: ${names.join(', ')}` : ''}
         </a>
       ))}
-      <button type="button" className="cls-link" aria-expanded={open} onClick={() => setOpen((v) => !v)}>Meet link</button>
-      {open && teacherUid && (
-        <div style={{ flexBasis: '100%' }}>
+      {linkOpen && teacherUid && (
+        <div className="cls-meet-link">
           <MeetLinkField uids={[teacherUid]} label="Default Meet link (students without their own link)" />
         </div>
       )}

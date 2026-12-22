@@ -35,7 +35,7 @@ const QuestionCard = ({ q, expanded, onToggle }) => {
       >
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '4px', flexWrap: 'wrap' }}>
-            <span style={{ fontFamily: HEADING, fontWeight: 700, fontSize: '0.82rem', color: '#7c3aed' }}>
+            <span style={{ fontFamily: HEADING, fontWeight: 700, fontSize: '0.82rem', color: 'var(--clay-accent, #6366f1)' }}>
               {q.dnaId || 'unclassified'}
             </span>
             <span style={{ fontSize: '0.7rem', color: '#94a3b8' }}>·</span>
@@ -52,7 +52,7 @@ const QuestionCard = ({ q, expanded, onToggle }) => {
         </div>
         <span style={{
           display: 'flex', alignItems: 'center', gap: '5px', fontSize: '0.76rem', fontWeight: 800,
-          color: '#7c3aed', background: '#f5f3ff', border: '1px solid #e0e7ff', borderRadius: '999px', padding: '4px 11px',
+          color: 'var(--clay-accent, #6366f1)', background: 'var(--clay-inset, #eef2ff)', border: '1px solid var(--clay-inset, #eef2ff)', borderRadius: '999px', padding: '4px 11px',
           flexShrink: 0, whiteSpace: 'nowrap', marginTop: '2px',
         }}>
           <ListChecks size={11} /> {stepCount} step{stepCount === 1 ? '' : 's'}
@@ -122,14 +122,12 @@ const QuestionPreStepsReviewPage = () => {
   }, [questions, dnaFilter, search]);
 
   return (
-    <div style={{ maxWidth: '840px', margin: '0 auto', padding: '24px 16px' }}>
-      <div style={{ marginBottom: '20px' }}>
-        <h1 style={{ fontFamily: HEADING, fontWeight: 800, fontSize: '1.4rem', color: '#1e1b4b', margin: 0 }}>
-          Question Pre-Steps Review
-        </h1>
-        <p style={{ fontSize: '0.85rem', color: '#64748b', marginTop: '4px' }}>
-          Every question that has its own question-specific pre-steps, alongside the real question they scaffold.
-        </p>
+    <div className="app-page">
+      <div className="app-page__header">
+        <div className="app-page__title">
+          <h2>Question Pre-Steps</h2>
+          <p>Every question that has its own question-specific pre-steps, alongside the real question they scaffold.</p>
+        </div>
       </div>
 
       <div style={{ display: 'flex', gap: '10px', marginBottom: '18px', flexWrap: 'wrap' }}>

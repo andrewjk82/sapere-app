@@ -287,13 +287,13 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
             {/* PDF Export button */}
             <button
               onClick={() => { setPdfCount(Math.min(10, total)); setShowPdfModal(true); }}
-              style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '8px 14px', borderRadius: '12px', border: '1px solid #e0e7ff', background: '#fff', color: '#4f46e5', fontWeight: 800, cursor: 'pointer', transition: 'all 0.15s ease' }}
+              style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '8px 14px', borderRadius: '12px', border: '1px solid var(--clay-inset, #eef2ff)', background: '#fff', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, cursor: 'pointer', transition: 'all 0.15s ease' }}
             >
               <FileDown size={16} /> PDF
             </button>
             <button
               onClick={() => setCreatingNew(true)}
-              style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '8px 14px', borderRadius: '12px', border: 'none', background: '#6366f1', color: '#fff', fontWeight: 800, cursor: 'pointer', boxShadow: '0 4px 12px rgba(99,102,241,0.22)' }}
+              style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '8px 14px', borderRadius: '12px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 800, cursor: 'pointer', boxShadow: '0 4px 12px rgba(99,102,241,0.22)' }}
             >
               <Plus size={16} /> New
             </button>
@@ -314,7 +314,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
           />
           <button
             onClick={handleSearchSubmit}
-            style={{ padding: '10px 20px', borderRadius: '12px', border: 'none', background: '#6366f1', color: '#fff', fontWeight: 800, cursor: 'pointer', boxShadow: '0 4px 10px rgba(99,102,241,0.15)' }}
+            style={{ padding: '10px 20px', borderRadius: '12px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 800, cursor: 'pointer', boxShadow: '0 4px 10px rgba(99,102,241,0.15)' }}
           >
             Search
           </button>
@@ -328,7 +328,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
             <div style={{ fontSize: '0.9rem', color: '#94a3b8', marginBottom: '20px' }}>Add the first question for this topic.</div>
             <button
               onClick={() => setCreatingNew(true)}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '12px 20px', borderRadius: '14px', border: 'none', background: '#6366f1', color: '#fff', fontWeight: 800, cursor: 'pointer' }}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '12px 20px', borderRadius: '14px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 800, cursor: 'pointer' }}
             >
               <Plus size={16} /> Add question
             </button>
@@ -364,7 +364,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                   {q && (q.year || q.chapterTitle || q.topicTitle || q.topicCode) && (
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '5px', flexWrap: 'wrap' }}>
                       {q.year && (
-                        <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#6366f1', background: '#eef2ff', borderRadius: '999px', padding: '2px 9px' }}>
+                        <span style={{ fontSize: '0.7rem', fontWeight: 800, color: 'var(--clay-accent, #6366f1)', background: 'var(--clay-inset, #eef2ff)', borderRadius: '999px', padding: '2px 9px' }}>
                           {q.year}
                         </span>
                       )}
@@ -393,14 +393,14 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                       onClick={() => { setPreviewInitialTab(tab); setPreviewingQuestion(q); }}
                       disabled={!q}
                       title={`Preview: ${label} — exactly what students see`}
-                      style={{ display: 'flex', alignItems: 'center', gap: '5px', padding: '8px 10px', borderRadius: '12px', border: '1px solid #ddd6fe', background: '#f5f3ff', color: '#6d28d9', fontWeight: 800, fontSize: '0.78rem', cursor: q ? 'pointer' : 'not-allowed', opacity: q ? 1 : 0.5, whiteSpace: 'nowrap' }}
+                      style={{ display: 'flex', alignItems: 'center', gap: '5px', padding: '8px 10px', borderRadius: '12px', border: '1px solid #ddd6fe', background: 'var(--clay-inset, #eef2ff)', color: '#6d28d9', fontWeight: 800, fontSize: '0.78rem', cursor: q ? 'pointer' : 'not-allowed', opacity: q ? 1 : 0.5, whiteSpace: 'nowrap' }}
                     >
                       <Icon size={13} /> {label}
                     </button>
                   ))}
                   <button
                     onClick={() => setEditingQuestion(q)}
-                    style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '8px 14px', borderRadius: '12px', border: '1px solid #e0e7ff', background: '#eef2ff', color: '#4f46e5', fontWeight: 800, cursor: 'pointer' }}
+                    style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '8px 14px', borderRadius: '12px', border: '1px solid var(--clay-inset, #eef2ff)', background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', fontWeight: 800, cursor: 'pointer' }}
                   >
                     <Pencil size={14} /> Edit
                   </button>
@@ -440,8 +440,8 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                       }}
                       style={{
                         padding: '6px 12px', borderRadius: '10px',
-                        border: `1px solid ${isActive ? '#6366f1' : '#e2e8f0'}`,
-                        background: isActive ? '#6366f1' : '#fff',
+                        border: `1px solid ${isActive ? 'var(--clay-accent, #6366f1)' : '#e2e8f0'}`,
+                        background: isActive ? 'var(--clay-accent, #6366f1)' : '#fff',
                         color: isActive ? '#fff' : '#475569',
                         fontWeight: 800, fontSize: '0.78rem',
                         cursor: q?.id ? 'pointer' : 'not-allowed',
@@ -499,7 +499,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                 const isActive = i === currentIdx;
                 const difficulty = item.difficulty || 'medium';
                 const dotColor = isActive
-                  ? '#6366f1'
+                  ? 'var(--clay-accent, #6366f1)'
                   : difficulty === 'easy'
                     ? '#86efac'
                     : difficulty === 'hard'
@@ -554,7 +554,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                 <>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px', gap: '8px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <span style={{ fontSize: '0.7rem', fontWeight: 800, background: '#e0e7ff', color: '#6366f1', padding: '4px 10px', borderRadius: '8px', textTransform: 'uppercase' }}>
+                      <span style={{ fontSize: '0.7rem', fontWeight: 800, background: 'var(--clay-inset, #eef2ff)', color: 'var(--clay-accent, #6366f1)', padding: '4px 10px', borderRadius: '8px', textTransform: 'uppercase' }}>
                         {q?.difficulty || 'medium'} · {q?.type?.replace('_', ' ') || 'question'}
                       </span>
                       {q?.isNew && !viewedIds.includes(q.id) && (
@@ -616,7 +616,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                     {q.subQuestions.map((sq, sIdx) => (
                       <div key={sq.id || sIdx} style={{ padding: '24px', borderRadius: '24px', background: 'white', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.02)' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-                          <div style={{ width: '28px', height: '28px', borderRadius: '8px', background: '#6366f1', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.85rem', fontWeight: 900, flexShrink: 0 }}>
+                          <div style={{ width: '28px', height: '28px', borderRadius: '8px', background: 'var(--clay-accent, #6366f1)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.85rem', fontWeight: 900, flexShrink: 0 }}>
                             {String.fromCharCode(97 + sIdx)}
                           </div>
                           <MathView content={sq.question} graphData={sq.graphData} style={{ fontWeight: 700, color: '#1e293b', fontSize: '1rem' }} />
@@ -665,9 +665,9 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
 
                         {/* Part step-by-step solution */}
                         {Array.isArray(sq.solutionSteps) && sq.solutionSteps.length > 0 && (
-                          <div style={{ marginTop: '12px', padding: '16px 20px', borderRadius: '16px', background: '#fafaff', border: '1px solid #e0e7ff' }}>
+                          <div style={{ marginTop: '12px', padding: '16px 20px', borderRadius: '16px', background: '#fafaff', border: '1px solid var(--clay-inset, #eef2ff)' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
-                              <div style={{ width: '26px', height: '26px', borderRadius: '8px', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', display: 'grid', placeItems: 'center', color: '#fff' }}>
+                              <div style={{ width: '26px', height: '26px', borderRadius: '8px', background: 'var(--clay-accent, #6366f1)', display: 'grid', placeItems: 'center', color: '#fff' }}>
                                 <Lightbulb size={13} />
                               </div>
                               <div style={{ fontWeight: 900, color: '#1e1b4b', fontSize: '0.85rem' }}>Step-by-step solution</div>
@@ -676,7 +676,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                               {sq.solutionSteps.map((step, si) => (
                                 <div key={si} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
-                                  <div style={{ width: '24px', height: '24px', borderRadius: '50%', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', color: '#fff', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.72rem', flexShrink: 0, marginTop: '2px' }}>
+                                  <div style={{ width: '24px', height: '24px', borderRadius: '50%', background: 'var(--clay-accent, #6366f1)', color: '#fff', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.72rem', flexShrink: 0, marginTop: '2px' }}>
                                     {si + 1}
                                   </div>
                                   <div style={{ flex: 1, minWidth: 0 }}>
@@ -734,7 +734,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                           type="button"
                           onClick={() => qbMathRef.current?.insert(b.latex)}
                           title={b.title}
-                          style={{ minWidth: '46px', height: '42px', padding: '0 12px', borderRadius: '12px', border: '1px solid #e2e8f0', background: '#fff', color: '#4f46e5', fontSize: '1.05rem', fontWeight: 800, cursor: 'pointer', fontFamily: '"KaTeX_Main", "Times New Roman", serif' }}
+                          style={{ minWidth: '46px', height: '42px', padding: '0 12px', borderRadius: '12px', border: '1px solid #e2e8f0', background: '#fff', color: 'var(--clay-accent, #6366f1)', fontSize: '1.05rem', fontWeight: 800, cursor: 'pointer', fontFamily: '"KaTeX_Main", "Times New Roman", serif' }}
                         >
                           {b.label}
                         </button>
@@ -887,9 +887,9 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
 
                 {/* Step-by-step solution */}
                 {Array.isArray(q?.solutionSteps) && q.solutionSteps.length > 0 && (
-                  <div style={{ padding: '20px 24px', borderRadius: '20px', background: '#fff', border: '1px solid #e0e7ff' }}>
+                  <div style={{ padding: '20px 24px', borderRadius: '20px', background: '#fff', border: '1px solid var(--clay-inset, #eef2ff)' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-                      <div style={{ width: '30px', height: '30px', borderRadius: '10px', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', display: 'grid', placeItems: 'center', color: '#fff' }}>
+                      <div style={{ width: '30px', height: '30px', borderRadius: '10px', background: 'var(--clay-accent, #6366f1)', display: 'grid', placeItems: 'center', color: '#fff' }}>
                         <Lightbulb size={15} />
                       </div>
                       <div style={{ fontWeight: 900, color: '#1e1b4b', fontSize: '0.95rem' }}>Step-by-step solution</div>
@@ -898,7 +898,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                       {q.solutionSteps.map((step, si) => (
                         <div key={si} style={{ display: 'flex', gap: '14px', alignItems: 'flex-start' }}>
-                          <div style={{ width: '26px', height: '26px', borderRadius: '50%', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', color: '#fff', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.75rem', flexShrink: 0, marginTop: '2px' }}>
+                          <div style={{ width: '26px', height: '26px', borderRadius: '50%', background: 'var(--clay-accent, #6366f1)', color: '#fff', display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: '0.75rem', flexShrink: 0, marginTop: '2px' }}>
                             {si + 1}
                           </div>
                           <div style={{ flex: 1, minWidth: 0 }}>
@@ -954,7 +954,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                     ));
                   if (!stemIsSketch || !rootHasGraph || stepHasGraph) return null;
                   return (
-                    <div style={{ padding: '16px 20px', borderRadius: '20px', background: '#fff', border: '1px solid #e0e7ff' }}>
+                    <div style={{ padding: '16px 20px', borderRadius: '20px', background: '#fff', border: '1px solid var(--clay-inset, #eef2ff)' }}>
                       <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '8px' }}>Model graph</div>
                       <MathView content="" graphData={q.graphData} style={{ minHeight: 'auto' }} />
                     </div>
@@ -976,7 +976,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
               <button
                 onClick={goPrev}
                 disabled={currentIdx === 0}
-                style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '14px 22px', borderRadius: '20px', border: 'none', background: currentIdx === 0 ? '#e2e8f0' : '#fff', color: currentIdx === 0 ? '#94a3b8' : '#4f46e5', fontWeight: 800, cursor: currentIdx === 0 ? 'not-allowed' : 'pointer', boxShadow: currentIdx === 0 ? 'none' : '0 6px 16px rgba(0,0,0,0.04)' }}
+                style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '14px 22px', borderRadius: '20px', border: 'none', background: currentIdx === 0 ? '#e2e8f0' : '#fff', color: currentIdx === 0 ? '#94a3b8' : 'var(--clay-accent, #6366f1)', fontWeight: 800, cursor: currentIdx === 0 ? 'not-allowed' : 'pointer', boxShadow: currentIdx === 0 ? 'none' : '0 6px 16px rgba(0,0,0,0.04)' }}
               >
                 <ChevronLeft size={18} /> Prev
               </button>
@@ -984,7 +984,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
               <button
                 onClick={goNext}
                 disabled={currentIdx >= total - 1}
-                style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '14px 22px', borderRadius: '20px', border: 'none', background: currentIdx >= total - 1 ? '#e2e8f0' : 'linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%)', color: currentIdx >= total - 1 ? '#94a3b8' : '#fff', fontWeight: 800, cursor: currentIdx >= total - 1 ? 'not-allowed' : 'pointer', boxShadow: currentIdx >= total - 1 ? 'none' : '0 12px 24px rgba(124,58,237,0.25)' }}
+                style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '14px 22px', borderRadius: '20px', border: 'none', background: currentIdx >= total - 1 ? '#e2e8f0' : 'var(--clay-accent, #6366f1)', color: currentIdx >= total - 1 ? '#94a3b8' : '#fff', fontWeight: 800, cursor: currentIdx >= total - 1 ? 'not-allowed' : 'pointer', boxShadow: currentIdx >= total - 1 ? 'none' : '0 12px 24px rgba(124,58,237,0.25)' }}
               >
                 Next <ChevronRight size={18} />
               </button>
@@ -1012,7 +1012,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
               style={{ background: '#fff', borderRadius: '24px', padding: '32px', maxWidth: '420px', width: '100%', boxShadow: '0 25px 60px rgba(0,0,0,0.15)' }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '24px' }}>
-                <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: 'linear-gradient(135deg, #6366f1, #7c3aed)', display: 'grid', placeItems: 'center' }}>
+                <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: 'var(--clay-accent, #6366f1)', display: 'grid', placeItems: 'center' }}>
                   <FileDown size={22} color="#fff" />
                 </div>
                 <div>
@@ -1029,14 +1029,14 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                     <button
                       key={n}
                       onClick={() => setPdfCount(n)}
-                      style={{ padding: '10px 18px', borderRadius: '12px', border: pdfCount === n ? '2px solid #6366f1' : '2px solid #e2e8f0', background: pdfCount === n ? '#eef2ff' : '#fff', color: pdfCount === n ? '#4f46e5' : '#475569', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
+                      style={{ padding: '10px 18px', borderRadius: '12px', border: pdfCount === n ? '2px solid var(--clay-accent, #6366f1)' : '2px solid #e2e8f0', background: pdfCount === n ? 'var(--clay-inset, #eef2ff)' : '#fff', color: pdfCount === n ? 'var(--clay-accent, #6366f1)' : '#475569', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
                     >
                       {n}
                     </button>
                   ))}
                   <button
                     onClick={() => setPdfCount(total)}
-                    style={{ padding: '10px 18px', borderRadius: '12px', border: pdfCount === total ? '2px solid #6366f1' : '2px solid #e2e8f0', background: pdfCount === total ? '#eef2ff' : '#fff', color: pdfCount === total ? '#4f46e5' : '#475569', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
+                    style={{ padding: '10px 18px', borderRadius: '12px', border: pdfCount === total ? '2px solid var(--clay-accent, #6366f1)' : '2px solid #e2e8f0', background: pdfCount === total ? 'var(--clay-inset, #eef2ff)' : '#fff', color: pdfCount === total ? 'var(--clay-accent, #6366f1)' : '#475569', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
                   >
                     All ({total})
                   </button>
@@ -1091,13 +1091,13 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                 <div style={{ display: 'flex', gap: '8px' }}>
                   <button
                     onClick={() => setPdfWithAnswers(true)}
-                    style={{ flex: 1, padding: '12px', borderRadius: '12px', border: pdfWithAnswers ? '2px solid #6366f1' : '2px solid #e2e8f0', background: pdfWithAnswers ? '#eef2ff' : '#fff', color: pdfWithAnswers ? '#4f46e5' : '#475569', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
+                    style={{ flex: 1, padding: '12px', borderRadius: '12px', border: pdfWithAnswers ? '2px solid var(--clay-accent, #6366f1)' : '2px solid #e2e8f0', background: pdfWithAnswers ? 'var(--clay-inset, #eef2ff)' : '#fff', color: pdfWithAnswers ? 'var(--clay-accent, #6366f1)' : '#475569', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
                   >
                     📝 With Answers
                   </button>
                   <button
                     onClick={() => setPdfWithAnswers(false)}
-                    style={{ flex: 1, padding: '12px', borderRadius: '12px', border: !pdfWithAnswers ? '2px solid #6366f1' : '2px solid #e2e8f0', background: !pdfWithAnswers ? '#eef2ff' : '#fff', color: !pdfWithAnswers ? '#4f46e5' : '#475569', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
+                    style={{ flex: 1, padding: '12px', borderRadius: '12px', border: !pdfWithAnswers ? '2px solid var(--clay-accent, #6366f1)' : '2px solid #e2e8f0', background: !pdfWithAnswers ? 'var(--clay-inset, #eef2ff)' : '#fff', color: !pdfWithAnswers ? 'var(--clay-accent, #6366f1)' : '#475569', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', transition: 'all 0.15s ease' }}
                   >
                     📄 Student Version
                   </button>
@@ -1119,7 +1119,7 @@ const QuestionBankPage = ({ chapter, topic, onBack }) => {
                 </button>
                 <button
                   onClick={handleExportPdf}
-                  style={{ flex: 2, padding: '14px', borderRadius: '14px', border: 'none', background: 'linear-gradient(135deg, #6366f1, #7c3aed)', color: '#fff', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', boxShadow: '0 8px 20px rgba(99,102,241,0.3)' }}
+                  style={{ flex: 2, padding: '14px', borderRadius: '14px', border: 'none', background: 'var(--clay-accent, #6366f1)', color: '#fff', fontWeight: 800, fontSize: '0.9rem', cursor: 'pointer', boxShadow: '0 8px 20px rgba(99,102,241,0.3)' }}
                 >
                   Generate PDF ({pdfCount} questions)
                 </button>

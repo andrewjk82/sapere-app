@@ -2,10 +2,10 @@
 .mk { --mk-puff-sm: inset 0 2px 3px rgba(255,255,255,0.8), inset 0 -4px 6px rgba(90,60,40,0.09), 0 5px 11px rgba(140,100,170,0.16); }
 .mk .cls-title { margin-right: auto; }
 .mk .mk-btn, .mk .mk-chip {
-  border: 0; border-radius: 999px; background: #fffaf2; color: #4a2f2a; box-shadow: var(--mk-puff-sm);
+  border: 0; border-radius: 999px; background: var(--clay-card, #fffaf2); color: #4a2f2a; box-shadow: var(--mk-puff-sm);
   font: 800 0.9rem 'Nunito', var(--font-sans); min-height: 44px; padding: 0 20px; cursor: pointer;
 }
-.mk .mk-btn--primary { background: #8a70d4; color: #fff; }
+.mk .mk-btn--primary { background: var(--clay-accent, #8a70d4); color: #fff; }
 .mk .mk-btn:disabled { opacity: 0.5; cursor: default; }
 .mk .mk-btn--quiet { background: transparent; box-shadow: none; color: #7a6a64; }
 .mk .mk-btn--quiet.is-confirm { color: #c2412f; }
@@ -16,7 +16,7 @@
 
 .mk-list { display: grid; gap: 14px; }
 .mk-ticket {
-  background: #fffaf2; border-radius: 28px; padding: 20px 22px; display: grid; gap: 18px 28px; align-items: center;
+  background: var(--clay-card, #fffaf2); border-radius: 28px; padding: 20px 22px; display: grid; gap: 18px 28px; align-items: center;
   grid-template-columns: minmax(180px, 1fr) minmax(0, 1.5fr) auto;
   box-shadow: inset 0 3px 5px rgba(255,255,255,0.75), inset 0 -6px 9px rgba(90,60,40,0.08), 0 12px 22px rgba(140,100,170,0.14);
 }
@@ -27,7 +27,7 @@
 .mk-mid { min-width: 0; }
 .mk-meterhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 7px; font-size: 0.88rem; font-weight: 600; }
 .mk-meterhead strong { font-weight: 900; }
-.mk .mk-meterhead select { border: 0; background: #fff0dc; border-radius: 10px; padding: 3px 6px; font: 900 0.88rem 'Nunito', var(--font-sans); color: #4a2f2a; }
+.mk .mk-meterhead select { border: 0; background: var(--clay-inset, #fff0dc); border-radius: 10px; padding: 3px 6px; font: 900 0.88rem 'Nunito', var(--font-sans); color: #4a2f2a; }
 .mk-pill { border-radius: 999px; padding: 2px 11px; font-size: 0.8rem; font-weight: 800; white-space: nowrap; }
 .mk-pill.is-need { background: #ffe9a6; color: #7a5300; }
 .mk-pill.is-ok { background: #d8f1de; color: #1f6b43; }
@@ -42,7 +42,7 @@
 .mk-acts { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
 
 .mk-back { position: fixed; inset: 0; z-index: 3000; display: grid; place-items: center; overflow-y: auto; padding: 16px; background: rgba(74,47,42,0.42); }
-.mk-modal { box-sizing: border-box; width: min(480px, 100%); display: grid; gap: 14px; background: #fffaf2; border-radius: 30px; padding: 24px; box-shadow: 0 24px 48px rgba(74,47,42,0.3); font-family: 'Nunito', var(--font-sans); color: #4a2f2a; }
+.mk-modal { box-sizing: border-box; width: min(480px, 100%); display: grid; gap: 14px; background: var(--clay-card, #fffaf2); border-radius: 30px; padding: 24px; box-shadow: 0 24px 48px rgba(74,47,42,0.3); font-family: 'Nunito', var(--font-sans); color: #4a2f2a; }
 .mk-modal h3 { margin: 0; font-size: 1.3rem; font-weight: 900; color: #4a2f2a; }
 .mk-modal p { margin: -8px 0 0; color: #7a6a64; font-weight: 600; }
 .mk-modal label { display: grid; gap: 5px; min-width: 0; font-size: 0.8rem; font-weight: 800; color: #7a6a64; }

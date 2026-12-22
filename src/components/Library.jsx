@@ -118,13 +118,13 @@ const Library = () => {
             onClick={() => setShowModal(true)}
             style={{ display: 'flex', alignItems: 'center', gap: '8px', whiteSpace: 'nowrap' }}
           >
-            <Plus size={16} /> Add Resource
+            <Plus size={18} /> Add resource
           </button>
         )}
       </div>
 
       {/* Search */}
-      <div style={{ marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px', padding: '0 14px', height: '46px', background: 'var(--clay-card)', borderRadius: '16px', border: '1px solid color-mix(in srgb, var(--clay-purple) 18%, transparent)', boxShadow: '0 2px 8px rgba(91,33,182,0.06)' }}>
+      <div className="library-search" style={{ marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px', padding: '0 14px', height: '46px', background: 'var(--clay-card)', borderRadius: '16px', border: '1px solid color-mix(in srgb, var(--clay-purple) 18%, transparent)', boxShadow: '0 2px 8px rgba(91,33,182,0.06)' }}>
         <Search size={15} style={{ color: 'var(--clay-soft)', flexShrink: 0 }} />
         <input
           type="text"
@@ -141,7 +141,7 @@ const Library = () => {
       </div>
 
       {/* Category filter */}
-      <div style={{ display: 'flex', gap: '6px', overflowX: 'auto', paddingBottom: '4px', marginBottom: '20px', scrollbarWidth: 'none' }}>
+      <div className="library-filter" style={{ display: 'flex', gap: '6px', overflowX: 'auto', paddingBottom: '4px', marginBottom: '20px', scrollbarWidth: 'none' }}>
         {CATEGORIES.map(cat => (
           <button
             key={cat}

@@ -266,8 +266,10 @@ const AdminDashboard = ({
     <>
     <div className="tdash tdash--one">
       <header className="tdash-top">
-        <h2>{greeting()}, {userName}</h2>
-        <span className="tdash-top__date">{formatDate()}</span>
+        <div>
+          <h2>{greeting()}, {userName}</h2>
+          <span className="tdash-top__date">{formatDate()}</span>
+        </div>
         {(records.failed || records.lessons?.length > 0) && (
           <button type="button" className="tdash-assigned tdash-assigned--records" onClick={() => setRecordsOpen(true)}>
             Lessons to record <b>{records.failed ? '!' : records.lessons.length}</b>

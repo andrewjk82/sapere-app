@@ -36,7 +36,7 @@ const DnaCard = ({ dna, expanded, onToggle }) => {
         </div>
         <span style={{
           display: 'flex', alignItems: 'center', gap: '5px', fontSize: '0.76rem', fontWeight: 800,
-          color: '#7c3aed', background: '#f5f3ff', border: '1px solid #e0e7ff', borderRadius: '999px', padding: '4px 11px',
+          color: 'var(--clay-accent, #6366f1)', background: 'var(--clay-inset, #eef2ff)', border: '1px solid var(--clay-inset, #eef2ff)', borderRadius: '999px', padding: '4px 11px',
         }}>
           <Shuffle size={11} /> {poolSize} in pool
         </span>
@@ -112,14 +112,12 @@ const DnaWarmupReviewPage = () => {
   }, [withPool, search]);
 
   return (
-    <div style={{ maxWidth: '840px', margin: '0 auto', padding: '24px 16px' }}>
-      <div style={{ marginBottom: '20px' }}>
-        <h1 style={{ fontFamily: HEADING, fontWeight: 800, fontSize: '1.4rem', color: '#1e1b4b', margin: 0 }}>
-          DNA Warmup Review
-        </h1>
-        <p style={{ fontSize: '0.85rem', color: '#64748b', marginTop: '4px' }}>
-          Every step in each DNA's randomized warmup pool — students see 3 picked at random per session.
-        </p>
+    <div className="app-page">
+      <div className="app-page__header">
+        <div className="app-page__title">
+          <h2>DNA Warmup</h2>
+          <p>Every step in each DNA's randomized warmup pool — students see 3 picked at random per session.</p>
+        </div>
       </div>
 
       <div style={{ position: 'relative', marginBottom: '18px' }}>

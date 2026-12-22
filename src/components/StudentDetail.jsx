@@ -443,7 +443,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       borderRadius: "16px",
       border: "1px solid rgba(167, 139, 250, 0.2)",
       background: "white",
-      color: "#6366f1",
+      color: "var(--clay-accent, #6366f1)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -465,8 +465,8 @@ const StudentDetail = ({ studentId, onBack }) => {
       flex: 1,
     },
     navBtnActive: {
-      borderColor: "#6366f1",
-      color: "#6366f1",
+      borderColor: "var(--clay-accent, #6366f1)",
+      color: "var(--clay-accent, #6366f1)",
       boxShadow: "0 10px 20px rgba(99, 102, 241, 0.1)",
     },
   };
@@ -2276,7 +2276,7 @@ const StudentDetail = ({ studentId, onBack }) => {
                   width: "100%",
                   padding: "16px",
                   borderRadius: "16px",
-                  background: "#6366f1",
+                  background: "var(--clay-accent, #6366f1)",
                   color: "white",
                   fontWeight: 800,
                   border: 0,
@@ -2439,7 +2439,7 @@ const StudentDetail = ({ studentId, onBack }) => {
                         background:
                           workingOutPreview.page === 0 ? "#e2e8f0" : "#fff",
                         color:
-                          workingOutPreview.page === 0 ? "#94a3b8" : "#4f46e5",
+                          workingOutPreview.page === 0 ? "#94a3b8" : "var(--clay-accent, #6366f1)",
                         boxShadow: "0 10px 24px rgba(15,23,42,0.12)",
                         cursor:
                           workingOutPreview.page === 0
@@ -2497,7 +2497,7 @@ const StudentDetail = ({ studentId, onBack }) => {
                           workingOutPreview.page ===
                           workingOutPreview.pages.length - 1
                             ? "#94a3b8"
-                            : "#4f46e5",
+                            : "var(--clay-accent, #6366f1)",
                         boxShadow: "0 10px 24px rgba(15,23,42,0.12)",
                         cursor:
                           workingOutPreview.page ===

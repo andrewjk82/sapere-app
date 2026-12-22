@@ -41,9 +41,11 @@
   .app-sidebar--dock .app-sidebar__item-inner { flex-direction: row !important; }
 }
 
-/* ───────── Phone (≤720px): floating pill dock with 4 pages + More sheet (students) ───────── */
+/* ───────── Phone (≤720px): floating pill dock with its main pages + More sheet (students; the teacher up to 920px) ───────── */
 @media (max-width: 720px) {
   html.has-dock .app-shell__main { padding-bottom: 104px; }
+}
+@media (max-width: 920px) {
   .phone-dock {
     position: fixed; left: 14px; right: 14px; bottom: 14px; z-index: 60; display: flex; justify-content: space-around; align-items: center;
     padding: 6px; border-radius: 999px; background: var(--clay-card, #fffaf2); box-shadow: 0 12px 28px rgba(120, 80, 40, 0.25), inset 0 2px 0 #fff;

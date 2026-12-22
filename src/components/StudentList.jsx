@@ -1,12 +1,13 @@
 import React, { useState, useMemo, lazy, Suspense } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Filter, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, UserPlus, BellRing, RotateCcw } from 'lucide-react';
+import { Search, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, UserPlus, BellRing, RotateCcw } from 'lucide-react';
 import { studentService } from '../services/studentService';
 import { db, requestForcedLongPolling, wantsForcedLongPolling } from '../firebase/config';
 import { collection, doc, getDoc, getDocs, setDoc, writeBatch } from 'firebase/firestore';
 import { useAdminFeed } from '../context/AdminFeedContext';
 import useLiveDoc from '../hooks/useLiveDoc';
 import Face from './hero/Face';
+import PageMenu from './PageMenu';
 import StudentProfileModal from './StudentProfileModal';
 
 const GroupCards = lazy(() => import('./class/GroupCards'));
@@ -239,57 +240,29 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
             </span>
           )}
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
-          <button
-            onClick={handleResetAllXP}
-            disabled={isResettingAllXP}
-            className="app-button app-button--secondary"
-            style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#dc2626', borderColor: '#fecaca', background: '#fff1f2' }}
-            title="Reset ALL students' XP to 0"
-          >
-            <RotateCcw size={16} />
-            {isResettingAllXP ? 'Resetting...' : 'Reset All XP'}
-          </button>
-          <button
-            onClick={handleRemindInactive}
-            disabled={isSendingReminders || Object.keys(completionStates).length === 0}
-            className="app-button app-button--secondary"
-            style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
-            title="Send reminder to students who haven't done any challenges this week"
-          >
-            <BellRing size={18} />
-            {isSendingReminders ? 'Sending...' : 'Remind Inactive'}
-          </button>
-          <button
-            onClick={handleManualRefresh}
-            disabled={isRefreshing}
-            className="app-button app-button--primary"
-            style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
-          >
-            <RefreshCw size={18} className={isRefreshing ? 'animate-spin' : ''} />
-            {isRefreshing ? 'Syncing...' : 'Sync Students'}
-          </button>
-          <button onClick={onAddStudent} className="app-button app-button--primary" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <UserPlus size={18} />
-            Add Student
-          </button>
+        <div className="page-actions">
+          {(isRefreshing || isSendingReminders || isResettingAllXP) && (
+            <span className="page-actions__busy" role="status">{isRefreshing ? 'Syncing…' : isSendingReminders ? 'Sending…' : 'Resetting…'}</span>
+          )}
+          <button type="button" onClick={onAddStudent} className="app-button app-button--primary"><UserPlus size={18} /> Add student</button>
+          <PageMenu items={[
+            { label: 'Sync students', icon: RefreshCw, onClick: handleManualRefresh, disabled: isRefreshing },
+            { label: 'Remind inactive', icon: BellRing, onClick: handleRemindInactive, disabled: isSendingReminders || Object.keys(completionStates).length === 0 },
+            { label: 'Reset all XP', icon: RotateCcw, onClick: handleResetAllXP, disabled: isResettingAllXP, danger: true },
+          ]} />
         </div>
       </div>
 
-      <div className="app-page__actions">
+      <div className="page-tools">
         <div className="app-input">
           <Search size={18} />
-          <input 
-            type="text" 
-            placeholder="Search by name or subject..." 
+          <input
+            type="text"
+            placeholder="Search by name or subject..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
           />
         </div>
-        <button className="app-button app-button--secondary">
-          <Filter size={18} />
-          <span>Filters</span>
-        </button>
       </div>
 
       <Suspense fallback={null}><GroupCards students={students} onSelectStudent={onSelectStudent} /></Suspense>
