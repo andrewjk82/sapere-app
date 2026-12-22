@@ -2650,6 +2650,122 @@
           "answer": "Direction \\(\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}=(1,-2,3)\\). Line through \\(P\\): \\(\\underset{\\sim}{r}_1=\\overrightarrow{OP}+s\\overrightarrow{PQ}=(-2+s)\\underset{\\sim}{i}+(14-2s)\\underset{\\sim}{j}+(-5+3s)\\underset{\\sim}{k}\\).",
           "solution": "Direction \\(\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}=(1,-2,3)\\). Line through \\(P\\): \\(\\underset{\\sim}{r}_1=\\overrightarrow{OP}+s\\overrightarrow{PQ}=(-2+s)\\underset{\\sim}{i}+(14-2s)\\underset{\\sim}{j}+(-5+3s)\\underset{\\sim}{k}\\).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q12ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that an equation of the line that goes through the points \\((8,-19,13)\\) and \\((7,-15,10)\\) is \\(\\underset{\\sim}{r}=(8-\\lambda)\\underset{\\sim}{i}-(19-4\\lambda)\\underset{\\sim}{j}+(13-3\\lambda)\\underset{\\sim}{k}\\).",
+              "hint": "A line needs one point and a direction vector (difference of the two points).",
+              "steps": [
+                {
+                  "explain": "Direction vector.",
+                  "work": "\\(\\underset{\\sim}{d}=(7,-15,10)-(8,-19,13)=(-1,\\,4,\\,-3)\\)"
+                },
+                {
+                  "explain": "Use the first point.",
+                  "work": "\\(\\underset{\\sim}{r}=(8,-19,13)+\\lambda(-1,4,-3)\\)"
+                },
+                {
+                  "explain": "Collect each component.",
+                  "work": "\\(\\underset{\\sim}{r}=(8-\\lambda)\\underset{\\sim}{i}+(-19+4\\lambda)\\underset{\\sim}{j}+(13-3\\lambda)\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Match the form in the question and check \\(\\lambda=1\\) gives the second point.",
+                  "work": "\\(-19+4\\lambda=-(19-4\\lambda)\\)\n\\(\\lambda=1:\\ (7,-15,10)\\ \\checkmark\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "goes through the points",
+                  "note": "Direction = second point minus first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "Direction \\((-1,4,-3)\\) through \\((8,-19,13)\\) gives the stated equation.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Take an interval on the line \\(\\underset{\\sim}{r}=(8-\\lambda)\\underset{\\sim}{i}-(19-4\\lambda)\\underset{\\sim}{j}+(13-3\\lambda)\\underset{\\sim}{k}\\) such that \\(-3\\le\\lambda\\le7\\) and find a point that divides the interval internally into a ratio of \\(3:2\\).",
+              "hint": "Find the two end points (or note that \\(\\lambda\\) changes uniformly), then go three fifths of the way from the \\(\\lambda=-3\\) end.",
+              "steps": [
+                {
+                  "explain": "End points.",
+                  "work": "\\(\\lambda=-3:\\ (11,-31,22),\\qquad\\lambda=7:\\ (1,9,-8)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"19.0\" y1=\"159.5\" x2=\"331.0\" y2=\"45.5\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"305.0\" y2=\"55.0\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"150.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"305.0\" cy=\"55.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"41.0\" y=\"172.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ = −3</text><text x=\"41.0\" y=\"190.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(11, −31, 22)</text><text x=\"311.0\" y=\"27.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ = 7</text><text x=\"311.0\" y=\"45.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 9, −8)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Ratio \\(3:2\\) means \\(\\dfrac35\\) of the way from the first end.",
+                  "work": "\\(\\lambda=-3+\\dfrac35\\times(7-(-3))=-3+6=3\\)"
+                },
+                {
+                  "explain": "Substitute \\(\\lambda=3\\).",
+                  "work": "\\((8-3,\\ -(19-12),\\ 13-9)=(5,-7,4)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"19.0\" y1=\"159.5\" x2=\"331.0\" y2=\"45.5\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"305.0\" y2=\"55.0\" stroke=\"#16a34a\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"150.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"305.0\" cy=\"55.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"41.0\" y=\"172.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ = −3</text><text x=\"41.0\" y=\"190.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(11, −31, 22)</text><text x=\"311.0\" y=\"27.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ = 7</text><text x=\"311.0\" y=\"45.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 9, −8)</text><line x1=\"45.0\" y1=\"150.0\" x2=\"201.0\" y2=\"93.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"201.0\" y1=\"93.0\" x2=\"305.0\" y2=\"55.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"201.0\" cy=\"93.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"115.0\" y=\"107.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 parts</text><text x=\"267.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 parts</text><text x=\"209.0\" y=\"117.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(5, −7, 4)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check with components.",
+                  "work": "\\(11+\\dfrac35(1-11)=5,\\quad-31+\\dfrac35(40)=-7,\\quad22+\\dfrac35(-30)=4\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\((7,-15,10)\\) is \\(\\lambda=1\\) (the ratio \\(2:3\\)). \\((4,-3,1)\\) is \\(\\lambda=4\\), and \\((3,1,-2)\\) is \\(\\lambda=5\\); neither is \\(\\dfrac35\\) of the interval."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "internally into a ratio",
+                  "note": "\\(3:2\\) is \\(\\dfrac35\\) of the way from the \\(\\lambda=-3\\) end."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((7,-15,10)\\)",
+                "\\((5,-7,4)\\)",
+                "\\((4,-3,1)\\)",
+                "\\((3,1,-2)\\)"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5404,6 +5520,133 @@
           ],
           "answer": 0,
           "solution": "\\(3\\sqrt{5}\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the line \\(\\underset{\\sim}{r}=\\lambda\\begin{bmatrix}1\\\\ 2\\\\ 1\\end{bmatrix}\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q14di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Using the method of vector projections, show that the position vector of the point on the line \\(\\underset{\\sim}{r}\\) closest to the point \\((x_0,y_0,z_0)\\) is \\(\\dfrac{x_0+2y_0+z_0}{6}\\begin{bmatrix}1\\\\ 2\\\\ 1\\end{bmatrix}\\).",
+              "hint": "The closest point is the foot of the perpendicular, which is the projection of \\(\\overrightarrow{OQ}\\) onto the direction of the line.",
+              "steps": [
+                {
+                  "explain": "The line passes through \\(O\\) with direction \\(\\underset{\\sim}{d}\\). The closest point \\(N\\) to \\(Q\\) has \\(QN\\) perpendicular to the line.",
+                  "work": "\\(\\underset{\\sim}{d}=(1,2,1),\\qquad \\overrightarrow{OQ}=(x_0,y_0,z_0)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"310.0\" y2=\"120.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"142.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = λ(1, 2, 1)</text><line x1=\"54.6\" y1=\"165.6\" x2=\"169.7\" y2=\"59.9\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"175.0,55.0 170.8,63.7 165.9,58.4\" fill=\"#d97706\"/><line x1=\"54.6\" y1=\"165.6\" x2=\"181.8\" y2=\"142.9\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"190.4,141.4 180.4,147.6 178.8,139.0\" fill=\"#16a34a\"/><line x1=\"175.0\" y1=\"55.0\" x2=\"190.4\" y2=\"141.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polygon points=\"190.4,141.4 188.5,130.5 177.7,132.5 179.6,143.3\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"54.6\" cy=\"165.6\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"175.0\" cy=\"55.0\" r=\"4.5\" fill=\"#d97706\"/><circle cx=\"190.4\" cy=\"141.4\" r=\"5\" fill=\"#16a34a\"/><text x=\"54.6\" y=\"185.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"183.0\" y=\"49.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(x₀, y₀, z₀)</text><text x=\"196.4\" y=\"163.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So \\(\\overrightarrow{ON}\\) is the vector projection of \\(\\overrightarrow{OQ}\\) onto \\(\\underset{\\sim}{d}\\).",
+                  "work": "\\(\\overrightarrow{ON}=\\dfrac{\\overrightarrow{OQ}\\cdot\\underset{\\sim}{d}}{|\\underset{\\sim}{d}|^2}\\,\\underset{\\sim}{d}\\)"
+                },
+                {
+                  "explain": "Compute the dot product and the squared length.",
+                  "work": "\\(\\overrightarrow{OQ}\\cdot\\underset{\\sim}{d}=x_0+2y_0+z_0,\\qquad|\\underset{\\sim}{d}|^2=1+4+1=6\\)"
+                },
+                {
+                  "explain": "Result.",
+                  "work": "\\(\\overrightarrow{ON}=\\dfrac{x_0+2y_0+z_0}{6}\\begin{bmatrix}1\\\\ 2\\\\ 1\\end{bmatrix}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector projections",
+                  "note": "Projection of \\(\\overrightarrow{OQ}\\) on the direction vector."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "Project \\(\\overrightarrow{OQ}\\) onto \\(\\underset{\\sim}{d}=(1,2,1)\\); \\(|\\underset{\\sim}{d}|^2=6\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q14dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, find the point on the line \\(\\underset{\\sim}{r}\\) that is closest to a second line \\(\\underset{\\sim}{c}=\\begin{bmatrix}4\\\\ 1\\\\ 0\\end{bmatrix}+t\\begin{bmatrix}-1\\\\ 1\\\\ 5\\end{bmatrix}\\), where \\(t\\in(-\\infty,\\infty)\\).",
+              "hint": "Take a general point of the second line, find its closest point on \\(\\underset{\\sim}{r}\\) with part (i), then make that distance as small as possible over \\(t\\).",
+              "steps": [
+                {
+                  "explain": "General point on the second line.",
+                  "work": "\\(C(t)=(4-t,\\ 1+t,\\ 5t)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"180.0\" x2=\"300.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"152.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line r</text><line x1=\"60.0\" y1=\"30.0\" x2=\"310.0\" y2=\"75.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"62.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line c</text><line x1=\"90.0\" y1=\"35.4\" x2=\"113.4\" y2=\"163.9\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"90.0\" cy=\"35.4\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"113.4\" cy=\"163.9\" r=\"3.5\" fill=\"#94a3b8\"/><line x1=\"265.0\" y1=\"66.9\" x2=\"277.2\" y2=\"134.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"265.0\" cy=\"66.9\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"277.2\" cy=\"134.1\" r=\"3.5\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"50.7\" x2=\"193.0\" y2=\"149.5\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"175.0\" cy=\"50.7\" r=\"5\" fill=\"#d97706\"/><circle cx=\"193.0\" cy=\"149.5\" r=\"5.5\" fill=\"#16a34a\"/><text x=\"175.0\" y=\"40.7\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c(t)</text><text x=\"197.0\" y=\"171.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N(t)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Apply part (i): the closest point on \\(\\underset{\\sim}{r}\\) to \\(C(t)\\) has parameter",
+                  "work": "\\(\\lambda=\\dfrac{(4-t)+2(1+t)+5t}{6}=\\dfrac{6+6t}{6}=1+t\\)"
+                },
+                {
+                  "explain": "Vector from that point to \\(C(t)\\).",
+                  "work": "\\(C(t)-(1+t)(1,2,1)=(3-2t,\\ -1-t,\\ 4t-1)\\)"
+                },
+                {
+                  "explain": "Squared distance.",
+                  "work": "\\(D^2=(3-2t)^2+(1+t)^2+(4t-1)^2=21t^2-18t+11\\)"
+                },
+                {
+                  "explain": "Minimise the quadratic.",
+                  "work": "\\(t=\\dfrac{18}{2\\times21}=\\dfrac37\\)"
+                },
+                {
+                  "explain": "The required point on \\(\\underset{\\sim}{r}\\).",
+                  "work": "\\(\\lambda=1+\\dfrac37=\\dfrac{10}{7}\\ \\Rightarrow\\ \\left(\\dfrac{10}{7},\\dfrac{20}{7},\\dfrac{10}{7}\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"180.0\" x2=\"300.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"152.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line r</text><line x1=\"60.0\" y1=\"30.0\" x2=\"310.0\" y2=\"75.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"62.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line c</text><line x1=\"90.0\" y1=\"35.4\" x2=\"113.4\" y2=\"163.9\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"90.0\" cy=\"35.4\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"113.4\" cy=\"163.9\" r=\"3.5\" fill=\"#94a3b8\"/><line x1=\"265.0\" y1=\"66.9\" x2=\"277.2\" y2=\"134.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"265.0\" cy=\"66.9\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"277.2\" cy=\"134.1\" r=\"3.5\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"50.7\" x2=\"193.0\" y2=\"149.5\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"175.0\" cy=\"50.7\" r=\"5\" fill=\"#d97706\"/><circle cx=\"193.0\" cy=\"149.5\" r=\"5.5\" fill=\"#16a34a\"/><text x=\"175.0\" y=\"40.7\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c(t)</text><text x=\"197.0\" y=\"171.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ = 1 + t</text><text x=\"189.0\" y=\"105.1\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D(t) smallest</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\((1,2,1)\\) is \\(t=0\\) without minimising. \\(\\left(\\dfrac37,\\dfrac67,\\dfrac37\\right)\\) uses \\(t\\) as \\(\\lambda\\). \\(\\left(\\dfrac{19}{7},\\dfrac{16}{7},\\dfrac{45}{7}\\right)\\) does not lie on \\(\\underset{\\sim}{r}\\): wrong line."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the formula of part (i) with \\((x_0,y_0,z_0)=C(t)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(1,\\ 2,\\ 1\\right)\\)",
+                "\\(\\left(\\dfrac{10}{7},\\ \\dfrac{20}{7},\\ \\dfrac{10}{7}\\right)\\)",
+                "\\(\\left(\\dfrac{3}{7},\\ \\dfrac{6}{7},\\ \\dfrac{3}{7}\\right)\\)",
+                "\\(\\left(\\dfrac{19}{7},\\ \\dfrac{16}{7},\\ \\dfrac{45}{7}\\right)\\)"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11587,6 +11830,57 @@
           ],
           "answer": 1,
           "solution": "\\(2\\sqrt{6}\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which pair of vectors are perpendicular?",
+          "hint": "Two non-zero vectors are perpendicular exactly when their dot product is zero.",
+          "steps": [
+            {
+              "explain": "Test: multiply matching components and add. Perpendicular means the total is 0.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=a_1b_1+a_2b_2+a_3b_3=0\\)"
+            },
+            {
+              "explain": "Option A.",
+              "work": "\\((2)(4)+(3)(-25)+(5)(9)=8-75+45=-22\\neq0\\)"
+            },
+            {
+              "explain": "Option B.",
+              "work": "\\((1)(3)+(-21)(3)+(12)(5)=3-63+60=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Options C and D, to be sure only one pair works.",
+              "work": "\\(C:\\ (5)(2)+(-1)(3)+(17)(-1)=10-3-17=-10\\neq0\\)\n\\(D:\\ (-3)(2)+(4)(3)+(-1)(5)=-6+12-5=1\\neq0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, C and D have dot products \\(-22\\), \\(-10\\) and \\(1\\), none of which is zero. So only B is a perpendicular pair."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Perpendicular \\(\\Leftrightarrow\\) dot product \\(=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\underset{\\sim}{i}+3\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\) and \\(4\\underset{\\sim}{i}-25\\underset{\\sim}{j}+9\\underset{\\sim}{k}\\)",
+            "\\(\\underset{\\sim}{i}-21\\underset{\\sim}{j}+12\\underset{\\sim}{k}\\) and \\(3\\underset{\\sim}{i}+3\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+            "\\(5\\underset{\\sim}{i}-\\underset{\\sim}{j}+17\\underset{\\sim}{k}\\) and \\(2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)",
+            "\\(-3\\underset{\\sim}{i}+4\\underset{\\sim}{j}-\\underset{\\sim}{k}\\) and \\(2\\underset{\\sim}{i}+3\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 1
         }
       ]
     },

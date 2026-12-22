@@ -211,6 +211,57 @@
           ],
           "answer": 1,
           "solution": "\\(\\dfrac{3\\pi}{4}\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\sin^{-1}x-\\sqrt{1-x^2}\\)?",
+          "hint": "Differentiate the two terms separately (chain rule for the square root), add the fractions, then factorise \\(1-x^2\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the inverse sine.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Differentiate \\(-\\sqrt{1-x^2}=-(1-x^2)^{\\frac12}\\) with the chain rule.",
+              "work": "\\(-\\dfrac12(1-x^2)^{-\\frac12}\\times(-2x)=\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Add them: the denominators already match.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1+x}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Factorise inside the root and cancel.",
+              "work": "\\(\\sqrt{1-x^2}=\\sqrt{1-x}\\sqrt{1+x}\\)\n\\(\\dfrac{1+x}{\\sqrt{1-x}\\sqrt{1+x}}=\\dfrac{\\sqrt{1+x}}{\\sqrt{1-x}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B, C and D come from cancelling the square roots wrongly: \\(1+x=\\left(\\sqrt{1+x}\\right)^2\\), so only one factor \\(\\sqrt{1+x}\\) remains on top and \\(\\sqrt{1-x}\\) stays underneath."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Differentiate term by term, then simplify."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt{1+x}}{\\sqrt{1-x}}\\)",
+            "\\(\\dfrac{\\sqrt{1+x}}{1-x}\\)",
+            "\\(\\dfrac{1+x}{\\sqrt{1-x}}\\)",
+            "\\(\\dfrac{1+x}{1-x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -356,6 +407,121 @@
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
             "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneygirls2020-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Find",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q11bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\displaystyle\\int\\dfrac{2}{\\sqrt{4-9x^2}}\\,dx\\)",
+              "hint": "Write \\(9x^2\\) as \\((3x)^2\\) and use the standard integral for \\(\\sin^{-1}\\). Do not forget the factor from \\(3x\\).",
+              "steps": [
+                {
+                  "explain": "Rewrite the root so it has the form \\(\\sqrt{a^2-u^2}\\).",
+                  "work": "\\(\\int\\dfrac{2}{\\sqrt{2^2-(3x)^2}}\\,dx\\)"
+                },
+                {
+                  "explain": "Let \\(u=3x\\), so \\(du=3\\,dx\\).",
+                  "work": "\\(dx=\\dfrac{du}{3}\\)\n\\(\\int\\dfrac{2}{\\sqrt{4-u^2}}\\cdot\\dfrac{du}{3}=\\dfrac23\\int\\dfrac{du}{\\sqrt{4-u^2}}\\)"
+                },
+                {
+                  "explain": "Apply \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}\\) and replace \\(u\\).",
+                  "work": "\\(=\\dfrac23\\sin^{-1}\\dfrac{3x}{2}+c\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(2\\sin^{-1}\\dfrac{3x}{2}\\) misses the \\(\\dfrac13\\). \\(\\sin^{-1}\\dfrac{2x}{3}\\) inverts the ratio. \\(\\dfrac13\\) loses the 2 in the numerator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\sqrt{4-9x^2}",
+                  "note": "Inverse sine form with \\(a=2\\), \\(u=3x\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{3}\\sin^{-1}\\dfrac{3x}{2}+c\\)",
+                "\\(2\\sin^{-1}\\dfrac{3x}{2}+c\\)",
+                "\\(\\dfrac{2}{3}\\sin^{-1}\\dfrac{2x}{3}+c\\)",
+                "\\(\\dfrac{1}{3}\\sin^{-1}\\dfrac{3x}{2}+c\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-ext2-q11bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find \\(\\displaystyle\\int\\dfrac{2x}{\\sqrt{4-9x^2}}\\,dx\\)",
+              "hint": "The numerator is a multiple of the derivative of \\(4-9x^2\\). Substitute \\(u=4-9x^2\\).",
+              "steps": [
+                {
+                  "explain": "Let \\(u\\) be the expression under the root.",
+                  "work": "\\(u=4-9x^2,\\quad du=-18x\\,dx\\)"
+                },
+                {
+                  "explain": "Express \\(2x\\,dx\\) with \\(du\\).",
+                  "work": "\\(2x\\,dx=-\\dfrac19\\,du\\)"
+                },
+                {
+                  "explain": "Integrate the power.",
+                  "work": "\\(-\\dfrac19\\int u^{-\\frac12}\\,du=-\\dfrac19\\times2u^{\\frac12}+c\\)"
+                },
+                {
+                  "explain": "Replace \\(u\\).",
+                  "work": "\\(=-\\dfrac29\\sqrt{4-9x^2}+c\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(-\\dfrac19\\) forgets the 2 from integrating \\(u^{-\\frac12}\\). \\(+\\dfrac29\\) loses the minus sign of \\(du\\). \\(-\\dfrac49\\) doubles twice."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\dfrac{2x}{\\sqrt{4-9x^2}}",
+                  "note": "Reverse chain rule: the top is related to the derivative of the inside."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{1}{9}\\sqrt{4-9x^2}+c\\)",
+                "\\(\\dfrac{2}{9}\\sqrt{4-9x^2}+c\\)",
+                "\\(-\\dfrac{2}{9}\\sqrt{4-9x^2}+c\\)",
+                "\\(-\\dfrac{4}{9}\\sqrt{4-9x^2}+c\\)"
+              ],
+              "answer": 2
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11b",
             "origin": "teacher"
           }
         }
@@ -4450,6 +4616,120 @@
           "answer": "From (i), \\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\cot u\\,du=\\left[\\ln\\sin u\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}=\\ln\\dfrac{\\sqrt{3}}{2}-\\ln\\dfrac{\\sqrt{2}}{2}=\\ln\\sqrt{\\dfrac{3}{2}}=\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\).",
           "solution": "From (i), \\(I=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\cot u\\,du=\\left[\\ln\\sin u\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}=\\ln\\dfrac{\\sqrt{3}}{2}-\\ln\\dfrac{\\sqrt{2}}{2}=\\ln\\sqrt{\\dfrac{3}{2}}=\\dfrac{1}{2}\\left(\\ln3-\\ln2\\right)\\).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Given \\(f(x)=f(a-x)\\) and using the substitution \\(u=a-x\\), prove that \\(\\displaystyle\\int_0^a xf(x)\\,dx=\\dfrac a2\\int_0^a f(x)\\,dx\\).",
+              "hint": "Call the integral \\(I\\), substitute, and you will find \\(I\\) again on the right-hand side.",
+              "steps": [
+                {
+                  "explain": "Call the integral \\(I\\) and substitute \\(u=a-x\\).",
+                  "work": "\\(du=-dx,\\quad x=a-u,\\quad x:0\\to a\\ \\Rightarrow\\ u:a\\to0\\)"
+                },
+                {
+                  "explain": "Rewrite every part in terms of \\(u\\).",
+                  "work": "\\(I=\\int_a^0(a-u)f(a-u)\\,(-du)=\\int_0^a(a-u)f(a-u)\\,du\\)"
+                },
+                {
+                  "explain": "Use \\(f(a-u)=f(u)\\).",
+                  "work": "\\(I=\\int_0^a(a-u)f(u)\\,du\\)"
+                },
+                {
+                  "explain": "Split the integral. The variable name does not matter.",
+                  "work": "\\(I=a\\int_0^a f(x)\\,dx-\\int_0^a xf(x)\\,dx=a\\int_0^af(x)\\,dx-I\\)"
+                },
+                {
+                  "explain": "Solve for \\(I\\).",
+                  "work": "\\(2I=a\\int_0^af(x)\\,dx\\ \\Rightarrow\\ I=\\dfrac a2\\int_0^af(x)\\,dx\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "Reversing the limits absorbs the minus sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "Let \\(I=\\int_0^a xf(x)dx\\). With \\(u=a-x\\), \\(I=\\int_0^a(a-u)f(u)du=a\\int_0^af(x)dx-I\\), so \\(2I=a\\int_0^a f(x)dx\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q15aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, evaluate in exact form: \\(\\displaystyle\\int_0^{\\pi}\\dfrac{x\\sin x}{1+\\cos^2x}\\,dx\\).",
+              "hint": "Check that \\(f(x)=\\dfrac{\\sin x}{1+\\cos^2x}\\) satisfies \\(f(x)=f(\\pi-x)\\), then use part (i).",
+              "steps": [
+                {
+                  "explain": "Check the condition with \\(a=\\pi\\).",
+                  "work": "\\(\\sin(\\pi-x)=\\sin x,\\qquad\\cos^2(\\pi-x)=\\cos^2x\\ \\Rightarrow\\ f(\\pi-x)=f(x)\\)"
+                },
+                {
+                  "explain": "Apply part (i).",
+                  "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
+                },
+                {
+                  "explain": "Substitute \\(u=\\cos x\\), \\(du=-\\sin x\\,dx\\); limits \\(1\\) to \\(-1\\).",
+                  "work": "\\(I=\\dfrac{\\pi}{2}\\int_{-1}^{1}\\dfrac{du}{1+u^2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=\\dfrac{\\pi}{2}\\left[\\tan^{-1}u\\right]_{-1}^{1}=\\dfrac{\\pi}{2}\\left(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi^2}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{\\pi^2}{2}\\) uses \\(\\pi\\) instead of \\(\\dfrac{\\pi}{2}\\) in part (i). \\(\\dfrac{\\pi}{2}\\) is only the integral without \\(x\\). \\(0\\) comes from wrong limits."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the result of part (i) with \\(a=\\pi\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi^2}{2}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(\\dfrac{\\pi^2}{4}\\)",
+                "\\(0\\)"
+              ],
+              "answer": 2
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7070,6 +7350,125 @@
           ],
           "answer": 0,
           "solution": "\\(-\\dfrac{3}{2x+1}+\\ln\\left|\\dfrac{x+3}{2x+1}\\right|+C\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Partial fractions for \\(\\dfrac{8-x}{x(x-2)^2}\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q11ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Express \\(\\dfrac{8-x}{x(x-2)^2}\\) in the form \\(\\dfrac{A}{x}+\\dfrac{B}{x-2}+\\dfrac{C}{(x-2)^2}\\), where \\(A\\), \\(B\\) and \\(C\\) are constants.",
+              "hint": "Multiply through by \\(x(x-2)^2\\) and substitute \\(x=0\\) and \\(x=2\\). Use one more value for \\(B\\).",
+              "steps": [
+                {
+                  "explain": "Clear the denominators.",
+                  "work": "\\(8-x=A(x-2)^2+Bx(x-2)+Cx\\)"
+                },
+                {
+                  "explain": "Put \\(x=0\\): the terms with \\(B\\) and \\(C\\) vanish.",
+                  "work": "\\(8=4A\\ \\Rightarrow\\ A=2\\)"
+                },
+                {
+                  "explain": "Put \\(x=2\\): the terms with \\(A\\) and \\(B\\) vanish.",
+                  "work": "\\(6=2C\\ \\Rightarrow\\ C=3\\)"
+                },
+                {
+                  "explain": "Compare the coefficients of \\(x^2\\).",
+                  "work": "\\(0=A+B\\ \\Rightarrow\\ B=-2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(B=+2\\) breaks \\(A+B=0\\). \\(A=-2\\) fails at \\(x=0\\). \\(C=6\\) forgets to divide by 2 at \\(x=2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "constants",
+                  "note": "Substitute the roots of the denominator first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=2,\\ B=2,\\ C=3\\)",
+                "\\(A=2,\\ B=-2,\\ C=3\\)",
+                "\\(A=-2,\\ B=2,\\ C=3\\)",
+                "\\(A=2,\\ B=-2,\\ C=6\\)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "sydneygirls2020-ext2-q11cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find \\(\\displaystyle\\int\\dfrac{8-x}{x(x-2)^2}\\,dx\\)",
+              "hint": "Integrate term by term. The last fraction is a power, not a logarithm.",
+              "steps": [
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\int\\left(\\dfrac2x-\\dfrac{2}{x-2}+\\dfrac{3}{(x-2)^2}\\right)dx\\)"
+                },
+                {
+                  "explain": "The first two give logarithms.",
+                  "work": "\\(2\\ln|x|-2\\ln|x-2|=2\\ln\\left|\\dfrac{x}{x-2}\\right|\\)"
+                },
+                {
+                  "explain": "The third is a power of \\((x-2)\\).",
+                  "work": "\\(\\int3(x-2)^{-2}\\,dx=\\dfrac{3(x-2)^{-1}}{-1}=-\\dfrac{3}{x-2}\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(=2\\ln\\left|\\dfrac{x}{x-2}\\right|-\\dfrac{3}{x-2}+c\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A loses the minus sign from the power rule. B adds the logs instead of subtracting. D treats \\((x-2)^{-2}\\) as a logarithm."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the partial fractions of part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\ln\\left|\\dfrac{x}{x-2}\\right|+\\dfrac{3}{x-2}+c\\)",
+                "\\(2\\ln|x(x-2)|-\\dfrac{3}{x-2}+c\\)",
+                "\\(2\\ln\\left|\\dfrac{x}{x-2}\\right|-\\dfrac{3}{x-2}+c\\)",
+                "\\(2\\ln\\left|\\dfrac{x}{x-2}\\right|+3\\ln(x-2)^2+c\\)"
+              ],
+              "answer": 2
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11016,6 +11415,57 @@
           ],
           "answer": 1,
           "solution": "\\(\\sqrt{x+1}\\,e^{2\\sqrt{x+1}}-\\dfrac{1}{2}e^{2\\sqrt{x+1}}+C\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int x^4\\log_e x\\,dx\\)?",
+          "hint": "Integration by parts: differentiate the logarithm and integrate the power.",
+          "steps": [
+            {
+              "explain": "Choose \\(u\\) and \\(dv\\) so the logarithm disappears when differentiated.",
+              "work": "\\(u=\\log_e x,\\ du=\\dfrac{1}{x}dx;\\qquad dv=x^4\\,dx,\\ v=\\dfrac{x^5}{5}\\)"
+            },
+            {
+              "explain": "Apply \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(\\int x^4\\log_e x\\,dx=\\dfrac{x^5}{5}\\log_e x-\\int\\dfrac{x^5}{5}\\cdot\\dfrac1x\\,dx\\)"
+            },
+            {
+              "explain": "Simplify the new integral.",
+              "work": "\\(=\\dfrac{x^5\\log_e x}{5}-\\dfrac15\\int x^4\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\dfrac{x^5\\log_e x}{5}-\\dfrac{x^5}{25}+c\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use the wrong power for \\(v\\): integrating \\(x^4\\) gives \\(\\dfrac{x^5}{5}\\).\nD forgets to divide by 5 the second time."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "x^4\\log_e x",
+              "note": "A power times a log: by parts with \\(u=\\log_e x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x^4\\log_e x}{4}-\\dfrac{x^5}{25}+c\\)",
+            "\\(\\dfrac{x^4\\log_e x}{4}-\\dfrac{x^5}{5}+c\\)",
+            "\\(\\dfrac{x^5\\log_e x}{5}-\\dfrac{x^5}{25}+c\\)",
+            "\\(\\dfrac{x^5\\log_e x}{5}-\\dfrac{x^5}{5}+c\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -12025,6 +12475,57 @@
           ],
           "answer": 3,
           "solution": "\\(\\dfrac{\\tan^3x}{3}-\\tan x+x+C\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\sin^2x\\cos^5x\\,dx\\)?",
+          "hint": "The power of \\(\\cos x\\) is odd: keep one \\(\\cos x\\) for \\(du\\) and write the rest in terms of \\(\\sin x\\).",
+          "steps": [
+            {
+              "explain": "Split off one factor of \\(\\cos x\\).",
+              "work": "\\(\\int\\sin^2x\\cos^4x\\cdot\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Change the remaining cosines to sines.",
+              "work": "\\(\\cos^4x=\\left(1-\\sin^2x\\right)^2\\)"
+            },
+            {
+              "explain": "Substitute \\(u=\\sin x\\), \\(du=\\cos x\\,dx\\).",
+              "work": "\\(\\int u^2(1-u^2)^2\\,du=\\int\\left(u^2-2u^4+u^6\\right)du\\)"
+            },
+            {
+              "explain": "Integrate and replace \\(u\\).",
+              "work": "\\(=\\dfrac{\\sin^3x}{3}-\\dfrac{2\\sin^5x}{5}+\\dfrac{\\sin^7x}{7}+c\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has every sign reversed (\\(du=+\\cos x\\,dx\\), not minus).\nB and D do not divide by the new powers when integrating."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\sin^2x\\cos^5x",
+              "note": "Odd power of cosine: substitute \\(u=\\sin x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\sin^3x}{3}+\\dfrac{2\\sin^5x}{5}-\\dfrac{\\sin^7x}{7}+c\\)",
+            "\\(-\\sin^3x+2\\sin^5x-\\sin^7x+c\\)",
+            "\\(\\dfrac{\\sin^3x}{3}-\\dfrac{2\\sin^5x}{5}+\\dfrac{\\sin^7x}{7}+c\\)",
+            "\\(\\sin^3x-2\\sin^5x+\\sin^7x+c\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -16076,6 +16577,158 @@
           ],
           "answer": 2,
           "solution": "\\(8+3\\pi\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer all parts.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q16ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Prove that \\(\\sqrt{x}\\left(1-\\sqrt{x}\\right)^{n-1}=\\left(1-\\sqrt{x}\\right)^{n-1}-\\left(1-\\sqrt{x}\\right)^{n}\\).",
+              "hint": "Factorise the right-hand side.",
+              "steps": [
+                {
+                  "explain": "Start with the right side and take out the common factor.",
+                  "work": "\\(\\left(1-\\sqrt x\\right)^{n-1}\\left[1-\\left(1-\\sqrt x\\right)\\right]\\)"
+                },
+                {
+                  "explain": "Simplify the bracket.",
+                  "work": "\\(=\\left(1-\\sqrt x\\right)^{n-1}\\sqrt x=\\text{LHS}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Work from the more complicated side."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "Take out the factor \\((1-\\sqrt x)^{n-1}\\) from the right side.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q16cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Let \\(I_n=\\displaystyle\\int_0^1\\left(1-\\sqrt{x}\\right)^{n}dx\\) where \\(n=1,2,3,\\dots\\) show that \\(I_n=\\dfrac{n}{n+2}I_{n-1}\\).",
+              "hint": "Integrate by parts with \\(u=(1-\\sqrt x)^n\\), then use part (i).",
+              "steps": [
+                {
+                  "explain": "Choose the parts.",
+                  "work": "\\(u=\\left(1-\\sqrt x\\right)^n,\\qquad dv=dx,\\quad v=x\\)"
+                },
+                {
+                  "explain": "Differentiate \\(u\\).",
+                  "work": "\\(du=n\\left(1-\\sqrt x\\right)^{n-1}\\times\\left(-\\dfrac{1}{2\\sqrt x}\\right)dx\\)"
+                },
+                {
+                  "explain": "Apply the formula; the boundary term is zero at both ends.",
+                  "work": "\\(I_n=\\left[x\\left(1-\\sqrt x\\right)^n\\right]_0^1+\\dfrac n2\\int_0^1\\dfrac{x}{\\sqrt x}\\left(1-\\sqrt x\\right)^{n-1}dx\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(I_n=\\dfrac n2\\int_0^1\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}dx\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(I_n=\\dfrac n2\\left(I_{n-1}-I_n\\right)\\)"
+                },
+                {
+                  "explain": "Solve for \\(I_n\\).",
+                  "work": "\\(2I_n=nI_{n-1}-nI_n\\)\n\\((n+2)I_n=nI_{n-1}\\ \\Rightarrow\\ I_n=\\dfrac{n}{n+2}I_{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Integration by parts, then part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "answer": "By parts, \\(I_n=\\dfrac n2\\int_0^1\\sqrt x(1-\\sqrt x)^{n-1}dx=\\dfrac n2(I_{n-1}-I_n)\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q16ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence evaluate \\(I_{100}\\).",
+              "hint": "Find \\(I_0\\), then apply the reduction formula repeatedly and watch the factors cancel.",
+              "steps": [
+                {
+                  "explain": "Starting value.",
+                  "work": "\\(I_0=\\int_0^11\\,dx=1\\)"
+                },
+                {
+                  "explain": "Apply the formula repeatedly.",
+                  "work": "\\(I_{100}=\\dfrac{100}{102}\\times\\dfrac{99}{101}\\times\\dfrac{98}{100}\\times\\dots\\times\\dfrac{2}{4}\\times\\dfrac13\\times I_0\\)"
+                },
+                {
+                  "explain": "Numerators \\(1\\times2\\times\\dots\\times100\\), denominators \\(3\\times4\\times\\dots\\times102\\); only the ends survive.",
+                  "work": "\\(I_{100}=\\dfrac{1\\times2}{101\\times102}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=\\dfrac{2}{10302}=\\dfrac{1}{5151}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{1}{5050}\\) uses \\(\\dfrac{2}{100\\times101}\\). \\(\\dfrac1{10302}\\) forgets the 2 on top. \\(\\dfrac2{101}\\) cancels too many factors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Telescoping product from the reduction formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{5050}\\)",
+                "\\(\\dfrac{1}{5151}\\)",
+                "\\(\\dfrac{1}{10302}\\)",
+                "\\(\\dfrac{2}{101}\\)"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },

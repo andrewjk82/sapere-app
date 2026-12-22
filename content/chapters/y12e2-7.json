@@ -2358,6 +2358,57 @@
           "answer": "From (i), \\(v^2=2\\left(x^2-1\\right)\\left(x^2-5\\right)\\). Since \\(v^2\\ge0\\) always, \\(x^2\\le1\\) or \\(x^2\\ge5\\). The particle starts at \\(x=0\\) and its position changes continuously, so it can not cross the forbidden values \\(1<x^2<5\\) where \\(v^2<0\\), so \\(-1\\le x\\le1\\).",
           "solution": "From (i), \\(v^2=2\\left(x^2-1\\right)\\left(x^2-5\\right)\\). Since \\(v^2\\ge0\\) always, \\(x^2\\le1\\) or \\(x^2\\ge5\\). The particle starts at \\(x=0\\) and its position changes continuously, so it can not cross the forbidden values \\(1<x^2<5\\) where \\(v^2<0\\), so \\(-1\\le x\\le1\\).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A body of mass 5 kg is acted upon by a variable force \\(F=15(t^2+3)\\) Newtons, where \\(t\\) is in seconds. If the body starts from rest, which of the following is the velocity function?",
+          "hint": "Use Newton's second law \\(F=ma\\) to get the acceleration as a function of \\(t\\), then integrate and use the starting condition.",
+          "steps": [
+            {
+              "explain": "Newton's second law links the force to the acceleration.",
+              "work": "\\(F=ma\\ \\Rightarrow\\ 15(t^2+3)=5a\\)"
+            },
+            {
+              "explain": "Divide both sides by the mass.",
+              "work": "\\(a=\\dfrac{15(t^2+3)}{5}=3t^2+9\\)"
+            },
+            {
+              "explain": "Acceleration is \\(\\dfrac{dv}{dt}\\), so integrate with respect to \\(t\\).",
+              "work": "\\(v=\\int\\left(3t^2+9\\right)dt=t^3+9t+C\\)"
+            },
+            {
+              "explain": "'Starts from rest' means \\(v=0\\) when \\(t=0\\).",
+              "work": "\\(0=0+0+C\\ \\Rightarrow\\ C=0\\)\n\\(\\therefore\\ v=t^3+9t\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets to divide the force by the mass.\nC and D treat \\(a\\) as \\(v\\dfrac{dv}{dx}\\) with \\(t\\) in place of \\(x\\): the force depends on time, so integrate \\(a\\) directly with respect to \\(t\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "starts from rest",
+              "note": "It gives \\(v=0\\) at \\(t=0\\), which fixes the constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=t^3+9t\\)",
+            "\\(v=5t^3+45t\\)",
+            "\\(v=\\sqrt{2t^3+54t}\\)",
+            "\\(v=\\sqrt{10t^3+270t}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4415,6 +4466,308 @@
             "source": "The Scots College 2021 HSC Year 12 Mathematics Extension 2 Trial Examination (Assessment Task 4)",
             "school": "The Scots College",
             "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneygirls2020-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle \\(P\\) of mass 3 kg has simple harmonic motion in the \\(x\\)-direction described by the equation \\(\\dot{x}^2=25\\pi^2-\\pi^2x^2\\), where \\(x\\) is in metres.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(x=5\\cos(\\pi t)\\), where \\(t\\) is in seconds, is a solution to the equation.",
+              "hint": "Differentiate, square, and use \\(\\sin^2=1-\\cos^2\\).",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(x=5\\cos\\pi t\\ \\Rightarrow\\ \\dot x=-5\\pi\\sin\\pi t\\)"
+                },
+                {
+                  "explain": "Square.",
+                  "work": "\\(\\dot x^2=25\\pi^2\\sin^2\\pi t\\)"
+                },
+                {
+                  "explain": "Use \\(\\sin^2\\theta=1-\\cos^2\\theta\\).",
+                  "work": "\\(=25\\pi^2-25\\pi^2\\cos^2\\pi t\\)"
+                },
+                {
+                  "explain": "Since \\(25\\cos^2\\pi t=x^2\\):",
+                  "work": "\\(\\dot x^2=25\\pi^2-\\pi^2x^2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "is a solution",
+                  "note": "Substitute into both sides and show they match."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dot x=-5\\pi\\sin\\pi t\\), so \\(\\dot x^2=25\\pi^2(1-\\cos^2\\pi t)=25\\pi^2-\\pi^2x^2\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q15bii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) The particle is also undergoing simple harmonic motion in the \\(y\\)-direction such that \\(y=5\\sin(\\pi t)\\). Hence, the position of the particle can be represented in vector form by \\(\\begin{bmatrix}x\\\\ y\\end{bmatrix}=\\begin{bmatrix}5\\cos(\\pi t)\\\\ 5\\sin(\\pi t)\\end{bmatrix}\\).\n\nShow that the particle's velocity and acceleration can be described by the following vector equations, \\(\\begin{bmatrix}\\dot x\\\\ \\dot y\\end{bmatrix}=\\begin{bmatrix}-5\\pi\\sin(\\pi t)\\\\ 5\\pi\\cos(\\pi t)\\end{bmatrix}\\) and \\(\\begin{bmatrix}\\ddot x\\\\ \\ddot y\\end{bmatrix}=\\begin{bmatrix}-5\\pi^2\\cos(\\pi t)\\\\ -5\\pi^2\\sin(\\pi t)\\end{bmatrix}\\).",
+              "hint": "Differentiate the vector one component at a time, using the chain rule.",
+              "steps": [
+                {
+                  "explain": "Differentiate the position once (chain rule, factor \\(\\pi\\)).",
+                  "work": "\\(\\dot x=\\dfrac{d}{dt}5\\cos\\pi t=-5\\pi\\sin\\pi t\\)\n\\(\\dot y=\\dfrac{d}{dt}5\\sin\\pi t=5\\pi\\cos\\pi t\\)"
+                },
+                {
+                  "explain": "Differentiate again.",
+                  "work": "\\(\\ddot x=-5\\pi^2\\cos\\pi t\\)\n\\(\\ddot y=-5\\pi^2\\sin\\pi t\\)"
+                },
+                {
+                  "explain": "Write as vectors.",
+                  "work": "\\(\\underset{\\sim}{v}=\\begin{bmatrix}-5\\pi\\sin\\pi t\\\\ 5\\pi\\cos\\pi t\\end{bmatrix},\\qquad\\underset{\\sim}{a}=\\begin{bmatrix}-5\\pi^2\\cos\\pi t\\\\ -5\\pi^2\\sin\\pi t\\end{bmatrix}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "velocity and acceleration",
+                  "note": "Derivatives of position, component by component."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "Differentiate each component once for velocity and again for acceleration.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q15biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Show that the equation of the path of the motion is a circle and find the radius and period of the motion.",
+              "hint": "Eliminate \\(t\\) with \\(\\cos^2+\\sin^2=1\\).",
+              "steps": [
+                {
+                  "explain": "Square and add the components.",
+                  "work": "\\(x^2+y^2=25\\cos^2\\pi t+25\\sin^2\\pi t\\)"
+                },
+                {
+                  "explain": "Use the identity.",
+                  "work": "\\(x^2+y^2=25\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 265\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"298.6\" y2=\"135.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"305.0,135.0 297.0,138.2 297.0,131.8\" fill=\"#94a3b8\"/><line x1=\"165.0\" y1=\"255.0\" x2=\"165.0\" y2=\"16.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,10.0 168.2,18.0 161.8,18.0\" fill=\"#94a3b8\"/><text x=\"301.0\" y=\"152.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"157.0\" y=\"18.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"165.0\" cy=\"135.0\" r=\"95.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"155.0\" y=\"151.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"268.0\" y=\"127.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"165.0\" y1=\"135.0\" x2=\"231.6\" y2=\"79.1\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"237.8,73.9 232.7,83.4 227.5,77.3\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"91.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><circle cx=\"237.8\" cy=\"73.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"247.8\" y=\"69.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>"
+                  }
+                },
+                {
+                  "explain": "This is a circle, centre \\(O\\), radius 5 m.",
+                  "work": "\\(r=5\\text{ m}\\)"
+                },
+                {
+                  "explain": "Period: the argument \\(\\pi t\\) goes through \\(2\\pi\\).",
+                  "work": "\\(T=\\dfrac{2\\pi}{\\pi}=2\\text{ s}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "circle",
+                  "note": "Eliminate the parameter \\(t\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(x^2+y^2=25\\): radius \\(5\\) m; period \\(\\dfrac{2\\pi}{\\pi}=2\\) s.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q15biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Describe the particle's acceleration vector relative to its position vector, at any time \\(t\\), by referring to its direction and proportionality.",
+              "hint": "Factorise the acceleration vector and compare it with the position vector.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(\\underset{\\sim}{a}=-\\pi^2\\begin{bmatrix}5\\cos\\pi t\\\\ 5\\sin\\pi t\\end{bmatrix}=-\\pi^2\\underset{\\sim}{r}\\)"
+                },
+                {
+                  "explain": "The negative sign means opposite direction: toward the centre \\(O\\).",
+                  "work": "\\(\\underset{\\sim}{a}\\ \\text{points from }P\\text{ to }O\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 265\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"298.6\" y2=\"135.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"305.0,135.0 297.0,138.2 297.0,131.8\" fill=\"#94a3b8\"/><line x1=\"165.0\" y1=\"255.0\" x2=\"165.0\" y2=\"16.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,10.0 168.2,18.0 161.8,18.0\" fill=\"#94a3b8\"/><text x=\"301.0\" y=\"152.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"157.0\" y=\"18.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"165.0\" cy=\"135.0\" r=\"95.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"155.0\" y=\"151.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"268.0\" y=\"127.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"165.0\" y1=\"135.0\" x2=\"231.6\" y2=\"79.1\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"237.8,73.9 232.7,83.4 227.5,77.3\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"91.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><circle cx=\"237.8\" cy=\"73.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"247.8\" y=\"69.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"237.8\" y1=\"73.9\" x2=\"197.9\" y2=\"26.4\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"192.8,20.3 202.3,25.4 196.1,30.5\" fill=\"#16a34a\"/><text x=\"189.8\" y=\"21.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"237.8\" y1=\"73.9\" x2=\"207.5\" y2=\"99.3\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"201.4,104.5 206.5,95.0 211.6,101.1\" fill=\"#dc2626\"/><text x=\"228.3\" y=\"105.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"237.8,73.9 230.7,65.5 222.3,72.6 229.3,81.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "The multiple gives the proportion.",
+                  "work": "\\(|\\underset{\\sim}{a}|=\\pi^2|\\underset{\\sim}{r}|=5\\pi^2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The same direction would push the particle outwards. A factor \\(\\pi\\) is for the velocity's size. Perpendicular describes the velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "direction and proportionality",
+                  "note": "\\(\\underset{\\sim}{a}=-k\\underset{\\sim}{r}\\) with \\(k>0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "Same direction as the position vector, with magnitude \\(\\pi^2\\) times",
+                "Opposite direction to the position vector, with magnitude \\(\\pi\\) times",
+                "Perpendicular to the position vector, with magnitude \\(\\pi^2\\) times",
+                "Opposite direction to the position vector, with magnitude \\(\\pi^2\\) times"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "sydneygirls2020-ext2-q15bv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(v) Find the dot product of the velocity and acceleration vectors. What does this imply about the motion?",
+              "hint": "Multiply matching components and add.",
+              "steps": [
+                {
+                  "explain": "Multiply components.",
+                  "work": "\\(\\underset{\\sim}{v}\\cdot\\underset{\\sim}{a}=(-5\\pi\\sin\\pi t)(-5\\pi^2\\cos\\pi t)+(5\\pi\\cos\\pi t)(-5\\pi^2\\sin\\pi t)\\)"
+                },
+                {
+                  "explain": "The terms cancel.",
+                  "work": "\\(=25\\pi^3\\sin\\pi t\\cos\\pi t-25\\pi^3\\sin\\pi t\\cos\\pi t=0\\)"
+                },
+                {
+                  "explain": "So \\(\\underset{\\sim}{v}\\perp\\underset{\\sim}{a}\\): the acceleration changes only the direction.",
+                  "work": "\\(|\\underset{\\sim}{v}|=5\\pi\\ \\text{(constant)}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 265\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"135.0\" x2=\"298.6\" y2=\"135.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"305.0,135.0 297.0,138.2 297.0,131.8\" fill=\"#94a3b8\"/><line x1=\"165.0\" y1=\"255.0\" x2=\"165.0\" y2=\"16.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,10.0 168.2,18.0 161.8,18.0\" fill=\"#94a3b8\"/><text x=\"301.0\" y=\"152.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"157.0\" y=\"18.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"165.0\" cy=\"135.0\" r=\"95.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"155.0\" y=\"151.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"268.0\" y=\"127.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"165.0\" y1=\"135.0\" x2=\"231.6\" y2=\"79.1\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"237.8,73.9 232.7,83.4 227.5,77.3\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"91.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><circle cx=\"237.8\" cy=\"73.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"247.8\" y=\"69.9\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"237.8\" y1=\"73.9\" x2=\"197.9\" y2=\"26.4\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"192.8,20.3 202.3,25.4 196.1,30.5\" fill=\"#16a34a\"/><text x=\"189.8\" y=\"21.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"237.8\" y1=\"73.9\" x2=\"207.5\" y2=\"99.3\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"201.4,104.5 206.5,95.0 211.6,101.1\" fill=\"#dc2626\"/><text x=\"228.3\" y=\"105.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"237.8,73.9 230.7,65.5 222.3,72.6 229.3,81.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "This is uniform circular motion.",
+                  "work": "\\(\\text{Constant speed, centripetal acceleration.}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A zero dot product does not mean zero velocity: \\(|\\underset{\\sim}{v}|=5\\pi\\). The non-zero options add the two terms instead of subtracting."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "dot product",
+                  "note": "Zero dot product means perpendicular."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15bv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\): velocity is always perpendicular to acceleration, so the speed is constant",
+                "\\(0\\): the particle is momentarily at rest at every instant",
+                "\\(25\\pi^3\\): the speed is increasing",
+                "\\(-25\\pi^3\\): the speed is decreasing"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-ext2-q15bvi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(vi) The particle \\(P\\) is moving on a smooth table and is attached to a second particle \\(Q\\) hanging below the table by a light string, as shown in the diagram. Taking gravity as \\(g=10\\) m/s\\(^2\\), find the mass of the second particle \\(Q\\) that is needed to allow for the motion of the first particle \\(P\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"305 635 345 305\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"330.0,718.0 340.0,722.0 340.0,848.0 330.0,843.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"340.0,722.0 349.0,718.0 349.0,842.0 340.0,848.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"607.0,724.0 617.0,728.0 617.0,842.0 607.0,837.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"617.0,728.0 626.0,724.0 626.0,836.0 617.0,842.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"491.0,790.0 501.0,794.0 501.0,930.0 491.0,925.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"501.0,794.0 510.0,790.0 510.0,924.0 501.0,930.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"317.0,704.0 506.0,782.0 506.0,790.0 317.0,711.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"506.0,782.0 638.0,701.0 638.0,708.0 506.0,790.0\" fill=\"#374151\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"330.0,716.0 501.0,787.0 501.0,800.0 330.0,727.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"501.0,787.0 625.0,714.0 625.0,724.0 501.0,800.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"317.0,704.0 453.0,646.0 638.0,701.0 506.0,782.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><ellipse cx=\"473\" cy=\"706\" rx=\"80\" ry=\"38\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-dasharray=\"10 8\"/><line x1=\"474.0\" y1=\"706.0\" x2=\"474.0\" y2=\"786.0\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"9 7\"/><line x1=\"474.0\" y1=\"706.0\" x2=\"548.0\" y2=\"703.0\" stroke=\"#4b5563\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"474.0\" y1=\"800.0\" x2=\"473.0\" y2=\"822.0\" stroke=\"#4b5563\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"546.0,699.0 559.0,697.0 559.0,713.0 546.0,715.0\" fill=\"#fb8f67\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"546.0,699.0 551.0,694.0 564.0,693.0 559.0,697.0\" fill=\"#fdba9a\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"559.0,697.0 564.0,693.0 564.0,708.0 559.0,713.0\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"466.0,822.0 479.0,820.0 479.0,836.0 466.0,838.0\" fill=\"#fb8f67\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"466.0,822.0 471.0,817.0 484.0,816.0 479.0,820.0\" fill=\"#fdba9a\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"479.0,820.0 484.0,816.0 484.0,831.0 479.0,836.0\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"474.0\" cy=\"706.0\" r=\"4\" fill=\"#111827\"/><text x=\"575.0\" y=\"708.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"20\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"455.0\" y=\"835.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"20\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+              },
+              "hint": "The string tension supplies the centripetal force on \\(P\\) and also holds up \\(Q\\).",
+              "steps": [
+                {
+                  "explain": "The force on \\(P\\) needed for the circle is the tension.",
+                  "work": "\\(T=m_P|\\underset{\\sim}{a}|=3\\times5\\pi^2=15\\pi^2\\text{ N}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"305 635 345 305\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"330.0,718.0 340.0,722.0 340.0,848.0 330.0,843.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"340.0,722.0 349.0,718.0 349.0,842.0 340.0,848.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"607.0,724.0 617.0,728.0 617.0,842.0 607.0,837.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"617.0,728.0 626.0,724.0 626.0,836.0 617.0,842.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"491.0,790.0 501.0,794.0 501.0,930.0 491.0,925.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"501.0,794.0 510.0,790.0 510.0,924.0 501.0,930.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"317.0,704.0 506.0,782.0 506.0,790.0 317.0,711.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"506.0,782.0 638.0,701.0 638.0,708.0 506.0,790.0\" fill=\"#374151\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"330.0,716.0 501.0,787.0 501.0,800.0 330.0,727.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"501.0,787.0 625.0,714.0 625.0,724.0 501.0,800.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"317.0,704.0 453.0,646.0 638.0,701.0 506.0,782.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><ellipse cx=\"473\" cy=\"706\" rx=\"80\" ry=\"38\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"474.0\" y1=\"706.0\" x2=\"474.0\" y2=\"786.0\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"9 7\"/><line x1=\"474.0\" y1=\"706.0\" x2=\"548.0\" y2=\"703.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"474.0\" y1=\"800.0\" x2=\"473.0\" y2=\"822.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"546.0,699.0 559.0,697.0 559.0,713.0 546.0,715.0\" fill=\"#fb8f67\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"546.0,699.0 551.0,694.0 564.0,693.0 559.0,697.0\" fill=\"#fdba9a\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"559.0,697.0 564.0,693.0 564.0,708.0 559.0,713.0\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"466.0,822.0 479.0,820.0 479.0,836.0 466.0,838.0\" fill=\"#fb8f67\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"466.0,822.0 471.0,817.0 484.0,816.0 479.0,820.0\" fill=\"#fdba9a\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"479.0,820.0 484.0,816.0 484.0,831.0 479.0,836.0\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"474.0\" cy=\"706.0\" r=\"4\" fill=\"#111827\"/><text x=\"575.0\" y=\"708.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"20\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"455.0\" y=\"835.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"20\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><line x1=\"546.0\" y1=\"688.0\" x2=\"508.8\" y2=\"688.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"500.0,688.0 511.0,683.6 511.0,692.4\" fill=\"#dc2626\"/><text x=\"522.0\" y=\"678.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"489.0\" y1=\"818.0\" x2=\"489.0\" y2=\"804.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"489.0,796.0 493.0,806.0 485.0,806.0\" fill=\"#dc2626\"/><text x=\"500.0\" y=\"812.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"474.0\" y1=\"840.0\" x2=\"474.0\" y2=\"881.2\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"474.0,890.0 469.6,879.0 478.4,879.0\" fill=\"#16a34a\"/><text x=\"446.0\" y=\"880.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Mg</text></svg>"
+                  }
+                },
+                {
+                  "explain": "\\(Q\\) is at rest, so the tension balances its weight.",
+                  "work": "\\(T=m_Qg=10m_Q\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"305 635 345 305\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"330.0,718.0 340.0,722.0 340.0,848.0 330.0,843.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"340.0,722.0 349.0,718.0 349.0,842.0 340.0,848.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"607.0,724.0 617.0,728.0 617.0,842.0 607.0,837.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"617.0,728.0 626.0,724.0 626.0,836.0 617.0,842.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"491.0,790.0 501.0,794.0 501.0,930.0 491.0,925.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"501.0,794.0 510.0,790.0 510.0,924.0 501.0,930.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"317.0,704.0 506.0,782.0 506.0,790.0 317.0,711.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"506.0,782.0 638.0,701.0 638.0,708.0 506.0,790.0\" fill=\"#374151\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"330.0,716.0 501.0,787.0 501.0,800.0 330.0,727.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"501.0,787.0 625.0,714.0 625.0,724.0 501.0,800.0\" fill=\"#4b5563\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"317.0,704.0 453.0,646.0 638.0,701.0 506.0,782.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><ellipse cx=\"473\" cy=\"706\" rx=\"80\" ry=\"38\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-dasharray=\"10 8\"/><line x1=\"474.0\" y1=\"706.0\" x2=\"474.0\" y2=\"786.0\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"9 7\"/><line x1=\"474.0\" y1=\"706.0\" x2=\"548.0\" y2=\"703.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"474.0\" y1=\"800.0\" x2=\"473.0\" y2=\"822.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"546.0,699.0 559.0,697.0 559.0,713.0 546.0,715.0\" fill=\"#fb8f67\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"546.0,699.0 551.0,694.0 564.0,693.0 559.0,697.0\" fill=\"#fdba9a\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"559.0,697.0 564.0,693.0 564.0,708.0 559.0,713.0\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"466.0,822.0 479.0,820.0 479.0,836.0 466.0,838.0\" fill=\"#fb8f67\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"466.0,822.0 471.0,817.0 484.0,816.0 479.0,820.0\" fill=\"#fdba9a\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"479.0,820.0 484.0,816.0 484.0,831.0 479.0,836.0\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#1f2937\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"474.0\" cy=\"706.0\" r=\"4\" fill=\"#111827\"/><text x=\"575.0\" y=\"708.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"20\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"455.0\" y=\"835.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"20\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><line x1=\"546.0\" y1=\"688.0\" x2=\"508.8\" y2=\"688.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"500.0,688.0 511.0,683.6 511.0,692.4\" fill=\"#dc2626\"/><text x=\"522.0\" y=\"678.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"489.0\" y1=\"818.0\" x2=\"489.0\" y2=\"804.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"489.0,796.0 493.0,806.0 485.0,806.0\" fill=\"#dc2626\"/><text x=\"500.0\" y=\"812.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"474.0\" y1=\"840.0\" x2=\"474.0\" y2=\"881.2\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"474.0,890.0 469.6,879.0 478.4,879.0\" fill=\"#16a34a\"/><text x=\"446.0\" y=\"880.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"19\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Mg</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(10m_Q=15\\pi^2\\ \\Rightarrow\\ m_Q=\\dfrac{3\\pi^2}{2}\\approx14.8\\text{ kg}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{\\pi^2}{2}\\) forgets the mass 3 kg. \\(15\\pi^2\\) is the tension in newtons, not a mass. \\(\\dfrac{3\\pi}{2}\\) uses speed instead of acceleration."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mass of the second particle",
+                  "note": "\\(T=m_Pa=m_Qg\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "15bvi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi^2}{2}\\) kg",
+                "\\(\\dfrac{3\\pi^2}{2}\\) kg",
+                "\\(15\\pi^2\\) kg",
+                "\\(\\dfrac{3\\pi}{2}\\) kg"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 360,
+          "xp": 6,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "15b",
             "origin": "teacher"
           }
         }
@@ -8007,6 +8360,57 @@
           "answer": "Differentiate twice: \\(\\ddot{x}=-A\\omega_0^2\\cos(\\omega_0t+\\alpha)=-\\omega_0^2x\\). Compare with \\(\\ddot{x}=-\\dfrac{k}{m}x\\) from part (i), so \\(\\omega_0^2=\\dfrac{k}{m}\\) and \\(\\omega_0=\\sqrt{\\dfrac{k}{m}}\\) (taking \\(\\omega_0>0\\)).",
           "solution": "Differentiate twice: \\(\\ddot{x}=-A\\omega_0^2\\cos(\\omega_0t+\\alpha)=-\\omega_0^2x\\). Compare with \\(\\ddot{x}=-\\dfrac{k}{m}x\\) from part (i), so \\(\\omega_0^2=\\dfrac{k}{m}\\) and \\(\\omega_0=\\sqrt{\\dfrac{k}{m}}\\) (taking \\(\\omega_0>0\\)).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line so that its acceleration at any time is given by \\(\\ddot{x}=-4x\\). What is the period and amplitude given that initially \\(x=3\\) and \\(v=-6\\sqrt{3}\\)?",
+          "hint": "Compare with \\(\\ddot{x}=-n^2x\\) to get \\(n\\), then use \\(v^2=n^2(a^2-x^2)\\) at the initial instant.",
+          "steps": [
+            {
+              "explain": "This is simple harmonic motion about \\(x=0\\).",
+              "work": "\\(\\ddot{x}=-n^2x\\ \\Rightarrow\\ n^2=4,\\ n=2\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{2}=\\pi\\)"
+            },
+            {
+              "explain": "Use the velocity formula with the initial values.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)\n\\(\\left(-6\\sqrt3\\right)^2=4\\left(a^2-3^2\\right)\\)"
+            },
+            {
+              "explain": "Solve for the amplitude.",
+              "work": "\\(108=4(a^2-9)\\)\n\\(27=a^2-9\\)\n\\(a^2=36\\ \\Rightarrow\\ a=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use \\(T=\\dfrac{2\\pi}{n^2}\\).\nC takes the initial displacement 3 as the amplitude, but the particle is still moving there."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\ddot{x}=-4x",
+              "note": "Simple harmonic motion with \\(n=2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(T=\\dfrac{\\pi}{2}\\) and \\(a=3\\)",
+            "\\(T=\\dfrac{\\pi}{2}\\) and \\(a=6\\)",
+            "\\(T=\\pi\\) and \\(a=3\\)",
+            "\\(T=\\pi\\) and \\(a=6\\)"
+          ],
+          "answer": 3
         }
       ]
     },

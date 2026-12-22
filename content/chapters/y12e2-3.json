@@ -2756,6 +2756,107 @@
           "answer": "If \\(z_1,z_2,z_3\\) are the roots of (1) then the roots of (2) are \\(w_k=\\dfrac{z_k-q}{p}\\). Then \\(w_j-w_k=\\dfrac{z_j-z_k}{p}\\), so every side is divided by \\(|p|\\): equal sides stay equal and non-zero.",
           "solution": "If \\(z_1,z_2,z_3\\) are the roots of (1) then the roots of (2) are \\(w_k=\\dfrac{z_k-q}{p}\\). Then \\(w_j-w_k=\\dfrac{z_j-z_k}{p}\\), so every side is divided by \\(|p|\\): equal sides stay equal and non-zero.",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q12di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Explain why a cubic polynomial equation always has a real root.",
+              "hint": "Look at what happens to \\(P(x)\\) for very large positive and very large negative \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Let \\(P(x)=ax^3+bx^2+cx+d\\) with real coefficients and, say, \\(a>0\\).",
+                  "work": "\\(x\\to\\infty:\\ P(x)\\to\\infty;\\qquad x\\to-\\infty:\\ P(x)\\to-\\infty\\)"
+                },
+                {
+                  "explain": "A polynomial is continuous, so it takes every value between.",
+                  "work": "\\(\\text{so }P(x)\\text{ changes sign and equals }0\\text{ for some real }x\\)"
+                },
+                {
+                  "explain": "If \\(a<0\\) the two ends swap, with the same conclusion.",
+                  "work": "\\(\\text{Alternatively: non-real roots come in conjugate pairs, and }3\\text{ is odd.}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "real root",
+                  "note": "Use the end behaviour (or conjugate pairs); this needs real coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "answer": "For real coefficients, a cubic tends to \\(+\\infty\\) at one end and \\(-\\infty\\) at the other, and is continuous, so it crosses the axis at least once.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q12dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) The cubic equation \\(x^3+bx^2+cx+d=0\\) has a pure imaginary root. If the coefficients are real show that \\(d=bc\\) and \\(c>0\\).",
+              "hint": "Real coefficients mean the conjugate of the imaginary root is also a root. Use the sums and products of roots.",
+              "steps": [
+                {
+                  "explain": "Let the roots be \\(ki\\), \\(-ki\\) (conjugate) and \\(\\beta\\), with \\(k\\neq0\\) real.",
+                  "work": "\\(k\\neq0\\)"
+                },
+                {
+                  "explain": "Sum of roots.",
+                  "work": "\\(ki+(-ki)+\\beta=-b\\ \\Rightarrow\\ \\beta=-b\\)"
+                },
+                {
+                  "explain": "Sum of products in pairs.",
+                  "work": "\\((ki)(-ki)+\\beta(ki)+\\beta(-ki)=c\\ \\Rightarrow\\ k^2=c\\)"
+                },
+                {
+                  "explain": "So \\(c\\) is a non-zero square.",
+                  "work": "\\(c=k^2>0\\)"
+                },
+                {
+                  "explain": "Product of roots.",
+                  "work": "\\((ki)(-ki)\\beta=-d\\ \\Rightarrow\\ k^2\\beta=-d\\)\n\\(c(-b)=-d\\ \\Rightarrow\\ d=bc\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "pure imaginary root",
+                  "note": "Write it as \\(ki\\); then \\(-ki\\) is also a root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "Roots \\(ki,-ki,\\beta\\) give \\(\\beta=-b\\), \\(c=k^2>0\\) and \\(d=-k^2\\beta=bc\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7628,6 +7729,213 @@
           "answer": "When \\(\\tan5\\theta=0\\) the numerator is zero: \\(t(t^4-10t^2+5)=0\\). The solutions \\(\\theta=\\dfrac{\\pi}{5},\\dfrac{2\\pi}{5},\\dfrac{3\\pi}{5},\\dfrac{4\\pi}{5}\\) give four different non-zero values of \\(t\\), so they are the four roots of \\(t^4-10t^2+5=0\\). The product of the roots of \\(t^4+0t^3-10t^2+0t+5=0\\) is \\(\\dfrac{5}{1}=5\\).",
           "solution": "When \\(\\tan5\\theta=0\\) the numerator is zero: \\(t(t^4-10t^2+5)=0\\). The solutions \\(\\theta=\\dfrac{\\pi}{5},\\dfrac{2\\pi}{5},\\dfrac{3\\pi}{5},\\dfrac{4\\pi}{5}\\) give four different non-zero values of \\(t\\), so they are the four roots of \\(t^4-10t^2+5=0\\). The product of the roots of \\(t^4+0t^3-10t^2+0t+5=0\\) is \\(\\dfrac{5}{1}=5\\).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer all parts.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q13ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Given that \\(z=\\cos\\theta+i\\sin\\theta\\), show that \\(\\sin\\theta=\\dfrac{1}{2i}\\left(z-\\dfrac1z\\right)\\).",
+              "hint": "Find \\(\\dfrac1z\\) using de Moivre with power \\(-1\\), then subtract.",
+              "steps": [
+                {
+                  "explain": "Reciprocal of a unit complex number.",
+                  "work": "\\(\\dfrac1z=z^{-1}=\\cos(-\\theta)+i\\sin(-\\theta)=\\cos\\theta-i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Subtract: the cosines cancel.",
+                  "work": "\\(z-\\dfrac1z=2i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Divide by \\(2i\\).",
+                  "work": "\\(\\sin\\theta=\\dfrac{1}{2i}\\left(z-\\dfrac1z\\right)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Start from \\(z^{-1}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac1z=\\cos\\theta-i\\sin\\theta\\), so \\(z-\\dfrac1z=2i\\sin\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Express \\(\\sin^5\\theta\\) in terms of multiples of \\(\\theta\\).",
+              "hint": "Raise the identity of part (i) to the power 5, expand by the binomial theorem and pair terms \\(z^n-z^{-n}\\).",
+              "steps": [
+                {
+                  "explain": "From part (i).",
+                  "work": "\\(\\sin^5\\theta=\\dfrac{1}{(2i)^5}\\left(z-\\dfrac1z\\right)^5\\)"
+                },
+                {
+                  "explain": "Simplify the constant.",
+                  "work": "\\((2i)^5=32\\,i^5=32i\\)"
+                },
+                {
+                  "explain": "Binomial expansion with coefficients \\(1,5,10,10,5,1\\) and alternating signs.",
+                  "work": "\\(\\left(z-\\dfrac1z\\right)^5=z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
+                },
+                {
+                  "explain": "Group matching pairs.",
+                  "work": "\\(=\\left(z^5-z^{-5}\\right)-5\\left(z^3-z^{-3}\\right)+10\\left(z-z^{-1}\\right)\\)"
+                },
+                {
+                  "explain": "Use \\(z^n-z^{-n}=2i\\sin n\\theta\\).",
+                  "work": "\\(=2i\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\sin^5\\theta=\\dfrac{2i}{32i}\\left(\\dots\\right)=\\dfrac{1}{16}\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The first has the wrong sign in the middle term. The second uses \\(\\dfrac1{32}\\), forgetting the 2 from \\(2i\\sin n\\theta\\). The last uses cosines, which come from even powers."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "multiples of",
+                  "note": "The answer is a sum of \\(\\sin n\\theta\\) only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{16}\\left(\\sin5\\theta+5\\sin3\\theta+10\\sin\\theta\\right)\\)",
+                "\\(\\dfrac{1}{32}\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)\\)",
+                "\\(\\dfrac{1}{16}\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)\\)",
+                "\\(\\dfrac{1}{16}\\left(\\cos5\\theta-5\\cos3\\theta+10\\cos\\theta\\right)\\)"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "sydneygirls2020-ext2-q13ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence, find \\(\\displaystyle\\int\\sin^5\\theta\\,d\\theta\\).",
+              "hint": "Integrate each sine: \\(\\int\\sin n\\theta\\,d\\theta=-\\dfrac{\\cos n\\theta}{n}\\).",
+              "steps": [
+                {
+                  "explain": "Use part (ii).",
+                  "work": "\\(\\int\\sin^5\\theta\\,d\\theta=\\dfrac1{16}\\int\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)d\\theta\\)"
+                },
+                {
+                  "explain": "Integrate term by term.",
+                  "work": "\\(\\int\\sin5\\theta=-\\dfrac{\\cos5\\theta}{5},\\quad-5\\int\\sin3\\theta=+\\dfrac{5\\cos3\\theta}{3},\\quad10\\int\\sin\\theta=-10\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(=\\dfrac1{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+C\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The first has every sign reversed. The third multiplies by \\(n\\) instead of dividing. \\(\\dfrac{\\sin^6\\theta}{6}\\) ignores the chain rule."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the multiple-angle form from part (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{16}\\left(\\dfrac{\\cos5\\theta}{5}-\\dfrac{5\\cos3\\theta}{3}+10\\cos\\theta\\right)+C\\)",
+                "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+C\\)",
+                "\\(\\dfrac{1}{16}\\left(-5\\cos5\\theta+15\\cos3\\theta-10\\cos\\theta\\right)+C\\)",
+                "\\(\\dfrac{\\sin^6\\theta}{6}+C\\)"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneygirls2020-ext2-q14c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\(\\tan\\alpha,\\tan\\beta,\\tan\\gamma\\) are the roots of the equation \\(x^3-(a+1)x^2+(c-a)x-c=0\\), show that \\(\\alpha+\\beta+\\gamma=n\\pi+\\dfrac{\\pi}{4}\\), where \\(n\\) is an integer.",
+          "hint": "Expand \\(\\tan(\\alpha+\\beta+\\gamma)\\) and use sums and products of roots.",
+          "steps": [
+            {
+              "explain": "Sums and products of the roots, with \\(t_1=\\tan\\alpha\\) etc.",
+              "work": "\\(S_1=t_1+t_2+t_3=a+1\\)\n\\(S_2=t_1t_2+t_2t_3+t_3t_1=c-a\\)\n\\(S_3=t_1t_2t_3=c\\)"
+            },
+            {
+              "explain": "Compound angle formula applied twice.",
+              "work": "\\(\\tan(\\alpha+\\beta+\\gamma)=\\dfrac{\\tan(\\alpha+\\beta)+\\tan\\gamma}{1-\\tan(\\alpha+\\beta)\\tan\\gamma}=\\dfrac{S_1-S_3}{1-S_2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(=\\dfrac{a+1-c}{1-c+a}=1\\)"
+            },
+            {
+              "explain": "The general solution of \\(\\tan\\theta=1\\).",
+              "work": "\\(\\alpha+\\beta+\\gamma=n\\pi+\\dfrac{\\pi}{4}\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Note: this needs \\(1-c+a\\neq0\\), otherwise the expression is not defined.",
+              "work": "\\(1-S_2\\neq0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "roots",
+              "note": "Vieta gives \\(S_1,S_2,S_3\\) straight from the coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\tan(\\alpha+\\beta+\\gamma)=\\dfrac{S_1-S_3}{1-S_2}=\\dfrac{(a+1)-c}{1-(c-a)}=1\\).",
+          "manual": true
         }
       ]
     },
@@ -11323,6 +11631,165 @@
           "answer": "Take \\(z=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\) and \\(w=1\\). Then \\(z+w=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i=e^{\\frac{i\\pi}{3}}\\) and \\(\\dfrac{1}{z}+\\dfrac{1}{w}=e^{-\\frac{2i\\pi}{3}}+1=\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i=\\dfrac{1}{z+w}\\). In general any \\(z,w\\) with \\(z^2+zw+w^2=0\\) works.",
           "solution": "Take \\(z=-\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i\\) and \\(w=1\\). Then \\(z+w=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}i=e^{\\frac{i\\pi}{3}}\\) and \\(\\dfrac{1}{z}+\\dfrac{1}{w}=e^{-\\frac{2i\\pi}{3}}+1=\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i=\\dfrac{1}{z+w}\\). In general any \\(z,w\\) with \\(z^2+zw+w^2=0\\) works.",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The fifth roots of \\(1+\\sqrt{3}i\\) are:",
+          "hint": "Put \\(1+\\sqrt3 i\\) into modulus-argument form, remembering that the argument can have any multiple of \\(2\\pi\\) added. Then take the fifth root.",
+          "steps": [
+            {
+              "explain": "Modulus and argument.",
+              "work": "\\(|1+\\sqrt3 i|=\\sqrt{1+3}=2,\\qquad \\arg=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Include every possible argument.",
+              "work": "\\(z^5=2e^{\\left(\\frac{\\pi}{3}+2k\\pi\\right)i}\\)"
+            },
+            {
+              "explain": "Take the fifth root: root of the modulus, argument divided by 5.",
+              "work": "\\(z=\\sqrt[5]{2}\\,e^{\\frac{(6k+1)\\pi}{15}i},\\qquad k=-2,-1,0,1,2\\)"
+            },
+            {
+              "explain": "Substitute the five values of \\(k\\).",
+              "work": "\\(k=-2:\\ -\\dfrac{11\\pi}{15},\\quad k=-1:\\ -\\dfrac{\\pi}{3},\\quad k=0:\\ \\dfrac{\\pi}{15}\\)\n\\(k=1:\\ \\dfrac{7\\pi}{15},\\quad k=2:\\ \\dfrac{13\\pi}{15}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 285\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"140.0\" x2=\"293.6\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,140.0 292.0,143.2 292.0,136.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"270.0\" x2=\"160.0\" y2=\"16.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,10.0 163.2,18.0 156.8,18.0\" fill=\"#94a3b8\"/><text x=\"296.0\" y=\"157.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"160.0\" cy=\"140.0\" r=\"100.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"160.0\" y1=\"140.0\" x2=\"221.0\" y2=\"34.3\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"221.0\" cy=\"34.3\" r=\"4\" fill=\"#d97706\"/><text x=\"229.0\" y=\"34.3\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + √3 i</text><polyline points=\"188.0,140.0 188.0,139.0 187.9,138.0 187.8,137.1 187.7,136.1 187.6,135.1 187.4,134.2 187.2,133.2 186.9,132.3 186.6,131.3 186.3,130.4 186.0,129.5 185.6,128.6 185.2,127.7 184.7,126.9 184.2,126.0 183.7,125.2 183.2,124.3 182.7,123.5 182.1,122.8 181.4,122.0 180.8,121.3 180.1,120.5 179.5,119.9 178.7,119.2 178.0,118.6 177.2,117.9 176.5,117.3 175.7,116.8 174.8,116.3 174.0,115.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"197.1\" y=\"112.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"194.0\" y1=\"114.7\" x2=\"200.2\" y2=\"114.7\" stroke=\"#d97706\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"197.1\" y=\"125.9\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"160.0\" y1=\"140.0\" x2=\"257.8\" y2=\"119.2\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"257.8\" cy=\"119.2\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"282.3\" y=\"111.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"275.5\" y1=\"114.4\" x2=\"289.0\" y2=\"114.4\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"282.3\" y=\"126.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"160.0\" y1=\"140.0\" x2=\"170.5\" y2=\"40.5\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"170.5\" cy=\"40.5\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"173.1\" y=\"13.1\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7π</text><line x1=\"166.3\" y1=\"16.1\" x2=\"179.8\" y2=\"16.1\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"173.1\" y=\"28.3\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"160.0\" y1=\"140.0\" x2=\"68.6\" y2=\"99.3\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"68.6\" cy=\"99.3\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"45.8\" y=\"86.6\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13π</text><line x1=\"35.7\" y1=\"89.6\" x2=\"55.9\" y2=\"89.6\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"45.8\" y=\"101.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"160.0\" y1=\"140.0\" x2=\"93.1\" y2=\"214.3\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"93.1\" cy=\"214.3\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"63.3\" y=\"236.9\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"76.4\" y=\"230.3\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11π</text><line x1=\"66.3\" y1=\"233.3\" x2=\"86.4\" y2=\"233.3\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"76.4\" y=\"245.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"160.0\" y1=\"140.0\" x2=\"210.0\" y2=\"226.6\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"226.6\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"216.1\" y=\"252.3\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"222.5\" y=\"245.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"219.1\" y1=\"248.7\" x2=\"225.9\" y2=\"248.7\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"222.5\" y=\"260.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A uses argument 0 instead of \\(\\dfrac{\\pi}{3}\\) (these are the roots of \\(z^5=2\\)).\nB also forgets the fifth root of the modulus.\nC has arguments with the wrong sign (roots of \\(1-\\sqrt3 i\\))."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "fifth roots",
+              "note": "Five roots, equally spaced \\(\\dfrac{2\\pi}{5}\\) apart on a circle of radius \\(\\sqrt[5]{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt[5]{2}e^{-\\frac{4\\pi}{5}i},\\sqrt[5]{2}e^{-\\frac{2\\pi}{5}i},\\sqrt[5]{2},\\sqrt[5]{2}e^{\\frac{2\\pi}{5}i},\\sqrt[5]{2}e^{\\frac{4\\pi}{5}i}\\)",
+            "\\(2e^{-\\frac{4\\pi}{5}i},2e^{-\\frac{2\\pi}{5}i},2,2e^{\\frac{2\\pi}{5}i},2e^{\\frac{4\\pi}{5}i}\\)",
+            "\\(\\sqrt[5]{2}e^{-\\frac{13\\pi}{15}i},\\sqrt[5]{2}e^{-\\frac{7\\pi}{15}i},\\sqrt[5]{2}e^{-\\frac{\\pi}{15}i},\\sqrt[5]{2}e^{\\frac{\\pi}{3}i},\\sqrt[5]{2}e^{\\frac{11\\pi}{15}i}\\)",
+            "\\(\\sqrt[5]{2}e^{-\\frac{11\\pi}{15}i},\\sqrt[5]{2}e^{-\\frac{\\pi}{3}i},\\sqrt[5]{2}e^{\\frac{\\pi}{15}i},\\sqrt[5]{2}e^{\\frac{7\\pi}{15}i},\\sqrt[5]{2}e^{\\frac{13\\pi}{15}i}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneygirls2020-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "If \\(\\omega\\) is a complex root of the equation \\(z^3-1=0\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q11di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(1+\\omega+\\omega^2=0\\).",
+              "hint": "Factorise \\(z^3-1\\) as a difference of cubes.",
+              "steps": [
+                {
+                  "explain": "\\(\\omega\\) satisfies the equation.",
+                  "work": "\\(\\omega^3-1=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((\\omega-1)(\\omega^2+\\omega+1)=0\\)"
+                },
+                {
+                  "explain": "\\(\\omega\\) is complex (not real), so the first factor is not zero.",
+                  "work": "\\(\\omega\\neq1\\ \\Rightarrow\\ \\omega-1\\neq0\\)\n\\(\\therefore\\ 1+\\omega+\\omega^2=0\\)"
+                },
+                {
+                  "explain": "State the reason \\(\\omega\\neq1\\) explicitly in your answer; without it the division by \\(\\omega-1\\) is not justified.",
+                  "work": "\\(\\omega\\neq1\\quad(\\omega\\text{ is the complex, non-real root})\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use \\(\\omega^3=1\\) and \\(\\omega\\neq1\\), which lets you cancel the factor \\(\\omega-1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\omega^3=1\\) gives \\((\\omega-1)(\\omega^2+\\omega+1)=0\\). Since \\(\\omega\\neq1\\), \\(\\omega^2+\\omega+1=0\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q11dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Prove that \\((a+b)(a+\\omega b)(a+\\omega^2 b)=a^3+b^3\\).",
+              "hint": "Expand two brackets first, then use \\(\\omega^3=1\\) and part (i).",
+              "steps": [
+                {
+                  "explain": "Expand the first two brackets.",
+                  "work": "\\((a+b)(a+\\omega b)=a^2+\\omega ab+ab+\\omega b^2=a^2+(1+\\omega)ab+\\omega b^2\\)"
+                },
+                {
+                  "explain": "Simplify with part (i): \\(1+\\omega=-\\omega^2\\).",
+                  "work": "\\(=a^2-\\omega^2ab+\\omega b^2\\)"
+                },
+                {
+                  "explain": "Multiply by \\((a+\\omega^2 b)\\), term by term.",
+                  "work": "\\(a^3+\\omega^2a^2b-\\omega^2a^2b-\\omega^4ab^2+\\omega ab^2+\\omega^3b^3\\)"
+                },
+                {
+                  "explain": "Use \\(\\omega^3=1\\), so \\(\\omega^4=\\omega\\).",
+                  "work": "\\(=a^3+0\\cdot a^2b+(-\\omega+\\omega)ab^2+b^3\\)"
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "\\(\\therefore\\ (a+b)(a+\\omega b)(a+\\omega^2b)=a^3+b^3\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Work from the left side and reduce every power of \\(\\omega\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "answer": "Expanding and using \\(\\omega^3=1\\) and \\(1+\\omega+\\omega^2=0\\) leaves \\(a^3+b^3\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },

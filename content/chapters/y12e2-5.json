@@ -103,6 +103,116 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sydneygirls2020-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q16ai",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Show that \\(2\\sin\\theta\\displaystyle\\sum_{k=1}^{n}\\sin2k\\theta=\\cos\\theta-\\cos(2n+1)\\theta\\).",
+              "hint": "Turn each product into a difference of cosines and watch the terms cancel.",
+              "steps": [
+                {
+                  "explain": "Product to sum: \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\) with \\(A=2k\\theta\\), \\(B=\\theta\\).",
+                  "work": "\\(2\\sin\\theta\\sin2k\\theta=\\cos(2k-1)\\theta-\\cos(2k+1)\\theta\\)"
+                },
+                {
+                  "explain": "Write out the first few terms of the sum.",
+                  "work": "\\(k=1:\\ \\cos\\theta-\\cos3\\theta\\)\n\\(k=2:\\ \\cos3\\theta-\\cos5\\theta\\)\n\\(k=n:\\ \\cos(2n-1)\\theta-\\cos(2n+1)\\theta\\)"
+                },
+                {
+                  "explain": "Add: all the middle terms cancel (a telescoping sum).",
+                  "work": "\\(2\\sin\\theta\\sum_{k=1}^{n}\\sin2k\\theta=\\cos\\theta-\\cos(2n+1)\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Telescoping sum after product to sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "Use \\(2\\sin\\theta\\sin2k\\theta=\\cos(2k-1)\\theta-\\cos(2k+1)\\theta\\); the sum telescopes.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q16aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, evaluate in exact form, \\(2\\displaystyle\\sum_{k=1}^{302}\\sin\\dfrac{k\\pi}{6}\\cos\\dfrac{k\\pi}{6}\\).",
+              "hint": "Use \\(2\\sin A\\cos A=\\sin2A\\), then the result of part (i) with a suitable \\(\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Simplify each term with the double angle formula.",
+                  "work": "\\(2\\sin\\dfrac{k\\pi}{6}\\cos\\dfrac{k\\pi}{6}=\\sin\\dfrac{k\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Compare with \\(\\sin2k\\theta\\).",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{6},\\quad n=302\\)"
+                },
+                {
+                  "explain": "Apply part (i). Note \\(2\\sin\\dfrac{\\pi}{6}=1\\).",
+                  "work": "\\(\\sum_{k=1}^{302}\\sin\\dfrac{k\\pi}{3}=\\cos\\dfrac{\\pi}{6}-\\cos\\dfrac{605\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Reduce the large angle: subtract \\(50\\) full turns (\\(100\\pi\\)).",
+                  "work": "\\(\\dfrac{605\\pi}{6}-100\\pi=\\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{\\sqrt3}{2}-\\left(-\\dfrac{\\sqrt3}{2}\\right)=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0\\) would need a whole number of periods (300 terms), but there are 2 extra. \\(\\dfrac{\\sqrt3}{2}\\) is one term only. \\(2\\sqrt3\\) doubles again."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Match \\(\\sin2k\\theta\\) with \\(\\sin\\dfrac{k\\pi}{3}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\)",
+                "\\(\\dfrac{\\sqrt3}{2}\\)",
+                "\\(2\\sqrt3\\)",
+                "\\(\\sqrt3\\)"
+              ],
+              "answer": 3
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1047,6 +1157,174 @@
           ],
           "answer": 0,
           "solution": "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)"
+        },
+        {
+          "id": "sydneygirls2020-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(\\dfrac{1}{5+3\\cos x}\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write down the greatest and least values of the expression \\(\\dfrac{1}{5+3\\cos x}\\).",
+              "hint": "What are the largest and smallest values of \\(\\cos x\\)? A fraction is largest when its denominator is smallest.",
+              "steps": [
+                {
+                  "explain": "\\(\\cos x\\) lies between \\(-1\\) and \\(1\\).",
+                  "work": "\\(-1\\le\\cos x\\le1\\)"
+                },
+                {
+                  "explain": "So the denominator lies between 2 and 8.",
+                  "work": "\\(2\\le5+3\\cos x\\le8\\)"
+                },
+                {
+                  "explain": "Take reciprocals (all positive, so the order reverses).",
+                  "work": "\\(\\dfrac18\\le\\dfrac{1}{5+3\\cos x}\\le\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The first option gives the denominator values. The values \\(\\dfrac15\\) are what you get at \\(\\cos x=0\\), which is not an extreme."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "greatest and least values",
+                  "note": "Use \\(\\cos x=\\pm1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "greatest \\(8\\), least \\(2\\)",
+                "greatest \\(\\dfrac12\\), least \\(\\dfrac18\\)",
+                "greatest \\(\\dfrac15\\), least \\(\\dfrac18\\)",
+                "greatest \\(\\dfrac12\\), least \\(\\dfrac15\\)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "sydneygirls2020-ext2-q13bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that \\(\\dfrac{\\pi}{16}\\le\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\dfrac{\\pi}{4}\\).",
+              "hint": "Integrate the inequality from part (i) across the whole interval.",
+              "steps": [
+                {
+                  "explain": "From part (i), for every \\(x\\):",
+                  "work": "\\(\\dfrac18\\le\\dfrac{1}{5+3\\cos x}\\le\\dfrac12\\)"
+                },
+                {
+                  "explain": "Integrate all three over \\(\\left[0,\\dfrac{\\pi}{2}\\right]\\); the order is kept.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac18\\,dx\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac12\\,dx\\)"
+                },
+                {
+                  "explain": "The outer integrals are areas of rectangles of width \\(\\dfrac{\\pi}{2}\\).",
+                  "work": "\\(\\dfrac18\\times\\dfrac{\\pi}{2}=\\dfrac{\\pi}{16},\\qquad\\dfrac12\\times\\dfrac{\\pi}{2}=\\dfrac{\\pi}{4}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 205\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"55.0,170.0 290.6,170.0 290.6,40.0 55.0,40.0\" fill=\"#fef3c7\" fill-opacity=\"0.8\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\"/><polygon points=\"55.0,170.0 55.0,137.5 58.9,137.5 62.9,137.5 66.8,137.5 70.7,137.4 74.6,137.4 78.6,137.3 82.5,137.3 86.4,137.2 90.3,137.2 94.3,137.1 98.2,137.0 102.1,136.9 106.1,136.8 110.0,136.7 113.9,136.5 117.8,136.4 121.8,136.3 125.7,136.1 129.6,136.0 133.5,135.8 137.5,135.6 141.4,135.4 145.3,135.2 149.2,135.0 153.2,134.8 157.1,134.5 161.0,134.3 165.0,134.0 168.9,133.8 172.8,133.5 176.7,133.2 180.7,132.9 184.6,132.6 188.5,132.3 192.4,131.9 196.4,131.6 200.3,131.2 204.2,130.8 208.2,130.4 212.1,130.0 216.0,129.6 219.9,129.1 223.9,128.7 227.8,128.2 231.7,127.7 235.6,127.2 239.6,126.7 243.5,126.1 247.4,125.6 251.3,125.0 255.3,124.4 259.2,123.8 263.1,123.1 267.1,122.5 271.0,121.8 274.9,121.1 278.8,120.3 282.8,119.6 286.7,118.8 290.6,118.0 290.6,170.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"55.0,170.0 290.6,170.0 290.6,137.5 55.0,137.5\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"55.0,137.5 58.9,137.5 62.9,137.5 66.8,137.5 70.7,137.4 74.6,137.4 78.6,137.3 82.5,137.3 86.4,137.2 90.3,137.2 94.3,137.1 98.2,137.0 102.1,136.9 106.1,136.8 110.0,136.7 113.9,136.5 117.8,136.4 121.8,136.3 125.7,136.1 129.6,136.0 133.5,135.8 137.5,135.6 141.4,135.4 145.3,135.2 149.2,135.0 153.2,134.8 157.1,134.5 161.0,134.3 165.0,134.0 168.9,133.8 172.8,133.5 176.7,133.2 180.7,132.9 184.6,132.6 188.5,132.3 192.4,131.9 196.4,131.6 200.3,131.2 204.2,130.8 208.2,130.4 212.1,130.0 216.0,129.6 219.9,129.1 223.9,128.7 227.8,128.2 231.7,127.7 235.6,127.2 239.6,126.7 243.5,126.1 247.4,125.6 251.3,125.0 255.3,124.4 259.2,123.8 263.1,123.1 267.1,122.5 271.0,121.8 274.9,121.1 278.8,120.3 282.8,119.6 286.7,118.8 290.6,118.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"170.0\" x2=\"328.6\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"335.0,170.0 327.0,173.2 327.0,166.8\" fill=\"#94a3b8\"/><line x1=\"55.0\" y1=\"182.0\" x2=\"55.0\" y2=\"16.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"55.0,10.0 58.2,18.0 51.8,18.0\" fill=\"#94a3b8\"/><text x=\"329.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"47.0\" y=\"22.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"44.4\" y=\"36.9\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"40.7\" y1=\"40.1\" x2=\"48.0\" y2=\"40.1\" stroke=\"#d97706\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"44.4\" y=\"53.4\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"44.4\" y=\"131.3\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"40.7\" y1=\"134.6\" x2=\"48.0\" y2=\"134.6\" stroke=\"#16a34a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"44.4\" y=\"147.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"290.6\" y=\"181.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"287.0\" y1=\"185.1\" x2=\"294.3\" y2=\"185.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"290.6\" y=\"198.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"270.0\" y=\"27.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area =</text><text x=\"276.6\" y=\"19.9\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"273.0\" y1=\"23.1\" x2=\"280.3\" y2=\"23.1\" stroke=\"#d97706\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"276.6\" y=\"36.4\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"173.9\" y=\"158.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area =</text><text x=\"182.5\" y=\"152.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"176.9\" y1=\"155.0\" x2=\"188.1\" y2=\"155.0\" stroke=\"#16a34a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"182.5\" y=\"165.2\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "\\(\\therefore\\ \\dfrac{\\pi}{16}\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\dfrac{\\pi}{4}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Bound the integrand, then integrate the bounds."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "answer": "Integrate \\(\\dfrac18\\le\\dfrac{1}{5+3\\cos x}\\le\\dfrac12\\) from \\(0\\) to \\(\\dfrac{\\pi}{2}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q13biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Use the \\(t\\)-formulae to evaluate, correct to 3 decimal places, \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\).",
+              "hint": "Let \\(t=\\tan\\dfrac x2\\), and change \\(dx\\), \\(\\cos x\\) and the limits. Keep radians.",
+              "steps": [
+                {
+                  "explain": "The substitutions.",
+                  "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(x=0\\Rightarrow t=0,\\qquad x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
+                },
+                {
+                  "explain": "Substitute and clear the small denominators.",
+                  "work": "\\(\\int_0^1\\dfrac{2\\,dt}{5(1+t^2)+3(1-t^2)}=\\int_0^1\\dfrac{2\\,dt}{8+2t^2}=\\int_0^1\\dfrac{dt}{4+t^2}\\)"
+                },
+                {
+                  "explain": "Inverse tangent integral.",
+                  "work": "\\(=\\left[\\dfrac12\\tan^{-1}\\dfrac t2\\right]_0^1=\\dfrac12\\tan^{-1}\\dfrac12\\)"
+                },
+                {
+                  "explain": "Evaluate in radians.",
+                  "work": "\\(\\approx0.232\\)"
+                },
+                {
+                  "explain": "Check it lies in the range of part (ii).",
+                  "work": "\\(\\dfrac{\\pi}{16}\\approx0.196\\le0.232\\le0.785\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0.464\\) forgets the factor \\(\\dfrac12\\). \\(0.393\\) is \\(\\dfrac{\\pi}{8}\\) from using \\(\\tan^{-1}1\\). \\(13.283\\) uses degrees."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "t",
+                  "note": "\\(t=\\tan\\dfrac x2\\) turns it into a \\(\\tan^{-1}\\) integral."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.464\\)",
+                "\\(0.393\\)",
+                "\\(13.283\\)",
+                "\\(0.232\\)"
+              ],
+              "answer": 3
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },

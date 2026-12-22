@@ -2560,6 +2560,52 @@
           ],
           "answer": 0,
           "solution": "False. For example, if \\(x=2\\) then \\(y^2=2-4=-2\\), which has no real solution for \\(y\\)."
+        },
+        {
+          "id": "sydneygirls2020-ext2-q4",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Which of the following statements is false for real values of \\(x\\) and \\(y\\)?\n\n(A) \\(\\forall x,\\forall y:\\ x^2>y+1\\).\n\n(B) \\(\\forall x,\\exists y:\\ x^2<y+1\\).\n\n(C) \\(\\exists x,\\forall y:\\ x^2>y+1\\).\n\n(D) \\(\\exists x,\\exists y:\\ x^2<y+1\\).",
+          "hint": "Read the quantifiers in order. To disprove a 'for all' statement find one counterexample. To disprove a 'there exists' statement show that no value can work.",
+          "steps": [
+            {
+              "explain": "(A) says the inequality holds for every pair. One counterexample is enough.",
+              "work": "\\(x=0,\\ y=0:\\quad 0>1\\ \\text{is false}\\)\n\\(\\therefore\\ (A)\\ \\text{is false}\\)"
+            },
+            {
+              "explain": "(B) says that for each \\(x\\) we may choose a suitable \\(y\\). Choose \\(y\\) large, depending on \\(x\\).",
+              "work": "\\(\\text{take }y=x^2:\\quad x^2<x^2+1\\ \\text{is true for every }x\\)\n\\(\\therefore\\ (B)\\ \\text{is true}\\)"
+            },
+            {
+              "explain": "(C) says one special \\(x\\) beats every \\(y\\). Whatever \\(x\\) is chosen, \\(y\\) can be made bigger.",
+              "work": "\\(\\text{take }y=x^2:\\quad x^2>x^2+1\\ \\text{is false}\\)\n\\(\\therefore\\ \\text{no such }x\\text{ exists, so }(C)\\ \\text{is false}\\)"
+            },
+            {
+              "explain": "(D) only needs one pair.",
+              "work": "\\(x=0,\\ y=0:\\quad 0<1\\ \\checkmark\\qquad\\therefore\\ (D)\\ \\text{is true}\\)"
+            },
+            {
+              "explain": "Conclusion. The paper's marking sheet notes that both A and C are correct answers to this question.",
+              "work": "\\(\\text{False statements: (A) and (C).}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "false",
+              "note": "A universal statement fails with one counterexample; an existence statement fails only if nothing works."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "answer": "Both (A) and (C) are false (the marking sheet accepts either). (B) and (D) are true.",
+          "manual": true
         }
       ]
     },
@@ -4260,6 +4306,111 @@
           "answer": "Since \\(a\\) is a multiple of 6 and \\(b\\) is a multiple of 4, write \\(a=6n\\) and \\(b=4k\\) for natural numbers \\(n\\) and \\(k\\). Then \\(2a+3b=2(6n)+3(4k)=12n+12k=12(n+k)\\). Since \\(n+k\\) is a natural number, \\(2a+3b\\) is a multiple of 12.",
           "solution": "Since \\(a\\) is a multiple of 6 and \\(b\\) is a multiple of 4, write \\(a=6n\\) and \\(b=4k\\) for natural numbers \\(n\\) and \\(k\\). Then \\(2a+3b=2(6n)+3(4k)=12n+12k=12(n+k)\\). Since \\(n+k\\) is a natural number, \\(2a+3b\\) is a multiple of 12.",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Numbers such as 6 and 28 are known as perfect numbers because they are equal to the sum of their factors, excluding the number itself.\n\nA conjecture has been proposed that: if \\(p\\) is a perfect number then any multiple of \\(p\\) is also a perfect number.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Use a counterexample to disprove this conjecture.",
+              "hint": "Take the smallest perfect number and one of its multiples, then add the factors.",
+              "steps": [
+                {
+                  "explain": "6 is perfect.",
+                  "work": "\\(1+2+3=6\\)"
+                },
+                {
+                  "explain": "12 is a multiple of 6.",
+                  "work": "\\(\\text{factors of }12\\text{ excluding }12:\\ 1,2,3,4,6\\)"
+                },
+                {
+                  "explain": "Add them.",
+                  "work": "\\(1+2+3+4+6=16\\neq12\\)"
+                },
+                {
+                  "explain": "So 12 is not perfect, which disproves the conjecture.",
+                  "work": "\\(\\therefore\\ \\text{the conjecture is false}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "counterexample",
+                  "note": "One case where the hypothesis is true and the conclusion false is enough."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "6 is perfect but its multiple 12 is not: \\(1+2+3+4+6=16\\neq12\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q13aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Prove that: if \\(p\\) is a perfect number then no multiple of \\(p\\) is a perfect number.",
+              "hint": "Scale every proper factor of \\(p\\) by \\(k\\), then notice that 1 is also a factor of \\(kp\\).",
+              "steps": [
+                {
+                  "explain": "Let the proper factors of \\(p\\) be \\(f_1,f_2,\\dots,f_n\\). Perfect means their sum is \\(p\\).",
+                  "work": "\\(f_1+f_2+\\dots+f_n=p\\)"
+                },
+                {
+                  "explain": "Take a multiple \\(kp\\) with \\(k\\ge2\\) (with \\(k=1\\) it is \\(p\\) itself).",
+                  "work": "\\(\\text{Each }kf_i\\text{ divides }kp\\text{ and }kf_i<kp\\)"
+                },
+                {
+                  "explain": "Add these factors.",
+                  "work": "\\(kf_1+kf_2+\\dots+kf_n=k(f_1+\\dots+f_n)=kp\\)"
+                },
+                {
+                  "explain": "But \\(1\\) is also a proper factor of \\(kp\\), and it is not one of the \\(kf_i\\) because every \\(kf_i\\ge k\\ge2\\).",
+                  "work": "\\(\\text{sum of proper factors of }kp\\ge1+kp\\)"
+                },
+                {
+                  "explain": "So the sum is more than \\(kp\\).",
+                  "work": "\\(1+kp>kp\\ \\Rightarrow\\ kp\\text{ is not perfect}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "no multiple",
+                  "note": "The proof is for every multiple \\(kp\\) with \\(k\\ge2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "For \\(k\\ge2\\) the numbers \\(1,kf_1,\\dots,kf_n\\) are distinct proper factors of \\(kp\\) and their sum is \\(1+kp>kp\\), so \\(kp\\) is not perfect.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9834,6 +9985,145 @@
           "answer": "Let \\(S=a+b+c\\). Then \\(\\dfrac{a}{b+c}=\\dfrac{S}{b+c}-1\\) etc., so the sum is \\(S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)-3\\). Apply (i) to the three positive numbers \\(b+c,\\ c+a,\\ a+b\\) (their sum is \\(2S\\)): \\(2S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge9\\). So the sum is at least \\(\\dfrac{9}{2}-3=\\dfrac{3}{2}\\).",
           "solution": "Let \\(S=a+b+c\\). Then \\(\\dfrac{a}{b+c}=\\dfrac{S}{b+c}-1\\) etc., so the sum is \\(S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)-3\\). Apply (i) to the three positive numbers \\(b+c,\\ c+a,\\ a+b\\) (their sum is \\(2S\\)): \\(2S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge9\\). So the sum is at least \\(\\dfrac{9}{2}-3=\\dfrac{3}{2}\\).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Given that \\(x\\), \\(y\\) and \\(z\\) are positive real numbers.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-ext2-q16bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Prove that \\(2\\sqrt{xy}\\le x+y\\).",
+              "hint": "Start from a square, which is never negative.",
+              "steps": [
+                {
+                  "explain": "A square is never negative.",
+                  "work": "\\(\\left(\\sqrt x-\\sqrt y\\right)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(2\\sqrt{xy}\\le x+y\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Use \\((\\sqrt x-\\sqrt y)^2\\ge0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "\\((\\sqrt x-\\sqrt y)^2\\ge0\\) gives \\(x+y\\ge2\\sqrt{xy}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q16bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, conclude that \\(8xyz\\le(x+y)(x+z)(y+z)\\).",
+              "hint": "Write the inequality of part (i) for each pair and multiply.",
+              "steps": [
+                {
+                  "explain": "Part (i) for the three pairs.",
+                  "work": "\\(2\\sqrt{xy}\\le x+y\\)\n\\(2\\sqrt{xz}\\le x+z\\)\n\\(2\\sqrt{yz}\\le y+z\\)"
+                },
+                {
+                  "explain": "All sides are positive, so multiply them.",
+                  "work": "\\(8\\sqrt{x^2y^2z^2}\\le(x+y)(x+z)(y+z)\\)"
+                },
+                {
+                  "explain": "Simplify the root (all positive).",
+                  "work": "\\(8xyz\\le(x+y)(x+z)(y+z)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Apply part (i) three times."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "Multiply the three AM–GM inequalities.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2020-ext2-q16biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Let \\(a\\), \\(b\\) and \\(c\\) be the sides of a triangle. Show that \\((a+b-c)(a-b+c)(-a+b+c)\\le abc\\).",
+              "hint": "Choose \\(x\\), \\(y\\), \\(z\\) so that \\(x+y=a\\), \\(x+z=b\\) and \\(y+z=c\\).",
+              "steps": [
+                {
+                  "explain": "Choose",
+                  "work": "\\(x=\\dfrac{a+b-c}{2},\\quad y=\\dfrac{a-b+c}{2},\\quad z=\\dfrac{-a+b+c}{2}\\)"
+                },
+                {
+                  "explain": "By the triangle inequality each is positive.",
+                  "work": "\\(a+b>c,\\ \\ a+c>b,\\ \\ b+c>a\\)"
+                },
+                {
+                  "explain": "Add in pairs.",
+                  "work": "\\(x+y=a,\\qquad x+z=b,\\qquad y+z=c\\)"
+                },
+                {
+                  "explain": "Substitute into part (ii).",
+                  "work": "\\(8xyz\\le abc\\)"
+                },
+                {
+                  "explain": "Since \\(8xyz=(a+b-c)(a-b+c)(-a+b+c)\\):",
+                  "work": "\\((a+b-c)(a-b+c)(-a+b+c)\\le abc\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sides of a triangle",
+                  "note": "This makes \\(x,y,z\\) positive."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(x=\\dfrac{a+b-c}{2}\\), \\(y=\\dfrac{a-b+c}{2}\\), \\(z=\\dfrac{-a+b+c}{2}\\) in part (ii).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13168,6 +13458,64 @@
           ],
           "answer": "We prove the stronger statement that the single uncovered square can be anywhere on the board. Base case: \\(n=1\\) (a \\(2\\times2\\) board: one triomino covers three squares). Inductive step: cut the \\(2^{k+1}\\) board into four \\(2^k\\times2^k\\) quadrants, put one triomino in the centre covering a square of each of the three quadrants that do not contain the uncovered square, and then use the assumption on each quadrant.",
           "solution": "We prove the stronger statement that the single uncovered square can be anywhere on the board. Base case: \\(n=1\\) (a \\(2\\times2\\) board: one triomino covers three squares). Inductive step: cut the \\(2^{k+1}\\) board into four \\(2^k\\times2^k\\) quadrants, put one triomino in the centre covering a square of each of the three quadrants that do not contain the uncovered square, and then use the assumption on each quadrant.",
+          "manual": true
+        },
+        {
+          "id": "sydneygirls2020-ext2-q14b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use mathematical induction to prove that the following is true for every integer \\(n\\ge2\\),\n\\(\\dfrac12+\\dfrac23+\\dots+\\dfrac{n}{n+1}<\\dfrac{n^2}{n+1}\\).",
+          "hint": "Check \\(n=2\\), assume for \\(n=k\\), add the next term to both sides and compare with \\(\\dfrac{(k+1)^2}{k+2}\\).",
+          "steps": [
+            {
+              "explain": "Base case \\(n=2\\).",
+              "work": "\\(\\text{LHS}=\\dfrac12+\\dfrac23=\\dfrac76,\\quad\\text{RHS}=\\dfrac43=\\dfrac86\\)\n\\(\\dfrac76<\\dfrac86\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(\\dfrac12+\\dots+\\dfrac{k}{k+1}<\\dfrac{k^2}{k+1}\\)"
+            },
+            {
+              "explain": "We must prove the statement for \\(n=k+1\\).",
+              "work": "\\(\\dfrac12+\\dots+\\dfrac{k+1}{k+2}<\\dfrac{(k+1)^2}{k+2}\\)"
+            },
+            {
+              "explain": "Use the assumption on the left side.",
+              "work": "\\(\\text{LHS}<\\dfrac{k^2}{k+1}+\\dfrac{k+1}{k+2}\\)"
+            },
+            {
+              "explain": "Put over one denominator.",
+              "work": "\\(=\\dfrac{k^2(k+2)+(k+1)^2}{(k+1)(k+2)}=\\dfrac{k^3+3k^2+2k+1}{(k+1)(k+2)}\\)"
+            },
+            {
+              "explain": "The target over the same denominator.",
+              "work": "\\(\\dfrac{(k+1)^2}{k+2}=\\dfrac{(k+1)^3}{(k+1)(k+2)}=\\dfrac{k^3+3k^2+3k+1}{(k+1)(k+2)}\\)"
+            },
+            {
+              "explain": "Compare: the target is bigger by \\(k\\) in the numerator.",
+              "work": "\\(k^3+3k^2+2k+1<k^3+3k^2+3k+1\\quad(k\\ge2)\\)\n\\(\\therefore\\ \\text{LHS}<\\dfrac{(k+1)^2}{k+2}\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "\\(\\text{True for }n=2,\\text{ and true for }k\\Rightarrow\\text{true for }k+1.\\ \\text{By induction, true for all }n\\ge2.\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Base case is \\(n=2\\), not \\(n=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "answer": "Base \\(n=2\\): \\(\\dfrac76<\\dfrac43\\). Step: \\(\\dfrac{k^2}{k+1}+\\dfrac{k+1}{k+2}<\\dfrac{(k+1)^2}{k+2}\\).",
           "manual": true
         }
       ]
