@@ -1,7 +1,6 @@
-import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle, Video } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, PenLine, Zap, Calculator, Award } from 'lucide-react';
 import { meetLinkOf } from '../utils/meetLink';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
@@ -25,7 +24,6 @@ import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
 import { upcomingExams, formatExamDate, formatExamTime } from '../utils/examCountdown';
 import { keyDatesFor } from '../utils/nswKeyDates';
-import TestScoresChart from './TestScoresChart';
 import { formatDay } from '../utils/examDates';
 import { seedLeaderboardFromExistingData } from '../services/leaderboardService';
 import JourneyMapSnapshot from './JourneyMapSnapshot';
@@ -40,13 +38,19 @@ import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
 import { requestContinueStudy, requestOpenTopic, loadLastStudy, continueCaption, openedSinceLesson } from '../utils/lastStudy';
 import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
 import { requestPlanStart } from '../utils/planStart';
-import DailyBingoCard from './DailyBingoCard';
-import TodayChecklist from './TodayChecklist';
+import StudentHome from './StudentHome';
 
-// 카드에 마우스를 올리면 살짝 떠오르는 hover 효과 (Journey Map 카드와 동일한 느낌).
-const liftHover = {
-  onMouseEnter: (e) => { e.currentTarget.style.transform = 'translateY(-3px)'; },
-  onMouseLeave: (e) => { e.currentTarget.style.transform = ''; },
+// "Fri 4:30 pm" within a week, else "Fri 15 Jan, 4:30 pm".
+const lessonWhen = ({ date, startTime }) => {
+  const day = new Date(`${date}T12:00:00`);
+  if (Number.isNaN(day.getTime())) return [date, startTime].filter(Boolean).join(' ');
+  const [h, m] = String(startTime || '').split(':').map(Number);
+  const time = Number.isFinite(h) && Number.isFinite(m) && !/[ap]m/i.test(startTime) ? `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}` : (startTime || '');
+  const today = new Date(); today.setHours(12, 0, 0, 0);
+  const away = Math.round((day - today) / 86400000);
+  if (away === 0) return `Today ${time}`;
+  if (away < 7) return `${day.toLocaleDateString('en-AU', { weekday: 'short' })} ${time}`;
+  return `${day.toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short' })}, ${time}`;
 };
 
 // Mon→Sun of the current week: [{ day, dateStr, isToday }].
@@ -552,16 +556,27 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     setActiveTab?.('Curriculum');
   };
 
-  // The whole Next Lesson card opens "this lesson": the topic opened since the last lesson, else the one after the last covered.
-  const studentLessonLink = !isAdmin && Boolean(setActiveTab);
+  // The Next lesson card opens "this lesson": the topic opened since the last lesson, else the one after the last covered.
   const goThisLesson = (e) => (!openedTopic && lastLessonTopicIds.length ? openLessonTopic('next')(e) : goContinueStudying(e));
 
-  const getGreeting = () => {
-    const hour = new Date().getHours();
-    if (hour < 12) return "Good morning";
-    if (hour < 18) return "Good afternoon";
-    return "Good evening";
-  };
+  // Every upcoming exam (term exam, per-subject study exams) and NSW test date within 90 days, soonest first.
+  const homeExams = isAdmin ? [] : [
+    ...(nextTermExam ? [{ key: 'term-exam', title: `${nextTermExam.label} exam`, date: '', dday: nextTermExam.dday, onClick: () => setActiveTab('ExamPrep') }] : []),
+    ...upcomingExams(profile?.studySubjectExamDates).map((next) => ({
+      key: `subject-${next.subject}`,
+      title: `${normalizeSubjectLabel(next.subject)} exam`,
+      date: `${formatExamDate(next.entry)}${next.entry.time ? `, ${formatExamTime(next.entry)}` : ''}`,
+      dday: next.dday,
+      onClick: () => setActiveTab('StudyTimer'),
+    })),
+    ...(profile ? keyDatesFor(profile) : []).filter((e) => e.daysLeft >= 0 && e.daysLeft <= 90).slice(0, 3).map((e) => ({
+      key: e.key,
+      title: e.title,
+      date: e.end === e.start ? formatDay(e.start) : `${formatDay(e.start, { day: 'numeric', month: 'short' })} – ${formatDay(e.end)}`,
+      dday: e.daysLeft,
+      onClick: () => setActiveTab('Schedule'),
+    })),
+  ].sort((a, b) => a.dday - b.dday);
 
   return (
     <>
@@ -572,298 +587,34 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         className="app-page"
       >
         {!isAdmin && (
-          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '16px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
-            <span aria-hidden="true" style={{ width: isMobile ? 46 : 68, height: isMobile ? 46 : 68, overflow: 'hidden', borderRadius: isMobile ? '14px' : '18px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
-              <Face hero={profile?.avatar} />
-            </span>
-            <div style={{ minWidth: 0 }}>
-              <div style={{ fontSize: isMobile ? '0.65rem' : '0.85rem', fontWeight: 700, letterSpacing: isMobile ? '0.08em' : '0.14em', textTransform: 'uppercase', color: '#475569', whiteSpace: 'nowrap' }}>{getGreeting()}</div>
-              <h1 style={{ fontFamily: "'Poppins', sans-serif", fontSize: isMobile ? '1.5rem' : '2.6rem', fontWeight: 900, margin: '2px 0 0', lineHeight: 1.1, color: '#0f172a', letterSpacing: '-0.02em', overflowWrap: 'anywhere' }}>
-                {userName}
-              </h1>
+          <StudentHome
+            uid={user?.uid}
+            profile={profile}
+            name={userName}
+            streak={practiceStreak}
+            plan={todayPlan}
+            week={weekPractice}
+            lesson={{
+              when: nextLesson ? lessonWhen(nextLesson) : '',
+              subject: nextLesson ? normalizeSubjectLabel(nextLesson.subject) : '',
+              caption: thisLessonCaption,
+              joinLink,
+              onClick: goThisLesson,
+            }}
+            exams={homeExams}
+            feedback={Number(profile?.unreadFeedbackCount) || 0}
+            studyRoomOn={studyRoomOn}
+            setActiveTab={setActiveTab}
+            showToast={showToast}
+            compact={isMobile}
+          >
+            <div id="sapere-study-room">
+              <OnlineStudySessionCard onConfig={(c) => setStudyRoomOn(Boolean(c?.enabled && c?.zoomLink))} />
             </div>
-            <div style={{ marginLeft: 'auto', display: 'flex', gap: isMobile ? 6 : 14, flexDirection: 'row', flexWrap: 'nowrap', justifyContent: 'flex-end' }}>
-              <div title="Consecutive days of Daily Practice" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: isMobile ? '6px 10px' : '12px 22px', borderRadius: 999, background: '#fff7ed', border: '2px solid #fdba74' }}>
-                <span style={{ fontSize: isMobile ? '1.3rem' : '1.7rem', lineHeight: 1 }} aria-hidden="true">🔥</span>
-                <div>
-                  <div style={{ fontWeight: 900, fontSize: isMobile ? '0.9rem' : '1.5rem', lineHeight: 1, color: '#c2410c' }}>
-                    {isMobile ? practiceStreak : (practiceStreak > 0 ? `${practiceStreak} day${practiceStreak === 1 ? '' : 's'}` : 'Start today')}
-                  </div>
-                  <div style={{ display: isMobile ? 'none' : 'block', fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.1em', color: '#c2410c' }}>STREAK</div>
-                </div>
-              </div>
-              <div title="Total XP" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: isMobile ? '6px 10px' : '12px 22px', borderRadius: 999, background: '#fffbeb', border: '2px solid #fcd34d' }}>
-                <span style={{ fontSize: isMobile ? '1.3rem' : '1.7rem', lineHeight: 1 }} aria-hidden="true">⭐</span>
-                <div>
-                  <div style={{ fontWeight: 900, fontSize: isMobile ? '0.9rem' : '1.5rem', lineHeight: 1, color: '#92400e' }}>{(Number(profile?.totalXP) || 0).toLocaleString()}</div>
-                  <div style={{ display: isMobile ? 'none' : 'block', fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.1em', color: '#92400e' }}>XP</div>
-                </div>
-              </div>
-            </div>
-          </header>
+            <JourneyMapSnapshot profile={profile} onClick={onOpenJourneyMap} />
+            {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
+          </StudentHome>
         )}
-        {!isAdmin && (
-          <div className="student-hero-container dash-split has-todo" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
-            {/* Must-do checklist on the left, Bingo in the centre, everything else on the right (one screen). */}
-            <TodayChecklist uid={user?.uid} planItems={todayPlan} />
-            <div className="dash-split__main">
-              <DailyBingoCard uid={user?.uid} profile={profile} planItems={todayPlan} studyRoomOn={studyRoomOn} setActiveTab={setActiveTab} showToast={showToast} compact={isMobile} />
-            </div>
-            <div className="dash-split__side" style={{ display: 'grid', gap: isMobile ? '16px' : '18px', alignItems: 'start', padding: 0 }}>
-              <div id="sapere-study-room" className="dash-split__room">
-                <OnlineStudySessionCard onConfig={(c) => setStudyRoomOn(Boolean(c?.enabled && c?.zoomLink))} />
-              </div>
-              {/* Journey Map snapshot */}
-              <JourneyMapSnapshot
-                profile={profile}
-                onClick={onOpenJourneyMap}
-              />
-              {/* Daily Calculation 메달 진열장 (Auto Mode) */}
-              {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
-              {/* Journey Map / Next Lesson / Daily Practice share SIDE_CARD_H (156px) */}
-              <div
-                // With a Join button inside, the card must not move on hover/press: taps on the link were lost.
-                data-press={joinLink ? undefined : true}
-                {...(joinLink ? {} : liftHover)}
-                onClick={studentLessonLink ? goThisLesson : () => nextLesson && setSelectedViewSession(nextLesson)}
-                role={studentLessonLink && !joinLink ? 'button' : undefined}
-                tabIndex={studentLessonLink ? 0 : undefined}
-                aria-label={studentLessonLink ? (thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum') : undefined}
-                onKeyDown={studentLessonLink ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goThisLesson(e); } } : undefined}
-                style={{
-                  flex: '0 0 auto',
-                  height: joinLink ? 'auto' : 156,
-                  minHeight: 156,
-                  maxHeight: joinLink ? 'none' : 156,
-                  boxSizing: 'border-box',
-                  background: 'linear-gradient(135deg, #6366f1, #8b5cf6)',
-                  borderRadius: '28px',
-                  padding: '16px 24px',
-                  color: 'white',
-                  boxShadow: '0 15px 35px rgba(99,102,241,0.25)',
-                  position: 'relative',
-                  overflow: 'hidden',
-                  cursor: nextLesson || studentLessonLink ? 'pointer' : 'default',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'center',
-                  transition: 'transform 0.2s, box-shadow 0.2s',
-                }}
-              >
-                <div style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.12 }}><Calendar size={120} /></div>
-                <label style={{ display: 'block', fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.7)', marginBottom: '4px' }}>Next Lesson</label>
-                {nextLesson ? (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
-                    <h4 style={{ margin: 0, fontSize: '1.4rem', fontWeight: 900, color: 'white' }}>{normalizeSubjectLabel(nextLesson.subject)}</h4>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}><Clock size={16} />{nextLesson.date} @ {nextLesson.startTime}</div>
-                  </div>
-                ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
-                {joinLink && (
-                  <a
-                    href={joinLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(e) => e.stopPropagation()}
-                    onKeyDown={(e) => e.stopPropagation()}
-                    style={{ position: 'relative', zIndex: 1, marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, borderRadius: 16, background: '#059669', color: 'white', fontSize: '1rem', fontWeight: 900, textDecoration: 'none' }}
-                  >
-                    <Video size={18} /> Join lesson
-                  </a>
-                )}
-              </div>
-              {/* Daily Practice week bar chart */}
-              <div
-                data-press
-                {...liftHover}
-                onClick={() => setActiveTab?.('Challenge')}
-                style={{
-                  flex: '0 0 auto',
-                  height: 156,
-                  minHeight: 156,
-                  maxHeight: 156,
-                  boxSizing: 'border-box',
-                  background: 'white',
-                  borderRadius: '28px',
-                  padding: '12px 18px 10px',
-                  boxShadow: '0 15px 35px rgba(0,0,0,0.06)',
-                  border: '1px solid #f1f5f9',
-                  position: 'relative',
-                  overflow: 'hidden',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  transition: 'transform 0.2s, box-shadow 0.2s',
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px', gap: '8px', flexWrap: 'wrap', flexShrink: 0 }}>
-                  <label style={{ display: 'block', fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: '#94a3b8', margin: 0 }}>
-                    Daily Practice
-                  </label>
-                </div>
-
-                <div style={{ flex: 1, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '5px', minHeight: 0, paddingTop: '2px' }}>
-                  {(weekPractice.length > 0 ? weekPractice : ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((day) => ({ day, score: 0, total: 0, completed: false, isToday: false }))).map((d) => {
-                    const pct = d.completed && d.total > 0 ? Math.max(10, Math.round((d.score / d.total) * 100)) : 0;
-                    const barH = d.completed && d.total > 0 ? `${pct}%` : '5px';
-                    const good = d.completed && d.total > 0 && (d.score / d.total) >= 0.7;
-                    const mid = d.completed && d.total > 0 && (d.score / d.total) >= 0.4;
-                    const barBg = !d.completed
-                      ? (d.isToday ? '#e0e7ff' : '#f1f5f9')
-                      : good
-                        ? 'linear-gradient(180deg, #818cf8, #6366f1)'
-                        : mid
-                          ? 'linear-gradient(180deg, #a5b4fc, #818cf8)'
-                          : 'linear-gradient(180deg, #c7d2fe, #a5b4fc)';
-                    return (
-                      <div
-                        key={d.day}
-                        title={d.completed && d.total > 0 ? `${d.day}: ${d.score}/${d.total}` : `${d.day}: not done`}
-                        style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', minWidth: 0, height: '100%' }}
-                      >
-                        <div style={{ flex: 1, width: '100%', display: 'flex', alignItems: 'flex-end', justifyContent: 'center', minHeight: 0 }}>
-                          <div
-                            style={{
-                              width: '100%',
-                              maxWidth: '26px',
-                              height: barH,
-                              minHeight: d.completed ? '8px' : '5px',
-                              borderRadius: '7px 7px 5px 5px',
-                              background: barBg,
-                              boxShadow: d.completed ? '0 4px 10px rgba(99,102,241,0.22)' : 'none',
-                              transition: 'height 0.35s ease',
-                              border: d.isToday && !d.completed ? '1.5px dashed #a5b4fc' : 'none',
-                            }}
-                          />
-                        </div>
-                        <span style={{
-                          fontSize: '0.62rem',
-                          fontWeight: 800,
-                          color: d.isToday ? '#6366f1' : '#94a3b8',
-                          textTransform: 'uppercase',
-                          letterSpacing: '0.04em',
-                        }}>
-                          {d.day}
-                        </span>
-                        <span style={{
-                          fontSize: '0.58rem',
-                          fontWeight: 800,
-                          color: d.completed ? '#475569' : '#cbd5e1',
-                          lineHeight: 1,
-                          fontVariantNumeric: 'tabular-nums',
-                        }}>
-                          {d.completed && d.total > 0 ? `${d.score}/${d.total}` : '—'}
-                        </span>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-              {/* Teacher Feedback: only when there is something unread; same size as the cards above. */}
-              {Number(profile?.unreadFeedbackCount) > 0 && (
-                <button type="button" onClick={() => setActiveTab?.('Feedback')} style={{ flex: '0 0 auto', width: '100%', height: 156, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start', padding: '16px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
-                  <span style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.15, display: 'block' }}><MessageCircle size={120} /></span>
-                  <span style={{ fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.75)', marginBottom: '4px' }}>Teacher Feedback</span>
-                  <span style={{ position: 'relative', fontSize: '1.1rem', fontWeight: 800, lineHeight: 1.4 }}>
-                    {Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''} from your teacher
-                  </span>
-                  <ArrowRight size={18} style={{ marginTop: 8 }} />
-                </button>
-              )}
-            </div>
-          </div>
-        )}
-
-
-        {!isAdmin && (() => {
-          // Collect every upcoming exam (term D-Day + per-subject study exams)
-          // into one list of compact rows inside a single card, instead of a
-          // separate full-width banner per exam.
-          const items = [];
-
-          if (nextTermExam) {
-            const urgent = nextTermExam.dday <= 7;
-            items.push({
-              key: 'term-exam',
-              icon: urgent ? '🔥' : '📅',
-              color: urgent ? '#ef4444' : '#6366f1',
-              title: `${nextTermExam.label} Exam`,
-              subtitle: 'Tap to practise',
-              dday: nextTermExam.dday,
-              onClick: () => setActiveTab('ExamPrep'),
-            });
-          }
-
-          upcomingExams(profile?.studySubjectExamDates).forEach((next) => {
-            const urgent = next.dday <= 7;
-            const c = profile?.studySubjectColors?.[next.subject] || (urgent ? '#f59e0b' : '#6366f1');
-            items.push({
-              key: `subject-${next.subject}`,
-              icon: urgent ? '🔥' : '📝',
-              color: c,
-              title: `${normalizeSubjectLabel(next.subject)} Exam`,
-              subtitle: `${formatExamDate(next.entry)}${next.entry.time ? ` · ${formatExamTime(next.entry)}` : ''}`,
-              dday: next.dday,
-              onClick: () => setActiveTab('StudyTimer'),
-            });
-          });
-
-          // NSW test dates for this year level: the next three within 90 days.
-          (profile ? keyDatesFor(profile) : []).filter((e) => e.daysLeft >= 0 && e.daysLeft <= 90).slice(0, 3).forEach((e) => {
-            items.push({
-              key: e.key,
-              color: '#0ea5e9',
-              title: e.title,
-              subtitle: e.end === e.start ? formatDay(e.start) : `${formatDay(e.start, { day: 'numeric', month: 'short' })} – ${formatDay(e.end)}`,
-              todayText: 'Today',
-              dday: e.daysLeft,
-              onClick: () => setActiveTab('Schedule'),
-            });
-          });
-
-          if (items.length === 0) return null;
-          items.sort((a, b) => a.dday - b.dday);
-
-          return (
-            <div style={{
-              width: '100%', margin: isMobile ? '0 0 16px' : '0 0 24px', maxWidth: '100%',
-              borderRadius: '28px', background: '#fff', border: '1px solid rgba(15,23,42,0.06)',
-              boxShadow: '0 10px 30px rgba(15,23,42,0.06)', overflow: 'hidden',
-            }}>
-              <div style={{ padding: '16px 20px 6px', fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#94a3b8' }}>
-                Upcoming exams &amp; dates
-              </div>
-              {items.map((item, i) => (
-                <button
-                  key={item.key}
-                  type="button"
-                  onClick={item.onClick}
-                  style={{
-                    display: 'flex', alignItems: 'center', gap: '14px', width: '100%',
-                    padding: '12px 20px', border: 'none', background: 'transparent', cursor: 'pointer', textAlign: 'left',
-                    borderTop: i === 0 ? 'none' : '1px solid rgba(15,23,42,0.06)',
-                    transition: 'background 0.15s',
-                  }}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = 'rgba(15,23,42,0.03)'; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent'; }}
-                >
-                  <div style={{ width: '38px', height: '38px', borderRadius: '12px', background: `linear-gradient(135deg, ${item.color}, ${item.color}cc)`, flexShrink: 0 }} />
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#0f172a' }}>{item.title}</div>
-                    <div style={{ fontSize: '0.72rem', color: '#64748b', marginTop: '1px' }}>
-                      {item.dday === 0 ? (item.todayText || 'Exam is today! Good luck! 🎉') : item.subtitle}
-                    </div>
-                  </div>
-                  <div style={{ fontSize: '1.425rem', fontWeight: 900, color: item.color, flexShrink: 0 }}>
-                    {item.dday === 0 ? 'D-Day' : `D-${item.dday}`}
-                  </div>
-                  <ArrowRight size={14} color="#94a3b8" style={{ flexShrink: 0 }} />
-                </button>
-              ))}
-            </div>
-          );
-        })()}
-
-        {!isAdmin && <TestScoresChart scores={profile?.testScores} />}
 
         {isAdmin && (
           <AdminDashboard

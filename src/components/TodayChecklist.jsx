@@ -47,7 +47,7 @@ export default function TodayChecklist({ uid, planItems }) {
   return (
     <section className="todo" aria-label="Must do today">
       <header className="todo-head">
-        <h2>Must do today</h2>
+        <h2>Must do</h2>
         <span className={`todo-count${left === 0 ? ' is-all' : ''}`}>{left === 0 ? 'All done' : `${rows.length - left}/${rows.length}`}</span>
       </header>
       <ul className="todo-list">

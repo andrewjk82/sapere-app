@@ -1,4 +1,7 @@
-// A student's own test scores: the latest result and a line of every score. Read from users/{uid}.testScores
+import { useRef } from 'react';
+import { X } from 'lucide-react';
+
+// A student's own test scores: a small card with the latest result; tapping it opens the chart of every score. Read from users/{uid}.testScores
 // (a map id → { title, score, total, date }) that the teacher adds to from the Class page.
 const percentOf = (e) => Math.round((e.score / e.total) * 100);
 const scoreEntries = (scores) => Object.entries(scores || {})
@@ -8,6 +11,7 @@ const scoreEntries = (scores) => Object.entries(scores || {})
 const dayOf = (k) => new Date(`${k}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
 
 export default function TestScoresChart({ scores, color = '#7a5fd0' }) {
+  const dialog = useRef(null);
   const entries = scoreEntries(scores);
   if (entries.length === 0) return null;
   const latest = entries[entries.length - 1];
@@ -17,17 +21,26 @@ export default function TestScoresChart({ scores, color = '#7a5fd0' }) {
   const step = (W - left - 12) / entries.length;
   const x = (i) => left + step * (i + 0.5);
   const y = (p) => top + (H - top - bottom) * (1 - p / 100);
+  const recent = entries.slice(-6).map(percentOf);
+  const lo = Math.min(...recent); const span = Math.max(20, Math.max(...recent) - lo);
+  const dots = recent.map((p, i) => [recent.length === 1 ? 105 : 8 + (i * 194) / (recent.length - 1), 48 - ((p - lo) / span) * 38]);
   return (
-    <section aria-label="My test scores" style={{ background: '#fff', borderRadius: 24, border: '1px solid rgba(15,23,42,0.06)', boxShadow: '0 10px 30px rgba(15,23,42,0.06)', padding: '16px 20px', margin: '0 0 16px', maxWidth: '100%' }}>
-      <div style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#94a3b8' }}>My test scores</div>
-      <div style={{ display: 'flex', alignItems: 'baseline', gap: 12, flexWrap: 'wrap', margin: '6px 0 4px' }}>
-        <strong style={{ fontSize: '2.2rem', fontWeight: 900, color }}>{percentOf(latest)}%</strong>
-        <span style={{ color: '#475569', fontWeight: 700 }}>
-          {latest.title}{change === null ? '' : ` · ${change > 0 ? '+' : ''}${change} from last`}
-        </span>
-      </div>
+    <>
+      <button type="button" className="home-card home-test" onClick={() => dialog.current?.showModal()} aria-label="My test scores">
+        <span className="home-label">Last test</span>
+        <strong>{percentOf(latest)}%{change ? `, ${change > 0 ? 'up' : 'down'} ${Math.abs(change)}` : ''}</strong>
+        {recent.length > 1 && (
+          <svg viewBox="0 0 210 56" aria-hidden="true">
+            <polyline points={dots.map((d) => d.join(',')).join(' ')} fill="none" stroke="var(--h-ac)" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
+            {dots.map(([cx, cy], i) => <circle key={entries[entries.length - recent.length + i].id} cx={cx} cy={cy} r="5" fill="var(--h-ac)" />)}
+          </svg>
+        )}
+      </button>
+      <dialog ref={dialog} className="home-scores" aria-label="My test scores" onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }}>
+      <header><h2>My test scores</h2><button type="button" onClick={() => dialog.current?.close()} aria-label="Close"><X size={20} /></button></header>
+      <p>{latest.title}: {latest.score}/{latest.total}</p>
       <div style={{ overflowX: 'auto' }}>
-        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Test scores over time, in percent" style={{ display: 'block', fontSize: 11, fill: '#64748b' }}>
+        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Test scores over time, in percent" style={{ display: 'block', width: '100%', height: 'auto', minWidth: W, fontSize: 11, fill: '#64748b' }}>
           {[0, 25, 50, 75, 100].map((p) => (
             <g key={p}>
               <line x1={left} x2={W - 8} y1={y(p)} y2={y(p)} stroke="#ebe9f6" />
@@ -44,6 +57,7 @@ export default function TestScoresChart({ scores, color = '#7a5fd0' }) {
           ))}
         </svg>
       </div>
-    </section>
+      </dialog>
+    </>
   );
 }

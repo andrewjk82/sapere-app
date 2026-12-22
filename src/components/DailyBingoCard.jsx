@@ -5,6 +5,14 @@ import { readActivity, todayKey } from '../utils/bingoActivity';
 import { awardBingoLines } from '../services/bingoCoinService';
 import './daily-bingo.css';
 
+// The small line under a cell's name: a finished cell's score, else its progress, else a short description.
+const cellNote = (c) => {
+  if (c.done) return String(c.sub || '').match(/\d+\/\d+/)?.[0] || 'Done';
+  if (c.progress && !/^0\//.test(c.progress)) return c.progress;
+  const sub = String(c.sub || '').replace(/ questions? to redo$/, ' to redo');
+  return sub.length <= 21 ? sub : '';
+};
+
 // Student dashboard "Today's plan" as a Daily Bingo (3×3, free centre). Cells tick by themselves from saved results and
 // this device's activity log; every finished line pays shop coins once (services/bingoCoinService).
 // planItems: the dashboard's plan rows { key, icon, title, sub, done, onClick, kind: 'must' | 'extra' }.
@@ -39,11 +47,10 @@ export default function DailyBingoCard({ uid, profile, planItems, studyRoomOn, s
   }, [uid, date, planItems, studyRoomOn, setActiveTab, tick]);
 
   const lines = useMemo(() => lineStatus(board), [board]);
-  const finishing = new Set(lines.filter((l) => l.left.length === 1).map((l) => l.left[0]));
   const won = useMemo(() => lines.filter((l) => !l.left.length), [lines]);
   const bingo = profile?.bingo;
+  const wonCells = new Set(won.flatMap((l) => l.idx));
   const paidLines = useMemo(() => (bingo?.date === date ? (bingo.lines || []) : []), [bingo, date]);
-  const mustLeft = board.filter((c) => c.kind === 'must' && !c.done);
 
   // Celebrate each line once per day on this device: its cells hop in turn, a line is drawn through them, the coin prize rises.
   const seenKey = `sapere:bingoSeen:v1:${uid}:${date}`;
@@ -91,21 +98,22 @@ export default function DailyBingoCard({ uid, profile, planItems, studyRoomOn, s
     <section className={`bingo${compact ? ' bingo--compact' : ''}`} aria-label="Today's Bingo">
       <div className="bingo-head">
         <h2>Today&apos;s Bingo</h2>
-        <span className="bingo-sub">{mustLeft.length ? `${mustLeft.length} must-do left` : 'All must-do done'} · +{COINS_PER_LINE} coins a line{won.length ? ` · ${won.length} done` : ''}</span>
+        <span className="bingo-sub">+{COINS_PER_LINE} coins a line{won.length ? `, ${won.length} line${won.length === 1 ? '' : 's'} done` : ''}</span>
       </div>
       <div className="bingo-body">
         <div className="bingo-board">
           {board.map((c, i) => {
             const hop = show && show.idx.includes(i) ? { className: ' is-hop', style: { animationDelay: `${show.idx.indexOf(i) * 140}ms` } } : { className: '', style: undefined };
-            if (c.kind === 'free') return <button type="button" key={c.id} className={`bingo-cell is-free${hop.className}`} style={hop.style} onClick={() => setActiveTab?.('MyHero')} aria-label="Free square. Open My Hero"><img src="/logo.png?v=4" alt="" className="bingo-logo" /><b>Free</b></button>;
+            if (c.kind === 'free') return <button type="button" key={c.id} className={`bingo-cell is-free${wonCells.has(i) ? ' is-won' : ''}${hop.className}`} style={hop.style} onClick={() => setActiveTab?.('MyHero')} aria-label="Free square. Open My Hero"><img src="/logo.png?v=4" alt="" className="bingo-logo" /></button>;
             const Icon = c.icon;
             return (
               <button key={c.id} type="button" onClick={c.onClick} style={hop.style}
-                className={`bingo-cell${c.done ? ' is-done' : ''}${c.kind === 'must' ? ' is-must' : ''}${finishing.has(i) ? ' is-finishing' : ''}${hop.className}`}
+                className={`bingo-cell${c.done ? ' is-done' : ''}${c.kind === 'must' ? ' is-must' : ''}${wonCells.has(i) ? ' is-won' : ''}${hop.className}`}
                 aria-label={`${c.title}${c.kind === 'must' ? ', must do' : ''}${c.done ? ', done' : ''}`}>
+                {c.kind === 'must' && !c.done && <span className="bingo-must">Must do</span>}
                 {c.done ? <span className="bingo-check"><Check size={20} strokeWidth={3} /></span> : <Icon size={26} />}
-                <b>{c.title}</b>
-                {!c.done && c.progress && !/^0\//.test(c.progress) && <small>{c.progress}</small>}
+                <b>{c.id === 'homework-redo' ? 'Redo homework' : c.title}</b>
+                {cellNote(c) && <small>{cellNote(c)}</small>}
               </button>
             );
           })}

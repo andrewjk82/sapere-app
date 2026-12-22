@@ -89,6 +89,21 @@ export const PAPER_LIBRARY = [
   'Y7_Mixed_B',
   'Y9_Exam_A',
   'Y9_Exam_B',
+  'Shore 2022 Trial',
+  'Smiths Hill 2021 Trial',
+  'St George Girls 2020 Trial Ext2',
+  'Sydney Boys 2020 Trial',
+  'Knox 2021 Trial',
+  'Manly 2020 Trial',
+  'Merewether 2020 Trial',
+  'Moriah College 2021 Trial',
+  'Newcastle Grammar 2020 Trial',
+  'Ravenswood 2021 Trial',
+  'Riverview 2021 Task 4',
+  'Roseville 2022 HSC Trial',
+  'Shore 2023 Trial',
+  'St George Girls 2020 Trial Advanced',
+  'NBCS 2021 Yearly',
 ];
 
 /** Same paper whatever the spacing, case, ".pdf" or underscores. */
