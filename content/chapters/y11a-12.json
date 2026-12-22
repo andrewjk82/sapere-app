@@ -12421,6 +12421,155 @@
             "origin": "teacher",
             "part": "c(i)"
           }
+        },
+        {
+          "id": "ravenswood2021-adv-q10",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "In a school, 30 students take chemistry only, 20 take physics only, 10 take both chemistry and physics, and 60 take neither subject.",
+          "parts": [
+            {
+              "id": "ravenswood2021-adv-q10-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Find the probability that a student takes physics.",
+              "hint": "First work out the TOTAL number of students. Then count everybody who takes physics, including those who take both subjects.",
+              "steps": [
+                {
+                  "explain": "Find the total number of students by adding all four groups.",
+                  "work": "\\(30+20+10+60=120\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"360.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 neither</text><circle cx=\"150.0\" cy=\"125.0\" r=\"70\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><circle cx=\"230.0\" cy=\"125.0\" r=\"70\" fill=\"none\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"118.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics</text><text x=\"262.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chemistry</text><text x=\"118.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"190.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"262.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"330.0\" y=\"228.0\" text-anchor=\"end\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">total 120</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Count the students who take physics: those who take physics only AND those who take both.",
+                  "work": "\\(20+10=30\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"360.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 neither</text><circle cx=\"150.0\" cy=\"125.0\" r=\"70\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><circle cx=\"230.0\" cy=\"125.0\" r=\"70\" fill=\"none\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"118.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics</text><text x=\"262.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chemistry</text><text x=\"118.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"190.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"262.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"330.0\" y=\"228.0\" text-anchor=\"end\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">total 120</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Probability = favourable outcomes over total outcomes.",
+                  "work": "\\(P(\\text{physics})=\\dfrac{30}{120}=\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{1}{6}=\\dfrac{20}{120}\\) counts physics ONLY and misses the 10 who take both.\n\\(\\dfrac{1}{3}=\\dfrac{30}{90}\\) leaves out the \\(60\\) students who take neither subject from the total.\n\\(\\dfrac{1}{12}=\\dfrac{10}{120}\\) counts only those who take both."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "takes physics",
+                  "note": "Physics includes the students who take both subjects."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{1}{6}\\)",
+                "\\(\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{1}{4}\\)",
+                "\\(\\dfrac{1}{12}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\dfrac{1}{4}\\)"
+            },
+            {
+              "id": "ravenswood2021-adv-q10-b",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the probability that a student takes physics given that the student takes chemistry.",
+              "hint": "The words 'given that' shrink the sample space. Only students who take chemistry count, so the total is no longer 120.",
+              "steps": [
+                {
+                  "explain": "The condition (takes chemistry) restricts the sample space to students who take chemistry: chemistry only and both.",
+                  "work": "\\(30+10=40\\ \\text{students take chemistry}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"360.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 neither</text><circle cx=\"150.0\" cy=\"125.0\" r=\"70\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><circle cx=\"230.0\" cy=\"125.0\" r=\"70\" fill=\"#16a34a\" fill-opacity=\"0.18\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><text x=\"118.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics</text><text x=\"262.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chemistry</text><text x=\"118.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"190.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"262.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"330.0\" y=\"228.0\" text-anchor=\"end\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">total 120</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Among those 40 students, count how many also take physics: the 10 who take both.",
+                  "work": "\\(10\\ \\text{take both}\\)"
+                },
+                {
+                  "explain": "Conditional probability: \\(P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}\\). Here \\(P(P\\cap C)=\\dfrac{10}{120}=\\dfrac{1}{12}\\) and \\(P(C)=\\dfrac{40}{120}=\\dfrac{1}{3}\\), which gives the same result as dividing 10 by 40.",
+                  "work": "\\(P(\\text{physics}\\mid\\text{chemistry})=\\dfrac{1}{12}\\div\\dfrac{1}{3}=\\dfrac{1}{12}\\times3=\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{1}{12}=\\dfrac{10}{120}\\) divides by all 120 students instead of the 40 chemistry students.\n\\(\\dfrac{1}{3}=\\dfrac{10}{30}\\) divides by \\(30\\), the chemistry-ONLY students.\n\\(\\dfrac{1}{2}=\\dfrac{10}{20}\\) divides by the physics-only students."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "given that",
+                  "note": "Given \\(B\\): the new total is the number of students in \\(B\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{1}{12}\\)",
+                "\\(\\dfrac{1}{4}\\)",
+                "\\(\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{1}{2}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\dfrac{1}{4}\\)"
+            },
+            {
+              "id": "ravenswood2021-adv-q10-c",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Are the events taking chemistry and taking physics independent? Justify your answer.",
+              "hint": "Independent events satisfy \\(P(A\\mid B)=P(A)\\). Compare your answers to parts (a) and (b).",
+              "steps": [
+                {
+                  "explain": "Recall the test for independence: knowing that \\(C\\) happened must not change the chance of \\(P\\).",
+                  "work": "\\(A\\text{ and }B\\text{ independent}\\iff P(A\\mid B)=P(A)\\)"
+                },
+                {
+                  "explain": "Compare the two probabilities already found.",
+                  "work": "\\(P(P\\mid C)=\\dfrac{1}{4}\\)\n\\(P(P)=\\dfrac{1}{4}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"360.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 neither</text><circle cx=\"150.0\" cy=\"125.0\" r=\"70\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"230.0\" cy=\"125.0\" r=\"70\" fill=\"#16a34a\" fill-opacity=\"0.12\" stroke=\"#16a34a\" stroke-width=\"2.6\"/><text x=\"118.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics</text><text x=\"262.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chemistry</text><text x=\"118.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"190.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"262.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"330.0\" y=\"228.0\" text-anchor=\"end\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">total 120</text></svg>"
+                  }
+                },
+                {
+                  "explain": "They are equal, so the events are independent. (Check with the product rule: \\(P(P)P(C)=\\dfrac{1}{4}\\times\\dfrac{1}{3}=\\dfrac{1}{12}=\\dfrac{10}{120}=P(P\\cap C)\\) ✔)",
+                  "work": "\\(P(P\\cap C)=P(P)\\times P(C)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B is a common wrong idea: overlapping is NOT the same as dependent. Independent events can overlap.\nC describes MUTUALLY EXCLUSIVE events (no overlap), which is a different idea; here \\(P(P\\cap C)=\\dfrac{1}{12}\\ne0\\).\nD compares \\(P(P\\mid C)\\) with \\(P(C)\\), but the test compares it with \\(P(P)\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "independent",
+                  "note": "Independent: \\(P(A\\mid B)=P(A)\\), equivalently \\(P(A\\cap B)=P(A)P(B)\\)."
+                }
+              ],
+              "options": [
+                "Yes, because \\(P(P\\mid C)=P(P)=\\dfrac{1}{4}\\)",
+                "No, because some students take both subjects",
+                "Yes, because \\(P(P\\cap C)=0\\)",
+                "No, because \\(P(P\\mid C)\\ne P(C)\\)"
+              ],
+              "answer": 0,
+              "solution": "Yes, because \\(P(P\\mid C)=P(P)=\\dfrac{1}{4}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Ravenswood",
+            "number": "10"
+          }
         }
       ]
     }

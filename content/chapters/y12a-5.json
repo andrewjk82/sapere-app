@@ -15838,6 +15838,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ravenswood2021-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Evaluate \\(\\displaystyle\\int_{1}^{2}\\dfrac{2x+1}{x^{2}+x}\\,dx\\).",
+          "hint": "Look at the numerator and the derivative of the denominator. They are related, which means the integral has the form \\(\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx\\).",
+          "steps": [
+            {
+              "explain": "Spot the pattern: the derivative of \\(x^2+x\\) is \\(2x+1\\), which is exactly the numerator.",
+              "work": "\\(\\dfrac{d}{dx}(x^{2}+x)=2x+1\\)"
+            },
+            {
+              "explain": "So the integral is of the form \\(\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|\\).",
+              "work": "\\(\\displaystyle\\int_{1}^{2}\\dfrac{2x+1}{x^{2}+x}\\,dx=\\Big[\\ln(x^{2}+x)\\Big]_{1}^{2}\\)"
+            },
+            {
+              "explain": "Substitute the limits (the expression is positive, so no absolute value is needed).",
+              "work": "\\(=\\ln(2^{2}+2)-\\ln(1^{2}+1)\\)\n\\(=\\ln6-\\ln2\\)"
+            },
+            {
+              "explain": "Use the log law \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(=\\ln\\dfrac{6}{2}=\\ln3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is \\(\\ln(6-2)\\): the difference of logs is the log of a QUOTIENT, not of a difference.\nC only uses the upper limit (\\(\\ln6\\)) and forgets to subtract \\(\\ln2\\).\nD is \\(\\ln(6+2)\\): the two logs were added instead of subtracted."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Numerator is the derivative of the denominator: integral is \\(\\ln|f(x)|\\)."
+            }
+          ],
+          "options": [
+            "\\(\\ln4\\)",
+            "\\(\\ln3\\)",
+            "\\(\\ln6\\)",
+            "\\(\\ln8\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\ln3\\)",
+          "meta": {
+            "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Ravenswood",
+            "number": "7"
+          }
         }
       ]
     },

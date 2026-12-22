@@ -118,6 +118,7 @@ export const PAPERS = [
   ['plc2021-adv', "Presbyterian Ladies' College Sydney", 2021, 12, 'Trial', A],
   ['pymble2022-adv', "Pymble Ladies' College", 2022, 12, 'Trial', A],
   ['pymble2022-ext2', "Pymble Ladies' College", 2022, 12, 'Trial', E2],
+  ['ravenswood2021-adv', 'Ravenswood School', 2021, 12, 'Trial', A],
   ['riverview2024-ext2', 'Saint Ignatius College Riverview', 2024, 12, 'Trial', E2],
   ['scots2021-ext2', 'The Scots College', 2021, 12, 'Trial', E2],
   ['shore2022-ext2', 'Shore School', 2022, 12, 'Trial', E2],

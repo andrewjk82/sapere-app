@@ -8744,6 +8744,64 @@
             "origin": "teacher",
             "part": "a"
           }
+        },
+        {
+          "id": "ravenswood2021-adv-q11",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Solve \\(\\log_{5}(4-x)-2\\log_{5}x=1\\), find the value of \\(x\\).",
+          "hint": "Use the log laws to combine everything into ONE logarithm, then change to index form. You will get a quadratic: solve it, then CHECK which answers are allowed, because you cannot take the log of a negative number.",
+          "steps": [
+            {
+              "explain": "Move the coefficient 2 into the power of \\(x\\) using \\(n\\log a=\\log a^{n}\\).",
+              "work": "\\(\\log_{5}(4-x)-\\log_{5}x^{2}=1\\)"
+            },
+            {
+              "explain": "Combine the two logs using \\(\\log a-\\log b=\\log\\dfrac{a}{b}\\).",
+              "work": "\\(\\log_{5}\\dfrac{4-x}{x^{2}}=1\\)"
+            },
+            {
+              "explain": "Change to index form: \\(\\log_{5}A=1\\ \\Leftrightarrow\\ A=5^{1}\\).",
+              "work": "\\(\\dfrac{4-x}{x^{2}}=5\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(x^2\\) and move everything to one side to get a quadratic.",
+              "work": "\\(4-x=5x^{2}\\)\n\\(5x^{2}+x-4=0\\)"
+            },
+            {
+              "explain": "Factorise: \\(5\\times(-4)=-20\\) and \\(1\\) is the sum of \\(5\\) and \\(-4\\).",
+              "work": "\\((5x-4)(x+1)=0\\)\n\\(x=\\dfrac{4}{5}\\ \\text{or}\\ x=-1\\)"
+            },
+            {
+              "explain": "CHECK the domain. In the original equation \\(\\log_{5}x\\) needs \\(x>0\\) and \\(\\log_{5}(4-x)\\) needs \\(x<4\\). So \\(x=-1\\) is rejected.",
+              "work": "\\(x=-1\\ \\text{makes}\\ \\log_{5}(-1)\\ \\text{undefined}\\)\n\\(x=\\dfrac{4}{5}:\\quad 4-\\dfrac{4}{5}=\\dfrac{16}{5},\\quad \\left(\\dfrac{4}{5}\\right)^{2}=\\dfrac{16}{25}\\)\n\\(\\dfrac{16}{5}\\div\\dfrac{16}{25}=\\dfrac{16}{5}\\times\\dfrac{25}{16}=5=5^{1}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B keep the root \\(x=-1\\), which is not allowed because \\(\\log_{5}x\\) is undefined for negative \\(x\\).\nD (\\(\\dfrac{5}{4}\\)) comes from inverting the fraction when solving the quadratic."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Combine logs, convert to index form, solve, then reject values outside the domain."
+            }
+          ],
+          "options": [
+            "\\(x=-1\\)",
+            "\\(x=\\dfrac{4}{5}\\ \\text{or}\\ x=-1\\)",
+            "\\(x=\\dfrac{4}{5}\\)",
+            "\\(x=\\dfrac{5}{4}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(x=\\dfrac{4}{5}\\)",
+          "meta": {
+            "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Ravenswood",
+            "number": "11"
+          }
         }
       ]
     },

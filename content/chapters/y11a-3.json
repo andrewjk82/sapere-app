@@ -16599,6 +16599,62 @@
             "origin": "teacher",
             "part": "b(iv)"
           }
+        },
+        {
+          "id": "ravenswood2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "What type of relation is shown?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70.0\" y=\"30.0\" width=\"60.0\" height=\"170.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"200.0\" y=\"20.0\" width=\"60.0\" height=\"190.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"100.0\" y=\"67.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"100.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"100.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"230.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"230.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"230.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"230.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"230.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"116.0\" y1=\"62.0\" x2=\"207.7\" y2=\"45.2\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,44.0 206.7,48.6 205.6,42.3\" fill=\"#475569\"/><line x1=\"116.0\" y1=\"62.0\" x2=\"207.7\" y2=\"78.8\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,80.0 205.6,81.7 206.7,75.4\" fill=\"#475569\"/><line x1=\"116.0\" y1=\"115.0\" x2=\"207.6\" y2=\"115.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,115.0 206.0,118.2 206.0,111.8\" fill=\"#475569\"/><line x1=\"116.0\" y1=\"168.0\" x2=\"207.7\" y2=\"151.2\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,150.0 206.7,154.6 205.6,148.3\" fill=\"#475569\"/><line x1=\"116.0\" y1=\"168.0\" x2=\"207.7\" y2=\"184.8\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,186.0 205.6,187.7 206.7,181.4\" fill=\"#475569\"/></svg>"
+          },
+          "hint": "Follow the arrows from each INPUT on the left, then look at each OUTPUT on the right. Does any input have more than one arrow? Does any output receive more than one arrow?",
+          "steps": [
+            {
+              "explain": "Read the mapping. The arrows are: \\(2\\to1,\\ 2\\to2,\\ 3\\to3,\\ 4\\to4,\\ 4\\to5\\).",
+              "work": "\\(\\text{inputs: }2,3,4\\)\n\\(\\text{outputs: }1,2,3,4,5\\)"
+            },
+            {
+              "explain": "Count the arrows leaving each input. The input \\(2\\) has TWO arrows (to 1 and 2) and the input \\(4\\) has TWO arrows (to 4 and 5). The input \\(3\\) has one arrow.",
+              "work": "\\(2\\to\\{1,2\\}\\)\n\\(3\\to\\{3\\}\\)\n\\(4\\to\\{4,5\\}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70.0\" y=\"30.0\" width=\"60.0\" height=\"170.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"200.0\" y=\"20.0\" width=\"60.0\" height=\"190.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"100.0\" y=\"67.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"100.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"100.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"230.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"230.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"230.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"230.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"230.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"116.0\" y1=\"62.0\" x2=\"207.7\" y2=\"45.2\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,44.0 206.7,48.6 205.6,42.3\" fill=\"#dc2626\"/><line x1=\"116.0\" y1=\"62.0\" x2=\"207.7\" y2=\"78.8\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,80.0 205.6,81.7 206.7,75.4\" fill=\"#dc2626\"/><line x1=\"116.0\" y1=\"115.0\" x2=\"207.6\" y2=\"115.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,115.0 206.0,118.2 206.0,111.8\" fill=\"#16a34a\"/><line x1=\"116.0\" y1=\"168.0\" x2=\"207.7\" y2=\"151.2\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,150.0 206.7,154.6 205.6,148.3\" fill=\"#dc2626\"/><line x1=\"116.0\" y1=\"168.0\" x2=\"207.7\" y2=\"184.8\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"214.0,186.0 205.6,187.7 206.7,181.4\" fill=\"#dc2626\"/><text x=\"100.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inputs</text><text x=\"230.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">outputs</text><text x=\"20.0\" y=\"62.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 → two</text><text x=\"20.0\" y=\"172.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 → two</text></svg>"
+              }
+            },
+            {
+              "explain": "Count the arrows arriving at each output. Every output receives exactly ONE arrow, so no two inputs share an output.",
+              "work": "\\(1,2,3,4,5\\ \\text{ each have one arrow in}\\)"
+            },
+            {
+              "explain": "So one input can give many outputs, but each output comes from one input: the relation is one-to-many.",
+              "work": "\\(\\text{one input}\\to\\text{many outputs}\\ \\Rightarrow\\ \\text{one-to-many}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Many-to-many needs an output with two arrows in as well; none exists.\nOne-to-one needs every input to have one arrow only; \\(2\\) and \\(4\\) have two.\nMany-to-one needs two inputs going to the same output; none do."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "relation",
+              "note": "One-to-many: an input has several outputs, but no output is shared."
+            }
+          ],
+          "options": [
+            "One–to–many",
+            "Many–to–many",
+            "One–to–one",
+            "Many–to–one"
+          ],
+          "answer": 0,
+          "solution": "One–to–many",
+          "meta": {
+            "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Ravenswood",
+            "number": "2"
+          }
         }
       ]
     },
@@ -23080,6 +23136,60 @@
             "marks": 1,
             "origin": "teacher",
             "part": "b(ii)"
+          }
+        },
+        {
+          "id": "ravenswood2021-adv-q9a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Express \\(y=2x^{2}-12x+23\\) in the form \\(y=2(x-c)^{2}+d\\).",
+          "hint": "Factor out the 2 from the \\(x^2\\) and \\(x\\) terms only, then complete the square inside the brackets. Do not forget to multiply the number you add by 2 when you take it back out.",
+          "steps": [
+            {
+              "explain": "Factor the leading coefficient 2 out of the first two terms only.",
+              "work": "\\(y=2x^{2}-12x+23\\)\n\\(=2\\left(x^{2}-6x\\right)+23\\)"
+            },
+            {
+              "explain": "Complete the square inside the brackets: half of \\(-6\\) is \\(-3\\), so add and subtract \\((-3)^2=9\\).",
+              "work": "\\(x^{2}-6x=(x-3)^{2}-9\\)"
+            },
+            {
+              "explain": "Substitute back. The \\(-9\\) is inside the brackets that are multiplied by 2, so it becomes \\(-18\\) outside.",
+              "work": "\\(y=2\\left[(x-3)^{2}-9\\right]+23\\)\n\\(=2(x-3)^{2}-18+23\\)"
+            },
+            {
+              "explain": "Combine the constants.",
+              "work": "\\(y=2(x-3)^{2}+5\\)\n\\(c=3,\\quad d=5\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(2(x-3)^{2}+5=2x^{2}-12x+18+5=2x^{2}-12x+23\\) ✔",
+              "work": "\\(2(x^{2}-6x+9)+5=2x^{2}-12x+23\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has \\((x+3)^2\\): the sign inside the bracket should be \\(-3\\), matching the \\(-12x\\).\nA has \\(+14\\): the \\(-9\\) was not multiplied by 2.\nC has \\(+41\\): \\(+18\\) was added instead of subtracted."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Express",
+              "note": "Complete the square: \\(x^{2}-6x=(x-3)^{2}-9\\), then multiply the \\(-9\\) by 2."
+            }
+          ],
+          "options": [
+            "\\(y=2(x-3)^{2}+14\\)",
+            "\\(y=2(x+3)^{2}+5\\)",
+            "\\(y=2(x-3)^{2}+41\\)",
+            "\\(y=2(x-3)^{2}+5\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(y=2(x-3)^{2}+5\\)",
+          "meta": {
+            "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Ravenswood",
+            "number": "9a"
           }
         }
       ]

@@ -6874,6 +6874,56 @@
             "origin": "teacher",
             "part": "c(i)"
           }
+        },
+        {
+          "id": "ravenswood2021-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(\\dfrac{\\sin3x}{e^{x}}\\right)\\).",
+          "hint": "Use the QUOTIENT rule \\(\\dfrac{u'v-uv'}{v^2}\\). Choose \\(u=\\sin3x\\) and \\(v=e^{x}\\). Remember the chain rule for \\(\\sin3x\\) and cancel a common factor at the end.",
+          "steps": [
+            {
+              "explain": "Choose \\(u\\) (top) and \\(v\\) (bottom).",
+              "work": "\\(u=\\sin3x,\\qquad v=e^{x}\\)"
+            },
+            {
+              "explain": "Differentiate each. For \\(\\sin3x\\) use the chain rule: the derivative of \\(3x\\) is \\(3\\).",
+              "work": "\\(u'=3\\cos3x\\)\n\\(v'=e^{x}\\)"
+            },
+            {
+              "explain": "Apply the quotient rule \\(\\dfrac{d}{dx}\\dfrac{u}{v}=\\dfrac{u'v-uv'}{v^2}\\).",
+              "work": "\\(\\dfrac{3\\cos3x\\cdot e^{x}-\\sin3x\\cdot e^{x}}{(e^{x})^2}\\)"
+            },
+            {
+              "explain": "Factor \\(e^{x}\\) out of the top and cancel one \\(e^{x}\\) with the bottom \\(e^{2x}\\).",
+              "work": "\\(=\\dfrac{e^{x}\\left(3\\cos3x-\\sin3x\\right)}{e^{2x}}\\)\n\\(=\\dfrac{3\\cos3x-\\sin3x}{e^{x}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has \\(+\\sin3x\\): the minus sign in \\(u'v-uv'\\) was lost.\nB has \\(\\cos3x\\): the chain-rule factor \\(3\\) was forgotten.\nD leaves \\(e^{2x}\\) in the bottom: the common factor \\(e^{x}\\) was not cancelled."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "sin",
+              "note": "Quotient rule: \\(\\dfrac{u'v-uv'}{v^2}\\); chain rule gives a factor \\(3\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{3\\cos3x+\\sin3x}{e^{x}}\\)",
+            "\\(\\dfrac{\\cos3x-\\sin3x}{e^{x}}\\)",
+            "\\(\\dfrac{3\\cos3x-\\sin3x}{e^{x}}\\)",
+            "\\(\\dfrac{3\\cos3x-\\sin3x}{e^{2x}}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{3\\cos3x-\\sin3x}{e^{x}}\\)",
+          "meta": {
+            "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Ravenswood",
+            "number": "6"
+          }
         }
       ]
     },
