@@ -825,6 +825,53 @@
             "\\(5832\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the coefficient of \\(x^4\\) in the expansion of \\(\\left(2x^2-\\dfrac{1}{x}\\right)^{11}\\).",
+          "hint": "Write the general term and set the power of \\(x\\) to \\(4\\).",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\(\\dbinom{11}{k}(2x^2)^{11-k}\\left(-\\dfrac{1}{x}\\right)^k\\)"
+            },
+            {
+              "explain": "Power of \\(x\\).",
+              "work": "\\(22-3k=4\\ \\Rightarrow\\ k=6\\)"
+            },
+            {
+              "explain": "Coefficient.",
+              "work": "\\(\\dbinom{11}{6}\\times2^5\\times(-1)^6=462\\times32=14784\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The sign is positive because \\(k\\) is even; the others miscount the power of \\(2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient of \\(x^4\\)",
+              "note": "Solve for \\(k\\) first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(14784\\)",
+            "\\(-14784\\)",
+            "\\(7392\\)",
+            "\\(29568\\)"
+          ],
+          "answer": 0
         }
       ]
     },

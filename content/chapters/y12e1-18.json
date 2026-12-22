@@ -1023,6 +1023,53 @@
             "school": "Newcastle Grammar School",
             "number": "13d"
           }
+        },
+        {
+          "id": "penrith2020-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following statement does **not** describe a Bernoulli random variable?",
+          "hint": "A Bernoulli variable has only two outcomes, \\(0\\) or \\(1\\).",
+          "steps": [
+            {
+              "explain": "A Bernoulli variable records one trial with success or failure.",
+              "work": "\\(X\\in\\{0,1\\}\\)"
+            },
+            {
+              "explain": "Faulty or not, correct or not, hit or miss are single trials.",
+              "work": "\\(2\\text{ outcomes}\\)"
+            },
+            {
+              "explain": "The number of tails in two tosses has three values.",
+              "work": "\\(0,\\ 1,\\ 2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other three each describe one trial."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "**not**",
+              "note": "Find the one with more than two values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "Selecting a faulty phone in a random quality control check.",
+            "Guessing the correct answer to a true/false question.",
+            "The number of tails when tossing \\(2\\) coins.",
+            "A missile hitting a target."
+          ],
+          "answer": 2
         }
       ]
     },
@@ -2160,6 +2207,211 @@
             "source": "Newcastle Grammar School 2020 Higher School Certificate Trial Examination Mathematics Extension 1",
             "school": "Newcastle Grammar School",
             "number": "13e"
+          }
+        },
+        {
+          "id": "penrith2020-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A company manufactures lithium batteries using a mixture of digital and traditional techniques. Data shows the probability that a random case will fail quality control is \\(8\\%\\). An inspector selects a random batch of \\(50\\) cases from the warehouse.\nLet \\(X\\) be the binomial random variable of the number of cases that do not pass the inspection.",
+          "parts": [
+            {
+              "id": "penrith2020-e1-q13ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) What is the mean, variance and standard deviation for this distribution, correct to \\(2\\) decimal places?",
+              "hint": "Use the binomial formulas \\(np\\) and \\(np(1-p)\\).",
+              "steps": [
+                {
+                  "explain": "Mean.",
+                  "work": "\\(np=50\\times0.08=4\\)"
+                },
+                {
+                  "explain": "Variance.",
+                  "work": "\\(np(1-p)=4\\times0.92=3.68\\)"
+                },
+                {
+                  "explain": "Standard deviation.",
+                  "work": "\\(\\sqrt{3.68}\\approx1.92\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap values or use the pass probability for the mean."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mean, variance",
+                  "note": "Binomial formulas."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "mean \\(4.00\\), variance \\(3.68\\), standard deviation \\(1.92\\)",
+                "mean \\(4.00\\), variance \\(1.92\\), standard deviation \\(3.68\\)",
+                "mean \\(4.00\\), variance \\(4.00\\), standard deviation \\(2.00\\)",
+                "mean \\(46.00\\), variance \\(3.68\\), standard deviation \\(1.92\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the probability that the number of cases that fail to pass within one standard deviation of the mean.",
+              "hint": "Find the integers within one standard deviation of \\(4\\).",
+              "steps": [
+                {
+                  "explain": "Interval.",
+                  "work": "\\(4-1.92\\le X\\le4+1.92\\)"
+                },
+                {
+                  "explain": "Whole numbers in it.",
+                  "work": "\\(X=3,4,5\\)"
+                },
+                {
+                  "explain": "Add the binomial probabilities.",
+                  "work": "\\(P(3)+P(4)+P(5)\\approx0.5659\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0.6827\\) is the normal value; the others use a different set of integers."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "within one standard deviation",
+                  "note": "Count whole numbers."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.5659\\)",
+                "\\(0.7919\\)",
+                "\\(0.3669\\)",
+                "\\(0.6827\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q13ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) A new company standard insists that the number of failures in a batch must be no more that one standard deviation above the mean. Batches that fail to meet this standard are rejected.\nWhat is the probability of a batch being rejected?",
+              "hint": "Rejected means more than the mean plus one standard deviation.",
+              "steps": [
+                {
+                  "explain": "Limit.",
+                  "work": "\\(4+1.92=5.92\\)"
+                },
+                {
+                  "explain": "Rejected if \\(X\\ge6\\).",
+                  "work": "\\(P(X\\ge6)=1-P(X\\le5)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\approx0.2081\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0.7919\\) is the probability of acceptance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rejected",
+                  "note": "\\(X\\ge6\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.2081\\)",
+                "\\(0.7919\\)",
+                "\\(0.3718\\)",
+                "\\(0.0959\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q13civ",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Due to the new regulations and the number of rejected batches, the company improves its manufacturing process so that the new experimental probability of failure is reduced to \\(4\\%\\). Find the new probability that a batch will be accepted.",
+              "hint": "Recalculate the mean and standard deviation with \\(p=0.04\\).",
+              "steps": [
+                {
+                  "explain": "New mean and standard deviation.",
+                  "work": "\\(\\mu=2,\\quad\\sigma=\\sqrt{1.92}\\approx1.39\\)"
+                },
+                {
+                  "explain": "Accepted if at most \\(\\mu+\\sigma=3.39\\).",
+                  "work": "\\(X\\le3\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P(X\\le3)\\approx0.8609\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0.9856\\) keeps the old limit of \\(5\\); \\(0.1391\\) is the rejection probability."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "accepted",
+                  "note": "At most one standard deviation above the new mean."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "13civ",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.8609\\)",
+                "\\(0.9856\\)",
+                "\\(0.1391\\)",
+                "\\(0.6767\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
           }
         }
       ]

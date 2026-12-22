@@ -2104,6 +2104,56 @@
           },
           "answer": "\\(n=1\\) gives \\(18\\); the step gives \\(4^{k+1}+14=6(4M-7)\\).",
           "manual": true
+        },
+        {
+          "id": "penrith2020-e1-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the Principle of Mathematical Induction to show that if \\(x\\) is a positive integer then \\((1+x)^n-1\\) is divisible by \\(x\\) for all positive integers \\(n\\ge1\\).",
+          "hint": "Use the assumption to replace \\((1+x)^k\\).",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\((1+x)-1=x\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\((1+x)^k=xP+1,\\ P\\text{ an integer}\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\((1+x)^{k+1}-1=(1+x)(xP+1)-1\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(=x+xP+x^2P\\)"
+            },
+            {
+              "explain": "Factor.",
+              "work": "\\(=x(1+P+xP)\\)"
+            },
+            {
+              "explain": "So it holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(x\\)",
+              "note": "Factor out \\(x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\) gives \\(x\\); if \\((1+x)^k-1=xP\\) then \\((1+x)^{k+1}-1=x(1+P+xP)\\).",
+          "manual": true
         }
       ]
     }

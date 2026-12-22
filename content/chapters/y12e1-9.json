@@ -1832,6 +1832,58 @@
             "\\(\\overrightarrow{NM}=\\dfrac{1}{10}(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "penrith2020-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the parallelogram ABCD shown, the point of intersection of the diagonals is at O, where O is the midpoint of both \\(\\overrightarrow{AC}\\) and \\(\\overrightarrow{BD}\\).\nThe vector \\(\\overrightarrow{OC}\\) is equal to",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"150.0\" x2=\"115.4\" y2=\"45.6\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,40.0 117.1,49.2 111.5,44.7\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"342.8\" y2=\"15.8\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 341.4,19.6 340.7,12.4\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"343.4\" y2=\"17.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 343.1,21.8 340.3,15.2\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"15.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"82.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"112.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"362.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"272.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"188.0\" y=\"70.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"232.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><polyline points=\"52.0,96.0 56.0,99.0 60.0,96.0 64.0,99.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"226.0,24.0 230.0,27.0 234.0,24.0 238.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "\\(OC\\) is half of the diagonal \\(AC\\).",
+          "steps": [
+            {
+              "explain": "Write the diagonal as a sum of sides.",
+              "work": "\\(\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"150.0\" x2=\"115.4\" y2=\"45.6\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,40.0 117.1,49.2 111.5,44.7\" fill=\"#16a34a\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"342.8\" y2=\"15.8\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 341.4,19.6 340.7,12.4\" fill=\"#2563eb\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"343.4\" y2=\"17.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 343.1,21.8 340.3,15.2\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"15.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"82.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"112.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"362.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"272.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"188.0\" y=\"70.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"232.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><polyline points=\"52.0,96.0 56.0,99.0 60.0,96.0 64.0,99.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"226.0,24.0 230.0,27.0 234.0,24.0 238.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "O is its midpoint.",
+              "work": "\\(\\overrightarrow{OC}=\\dfrac{1}{2}\\overrightarrow{AC}=\\dfrac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{BC})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"150.0\" x2=\"115.4\" y2=\"45.6\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,40.0 117.1,49.2 111.5,44.7\" fill=\"#16a34a\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"342.8\" y2=\"15.8\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 341.4,19.6 340.7,12.4\" fill=\"#2563eb\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"343.4\" y2=\"17.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 343.1,21.8 340.3,15.2\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"15.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"82.5\" x2=\"343.4\" y2=\"17.8\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"350.0,15.0 343.1,21.8 340.3,15.2\" fill=\"#dc2626\"/><circle cx=\"190.0\" cy=\"82.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"112.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"362.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"272.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"188.0\" y=\"70.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"232.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><polyline points=\"52.0,96.0 56.0,99.0 60.0,96.0 64.0,99.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"226.0,24.0 230.0,27.0 234.0,24.0 238.0,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The differences give directions of the other diagonal."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint of both",
+              "note": "Halve the diagonal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}(\\overrightarrow{AB}-\\overrightarrow{BC})\\)",
+            "\\(\\dfrac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{BC})\\)",
+            "\\(\\left(\\dfrac{1}{2}\\overrightarrow{AB}-\\overrightarrow{BC}\\right)\\)",
+            "\\(\\dfrac{1}{2}(\\overrightarrow{BC}-\\overrightarrow{AB})\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -6206,6 +6258,106 @@
             "\\(a=-\\dfrac{5}{2},\\ b=-\\dfrac{2}{5}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "penrith2020-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the values of \\(k\\) for which the non-zero vectors \\(\\tilde a=k^2i+2j\\) and \\(\\tilde b=3i-(2+2k)j\\) are perpendicular.",
+          "hint": "Perpendicular vectors have zero dot product.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(3k^2-2(2+2k)=0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(3k^2-4k-4=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((3k+2)(k-2)=0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(k=2,\\ -\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(-\\dfrac{1}{3}\\) does not satisfy the quadratic; the others have wrong signs or miss a root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product is \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=2\\) or \\(k=-\\dfrac{2}{3}\\)",
+            "\\(k=2\\) or \\(k=-\\dfrac{1}{3}\\)",
+            "\\(k=-2\\) or \\(k=\\dfrac{2}{3}\\)",
+            "\\(k=2\\) only"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2020-e1-q13b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use vectors to prove that the sum of the squares of the lengths of the two diagonals of a parallelogram is equal to the sum of the squares of the lengths of the four sides.",
+          "hint": "Write both diagonals in terms of two adjacent sides.",
+          "steps": [
+            {
+              "explain": "Let two adjacent sides be \\(a\\) and \\(b\\).",
+              "work": "\\(\\overrightarrow{OA}=\\underset{\\sim}{a},\\quad\\overrightarrow{OB}=\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"140.0\" x2=\"96.6\" y2=\"36.3\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"100.0,30.0 98.9,39.6 92.5,36.2\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"140.0\" x2=\"232.8\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"240.0,140.0 231.0,143.6 231.0,136.4\" fill=\"#2563eb\"/><line x1=\"100.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"140.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"140.0\" x2=\"293.4\" y2=\"32.8\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,30.0 293.1,36.8 290.3,30.2\" fill=\"#dc2626\"/><line x1=\"240.0\" y1=\"140.0\" x2=\"105.7\" y2=\"34.4\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,30.0 109.3,32.7 104.9,38.4\" fill=\"#d97706\"/><text x=\"28.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"94.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"312.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"58.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"140.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "The diagonals.",
+              "work": "\\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\underset{\\sim}{b},\\quad \\overrightarrow{BA}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Square the lengths using the dot product.",
+              "work": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}|^2=|\\underset{\\sim}{a}|^2+2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2\\)\n\\(|\\underset{\\sim}{a}-\\underset{\\sim}{b}|^2=|\\underset{\\sim}{a}|^2-2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(=2|\\underset{\\sim}{a}|^2+2|\\underset{\\sim}{b}|^2\\)"
+            },
+            {
+              "explain": "This is the sum of the squares of the four sides.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use vectors",
+              "note": "Two adjacent sides."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(|a+b|^2+|a-b|^2=2|a|^2+2|b|^2\\).",
+          "manual": true
         }
       ]
     },
@@ -7446,6 +7598,53 @@
             "number": "11f",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-e1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the length of the vector projection of \\(\\begin{bmatrix}3\\\\ 1\\end{bmatrix}\\) onto \\(\\begin{bmatrix}2\\\\ -3\\end{bmatrix}\\)?",
+          "hint": "Use \\(\\dfrac{|a\\cdot b|}{|b|}\\), where \\(b\\) is the vector you project onto.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\((3)(2)+(1)(-3)=3\\)"
+            },
+            {
+              "explain": "Length of the vector projected onto.",
+              "work": "\\(\\sqrt{4+9}=\\sqrt{13}\\)"
+            },
+            {
+              "explain": "Length of the projection.",
+              "work": "\\(\\dfrac{3}{\\sqrt{13}}=\\dfrac{3\\sqrt{13}}{13}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others divide by the length of the wrong vector."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "onto",
+              "note": "Divide by the length of the second vector."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3\\sqrt{13}}{13}\\) units",
+            "\\(\\dfrac{3\\sqrt{10}}{10}\\) units",
+            "\\(\\dfrac{3\\sqrt{10}}{13}\\) units",
+            "\\(\\dfrac{3\\sqrt{13}}{10}\\) units"
+          ],
+          "answer": 0
         }
       ]
     }

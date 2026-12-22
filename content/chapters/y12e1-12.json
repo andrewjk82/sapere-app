@@ -2094,6 +2094,235 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\tan^{-1}4x\\)?",
+          "hint": "Use the derivative of inverse tangent with the chain rule.",
+          "steps": [
+            {
+              "explain": "Standard derivative.",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)"
+            },
+            {
+              "explain": "With \\(u=4x\\).",
+              "work": "\\(\\dfrac{4}{1+16x^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The square root forms belong to inverse sine; the minus sign is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{4}{\\sqrt{16-x^2}}\\)",
+            "\\(\\dfrac{4}{\\sqrt{x^2-16}}\\)",
+            "\\(\\dfrac{4}{1-16x^2}\\)",
+            "\\(\\dfrac{4}{1+16x^2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "penrith2020-e1-q11d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the function \\(y=\\cos^{-1}(\\sin x)\\).",
+          "parts": [
+            {
+              "id": "penrith2020-e1-q11di",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find \\(\\dfrac{dy}{dx}\\).",
+              "hint": "Use the chain rule on inverse cosine.",
+              "steps": [
+                {
+                  "explain": "Standard derivative.",
+                  "work": "\\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^2}}\\)"
+                },
+                {
+                  "explain": "With \\(u=\\sin x\\).",
+                  "work": "\\(-\\dfrac{\\cos x}{\\sqrt{1-\\sin^2x}}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have the wrong sign or forget the chain rule."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{\\cos x}{\\sqrt{1-\\sin^2x}}\\)",
+                "\\(\\dfrac{\\cos x}{\\sqrt{1-\\sin^2x}}\\)",
+                "\\(-\\dfrac{\\sin x}{\\sqrt{1-\\cos^2x}}\\)",
+                "\\(-\\dfrac{1}{\\sqrt{1-\\sin^2x}}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q11dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Clearly explain why \\(\\dfrac{dy}{dx}\\) can be written as \\(1\\) or \\(-1\\).",
+              "hint": "Simplify the square root carefully.",
+              "steps": [
+                {
+                  "explain": "The square root of a square is an absolute value.",
+                  "work": "\\(\\sqrt{1-\\sin^2x}=\\sqrt{\\cos^2x}=|\\cos x|\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{\\cos x}{|\\cos x|}\\)"
+                },
+                {
+                  "explain": "Consider the sign of \\(\\cos x\\).",
+                  "work": "\\(\\cos x>0:\\ -1,\\qquad\\cos x<0:\\ 1\\)"
+                },
+                {
+                  "explain": "It is undefined when \\(\\cos x=0\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "explain why",
+                  "note": "\\(\\sqrt{a^2}=|a|\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sqrt{1-\\sin^2x}=|\\cos x|\\), so \\(\\dfrac{dy}{dx}=-\\dfrac{\\cos x}{|\\cos x|}\\): \\(-1\\) when \\(\\cos x>0\\), \\(1\\) when \\(\\cos x<0\\).",
+              "manual": true
+            },
+            {
+              "id": "penrith2020-e1-q11diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) State the domain and range for this function.",
+              "hint": "Look at the inner function first.",
+              "steps": [
+                {
+                  "explain": "\\(\\sin x\\) is defined for all real \\(x\\) and lies from \\(-1\\) to \\(1\\).",
+                  "work": "\\(-1\\le\\sin x\\le1\\)"
+                },
+                {
+                  "explain": "So inverse cosine is always defined.",
+                  "work": "\\(0\\le y\\le\\pi\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the domain of inverse cosine for \\(x\\) or the range of inverse sine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "domain and range",
+                  "note": "Inner function, then outer."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "11diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "Domain: all real \\(x\\); range: \\(0\\le y\\le\\pi\\)",
+                "Domain: \\(-1\\le x\\le1\\); range: \\(0\\le y\\le\\pi\\)",
+                "Domain: all real \\(x\\); range: \\(-\\dfrac{\\pi}{2}\\le y\\le\\dfrac{\\pi}{2}\\)",
+                "Domain: \\(0\\le x\\le2\\pi\\); range: all real \\(y\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q11div",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iv) Hence, neatly sketch the function over the domain \\(0\\le x\\le2\\pi\\).",
+              "hint": "The gradient is \\(\\pm1\\), so the graph is made of straight segments.",
+              "steps": [
+                {
+                  "explain": "Key points.",
+                  "work": "\\(\\left(0,\\dfrac{\\pi}{2}\\right),\\ \\left(\\dfrac{\\pi}{2},0\\right),\\ \\left(\\dfrac{3\\pi}{2},\\pi\\right),\\ \\left(2\\pi,\\dfrac{\\pi}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Gradient from part (ii).",
+                  "work": "\\(-1\\text{ when }\\cos x>0,\\quad1\\text{ when }\\cos x<0\\)"
+                },
+                {
+                  "explain": "Join with straight lines.",
+                  "work": "\\(0\\le y\\le\\pi\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 200\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.0\" y1=\"150.0\" x2=\"352.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"360.0,150.0 351.0,153.6 351.0,146.4\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"164.4\" x2=\"45.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"45.0,13.2 48.6,22.2 41.4,22.2\" fill=\"#1e293b\"/><text x=\"366.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"35.0\" y=\"19.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"45.0,93.5 115.7,150.0 257.1,36.9 327.7,93.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"93.5\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"327.7\" cy=\"93.5\" r=\"4.5\" fill=\"#2563eb\"/><line x1=\"115.7\" y1=\"146.0\" x2=\"115.7\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"115.7\" y=\"164.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"112.0\" y1=\"168.1\" x2=\"119.3\" y2=\"168.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"115.7\" y=\"181.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"257.1\" y1=\"146.0\" x2=\"257.1\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"257.1\" y=\"164.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"249.8\" y1=\"168.1\" x2=\"264.3\" y2=\"168.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"257.1\" y=\"181.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"186.4\" y1=\"146.0\" x2=\"186.4\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"186.4\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"327.7\" y1=\"146.0\" x2=\"327.7\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"327.7\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"31.0\" y=\"88.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"27.4\" y1=\"91.6\" x2=\"34.6\" y2=\"91.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"31.0\" y=\"104.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"33.0\" y=\"40.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"45.0\" y1=\"36.9\" x2=\"257.1\" y2=\"36.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the gradients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "11div",
+                "origin": "teacher"
+              },
+              "answer": "Straight lines through \\((0,\\dfrac{\\pi}{2}),(\\dfrac{\\pi}{2},0),(\\dfrac{3\\pi}{2},\\pi),(2\\pi,\\dfrac{\\pi}{2})\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4283,6 +4512,57 @@
             "\\(2(x^2+2x+6)\\sqrt{1+x}+C\\)",
             "\\((x^2+2x-4)\\sqrt{1+x}+C\\)",
             "\\(10(x^2+2x)\\sqrt{1+x}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2020-e1-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_{-1}^02x\\sqrt{1+x}\\,dx\\) using the substitution \\(u=1+x\\).",
+          "hint": "Write \\(x\\) and the limits in terms of \\(u\\).",
+          "steps": [
+            {
+              "explain": "Substitution and limits.",
+              "work": "\\(x=u-1,\\ du=dx,\\quad x=-1:u=0,\\ x=0:u=1\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_0^12(u-1)u^{\\frac{1}{2}}\\,du=\\int_0^1\\left(2u^{\\frac{3}{2}}-2u^{\\frac{1}{2}}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac{4}{5}u^{\\frac{5}{2}}-\\dfrac{4}{3}u^{\\frac{3}{2}}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{4}{5}-\\dfrac{4}{3}=-\\dfrac{8}{15}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These lose the sign or the factor \\(2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{8}{15}\\)",
+            "\\(\\dfrac{8}{15}\\)",
+            "\\(-\\dfrac{4}{15}\\)",
+            "\\(-\\dfrac{32}{15}\\)"
           ],
           "answer": 0
         }

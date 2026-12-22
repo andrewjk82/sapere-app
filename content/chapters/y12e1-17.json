@@ -510,6 +510,57 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The continuous random variable, \\(X\\), has the following probability density function:\n\\(f(x)=\\begin{cases}ax^2(4-x),& 1\\le x\\le4\\\\ 0& \\text{otherwise}\\end{cases}\\)\nWhat could be the value of \\(a\\)?",
+          "hint": "The total area under a density is \\(1\\).",
+          "steps": [
+            {
+              "explain": "Total probability.",
+              "work": "\\(a\\int_1^4(4x^2-x^3)\\,dx=1\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(a\\left[\\dfrac{4x^3}{3}-\\dfrac{x^4}{4}\\right]_1^4=1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(a\\left(\\dfrac{64}{3}-\\dfrac{13}{12}\\right)=\\dfrac{81}{4}a=1\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(a=\\dfrac{4}{81}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(\\dfrac{81}{4}\\) is the integral itself."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "probability density function",
+              "note": "Area equals \\(1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{81}{4}\\)",
+            "\\(\\dfrac{4}{81}\\)",
+            "\\(0\\)",
+            "\\(1\\)"
+          ],
+          "answer": 1
         }
       ]
     }

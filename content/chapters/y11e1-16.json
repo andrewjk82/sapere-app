@@ -3582,6 +3582,104 @@
             "\\(\\dfrac{119}{120}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2020-e1-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "penrith2020-e1-q14ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Express \\(\\sin2\\theta\\) and \\(\\cos2\\theta\\) in terms of \\(t=\\tan\\theta\\).",
+              "hint": "Divide by \\(\\cos^2\\theta+\\sin^2\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Sine.",
+                  "work": "\\(\\sin2\\theta=\\dfrac{2\\sin\\theta\\cos\\theta}{\\cos^2\\theta+\\sin^2\\theta}=\\dfrac{2t}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Cosine.",
+                  "work": "\\(\\cos2\\theta=\\dfrac{\\cos^2\\theta-\\sin^2\\theta}{\\cos^2\\theta+\\sin^2\\theta}=\\dfrac{1-t^2}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap or mix up the formulae."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Use \\(t\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sin2\\theta=\\dfrac{2t}{1+t^2},\\ \\cos2\\theta=\\dfrac{1-t^2}{1+t^2}\\)",
+                "\\(\\sin2\\theta=\\dfrac{1-t^2}{1+t^2},\\ \\cos2\\theta=\\dfrac{2t}{1+t^2}\\)",
+                "\\(\\sin2\\theta=\\dfrac{2t}{1-t^2},\\ \\cos2\\theta=\\dfrac{1-t^2}{1+t^2}\\)",
+                "\\(\\sin2\\theta=\\dfrac{2t}{1+t^2},\\ \\cos2\\theta=\\dfrac{1+t^2}{1-t^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q14aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, prove that, for \\(0<\\theta<\\dfrac{\\pi}{2}\\), \\(\\dfrac{1+\\sin2\\theta-\\cos2\\theta}{1+\\sin2\\theta+\\cos2\\theta}=\\tan\\theta\\)",
+              "hint": "Substitute the formulae from part (i).",
+              "steps": [
+                {
+                  "explain": "Numerator times \\(1+t^2\\).",
+                  "work": "\\((1+t^2)+2t-(1-t^2)=2t^2+2t\\)"
+                },
+                {
+                  "explain": "Denominator times \\(1+t^2\\).",
+                  "work": "\\((1+t^2)+2t+(1-t^2)=2+2t\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{2t(t+1)}{2(t+1)}=t=\\tan\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Start from the left side."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "Substituting gives \\(\\dfrac{2t^2+2t}{2+2t}=t\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8643,6 +8741,117 @@
             "\\(\\theta\\approx1.38,\\ 6.25\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2020-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "penrith2020-e1-q12ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Express \\(\\sqrt3\\cos x-\\sin x\\) in the form \\(A\\cos(x+\\alpha)\\) where \\(\\alpha\\) is an acute angle.",
+              "hint": "Expand and match coefficients.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(A\\cos x\\cos\\alpha-A\\sin x\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match.",
+                  "work": "\\(A\\cos\\alpha=\\sqrt3,\\quad A\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(A=2,\\quad\\tan\\alpha=\\dfrac{1}{\\sqrt3},\\ \\alpha=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have the wrong angle, size or sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acute angle",
+                  "note": "Choose the first quadrant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(2\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(\\sqrt2\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(2\\cos\\left(x-\\dfrac{\\pi}{6}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2020-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, solve the equation \\(\\sqrt3\\cos x-\\sin x=1\\) for \\(0\\le x\\le2\\pi\\)",
+              "hint": "Use part (i).",
+              "steps": [
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\cos\\left(x+\\dfrac{\\pi}{6}\\right)=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Angles in range.",
+                  "work": "\\(x+\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{3\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others forget to subtract \\(\\alpha\\) or miss a root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the form from (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{3\\pi}{2}\\)",
+                "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)",
+                "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{7\\pi}{6}\\)",
+                "\\(x=\\dfrac{\\pi}{6}\\) only"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     }
