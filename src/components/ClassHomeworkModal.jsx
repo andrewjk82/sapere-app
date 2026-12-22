@@ -80,6 +80,8 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
         const fields = {
           learnedTopics: selected, homeworkPapers: papers, homework, reminderSent: false, updatedAt: stamp,
           homeworkDueDate: homework ? nextLessonDate(sessions, sid, lesson.date) : '',
+          // Setting homework on a lesson whose homework was withdrawn (or that was only recorded late) gives it out again.
+          ...(homework && s.homeworkStatus === 'deleted' ? { homeworkStatus: '' } : {}),
           ...(focusKept ? { homeworkFocus: [...(s.homeworkFocus || []).filter((f) => f.topicId !== focus.topic.id), { topicId: focus.topic.id, kind: focus.kind || '', before: focus.baseline.before, setOn: todayKey() }] } : {}),
         };
         patches.set(s.id, fields);

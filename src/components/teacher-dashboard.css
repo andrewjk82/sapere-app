@@ -18,6 +18,16 @@
 .tdash-assigned { margin-left: auto; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px 0 18px; border: 0; border-radius: 16px; background: var(--t-ac); color: #fff !important; font-size: 1rem; font-weight: 900; }
 .tdash-assigned b { padding: 3px 11px; border-radius: 10px; background: #fff; color: var(--t-ac); }
 
+.tdash-assigned--records { background: var(--t-red); }
+.tdash-assigned--records b { color: var(--t-red); }
+.tdash-assigned--records + .tdash-assigned { margin-left: 0; }
+.tdash-papers { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.tdash-papers button { min-height: 40px; padding: 0 13px; border: 0; border-radius: 12px; background: #ece5fb; color: #4a2f2a; font: 800 0.9rem 'Nunito', var(--font-sans); cursor: pointer; }
+.tdash-paper-add { display: flex; align-items: center; gap: 12px; }
+.tdash-paper-add .cls-modal-text { flex: 1; min-width: 0; }
+.tdash-paper-add .cls-link, .tdash-record-acts .cls-link { flex: none; min-height: 44px; }
+.tdash-record-acts { flex-wrap: wrap; }
+
 .tdash-card { min-width: 0; min-height: 0; display: flex; flex-direction: column; padding: 15px 18px; border-radius: 20px; background: var(--t-card); }
 .tdash-card h3 { margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 1.05rem; font-weight: 900; line-height: 1.25; color: var(--t-ink); }
 .tdash-card h3 > .tdash-link { margin: -10px -8px -10px auto; }

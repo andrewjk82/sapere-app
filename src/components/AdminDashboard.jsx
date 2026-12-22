@@ -5,7 +5,9 @@ import { db } from '../firebase/config';
 import useLiveDoc from '../hooks/useLiveDoc';
 import taxonomyData from '../../tools/scripts/output/question_types_taxonomy.json';
 import useHomeworkInbox from '../hooks/useHomeworkInbox';
+import useLessonRecords from '../hooks/useLessonRecords';
 import HomeworkAssignedPage from './homework/HomeworkAssignedPage';
+import LessonRecordsPage from './homework/LessonRecordsPage';
 import HomeworkSubmissionViewer from './homework/HomeworkSubmissionViewer';
 import './teacher-dashboard.css';
 
@@ -152,6 +154,8 @@ const AdminDashboard = ({
 }) => {
   const buckets = useMemo(() => buildBuckets(students), [students]);
   const homework = useHomeworkInbox();
+  const records = useLessonRecords();
+  const [recordsOpen, setRecordsOpen] = useState(false);
   const [assignedOpen, setAssignedOpen] = useState(false);
   const [openHomeworkId, setOpenHomeworkId] = useState(null);
   const [importStatus, setImportStatus] = useState(null); // null | 'running' | 'done' | 'error'
@@ -245,12 +249,30 @@ const AdminDashboard = ({
     );
   }
 
+  if (recordsOpen) {
+    return (
+      <LessonRecordsPage
+        lessons={records.lessons}
+        sessions={records.sessions}
+        students={students}
+        failed={records.failed}
+        onSaved={records.applySaved}
+        onBack={() => setRecordsOpen(false)}
+      />
+    );
+  }
+
   return (
     <>
     <div className="tdash tdash--one">
       <header className="tdash-top">
         <h2>{greeting()}, {userName}</h2>
         <span className="tdash-top__date">{formatDate()}</span>
+        {(records.failed || records.lessons?.length > 0) && (
+          <button type="button" className="tdash-assigned tdash-assigned--records" onClick={() => setRecordsOpen(true)}>
+            Lessons to record <b>{records.failed ? '!' : records.lessons.length}</b>
+          </button>
+        )}
         <button type="button" className="tdash-assigned" onClick={() => setAssignedOpen(true)}>
           Homework assigned <b>{homework.failed.assigned ? '!' : homework.assigned?.length ?? '…'}</b>
         </button>

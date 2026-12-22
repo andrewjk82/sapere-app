@@ -222,7 +222,7 @@ export async function fetchPendingSubmissions() {
 // dashboard does not re-read it. The old version read every session ever.
 const ASSIGNMENT_WINDOW_DAYS = HOMEWORK_ACTIVE_WINDOW_DAYS;
 const ASSIGNMENT_CACHE_MS = 10 * 60 * 1000;
-let assignmentsCache = null; // { at, list }
+let assignmentsCache = null; // { at, list, sessions }
 let assignmentsInFlight = null; // the inbox asks for the list twice at once; read the sessions once
 
 const dateKeyDaysAgo = (days) => {
@@ -266,8 +266,31 @@ async function loadHomeworkAssignments() {
       };
     })
     .sort((a, b) => (a.homeworkDueDate || a.date || '').localeCompare(b.homeworkDueDate || b.date || ''));
-  assignmentsCache = { at: Date.now(), list };
+  assignmentsCache = { at: Date.now(), list, sessions };
   return list;
+}
+
+/**
+ * Every lesson of the window above, from the same read as the homework list. When that list is a few minutes old, only the
+ * lessons `recheckIds(list)` names are read again (one just written up in Class must not still be listed as empty).
+ */
+export async function fetchDashboardSessions(recheckIds) {
+  const reused = Boolean(assignmentsCache) && Date.now() - assignmentsCache.at < ASSIGNMENT_CACHE_MS;
+  await fetchHomeworkAssignments();
+  const sessions = assignmentsCache?.sessions || [];
+  const ids = reused ? recheckIds(sessions) : [];
+  if (!ids.length) return sessions;
+  const now = new Map((await Promise.all(ids.map((id) => getDoc(doc(db, 'sessions', id))))).map((s) => [s.id, s.exists() ? { id: s.id, ...s.data() } : null]));
+  return sessions.map((s) => (now.has(s.id) ? now.get(s.id) : s)).filter(Boolean);
+}
+
+// A late lesson record. patches: Map(sessionId → fields), one per student of the lesson, saved together.
+export async function saveLessonRecord(patches) {
+  const batch = writeBatch(db);
+  patches.forEach((fields, id) => batch.update(doc(db, 'sessions', id), { ...fields, classUpdatedAt: serverTimestamp(), updatedAt: new Date().toISOString() }));
+  await withTimeout(batch.commit(), 15000);
+  clearHomeworkTopicHistoryCache();
+  if (assignmentsCache) assignmentsCache = { ...assignmentsCache, sessions: assignmentsCache.sessions.map((s) => (patches.has(s.id) ? { ...s, ...patches.get(s.id) } : s)) };
 }
 
 // One write each, no reads: the cached list just drops the card, so the dashboard does not re-read every session.
