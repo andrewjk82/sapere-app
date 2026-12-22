@@ -2857,6 +2857,350 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What are the zeros of the polynomial \\(P(x)=x^3-3x^2+x+5\\)?",
+          "hint": "Test \\(x=\\pm1\\) with the factor theorem, then solve the remaining quadratic.",
+          "steps": [
+            {
+              "explain": "Test \\(x=-1\\).",
+              "work": "\\(P(-1)=-1-3-1+5=0\\ \\Rightarrow\\ (x+1)\\ \\text{is a factor}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(P(x)=(x+1)(x^2-4x+5)\\)"
+            },
+            {
+              "explain": "Solve the quadratic by completing the square.",
+              "work": "\\((x-2)^2=-1\\ \\Rightarrow\\ x=2\\pm i\\)"
+            },
+            {
+              "explain": "Check with the sum of zeros.",
+              "work": "\\(-1+(2+i)+(2-i)=3\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(x=1\\) is not a zero (\\(P(1)=4\\)). With \\(-2\\pm i\\) the sum of zeros would be \\(-5\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "zeros",
+              "note": "Real coefficients: complex zeros come in conjugate pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1,\\ -2+i,\\ -2-i\\)",
+            "\\(1,\\ 2+i,\\ 2-i\\)",
+            "\\(-1,\\ -2+i,\\ -2-i\\)",
+            "\\(-1,\\ 2+i,\\ 2-i\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sgs2020-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The polynomial \\(P(z)\\) has real coefficients. The complex number \\(\\alpha\\) is of the form \\(a+ib\\), where \\(a\\) and \\(b\\) are both real, non-zero and distinct.\n\nIf \\(P(a)\\), \\(P'(a)\\), \\(P(b)\\), \\(P'(b)\\) and \\(P(\\alpha)\\) are all zero, what is the minimum degree of \\(P(z)\\)?",
+          "hint": "What does \\(P(a)=P'(a)=0\\) tell you? What must also be a zero when the coefficients are real?",
+          "steps": [
+            {
+              "explain": "\\(P(a)=0\\) and \\(P'(a)=0\\) mean \\(a\\) is a zero of multiplicity at least 2. The same for \\(b\\).",
+              "work": "\\((z-a)^2\\ \\text{and}\\ (z-b)^2\\ \\text{are factors}\\)"
+            },
+            {
+              "explain": "\\(\\alpha=a+ib\\) is non-real since \\(b\\neq0\\), and the coefficients are real, so its conjugate is also a zero.",
+              "work": "\\(P(\\alpha)=0\\ \\Rightarrow\\ P(\\bar\\alpha)=0\\)"
+            },
+            {
+              "explain": "\\(a\\neq b\\), so the two double zeros are different. Count.",
+              "work": "\\(2+2+1+1=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "4 forgets the complex pair. 5 forgets the conjugate. 7 would need another zero that is not forced."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "real coefficients",
+              "note": "Non-real zeros come in conjugate pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(7\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sgs2020-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Two of the zeros of \\(P(x)=x^4-12x^3+54x^2-108x+85\\) are \\(a+ib\\) and \\(2a+ib\\), where \\(a\\) and \\(b\\) are real and \\(b>0\\).",
+          "parts": [
+            {
+              "id": "sgs2020-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the values of \\(a\\) and \\(b\\).",
+              "hint": "The coefficients are real, so the conjugates are zeros too. Use the sum and product of all four.",
+              "steps": [
+                {
+                  "explain": "The four zeros.",
+                  "work": "\\(a\\pm ib,\\qquad 2a\\pm ib\\)"
+                },
+                {
+                  "explain": "Sum of zeros is \\(12\\).",
+                  "work": "\\(2a+4a=12\\ \\Rightarrow\\ a=2\\)"
+                },
+                {
+                  "explain": "Product of zeros is \\(85\\).",
+                  "work": "\\((a^2+b^2)(4a^2+b^2)=85\\ \\Rightarrow\\ (4+b^2)(16+b^2)=85\\)"
+                },
+                {
+                  "explain": "Solve for \\(b^2\\).",
+                  "work": "\\(b^4+20b^2-21=0\\ \\Rightarrow\\ (b^2-1)(b^2+21)=0\\)"
+                },
+                {
+                  "explain": "\\(b\\) is real and positive.",
+                  "work": "\\(b=1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\sqrt{21}\\) takes the negative root \\(b^2=-21\\). \\(a=3\\) or \\(a=1\\) do not give a sum of \\(12\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the values",
+                  "note": "The conjugates are zeros too."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=2,\\ b=\\sqrt{21}\\)",
+                "\\(a=2,\\ b=1\\)",
+                "\\(a=3,\\ b=1\\)",
+                "\\(a=1,\\ b=2\\)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "sgs2020-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Hence or otherwise express \\(P(x)\\) as the product of quadratic factors with real coefficients.",
+              "hint": "A conjugate pair \\(\\alpha,\\bar\\alpha\\) gives \\(x^2-2\\text{Re}(\\alpha)x+|\\alpha|^2\\).",
+              "steps": [
+                {
+                  "explain": "Pair \\(2\\pm i\\).",
+                  "work": "\\(x^2-4x+5\\)"
+                },
+                {
+                  "explain": "Pair \\(4\\pm i\\).",
+                  "work": "\\(x^2-8x+17\\)"
+                },
+                {
+                  "explain": "Multiply the factors.",
+                  "work": "\\(P(x)=(x^2-4x+5)(x^2-8x+17)\\)"
+                },
+                {
+                  "explain": "Check the constant and the \\(x^2\\) coefficient.",
+                  "work": "\\(5\\times17=85,\\qquad5+17+32=54\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second has the signs of the sums wrong; the third uses \\(a^2-b^2\\); the last swaps the products."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "quadratic factors",
+                  "note": "One quadratic per conjugate pair."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x^2-4x+5)(x^2-8x+17)\\)",
+                "\\((x^2+4x+5)(x^2+8x+17)\\)",
+                "\\((x^2-4x+3)(x^2-8x+15)\\)",
+                "\\((x^2-4x+17)(x^2-8x+5)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs2020-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The polynomial \\(P(x)=x^5+px^4+qx^3+(2q-1)x^2+4px+r\\), where \\(p,q,r\\in\\mathbf{R}\\), has a zero of \\(x=-1\\) with multiplicity 3.",
+          "parts": [
+            {
+              "id": "sgs2020-ext2-q14ai",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(i) Find the values of \\(p\\), \\(q\\) and \\(r\\).",
+              "hint": "A triple zero means \\(P(-1)=P'(-1)=P''(-1)=0\\).",
+              "steps": [
+                {
+                  "explain": "Derivatives.",
+                  "work": "\\(P'(x)=5x^4+4px^3+3qx^2+2(2q-1)x+4p\\)\n\\(P''(x)=20x^3+12px^2+6qx+2(2q-1)\\)"
+                },
+                {
+                  "explain": "\\(P'(-1)=0\\): the \\(p\\) terms cancel.",
+                  "work": "\\(5-4p+3q-4q+2+4p=0\\ \\Rightarrow\\ q=7\\)"
+                },
+                {
+                  "explain": "\\(P''(-1)=0\\).",
+                  "work": "\\(-20+12p-6q+4q-2=0\\ \\Rightarrow\\ 12p=2q+22=36,\\ \\ p=3\\)"
+                },
+                {
+                  "explain": "\\(P(-1)=0\\).",
+                  "work": "\\(-1+p-q+2q-1-4p+r=0\\ \\Rightarrow\\ r=3p-q+2=4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Each has a sign slip or swaps \\(p\\) and \\(q\\); test \\(P(-1)\\) to see."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the values",
+                  "note": "Multiplicity 3: \\(P\\) and its first two derivatives vanish at \\(x=-1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(p=3,\\ q=7,\\ r=4\\)",
+                "\\(p=3,\\ q=7,\\ r=-4\\)",
+                "\\(p=-3,\\ q=7,\\ r=4\\)",
+                "\\(p=7,\\ q=3,\\ r=4\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2020-ext2-q14aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find the other zeros of \\(P(x)\\).",
+              "hint": "Divide by \\((x+1)^3\\), or use the sum and product of the zeros.",
+              "steps": [
+                {
+                  "explain": "With the values from part (i).",
+                  "work": "\\(P(x)=x^5+3x^4+7x^3+13x^2+12x+4\\)"
+                },
+                {
+                  "explain": "Let the other zeros be \\(\\beta,\\gamma\\). Sum of zeros is \\(-3\\).",
+                  "work": "\\(-3+\\beta+\\gamma=-3\\ \\Rightarrow\\ \\beta+\\gamma=0\\)"
+                },
+                {
+                  "explain": "Product of zeros is \\(-4\\).",
+                  "work": "\\((-1)^3\\beta\\gamma=-4\\ \\Rightarrow\\ \\beta\\gamma=4\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\beta^2=-4\\ \\Rightarrow\\ \\beta=\\pm2i\\)"
+                },
+                {
+                  "explain": "Check.",
+                  "work": "\\((x+1)^3(x^2+4)=P(x)\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\pm2\\) gives product \\(-4\\) for \\(\\beta\\gamma\\); \\(\\pm4i\\) gives product \\(16\\); \\(1,4\\) have the wrong sum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i) values."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pm2\\)",
+                "\\(\\pm2i\\)",
+                "\\(\\pm4i\\)",
+                "\\(1\\) and \\(4\\)"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4255,6 +4599,60 @@
           ],
           "answer": 0,
           "solution": "No, because for it to be purely imaginary we need \\(\\dfrac{n\\pi}{3}=\\dfrac{\\pi}{2}+k\\pi\\) for some integer \\(k\\), which gives \\(n=\\dfrac{3}{2}+3k\\), never an integer."
+        },
+        {
+          "id": "sgs2020-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the smallest positive value of \\(\\theta\\) such that \\(e^{i\\theta}\\times e^{2i\\theta}=i\\)?",
+          "hint": "Add the indices, then write \\(i\\) in exponential form.",
+          "steps": [
+            {
+              "explain": "Multiply the powers: add the exponents.",
+              "work": "\\(e^{i\\theta}\\times e^{2i\\theta}=e^{3i\\theta}\\)"
+            },
+            {
+              "explain": "Write \\(i\\) in exponential form, allowing full turns.",
+              "work": "\\(i=e^{\\left(\\frac{\\pi}{2}+2k\\pi\\right)i}\\)"
+            },
+            {
+              "explain": "Equate the arguments.",
+              "work": "\\(3\\theta=\\dfrac{\\pi}{2}+2k\\pi\\ \\Rightarrow\\ \\theta=\\dfrac{\\pi}{6}+\\dfrac{2k\\pi}{3}\\)"
+            },
+            {
+              "explain": "The smallest positive value is at \\(k=0\\).",
+              "work": "\\(\\theta=\\dfrac{\\pi}{6}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 285\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"293.6\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,150.0 292.0,153.2 292.0,146.8\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"275.0\" x2=\"150.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,15.0 153.2,23.0 146.8,23.0\" fill=\"#94a3b8\"/><text x=\"296.0\" y=\"167.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"142.0\" y=\"23.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150.0\" cy=\"150.0\" r=\"105.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"240.9\" y2=\"97.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"240.9\" cy=\"97.5\" r=\"4.5\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"202.5\" y2=\"59.1\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"202.5\" cy=\"59.1\" r=\"4.5\" fill=\"#d97706\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"150.0\" y2=\"45.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"45.0\" r=\"4.5\" fill=\"#dc2626\"/><polyline points=\"184.0,150.0 184.0,149.4 184.0,148.8 184.0,148.2 183.9,147.6 183.9,147.0 183.8,146.4 183.7,145.9 183.7,145.3 183.6,144.7 183.5,144.1 183.4,143.5 183.3,142.9 183.1,142.4 183.0,141.8 182.8,141.2 182.7,140.6 182.5,140.1 182.3,139.5 182.1,138.9 181.9,138.4 181.7,137.8 181.5,137.3 181.3,136.7 181.1,136.2 180.8,135.6 180.6,135.1 180.3,134.6 180.0,134.0 179.7,133.5 179.4,133.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"198.7\" y=\"138.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><polyline points=\"188.1,128.0 187.3,126.7 186.5,125.4 185.6,124.1 184.7,122.9 183.7,121.7 182.7,120.6 181.7,119.4 180.6,118.3 179.4,117.3 178.3,116.3 177.1,115.3 175.9,114.4 174.6,113.5 173.3,112.7 172.0,111.9 170.7,111.2 169.3,110.5 167.9,109.8 166.5,109.2 165.0,108.7 163.6,108.2 162.1,107.7 160.6,107.3 159.1,107.0 157.6,106.7 156.1,106.4 154.6,106.2 153.1,106.1 151.5,106.0 150.0,106.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166.5\" y=\"92.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2θ</text><text x=\"249.6\" y=\"92.5\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e<tspan dy=\"-6.3\" font-size=\"10.5\">iθ</tspan></text><text x=\"209.5\" y=\"46.9\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e<tspan dy=\"-6.3\" font-size=\"10.5\">2iθ</tspan></text><text x=\"162.0\" y=\"39.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(\\dfrac{5\\pi}{6}\\) also works but is the next one. \\(\\dfrac{\\pi}{3}\\) uses \\(i=e^{\\pi i}\\). \\(\\dfrac{\\pi}{12}\\) divides \\(\\dfrac{\\pi}{4}\\) by 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest positive",
+              "note": "All solutions differ by \\(\\dfrac{2\\pi}{3}\\); choose the least positive one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{5\\pi}{6}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -7936,6 +8334,146 @@
           },
           "answer": "\\(\\tan(\\alpha+\\beta+\\gamma)=\\dfrac{S_1-S_3}{1-S_2}=\\dfrac{(a+1)-c}{1-(c-a)}=1\\).",
           "manual": true
+        },
+        {
+          "id": "sgs2020-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(z=e^{i\\theta}\\).",
+          "parts": [
+            {
+              "id": "sgs2020-ext2-q14ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(z^n-\\dfrac{1}{z^n}=2i\\sin(n\\theta)\\).",
+              "hint": "Use de Moivre's theorem for \\(n\\) and \\(-n\\).",
+              "steps": [
+                {
+                  "explain": "de Moivre.",
+                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)\n\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Cosine is even, sine is odd."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\) and \\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2020-ext2-q14cii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Show that \\(\\left(z-\\dfrac{1}{z}\\right)^5=\\left(z^5-\\dfrac{1}{z^5}\\right)-5\\left(z^3-\\dfrac{1}{z^3}\\right)+10\\left(z-\\dfrac{1}{z}\\right)\\).",
+              "hint": "Expand with the binomial theorem and pair the first with the last term.",
+              "steps": [
+                {
+                  "explain": "Binomial expansion.",
+                  "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^5=z^5-5z^4\\cdot\\dfrac{1}{z}+10z^3\\cdot\\dfrac{1}{z^2}-10z^2\\cdot\\dfrac{1}{z^3}+5z\\cdot\\dfrac{1}{z^4}-\\dfrac{1}{z^5}\\)"
+                },
+                {
+                  "explain": "Simplify each term.",
+                  "work": "\\(=z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
+                },
+                {
+                  "explain": "Group in pairs.",
+                  "work": "\\(=\\left(z^5-\\dfrac{1}{z^5}\\right)-5\\left(z^3-\\dfrac{1}{z^3}\\right)+10\\left(z-\\dfrac{1}{z}\\right)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Signs alternate in the expansion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "Binomial expansion with coefficients \\(1,5,10,10,5,1\\), then pair terms.",
+              "manual": true
+            },
+            {
+              "id": "sgs2020-ext2-q14ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence find \\(\\displaystyle\\int\\sin^5\\theta\\,d\\theta\\).",
+              "hint": "Put the results of (i) into (ii) to express \\(\\sin^5\\theta\\) with multiple angles, then integrate.",
+              "steps": [
+                {
+                  "explain": "Use (i) on both sides of (ii).",
+                  "work": "\\((2i\\sin\\theta)^5=2i\\sin5\\theta-5(2i\\sin3\\theta)+10(2i\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Since \\((2i)^5=32i\\):",
+                  "work": "\\(32i\\sin^5\\theta=2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\sin^5\\theta=\\dfrac1{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Integrate term by term.",
+                  "work": "\\(\\int\\sin^5\\theta\\,d\\theta=\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+c\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The first has all signs reversed; \\(\\dfrac1{32}\\) forgets the \\(2i\\) on the right; \\(\\dfrac{\\sin^6\\theta}{6}\\) ignores the chain rule."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i) and (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{16}\\left(\\dfrac{\\cos5\\theta}{5}-\\dfrac{5\\cos3\\theta}{3}+10\\cos\\theta\\right)+c\\)",
+                "\\(\\dfrac{1}{32}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+c\\)",
+                "\\(\\dfrac{\\sin^6\\theta}{6}+c\\)",
+                "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+c\\)"
+              ],
+              "answer": 3
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11788,6 +12326,166 @@
             "school": "Sydney Girls High School",
             "grade": "12",
             "number": "11d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs2020-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer all parts.",
+          "parts": [
+            {
+              "id": "sgs2020-ext2-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) By solving the equation \\(z^3+1=0\\), find the three cube roots of \\(-1\\).",
+              "hint": "Factorise as a sum of cubes.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(z^3+1=(z+1)(z^2-z+1)=0\\)"
+                },
+                {
+                  "explain": "First factor.",
+                  "work": "\\(z=-1\\)"
+                },
+                {
+                  "explain": "Second factor, by the quadratic formula.",
+                  "work": "\\(z=\\dfrac{1\\pm\\sqrt{1-4}}{2}=\\dfrac{1\\pm i\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "The three roots are equally spaced on the unit circle.",
+                  "work": "\\(\\arg z=\\pi,\\ \\pm\\dfrac{\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 245\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"130.0\" x2=\"273.6\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"280.0,130.0 272.0,133.2 272.0,126.8\" fill=\"#94a3b8\"/><line x1=\"140.0\" y1=\"240.0\" x2=\"140.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"140.0,15.0 143.2,23.0 136.8,23.0\" fill=\"#94a3b8\"/><text x=\"276.0\" y=\"147.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.0\" y=\"23.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"140.0\" cy=\"130.0\" r=\"90.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"140.0\" y1=\"130.0\" x2=\"50.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"130.0\" r=\"5\" fill=\"#2563eb\"/><line x1=\"140.0\" y1=\"130.0\" x2=\"185.0\" y2=\"52.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"185.0\" cy=\"52.1\" r=\"5\" fill=\"#2563eb\"/><line x1=\"140.0\" y1=\"130.0\" x2=\"185.0\" y2=\"207.9\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"185.0\" cy=\"207.9\" r=\"5\" fill=\"#2563eb\"/><text x=\"36.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"197.0\" y=\"46.1\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"197.0\" y=\"225.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"192.0\" y1=\"213.9\" x2=\"202.0\" y2=\"213.9\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"166.0,130.0 166.0,129.1 165.9,128.2 165.9,127.3 165.7,126.4 165.6,125.5 165.4,124.6 165.2,123.7 165.0,122.8 164.7,122.0 164.4,121.1 164.1,120.3 163.8,119.4 163.4,118.6 163.0,117.8 162.5,117.0 162.0,116.2 161.6,115.5 161.0,114.7 160.5,114.0 159.9,113.3 159.3,112.6 158.7,111.9 158.1,111.3 157.4,110.7 156.7,110.1 156.0,109.5 155.3,109.0 154.5,108.4 153.8,108.0 153.0,107.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"176.9\" y1=\"102.7\" x2=\"183.1\" y2=\"102.7\" stroke=\"#7c3aed\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"113.9\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The first two are roots of \\(z^3=1\\) or mix signs. The last has arguments \\(\\pm\\dfrac{\\pi}{6}\\), which are not cube roots of \\(-1\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "three cube roots",
+                  "note": "One real root and a conjugate pair."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1,\\ \\dfrac{-1\\pm i\\sqrt3}{2}\\)",
+                "\\(-1,\\ \\dfrac{-1\\pm i\\sqrt3}{2}\\)",
+                "\\(-1,\\ \\dfrac{1\\pm i\\sqrt3}{2}\\)",
+                "\\(-1,\\ \\dfrac{\\sqrt3\\pm i}{2}\\)"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "sgs2020-ext2-q12dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Let \\(\\omega\\) be a non-real cube root of \\(-1\\). Show that \\(\\omega^2=\\omega-1\\).",
+              "hint": "Which factor of \\(z^3+1\\) does a non-real root satisfy?",
+              "steps": [
+                {
+                  "explain": "\\(\\omega\\) is a cube root of \\(-1\\).",
+                  "work": "\\(\\omega^3+1=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((\\omega+1)(\\omega^2-\\omega+1)=0\\)"
+                },
+                {
+                  "explain": "\\(\\omega\\) is not real, so \\(\\omega\\neq-1\\).",
+                  "work": "\\(\\omega+1\\neq0\\ \\Rightarrow\\ \\omega^2-\\omega+1=0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\omega^2=\\omega-1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "non-real",
+                  "note": "So the factor \\(\\omega+1\\) can be divided out."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\omega\\) satisfies \\(z^2-z+1=0\\), so \\(\\omega^2=\\omega-1\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2020-ext2-q12diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence simplify \\((1-\\omega)^6\\).",
+              "hint": "Use part (ii) to replace \\(1-\\omega\\) by a single power of \\(\\omega\\).",
+              "steps": [
+                {
+                  "explain": "From part (ii).",
+                  "work": "\\(1-\\omega=-\\omega^2\\)"
+                },
+                {
+                  "explain": "Raise to the power 6; the minus sign disappears.",
+                  "work": "\\((1-\\omega)^6=(-\\omega^2)^6=\\omega^{12}\\)"
+                },
+                {
+                  "explain": "Use \\(\\omega^3=-1\\).",
+                  "work": "\\(\\omega^{12}=\\left(\\omega^3\\right)^4=(-1)^4=1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(-1\\) keeps a minus sign; \\(\\omega\\) miscounts the power; \\(64\\) treats \\(|1-\\omega|\\) as \\(2\\), but it is \\(1\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Rewrite \\(1-\\omega\\) first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1\\)",
+                "\\(-1\\)",
+                "\\(\\omega\\)",
+                "\\(64\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12d",
             "origin": "teacher"
           }
         }
