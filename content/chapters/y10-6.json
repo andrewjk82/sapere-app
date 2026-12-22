@@ -4970,6 +4970,191 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 300 188\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:280px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M 105 72 A 50 50 0 0 1 205 72\" fill=\"none\" fill-opacity=\"0\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><ellipse cx=\"155\" cy=\"72\" rx=\"50\" ry=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"105\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"205\" y1=\"72\" x2=\"155\" y2=\"172\" stroke=\"#1e293b\" stroke-width=\"1.9\"/><line x1=\"88\" y1=\"74\" x2=\"88\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"80\" y=\"126\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"600\">10 cm</text><line x1=\"230\" y1=\"24\" x2=\"230\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"238\" y=\"102\" font-size=\"11.5\" font-weight=\"600\">15 cm</text></svg>"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q16e",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The solid shown below is made up of a hemisphere and a cone.\nThe height of the cone is twice its radius and the entire solid is 15 cm high.\n\nFind the volume of the solid. You may leave your answer in exact form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 290\" width=\"100%\" height=\"auto\" style=\"max-width:364px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(34,0)\"><path d=\"M38,176 L110,26 L182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M38,176 A72,72 0 0 0 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M38,176 A72,14 0 0 0 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M38,176 A72,14 0 0 1 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"250.0\" y1=\"26.0\" x2=\"250.0\" y2=\"248.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"250.0,248.0 247.5,242.0 252.5,242.0\" fill=\"#475569\"/><polygon points=\"250.0,26.0 247.5,32.0 252.5,32.0\" fill=\"#475569\"/><line x1=\"110.0\" y1=\"26.0\" x2=\"256.0\" y2=\"26.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"248.0\" x2=\"256.0\" y2=\"248.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"141.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">15 cm</text></g></svg>"
+          },
+          "hint": "Call the radius \\(r\\). The cone is \\(2r\\) high and the hemisphere is \\(r\\) deep, so use the total height 15 cm to find \\(r\\) first. Then add the two volumes.",
+          "steps": [
+            {
+              "explain": "Let the radius of the hemisphere and cone be \\(r\\). The cone has height \\(2r\\) and the hemisphere has depth \\(r\\).",
+              "work": "\\(\\text{total height}=2r+r=3r\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 290\" width=\"100%\" height=\"auto\" style=\"max-width:364px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(34,0)\"><path d=\"M38,176 L110,26 L182,176 A72,14 0 0 1 38,176 Z\" fill=\"#dbeafe\" fill-opacity=\".9\" stroke=\"none\"/><path d=\"M38,176 A72,72 0 0 0 182,176 A72,14 0 0 1 38,176 Z\" fill=\"#dcfce7\" fill-opacity=\".95\" stroke=\"none\"/><path d=\"M38,176 L110,26 L182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M38,176 A72,72 0 0 0 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M38,176 A72,14 0 0 0 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M38,176 A72,14 0 0 1 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"250.0\" y1=\"26.0\" x2=\"250.0\" y2=\"248.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"250.0,248.0 247.5,242.0 252.5,242.0\" fill=\"#475569\"/><polygon points=\"250.0,26.0 247.5,32.0 252.5,32.0\" fill=\"#475569\"/><line x1=\"110.0\" y1=\"26.0\" x2=\"256.0\" y2=\"26.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"248.0\" x2=\"256.0\" y2=\"248.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"141.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">15 cm</text><line x1=\"110.0\" y1=\"176.0\" x2=\"182.0\" y2=\"176.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"176.0\" x2=\"110.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"176.0\" x2=\"110.0\" y2=\"248.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"26.0\" x2=\"20.0\" y2=\"176.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"15.0\" y1=\"26.0\" x2=\"25.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"15.0\" y1=\"176.0\" x2=\"25.0\" y2=\"176.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(11,101.0) rotate(-90)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">h = 2r</text></g><text x=\"146.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">r</text><text x=\"100.0\" y=\"220.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">r</text></g></svg>"
+              }
+            },
+            {
+              "explain": "The solid is 15 cm high, so solve for \\(r\\).",
+              "work": "\\(3r=15\\)\n\\(r=5\\ \\text{cm}\\)\n\\(\\text{cone height}=2r=10\\ \\text{cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 290\" width=\"100%\" height=\"auto\" style=\"max-width:364px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(34,0)\"><path d=\"M38,176 L110,26 L182,176 A72,14 0 0 1 38,176 Z\" fill=\"#dbeafe\" fill-opacity=\".9\" stroke=\"none\"/><path d=\"M38,176 A72,72 0 0 0 182,176 A72,14 0 0 1 38,176 Z\" fill=\"#dcfce7\" fill-opacity=\".95\" stroke=\"none\"/><path d=\"M38,176 L110,26 L182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M38,176 A72,72 0 0 0 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M38,176 A72,14 0 0 0 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M38,176 A72,14 0 0 1 182,176\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/><line x1=\"250.0\" y1=\"26.0\" x2=\"250.0\" y2=\"248.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"250.0,248.0 247.5,242.0 252.5,242.0\" fill=\"#475569\"/><polygon points=\"250.0,26.0 247.5,32.0 252.5,32.0\" fill=\"#475569\"/><line x1=\"110.0\" y1=\"26.0\" x2=\"256.0\" y2=\"26.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"248.0\" x2=\"256.0\" y2=\"248.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"141.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">15 cm</text><line x1=\"110.0\" y1=\"176.0\" x2=\"182.0\" y2=\"176.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"176.0\" x2=\"110.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"176.0\" x2=\"110.0\" y2=\"248.0\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"26.0\" x2=\"20.0\" y2=\"176.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"15.0\" y1=\"26.0\" x2=\"25.0\" y2=\"26.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"15.0\" y1=\"176.0\" x2=\"25.0\" y2=\"176.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(11,101.0) rotate(-90)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">h = 10 cm</text></g><text x=\"120.0\" y=\"208.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">r = 5 cm</text><text x=\"100.0\" y=\"220.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">5 cm</text></g></svg>"
+              }
+            },
+            {
+              "explain": "Volume of the cone: \\(V=\\dfrac{1}{3}\\pi r^2h\\) with \\(r=5,\\ h=10\\).",
+              "work": "\\(V_{\\text{cone}}=\\dfrac{1}{3}\\pi(5)^2(10)=\\dfrac{250\\pi}{3}\\)"
+            },
+            {
+              "explain": "Volume of the hemisphere: half of a sphere, \\(V=\\dfrac{1}{2}\\times\\dfrac{4}{3}\\pi r^3=\\dfrac{2}{3}\\pi r^3\\).",
+              "work": "\\(V_{\\text{hemisphere}}=\\dfrac{2}{3}\\pi(5)^3=\\dfrac{2}{3}\\pi(125)=\\dfrac{250\\pi}{3}\\)"
+            },
+            {
+              "explain": "Add the two volumes (same denominator).",
+              "work": "\\(V=\\dfrac{250\\pi}{3}+\\dfrac{250\\pi}{3}=\\dfrac{500\\pi}{3}\\ \\text{cm}^3\\)\n\\(\\approx523.6\\ \\text{cm}^3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(\\dfrac{250\\pi}{3}\\ \\text{cm}^3\\)): this is only the volume of the CONE. The hemisphere must be added.\nB (\\(100\\pi\\ \\text{cm}^3\\)): this used the wrong hemisphere formula \\(\\dfrac{2}{3}\\pi r^2\\) (the radius must be cubed).\nD (\\(250\\pi\\ \\text{cm}^3\\)): this used a whole SPHERE (\\(\\dfrac{4}{3}\\pi r^3=\\dfrac{500\\pi}{3}\\)) instead of a hemisphere.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Find the volume of the solid",
+              "note": "Total height \\(=2r+r=3r\\). Cone \\(\\dfrac{1}{3}\\pi r^2h\\), hemisphere \\(\\dfrac{2}{3}\\pi r^3\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{250\\pi}{3}\\ \\text{cm}^3\\)",
+            "\\(100\\pi\\ \\text{cm}^3\\)",
+            "\\(\\dfrac{500\\pi}{3}\\ \\text{cm}^3\\)",
+            "\\(250\\pi\\ \\text{cm}^3\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{500\\pi}{3}\\ \\text{cm}^3\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q16e"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q19d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The net of an open cone with radius \\(r\\) and slant height \\(l\\) is the major sector of a circle as shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 314\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M170,150 L291.7,110.4 A128,128 0 1 1 48.3,110.4 Z\" fill=\"#fff\" fill-opacity=\".9\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"229.8\" y1=\"140.0\" x2=\"231.9\" y2=\"120.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"115.7\" y1=\"122.9\" x2=\"102.5\" y2=\"137.5\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M192.8,142.6 A24,24 0 1 1 147.2,142.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"170.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">216°</text><circle cx=\"170.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "nsghs2022-y10-q19d-i",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Show that \\(r=\\dfrac{3}{5}l\\).",
+              "hint": "When the sector is rolled up into a cone, the curved edge (arc) of the sector becomes the circle around the base of the cone. So the arc length equals the circumference of the base.",
+              "steps": [
+                {
+                  "explain": "The sector is part of a circle of radius \\(l\\) (the slant height of the cone is the radius of the sector). Its angle is \\(216^\\circ\\) out of \\(360^\\circ\\) for a full circle.",
+                  "work": "\\(\\text{fraction of circle}=\\dfrac{216}{360}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 314\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M170,150 L291.7,110.4 A128,128 0 1 1 48.3,110.4 Z\" fill=\"#fef3c7\" fill-opacity=\".9\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"291.7\" y2=\"110.4\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"48.3\" y2=\"110.4\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"238.9\" y=\"122.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"700\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">l</text><text x=\"101.1\" y=\"122.2\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"700\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">l</text><line x1=\"229.8\" y1=\"140.0\" x2=\"231.9\" y2=\"120.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"115.7\" y1=\"122.9\" x2=\"102.5\" y2=\"137.5\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M192.8,142.6 A24,24 0 1 1 147.2,142.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"170.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">216°</text><circle cx=\"170.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the length of the curved edge (the arc) of the sector.",
+                  "work": "\\(\\text{arc length}=\\dfrac{216}{360}\\times2\\pi l\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 314\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M170,150 L291.7,110.4 A128,128 0 1 1 48.3,110.4 Z\" fill=\"#fef3c7\" fill-opacity=\".9\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M291.7,110.4 A128,128 0 1 1 48.3,110.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">red arc = 216 out of 360 of the full circle</text><line x1=\"229.8\" y1=\"140.0\" x2=\"231.9\" y2=\"120.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"115.7\" y1=\"122.9\" x2=\"102.5\" y2=\"137.5\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M192.8,142.6 A24,24 0 1 1 147.2,142.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"170.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">216°</text><circle cx=\"170.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "When the net is folded into the cone, this arc becomes the circle around the base, which has circumference \\(2\\pi r\\). The two lengths are equal.",
+                  "work": "\\(2\\pi r=\\dfrac{216}{360}\\times2\\pi l\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M50,190 L130,30 L210,190 A80,18 0 0 1 50,190 Z\" fill=\"#fef3c7\" fill-opacity=\".8\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M50,190 A80,18 0 0 0 210,190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"190.0\" x2=\"130.0\" y2=\"190.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"30.0\" x2=\"210.0\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">r</text><text x=\"192.0\" y=\"110.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"700\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">l</text><circle cx=\"130.0\" cy=\"190.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide both sides by \\(2\\pi\\).",
+                  "work": "\\(r=\\dfrac{216}{360}\\,l\\)"
+                },
+                {
+                  "explain": "Simplify the fraction by dividing top and bottom by 72.",
+                  "work": "\\(\\dfrac{216}{360}=\\dfrac{216\\div72}{360\\div72}=\\dfrac{3}{5}\\)\n\\(r=\\dfrac{3}{5}l\\) as required."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Arc length of the sector = circumference of the cone's base."
+                }
+              ],
+              "answer": "The arc length of the sector is \\(\\dfrac{216}{360}\\times2\\pi l\\) and this equals the base circumference \\(2\\pi r\\). So \\(2\\pi r=\\dfrac{216}{360}\\times2\\pi l\\), and dividing by \\(2\\pi\\) gives \\(r=\\dfrac{216}{360}l=\\dfrac{3}{5}l\\).",
+              "solution": "The arc length of the sector is \\(\\dfrac{216}{360}\\times2\\pi l\\) and this equals the base circumference \\(2\\pi r\\). So \\(2\\pi r=\\dfrac{216}{360}\\times2\\pi l\\), and dividing by \\(2\\pi\\) gives \\(r=\\dfrac{216}{360}l=\\dfrac{3}{5}l\\).",
+              "manual": true
+            },
+            {
+              "id": "nsghs2022-y10-q19d-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Given that the curved surface area of the cone is \\(60\\pi\\ \\text{cm}^2\\), find the radius of the cone.",
+              "hint": "The curved surface area of a cone is \\(\\pi rl\\). Use part (i) to replace \\(r\\) in terms of \\(l\\), so there is only one unknown, and solve for \\(l\\) first.",
+              "steps": [
+                {
+                  "explain": "Write the formula for the curved surface area (CSA) of a cone.",
+                  "work": "\\(\\text{CSA}=\\pi rl\\)"
+                },
+                {
+                  "explain": "Use part (i), \\(r=\\dfrac{3}{5}l\\), to remove \\(r\\). Set the CSA equal to \\(60\\pi\\).",
+                  "work": "\\(\\pi\\times\\dfrac{3}{5}l\\times l=60\\pi\\)\n\\(\\dfrac{3\\pi l^2}{5}=60\\pi\\)"
+                },
+                {
+                  "explain": "Divide both sides by \\(\\pi\\) and multiply by \\(\\dfrac{5}{3}\\).",
+                  "work": "\\(\\dfrac{3l^2}{5}=60\\)\n\\(l^2=60\\times\\dfrac{5}{3}=100\\)"
+                },
+                {
+                  "explain": "Take the positive square root (a length).",
+                  "work": "\\(l=10\\ \\text{cm}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M50,190 L130,30 L210,190 A80,18 0 0 1 50,190 Z\" fill=\"#fef3c7\" fill-opacity=\".8\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M50,190 A80,18 0 0 0 210,190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"190.0\" x2=\"130.0\" y2=\"190.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"30.0\" x2=\"210.0\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"110.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">l = 10 cm</text><text x=\"170.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">r = 6 cm</text><circle cx=\"130.0\" cy=\"190.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the radius using \\(r=\\dfrac{3}{5}l\\).",
+                  "work": "\\(r=\\dfrac{3}{5}\\times10=6\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Check: \\(\\pi rl=\\pi\\times6\\times10=60\\pi\\).",
+                  "work": "\\(r=6\\ \\text{cm}\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (10 cm): this is the slant height \\(l\\), not the radius \\(r\\). The radius is \\(\\dfrac{3}{5}l\\).\nC (36 cm): this is \\(r^2\\) (\\(6^2=36\\)), not \\(r\\).\nD (60 cm): this took \\(rl=60\\) to mean \\(r=60\\). The slant height is not 1.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "find the radius",
+                  "note": "CSA \\(=\\pi rl\\). Replace \\(r\\) by \\(\\dfrac{3}{5}l\\), solve for \\(l\\), then find \\(r\\)."
+                }
+              ],
+              "options": [
+                "10 cm",
+                "6 cm",
+                "36 cm",
+                "60 cm"
+              ],
+              "answer": 1,
+              "solution": "6 cm"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q19d"
+          }
         }
       ]
     },
@@ -5698,6 +5883,60 @@
             "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
             "school": "North Sydney Boys High School",
             "number": "Q7b"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Two geometrically similar ornaments have surface areas of \\(36\\ \\text{cm}^2\\) and \\(81\\ \\text{cm}^2\\) respectively. What is the ratio of their volumes?",
+          "hint": "Areas scale with the square of the length ratio and volumes scale with the cube. Go from the area ratio to the length ratio first, then to the volume ratio.",
+          "steps": [
+            {
+              "explain": "Write the ratio of surface areas and simplify by dividing both numbers by 9.",
+              "work": "\\(36:81=4:9\\)"
+            },
+            {
+              "explain": "Area is length times length, so the area ratio is the SQUARE of the length ratio. Take the square root of each part to find the length ratio.",
+              "work": "\\(\\text{length ratio}=\\sqrt4:\\sqrt9=2:3\\)"
+            },
+            {
+              "explain": "Volume is length times length times length, so the volume ratio is the CUBE of the length ratio.",
+              "work": "\\(\\text{volume ratio}=2^3:3^3\\)"
+            },
+            {
+              "explain": "Work out the cubes.",
+              "work": "\\(2^3=8,\\qquad3^3=27\\)\n\\(\\text{volume ratio}=8:27\\)"
+            },
+            {
+              "explain": "Check with two cubes of side 2 and side 3: surface areas \\(6\\times2^2=24\\) and \\(6\\times3^2=54\\) (ratio \\(24:54=4:9\\)), volumes 8 and 27.",
+              "work": "\\(8:27\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(2:3\\)): this is the LENGTH ratio. The volume ratio is its cube.\nB (\\(4:9\\)): this is the AREA ratio itself. The volume ratio is the cube of the length ratio.\nD (\\(16:81\\)): this squares the area ratio again (\\(4^2:9^2\\)). The volume ratio comes from the length ratio \\(2:3\\).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "ratio of their volumes",
+              "note": "Length ratio \\(k\\): areas \\(k^2\\), volumes \\(k^3\\)."
+            }
+          ],
+          "options": [
+            "\\(2:3\\)",
+            "\\(4:9\\)",
+            "\\(8:27\\)",
+            "\\(16:81\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(8:27\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q7"
           }
         }
       ]

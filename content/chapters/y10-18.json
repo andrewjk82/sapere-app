@@ -4639,6 +4639,117 @@
             "school": "North Sydney Boys High School",
             "number": "Q8a"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q17di",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "Two brands of light bulbs are being compared. For each brand, the life of the bulb is normally distributed.\n\nOne of the Brand B bulbs has a life of 400 hours. What is the z-score of this light bulb?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 334 110\" width=\"100%\" height=\"auto\" style=\"max-width:334px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"167.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Life of light bulbs (in hours)</text><rect x=\"2\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"24\" width=\"90\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"192\" y=\"24\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard deviation</text><rect x=\"2\" y=\"52\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand A</text><rect x=\"102\" y=\"52\" width=\"90\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">450</text><rect x=\"192\" y=\"52\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">25</text><rect x=\"2\" y=\"80\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand B</text><rect x=\"102\" y=\"80\" width=\"90\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">500</text><rect x=\"192\" y=\"80\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">50</text></svg>"
+          },
+          "hint": "The z-score is how many standard deviations the value is from the mean. Take the values for Brand B from the table.",
+          "steps": [
+            {
+              "explain": "Write the z-score formula: \\(z=\\dfrac{x-\\mu}{\\sigma}\\). For Brand B read the mean and standard deviation from the table.",
+              "work": "\\(x=400,\\quad\\mu=500,\\quad\\sigma=50\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 334 110\" width=\"100%\" height=\"auto\" style=\"max-width:334px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"167.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Life of light bulbs (in hours)</text><rect x=\"2\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"24\" width=\"90\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"192\" y=\"24\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard deviation</text><rect x=\"2\" y=\"52\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand A</text><rect x=\"102\" y=\"52\" width=\"90\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">450</text><rect x=\"192\" y=\"52\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">25</text><rect x=\"2\" y=\"80\" width=\"100\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand B</text><rect x=\"102\" y=\"80\" width=\"90\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">500</text><rect x=\"192\" y=\"80\" width=\"140\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">50</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(z=\\dfrac{400-500}{50}\\)"
+            },
+            {
+              "explain": "Calculate. The negative sign means the bulb lasts less than the mean.",
+              "work": "\\(z=\\dfrac{-100}{50}=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(2\\)): the sign is wrong. 400 hours is BELOW the mean of 500, so the z-score is negative.\nC (\\(-4\\)): this used Brand A's standard deviation (25). For Brand B use 50.\nD (\\(-100\\)): the result was not divided by the standard deviation.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "What is the z-score",
+              "note": "z-score \\(=\\dfrac{\\text{value}-\\text{mean}}{\\text{standard deviation}}\\)."
+            }
+          ],
+          "options": [
+            "\\(2\\)",
+            "\\(-2\\)",
+            "\\(-4\\)",
+            "\\(-100\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(-2\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q17di"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q17dii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Two brands of light bulbs are being compared. For each brand, the life of the bulb is normally distributed.\n\nA light bulb is considered defective if it lasts less than 400 hours. The following claim is made: “Brand A bulbs are more likely to be defective than Brand B light bulbs.”\n\nDo you agree with this claim? Justify your answer with reference to z-scores or standard deviations of the normal distributions.",
+          "hint": "Work out the z-score of 400 hours for BOTH brands, using each brand's own mean and standard deviation. Compare them. Equal z-scores mean an equal proportion of bulbs below that value.",
+          "steps": [
+            {
+              "explain": "Part (i) gave the z-score for Brand B: 400 hours is \\(\\dfrac{400-500}{50}=-2\\) standard deviations from its mean.",
+              "work": "\\(z_B=-2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 334 110\" width=\"100%\" height=\"auto\" style=\"max-width:334px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"167.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Life of light bulbs (in hours)</text><rect x=\"2\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"24\" width=\"90\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"192\" y=\"24\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard deviation</text><rect x=\"2\" y=\"52\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand A</text><rect x=\"102\" y=\"52\" width=\"90\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">450</text><rect x=\"192\" y=\"52\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">25</text><rect x=\"2\" y=\"80\" width=\"100\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand B</text><rect x=\"102\" y=\"80\" width=\"90\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">500</text><rect x=\"192\" y=\"80\" width=\"140\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">50</text></svg>"
+              }
+            },
+            {
+              "explain": "Now find the z-score of 400 hours for Brand A, using the mean 450 and standard deviation 25.",
+              "work": "\\(z_A=\\dfrac{400-450}{25}=\\dfrac{-50}{25}=-2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 334 110\" width=\"100%\" height=\"auto\" style=\"max-width:334px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"167.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Life of light bulbs (in hours)</text><rect x=\"2\" y=\"24\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\"></text><rect x=\"102\" y=\"24\" width=\"90\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Mean</text><rect x=\"192\" y=\"24\" width=\"140\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Standard deviation</text><rect x=\"2\" y=\"52\" width=\"100\" height=\"28\" fill=\"#bfdbfe\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand A</text><rect x=\"102\" y=\"52\" width=\"90\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">450</text><rect x=\"192\" y=\"52\" width=\"140\" height=\"28\" fill=\"#fde68a\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"70.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">25</text><rect x=\"2\" y=\"80\" width=\"100\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">Brand B</text><rect x=\"102\" y=\"80\" width=\"90\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"147.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">500</text><rect x=\"192\" y=\"80\" width=\"140\" height=\"28\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"262.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"500\" fill=\"#1e293b\">50</text></svg>"
+              }
+            },
+            {
+              "explain": "Both z-scores are the same. In every normal distribution, the proportion of values below a given z-score is the same (for \\(z=-2\\) about 2.5%, since about 95% lie within 2 standard deviations).",
+              "work": "\\(P(\\text{Brand A}<400)=P(\\text{Brand B}<400)\\approx2.5\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"109.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Brand A</text><text x=\"109.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">mean 450, standard deviation 25</text><path d=\"M14.0,168 L14.0,167.4 L14.9,167.3 L15.8,167.3 L16.7,167.2 L17.6,167.1 L18.5,167.0 L19.3,167.0 L20.2,166.9 L21.1,166.7 L22.0,166.6 L22.9,166.5 L23.8,166.4 L24.7,166.2 L25.6,166.1 L26.5,165.9 L27.4,165.7 L28.2,165.5 L29.1,165.3 L30.0,165.1 L30.9,164.9 L31.8,164.6 L32.7,164.3 L33.6,164.0 L34.5,163.7 L35.4,163.4 L36.3,163.0 L37.2,162.7 L38.0,162.3 L38.9,161.8 L39.8,161.4 L40.7,160.9 L41.6,160.4 L42.5,159.9 L43.4,159.3 L44.3,158.7 L45.2,158.1 L46.1,157.4 L47.0,156.7 L47.8,156.0 L48.7,155.3 L49.6,154.5 L49.6,168 Z\" fill=\"#dc2626\" fill-opacity=\".45\" stroke=\"none\"/><path d=\"M14.0,167.4 L15.6,167.3 L17.2,167.2 L18.8,167.0 L20.3,166.8 L21.9,166.6 L23.5,166.4 L25.1,166.2 L26.7,165.9 L28.2,165.5 L29.8,165.1 L31.4,164.7 L33.0,164.2 L34.6,163.7 L36.2,163.1 L37.8,162.4 L39.3,161.6 L40.9,160.8 L42.5,159.9 L44.1,158.8 L45.7,157.7 L47.2,156.5 L48.8,155.2 L50.4,153.7 L52.0,152.2 L53.6,150.5 L55.2,148.7 L56.8,146.7 L58.3,144.7 L59.9,142.5 L61.5,140.2 L63.1,137.8 L64.7,135.2 L66.2,132.5 L67.8,129.8 L69.4,126.9 L71.0,123.9 L72.6,120.9 L74.2,117.8 L75.8,114.6 L77.3,111.4 L78.9,108.2 L80.5,104.9 L82.1,101.7 L83.7,98.5 L85.2,95.4 L86.8,92.3 L88.4,89.4 L90.0,86.5 L91.6,83.8 L93.2,81.3 L94.8,78.9 L96.3,76.7 L97.9,74.7 L99.5,73.0 L101.1,71.5 L102.7,70.2 L104.2,69.3 L105.8,68.6 L107.4,68.1 L109.0,68.0 L110.6,68.1 L112.2,68.6 L113.8,69.3 L115.3,70.2 L116.9,71.5 L118.5,73.0 L120.1,74.7 L121.7,76.7 L123.2,78.9 L124.8,81.3 L126.4,83.8 L128.0,86.5 L129.6,89.4 L131.2,92.3 L132.8,95.4 L134.3,98.5 L135.9,101.7 L137.5,104.9 L139.1,108.2 L140.7,111.4 L142.2,114.6 L143.8,117.8 L145.4,120.9 L147.0,123.9 L148.6,126.9 L150.2,129.8 L151.8,132.5 L153.3,135.2 L154.9,137.8 L156.5,140.2 L158.1,142.5 L159.7,144.7 L161.2,146.7 L162.8,148.7 L164.4,150.5 L166.0,152.2 L167.6,153.7 L169.2,155.2 L170.8,156.5 L172.3,157.7 L173.9,158.8 L175.5,159.9 L177.1,160.8 L178.7,161.6 L180.2,162.4 L181.8,163.1 L183.4,163.7 L185.0,164.2 L186.6,164.7 L188.2,165.1 L189.8,165.5 L191.3,165.9 L192.9,166.2 L194.5,166.4 L196.1,166.6 L197.7,166.8 L199.2,167.0 L200.8,167.2 L202.4,167.3 L204.0,167.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"14.0\" y1=\"168.0\" x2=\"204.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"49.6\" y1=\"164.0\" x2=\"49.6\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"49.6\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">400</text><line x1=\"79.3\" y1=\"164.0\" x2=\"79.3\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.3\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">425</text><line x1=\"109.0\" y1=\"164.0\" x2=\"109.0\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"109.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">450</text><line x1=\"138.7\" y1=\"164.0\" x2=\"138.7\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.7\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">475</text><line x1=\"168.4\" y1=\"164.0\" x2=\"168.4\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.4\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">500</text><line x1=\"49.6\" y1=\"168.0\" x2=\"49.6\" y2=\"66.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"49.6\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">400 h</text><text x=\"109.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">400 h = mean − 2 SD</text><text x=\"331.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"600\" fill=\"#16a34a\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Brand B</text><text x=\"331.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">mean 500, standard deviation 50</text><path d=\"M236.0,168 L236.0,167.4 L236.9,167.3 L237.8,167.3 L238.7,167.2 L239.6,167.1 L240.5,167.0 L241.3,167.0 L242.2,166.9 L243.1,166.7 L244.0,166.6 L244.9,166.5 L245.8,166.4 L246.7,166.2 L247.6,166.1 L248.5,165.9 L249.4,165.7 L250.2,165.5 L251.1,165.3 L252.0,165.1 L252.9,164.9 L253.8,164.6 L254.7,164.3 L255.6,164.0 L256.5,163.7 L257.4,163.4 L258.3,163.0 L259.2,162.7 L260.0,162.3 L260.9,161.8 L261.8,161.4 L262.7,160.9 L263.6,160.4 L264.5,159.9 L265.4,159.3 L266.3,158.7 L267.2,158.1 L268.1,157.4 L269.0,156.7 L269.8,156.0 L270.7,155.3 L271.6,154.5 L271.6,168 Z\" fill=\"#dc2626\" fill-opacity=\".45\" stroke=\"none\"/><path d=\"M236.0,167.4 L237.6,167.3 L239.2,167.2 L240.8,167.0 L242.3,166.8 L243.9,166.6 L245.5,166.4 L247.1,166.2 L248.7,165.9 L250.2,165.5 L251.8,165.1 L253.4,164.7 L255.0,164.2 L256.6,163.7 L258.2,163.1 L259.8,162.4 L261.3,161.6 L262.9,160.8 L264.5,159.9 L266.1,158.8 L267.7,157.7 L269.2,156.5 L270.8,155.2 L272.4,153.7 L274.0,152.2 L275.6,150.5 L277.2,148.7 L278.8,146.7 L280.3,144.7 L281.9,142.5 L283.5,140.2 L285.1,137.8 L286.7,135.2 L288.2,132.5 L289.8,129.8 L291.4,126.9 L293.0,123.9 L294.6,120.9 L296.2,117.8 L297.8,114.6 L299.3,111.4 L300.9,108.2 L302.5,104.9 L304.1,101.7 L305.7,98.5 L307.2,95.4 L308.8,92.3 L310.4,89.4 L312.0,86.5 L313.6,83.8 L315.2,81.3 L316.8,78.9 L318.3,76.7 L319.9,74.7 L321.5,73.0 L323.1,71.5 L324.7,70.2 L326.2,69.3 L327.8,68.6 L329.4,68.1 L331.0,68.0 L332.6,68.1 L334.2,68.6 L335.8,69.3 L337.3,70.2 L338.9,71.5 L340.5,73.0 L342.1,74.7 L343.7,76.7 L345.2,78.9 L346.8,81.3 L348.4,83.8 L350.0,86.5 L351.6,89.4 L353.2,92.3 L354.8,95.4 L356.3,98.5 L357.9,101.7 L359.5,104.9 L361.1,108.2 L362.7,111.4 L364.2,114.6 L365.8,117.8 L367.4,120.9 L369.0,123.9 L370.6,126.9 L372.2,129.8 L373.8,132.5 L375.3,135.2 L376.9,137.8 L378.5,140.2 L380.1,142.5 L381.7,144.7 L383.2,146.7 L384.8,148.7 L386.4,150.5 L388.0,152.2 L389.6,153.7 L391.2,155.2 L392.8,156.5 L394.3,157.7 L395.9,158.8 L397.5,159.9 L399.1,160.8 L400.7,161.6 L402.2,162.4 L403.8,163.1 L405.4,163.7 L407.0,164.2 L408.6,164.7 L410.2,165.1 L411.8,165.5 L413.3,165.9 L414.9,166.2 L416.5,166.4 L418.1,166.6 L419.7,166.8 L421.2,167.0 L422.8,167.2 L424.4,167.3 L426.0,167.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.6\"/><line x1=\"236.0\" y1=\"168.0\" x2=\"426.0\" y2=\"168.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"271.6\" y1=\"164.0\" x2=\"271.6\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"271.6\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">400</text><line x1=\"301.3\" y1=\"164.0\" x2=\"301.3\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"301.3\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">450</text><line x1=\"331.0\" y1=\"164.0\" x2=\"331.0\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"331.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">500</text><line x1=\"360.7\" y1=\"164.0\" x2=\"360.7\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"360.7\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">550</text><line x1=\"390.4\" y1=\"164.0\" x2=\"390.4\" y2=\"172.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"390.4\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">600</text><line x1=\"271.6\" y1=\"168.0\" x2=\"271.6\" y2=\"66.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"271.6\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">400 h</text><text x=\"331.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">400 h = mean − 2 SD</text></svg>"
+              }
+            },
+            {
+              "explain": "So the two brands are equally likely to produce a defective bulb. The claim that Brand A is more likely is false: we DISAGREE.",
+              "work": "\\(\\text{Disagree: both have }z=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (Agree. Brand A has the lower mean (450 compared with 500), so more of its bulbs fall below 400 hours.): the lower mean alone does not decide it. Brand A's standard deviation is also smaller, so 400 hours is just as far (in standard deviations) from its mean.\nB (Agree. Brand A bulbs have a z-score of \\(-2\\) but Brand B bulbs have a z-score of \\(-4\\).): the z-score for Brand B is \\(\\dfrac{400-500}{50}=-2\\), not \\(-4\\) (\\(-4\\) comes from wrongly dividing by 25).\nD (Disagree. Brand B has the larger standard deviation, so more of its bulbs last less than 400 hours.): the conclusion is right but the reason is wrong. A larger standard deviation does not mean more defective bulbs: what matters is the z-score of 400 hours, which is the same for both.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Justify your answer",
+              "note": "Equal z-scores mean equal proportions below the value, whatever the mean and standard deviation."
+            }
+          ],
+          "options": [
+            "Agree. Brand A has the lower mean (450 compared with 500), so more of its bulbs fall below 400 hours.",
+            "Agree. Brand A bulbs have a z-score of \\(-2\\) but Brand B bulbs have a z-score of \\(-4\\).",
+            "Disagree. 400 hours is 2 standard deviations below the mean for BOTH brands (\\(z=-2\\)), so they are equally likely to be defective.",
+            "Disagree. Brand B has the larger standard deviation, so more of its bulbs last less than 400 hours."
+          ],
+          "answer": 2,
+          "solution": "Disagree. 400 hours is 2 standard deviations below the mean for BOTH brands (\\(z=-2\\)), so they are equally likely to be defective.",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q17dii"
+          }
         }
       ]
     },
@@ -7362,6 +7473,65 @@
           "figure": {
             "svg": "<svg viewBox=\"0 0 390 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:380px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><text x=\"195\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\">Lengths of Adult Flatback Sea Turtles in Papua New Guinea</text><line x1=\"25\" y1=\"88\" x2=\"368\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"53.4\" y1=\"28\" x2=\"53.4\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"53.4\" y1=\"84\" x2=\"53.4\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"53.4\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">43</text><line x1=\"111.39999999999999\" y1=\"28\" x2=\"111.39999999999999\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"111.39999999999999\" y1=\"84\" x2=\"111.39999999999999\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"111.39999999999999\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">53</text><line x1=\"140.39999999999998\" y1=\"28\" x2=\"140.39999999999998\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"140.39999999999998\" y1=\"84\" x2=\"140.39999999999998\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"140.39999999999998\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">58</text><line x1=\"186.79999999999998\" y1=\"28\" x2=\"186.79999999999998\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"186.79999999999998\" y1=\"84\" x2=\"186.79999999999998\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"186.79999999999998\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">66</text><line x1=\"227.4\" y1=\"28\" x2=\"227.4\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"227.4\" y1=\"84\" x2=\"227.4\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"227.4\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">73</text><line x1=\"314.4\" y1=\"28\" x2=\"314.4\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"314.4\" y1=\"84\" x2=\"314.4\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"314.4\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">88</text><line x1=\"343.4\" y1=\"28\" x2=\"343.4\" y2=\"92\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"343.4\" y1=\"84\" x2=\"343.4\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"343.4\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\">93</text><line x1=\"53.4\" y1=\"54\" x2=\"140.39999999999998\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"140.39999999999998\" y=\"38\" width=\"87.00000000000003\" height=\"32\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"186.79999999999998\" y1=\"38\" x2=\"186.79999999999998\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"227.4\" y1=\"54\" x2=\"314.4\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"348\" y=\"122\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"600\">Length (cm)</text></svg>"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A set of data is displayed in this box and whisker plot. Which of the following best describes this data?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 170\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"71.0\" x2=\"99.0\" y2=\"71.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"335.0\" y1=\"71.0\" x2=\"394.0\" y2=\"71.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"61.0\" x2=\"40.0\" y2=\"81.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"394.0\" y1=\"61.0\" x2=\"394.0\" y2=\"81.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"99.0\" y=\"48\" width=\"236.0\" height=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"128.5\" y1=\"48.0\" x2=\"128.5\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"122.0\" x2=\"394.0\" y2=\"122.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"118.0\" x2=\"40.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">140</text><line x1=\"99.0\" y1=\"118.0\" x2=\"99.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"99.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">150</text><line x1=\"158.0\" y1=\"118.0\" x2=\"158.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">160</text><line x1=\"217.0\" y1=\"118.0\" x2=\"217.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">170</text><line x1=\"276.0\" y1=\"118.0\" x2=\"276.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"276.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">180</text><line x1=\"335.0\" y1=\"118.0\" x2=\"335.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">190</text><line x1=\"394.0\" y1=\"118.0\" x2=\"394.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">200</text><line x1=\"69.5\" y1=\"119.5\" x2=\"69.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"128.5\" y1=\"119.5\" x2=\"128.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"187.5\" y1=\"119.5\" x2=\"187.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"246.5\" y1=\"119.5\" x2=\"246.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"305.5\" y1=\"119.5\" x2=\"305.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"364.5\" y1=\"119.5\" x2=\"364.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Read the five numbers from the plot, then compare the two halves of the box either side of the median. Where is the median inside the box?",
+          "steps": [
+            {
+              "explain": "Read the five-number summary from the scale.",
+              "work": "\\(\\text{minimum}=140,\\ Q_1=150,\\ \\text{median}=155,\\ Q_3=190,\\ \\text{maximum}=200\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 170\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"71.0\" x2=\"99.0\" y2=\"71.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"335.0\" y1=\"71.0\" x2=\"394.0\" y2=\"71.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"61.0\" x2=\"40.0\" y2=\"81.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"394.0\" y1=\"61.0\" x2=\"394.0\" y2=\"81.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"99.0\" y=\"48\" width=\"236.0\" height=\"46\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"128.5\" y1=\"48.0\" x2=\"128.5\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"122.0\" x2=\"394.0\" y2=\"122.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"118.0\" x2=\"40.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">140</text><line x1=\"99.0\" y1=\"118.0\" x2=\"99.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"99.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">150</text><line x1=\"158.0\" y1=\"118.0\" x2=\"158.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">160</text><line x1=\"217.0\" y1=\"118.0\" x2=\"217.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">170</text><line x1=\"276.0\" y1=\"118.0\" x2=\"276.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"276.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">180</text><line x1=\"335.0\" y1=\"118.0\" x2=\"335.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">190</text><line x1=\"394.0\" y1=\"118.0\" x2=\"394.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">200</text><line x1=\"69.5\" y1=\"119.5\" x2=\"69.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"128.5\" y1=\"119.5\" x2=\"128.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"187.5\" y1=\"119.5\" x2=\"187.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"246.5\" y1=\"119.5\" x2=\"246.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"305.5\" y1=\"119.5\" x2=\"305.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"364.5\" y1=\"119.5\" x2=\"364.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"71.0\" r=\"5\" fill=\"#7c3aed\"/><circle cx=\"99.0\" cy=\"71.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"128.5\" cy=\"71.0\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"335.0\" cy=\"71.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"394.0\" cy=\"71.0\" r=\"5\" fill=\"#7c3aed\"/><text x=\"40.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">min 140</text><text x=\"99.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Q1 150</text><text x=\"128.5\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#16a34a\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">median 155</text><text x=\"335.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Q3 190</text><text x=\"394.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">max 200</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the two parts of the box either side of the median.",
+              "work": "\\(\\text{median to }Q_1=155-150=5\\)\n\\(\\text{median to }Q_3=190-155=35\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 170\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"71.0\" x2=\"99.0\" y2=\"71.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"335.0\" y1=\"71.0\" x2=\"394.0\" y2=\"71.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"61.0\" x2=\"40.0\" y2=\"81.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"394.0\" y1=\"61.0\" x2=\"394.0\" y2=\"81.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"99.0\" y=\"48\" width=\"236.0\" height=\"46\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"128.5\" y1=\"48.0\" x2=\"128.5\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"122.0\" x2=\"394.0\" y2=\"122.0\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"118.0\" x2=\"40.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">140</text><line x1=\"99.0\" y1=\"118.0\" x2=\"99.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"99.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">150</text><line x1=\"158.0\" y1=\"118.0\" x2=\"158.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">160</text><line x1=\"217.0\" y1=\"118.0\" x2=\"217.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">170</text><line x1=\"276.0\" y1=\"118.0\" x2=\"276.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"276.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">180</text><line x1=\"335.0\" y1=\"118.0\" x2=\"335.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">190</text><line x1=\"394.0\" y1=\"118.0\" x2=\"394.0\" y2=\"126.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"141.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">200</text><line x1=\"69.5\" y1=\"119.5\" x2=\"69.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"128.5\" y1=\"119.5\" x2=\"128.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"187.5\" y1=\"119.5\" x2=\"187.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"246.5\" y1=\"119.5\" x2=\"246.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"305.5\" y1=\"119.5\" x2=\"305.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"364.5\" y1=\"119.5\" x2=\"364.5\" y2=\"124.5\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"99.0\" y1=\"36.0\" x2=\"128.5\" y2=\"36.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"99.0\" y1=\"31.0\" x2=\"99.0\" y2=\"41.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"128.5\" y1=\"31.0\" x2=\"128.5\" y2=\"41.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"128.5\" y1=\"36.0\" x2=\"335.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"335.0\" y1=\"31.0\" x2=\"335.0\" y2=\"41.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"113.8\" y=\"27.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">5</text><text x=\"231.8\" y=\"27.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">35</text><text x=\"128.5\" y=\"108.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"1\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\"></text></svg>"
+              }
+            },
+            {
+              "explain": "The median is very close to the lower quartile, so the lower half of the data is bunched together, while the upper half is spread out over a much longer range.",
+              "work": "\\(5\\ll35\\)"
+            },
+            {
+              "explain": "A long spread towards the high values (a tail on the right) is called positive skew. A tail on the left would be negative skew, and a median in the middle of the box would be symmetrical.",
+              "work": "\\(\\text{long upper part}\\Rightarrow\\text{positively skewed}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (Symmetrical): a symmetrical box plot has the median in the middle of the box. Here the median is much nearer the lower quartile.\nC (Negatively skewed): negative skew has a long tail towards LOW values, with the median nearer the upper quartile. This plot is the other way round.\nD (Normally distributed): a normal distribution is symmetrical. This data is not symmetrical, so it cannot be described as normally distributed.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "best describes this data",
+              "note": "Median near the lower quartile and a long upper part of the box means positive skew."
+            }
+          ],
+          "options": [
+            "Symmetrical",
+            "Positively skewed",
+            "Negatively skewed",
+            "Normally distributed"
+          ],
+          "answer": 1,
+          "solution": "Positively skewed",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q9"
+          }
         }
       ]
     },
@@ -9424,6 +9594,172 @@
             "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
             "school": "North Sydney Boys High School",
             "number": "Q8b"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q11",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A set of six distinct positive scores \\(a,\\ b,\\ c,\\ d,\\ e,\\ f\\) is listed in order of size, with \\(a\\) being the smallest. Now, if \\(a\\) is decreased by 10% and \\(f\\) is increased by 10%, which of the following statements about the median and mean is true?",
+          "hint": "For six scores the median is the average of the two MIDDLE scores. Which scores are those? Then think about whether the total of all the scores goes up, down or stays the same.",
+          "steps": [
+            {
+              "explain": "With six scores in order, the median is the average of the 3rd and 4th scores.",
+              "work": "\\(\\text{median}=\\dfrac{c+d}{2}\\)"
+            },
+            {
+              "explain": "Only \\(a\\) (smallest) and \\(f\\) (largest) change. Neither is a middle score, so \\(c\\) and \\(d\\) stay put and the order is unchanged.",
+              "work": "\\(\\text{median is unchanged}\\)"
+            },
+            {
+              "explain": "For the mean, find the change in the total. \\(a\\) falls by 10% of itself and \\(f\\) rises by 10% of itself.",
+              "work": "\\(\\text{change in total}=-0.1a+0.1f\\)\n\\(=0.1(f-a)\\)"
+            },
+            {
+              "explain": "Since \\(f\\) is the largest and \\(a\\) the smallest (all distinct), \\(f>a\\) so \\(f-a>0\\). The total goes UP, so the mean goes up.",
+              "work": "\\(0.1(f-a)>0\\Rightarrow\\text{mean increases}\\)"
+            },
+            {
+              "explain": "Test with numbers: scores 10, 20, 30, 40, 50, 60 have median \\(\\dfrac{30+40}{2}=35\\) and mean \\(\\dfrac{210}{6}=35\\). After the change they are 9, 20, 30, 40, 50, 66.",
+              "work": "\\(\\text{median}=\\dfrac{30+40}{2}=35\\ (\\text{same})\\)\n\\(\\text{mean}=\\dfrac{215}{6}=35.8\\ (\\text{up})\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (Both increase): the median only depends on the two middle scores \\(c\\) and \\(d\\), which do not change.\nC (Mean is unchanged, median increases): the mean DOES change. The 10% increase on the largest score is bigger than the 10% decrease on the smallest score, so the total rises.\nD (Both are unchanged): the mean DOES change, because the total of the scores changes by \\(0.1(f-a)\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "median and mean",
+              "note": "Median of 6 scores uses only the middle two; the mean uses all scores."
+            }
+          ],
+          "options": [
+            "Mean increases, median is unchanged",
+            "Both increase",
+            "Mean is unchanged, median increases",
+            "Both are unchanged"
+          ],
+          "answer": 0,
+          "solution": "Mean increases, median is unchanged",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q11"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q17b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The expenditure on education as a percentage of the country’s budget is given below for 10 countries.\n\n\\(5.9,\\ 7.6,\\ 8.4,\\ 11.2,\\ 13.7,\\ 18.7,\\ 22.5,\\ 23.2,\\ 24.9,\\ 27.6\\)",
+          "parts": [
+            {
+              "id": "nsghs2022-y10-q17b-i",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Calculate the mean for this data correct to two decimal places.",
+              "hint": "The mean is the total of all the values divided by how many values there are. Count the values carefully.",
+              "steps": [
+                {
+                  "explain": "Add all 10 values.",
+                  "work": "\\(5.9+7.6+8.4+11.2+13.7=46.8\\)\n\\(18.7+22.5+23.2+24.9+27.6=116.9\\)\n\\(46.8+116.9=163.7\\)"
+                },
+                {
+                  "explain": "Count the values. There are 10 countries.",
+                  "work": "\\(n=10\\)"
+                },
+                {
+                  "explain": "Divide the total by the number of values.",
+                  "work": "\\(\\bar{x}=\\dfrac{163.7}{10}=16.37\\)"
+                },
+                {
+                  "explain": "The answer is already exact to two decimal places.",
+                  "work": "\\(\\text{mean}=16.37\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(16.20\\)): this is the MEDIAN (\\(\\dfrac{13.7+18.7}{2}=16.2\\)), not the mean.\nB (\\(18.19\\)): this divided by 9 instead of 10. There are 10 countries.\nC (\\(163.70\\)): this is the total (163.7), with no division by 10.\nThe correct answer is D."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Calculate the mean",
+                  "note": "Mean = sum of the values divided by the number of values."
+                }
+              ],
+              "options": [
+                "\\(16.20\\)",
+                "\\(18.19\\)",
+                "\\(163.70\\)",
+                "\\(16.37\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(16.37\\)"
+            },
+            {
+              "id": "nsghs2022-y10-q17b-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Calculate the standard deviation for this data correct to two decimal places.",
+              "hint": "Use the statistics mode of your calculator and read the population standard deviation (the key marked \\(\\sigma_x\\) or \\(\\sigma_n\\)). To understand it, work out each value's distance from the mean first.",
+              "steps": [
+                {
+                  "explain": "The standard deviation measures the typical distance of the data from the mean. First find the mean, from part (i).",
+                  "work": "\\(\\bar{x}=16.37\\)"
+                },
+                {
+                  "explain": "Find each deviation from the mean and square it.",
+                  "work": "\\(5.9\\to(5.9-16.37)^2=109.62\\)\n\\(7.6\\to(7.6-16.37)^2=76.91\\)\n\\(8.4\\to(8.4-16.37)^2=63.52\\)\n\\(11.2\\to(11.2-16.37)^2=26.73\\)\n\\(13.7\\to(13.7-16.37)^2=7.13\\)\n\\(18.7\\to(18.7-16.37)^2=5.43\\)\n\\(22.5\\to(22.5-16.37)^2=37.58\\)\n\\(23.2\\to(23.2-16.37)^2=46.65\\)\n\\(24.9\\to(24.9-16.37)^2=72.76\\)\n\\(27.6\\to(27.6-16.37)^2=126.11\\)"
+                },
+                {
+                  "explain": "Add up the squared deviations.",
+                  "work": "\\(\\sum(x-\\bar{x})^2=572.44\\)"
+                },
+                {
+                  "explain": "Divide by \\(n=10\\) to get the variance.",
+                  "work": "\\(\\sigma^2=\\dfrac{572.44}{10}=57.24\\)"
+                },
+                {
+                  "explain": "Take the square root to get the standard deviation.",
+                  "work": "\\(\\sigma=\\sqrt{57.2441}=7.566\\ldots\\)"
+                },
+                {
+                  "explain": "Round to two decimal places. On a calculator, enter the 10 values in STAT mode and read \\(\\sigma_x\\).",
+                  "work": "\\(\\sigma\\approx7.57\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(7.98\\)): this is the SAMPLE standard deviation (divides by \\(n-1=9\\)). For this data set the whole set of 10 countries is used, so divide by 10.\nC (\\(57.24\\)): this is the variance \\(\\sigma^2\\), before taking the square root.\nD (\\(16.37\\)): this is the mean, not the standard deviation.\nThe correct answer is B."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "standard deviation",
+                  "note": "Use the population standard deviation \\(\\sigma_x\\) on the calculator (divide by \\(n\\))."
+                }
+              ],
+              "options": [
+                "\\(7.98\\)",
+                "\\(7.57\\)",
+                "\\(57.24\\)",
+                "\\(16.37\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(7.57\\)"
+            }
+          ],
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q17b"
           }
         }
       ]
@@ -13588,6 +13924,62 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 330 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:310px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 1 2 L 8 5 L 1 8 z\" fill=\"#1e293b\"/></marker></defs><line x1=\"44\" y1=\"168\" x2=\"275\" y2=\"168\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><line x1=\"56\" y1=\"176\" x2=\"56\" y2=\"16\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arr)\"/><text x=\"280\" y=\"172\" font-size=\"11\" font-style=\"italic\">n (years)</text><text x=\"56\" y=\"11\" text-anchor=\"middle\" font-size=\"11\" font-style=\"italic\">h (m)</text><line x1=\"94\" y1=\"165\" x2=\"94\" y2=\"171\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"94\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\">1</text><line x1=\"132\" y1=\"165\" x2=\"132\" y2=\"171\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"132\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\">2</text><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"171\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"170\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\">3</text><line x1=\"208\" y1=\"165\" x2=\"208\" y2=\"171\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"208\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\">4</text><line x1=\"246\" y1=\"165\" x2=\"246\" y2=\"171\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"246\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\">5</text><line x1=\"53\" y1=\"142\" x2=\"59\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"48\" y=\"146\" text-anchor=\"end\" font-size=\"10\">2</text><line x1=\"53\" y1=\"116\" x2=\"59\" y2=\"116\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"48\" y=\"120\" text-anchor=\"end\" font-size=\"10\">4</text><line x1=\"53\" y1=\"90\" x2=\"59\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"48\" y=\"94\" text-anchor=\"end\" font-size=\"10\">6</text><line x1=\"53\" y1=\"64\" x2=\"59\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"48\" y=\"68\" text-anchor=\"end\" font-size=\"10\">8</text><line x1=\"53\" y1=\"38\" x2=\"59\" y2=\"38\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"48\" y=\"42\" text-anchor=\"end\" font-size=\"10\">10</text><line x1=\"56\" y1=\"142\" x2=\"246\" y2=\"35.400000000000006\" stroke=\"#64748b\" stroke-width=\"1.7\"/><path d=\"M 53 139 L 59 145 M 59 139 L 53 145\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 91 109.1 L 97 115.1 M 97 109.1 L 91 115.1\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 129 100 L 135 106 M 135 100 L 129 106\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 167 70.10000000000001 L 173 76.10000000000001 M 173 70.10000000000001 L 167 76.10000000000001\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 205 59.7 L 211 65.7 M 211 59.7 L 205 65.7\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 243 32.400000000000006 L 249 38.400000000000006 M 249 32.400000000000006 L 243 38.400000000000006\" stroke=\"#1e293b\" stroke-width=\"1.4\"/></svg>"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Which of the following scatterplots best shows data with a correlation coefficient closest to 0.4?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 352\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"138.0\" x2=\"153.2\" y2=\"138.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"158.0,138.0 152.0,140.4 152.0,135.6\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"138.0\" x2=\"40.0\" y2=\"42.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,38.0 42.4,44.0 37.6,44.0\" fill=\"#475569\"/><text x=\"36.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"150.0\" y=\"151.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"35.0\" y=\"50.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"150.0\" y1=\"135.0\" x2=\"150.0\" y2=\"141.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"46.0\" x2=\"43.0\" y2=\"46.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"57.6\" cy=\"106.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"66.4\" cy=\"123.3\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"77.4\" cy=\"86.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"81.8\" cy=\"110.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"103.8\" cy=\"86.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"106.0\" cy=\"60.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"119.2\" cy=\"53.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"128.0\" cy=\"92.0\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"130.2\" cy=\"66.2\" r=\"2.6\" fill=\"#111827\"/><text x=\"18.0\" y=\"25.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><line x1=\"216.0\" y1=\"138.0\" x2=\"329.2\" y2=\"138.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"334.0,138.0 328.0,140.4 328.0,135.6\" fill=\"#475569\"/><line x1=\"216.0\" y1=\"138.0\" x2=\"216.0\" y2=\"42.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"216.0,38.0 218.4,44.0 213.6,44.0\" fill=\"#475569\"/><text x=\"212.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"326.0\" y=\"151.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"211.0\" y=\"50.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"326.0\" y1=\"135.0\" x2=\"326.0\" y2=\"141.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"46.0\" x2=\"219.0\" y2=\"46.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"238.0\" cy=\"64.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"246.8\" cy=\"110.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"255.6\" cy=\"82.8\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"268.8\" cy=\"55.2\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"277.6\" cy=\"95.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"290.8\" cy=\"69.9\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"299.6\" cy=\"108.6\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"308.4\" cy=\"92.0\" r=\"2.6\" fill=\"#111827\"/><text x=\"194.0\" y=\"25.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><line x1=\"40.0\" y1=\"302.0\" x2=\"153.2\" y2=\"302.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"158.0,302.0 152.0,304.4 152.0,299.6\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"302.0\" x2=\"40.0\" y2=\"206.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,202.0 42.4,208.0 37.6,208.0\" fill=\"#475569\"/><text x=\"36.0\" y=\"313.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"150.0\" y=\"315.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"35.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"150.0\" y1=\"299.0\" x2=\"150.0\" y2=\"305.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"210.0\" x2=\"43.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"57.6\" cy=\"228.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"64.2\" cy=\"256.0\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"73.0\" cy=\"228.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"79.6\" cy=\"213.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"92.8\" cy=\"261.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"101.6\" cy=\"243.1\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"110.4\" cy=\"274.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"119.2\" cy=\"268.9\" r=\"2.6\" fill=\"#111827\"/><text x=\"18.0\" y=\"189.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><line x1=\"216.0\" y1=\"302.0\" x2=\"329.2\" y2=\"302.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"334.0,302.0 328.0,304.4 328.0,299.6\" fill=\"#475569\"/><line x1=\"216.0\" y1=\"302.0\" x2=\"216.0\" y2=\"206.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"216.0,202.0 218.4,208.0 213.6,208.0\" fill=\"#475569\"/><text x=\"212.0\" y=\"313.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"326.0\" y=\"315.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"211.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"326.0\" y1=\"299.0\" x2=\"326.0\" y2=\"305.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"210.0\" x2=\"219.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"244.6\" cy=\"270.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"253.4\" cy=\"256.0\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"260.0\" cy=\"261.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"262.2\" cy=\"250.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"271.0\" cy=\"241.3\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"277.6\" cy=\"232.1\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"284.2\" cy=\"219.2\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"295.2\" cy=\"215.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"308.4\" cy=\"219.2\" r=\"2.6\" fill=\"#111827\"/><text x=\"194.0\" y=\"189.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text></svg>"
+          },
+          "hint": "The sign of the correlation coefficient tells you the direction (up or down). Its size tells you how closely the points follow a straight line: close to 1 is very strong, close to 0 is none at all.",
+          "steps": [
+            {
+              "explain": "Interpret \\(r=0.4\\). It is positive, so the points tend to rise from left to right, and it is well below 1, so the relationship is only weak to moderate with a lot of scatter.",
+              "work": "\\(r=0.4\\Rightarrow\\text{positive and weak}\\)"
+            },
+            {
+              "explain": "Use the sign first. Graphs B and C slope downwards as you go to the right, so their correlation is NEGATIVE. Eliminate B and C.",
+              "work": "\\(r<0\\ \\text{for B and C}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 352\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"12\" y=\"12\" width=\"154\" height=\"156\" rx=\"6\" fill=\"#16a34a\" fill-opacity=\"0.10\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"40.0\" y1=\"138.0\" x2=\"153.2\" y2=\"138.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"158.0,138.0 152.0,140.4 152.0,135.6\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"138.0\" x2=\"40.0\" y2=\"42.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,38.0 42.4,44.0 37.6,44.0\" fill=\"#475569\"/><text x=\"36.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"150.0\" y=\"151.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"35.0\" y=\"50.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"150.0\" y1=\"135.0\" x2=\"150.0\" y2=\"141.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"46.0\" x2=\"43.0\" y2=\"46.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"57.6\" cy=\"106.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"66.4\" cy=\"123.3\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"77.4\" cy=\"86.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"81.8\" cy=\"110.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"103.8\" cy=\"86.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"106.0\" cy=\"60.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"119.2\" cy=\"53.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"128.0\" cy=\"92.0\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"130.2\" cy=\"66.2\" r=\"2.6\" fill=\"#111827\"/><text x=\"18.0\" y=\"25.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><rect x=\"188\" y=\"12\" width=\"154\" height=\"156\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.10\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"216.0\" y1=\"138.0\" x2=\"329.2\" y2=\"138.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"334.0,138.0 328.0,140.4 328.0,135.6\" fill=\"#475569\"/><line x1=\"216.0\" y1=\"138.0\" x2=\"216.0\" y2=\"42.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"216.0,38.0 218.4,44.0 213.6,44.0\" fill=\"#475569\"/><text x=\"212.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"326.0\" y=\"151.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"211.0\" y=\"50.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"326.0\" y1=\"135.0\" x2=\"326.0\" y2=\"141.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"46.0\" x2=\"219.0\" y2=\"46.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"238.0\" cy=\"64.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"246.8\" cy=\"110.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"255.6\" cy=\"82.8\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"268.8\" cy=\"55.2\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"277.6\" cy=\"95.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"290.8\" cy=\"69.9\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"299.6\" cy=\"108.6\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"308.4\" cy=\"92.0\" r=\"2.6\" fill=\"#111827\"/><text x=\"194.0\" y=\"25.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><rect x=\"12\" y=\"176\" width=\"154\" height=\"156\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.10\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"40.0\" y1=\"302.0\" x2=\"153.2\" y2=\"302.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"158.0,302.0 152.0,304.4 152.0,299.6\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"302.0\" x2=\"40.0\" y2=\"206.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,202.0 42.4,208.0 37.6,208.0\" fill=\"#475569\"/><text x=\"36.0\" y=\"313.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"150.0\" y=\"315.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"35.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"150.0\" y1=\"299.0\" x2=\"150.0\" y2=\"305.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"210.0\" x2=\"43.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"57.6\" cy=\"228.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"64.2\" cy=\"256.0\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"73.0\" cy=\"228.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"79.6\" cy=\"213.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"92.8\" cy=\"261.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"101.6\" cy=\"243.1\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"110.4\" cy=\"274.4\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"119.2\" cy=\"268.9\" r=\"2.6\" fill=\"#111827\"/><text x=\"18.0\" y=\"189.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><rect x=\"188\" y=\"176\" width=\"154\" height=\"156\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.10\" stroke=\"#d97706\" stroke-width=\"1.5\"/><line x1=\"216.0\" y1=\"302.0\" x2=\"329.2\" y2=\"302.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"334.0,302.0 328.0,304.4 328.0,299.6\" fill=\"#475569\"/><line x1=\"216.0\" y1=\"302.0\" x2=\"216.0\" y2=\"206.8\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"216.0,202.0 218.4,208.0 213.6,208.0\" fill=\"#475569\"/><text x=\"212.0\" y=\"313.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">0</text><text x=\"326.0\" y=\"315.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><text x=\"211.0\" y=\"214.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"10\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50</text><line x1=\"326.0\" y1=\"299.0\" x2=\"326.0\" y2=\"305.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"213.0\" y1=\"210.0\" x2=\"219.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"244.6\" cy=\"270.7\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"253.4\" cy=\"256.0\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"260.0\" cy=\"261.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"262.2\" cy=\"250.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"271.0\" cy=\"241.3\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"277.6\" cy=\"232.1\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"284.2\" cy=\"219.2\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"295.2\" cy=\"215.5\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"308.4\" cy=\"219.2\" r=\"2.6\" fill=\"#111827\"/><text x=\"194.0\" y=\"189.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">D</text><text x=\"89.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">weak positive</text><text x=\"265.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">negative</text><text x=\"89.0\" y=\"328.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">negative</text><text x=\"265.0\" y=\"328.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">very strong positive</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the strength next. The points of Graph D lie almost exactly on a rising straight line, which means \\(r\\) is very close to 1, much stronger than 0.4. Eliminate D.",
+              "work": "\\(r\\approx1\\ \\text{for D}\\)"
+            },
+            {
+              "explain": "Graph A rises, but the points are widely scattered. This is a weak positive relationship, so \\(r\\) is about 0.4.",
+              "work": "\\(\\text{Graph A}\\Rightarrow r\\approx0.4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (Graph B): the points slope downwards, so the correlation is negative (\\(r<0\\)).\nC (Graph C): the points slope downwards, so the correlation is negative (\\(r<0\\)).\nD (Graph D): the points are positive but almost on a perfect straight line, so \\(r\\) is close to 1.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "correlation coefficient closest to 0.4",
+              "note": "Positive \\(r\\): points rise. Near 0: scattered. Near 1: almost a straight line."
+            }
+          ],
+          "options": [
+            "Graph A",
+            "Graph B",
+            "Graph C",
+            "Graph D"
+          ],
+          "answer": 0,
+          "solution": "Graph A",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q10"
           }
         }
       ]

@@ -853,6 +853,60 @@
             "school": "Northern Beaches Christian School",
             "number": "Q18"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q18a",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Find the exact value of \\(\\cos45^\\circ+\\tan120^\\circ\\). You do not need to simplify your answer.",
+          "hint": "Find each value separately. \\(45^\\circ\\) comes from the isosceles right-angled triangle. For \\(120^\\circ\\), use the reference angle and decide the sign from the quadrant.",
+          "steps": [
+            {
+              "explain": "Use the isosceles right-angled triangle with sides 1, 1, \\(\\sqrt2\\): the angles are \\(45^\\circ\\), so cosine is adjacent over hypotenuse.",
+              "work": "\\(\\cos45^\\circ=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "For \\(\\tan120^\\circ\\): \\(120^\\circ\\) is in the second quadrant. Its reference angle is \\(180^\\circ-120^\\circ=60^\\circ\\).",
+              "work": "\\(\\text{reference angle}=60^\\circ\\)"
+            },
+            {
+              "explain": "In the second quadrant only sine is positive, so tangent is NEGATIVE. Use \\(\\tan60^\\circ=\\sqrt3\\).",
+              "work": "\\(\\tan120^\\circ=-\\tan60^\\circ=-\\sqrt3\\)"
+            },
+            {
+              "explain": "Add the two exact values.",
+              "work": "\\(\\cos45^\\circ+\\tan120^\\circ=\\dfrac{1}{\\sqrt2}-\\sqrt3\\)"
+            },
+            {
+              "explain": "Check with a calculator: \\(0.7071-1.7321=-1.0250\\).",
+              "work": "\\(\\cos45^\\circ+\\tan120^\\circ=-1.0250\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(\\dfrac{1}{\\sqrt2}+\\sqrt3\\)): the sign of \\(\\tan120^\\circ\\) is wrong. In the second quadrant tangent is negative.\nC (\\(\\dfrac{\\sqrt3}{2}-\\sqrt3\\)): the first term is the cosine of \\(30^\\circ\\) (\\(\\dfrac{\\sqrt3}{2}\\)), not \\(45^\\circ\\) (\\(\\dfrac{1}{\\sqrt2}\\)).\nD (\\(\\dfrac{1}{\\sqrt2}-\\dfrac{1}{\\sqrt3}\\)): this is \\(\\tan150^\\circ=-\\dfrac{1}{\\sqrt3}\\) instead of \\(\\tan120^\\circ=-\\sqrt3\\): the reference angle is \\(60^\\circ\\), not \\(30^\\circ\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Find the exact value",
+              "note": "Second quadrant: sine positive, cosine and tangent negative. Reference angle for \\(120^\\circ\\) is \\(60^\\circ\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt2}-\\sqrt3\\)",
+            "\\(\\dfrac{1}{\\sqrt2}+\\sqrt3\\)",
+            "\\(\\dfrac{\\sqrt3}{2}-\\sqrt3\\)",
+            "\\(\\dfrac{1}{\\sqrt2}-\\dfrac{1}{\\sqrt3}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{1}{\\sqrt2}-\\sqrt3\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q18a"
+          }
         }
       ]
     },
@@ -1386,6 +1440,56 @@
               "work": "\\(S = \\dfrac{k}{\\sin\\alpha}\\left[\\cos\\dfrac{\\alpha}{2} + \\cos\\dfrac{\\alpha}{2}\\right] = \\dfrac{2k\\cos(\\alpha/2)}{\\sin\\alpha}\\)"
             }
           ]
+        },
+        {
+          "id": "nsghs2022-y10-q16c",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Draw a neat sketch of the graph of \\(y=\\tan x\\) for \\(0^\\circ\\le x\\le180^\\circ\\).",
+          "hint": "Plot a few key points of \\(\\tan x\\): what are \\(\\tan0^\\circ\\), \\(\\tan45^\\circ\\), \\(\\tan135^\\circ\\) and \\(\\tan180^\\circ\\)? Then think about what happens at \\(90^\\circ\\), where \\(\\tan x\\) is undefined.",
+          "steps": [
+            {
+              "explain": "List the key values of \\(\\tan x\\) in the interval. \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\), so it is 0 when the sine is 0 and undefined when the cosine is 0.",
+              "work": "\\(\\tan0^\\circ=0,\\quad\\tan45^\\circ=1,\\quad\\tan135^\\circ=-1,\\quad\\tan180^\\circ=0\\)\n\\(\\tan90^\\circ\\text{ is undefined}\\)"
+            },
+            {
+              "explain": "Draw the axes with the \\(x\\)-axis marked at \\(45^\\circ,90^\\circ,135^\\circ,180^\\circ\\) and a dashed vertical line at \\(x=90^\\circ\\). This is an asymptote because \\(\\cos90^\\circ=0\\).",
+              "work": "\\(\\text{asymptote: }x=90^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.9\" y1=\"125.0\" x2=\"389.6\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"395.2,125.0 388.2,127.8 388.2,122.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"239.4\" x2=\"40.0\" y2=\"11.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,5.4 42.8,12.4 37.2,12.4\" fill=\"#475569\"/><line x1=\"123.2\" y1=\"122.0\" x2=\"123.2\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"123.2\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">45°</text><line x1=\"206.5\" y1=\"122.0\" x2=\"206.5\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"206.5\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">90°</text><line x1=\"289.8\" y1=\"122.0\" x2=\"289.8\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"289.8\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">135°</text><line x1=\"373.0\" y1=\"122.0\" x2=\"373.0\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"373.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">180°</text><line x1=\"37.0\" y1=\"177.0\" x2=\"43.0\" y2=\"177.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"181.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−1</text><line x1=\"37.0\" y1=\"73.0\" x2=\"43.0\" y2=\"73.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"77.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">1</text><text x=\"393.2\" y=\"117.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"50.0\" y=\"11.4\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y</text><text x=\"32.0\" y=\"141.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">O</text><line x1=\"206.5\" y1=\"239.4\" x2=\"206.5\" y2=\"10.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"214.5\" y=\"22.6\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x = 90°</text></svg>"
+              }
+            },
+            {
+              "explain": "Plot the key points.",
+              "work": "\\((0^\\circ,0),\\ (45^\\circ,1),\\ (135^\\circ,-1),\\ (180^\\circ,0)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.9\" y1=\"125.0\" x2=\"389.6\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"395.2,125.0 388.2,127.8 388.2,122.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"239.4\" x2=\"40.0\" y2=\"11.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,5.4 42.8,12.4 37.2,12.4\" fill=\"#475569\"/><line x1=\"123.2\" y1=\"122.0\" x2=\"123.2\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"123.2\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">45°</text><line x1=\"206.5\" y1=\"122.0\" x2=\"206.5\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"206.5\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">90°</text><line x1=\"289.8\" y1=\"122.0\" x2=\"289.8\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"289.8\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">135°</text><line x1=\"373.0\" y1=\"122.0\" x2=\"373.0\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"373.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">180°</text><line x1=\"37.0\" y1=\"177.0\" x2=\"43.0\" y2=\"177.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"181.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−1</text><line x1=\"37.0\" y1=\"73.0\" x2=\"43.0\" y2=\"73.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"77.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">1</text><text x=\"393.2\" y=\"117.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"50.0\" y=\"11.4\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y</text><text x=\"32.0\" y=\"141.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">O</text><line x1=\"206.5\" y1=\"239.4\" x2=\"206.5\" y2=\"10.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"214.5\" y=\"22.6\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x = 90°</text><circle cx=\"40.0\" cy=\"125.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"123.2\" cy=\"73.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"289.8\" cy=\"177.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"373.0\" cy=\"125.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"115.2\" y=\"65.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">(45°, 1)</text><text x=\"297.8\" y=\"197.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">(135°, −1)</text></svg>"
+              }
+            },
+            {
+              "explain": "Join the points. On the left of the asymptote the curve goes up from the origin through \\((45^\\circ,1)\\) and shoots up towards the asymptote. On the right it comes up from far below, through \\((135^\\circ,-1)\\), and ends at \\((180^\\circ,0)\\).",
+              "work": "\\(\\text{two increasing branches, repeating every }180^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.9\" y1=\"125.0\" x2=\"389.6\" y2=\"125.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"395.2,125.0 388.2,127.8 388.2,122.2\" fill=\"#475569\"/><line x1=\"40.0\" y1=\"239.4\" x2=\"40.0\" y2=\"11.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,5.4 42.8,12.4 37.2,12.4\" fill=\"#475569\"/><line x1=\"123.2\" y1=\"122.0\" x2=\"123.2\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"123.2\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">45°</text><line x1=\"206.5\" y1=\"122.0\" x2=\"206.5\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"206.5\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">90°</text><line x1=\"289.8\" y1=\"122.0\" x2=\"289.8\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"289.8\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">135°</text><line x1=\"373.0\" y1=\"122.0\" x2=\"373.0\" y2=\"128.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"373.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">180°</text><line x1=\"37.0\" y1=\"177.0\" x2=\"43.0\" y2=\"177.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"181.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">−1</text><line x1=\"37.0\" y1=\"73.0\" x2=\"43.0\" y2=\"73.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"77.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">1</text><text x=\"393.2\" y=\"117.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"50.0\" y=\"11.4\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y</text><text x=\"32.0\" y=\"141.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">O</text><line x1=\"206.5\" y1=\"239.4\" x2=\"206.5\" y2=\"10.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"214.5\" y=\"22.6\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x = 90°</text><circle cx=\"40.0\" cy=\"125.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"123.2\" cy=\"73.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"289.8\" cy=\"177.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"373.0\" cy=\"125.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"115.2\" y=\"65.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">(45°, 1)</text><text x=\"297.8\" y=\"197.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">(135°, −1)</text><path d=\"M40.0,125.0 L41.0,124.5 L42.0,124.0 L43.1,123.5 L44.1,123.0 L45.1,122.5 L46.1,122.0 L47.2,121.5 L48.2,121.0 L49.2,120.5 L50.2,120.0 L51.3,119.5 L52.3,118.9 L53.3,118.4 L54.3,117.9 L55.3,117.4 L56.4,116.9 L57.4,116.4 L58.4,115.9 L59.4,115.4 L60.5,114.8 L61.5,114.3 L62.5,113.8 L63.5,113.3 L64.6,112.7 L65.6,112.2 L66.6,111.7 L67.6,111.1 L68.7,110.6 L69.7,110.0 L70.7,109.5 L71.7,109.0 L72.7,108.4 L73.8,107.8 L74.8,107.3 L75.8,106.7 L76.8,106.2 L77.9,105.6 L78.9,105.0 L79.9,104.4 L80.9,103.9 L82.0,103.3 L83.0,102.7 L84.0,102.1 L85.0,101.5 L86.0,100.9 L87.1,100.3 L88.1,99.6 L89.1,99.0 L90.1,98.4 L91.2,97.8 L92.2,97.1 L93.2,96.5 L94.2,95.8 L95.3,95.1 L96.3,94.5 L97.3,93.8 L98.3,93.1 L99.4,92.4 L100.4,91.7 L101.4,91.0 L102.4,90.3 L103.4,89.5 L104.5,88.8 L105.5,88.0 L106.5,87.3 L107.5,86.5 L108.6,85.7 L109.6,84.9 L110.6,84.1 L111.6,83.3 L112.7,82.5 L113.7,81.6 L114.7,80.8 L115.7,79.9 L116.7,79.0 L117.8,78.1 L118.8,77.2 L119.8,76.3 L120.8,75.3 L121.9,74.3 L122.9,73.4 L123.9,72.3 L124.9,71.3 L126.0,70.3 L127.0,69.2 L128.0,68.1 L129.0,67.0 L130.0,65.9 L131.1,64.7 L132.1,63.5 L133.1,62.3 L134.1,61.0 L135.2,59.8 L136.2,58.5 L137.2,57.1 L138.2,55.7 L139.3,54.3 L140.3,52.9 L141.3,51.4 L142.3,49.9 L143.4,48.3 L144.4,46.7 L145.4,45.0 L146.4,43.3 L147.4,41.5 L148.5,39.7 L149.5,37.8 L150.5,35.9 L151.5,33.9 L152.6,31.8 L153.6,29.6 L154.6,27.4 L155.6,25.1 L156.7,22.7 L157.7,20.2 L158.7,17.6 L159.7,14.9 L160.7,12.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><path d=\"M252.3,237.9 L253.3,235.1 L254.3,232.4 L255.3,229.8 L256.3,227.3 L257.4,224.9 L258.4,222.6 L259.4,220.4 L260.4,218.2 L261.5,216.1 L262.5,214.1 L263.5,212.2 L264.5,210.3 L265.6,208.5 L266.6,206.7 L267.6,205.0 L268.6,203.3 L269.6,201.7 L270.7,200.1 L271.7,198.6 L272.7,197.1 L273.7,195.7 L274.8,194.3 L275.8,192.9 L276.8,191.5 L277.8,190.2 L278.9,189.0 L279.9,187.7 L280.9,186.5 L281.9,185.3 L283.0,184.1 L284.0,183.0 L285.0,181.9 L286.0,180.8 L287.0,179.7 L288.1,178.7 L289.1,177.7 L290.1,176.6 L291.1,175.7 L292.2,174.7 L293.2,173.7 L294.2,172.8 L295.2,171.9 L296.3,171.0 L297.3,170.1 L298.3,169.2 L299.3,168.4 L300.3,167.5 L301.4,166.7 L302.4,165.9 L303.4,165.1 L304.4,164.3 L305.5,163.5 L306.5,162.7 L307.5,162.0 L308.5,161.2 L309.6,160.5 L310.6,159.7 L311.6,159.0 L312.6,158.3 L313.6,157.6 L314.7,156.9 L315.7,156.2 L316.7,155.5 L317.7,154.9 L318.8,154.2 L319.8,153.5 L320.8,152.9 L321.8,152.2 L322.9,151.6 L323.9,151.0 L324.9,150.4 L325.9,149.7 L327.0,149.1 L328.0,148.5 L329.0,147.9 L330.0,147.3 L331.0,146.7 L332.1,146.1 L333.1,145.6 L334.1,145.0 L335.1,144.4 L336.2,143.8 L337.2,143.3 L338.2,142.7 L339.2,142.2 L340.3,141.6 L341.3,141.0 L342.3,140.5 L343.3,140.0 L344.3,139.4 L345.4,138.9 L346.4,138.3 L347.4,137.8 L348.4,137.3 L349.5,136.7 L350.5,136.2 L351.5,135.7 L352.5,135.2 L353.6,134.6 L354.6,134.1 L355.6,133.6 L356.6,133.1 L357.7,132.6 L358.7,132.1 L359.7,131.6 L360.7,131.1 L361.7,130.5 L362.8,130.0 L363.8,129.5 L364.8,129.0 L365.8,128.5 L366.9,128.0 L367.9,127.5 L368.9,127.0 L369.9,126.5 L371.0,126.0 L372.0,125.5 L373.0,125.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Draw a neat sketch",
+              "note": "Mark the asymptote at \\(x=90^\\circ\\) and the points \\((45^\\circ,1)\\) and \\((135^\\circ,-1)\\)."
+            }
+          ],
+          "answer": "The graph passes through \\((0^\\circ,0)\\), \\((45^\\circ,1)\\), \\((135^\\circ,-1)\\) and \\((180^\\circ,0)\\), with a vertical asymptote at \\(x=90^\\circ\\). It rises steeply towards the asymptote from the left, and comes up from far below on the right side of the asymptote.",
+          "solution": "The graph passes through \\((0^\\circ,0)\\), \\((45^\\circ,1)\\), \\((135^\\circ,-1)\\) and \\((180^\\circ,0)\\), with a vertical asymptote at \\(x=90^\\circ\\). It rises steeply towards the asymptote from the left, and comes up from far below on the right side of the asymptote.",
+          "manual": true,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q16c"
+          }
         }
       ]
     },
@@ -2113,6 +2217,63 @@
             "source": "North Sydney Boys High School 2020 Year 10 Mathematics Yearly Examination",
             "school": "North Sydney Boys High School",
             "number": "Q2c"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q19c",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Solve \\(\\sin x=-\\dfrac{\\sqrt3}{2}\\) for \\(0^\\circ\\le x\\le360^\\circ\\).",
+          "hint": "Ignore the minus sign first to find the reference angle. Then decide in which quadrants sine is negative, and find the angles in those quadrants.",
+          "steps": [
+            {
+              "explain": "Find the reference angle by solving the positive version \\(\\sin\\theta=\\dfrac{\\sqrt3}{2}\\).",
+              "work": "\\(\\theta=60^\\circ\\)"
+            },
+            {
+              "explain": "Sine is NEGATIVE in the third and fourth quadrants (the bottom half of the circle).",
+              "work": "\\(\\text{quadrants III and IV}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 330\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"190\" cy=\"142\" r=\"105\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.6\"/><line x1=\"67.0\" y1=\"142.0\" x2=\"313.4\" y2=\"142.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"319.0,142.0 312.0,144.8 312.0,139.2\" fill=\"#475569\"/><line x1=\"190.0\" y1=\"261.0\" x2=\"190.0\" y2=\"18.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"190.0,13.0 192.8,20.0 187.2,20.0\" fill=\"#475569\"/><line x1=\"77.0\" y1=\"232.9\" x2=\"303.0\" y2=\"232.9\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"307.0\" y=\"226.9\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y = -√3/2</text><line x1=\"190.0\" y1=\"142.0\" x2=\"137.5\" y2=\"232.9\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"137.5\" cy=\"232.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"129.5\" y=\"252.9\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">240°</text><line x1=\"190.0\" y1=\"142.0\" x2=\"242.5\" y2=\"232.9\" stroke=\"#15803d\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"242.5\" cy=\"232.9\" r=\"5\" fill=\"#15803d\"/><text x=\"250.5\" y=\"252.9\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">300°</text><path d=\"M190.0,142.0 L160.0,142.0 A30,30 0 0 0 175.0,168.0 Z\" fill=\"#fee2e2\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M160.0,142.0 A30,30 0 0 0 175.0,168.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"150.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60°</text><path d=\"M190.0,142.0 L220.0,142.0 A30,30 0 0 1 205.0,168.0 Z\" fill=\"#dcfce7\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M220.0,142.0 A30,30 0 0 1 205.0,168.0\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"230.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#15803d\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">60°</text><text x=\"317.0\" y=\"134.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">x</text><text x=\"200.0\" y=\"23.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"14\" font-weight=\"500\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">y</text><text x=\"8.0\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">II: sin positive</text><text x=\"372.0\" y=\"16.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">I: all positive</text><text x=\"8.0\" y=\"320.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">III: tan positive</text><text x=\"372.0\" y=\"320.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">IV: cos positive</text></svg>"
+              }
+            },
+            {
+              "explain": "Third quadrant: add the reference angle to \\(180^\\circ\\).",
+              "work": "\\(x=180^\\circ+60^\\circ=240^\\circ\\)"
+            },
+            {
+              "explain": "Fourth quadrant: subtract the reference angle from \\(360^\\circ\\).",
+              "work": "\\(x=360^\\circ-60^\\circ=300^\\circ\\)"
+            },
+            {
+              "explain": "Check: \\(\\sin240^\\circ=-\\sin60^\\circ=-\\dfrac{\\sqrt3}{2}\\) and \\(\\sin300^\\circ=-\\sin60^\\circ=-\\dfrac{\\sqrt3}{2}\\).",
+              "work": "\\(x=240^\\circ,\\ 300^\\circ\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(x=60^\\circ\\text{ or }120^\\circ\\)): these are the solutions of \\(\\sin x=+\\dfrac{\\sqrt3}{2}\\) (quadrants I and II). Here sine is negative.\nB (\\(x=120^\\circ\\text{ or }240^\\circ\\)): these are solutions of \\(\\cos x=-\\dfrac{1}{2}\\), not \\(\\sin x=-\\dfrac{\\sqrt3}{2}\\).\nC (\\(x=210^\\circ\\text{ or }330^\\circ\\)): these have reference angle \\(30^\\circ\\) (they are solutions of \\(\\sin x=-\\dfrac{1}{2}\\)). Here the reference angle is \\(60^\\circ\\).\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "for",
+              "note": "Reference angle first (ignore the sign), then use the quadrants where sine is negative: III and IV."
+            }
+          ],
+          "options": [
+            "\\(x=60^\\circ\\text{ or }120^\\circ\\)",
+            "\\(x=120^\\circ\\text{ or }240^\\circ\\)",
+            "\\(x=210^\\circ\\text{ or }330^\\circ\\)",
+            "\\(x=240^\\circ\\text{ or }300^\\circ\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(x=240^\\circ\\text{ or }300^\\circ\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q19c"
           }
         }
       ]

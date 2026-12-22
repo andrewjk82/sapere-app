@@ -2443,6 +2443,56 @@
             "school": "North Sydney Boys High School",
             "number": "Q1c"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q19b",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Given that \\(A=\\dfrac{\\sqrt{9-x}}{x^2-13x+36}\\), find any restrictions on the values of \\(x\\).",
+          "hint": "There are two rules: you cannot take the square root of a negative number, and you cannot divide by zero. Write a condition for each, then combine them.",
+          "steps": [
+            {
+              "explain": "Square root restriction: the number under the root cannot be negative.",
+              "work": "\\(9-x\\ge0\\)\n\\(x\\le9\\)"
+            },
+            {
+              "explain": "Denominator restriction: it cannot be zero. Factorise \\(x^2-13x+36\\): numbers that multiply to 36 and add to \\(-13\\) are \\(-4\\) and \\(-9\\).",
+              "work": "\\(x^2-13x+36=(x-4)(x-9)\\)\n\\((x-4)(x-9)\\neq0\\Rightarrow x\\neq4,\\ x\\neq9\\)"
+            },
+            {
+              "explain": "Combine. We need \\(x\\le9\\), but \\(x=9\\) is not allowed (it makes the denominator 0), so the 9 is removed. \\(x=4\\) is also not allowed.",
+              "work": "\\(x<9\\quad\\text{and}\\quad x\\neq4\\)"
+            },
+            {
+              "explain": "Test: at \\(x=9\\) the denominator is \\(81-117+36=0\\) (undefined). At \\(x=10\\) the root is of \\(-1\\) (undefined). At \\(x=0\\) the value is \\(\\dfrac{3}{36}\\) (fine).",
+              "work": "\\(x<9,\\ x\\neq4\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(x\\le9\\)): this only uses the square root rule. The denominator is also zero at \\(x=4\\) and \\(x=9\\).\nC (\\(x\\ge9\\text{ and }x\\neq4\\)): the square root needs \\(9-x\\ge0\\), which means \\(x\\le9\\) (the inequality is the wrong way round).\nD (\\(x\\neq4\\text{ and }x\\neq9\\)): this uses only the denominator rule. The square root also needs \\(x\\le9\\).\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "find any restrictions",
+              "note": "Under a square root: \\(\\ge0\\). In a denominator: \\(\\neq0\\)."
+            }
+          ],
+          "options": [
+            "\\(x<9\\text{ and }x\\neq4\\)",
+            "\\(x\\le9\\)",
+            "\\(x\\ge9\\text{ and }x\\neq4\\)",
+            "\\(x\\neq4\\text{ and }x\\neq9\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x<9\\text{ and }x\\neq4\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q19b"
+          }
         }
       ]
     }

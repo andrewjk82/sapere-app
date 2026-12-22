@@ -7156,6 +7156,60 @@
             "school": "Northern Beaches Christian School",
             "number": "Q29b"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "If \\(ax+b>c\\) for real numbers \\(a,\\ b,\\ c\\) and \\(x\\), which of the following is true?",
+          "hint": "Solve like an equation: get \\(x\\) alone. One step is special for inequalities. Which sign matters, the sign of \\(a\\) or the sign of \\(x\\)?",
+          "steps": [
+            {
+              "explain": "Subtract \\(b\\) from both sides.",
+              "work": "\\(ax+b>c\\)\n\\(ax>c-b\\)"
+            },
+            {
+              "explain": "To get \\(x\\) alone, divide both sides by \\(a\\). Dividing by a POSITIVE number keeps the inequality sign the same.",
+              "work": "\\(a>0:\\quad x>\\dfrac{c-b}{a}\\)"
+            },
+            {
+              "explain": "Dividing by a NEGATIVE number reverses the inequality sign.",
+              "work": "\\(a<0:\\quad x<\\dfrac{c-b}{a}\\)"
+            },
+            {
+              "explain": "If \\(a=0\\) you cannot divide at all, and \\(x\\) disappears from the inequality, so both parts of the rule need \\(a\\) to be non-zero.",
+              "work": "\\(\\text{the sign of }a\\text{ decides the direction}\\)"
+            },
+            {
+              "explain": "Test with \\(a=-2,\\ b=1,\\ c=5\\): \\(-2x+1>5\\).",
+              "work": "\\(-2x>4\\)\n\\(x<-2=\\dfrac{c-b}{a}=\\dfrac{4}{-2}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(x>\\dfrac{c-b}{a}\\) for all values of \\(a,\\ b\\) and \\(c\\)): this ignores negative values of \\(a\\). For \\(a=-2,\\ b=1,\\ c=5\\) it gives \\(x>-2\\), but \\(x=0\\) fails (\\(1>5\\) is false).\nC (\\(x>\\dfrac{c-b}{a}\\) provided \\(a\\neq0\\)): this still ignores the sign reversal when \\(a<0\\). It only rules out \\(a=0\\).\nD (\\(x>\\dfrac{c-b}{a}\\) for \\(x>0\\), and \\(x<\\dfrac{c-b}{a}\\) for \\(x<0\\)): the direction depends on the sign of \\(a\\), the number we divide by, not on the sign of \\(x\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "which of the following is true",
+              "note": "Multiplying or dividing an inequality by a negative number reverses the sign."
+            }
+          ],
+          "options": [
+            "\\(x>\\dfrac{c-b}{a}\\) for all values of \\(a,\\ b\\) and \\(c\\)",
+            "\\(x>\\dfrac{c-b}{a}\\) for \\(a>0\\), and \\(x<\\dfrac{c-b}{a}\\) for \\(a<0\\)",
+            "\\(x>\\dfrac{c-b}{a}\\) provided \\(a\\neq0\\)",
+            "\\(x>\\dfrac{c-b}{a}\\) for \\(x>0\\), and \\(x<\\dfrac{c-b}{a}\\) for \\(x<0\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(x>\\dfrac{c-b}{a}\\) for \\(a>0\\), and \\(x<\\dfrac{c-b}{a}\\) for \\(a<0\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q14"
+          }
         }
       ]
     },

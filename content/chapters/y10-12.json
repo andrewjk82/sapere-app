@@ -14568,6 +14568,70 @@
             "school": "North Sydney Boys High School",
             "number": "Q2a"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q16d",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Three towns P, Q and R are marked on the diagram.\nThe distance from R to P is 76 km. \\(\\angle RQP=26^\\circ\\), \\(\\angle RPQ=46^\\circ\\) and \\(\\angle QRP=108^\\circ\\).\n\nWhat is the distance from P to Q to the nearest kilometre?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 206\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,162.0 320.0,144.0 221.2,53.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M63.9,159.9 A34,34 0 0 0 59.6,145.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M200.3,65.4 A24,24 0 0 0 238.9,69.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M299.3,125.1 A28,28 0 0 0 292.1,145.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"82.0\" y=\"150.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">26°</text><text x=\"280.0\" y=\"134.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">46°</text><text x=\"223.2\" y=\"93.6\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">108°</text><text x=\"288.6\" y=\"94.8\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">76 km</text><circle cx=\"30.0\" cy=\"162.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"320.0\" cy=\"144.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"221.2\" cy=\"53.6\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"217.2\" y=\"43.6\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">R</text><text x=\"20.0\" y=\"168.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Q</text><text x=\"330.0\" y=\"150.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">P</text><text x=\"345.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"345.0\" y=\"66.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+          },
+          "hint": "Match each side with the angle OPPOSITE to it. You know one side and its opposite angle, so the sine rule can find the other side.",
+          "steps": [
+            {
+              "explain": "Find the side-angle pairs. The side \\(RP=76\\) km is opposite the angle at Q (\\(26^\\circ\\)). The side \\(PQ\\) is opposite the angle at R (\\(108^\\circ\\)).",
+              "work": "\\(RP=76\\ \\text{opposite }26^\\circ\\)\n\\(PQ\\ \\text{opposite }108^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 206\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,162.0 320.0,144.0 221.2,53.6\" fill=\"#f1f5f9\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"30.0,162.0 320.0,144.0 221.2,53.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"221.2\" y1=\"53.6\" x2=\"320.0\" y2=\"144.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"162.0\" x2=\"320.0\" y2=\"144.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M30.0,162.0 L63.9,159.9 A34,34 0 0 0 59.6,145.2 Z\" fill=\"#dbeafe\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M63.9,159.9 A34,34 0 0 0 59.6,145.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M221.2,53.6 L200.3,65.4 A24,24 0 0 0 238.9,69.8 Z\" fill=\"#fee2e2\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M200.3,65.4 A24,24 0 0 0 238.9,69.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M299.3,125.1 A28,28 0 0 0 292.1,145.7\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\"/><text x=\"82.0\" y=\"150.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">26°</text><text x=\"280.0\" y=\"134.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">46°</text><text x=\"223.2\" y=\"93.6\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">108°</text><text x=\"288.6\" y=\"94.8\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">76 km</text><text x=\"175.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">PQ = ?</text><circle cx=\"30.0\" cy=\"162.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"320.0\" cy=\"144.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"221.2\" cy=\"53.6\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"217.2\" y=\"43.6\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">R</text><text x=\"20.0\" y=\"168.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">Q</text><text x=\"330.0\" y=\"150.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">P</text><text x=\"345.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"345.0\" y=\"66.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the sine rule with the unknown side on top: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\).",
+              "work": "\\(\\dfrac{PQ}{\\sin108^\\circ}=\\dfrac{76}{\\sin26^\\circ}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\sin108^\\circ\\) to get \\(PQ\\) alone.",
+              "work": "\\(PQ=\\dfrac{76\\times\\sin108^\\circ}{\\sin26^\\circ}\\)"
+            },
+            {
+              "explain": "Use the calculator in degree mode.",
+              "work": "\\(\\sin108^\\circ=0.95106\\ldots\\)\n\\(\\sin26^\\circ=0.43837\\ldots\\)\n\\(PQ=\\dfrac{76\\times0.95106}{0.43837}=164.88\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest kilometre.",
+              "work": "\\(PQ\\approx165\\ \\text{km}\\)"
+            },
+            {
+              "explain": "Check that it is sensible: the longest side lies opposite the largest angle. \\(108^\\circ\\) is the largest angle, so \\(PQ\\) should be the longest side, and 165 km is longer than 76 km.",
+              "work": "\\(165>76\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (35 km): the fraction is upside down: \\(\\dfrac{76\\times\\sin26^\\circ}{\\sin108^\\circ}=35\\). PQ is opposite the larger angle, so it must be the longer side.\nB (57 km): this used \\(\\sin46^\\circ\\) (the angle at P) as if it were opposite PQ. The angle opposite PQ is \\(108^\\circ\\).\nC (100 km): this divided by \\(\\sin46^\\circ\\) instead of \\(\\sin26^\\circ\\). The side 76 km is opposite the \\(26^\\circ\\) angle.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "distance from P to Q",
+              "note": "Sine rule: each side is divided by the sine of the angle OPPOSITE to it."
+            }
+          ],
+          "options": [
+            "35 km",
+            "57 km",
+            "100 km",
+            "165 km"
+          ],
+          "answer": 3,
+          "solution": "165 km",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q16d"
+          }
         }
       ]
     },
@@ -19241,6 +19305,77 @@
             "source": "Northern Beaches Christian School 2021 Year 10 Mathematics Yearly Examination",
             "school": "Northern Beaches Christian School",
             "number": "Q32a"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q18c",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A ship sails 6 km from A to B on a bearing of \\(121^\\circ\\).\nIt then sails 9 km to C on a bearing of \\(055^\\circ\\).\n\nCopy the diagram into your writing booklet and show all the information on it.\nFind how far the ship finishes from its initial location.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"109.0\" x2=\"40.0\" y2=\"71.6\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,66.0 42.8,73.0 37.2,73.0\" fill=\"#1f2937\"/><text x=\"40.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"163.4\" y1=\"183.2\" x2=\"163.4\" y2=\"145.8\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"163.4,140.2 166.2,147.2 160.6,147.2\" fill=\"#1f2937\"/><text x=\"163.4\" y=\"134.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"340.4\" y1=\"59.3\" x2=\"340.4\" y2=\"21.9\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"340.4,16.3 343.2,23.3 337.6,23.3\" fill=\"#1f2937\"/><text x=\"340.4\" y=\"10.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><circle cx=\"40.0\" cy=\"112.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"30.0\" y=\"118.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"163.4\" cy=\"186.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"163.4\" y=\"208.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><circle cx=\"340.4\" cy=\"62.3\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"350.4\" y=\"68.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"392.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"392.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+          },
+          "hint": "Bearings are measured clockwise from North. Mark the North lines at A and B, then use parallel lines to find the angle ABC inside the triangle. The cosine rule then gives AC.",
+          "steps": [
+            {
+              "explain": "Show all the information on the diagram. At A draw the North line and mark the bearing \\(121^\\circ\\) clockwise to AB (6 km). At B draw a North line (parallel to the one at A) and mark \\(055^\\circ\\) clockwise to BC (9 km).",
+              "work": "\\(AB=6\\ \\text{km},\\ \\text{bearing }121^\\circ\\)\n\\(BC=9\\ \\text{km},\\ \\text{bearing }055^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"112.0\" x2=\"163.4\" y2=\"186.2\" stroke=\"#111827\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.4\" y1=\"186.2\" x2=\"340.4\" y2=\"62.3\" stroke=\"#111827\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"109.0\" x2=\"40.0\" y2=\"71.6\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,66.0 42.8,73.0 37.2,73.0\" fill=\"#1f2937\"/><text x=\"40.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"163.4\" y1=\"183.2\" x2=\"163.4\" y2=\"145.8\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"163.4,140.2 166.2,147.2 160.6,147.2\" fill=\"#1f2937\"/><text x=\"163.4\" y=\"134.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"340.4\" y1=\"59.3\" x2=\"340.4\" y2=\"21.9\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"340.4,16.3 343.2,23.3 337.6,23.3\" fill=\"#1f2937\"/><text x=\"340.4\" y=\"10.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><path d=\"M40.0,112.0 L40.0,78.0 A34,34 0 0 1 69.1,129.5 Z\" fill=\"#fef3c7\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M40.0,78.0 A34,34 0 0 1 69.1,129.5\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"85.3\" y=\"90.4\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">121°</text><path d=\"M163.4,186.2 L163.4,160.2 A26,26 0 0 0 141.1,172.8 Z\" fill=\"#dbeafe\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M163.4,160.2 A26,26 0 0 0 141.1,172.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"138.8\" y=\"146.6\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">59°</text><path d=\"M163.4,186.2 L163.4,152.2 A34,34 0 0 1 191.3,166.7 Z\" fill=\"#fef3c7\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M163.4,152.2 A34,34 0 0 1 191.3,166.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"188.4\" y=\"142.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">55°</text><text x=\"93.7\" y=\"171.1\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6 km</text><text x=\"263.9\" y=\"146.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9 km</text><circle cx=\"40.0\" cy=\"112.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"30.0\" y=\"118.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"163.4\" cy=\"186.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"163.4\" y=\"208.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><circle cx=\"340.4\" cy=\"62.3\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"350.4\" y=\"68.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"392.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"392.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the angle between the North line at B and BA. The North lines at A and B are parallel, so the angles \\(121^\\circ\\) (at A) and the angle at B between North and BA add to \\(180^\\circ\\) (co-interior angles).",
+              "work": "\\(180^\\circ-121^\\circ=59^\\circ\\)"
+            },
+            {
+              "explain": "The angle \\(\\angle ABC\\) is the sum of the two angles at B either side of the North line.",
+              "work": "\\(\\angle ABC=59^\\circ+55^\\circ=114^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"112.0\" x2=\"163.4\" y2=\"186.2\" stroke=\"#111827\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.4\" y1=\"186.2\" x2=\"340.4\" y2=\"62.3\" stroke=\"#111827\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"109.0\" x2=\"40.0\" y2=\"71.6\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,66.0 42.8,73.0 37.2,73.0\" fill=\"#1f2937\"/><text x=\"40.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"163.4\" y1=\"183.2\" x2=\"163.4\" y2=\"145.8\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"163.4,140.2 166.2,147.2 160.6,147.2\" fill=\"#1f2937\"/><text x=\"163.4\" y=\"134.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"340.4\" y1=\"59.3\" x2=\"340.4\" y2=\"21.9\" stroke=\"#1f2937\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"340.4,16.3 343.2,23.3 337.6,23.3\" fill=\"#1f2937\"/><text x=\"340.4\" y=\"10.3\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">N</text><line x1=\"40.0\" y1=\"112.0\" x2=\"340.4\" y2=\"62.3\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><path d=\"M163.4,186.2 L142.9,173.8 A24,24 0 0 1 183.1,172.4 Z\" fill=\"#fee2e2\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M142.9,173.8 A24,24 0 0 1 183.1,172.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"163.4\" y=\"220.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">114°</text><text x=\"190.2\" y=\"75.1\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">AC = ?</text><text x=\"95.7\" y=\"167.1\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">6 km</text><text x=\"259.9\" y=\"142.2\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9 km</text><circle cx=\"40.0\" cy=\"112.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"30.0\" y=\"118.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">A</text><circle cx=\"163.4\" cy=\"186.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"163.4\" y=\"208.2\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">B</text><circle cx=\"340.4\" cy=\"62.3\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"350.4\" y=\"68.3\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">C</text><text x=\"392.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"392.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Two sides and the included angle are known, so use the cosine rule.",
+              "work": "\\(AC^2=AB^2+BC^2-2(AB)(BC)\\cos B\\)\n\\(AC^2=6^2+9^2-2(6)(9)\\cos114^\\circ\\)"
+            },
+            {
+              "explain": "Calculate. \\(\\cos114^\\circ\\) is negative, so subtracting it adds to the total.",
+              "work": "\\(AC^2=36+81-108\\times(-0.40674)\\)\n\\(AC^2=117+43.93=160.93\\)"
+            },
+            {
+              "explain": "Take the square root.",
+              "work": "\\(AC=\\sqrt{160.93}=12.69\\ \\text{km (2 d.p.)}\\)"
+            },
+            {
+              "explain": "Check that it is sensible: the angle at B is obtuse, so AC must be longer than \\(\\sqrt{6^2+9^2}=10.8\\) and shorter than \\(6+9=15\\).",
+              "work": "\\(10.8<12.69<15\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (10.82 km): this used Pythagoras, as if the angle at B were \\(90^\\circ\\). The angle is \\(114^\\circ\\), so the cosine rule is needed.\nC (7.84 km): this used \\(59^\\circ\\) as the angle at B. The angle inside the triangle is \\(59^\\circ+55^\\circ=114^\\circ\\).\nD (14.99 km): this used \\(121^\\circ+55^\\circ=176^\\circ\\) as the angle at B. The bearings are not the angle of the triangle.\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "how far the ship finishes",
+              "note": "Bearings: clockwise from North. Parallel North lines give \\(\\angle ABC=59^\\circ+55^\\circ\\)."
+            }
+          ],
+          "options": [
+            "10.82 km",
+            "12.69 km",
+            "7.84 km",
+            "14.99 km"
+          ],
+          "answer": 1,
+          "solution": "12.69 km",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q18c"
           }
         }
       ]
@@ -25064,6 +25199,66 @@
               "work": "\\(A = \\dfrac{1}{2}(5)(4)\\sin 30^\\circ = 10 \\times \\dfrac{1}{2} = 5\\text{ cm}^2\\)"
             }
           ]
+        },
+        {
+          "id": "nsghs2022-y10-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Consider the triangle shown below. What is the area of this triangle to the nearest square metre?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,210.0 277.6,175.2 146.2,24.1\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M67.6,204.7 A38,38 0 0 0 50.1,177.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M255.3,149.5 A34,34 0 0 0 243.9,179.9\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"80.0\" y=\"194.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50°</text><text x=\"229.6\" y=\"161.2\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">57°</text><text x=\"74.1\" y=\"113.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9.9 m</text><text x=\"225.9\" y=\"95.6\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">8.8 m</text><circle cx=\"30.0\" cy=\"210.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"277.6\" cy=\"175.2\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"146.2\" cy=\"24.1\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"318.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+          },
+          "hint": "The area formula \\(A=\\dfrac{1}{2}ab\\sin C\\) needs two sides and the angle BETWEEN them. Which angle is between the 9.9 m and the 8.8 m sides, and is it given?",
+          "steps": [
+            {
+              "explain": "Choose the area formula \\(A=\\dfrac{1}{2}ab\\sin C\\), where \\(C\\) is the angle between sides \\(a\\) and \\(b\\). The two known sides are 9.9 m and 8.8 m. The angle between them is at the top vertex, and it is not given.",
+              "work": "\\(\\text{needed: the angle between 9.9 m and 8.8 m}\\)"
+            },
+            {
+              "explain": "Find the top angle. The three angles of a triangle add to \\(180^\\circ\\).",
+              "work": "\\(\\text{top angle}=180^\\circ-50^\\circ-57^\\circ=73^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,210.0 277.6,175.2 146.2,24.1\" fill=\"#fef3c7\" fill-opacity=\"0.85\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"30.0,210.0 277.6,175.2 146.2,24.1\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"146.2\" y2=\"24.1\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"146.2\" y1=\"24.1\" x2=\"277.6\" y2=\"175.2\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M146.2,24.1 L130.3,49.5 A30,30 0 0 0 165.9,46.7 Z\" fill=\"#fee2e2\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M130.3,49.5 A30,30 0 0 0 165.9,46.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"146.2\" y=\"82.1\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">73°</text><path d=\"M67.6,204.7 A38,38 0 0 0 50.1,177.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M255.3,149.5 A34,34 0 0 0 243.9,179.9\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"80.0\" y=\"194.0\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">50°</text><text x=\"229.6\" y=\"161.2\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"12.5\" font-weight=\"600\" fill=\"#b45309\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">57°</text><text x=\"74.1\" y=\"113.0\" text-anchor=\"end\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">9.9 m</text><text x=\"225.9\" y=\"95.6\" text-anchor=\"start\" font-family=\"system-ui,Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">8.8 m</text><circle cx=\"30.0\" cy=\"210.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"277.6\" cy=\"175.2\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"146.2\" cy=\"24.1\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">NOT TO</text><text x=\"318.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"11.5\" font-weight=\"600\" fill=\"#6b7280\" stroke=\"#fff\" stroke-width=\"3.5\" paint-order=\"stroke\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(a=9.9,\\ b=8.8,\\ C=73^\\circ\\).",
+              "work": "\\(A=\\dfrac{1}{2}\\times9.9\\times8.8\\times\\sin73^\\circ\\)"
+            },
+            {
+              "explain": "Multiply the sides, halve, then multiply by the sine (calculator in degrees).",
+              "work": "\\(\\dfrac{1}{2}\\times9.9\\times8.8=43.56\\)\n\\(\\sin73^\\circ=0.95630\\ldots\\)\n\\(A=43.56\\times0.95630\\ldots=41.656\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest square metre.",
+              "work": "\\(A\\approx42\\ \\text{m}^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(33\\ \\text{m}^2\\)): this used the angle \\(50^\\circ\\) (not between the two sides): \\(\\dfrac{1}{2}(9.9)(8.8)\\sin50^\\circ=33.4\\).\nB (\\(37\\ \\text{m}^2\\)): this used the angle \\(57^\\circ\\) (not between the two sides): \\(\\dfrac{1}{2}(9.9)(8.8)\\sin57^\\circ=36.5\\).\nD (\\(44\\ \\text{m}^2\\)): this forgot the sine: \\(\\dfrac{1}{2}\\times9.9\\times8.8=43.56\\), which is the area of a right-angled triangle with those legs.\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "area of this triangle",
+              "note": "Area = \\(\\dfrac{1}{2}ab\\sin C\\): the angle must be the one BETWEEN the two sides used."
+            }
+          ],
+          "options": [
+            "\\(33\\ \\text{m}^2\\)",
+            "\\(37\\ \\text{m}^2\\)",
+            "\\(42\\ \\text{m}^2\\)",
+            "\\(44\\ \\text{m}^2\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(42\\ \\text{m}^2\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q8"
+          }
         }
       ]
     },

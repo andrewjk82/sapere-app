@@ -2966,6 +2966,60 @@
               "work": "\\(P(\\text{score} \\ge 16) = \\dfrac{4}{36} = \\dfrac{1}{9}\\)"
             }
           ]
+        },
+        {
+          "id": "nsghs2022-y10-q12",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "A bag contains red, black and yellow marbles. There are more red than black marbles and there are more black than yellow marbles.\n\nIf there are three yellow and ten red marbles, and Chris draws a marble at random, which of the following statements could be true?",
+          "hint": "Let the number of black marbles be \\(b\\). Use the two conditions to find the possible values of \\(b\\), then the possible totals. Test each option against those totals.",
+          "steps": [
+            {
+              "explain": "Let \\(b\\) be the number of black marbles. There are more black than yellow (\\(b>3\\)) and more red than black (\\(b<10\\)).",
+              "work": "\\(3<b<10\\)\n\\(b=4,5,6,7,8,9\\)"
+            },
+            {
+              "explain": "The total number of marbles is the three yellow, ten red and \\(b\\) black.",
+              "work": "\\(\\text{total}=3+10+b=13+b\\)\n\\(\\text{total}=17,18,19,20,21,22\\)"
+            },
+            {
+              "explain": "Test option A: \\(P(\\text{Yellow})=\\dfrac{3}{\\text{total}}=\\dfrac{3}{16}\\) needs total 16, but the smallest possible total is 17.",
+              "work": "\\(16\\notin\\{17,\\ldots,22\\}\\Rightarrow\\text{impossible}\\)"
+            },
+            {
+              "explain": "Test option B: \\(P(\\text{Red})=\\dfrac{10}{\\text{total}}=\\dfrac{10}{19}\\) needs total 19, which gives \\(b=6\\). That is allowed since \\(3<6<10\\).",
+              "work": "\\(19\\in\\{17,\\ldots,22\\}\\Rightarrow\\text{possible}\\)"
+            },
+            {
+              "explain": "Test C: \\(P(\\text{Black})=\\dfrac{9}{23}\\) needs total 23, but the largest possible total is 22. Test D: \\(\\dfrac{3}{23}\\) also needs total 23.",
+              "work": "\\(23\\notin\\{17,\\ldots,22\\}\\Rightarrow\\text{C and D impossible}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(P(\\text{Yellow})=\\dfrac{3}{16}\\)): it needs a total of 16 marbles, but the total is at least \\(3+10+4=17\\).\nC (\\(P(\\text{Black})=\\dfrac{9}{23}\\)): it needs a total of 23 marbles (and 9 black would make the total 22), but the total is at most 22.\nD (\\(P(\\text{Yellow})=\\dfrac{3}{23}\\)): it needs a total of 23 marbles, but the total is at most \\(3+10+9=22\\).\nThe correct answer is B."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "could be true",
+              "note": "First find the possible values of black marbles, then the possible total."
+            }
+          ],
+          "options": [
+            "\\(P(\\text{Yellow})=\\dfrac{3}{16}\\)",
+            "\\(P(\\text{Red})=\\dfrac{10}{19}\\)",
+            "\\(P(\\text{Black})=\\dfrac{9}{23}\\)",
+            "\\(P(\\text{Yellow})=\\dfrac{3}{23}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(P(\\text{Red})=\\dfrac{10}{19}\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q12"
+          }
         }
       ]
     },
@@ -6347,6 +6401,52 @@
             "school": "North Sydney Boys High School",
             "number": "Q4c"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q17cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The probability that a plant of a certain given species survives a frost attack is 0.15. If two plants of this species are selected at random, find the probability that:\n\nAt least one plant survives",
+          "hint": "“At least one” is the opposite of “none”. Use the answer to the previous part and the complement rule.",
+          "steps": [
+            {
+              "explain": "The opposite (complement) of “at least one survives” is “none survive”, which was found in the previous part, \\(0.7225\\).",
+              "work": "\\(P(\\text{at least one})=1-P(\\text{none})\\)"
+            },
+            {
+              "explain": "Subtract from 1.",
+              "work": "\\(P(\\text{at least one survives})=1-0.7225\\)\n\\(=0.2775\\)"
+            },
+            {
+              "explain": "Check by adding the three cases: exactly one plant survives (2 ways) and both survive.",
+              "work": "\\(2\\times(0.15\\times0.85)+0.15\\times0.15=0.255+0.0225=0.2775\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B (\\(0.3\\)): this adds \\(0.15+0.15\\), which double counts the case where both survive.\nC (\\(0.15\\)): this is the probability that ONE particular plant survives, not that at least one of the two does.\nD (\\(0.0225\\)): this is the probability that BOTH plants survive.\nThe correct answer is A."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "At least one plant survives",
+              "note": "At least one = \\(1-P(\\text{none})\\)."
+            }
+          ],
+          "options": [
+            "\\(0.2775\\)",
+            "\\(0.3\\)",
+            "\\(0.15\\)",
+            "\\(0.0225\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(0.2775\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q17cii"
+          }
         }
       ]
     },
@@ -8407,6 +8507,60 @@
             "school": "North Sydney Boys High School",
             "number": "Q4b"
           }
+        },
+        {
+          "id": "nsghs2022-y10-q17ciii",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The probability that a plant of a certain given species survives a frost attack is 0.15. If two plants of this species are selected at random, find the probability that:\n\nBoth plants survive given that at least one plant survives",
+          "hint": "This is conditional probability: \\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\). Decide what event A (both survive) and event B (at least one survives) are, and use the earlier answers.",
+          "steps": [
+            {
+              "explain": "This is a conditional probability. Write the rule: \\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\).",
+              "work": "\\(A=\\text{both survive},\\qquad B=\\text{at least one survives}\\)"
+            },
+            {
+              "explain": "If both survive then at least one survives, so \\(A\\cap B\\) is just event A.",
+              "work": "\\(P(A\\cap B)=P(\\text{both survive})=0.15\\times0.15=0.0225\\)"
+            },
+            {
+              "explain": "The probability of the condition B is from the previous part.",
+              "work": "\\(P(B)=0.2775\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(P(A|B)=\\dfrac{0.0225}{0.2775}=0.0810\\ldots=\\dfrac{3}{37}\\)"
+            },
+            {
+              "explain": "Round to four decimal places (or 8.1%).",
+              "work": "\\(P(\\text{both}\\mid\\text{at least one})\\approx0.0811\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(0.0225\\)): this is \\(P(\\text{both})\\) with no condition. The condition (at least one survives) makes the sample space smaller.\nB (\\(0.15\\)): this treats it as one plant surviving. The condition is about the pair, so divide the probability of both by \\(P(\\text{at least one})\\).\nC (\\(0.2775\\)): this is the probability of the CONDITION, \\(P(\\text{at least one})\\), not the conditional probability.\nThe correct answer is D."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "given that at least one plant survives",
+              "note": "Conditional probability: divide by the probability of the CONDITION."
+            }
+          ],
+          "options": [
+            "\\(0.0225\\)",
+            "\\(0.15\\)",
+            "\\(0.2775\\)",
+            "\\(0.0811\\)"
+          ],
+          "answer": 3,
+          "solution": "\\(0.0811\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q17ciii"
+          }
         }
       ]
     },
@@ -9855,6 +10009,52 @@
           ],
           "figure": {
             "svg": "<svg viewBox=\"0 0 240 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:230px;height:auto;display:block;margin:8px auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"20\" y=\"14\" width=\"200\" height=\"122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n  <circle cx=\"96\" cy=\"76\" r=\"40\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"144\" cy=\"76\" r=\"40\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"90\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"150\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"78\" y=\"81\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\">11</text>\n  <text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\">1</text>\n  <text x=\"162\" y=\"81\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\">2</text>\n  <text x=\"36\" y=\"126\" font-size=\"13.5\" font-style=\"italic\" font-weight=\"700\">x</text>\n</svg>"
+          }
+        },
+        {
+          "id": "nsghs2022-y10-q17ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "timeLimit": 60,
+          "stem": "The probability that a plant of a certain given species survives a frost attack is 0.15. If two plants of this species are selected at random, find the probability that:\n\nNone of them survives a frost attack",
+          "hint": "The plants are independent. What is the probability that ONE plant does not survive? Then use the multiplication rule for both.",
+          "steps": [
+            {
+              "explain": "Find the probability that one plant does NOT survive, using the complement.",
+              "work": "\\(P(\\text{not survive})=1-0.15=0.85\\)"
+            },
+            {
+              "explain": "The two plants are independent, so multiply the probabilities for both plants.",
+              "work": "\\(P(\\text{none survives})=0.85\\times0.85\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(0.85\\times0.85=0.7225\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A (\\(0.85\\)): this is the probability that ONE plant does not survive. For two plants multiply: \\(0.85\\times0.85\\).\nB (\\(0.7\\)): this was found by subtracting (\\(1-0.15-0.15\\)). Independent probabilities are multiplied, not subtracted.\nD (\\(0.0225\\)): this is the probability that BOTH survive (\\(0.15\\times0.15\\)).\nThe correct answer is C."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "None of them survives",
+              "note": "Independent events: multiply. P(not survive) \\(=1-0.15\\)."
+            }
+          ],
+          "options": [
+            "\\(0.85\\)",
+            "\\(0.7\\)",
+            "\\(0.7225\\)",
+            "\\(0.0225\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(0.7225\\)",
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 10 Mathematics Yearly Examination",
+            "school": "North Sydney Girls High School",
+            "number": "Q17ci"
           }
         }
       ]
