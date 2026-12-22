@@ -36,7 +36,7 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
 .home-bars { flex: 1; display: flex; gap: 7px; min-height: 110px; margin-top: 8px; }
 .home-bars > span { flex: 1; display: flex; flex-direction: column; text-align: center; }
 .home-bar { flex: 1; display: flex; align-items: flex-end; }
-.home-bar i { width: 100%; height: 8px; border-radius: 7px; background: var(--h-soft); }
+.home-bar i { transition: height 0.7s cubic-bezier(.2,.8,.3,1); width: 100%; height: 8px; border-radius: 7px; background: var(--h-soft); }
 .home-bar i.is-done { background: var(--h-ac); }
 .home-bars small { font-size: 0.85rem; font-weight: 800; color: var(--h-mut); }
 .home-bars .is-today small { color: var(--h-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
@@ -145,3 +145,32 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
   /* Little room left: a slim row, name on the left and the map on the right. */
   @container (max-height: 130px) { .home-map__graph { left: auto; width: 84px; } .home-map .home-label { top: calc(50% - 0.75em); } }
 }
+
+/* Opening animation: once per app start (.is-intro is removed when it is over) */
+.count-up { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  .is-intro .home-top { animation: home-rise 0.5s cubic-bezier(.2,.8,.3,1) backwards; }
+  .is-intro .home-card, .is-intro .todo, .is-intro .bingo { animation: home-rise 0.55s cubic-bezier(.2,.8,.3,1) backwards; }
+  .is-intro .bingo { animation-delay: 0.08s; }
+  .is-intro .todo { animation-delay: 0.16s; }
+  .is-intro .home-week { animation-delay: 0.26s; }
+  .is-intro .home-right > :nth-child(1) { animation-delay: 0.16s; }
+  .is-intro .home-right > :nth-child(2) { animation-delay: 0.24s; }
+  .is-intro .home-right > :nth-child(3) { animation-delay: 0.32s; }
+  .is-intro .home-right > :nth-child(4) { animation-delay: 0.4s; }
+  .is-intro .home-right > :nth-child(n + 5) { animation-delay: 0.48s; }
+  /* Bingo squares pop in diagonally, corner to corner */
+  .is-intro .bingo-cell:not(.is-hop) { animation: home-pop 0.5s cubic-bezier(.3,1.5,.5,1) 0.3s backwards; }
+  .is-intro .bingo-cell:not(.is-hop):is(:nth-child(2), :nth-child(4)) { animation-delay: 0.39s; }
+  .is-intro .bingo-cell:not(.is-hop):is(:nth-child(3), :nth-child(5), :nth-child(7)) { animation-delay: 0.48s; }
+  .is-intro .bingo-cell:not(.is-hop):is(:nth-child(6), :nth-child(8)) { animation-delay: 0.57s; }
+  .is-intro .bingo-cell:not(.is-hop):nth-child(9) { animation-delay: 0.66s; }
+  .is-intro .home-bar i { transform-origin: bottom; animation: home-grow 0.7s cubic-bezier(.2,.8,.3,1) calc(0.55s + var(--i) * 0.07s) backwards; }
+  .is-intro .home-test polyline { stroke-dasharray: 1; animation: home-draw 0.9s ease-out 0.7s backwards; }
+  .is-intro .home-test circle { transform-box: fill-box; transform-origin: center; animation: home-pop 0.35s cubic-bezier(.3,1.5,.5,1) calc(0.7s + var(--i) * 0.16s) backwards; }
+}
+@keyframes home-rise { from { opacity: 0; transform: translateY(16px); } }
+@keyframes home-pop { from { opacity: 0; transform: scale(0.7); } }
+@keyframes home-grow { from { transform: scaleY(0); } }
+@keyframes home-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .home-bar i { transition: none; } }

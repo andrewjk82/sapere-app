@@ -22,7 +22,7 @@ function buildMiniGraph(W, H, completedCount = 0, totalYears = 12) {
 
   const yearNodes = YEAR_COLORS.map((color, i) => {
     const angle = (i / 12) * Math.PI * 2 - Math.PI / 2;
-    const r = Math.min(W, H) * 0.33 + (rand() - 0.5) * 14;
+    const r = 52 + (rand() - 0.5) * 14;
     return {
       x: cx + Math.cos(angle) * r,
       y: cy + Math.sin(angle) * r,
@@ -57,9 +57,9 @@ function buildMiniGraph(W, H, completedCount = 0, totalYears = 12) {
   // Links: student → each year, year → its subjects
   const links = [];
   yearNodes.forEach((yn, i) => {
-    links.push({ x1: student.x, y1: student.y, x2: yn.x, y2: yn.y, color: yn.color, done: yn.done });
+    links.push({ x1: student.x, y1: student.y, x2: yn.x, y2: yn.y, color: yn.color, done: yn.done, yi: i });
     subjNodes.filter(s => s.yi === i).forEach(s => {
-      links.push({ x1: yn.x, y1: yn.y, x2: s.x, y2: s.y, color: yn.color, done: yn.done });
+      links.push({ x1: yn.x, y1: yn.y, x2: s.x, y2: s.y, color: yn.color, done: yn.done, yi: i });
     });
   });
 
@@ -70,6 +70,7 @@ function buildMiniGraph(W, H, completedCount = 0, totalYears = 12) {
 export default function JourneyMapSnapshot({ profile, onClick }) {
   const canvasRef = useRef(null);
   const rafRef    = useRef(null);
+  const bornRef   = useRef(0);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -82,10 +83,10 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
     // auto-complete past years
     const effectiveDone = Math.max(completedCount > 0 ? yearIdx : 0, 0);
 
-    // Drawn on a 156-unit square and scaled, so the whole map always fits whatever room the card has.
+    // Drawn on a 186-unit square and scaled, so the whole map always fits whatever room the card has.
     let w = 0, h = 0, graph = null;
     const fit = () => {
-      const scale = Math.min(canvas.offsetWidth, canvas.offsetHeight) / 156 || 1;
+      const scale = Math.min(canvas.offsetWidth, canvas.offsetHeight) / 186 || 1;
       w = canvas.offsetWidth / scale; h = canvas.offsetHeight / scale;
       canvas.width = canvas.offsetWidth * devicePixelRatio;
       canvas.height = canvas.offsetHeight * devicePixelRatio;
@@ -96,17 +97,25 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
     const observer = new ResizeObserver(fit);
     observer.observe(canvas);
     let tick = 0;
+    // When the student opens the app (.is-intro), the years grow out of the centre one after another.
+    const grows = canvas.closest('.is-intro') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!bornRef.current) bornRef.current = grows ? performance.now() : -1e6;
+    let grown = [];
+    const gx = (x, yi) => w / 2 + (x - w / 2) * grown[yi];
+    const gy = (y, yi) => h / 2 + (y - h / 2) * grown[yi];
 
     const draw = () => {
       ctx.clearRect(0, 0, w, h);
+      const age = performance.now() - bornRef.current;
+      grown = graph.yearNodes.map((_, i) => 1 - (1 - Math.min(1, Math.max(0, (age - 700 - i * 80) / 600))) ** 3);
 
       const pulse = 0.85 + Math.sin(tick * 0.04) * 0.15;
 
       // Links
       graph.links.forEach(l => {
         ctx.beginPath();
-        ctx.moveTo(l.x1, l.y1);
-        ctx.lineTo(l.x2, l.y2);
+        ctx.moveTo(gx(l.x1, l.yi), gy(l.y1, l.yi));
+        ctx.lineTo(gx(l.x2, l.yi), gy(l.y2, l.yi));
         ctx.strokeStyle = l.done
           ? l.color + 'cc'
           : '#ffffff30';
@@ -117,13 +126,15 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
       // Subject nodes
       graph.subjNodes.forEach(n => {
         ctx.beginPath();
-        ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+        ctx.arc(gx(n.x, n.yi), gy(n.y, n.yi), n.r * grown[n.yi], 0, Math.PI * 2);
         ctx.fillStyle = n.done ? n.color + 'cc' : '#ffffff38';
         ctx.fill();
       });
 
       // Year nodes
-      graph.yearNodes.forEach((n, i) => {
+      graph.yearNodes.forEach((year, i) => {
+        if (!grown[i]) return;
+        const n = { ...year, x: gx(year.x, i), y: gy(year.y, i), r: year.r * grown[i] };
         // Glow for completed
         if (n.done) {
           const grd = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, n.r * 2.5);

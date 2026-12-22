@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { X } from 'lucide-react';
+import CountUp from './CountUp';
 
 // A student's own test scores: a small card with the latest result; tapping it opens the chart of every score. Read from users/{uid}.testScores
 // (a map id → { title, score, total, date }) that the teacher adds to from the Class page.
@@ -10,7 +11,7 @@ const scoreEntries = (scores) => Object.entries(scores || {})
   .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
 const dayOf = (k) => new Date(`${k}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
 
-export default function TestScoresChart({ scores, color = '#7a5fd0' }) {
+export default function TestScoresChart({ scores, color = '#7a5fd0', intro = false }) {
   const dialog = useRef(null);
   const entries = scoreEntries(scores);
   if (entries.length === 0) return null;
@@ -28,11 +29,11 @@ export default function TestScoresChart({ scores, color = '#7a5fd0' }) {
     <>
       <button type="button" className="home-card home-test" onClick={() => dialog.current?.showModal()} aria-label="My test scores">
         <span className="home-label">Last test</span>
-        <strong>{percentOf(latest)}%{change ? `, ${change > 0 ? 'up' : 'down'} ${Math.abs(change)}` : ''}</strong>
+        <strong><CountUp value={percentOf(latest)} intro={intro} delay={600} />%{change ? `, ${change > 0 ? 'up' : 'down'} ${Math.abs(change)}` : ''}</strong>
         {recent.length > 1 && (
           <svg viewBox="0 0 210 56" aria-hidden="true">
-            <polyline points={dots.map((d) => d.join(',')).join(' ')} fill="none" stroke="var(--h-ac)" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
-            {dots.map(([cx, cy], i) => <circle key={entries[entries.length - recent.length + i].id} cx={cx} cy={cy} r="5" fill="var(--h-ac)" />)}
+            <polyline pathLength="1" points={dots.map((d) => d.join(',')).join(' ')} fill="none" stroke="var(--h-ac)" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
+            {dots.map(([cx, cy], i) => <circle key={entries[entries.length - recent.length + i].id} cx={cx} cy={cy} r="5" fill="var(--h-ac)" style={{ '--i': i }} />)}
           </svg>
         )}
       </button>
