@@ -172,14 +172,17 @@ test('OC Mathematics mock covers every real question type in even shares and dro
   }
 });
 
-test('OC Reading mock is mostly comprehension, like the bank, with every word-skill type present', () => {
-  for (let seed = 1; seed <= 15; seed += 1) {
+test('OC Reading mock is the official paper: five passages, 33 marks, in paper order', () => {
+  assert.deepEqual([MOCK_FORMATS['sch-oc-english'].marks, MOCK_FORMATS['sch-oc-english'].minutes], [33, 40]);
+  for (let seed = 1; seed <= 25; seed += 1) {
     const p = paper('english', seed);
-    const c = catMarks(p.items);
-    assert.ok(Math.abs(p.marks - p.target) <= 4, `seed ${seed}: ${p.marks}`);
-    assert.ok(c.comprehension / p.marks >= 0.4 && c.comprehension / p.marks <= 0.7, `seed ${seed}: ${JSON.stringify(c)}`);
-    ['codes', 'word order', 'analogies', 'word knowledge'].forEach((k) => assert.ok(c[k] >= 3, `seed ${seed}: ${k}`));
+    assert.equal(p.marks, 33, `seed ${seed}`);
+    assert.deepEqual(p.items.map((q) => q.category), ['story', 'cloze', 'poem', 'missing sentences', 'comparing extracts'], `seed ${seed}`);
   }
+  // Three mocks in a row never repeat a passage.
+  const done = [];
+  for (let n = 1; n <= 3; n += 1) { const p = paper('english', n, done); assert.equal(p.reused, false); assert.equal(p.marks, 33); done.push(...p.questionIds); }
+  assert.equal(new Set(done).size, 15);
 });
 
 test('a mock takes questions the student has not done, and says when it had to bring some back', () => {

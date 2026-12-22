@@ -33,7 +33,7 @@ export const examIdForTab = (tab) => HUB_EXAM_IDS.find((id) => HUB_PAGES[id].tab
  * Check against the current NSW Department of Education test information before changing a student-facing number.
  */
 export const MOCK_FORMATS = {
-  'sch-oc-english': { marks: 50, minutes: 30, name: 'Reading' },
+  'sch-oc-english': { marks: 33, minutes: 40, name: 'Reading' },
   'sch-oc-maths': { marks: 35, minutes: 40, name: 'Mathematical Reasoning' },
   'sch-oc-thinking': { marks: 30, minutes: 30, name: 'Thinking Skills' },
   'sch-selective-reading': { marks: 30, minutes: 25, name: 'Reading' },
@@ -155,10 +155,14 @@ export const pickNextStep = (sections, weak = []) => {
 //   3. Fill each stratum with questions the student has not done (reusing done ones only when it must).
 //   4. Put the questions in paper order (the position they have in their own paper), so it ramps up like the real one.
 
+/** OC Reading: the five passages of the official paper and their marks (all three NSW practice tests). */
+export const OC_READING_PASSAGES = { story: 6, cloze: 8, poem: 5, 'missing sentences': 6, 'comparing extracts': 8 };
+
 /** How each section's mock is built. `weight`: 'marks' = share of the bank's marks · 'paper' = average per real paper · 'equal'. */
 export const MOCK_BLUEPRINT = {
-  // Comprehension passages carry 5 marks each, so by marks they make up over half of the Reading paper.
-  'sch-oc-english': { by: 'category', weight: 'marks', order: 'position' },
+  // The official Reading paper is always the same five passages: 6 + 8 + 5 + 6 + 8 = 33 marks. `passages` (not `shares`)
+  // so the page keeps its weak-spot list instead of the question-type list.
+  'sch-oc-english': { by: 'category', weight: 'fixed', passages: OC_READING_PASSAGES, order: 'position' },
   'sch-oc-maths': { by: 'category', weight: 'marks', order: 'position' },
   // The official practice papers use 15–21 different question types out of 30 and never more than 6 of one.
   'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 6, order: 'position' },
@@ -236,7 +240,7 @@ export const pickMockPaper = ({ questions, done = [], targetMarks, blueprint = {
 
   // Weights per stratum.
   let weights;
-  if (blueprint.weight === 'fixed') weights = Object.fromEntries(keys.map((k) => [k, blueprint.shares?.[k] || 0]));
+  if (blueprint.weight === 'fixed') weights = Object.fromEntries(keys.map((k) => [k, (blueprint.shares || blueprint.passages)?.[k] || 0]));
   else if (blueprint.weight === 'equal') weights = Object.fromEntries(keys.map((k) => [k, 1]));
   else if (blueprint.weight === 'paper') {
     // Average marks per stratum over the bank's FULL papers (those that are at least 80% of a real paper).
@@ -368,8 +372,8 @@ export const dailySetShares = (available, wants) => {
   return share;
 };
 
-/** Thinking Skills in a daily set: one question of each kind, never two of a kind. */
-const DAILY_BLUEPRINT_OVERRIDE = { 'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 1, order: 'position' }, 'sch-selective-thinking': { by: 'category', weight: 'fixed', shares: SELECTIVE_THINKING_SHARES, cap: 1, order: 'position' } };
+/** Thinking Skills in a daily set: one question of each kind, never two of a kind. Reading draws on the whole bank, not only full-paper passages. */
+const DAILY_BLUEPRINT_OVERRIDE = { 'sch-oc-english': { by: 'category', weight: 'marks', order: 'position' }, 'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 1, order: 'position' }, 'sch-selective-thinking': { by: 'category', weight: 'fixed', shares: SELECTIVE_THINKING_SHARES, cap: 1, order: 'position' } };
 
 /**
  * Pick today's set. `questions`: every question of the set's sections, each tagged `_topicId`; `sections`: from dailySetFor.
