@@ -2653,6 +2653,246 @@
             "\\(\\sim P\\Rightarrow\\,\\sim Q\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2020-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Assume that \\(a\\) and \\(b\\) are negative real numbers with \\(a>b\\). Which of the following might be false?",
+          "hint": "Test each statement with the sign of \\(a-b\\), or try numbers such as \\(a=-1\\), \\(b=-2\\).",
+          "steps": [
+            {
+              "explain": "Since \\(a>b\\), the difference is positive.",
+              "work": "\\(a-b>0\\ \\Rightarrow\\ \\dfrac{1}{a-b}>0\\)"
+            },
+            {
+              "explain": "So (A) is not true (in fact it is always false).",
+              "work": "\\(a=-1,\\ b=-2:\\ \\dfrac{1}{1}=1>0\\)"
+            },
+            {
+              "explain": "(B): both negative with \\(|a|<|b|\\).",
+              "work": "\\(0<\\dfrac{a}{b}<1<\\dfrac{b}{a}\\ \\Rightarrow\\ \\dfrac{a}{b}-\\dfrac{b}{a}<0\\ \\text{(true)}\\)"
+            },
+            {
+              "explain": "(C): subtract \\(b\\) from both sides.",
+              "work": "\\(a+b>2b\\iff a>b\\ \\text{(true)}\\)"
+            },
+            {
+              "explain": "(D): \\(2a>2b\\), and \\(2b>3b\\) because \\(b<0\\).",
+              "work": "\\(2a>2b>3b\\ \\text{(true)}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "might be false",
+              "note": "Look for the one that is not guaranteed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{a-b}<0\\)",
+            "\\(\\dfrac{a}{b}-\\dfrac{b}{a}<0\\)",
+            "\\(a+b>2b\\)",
+            "\\(2a>3b\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2020-ext2-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Suppose that both \\(x\\) and \\(y\\) are odd. Which of the following statements is true?",
+          "hint": "Write \\(x=2m+1\\) and \\(y=2n+1\\).",
+          "steps": [
+            {
+              "explain": "Let both be odd.",
+              "work": "\\(x=2m+1,\\quad y=2n+1\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(x-y=2m-2n=2(m-n)\\)"
+            },
+            {
+              "explain": "A multiple of 2 is even.",
+              "work": "\\(x-y\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(x+y=2(m+n+1)\\) is even; \\(3x+5y\\) is odd plus odd, so even; \\(xy\\) is odd."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "both",
+              "note": "Use the form \\(2k+1\\) with different letters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+y\\) is odd",
+            "\\(x-y\\) is even",
+            "\\(3x+5y\\) is odd",
+            "\\(xy\\) is even"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sth2020-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Popularised on the internet, different types of dogs are given “names”. Three of these names are given as the following propositions.\n\n\\(p\\): it is not a doggo\n\\(q\\): it is a floofer\n\\(r\\): it is a woofer",
+          "parts": [
+            {
+              "id": "sth2020-ext2-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write down in words, \\(p\\Rightarrow\\) not \\(r\\)",
+              "hint": "Replace each letter with its sentence.",
+              "steps": [
+                {
+                  "explain": "\\(p\\): it is not a doggo. not \\(r\\): it is not a woofer.",
+                  "work": "\\(p\\Rightarrow\\neg r\\)"
+                },
+                {
+                  "explain": "Read it as 'if ... then ...'.",
+                  "work": "If it is not a doggo, then it is not a woofer."
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second is the inverse, the third the converse, and the last forgets the 'not' on \\(r\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in words",
+                  "note": "\\(A\\Rightarrow B\\) reads 'if \\(A\\) then \\(B\\)'."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "If it is not a doggo, then it is not a woofer.",
+                "If it is a doggo, then it is a woofer.",
+                "If it is not a woofer, then it is not a doggo.",
+                "If it is not a doggo, then it is a woofer."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2020-ext2-q11dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Write down the converse of \\(p\\Rightarrow(\\)not \\(q\\) and \\(r)\\)",
+              "hint": "The converse swaps the two sides and changes nothing else.",
+              "steps": [
+                {
+                  "explain": "Converse of \\(A\\Rightarrow B\\) is \\(B\\Rightarrow A\\).",
+                  "work": "\\((\\neg q\\wedge r)\\Rightarrow p\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The third is the contrapositive; the others change the words 'and' or the negations."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "converse",
+                  "note": "Swap only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(p\\Rightarrow(q\\) and not \\(r)\\)",
+                "(not \\(q\\) and \\(r)\\Rightarrow p\\)",
+                "\\((q\\) or not \\(r)\\Rightarrow\\) not \\(p\\)",
+                "(not \\(q\\) or \\(r)\\Rightarrow p\\)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "sth2020-ext2-q11diii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Write down the contrapositive of \\(p\\Rightarrow\\) not \\(q\\)",
+              "hint": "Swap the two sides and negate both.",
+              "steps": [
+                {
+                  "explain": "Contrapositive of \\(A\\Rightarrow B\\) is \\(\\neg B\\Rightarrow\\neg A\\).",
+                  "work": "\\(\\neg(\\neg q)\\Rightarrow\\neg p\\)"
+                },
+                {
+                  "explain": "A double negative cancels.",
+                  "work": "\\(q\\Rightarrow\\neg p\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The first is the converse, the second the inverse, and the last loses a negation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Swap and negate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "11diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "not \\(q\\Rightarrow p\\)",
+                "not \\(p\\Rightarrow q\\)",
+                "\\(q\\Rightarrow\\) not \\(p\\)",
+                "\\(q\\Rightarrow p\\)"
+              ],
+              "answer": 2
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6493,6 +6733,48 @@
           },
           "answer": "Contrapositive: if \\(x\\) is even then \\(x^2-6x+5\\) is odd. With \\(x=2k\\): \\(4k^2-12k+5=2(2k^2-6k+2)+1\\).",
           "manual": true
+        },
+        {
+          "id": "sth2020-ext2-q15a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\(xyz\\) represents a three digit number (not the product of \\(x\\), \\(y\\) and \\(z\\)), show that if \\(x+z=y\\) then the number is divisible by 11. (\\(x\\), \\(y\\) and \\(z\\) are positive integers)",
+          "hint": "Write the number using place value.",
+          "steps": [
+            {
+              "explain": "Place value.",
+              "work": "\\(N=100x+10y+z\\)"
+            },
+            {
+              "explain": "Substitute \\(y=x+z\\).",
+              "work": "\\(N=100x+10(x+z)+z=110x+11z\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(N=11(10x+z),\\quad10x+z\\in\\mathbf{Z}\\)"
+            },
+            {
+              "explain": "So \\(N\\) is divisible by 11.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three digit number",
+              "note": "Value \\(=100x+10y+z\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "answer": "\\(100x+10(x+z)+z=11(10x+z)\\).",
+          "manual": true
         }
       ]
     },
@@ -10305,6 +10587,140 @@
           },
           "answer": "Multiply \\(a+b\\ge2\\sqrt{ab}\\) by \\(\\dfrac{1}{a}+\\dfrac{1}{b}\\ge\\dfrac{2}{\\sqrt{ab}}\\).",
           "manual": true
+        },
+        {
+          "id": "sth2020-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "If \\(a,b\\) and \\(x\\ge0\\),",
+          "parts": [
+            {
+              "id": "sth2020-ext2-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(a^2+b^2\\ge2ab\\)",
+              "hint": "Start with a square.",
+              "steps": [
+                {
+                  "explain": "A square is never negative.",
+                  "work": "\\((a-b)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand and rearrange.",
+                  "work": "\\(a^2-2ab+b^2\\ge0\\ \\Rightarrow\\ a^2+b^2\\ge2ab\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "\\((a-b)^2\\ge0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "\\((a-b)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2020-ext2-q14bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, show that \\(\\dfrac{x}{x^2+4}\\le\\dfrac{1}{4}\\)",
+              "hint": "Choose \\(a\\) and \\(b\\) so that \\(a^2+b^2\\) is the denominator.",
+              "steps": [
+                {
+                  "explain": "Put \\(a=x\\) and \\(b=2\\) in (i).",
+                  "work": "\\(x^2+4\\ge4x\\)"
+                },
+                {
+                  "explain": "Both \\(x^2+4\\) and \\(4\\) are positive, so divide.",
+                  "work": "\\(\\dfrac{x}{x^2+4}\\le\\dfrac{1}{4}\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"190.0\" x2=\"353.6\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"360.0,190.0 352.0,193.2 352.0,186.8\" fill=\"#94a3b8\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"31.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,25.0 53.2,33.0 46.8,33.0\" fill=\"#94a3b8\"/><text x=\"356.0\" y=\"207.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"42.0\" y=\"33.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"50.0,190.0 53.2,177.0 56.4,164.3 59.6,151.9 62.8,140.0 66.0,128.8 69.2,118.4 72.4,108.9 75.6,100.3 78.8,92.7 82.0,86.0 85.2,80.2 88.4,75.3 91.6,71.2 94.8,67.9 98.0,65.2 101.2,63.2 104.4,61.7 107.6,60.7 110.8,60.2 114.0,60.0 117.2,60.2 120.4,60.6 123.6,61.3 126.8,62.1 130.0,63.2 133.2,64.3 136.4,65.6 139.6,67.0 142.8,68.5 146.0,70.0 149.2,71.6 152.4,73.1 155.6,74.8 158.8,76.4 162.0,78.0 165.2,79.6 168.4,81.2 171.6,82.8 174.8,84.4 178.0,86.0 181.2,87.5 184.4,89.1 187.6,90.6 190.8,92.1 194.0,93.5 197.2,94.9 200.4,96.3 203.6,97.7 206.8,99.0 210.0,100.3 213.2,101.6 216.4,102.9 219.6,104.1 222.8,105.3 226.0,106.5 229.2,107.6 232.4,108.8 235.6,109.9 238.8,110.9 242.0,112.0 245.2,113.0 248.4,114.0 251.6,115.0 254.8,116.0 258.0,116.9 261.2,117.8 264.4,118.7 267.6,119.6 270.8,120.5 274.0,121.3 277.2,122.1 280.4,123.0 283.6,123.7 286.8,124.5 290.0,125.3 293.2,126.0 296.4,126.7 299.6,127.4 302.8,128.1 306.0,128.8 309.2,129.5 312.4,130.1 315.6,130.8 318.8,131.4 322.0,132.0 325.2,132.6 328.4,133.2 331.6,133.8 334.8,134.4 338.0,134.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"60.0\" x2=\"338.0\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"114.0\" cy=\"60.0\" r=\"4\" fill=\"#7c3aed\"/><text x=\"114.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"308.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 0.25</text><text x=\"247.2\" y=\"84.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y =</text><text x=\"272.0\" y=\"76.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"250.2\" y1=\"80.1\" x2=\"293.8\" y2=\"80.1\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"93.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x² + 4</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i) with \\(b=2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(a=x\\), \\(b=2\\): \\(x^2+4\\ge4x\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2020-ext2-q14biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) By integrating both sides between the limits of \\(x=0\\) and \\(x=X\\), show that\n\\(e^{\\frac{X}{2}}\\ge\\dfrac{X^2}{4}+1\\) where \\(X\\ge0\\)",
+              "hint": "The left side integrates to a logarithm.",
+              "steps": [
+                {
+                  "explain": "Integrate the inequality from 0 to \\(X\\).",
+                  "work": "\\(\\int_0^X\\dfrac{x}{x^2+4}dx\\le\\int_0^X\\dfrac{1}{4}dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{1}{2}\\left[\\ln(x^2+4)\\right]_0^X\\le\\dfrac{X}{4}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{X^2+4}{4}\\le\\dfrac{X}{4}\\)"
+                },
+                {
+                  "explain": "Multiply by 2.",
+                  "work": "\\(\\ln\\left(\\dfrac{X^2}{4}+1\\right)\\le\\dfrac{X}{2}\\)"
+                },
+                {
+                  "explain": "\\(e^x\\) is increasing, so apply it to both sides.",
+                  "work": "\\(\\dfrac{X^2}{4}+1\\le e^{\\frac{X}{2}}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "integrating both sides",
+                  "note": "The inequality keeps its direction when integrating over an increasing interval."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{1}{2}\\ln\\dfrac{X^2+4}{4}\\le\\dfrac{X}{4}\\), then exponentiate.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13802,6 +14218,149 @@
           },
           "answer": "\\(n=1\\): \\(15\\). If \\(4^k+5^k+6^k=15M\\) then for \\(k+2\\): \\(16(15M)+9\\cdot5^k+20\\cdot6^k\\), each a multiple of 15.",
           "manual": true
+        },
+        {
+          "id": "sth2020-ext2-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by induction that\n\\(\\dfrac{1}{n!}<\\dfrac{1}{2^{n-1}}\\)\nfor \\(n\\ge3\\), \\(n\\in\\mathbf{Z}^+\\)",
+          "hint": "Check \\(n=3\\), then multiply the assumption by \\(\\dfrac{1}{k+1}\\).",
+          "steps": [
+            {
+              "explain": "Base case \\(n=3\\).",
+              "work": "\\(\\dfrac{1}{3!}=\\dfrac{1}{6}<\\dfrac{1}{4}=\\dfrac{1}{2^2}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\ge3\\).",
+              "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{2^{k-1}}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\dfrac{1}{k+1}>0\\).",
+              "work": "\\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{2^{k-1}(k+1)}\\)"
+            },
+            {
+              "explain": "Since \\(k\\ge3\\), \\(k+1>2\\).",
+              "work": "\\(\\dfrac{1}{2^{k-1}(k+1)}<\\dfrac{1}{2^{k-1}\\cdot2}=\\dfrac{1}{2^{k}}\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "\\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{2^{k}},\\ \\text{so true for all integers }n\\ge3\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by induction",
+              "note": "Start at \\(n=3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=3\\): \\(\\dfrac{1}{6}<\\dfrac{1}{4}\\). If \\(\\dfrac{1}{k!}<\\dfrac{1}{2^{k-1}}\\), then \\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{2^{k-1}(k+1)}<\\dfrac{1}{2^{k}}\\) since \\(k+1>2\\).",
+          "manual": true
+        },
+        {
+          "id": "sth2020-ext2-q15d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "sth2020-ext2-q15di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that\n\\(\\sin\\left(\\theta+\\dfrac{\\pi}{2}\\right)=\\cos\\theta\\)",
+              "hint": "Expand the left side.",
+              "steps": [
+                {
+                  "explain": "Addition formula.",
+                  "work": "\\(\\sin\\theta\\cos\\dfrac{\\pi}{2}+\\cos\\theta\\sin\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=0+\\cos\\theta=\\cos\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "\\(\\cos\\dfrac{\\pi}{2}=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "15di",
+                "origin": "teacher"
+              },
+              "answer": "Expand with the sine addition formula.",
+              "manual": true
+            },
+            {
+              "id": "sth2020-ext2-q15dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Consider \\(f(x)=\\sin ax\\), where \\(a\\) is a constant.\nProve by mathematical induction that\n\\(f^{(n)}(x)=a^n\\sin\\left(ax+\\dfrac{n\\pi}{2}\\right)\\)\nwhere \\(n\\in\\mathbf{Z}^+\\) and \\(f^{(n)}(x)\\) represents the \\(n^{th}\\) derivative of \\(f(x)\\).",
+              "hint": "Differentiate the assumed formula once, then use part (i).",
+              "steps": [
+                {
+                  "explain": "Base case \\(n=1\\).",
+                  "work": "\\(f'(x)=a\\cos ax=a\\sin\\left(ax+\\dfrac{\\pi}{2}\\right)\\ \\text{by (i)}\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Assume true for \\(n=k\\).",
+                  "work": "\\(f^{(k)}(x)=a^k\\sin\\left(ax+\\dfrac{k\\pi}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(f^{(k+1)}(x)=a^{k+1}\\cos\\left(ax+\\dfrac{k\\pi}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Use (i) with \\(\\theta=ax+\\dfrac{k\\pi}{2}\\).",
+                  "work": "\\(=a^{k+1}\\sin\\left(ax+\\dfrac{(k+1)\\pi}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "\\(\\text{True for }n=1,\\ k\\Rightarrow k+1,\\ \\text{so true for all }n\\in\\mathbf{Z}^+\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mathematical induction",
+                  "note": "Use part (i) in the step."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "15dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(n=1\\): \\(a\\cos ax=a\\sin\\left(ax+\\dfrac{\\pi}{2}\\right)\\). Differentiating the case \\(k\\) and using (i) gives the case \\(k+1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "15d",
+            "origin": "teacher"
+          }
         }
       ]
     },

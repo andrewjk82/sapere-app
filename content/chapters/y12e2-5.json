@@ -1380,6 +1380,108 @@
             "\\(\\dfrac{1}{2}\\ln 3\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2020-ext2-q13d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "sth2020-ext2-q13di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that\n\\(\\dfrac{\\tan x}{7\\sin^2x+5\\cos^2x}=\\dfrac{\\tan x\\sec^2x}{7\\tan^2x+5}\\)",
+              "hint": "Divide top and bottom by \\(\\cos^2x\\).",
+              "steps": [
+                {
+                  "explain": "Divide numerator and denominator by \\(\\cos^2x\\).",
+                  "work": "\\(\\text{LHS}=\\dfrac{\\dfrac{\\tan x}{\\cos^2x}}{\\dfrac{7\\sin^2x}{\\cos^2x}+\\dfrac{5\\cos^2x}{\\cos^2x}}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=\\dfrac{\\tan x\\sec^2x}{7\\tan^2x+5}=\\text{RHS}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Start from the left side."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "Divide numerator and denominator by \\(\\cos^2x\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2020-ext2-q13dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, by setting \\(s=\\tan x\\), or otherwise, find:\n\\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\dfrac{\\tan x\\,dx}{7\\sin^2x+5\\cos^2x}\\)",
+              "hint": "After substituting, the numerator is a multiple of the derivative of the denominator.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(s=\\tan x\\), \\(ds=\\sec^2x\\,dx\\).",
+                  "work": "\\(x=0\\Rightarrow s=0,\\qquad x=\\dfrac{\\pi}{3}\\Rightarrow s=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Rewrite.",
+                  "work": "\\(\\int_0^{\\sqrt3}\\dfrac{s}{7s^2+5}ds\\)"
+                },
+                {
+                  "explain": "Log rule.",
+                  "work": "\\(=\\dfrac{1}{14}\\left[\\ln(7s^2+5)\\right]_0^{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=\\dfrac{1}{14}(\\ln26-\\ln5)=\\dfrac{1}{14}\\ln\\dfrac{26}{5}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These have the wrong constant or forget the lower limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i) so that \\(\\sec^2x\\,dx\\) appears."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{7}\\ln\\dfrac{26}{5}\\)",
+                "\\(\\dfrac{1}{14}\\ln26\\)",
+                "\\(\\dfrac{1}{14}\\ln\\dfrac{26}{5}\\)",
+                "\\(\\dfrac{1}{2}\\ln\\dfrac{26}{5}\\)"
+              ],
+              "answer": 2
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },

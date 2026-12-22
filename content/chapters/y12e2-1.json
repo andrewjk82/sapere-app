@@ -4312,6 +4312,53 @@
           ],
           "answer": 0,
           "solution": "1st"
+        },
+        {
+          "id": "sth2020-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(z=3-4i\\), then \\(\\dfrac{1}{1-z}\\) is equal to:",
+          "hint": "Find \\(1-z\\) first, then multiply by the conjugate.",
+          "steps": [
+            {
+              "explain": "Subtract.",
+              "work": "\\(1-z=1-3+4i=-2+4i\\)"
+            },
+            {
+              "explain": "Multiply by the conjugate.",
+              "work": "\\(\\dfrac{1}{-2+4i}\\times\\dfrac{-2-4i}{-2-4i}=\\dfrac{-2-4i}{4+16}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\dfrac{-1-2i}{10}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second has the sign of the imaginary part wrong; the last two use a modulus squared of \\(12\\) instead of \\(20\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is equal to",
+              "note": "Realise the denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-1-2i}{10}\\)",
+            "\\(\\dfrac{-1+2i}{10}\\)",
+            "\\(\\dfrac{-1-i}{6}\\)",
+            "\\(\\dfrac{-1+i}{6}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10852,6 +10899,98 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2020-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the parallelogram, \\(|\\underset{\\sim}{a}|=2|\\underset{\\sim}{b}|\\)\n\nWhich one of the following statements is true?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 145\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"105.0\" x2=\"322.8\" y2=\"105.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"330.0,105.0 321.0,108.6 321.0,101.4\" fill=\"#475569\"/><line x1=\"330.0\" y1=\"105.0\" x2=\"375.8\" y2=\"40.9\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"380.0,35.0 377.7,44.4 371.8,40.2\" fill=\"#475569\"/><line x1=\"380.0\" y1=\"35.0\" x2=\"97.2\" y2=\"35.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"90.0,35.0 99.0,31.4 99.0,38.6\" fill=\"#475569\"/><line x1=\"90.0\" y1=\"35.0\" x2=\"44.2\" y2=\"99.1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,105.0 42.3,95.6 48.2,99.8\" fill=\"#475569\"/><text x=\"185.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"185.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"372.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"372.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"235.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"235.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"48.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"48.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+          },
+          "hint": "Opposite sides of a parallelogram are equal in length and parallel. Check the arrow directions.",
+          "steps": [
+            {
+              "explain": "The vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\) lie on opposite sides: same length, parallel, but the arrows point opposite ways.",
+              "work": "So \\(\\underset{\\sim}{c}=-\\underset{\\sim}{a}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 145\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"105.0\" x2=\"322.8\" y2=\"105.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"330.0,105.0 321.0,108.6 321.0,101.4\" fill=\"#dc2626\"/><line x1=\"330.0\" y1=\"105.0\" x2=\"375.8\" y2=\"40.9\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"380.0,35.0 377.7,44.4 371.8,40.2\" fill=\"#475569\"/><line x1=\"380.0\" y1=\"35.0\" x2=\"97.2\" y2=\"35.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"90.0,35.0 99.0,31.4 99.0,38.6\" fill=\"#dc2626\"/><line x1=\"90.0\" y1=\"35.0\" x2=\"44.2\" y2=\"99.1\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,105.0 42.3,95.6 48.2,99.8\" fill=\"#475569\"/><text x=\"185.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"185.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"372.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"372.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"235.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"235.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"48.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"48.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#475569\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+              }
+            },
+            {
+              "explain": "Add them.",
+              "work": "\\(\\underset{\\sim}{a}+\\underset{\\sim}{c}=\\underset{\\sim}{0}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "(A): \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) are not parallel, only their lengths are related. (B): since \\(\\underset{\\sim}{c}=-\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{d}=-\\underset{\\sim}{b}\\), the right side is \\(-(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\). (D): similarly \\(\\underset{\\sim}{c}-\\underset{\\sim}{d}=-(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "In the parallelogram",
+              "note": "Arrows go head to tail around the shape, so opposite sides are negatives."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{a}=2\\underset{\\sim}{b}\\)",
+            "\\(\\underset{\\sim}{a}+\\underset{\\sim}{b}=\\underset{\\sim}{c}+\\underset{\\sim}{d}\\)",
+            "\\(\\underset{\\sim}{a}+\\underset{\\sim}{c}=0\\)",
+            "\\(\\underset{\\sim}{a}-\\underset{\\sim}{b}=\\underset{\\sim}{c}-\\underset{\\sim}{d}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sth2020-ext2-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the unit vector that has the same direction as \\(\\underset{\\sim}{v}=\\begin{bmatrix}6\\\\ 3\\\\ -1\\end{bmatrix}\\)",
+          "hint": "Divide the vector by its length.",
+          "steps": [
+            {
+              "explain": "Length.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{36+9+1}=\\sqrt{46}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\hat{\\underset{\\sim}{v}}=\\dfrac{1}{\\sqrt{46}}\\begin{bmatrix}6\\\\ 3\\\\ -1\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(8\\) adds the components, \\(46\\) forgets the square root and \\(44\\) subtracts \\(1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Length must be 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{8}\\begin{bmatrix}6\\\\ 3\\\\ -1\\end{bmatrix}\\)",
+            "\\(\\dfrac{1}{\\sqrt{46}}\\begin{bmatrix}6\\\\ 3\\\\ -1\\end{bmatrix}\\)",
+            "\\(\\dfrac{1}{46}\\begin{bmatrix}6\\\\ 3\\\\ -1\\end{bmatrix}\\)",
+            "\\(\\dfrac{1}{\\sqrt{44}}\\begin{bmatrix}6\\\\ 3\\\\ -1\\end{bmatrix}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -15317,6 +15456,202 @@
           },
           "answer": "A sector of radius \\(\\sqrt2\\) between angles \\(0\\) and \\(\\dfrac{\\pi}{4}\\). Both straight edges are included (apart from their ends), the arc is dashed, and the corners \\((0,0)\\), \\((\\sqrt2,0)\\) and \\((1,1)\\) are all excluded (open circles).",
           "manual": true
+        },
+        {
+          "id": "sth2020-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Let the complex number \\(z\\) satisfy the equation \\(|z+4i|=3\\). What are the greatest and least values of \\(|z+3|\\)?",
+          "hint": "\\(|z+4i|=3\\) is a circle, and \\(|z+3|\\) is the distance from one fixed point.",
+          "steps": [
+            {
+              "explain": "\\(z\\) lies on the circle centre \\(-4i\\), radius 3.",
+              "work": "\\(|z-(-4i)|=3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 310\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"60.0\" x2=\"323.6\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"330.0,60.0 322.0,63.2 322.0,56.8\" fill=\"#94a3b8\"/><line x1=\"230.0\" y1=\"300.0\" x2=\"230.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"230.0,15.0 233.2,23.0 226.8,23.0\" fill=\"#94a3b8\"/><text x=\"336.0\" y=\"65.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"246.0\" y=\"18.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"230.0\" cy=\"172.0\" r=\"84.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"230.0\" cy=\"172.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"256.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4i</text><circle cx=\"146.0\" cy=\"60.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"142.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(|z+3|\\) is the distance from \\(z\\) to \\(-3\\). The distance from \\(-3\\) to the centre is:",
+              "work": "\\(\\sqrt{3^2+4^2}=5\\)"
+            },
+            {
+              "explain": "Along the line through \\(-3\\) and the centre, add or subtract the radius.",
+              "work": "\\(\\text{least}=5-3=2,\\quad\\text{greatest}=5+3=8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 310\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"60.0\" x2=\"323.6\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"330.0,60.0 322.0,63.2 322.0,56.8\" fill=\"#94a3b8\"/><line x1=\"230.0\" y1=\"300.0\" x2=\"230.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"230.0,15.0 233.2,23.0 226.8,23.0\" fill=\"#94a3b8\"/><text x=\"336.0\" y=\"65.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"246.0\" y=\"18.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"230.0\" cy=\"172.0\" r=\"84.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"230.0\" cy=\"172.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"256.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4i</text><circle cx=\"146.0\" cy=\"60.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"142.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"146.0\" y1=\"60.0\" x2=\"179.6\" y2=\"104.8\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"179.6\" y1=\"104.8\" x2=\"280.4\" y2=\"239.2\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"179.6\" cy=\"104.8\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"280.4\" cy=\"239.2\" r=\"4.5\" fill=\"#d97706\"/><text x=\"167.6\" y=\"108.8\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">nearest: 2</text><text x=\"294.4\" y=\"253.2\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">farthest: 8</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(5\\) is the distance to the centre, and \\(3\\) is the radius; neither is an extreme value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greatest and least",
+              "note": "Distance to the centre \\(\\pm\\) radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8\\) and \\(2\\)",
+            "\\(5\\) and \\(2\\)",
+            "\\(8\\) and \\(3\\)",
+            "\\(8\\) and \\(5\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2020-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The point \\(P\\) representing the complex number \\(z\\) moves on the Argand diagram so that \\(|z|=|z-6+4i|\\)",
+          "parts": [
+            {
+              "id": "sth2020-ext2-q16bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the Cartesian equation that describes the locus of \\(P\\)",
+              "hint": "Put \\(z=x+iy\\) and square both moduli.",
+              "steps": [
+                {
+                  "explain": "Let \\(z=x+iy\\).",
+                  "work": "\\(x^2+y^2=(x-6)^2+(y+4)^2\\)"
+                },
+                {
+                  "explain": "Expand and cancel.",
+                  "work": "\\(0=-12x+8y+52\\)"
+                },
+                {
+                  "explain": "Divide by \\(-4\\).",
+                  "work": "\\(3x-2y-13=0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The locus is the perpendicular bisector of \\(0\\) and \\(6-4i\\); a circle would need a fixed distance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Cartesian equation",
+                  "note": "Use \\(x\\) and \\(y\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3x+2y-13=0\\)",
+                "\\(3x-2y-13=0\\)",
+                "\\(2x+3y=0\\)",
+                "\\((x-6)^2+(y+4)^2=52\\)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "sth2020-ext2-q16bii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Graph the locus neatly on a number plane.",
+              "hint": "Find two points on the line.",
+              "steps": [
+                {
+                  "explain": "Intercepts.",
+                  "work": "\\(y=0\\Rightarrow x=\\dfrac{13}{3},\\qquad x=0\\Rightarrow y=-\\dfrac{13}{2}\\)"
+                },
+                {
+                  "explain": "It is the perpendicular bisector of the interval from \\(O\\) to \\((6,-4)\\), through \\((3,-2)\\).",
+                  "work": "\\(m=\\dfrac{3}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"70.0\" x2=\"343.6\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,70.0 342.0,73.2 342.0,66.8\" fill=\"#94a3b8\"/><line x1=\"70.0\" y1=\"285.0\" x2=\"70.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,15.0 73.2,23.0 66.8,23.0\" fill=\"#94a3b8\"/><text x=\"346.0\" y=\"87.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"23.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"104.0\" y1=\"240.0\" x2=\"240.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"70.0\" x2=\"274.0\" y2=\"206.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"274.0\" cy=\"206.0\" r=\"4\" fill=\"#d97706\"/><text x=\"282.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(6, −4)</text><circle cx=\"172.0\" cy=\"138.0\" r=\"4\" fill=\"#7c3aed\"/><text x=\"162.0\" y=\"158.0\" text-anchor=\"end\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −2)</text><circle cx=\"217.3\" cy=\"70.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"217.3\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"237.3\" y=\"82.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><line x1=\"230.1\" y1=\"86.1\" x2=\"244.6\" y2=\"86.1\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"237.3\" y=\"99.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"232.0\" y=\"12.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3x − 2y − 13 = 0</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Graph",
+                  "note": "Label the intercepts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "The line \\(3x-2y-13=0\\): intercepts \\(\\left(\\dfrac{13}{3},0\\right)\\) and \\(\\left(0,-\\dfrac{13}{2}\\right)\\); it passes through \\((3,-2)\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2020-ext2-q16biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence find the minimum value of \\(|z|\\)",
+              "hint": "The shortest distance from \\(O\\) to the line is along the perpendicular.",
+              "steps": [
+                {
+                  "explain": "The closest point is the midpoint \\((3,-2)\\).",
+                  "work": "\\(|z|_{\\min}=\\sqrt{3^2+2^2}=\\sqrt{13}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"70.0\" x2=\"343.6\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,70.0 342.0,73.2 342.0,66.8\" fill=\"#94a3b8\"/><line x1=\"70.0\" y1=\"285.0\" x2=\"70.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,15.0 73.2,23.0 66.8,23.0\" fill=\"#94a3b8\"/><text x=\"346.0\" y=\"87.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"23.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"104.0\" y1=\"240.0\" x2=\"240.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"70.0\" x2=\"274.0\" y2=\"206.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"274.0\" cy=\"206.0\" r=\"4\" fill=\"#d97706\"/><text x=\"282.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(6, −4)</text><circle cx=\"172.0\" cy=\"138.0\" r=\"4\" fill=\"#7c3aed\"/><text x=\"162.0\" y=\"158.0\" text-anchor=\"end\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −2)</text><circle cx=\"217.3\" cy=\"70.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"217.3\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"237.3\" y=\"82.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><line x1=\"230.1\" y1=\"86.1\" x2=\"244.6\" y2=\"86.1\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"237.3\" y=\"99.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"232.0\" y=\"12.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3x − 2y − 13 = 0</text><line x1=\"70.0\" y1=\"70.0\" x2=\"172.0\" y2=\"138.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√13</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\sqrt{52}\\) is the whole interval; \\(\\dfrac{13}{3}\\) is an intercept."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Perpendicular distance from \\(O\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(13\\)",
+                "\\(\\sqrt{52}\\)",
+                "\\(\\dfrac{13}{3}\\)",
+                "\\(\\sqrt{13}\\)"
+              ],
+              "answer": 3
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Examination Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
