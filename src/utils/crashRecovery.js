@@ -1,4 +1,4 @@
-import { freshUrl } from './cacheBust';
+import { freshUrl } from './cacheBust.js';
 
 // Shared detection/recovery logic for known "unrecoverable-looking" crash
 // signatures — used by both ErrorBoundary (render-phase errors) and the

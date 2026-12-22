@@ -1,7 +1,7 @@
 // Missed OC / Selective / Scholarship questions of the students in a lesson, from `specialWeekly` on their profile
 // (utils/specialWeekly). Oldest first. "Reviewed together" is remembered on the teacher's device and on the student's profile
 // (`examReviewed`, written by services/examReviewService) so the student's own list hides it too.
-import { weeksForTeacher } from './specialWeekly';
+import { weeksForTeacher } from './specialWeekly.js';
 
 const doneKey = (studentId) => `sapere:examReviewed:v1:${studentId}`;
 export const readReviewed = (studentId) => {

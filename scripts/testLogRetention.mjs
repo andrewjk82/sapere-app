@@ -18,6 +18,9 @@ const store = {
   'users/u1/notifications': { a: { timestamp: daysAgo(91) }, b: { timestamp: daysAgo(10) } },
   'users/u2/notifications': { a: { timestamp: daysAgo(200) }, b: { timestamp: daysAgo(120) } },
   'users/u1/daily_assignments': { '2026-09-01': {}, '2026-10-11': {}, '2026-10-12': {}, '2026-10-25': {}, next_prep: {} },
+  // pictures of a student's open note: gone 3 hours after they were made
+  live_notes: { u1: { createdAt: daysAgo(4 / 24) }, u2: { createdAt: daysAgo(2 / 24) } },
+  live_note_requests: { u1: { createdAt: daysAgo(4 / 24) }, u2: { createdAt: daysAgo(2 / 24) } },
   // sync_meta mixes the per-day boot docs with permanent markers. The markers are
   // "old" only because nothing has changed them and MUST survive the purge.
   sync_meta: {
@@ -91,10 +94,11 @@ await test('queue cutoff is a date id', () => {
 await test('only expired docs are deleted (next_prep and the last 14 days kept), per student', async () => {
   const result = await purgeOldLogs(db, FieldPath, { now });
   assert.deepEqual(result, {
-    traffic_logs: 2, system_logs: 1, notification_queue_6pm: 2, notifications: 3,
+    traffic_logs: 2, system_logs: 1, live_notes: 1, live_note_requests: 1, notification_queue_6pm: 2, notifications: 3,
     daily_assignments: 2, challenge_boot: 2, timestable_sprint_attempts: 2,
   });
   assert.deepEqual(deleted.sort(), [
+    'live_note_requests/u1', 'live_notes/u1',
     'notification_queue_6pm/2026-08-01', 'notification_queue_6pm/2026-09-25',
     'sync_meta/challenge_boot_u1_2026-05-19', 'sync_meta/challenge_boot_u2_2026-09-01',
     'system_logs/b',
