@@ -1351,6 +1351,53 @@
             "\\(0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "roseville2025-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(P(x)=x^3-x^2+kx+6\\). Suppose \\(P(x)\\) is divisible by \\((x-2)\\).\nWhich of the following is a possible value of \\(k\\)?",
+          "hint": "Use the factor theorem.",
+          "steps": [
+            {
+              "explain": "Divisible by \\(x-2\\) means \\(P(2)=0\\).",
+              "work": "\\(P(2)=8-4+2k+6\\)"
+            },
+            {
+              "explain": "Set to zero.",
+              "work": "\\(2k+10=0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(k=-5\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These do not make \\(P(2)=0\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by",
+              "note": "Factor theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=-5\\)",
+            "\\(k=5\\)",
+            "\\(k=-9\\)",
+            "\\(k=9\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7163,6 +7210,57 @@
             "\\(b=2\\alpha+1\\) and \\(c=\\alpha^2+\\alpha\\)",
             "\\(b=\\alpha^2+\\alpha\\) and \\(c=-(2\\alpha+1)\\)",
             "\\(b=\\alpha^2+\\alpha\\) and \\(c=2\\alpha+1\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "roseville2025-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the polynomial \\(Q(x)=x^3+3x^2-x-9\\).\nIf \\(\\alpha=3\\) is one root, then the sum of the other two roots is",
+          "hint": "Use the sum of all three roots.",
+          "steps": [
+            {
+              "explain": "Sum of the three roots.",
+              "work": "\\(\\alpha+\\beta+\\gamma=-3\\)"
+            },
+            {
+              "explain": "Use \\(\\alpha=3\\), as the question states.",
+              "work": "\\(3+\\beta+\\gamma=-3\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\beta+\\gamma=-6\\)"
+            },
+            {
+              "explain": "Note: the printed polynomial does not actually give \\(Q(3)=0\\). The question intends \\(3\\) to be a root, so use the sum of roots as stated.",
+              "work": "\\(Q(3)=42\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(-3\\) is the sum of all three roots."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "one root",
+              "note": "Sum of roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-6\\)",
+            "\\(-3\\)",
+            "\\(0\\)",
+            "\\(3\\)"
           ],
           "answer": 0
         }

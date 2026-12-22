@@ -2760,6 +2760,53 @@
             "\\(\\alpha-\\dfrac{3\\pi}{2}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "roseville2025-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the largest possible domain for \\(f(x)=\\arcsin(x^2-1)\\)?",
+          "hint": "The input of inverse sine must lie between negative one and one.",
+          "steps": [
+            {
+              "explain": "Condition.",
+              "work": "\\(-1\\le x^2-1\\le1\\)"
+            },
+            {
+              "explain": "Add \\(1\\).",
+              "work": "\\(0\\le x^2\\le2\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(-\\sqrt2\\le x\\le\\sqrt2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B allow large negative \\(x\\); D leaves out the end points, which are allowed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "largest possible domain",
+              "note": "Include the end points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le\\sqrt2\\)",
+            "\\(x<\\sqrt2\\)",
+            "\\(-\\sqrt2\\le x\\le\\sqrt2\\)",
+            "\\(-\\sqrt2<x<\\sqrt2\\)"
+          ],
+          "answer": 2
         }
       ]
     }

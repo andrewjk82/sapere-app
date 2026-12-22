@@ -923,6 +923,53 @@
             "\\(-2880\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "roseville2025-e1-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the constant term in the expansion of \\(\\left(x^2+\\dfrac{2}{x}\\right)^6\\).",
+          "hint": "Write the general term and set the power of x to zero.",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\(\\dbinom{6}{k}(x^2)^{6-k}\\left(\\dfrac{2}{x}\\right)^k\\)"
+            },
+            {
+              "explain": "Power.",
+              "work": "\\(12-3k=0\\Rightarrow k=4\\)"
+            },
+            {
+              "explain": "Term.",
+              "work": "\\(\\dbinom{6}{4}\\times2^4=15\\times16=240\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These miss the power of \\(2\\) or choose the wrong term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "constant term",
+              "note": "Power of \\(x\\) is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(240\\)",
+            "\\(60\\)",
+            "\\(160\\)",
+            "\\(15\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4005,6 +4052,56 @@
             "\\(5039\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "roseville2025-e1-q13b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "There are seven distinct people who are to be seated around a round table. Of these seven people, Alice and Bob must sit next to each other, while Charlie and Dean must not sit next to each other.\nIn how many ways could these seven people be seated with the above conditions?",
+          "hint": "Count with Alice and Bob together, then remove the cases where Charlie and Dean are also together.",
+          "steps": [
+            {
+              "explain": "Treat Alice and Bob as one block: \\(6\\) objects in a circle.",
+              "work": "\\(5!\\times2=240\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"115\" r=\"52\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"150.0\" cy=\"35.0\" r=\"19\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AB</text><circle cx=\"219.3\" cy=\"75.0\" r=\"19\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"219.3\" y=\"80.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"219.3\" cy=\"155.0\" r=\"19\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"219.3\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><circle cx=\"150.0\" cy=\"195.0\" r=\"19\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"80.7\" cy=\"155.0\" r=\"19\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"80.7\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><circle cx=\"80.7\" cy=\"75.0\" r=\"19\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"80.7\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
+            },
+            {
+              "explain": "Now Charlie and Dean together too: \\(5\\) objects.",
+              "work": "\\(4!\\times2\\times2=96\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(240-96=144\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(240\\) ignores Charlie and Dean; \\(96\\) is the unwanted case."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "must not",
+              "note": "Use the complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(144\\)",
+            "\\(240\\)",
+            "\\(96\\)",
+            "\\(48\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6733,6 +6830,142 @@
             "origin": "teacher"
           },
           "answer": "Split by the number of males: \\({}^{2n}C_3=2\\,{}^nC_3+2n\\,{}^nC_2\\).",
+          "manual": true
+        },
+        {
+          "id": "roseville2025-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "You are given distinct positive integers. You want to guarantee that two of them have a difference that is a multiple of \\(5\\).\nWhat is the minimum number of distinct integers needed to guarantee that at least two of them have a difference that is a multiple of \\(5\\) ?",
+          "hint": "Think about remainders when dividing by five.",
+          "steps": [
+            {
+              "explain": "Two numbers differ by a multiple of \\(5\\) when they have the same remainder.",
+              "work": "\\(a-b=5k\\)"
+            },
+            {
+              "explain": "Possible remainders.",
+              "work": "\\(0,1,2,3,4\\)"
+            },
+            {
+              "explain": "Pigeonhole principle: one more than the number of remainders.",
+              "work": "\\(5+1=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(5\\) numbers could all have different remainders; \\(10\\) and \\(11\\) are not the minimum."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "guarantee",
+              "note": "Pigeonhole principle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(10\\)",
+            "\\(11\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "roseville2025-e1-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In how many ways can you place five distinct objects into three distinct boxes, where each box must contain at least \\(1\\) object?",
+          "hint": "Count all placements, then remove those with an empty box.",
+          "steps": [
+            {
+              "explain": "All placements.",
+              "work": "\\(3^5=243\\)"
+            },
+            {
+              "explain": "One chosen box empty.",
+              "work": "\\(3\\times2^5=96\\)"
+            },
+            {
+              "explain": "Two boxes empty was subtracted twice, so add back.",
+              "work": "\\(3\\times1^5=3\\)"
+            },
+            {
+              "explain": "Result.",
+              "work": "\\(243-96+3=150\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(243\\) allows empty boxes; the others miscount."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least \\(1\\)",
+              "note": "Inclusion and exclusion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(120\\)",
+            "\\(147\\)",
+            "\\(150\\)",
+            "\\(243\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "roseville2025-e1-q14c",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Show that \\({}^nC_r={}^nC_{n-r}\\)",
+          "hint": "Write the right side with factorials.",
+          "steps": [
+            {
+              "explain": "Formula.",
+              "work": "\\({}^nC_r=\\dfrac{n!}{r!(n-r)!}\\)"
+            },
+            {
+              "explain": "Replace \\(r\\) with \\(n-r\\).",
+              "work": "\\({}^nC_{n-r}=\\dfrac{n!}{(n-r)!\\,(n-(n-r))!}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\dfrac{n!}{(n-r)!\\,r!}={}^nC_r\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use factorials."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "Both equal \\(\\dfrac{n!}{r!(n-r)!}\\).",
           "manual": true
         }
       ]

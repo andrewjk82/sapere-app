@@ -2511,6 +2511,57 @@
             "\\(\\dfrac{1}{3}\\sin^{-1}\\dfrac{3x}{2}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "roseville2025-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(y=e^{2x}\\cos^{-1}(3x)\\), which of the following is the correct expression for \\(\\dfrac{dy}{dx}\\)?",
+          "hint": "Use the product rule, with the chain rule on inverse cosine.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\(y'=(e^{2x})'\\cos^{-1}3x+e^{2x}(\\cos^{-1}3x)'\\)"
+            },
+            {
+              "explain": "Derivative of \\(e^{2x}\\).",
+              "work": "\\(2e^{2x}\\)"
+            },
+            {
+              "explain": "Derivative of \\(\\cos^{-1}3x\\).",
+              "work": "\\(-\\dfrac{3}{\\sqrt{1-9x^2}}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(2e^{2x}\\cos^{-1}3x-\\dfrac{3e^{2x}}{\\sqrt{1-9x^2}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have the wrong sign or \\(3x^2\\) in place of \\(9x^2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct expression",
+              "note": "Product and chain rules."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^{2x}\\left[2\\cos^{-1}(3x)+\\dfrac{3}{\\sqrt{1-9x^2}}\\right]\\)",
+            "\\(2e^{2x}\\cos^{-1}(3x)-\\dfrac{3e^{2x}}{\\sqrt{1-9x^2}}\\)",
+            "\\(e^{2x}\\left[2\\cos^{-1}(3x)-\\dfrac{3}{\\sqrt{1-3x^2}}\\right]\\)",
+            "\\(2e^{2x}\\cos^{-1}(3x)+\\dfrac{3e^{2x}}{\\sqrt{1-3x^2}}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -4849,6 +4900,100 @@
             "\\(\\sqrt{9-x^2}+C\\)",
             "\\(-\\dfrac{1}{2}\\sqrt{9-x^2}+C\\)",
             "\\(-2\\sqrt{9-x^2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "roseville2025-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the following integral:\n\\(\\displaystyle\\int_1^e\\dfrac{\\ln x}{x}\\,dx\\).\nWhat value is obtained when you use the substitution \\(u=\\ln x\\) to evaluate the integral?",
+          "hint": "Change the limits as well.",
+          "steps": [
+            {
+              "explain": "Substitution.",
+              "work": "\\(u=\\ln x,\\ du=\\dfrac{dx}{x}\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=1:u=0,\\quad x=e:u=1\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int_0^1u\\,du=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have the wrong sign or do not integrate \\(u\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "New limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\ln1\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "roseville2025-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By using the substitution \\(u=\\sec2x\\) evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{6}}\\sec2x\\tan2x\\,dx\\).",
+          "hint": "Differentiate u and change the limits.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=2\\sec2x\\tan2x\\,dx\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0:u=1,\\quad x=\\dfrac{\\pi}{6}:u=2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\int_1^2du=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(1\\) forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(\\dfrac{\\sqrt3}{2}\\)"
           ],
           "answer": 0
         }
@@ -8280,6 +8425,61 @@
             "number": "12a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2025-e1-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Integrate \\(\\displaystyle\\int\\cos^4x\\,dx\\).",
+          "hint": "Use the double angle formula twice.",
+          "steps": [
+            {
+              "explain": "Double angle.",
+              "work": "\\(\\cos^4x=\\left(\\dfrac{1+\\cos2x}{2}\\right)^2\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\dfrac{1}{4}(1+2\\cos2x+\\cos^22x)\\)"
+            },
+            {
+              "explain": "Double angle again.",
+              "work": "\\(\\cos^22x=\\dfrac{1}{2}(1+\\cos4x)\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(\\dfrac{3}{8}+\\dfrac{1}{2}\\cos2x+\\dfrac{1}{8}\\cos4x\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{3x}{8}+\\dfrac{\\sin2x}{4}+\\dfrac{\\sin4x}{32}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These miss the factors from integrating or treat it as a power rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Integrate",
+              "note": "Reduce the power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3x}{8}+\\dfrac{\\sin2x}{4}+\\dfrac{\\sin4x}{32}+C\\)",
+            "\\(\\dfrac{3x}{8}+\\dfrac{\\sin2x}{2}+\\dfrac{\\sin4x}{8}+C\\)",
+            "\\(\\dfrac{x}{4}+\\dfrac{\\sin2x}{4}+C\\)",
+            "\\(\\dfrac{\\cos^5x}{5}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     }

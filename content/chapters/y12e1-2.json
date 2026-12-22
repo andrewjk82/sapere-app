@@ -2250,6 +2250,52 @@
           },
           "answer": "\\(n=1\\): \\(18=6\\times3\\). If \\(4^k+14=6M\\) then \\(4^{k+1}+14=6(4M-7)\\).",
           "manual": true
+        },
+        {
+          "id": "roseville2025-e1-q11e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\(4^{2n}-1\\) is divisible by \\(3\\) for all integers \\(n\\ge1\\).",
+          "hint": "Use the assumption to replace the power.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(4^2-1=15=3\\times5\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(4^{2k}=3M+1\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(4^{2k+2}-1=16(3M+1)-1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=48M+15=3(16M+5)\\)"
+            },
+            {
+              "explain": "So it holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(3\\)",
+              "note": "Factor out \\(3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2025 HSC Trial Examination Mathematics Extension 1",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(15\\). If \\(4^{2k}-1=3M\\) then \\(4^{2k+2}-1=3(16M+5)\\).",
+          "manual": true
         }
       ]
     }
