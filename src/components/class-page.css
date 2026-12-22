@@ -90,6 +90,7 @@
 .cls-day-list ~ .cls-pad-btn { margin-left: 6px; }
 .cls-pad-btn.has-notes::after { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #6366f1; margin-left: 7px; vertical-align: 2px; }
 .cls-pad-btn.is-on { border-color: #4f46e5; color: #4f46e5; background: #f5f4ff; }
+.cls-meet { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; background: #15803d !important; border-color: #15803d !important; color: #fff !important; white-space: nowrap; }
 .cls-pad { background: #fffdf5; border: 1px solid #efe6c4; border-radius: 14px; padding: 12px 14px; margin-bottom: 14px; }
 .cls-pad-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; color: #4b4870; font-size: 0.88rem; }
 .cls-pad-head strong { font-family: var(--font-heading); font-weight: 600; }

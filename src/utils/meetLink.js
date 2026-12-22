@@ -11,6 +11,10 @@ export const meetLinkOf = (value) => {
 // users/{uid}.alwaysOnline decides (set by the teacher in the student's Settings).
 export const isOnlineFor = (lesson, account) => (typeof lesson?.online === 'boolean' ? lesson.online : account?.alwaysOnline === true);
 
+// The room for this lesson. The student's Join button and the teacher's Start meeting button both use this, so they
+// always open the same one.
+export const roomFor = (lesson, account) => (isOnlineFor(lesson, account) ? meetLinkOf(lesson?.meetLink) || meetLinkOf(account?.onlineLink) : '');
+
 const JOIN_WINDOW_MS = 3 * 60 * 60 * 1000;
 
 /**
@@ -22,5 +26,5 @@ export const joinLinkFor = (lessons, account, now = Date.now()) => {
   const live = lessons.find((l) => l.at <= now && now - l.at < JOIN_WINDOW_MS && open(l));
   const next = lessons.find((l) => l.at > now);
   const lesson = live || (open(next) ? next : null);
-  return lesson ? meetLinkOf(lesson.s.meetLink) || meetLinkOf(account?.onlineLink) : '';
+  return lesson ? roomFor(lesson.s, account) : '';
 };

@@ -239,7 +239,13 @@ service cloud.firestore {
       // Address, phone, school, email and test scores live here: only the student and the teacher may read it.
       // Never open it to every signed-in user; what other students need goes in `leaderboard`.
       allow read: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
-      allow write: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
+      // Meet links and test scores are the teacher's: a student may edit the rest of their own profile, not these.
+      // Only the teacher deletes a profile (a student could otherwise delete and recreate it with their own values).
+      allow create: if isAdmin() || (isSignedIn() && request.auth.uid == userId
+        && !request.resource.data.keys().hasAny(['meetLink', 'onlineLink', 'alwaysOnline', 'testScores', 'testScoresUpdatedAt']));
+      allow update: if isAdmin() || (isSignedIn() && request.auth.uid == userId
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['meetLink', 'onlineLink', 'alwaysOnline', 'testScores', 'testScoresUpdatedAt']));
+      allow delete: if isAdmin();
 
       match /daily_stats/{statId} {
         allow read, write: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
