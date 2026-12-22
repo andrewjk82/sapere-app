@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Medal, Award, Trophy, Crown, X } from "lucide-react";
@@ -22,13 +22,14 @@ const TIER_MEANING = {
 };
 
 /**
- * 대시보드 메달 진열장.
+ * 대시보드 상단의 메달 개수 버튼. 누르면 진열장(dialog)이 열린다.
  * App 진입 시 localStorage('calc:all-medals:{uid}')에 캐시된 메달을 읽어
  * 표시한다 (추가 Firestore read 0). Auto Mode 학생 + 메달 1개 이상일 때만 노출.
  */
 export default function MedalShelf({ uid }) {
   const [medals, setMedals] = useState([]);
   const [selected, setSelected] = useState(null);
+  const dialog = useRef(null);
 
   useEffect(() => {
     if (!uid) return;
@@ -58,15 +59,13 @@ export default function MedalShelf({ uid }) {
   const Icon = MedalIcon;
 
   return (
-    <div style={{
-      background: "#fff", borderRadius: "28px", padding: "18px 22px",
-      boxShadow: "0 15px 35px rgba(0,0,0,0.06)", border: "1px solid #f1f5f9",
-    }}>
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "14px" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-          <Trophy size={18} color="#7c3aed" />
-          <span style={{ fontSize: "0.95rem", fontWeight: 800, color: "#1e1b4b" }}>Medal Shelf</span>
-        </div>
+    <>
+      <button type="button" className="home-medals" onClick={() => dialog.current?.showModal()} title="My medals">
+        <Medal size={22} aria-hidden="true" />{medals.length} medal{medals.length === 1 ? "" : "s"}
+      </button>
+      <dialog ref={dialog} className="home-scores" aria-label="My medals" onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }}>
+      <header><h2>My medals</h2><button type="button" onClick={() => dialog.current?.close()} aria-label="Close"><X size={20} /></button></header>
+      <div style={{ margin: "8px 0 14px" }}>
         {/* 티어별 카운트 칩 */}
         <div style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
           {TIER_ORDER.filter((t) => counts[t]).map((t) => {
@@ -91,7 +90,7 @@ export default function MedalShelf({ uid }) {
           <button
             key={i}
             type="button"
-            onClick={(e) => { e.stopPropagation(); setSelected(m); }}
+            onClick={() => { dialog.current?.close(); setSelected(m); }}
             title={`${m.title} — ${m.subtitle}`}
             style={{
               width: "46px", height: "46px", borderRadius: "50%", padding: 0,
@@ -108,12 +107,13 @@ export default function MedalShelf({ uid }) {
           </button>
         ))}
       </div>
+      </dialog>
 
       {typeof document !== 'undefined' && createPortal(
         <MedalDetailModal medal={selected} onClose={() => setSelected(null)} />,
         document.body
       )}
-    </div>
+    </>
   );
 }
 

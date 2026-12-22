@@ -607,13 +607,10 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
             setActiveTab={setActiveTab}
             showToast={showToast}
             compact={isMobile}
-          >
-            <div id="sapere-study-room">
-              <OnlineStudySessionCard onConfig={(c) => setStudyRoomOn(Boolean(c?.enabled && c?.zoomLink))} />
-            </div>
-            <JourneyMapSnapshot profile={profile} onClick={onOpenJourneyMap} />
-            {profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
-          </StudentHome>
+            medals={profile?.calcAutoMode === true && <MedalShelf uid={user?.uid} />}
+            studyRoom={<OnlineStudySessionCard onConfig={(c) => setStudyRoomOn(Boolean(c?.enabled && c?.zoomLink))} />}
+            journeyMap={<JourneyMapSnapshot profile={profile} onClick={onOpenJourneyMap} />}
+          />
         )}
 
         {isAdmin && (

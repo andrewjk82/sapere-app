@@ -89,9 +89,14 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
 .home-scores header button { width: 44px; height: 44px; border: 0; border-radius: 14px; background: #ece8fb; color: inherit; display: grid; place-items: center; cursor: pointer; }
 .home-scores p { margin: 6px 0 10px; font-weight: 700; color: #5e5680; }
 
-/* Occasional cards under the main screen */
-.home-more { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 14px; }
-.home-more > :empty { display: none; }
+/* Study room, Journey map (takes the room left in the right column), medals */
+.home-room__joins { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.home-room__joins button { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 0 8px; border: 0; border-radius: 14px; background: var(--h-ac); color: #fff; font-size: 0.95rem; font-weight: 800; white-space: nowrap; cursor: pointer; }
+.home-map { position: relative; min-height: 150px; background: var(--h-panel); }
+.home-map .home-label { position: absolute; top: 16px; left: 18px; margin: 0; color: #fff; }
+.home-map__graph { position: absolute; inset: 6px; }
+.home-map canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.home-medals { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: -10px 0; padding: 0; border: 0; background: none; font: inherit; white-space: nowrap; cursor: pointer; }
 
 @media (max-width: 719px) {
   .home-face { width: 46px; height: 46px; border-radius: 14px; }
@@ -104,6 +109,7 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
   .home-main { order: 1; }
   .home-right > * { order: 2; }
   .home-right > .has-join { order: -1; }
+  .home-right > .home-map { order: 4; }
   .home .bingo { padding: 12px; border-radius: 26px; }
   .home .bingo-board { gap: 8px; }
   .home .bingo-cell.is-won { box-shadow: 0 0 0 3px var(--h-gold); }
@@ -120,7 +126,6 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
   /* The Bingo sets the height; both side columns fill exactly that height. */
   .home-grid { grid-template-columns: minmax(0, 0.38fr) minmax(0, 1fr) minmax(0, 0.38fr); gap: 24px; width: 100%; max-width: 1360px; margin: 0 auto; }
   .home-top { width: 100%; max-width: 1360px; margin: 0 auto; }
-  .home-more { width: 100%; max-width: 1360px; margin: 0 auto; }
   .home .bingo-cell { aspect-ratio: auto; min-height: clamp(150px, calc((100dvh - 330px) / 3), 230px); }
   .home .bingo { height: 100%; display: flex; flex-direction: column; }
   .home .bingo-body { flex: 1; display: grid; }
@@ -132,6 +137,11 @@ button.home-card, .home-open, .home-exam-row { cursor: pointer; }
   .home .todo-add { max-height: 60%; overflow-y: auto; flex: none; }
   .home-week { flex: 1 1 0; min-height: 0; }
   .home-bars { min-height: 0; }
-  .home-right > * { flex: 1 0 auto; }
-  .home-right > :only-child { flex: none; }
+  .home-right > * { flex: none; }
+  .home-right { gap: 10px; }
+  .home-right > .home-card { padding-block: 13px; }
+  .home-right > .home-map { flex: 1 0 auto; min-height: 64px; container-type: size; }
+  .home-test svg { height: 42px; margin-top: 4px; }
+  /* Little room left: a slim row, name on the left and the map on the right. */
+  @container (max-height: 130px) { .home-map__graph { left: auto; width: 84px; } .home-map .home-label { top: calc(50% - 0.75em); } }
 }

@@ -1,0 +1,81 @@
+/* Teacher Dashboard: everything on one screen (lists scroll inside their card), plus the "Homework assigned" page. */
+.tdash {
+  --t-card: var(--clay-card, #fffaf2); --t-ink: var(--clay-ink, #4a2f2a); --t-ac: color-mix(in srgb, var(--clay-purple, #8a70d4) 82%, #000);
+  --t-mut: color-mix(in srgb, var(--t-ink) 76%, var(--t-card)); --t-line: color-mix(in srgb, var(--t-ink) 12%, var(--t-card)); --t-tint: color-mix(in srgb, var(--clay-purple, #8a70d4) 16%, var(--t-card));
+  --t-red: #b42318;
+  display: grid; gap: 14px; color: var(--t-ink); font-family: 'Nunito', var(--font-sans); font-weight: 600;
+}
+.tdash button { font-family: inherit; color: inherit; cursor: pointer; }
+.tdash button:disabled { opacity: 0.55; cursor: not-allowed; }
+.tdash button:focus-visible { outline: 3px solid var(--t-ac); outline-offset: 2px; }
+.tdash b, .tdash strong { font-weight: 900; }
+.tdash small { font-size: 0.82rem; color: var(--t-mut); }
+.tdash em { font-style: normal; color: var(--t-mut); }
+
+.tdash-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.tdash-top h2 { margin: 0; font-size: 1.7rem; font-weight: 900; line-height: 1.15; color: var(--t-ink); }
+.tdash-top__date { color: var(--t-mut); font-weight: 700; }
+.tdash-assigned { margin-left: auto; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px 0 18px; border: 0; border-radius: 16px; background: var(--t-ac); color: #fff !important; font-size: 1rem; font-weight: 900; }
+.tdash-assigned b { padding: 3px 11px; border-radius: 10px; background: #fff; color: var(--t-ac); }
+
+.tdash-card { min-width: 0; min-height: 0; display: flex; flex-direction: column; padding: 15px 18px; border-radius: 20px; background: var(--t-card); }
+.tdash-card h3 { margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 1.05rem; font-weight: 900; line-height: 1.25; color: var(--t-ink); }
+.tdash-card h3 > .tdash-link { margin: -10px -8px -10px auto; }
+.tdash-link { flex: none; white-space: nowrap; min-height: 44px; padding: 0 8px; border: 0; background: none; color: var(--t-ac) !important; font-size: 0.9rem; font-weight: 800; }
+.tdash-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.tdash-empty { margin: 0; padding: 8px 0; color: var(--t-mut); }
+
+.tdash-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; min-height: 0; }
+.tdash-row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 7px 0; border: 0; border-top: 1px solid var(--t-line); background: none; text-align: left; font-size: 0.95rem; }
+.tdash-row:first-child { border-top: 0; }
+.tdash-row > span:first-child { flex: 1; min-width: 0; }
+.tdash-row b, .tdash-row small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tdash-go { flex: none; padding: 7px 13px; border-radius: 11px; background: var(--t-tint); color: var(--t-ac); font-size: 0.88rem; font-weight: 900; }
+
+.tdash-health { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; min-height: 0; }
+.tdash-health h3 b { margin-left: auto; font-size: 1.4rem; line-height: 1; }
+.tdash-health .is-risk { color: #b42318; } .tdash-health .is-watch { color: #96480a; } .tdash-health .is-steady { color: #1f4fa8; } .tdash-health .is-thriving { color: #187a4b; }
+.tdash-health .tdash-row { min-height: 46px; padding: 5px 0; }
+
+.tdash-foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 14px; }
+.tdash-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.tdash-kpis div { display: flex; flex-direction: column; font-size: 0.82rem; line-height: 1.25; color: var(--t-mut); }
+.tdash-kpis b { font-size: 1.6rem; line-height: 1.15; color: var(--t-ink); }
+.tdash-sys { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; }
+.tdash-sys p { margin: 0; font-size: 0.86rem; line-height: 1.5; color: var(--t-mut); }
+.tdash-sys > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.tdash-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 0 15px; border: 0; border-radius: 13px; background: var(--t-tint); font-size: 0.92rem; font-weight: 800; }
+.tdash-btn.is-main { background: var(--t-ac); color: #fff; }
+.tdash-btn.is-danger { color: var(--t-red); background: color-mix(in srgb, var(--t-red) 10%, var(--t-card)); }
+
+.tdash--page { scroll-margin-top: 90px; }
+.tdash-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tdash-chips button { min-height: 44px; padding: 0 15px; border: 0; border-radius: 14px; background: var(--t-card); font-size: 0.95rem; font-weight: 800; }
+.tdash-chips button[aria-pressed="true"] { background: var(--t-ac); color: #fff; }
+.tdash-groups { columns: 2 420px; column-gap: 14px; }
+.tdash-groups .tdash-card { break-inside: avoid; margin-bottom: 14px; }
+.tdash-hw { display: flex; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--t-line); }
+.tdash-hw__what { flex: 1; min-width: 0; font-size: 0.95rem; line-height: 1.35; overflow-wrap: anywhere; }
+.tdash-hw__what small { display: block; }
+.tdash .is-late { color: var(--t-red); font-weight: 800; }
+.tdash-hw__acts { flex: none; display: flex; gap: 6px; }
+.tdash-tag { flex: none; padding: 6px 12px; border-radius: 10px; background: var(--t-tint); font-weight: 800; font-size: 0.86rem; }
+
+/* One screen from landscape iPad up: 56px = the page's own top and bottom padding. */
+@media (min-width: 1000px) and (min-height: 640px) {
+  .tdash--one { height: calc(100dvh - 56px); grid-template-rows: auto minmax(0, 1.25fr) minmax(0, 1fr) auto; }
+}
+@media (min-width: 1000px) and (max-width: 1120px) {
+  .tdash-top { flex-wrap: nowrap; } .tdash-top h2 { font-size: 1.4rem; } .tdash-top__date { font-size: 0.85rem; } .tdash-assigned { flex: none; }
+  .tdash-kpis { gap: 6px; } .tdash-kpis div { font-size: 0.74rem; }
+}
+@media (max-width: 999px) {
+  .tdash-three, .tdash-foot { grid-template-columns: minmax(0, 1fr); }
+  .tdash-health, .tdash-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tdash-scroll { max-height: 270px; }
+}
+@media (max-width: 560px) {
+  .tdash-assigned { margin-left: 0; width: 100%; justify-content: space-between; }
+  .tdash-health { grid-template-columns: minmax(0, 1fr); }
+  .tdash-hw { flex-wrap: wrap; } .tdash-hw__what { flex-basis: 100%; }
+}

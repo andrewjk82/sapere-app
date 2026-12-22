@@ -18,7 +18,7 @@ function sydneyTotalMinutes() {
   return h * 60 + m;
 }
 
-// Student-facing card for the nightly 7:30–10:30 PM Zoom study room.
+// Card in the right column of the student Dashboard (StudentHome) for the nightly 7:30–10:30 PM Zoom study room.
 // Visible inside that Sydney-time window (while enabled + a link is set),
 // OR any time an admin has flipped the manual "Open Study Session Now"
 // override in Settings — that lets the teacher open the room on demand
@@ -50,41 +50,16 @@ const OnlineStudySessionCard = ({ onConfig }) => {
   // The second (Zoom) room only runs until 10:30 PM, even when the main room is opened manually.
   const zoomRoomOpen = Boolean(config?.zoomLink2) && nowMin < END_MIN && nowMin >= 6 * 60;
 
-  // Same size and look as the "Today's plan" tiles (rendered inside that grid, see Dashboard).
-  const tileBase = {
-    position: 'relative', textAlign: 'left', cursor: 'pointer', minHeight: 150, boxSizing: 'border-box',
-    padding: '16px 18px', borderRadius: '24px', display: 'flex', flexDirection: 'column', gap: 4,
-    background: '#ffffff', boxShadow: '0 10px 24px rgba(0,0,0,0.06)', color: '#0f172a',
-  };
-  const mainSub = config?.manualOpen && !inWindow ? 'Join the study room' : 'Open until 10:30 PM';
-
   return (
     <>
-    <button
-      type="button"
-      onClick={() => setShowGuidelines(config.zoomLink)}
-      style={{ ...tileBase, border: '2px solid #d9d0ff' }}
-    >
-      <span style={{ position: 'absolute', top: 12, right: 14, fontSize: '0.68rem', fontWeight: 800, color: '#fff', background: '#ef4444', borderRadius: 999, padding: '2px 10px' }}>Live</span>
-      <span style={{ width: 44, height: 44, borderRadius: 14, background: '#eee9ff', color: '#6d5efc', display: 'grid', placeItems: 'center', marginBottom: 6 }}><Video size={22} /></span>
-      <span style={{ fontWeight: 800, fontSize: '1.05rem', color: '#0f172a' }}>Online Study Room</span>
-      <span style={{ fontSize: '0.82rem', color: '#475569' }}>{mainSub}</span>
-      <span style={{ marginTop: 'auto', paddingTop: 8, fontSize: '0.88rem', fontWeight: 800, color: '#6d5efc' }}>Join</span>
-    </button>
-
-    {zoomRoomOpen && (
-    <button
-      type="button"
-      onClick={() => setShowGuidelines(config.zoomLink2)}
-      style={{ ...tileBase, border: '2px solid #bcd4fa' }}
-    >
-      <span style={{ position: 'absolute', top: 12, right: 14, fontSize: '0.68rem', fontWeight: 800, color: '#fff', background: '#ef4444', borderRadius: 999, padding: '2px 10px' }}>Live</span>
-      <span style={{ width: 44, height: 44, borderRadius: 14, background: '#e0edff', color: '#2563eb', display: 'grid', placeItems: 'center', marginBottom: 6 }}><Video size={22} /></span>
-      <span style={{ fontWeight: 800, fontSize: '1.05rem', color: '#0f172a' }}>Zoom Study Room</span>
-      <span style={{ fontSize: '0.82rem', color: '#475569' }}>Open until 10:30 PM only</span>
-      <span style={{ marginTop: 'auto', paddingTop: 8, fontSize: '0.88rem', fontWeight: 800, color: '#2563eb' }}>Join</span>
-    </button>
-    )}
+    <div id="sapere-study-room" className="home-card home-room">
+      <span className="home-label">Study room</span>
+      <strong>{config?.manualOpen && !inWindow ? 'Open now' : 'Open to 10:30'}</strong>
+      <div className="home-room__joins">
+        <button type="button" onClick={() => setShowGuidelines(config.zoomLink)}><Video size={18} aria-hidden="true" /> {zoomRoomOpen ? 'Online' : 'Join'}</button>
+        {zoomRoomOpen && <button type="button" onClick={() => setShowGuidelines(config.zoomLink2)} title="Open until 10:30 PM only"><Video size={18} aria-hidden="true" /> Zoom</button>}
+      </div>
+    </div>
 
     <FilmingGuidelinesModal
       open={Boolean(showGuidelines)}

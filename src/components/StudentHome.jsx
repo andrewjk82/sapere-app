@@ -6,12 +6,13 @@ import TestScoresChart from './TestScoresChart';
 import './student-home.css';
 
 // The student's Dashboard: must-do list and week on the left, the Bingo in the middle, lesson / exams / last test on the
-// right. Display only: the Dashboard passes everything in. `children` = the occasional cards shown under the main screen.
+// right. Display only: the Dashboard passes everything in. `medals`, `studyRoom` and `journeyMap` are ready-made elements placed
+// in the header and the right column.
 const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
 const WEEK = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((day) => ({ day, score: 0, total: 0, completed: false, isToday: false }));
 const daysText = (n) => (n === 0 ? 'Today' : `${n} day${n === 1 ? '' : 's'}`);
 
-export default function StudentHome({ uid, profile, name, streak, plan, week, lesson, exams, feedback, studyRoomOn, setActiveTab, showToast, compact, children }) {
+export default function StudentHome({ uid, profile, name, streak, plan, week, lesson, exams, feedback, studyRoomOn, setActiveTab, showToast, compact, medals, studyRoom, journeyMap }) {
   const left = plan.filter((p) => p.kind === 'must' && p.done !== true).length;
   const days = week?.length ? week : WEEK;
   const [firstExam, ...otherExams] = exams;
@@ -23,6 +24,7 @@ export default function StudentHome({ uid, profile, name, streak, plan, week, le
         <div className="home-stats">
           <span title="Consecutive days of Daily Practice"><Flame size={22} aria-hidden="true" />{streak} day{streak === 1 ? '' : 's'}</span>
           <span title="Total XP"><Star size={22} aria-hidden="true" />{(Number(profile?.totalXP) || 0).toLocaleString()} XP</span>
+          {medals}
         </div>
       </header>
 
@@ -59,6 +61,7 @@ export default function StudentHome({ uid, profile, name, streak, plan, week, le
             </button>
             {lesson.joinLink && <a className="home-join" href={lesson.joinLink} target="_blank" rel="noopener noreferrer"><Video size={20} aria-hidden="true" /> Join lesson</a>}
           </div>
+          {studyRoom}
           {feedback > 0 && (
             <button type="button" className="home-card home-feedback" onClick={() => setActiveTab?.('Feedback')}>
               <span className="home-label">Teacher feedback</span>
@@ -78,10 +81,9 @@ export default function StudentHome({ uid, profile, name, streak, plan, week, le
             </div>
           )}
           <TestScoresChart scores={profile?.testScores} />
+          {journeyMap}
         </div>
       </div>
-
-      <div className="home-more">{children}</div>
     </div>
   );
 }

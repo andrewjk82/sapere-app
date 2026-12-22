@@ -76,29 +76,29 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
 
-    const W = canvas.width  = canvas.offsetWidth  * devicePixelRatio;
-    const H = canvas.height = canvas.offsetHeight * devicePixelRatio;
-    ctx.scale(devicePixelRatio, devicePixelRatio);
-    const w = canvas.offsetWidth, h = canvas.offsetHeight;
-
     const completedCount = (profile?.completedChapters?.length || 0);
     const rawYear   = Array.isArray(profile?.assignedYear) ? profile.assignedYear[0] : profile?.assignedYear;
     const yearIdx   = rawYear ? (parseInt(String(rawYear).replace(/\D/g,''), 10) || 1) - 1 : 0;
     // auto-complete past years
     const effectiveDone = Math.max(completedCount > 0 ? yearIdx : 0, 0);
 
-    const graph = buildMiniGraph(w, h, effectiveDone);
+    // Drawn on a 156-unit square and scaled, so the whole map always fits whatever room the card has.
+    let w = 0, h = 0, graph = null;
+    const fit = () => {
+      const scale = Math.min(canvas.offsetWidth, canvas.offsetHeight) / 156 || 1;
+      w = canvas.offsetWidth / scale; h = canvas.offsetHeight / scale;
+      canvas.width = canvas.offsetWidth * devicePixelRatio;
+      canvas.height = canvas.offsetHeight * devicePixelRatio;
+      ctx.setTransform(scale * devicePixelRatio, 0, 0, scale * devicePixelRatio, 0, 0);
+      graph = buildMiniGraph(w, h, effectiveDone);
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(canvas);
     let tick = 0;
 
     const draw = () => {
       ctx.clearRect(0, 0, w, h);
-
-      // Background
-      const bg = ctx.createRadialGradient(w/2, h/2, 0, w/2, h/2, w*0.7);
-      bg.addColorStop(0, '#16153a');
-      bg.addColorStop(1, '#09090f');
-      ctx.fillStyle = bg;
-      ctx.fillRect(0, 0, w, h);
 
       const pulse = 0.85 + Math.sin(tick * 0.04) * 0.15;
 
@@ -109,7 +109,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
         ctx.lineTo(l.x2, l.y2);
         ctx.strokeStyle = l.done
           ? l.color + 'cc'
-          : '#ffffff18';
+          : '#ffffff30';
         ctx.lineWidth = l.done ? 1.2 : 0.7;
         ctx.stroke();
       });
@@ -118,7 +118,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
       graph.subjNodes.forEach(n => {
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-        ctx.fillStyle = n.done ? n.color + 'cc' : '#4a4a6a55';
+        ctx.fillStyle = n.done ? n.color + 'cc' : '#ffffff38';
         ctx.fill();
       });
 
@@ -136,7 +136,7 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
         }
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-        ctx.fillStyle = n.done ? n.color : '#3a3a5a';
+        ctx.fillStyle = n.done ? n.color : '#ffffff55';
         ctx.fill();
       });
 
@@ -163,78 +163,13 @@ export default function JourneyMapSnapshot({ profile, onClick }) {
     };
 
     draw();
-    return () => cancelAnimationFrame(rafRef.current);
+    return () => { observer.disconnect(); cancelAnimationFrame(rafRef.current); };
   }, [profile]);
 
-  const name = profile?.displayName || profile?.name || '';
-  const firstName = name.split(' ')[0];
-  const title = firstName ? `${firstName}'s Journey Map` : 'My Journey Map';
-
-  // Match Dashboard side-column cards (Next Lesson + Daily Practice).
-  const CARD_H = 156;
-
   return (
-    <div
-      onClick={onClick}
-      style={{
-        position: 'relative',
-        borderRadius: '28px',
-        overflow: 'hidden',
-        cursor: 'pointer',
-        background: '#09090f',
-        boxShadow: '0 15px 40px rgba(99,102,241,0.2)',
-        border: '1px solid rgba(129,140,248,0.2)',
-        transition: 'transform 0.2s, box-shadow 0.2s',
-        height: CARD_H,
-        minHeight: CARD_H,
-        maxHeight: CARD_H,
-        flex: '0 0 auto',
-        boxSizing: 'border-box',
-      }}
-      onMouseEnter={e => {
-        e.currentTarget.style.transform = 'translateY(-3px)';
-        e.currentTarget.style.boxShadow = '0 22px 50px rgba(99,102,241,0.32)';
-      }}
-      onMouseLeave={e => {
-        e.currentTarget.style.transform = '';
-        e.currentTarget.style.boxShadow = '0 15px 40px rgba(99,102,241,0.2)';
-      }}
-    >
-      {/* Canvas fills the card */}
-      <canvas
-        ref={canvasRef}
-        style={{ display: 'block', width: '100%', height: '100%' }}
-      />
-
-      {/* Overlay text */}
-      <div style={{
-        position: 'absolute', inset: 0,
-        display: 'flex', flexDirection: 'column',
-        justifyContent: 'flex-end',
-        padding: '14px 18px',
-        background: 'linear-gradient(to top, rgba(9,9,15,0.88) 0%, transparent 65%)',
-        pointerEvents: 'none',
-      }}>
-        <div style={{ fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#818cf8', marginBottom: '3px' }}>
-          Interactive 3D Map
-        </div>
-        <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#fff', lineHeight: 1.2 }}>
-          {title}
-        </div>
-        <div style={{ fontSize: '0.7rem', color: 'rgba(255,255,255,0.5)', marginTop: '2px' }}>
-          Year 1 – 12 · tap to explore
-        </div>
-      </div>
-
-      {/* Arrow badge */}
-      <div style={{
-        position: 'absolute', top: '12px', right: '12px',
-        width: '28px', height: '28px', borderRadius: '9px',
-        background: 'rgba(129,140,248,0.2)',
-        border: '1px solid rgba(129,140,248,0.35)',
-        display: 'grid', placeItems: 'center',
-        color: '#818cf8', fontSize: '0.9rem', pointerEvents: 'none',
-      }}>↗</div>
-    </div>
+    <button type="button" className="home-card home-map" onClick={onClick}>
+      <span className="home-label">Journey map</span>
+      <span className="home-map__graph"><canvas ref={canvasRef} aria-hidden="true" /></span>
+    </button>
   );
 }
