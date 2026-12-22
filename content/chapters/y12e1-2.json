@@ -2204,6 +2204,52 @@
           },
           "answer": "\\(n=1\\): \\(18=6\\times3\\). If \\(4^k+14=6M\\) then \\(4^{k+1}+14=6(4M-7)\\).",
           "manual": true
+        },
+        {
+          "id": "riverview2020-e1-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(4^n+14\\) is divisible by \\(6\\), for all positive integers \\(n\\) \\((n\\ge1)\\).",
+          "hint": "Use the assumption to replace \\(4^k\\).",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(4+14=18=6\\times3\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(4^k=6M-14\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(4^{k+1}+14=4(6M-14)+14\\)"
+            },
+            {
+              "explain": "Expand and factor.",
+              "work": "\\(=24M-42=6(4M-7)\\)"
+            },
+            {
+              "explain": "So it holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(6\\)",
+              "note": "Factor out \\(6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(18=6\\times3\\). If \\(4^k+14=6M\\) then \\(4^{k+1}+14=6(4M-7)\\).",
+          "manual": true
         }
       ]
     }

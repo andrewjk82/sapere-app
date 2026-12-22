@@ -2010,6 +2010,62 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2020-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The position vectors of points \\(A\\) and \\(B\\) are \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) respectively. Point \\(C\\) is the midpoint of \\(OB\\) and point \\(D\\) is such that \\(ABDC\\) is a parallelogram.\nWhich of the following is the position vector of \\(D\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 180\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"65.0\" y2=\"37.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"104.0\" y2=\"97.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"97.0\" x2=\"168.0\" y2=\"43.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"37.0\" x2=\"168.0\" y2=\"43.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"97.0\" x2=\"207.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"37.0\" x2=\"104.0\" y2=\"97.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"168.0\" y1=\"43.0\" x2=\"207.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.4\" y1=\"43.8\" x2=\"121.7\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"113.9\" y1=\"35.8\" x2=\"121.7\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.4\" y1=\"44.2\" x2=\"128.6\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.9\" y1=\"36.2\" x2=\"128.6\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.4\" y1=\"104.3\" x2=\"160.7\" y2=\"100.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.9\" y1=\"96.3\" x2=\"160.7\" y2=\"100.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"159.4\" y1=\"104.8\" x2=\"167.6\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"96.8\" x2=\"167.6\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"78.7\" y1=\"65.5\" x2=\"86.5\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"85.4\" y1=\"61.1\" x2=\"86.5\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"181.8\" y1=\"72.0\" x2=\"189.4\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"67.7\" x2=\"189.4\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"67.4\" y1=\"118.4\" x2=\"76.6\" y2=\"128.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"131.4\" y1=\"64.9\" x2=\"140.6\" y2=\"75.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"61.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"177.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"104.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"218.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "hint": "Get to D through C.",
+          "steps": [
+            {
+              "explain": "\\(C\\) is the midpoint of \\(OB\\).",
+              "work": "\\(\\overrightarrow{OC}=\\dfrac{1}{2}\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 180\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"65.0\" y2=\"37.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"104.0\" y2=\"97.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"97.0\" x2=\"168.0\" y2=\"43.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"37.0\" x2=\"168.0\" y2=\"43.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"97.0\" x2=\"207.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"37.0\" x2=\"104.0\" y2=\"97.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"168.0\" y1=\"43.0\" x2=\"207.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.4\" y1=\"43.8\" x2=\"121.7\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"113.9\" y1=\"35.8\" x2=\"121.7\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.4\" y1=\"44.2\" x2=\"128.6\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.9\" y1=\"36.2\" x2=\"128.6\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.4\" y1=\"104.3\" x2=\"160.7\" y2=\"100.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.9\" y1=\"96.3\" x2=\"160.7\" y2=\"100.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"159.4\" y1=\"104.8\" x2=\"167.6\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"96.8\" x2=\"167.6\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"78.7\" y1=\"65.5\" x2=\"86.5\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"85.4\" y1=\"61.1\" x2=\"86.5\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"181.8\" y1=\"72.0\" x2=\"189.4\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"67.7\" x2=\"189.4\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"67.4\" y1=\"118.4\" x2=\"76.6\" y2=\"128.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"131.4\" y1=\"64.9\" x2=\"140.6\" y2=\"75.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"61.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"177.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"104.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"218.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "In the parallelogram \\(CD=AB\\).",
+              "work": "\\(\\overrightarrow{CD}=\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 180\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"65.0\" y2=\"37.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"104.0\" y2=\"97.0\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"97.0\" x2=\"168.0\" y2=\"43.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"37.0\" x2=\"168.0\" y2=\"43.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"97.0\" x2=\"207.0\" y2=\"104.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"37.0\" x2=\"104.0\" y2=\"97.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"168.0\" y1=\"43.0\" x2=\"207.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.4\" y1=\"43.8\" x2=\"121.7\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"113.9\" y1=\"35.8\" x2=\"121.7\" y2=\"40.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.4\" y1=\"44.2\" x2=\"128.6\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.9\" y1=\"36.2\" x2=\"128.6\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.4\" y1=\"104.3\" x2=\"160.7\" y2=\"100.8\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.9\" y1=\"96.3\" x2=\"160.7\" y2=\"100.8\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"159.4\" y1=\"104.8\" x2=\"167.6\" y2=\"101.3\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"96.8\" x2=\"167.6\" y2=\"101.3\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"78.7\" y1=\"65.5\" x2=\"86.5\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"85.4\" y1=\"61.1\" x2=\"86.5\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"181.8\" y1=\"72.0\" x2=\"189.4\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"67.7\" x2=\"189.4\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"67.4\" y1=\"118.4\" x2=\"76.6\" y2=\"128.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"131.4\" y1=\"64.9\" x2=\"140.6\" y2=\"75.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"61.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"177.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"104.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"218.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\overrightarrow{CD}=\\dfrac{3}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These use the wrong direction or half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Opposite sides are equal vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{2}\\underset{\\sim}{b}+\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{3}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{b}-\\dfrac{1}{2}\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -6720,6 +6776,55 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2020-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The diagram shows \\(OABC\\), a rhombus in which \\(\\overrightarrow{OA}=\\overrightarrow{CB}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OC}=\\overrightarrow{AB}=\\underset{\\sim}{c}\\).\nTo prove that the diagonals of \\(OABC\\) are perpendicular, it is required to show that",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 235\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"205.0\" x2=\"112.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"124.3\" x2=\"79.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"72.7\" y1=\"121.1\" x2=\"79.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"42.0\" x2=\"290.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"201.9\" y1=\"46.0\" x2=\"209.9\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"201.9\" y1=\"38.0\" x2=\"209.9\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"218.0\" y1=\"205.0\" x2=\"290.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"124.3\" x2=\"257.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.7\" y1=\"121.1\" x2=\"257.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"218.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"129.9\" y1=\"209.0\" x2=\"137.9\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"129.9\" y1=\"201.0\" x2=\"137.9\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"31.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"110.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"299.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"220.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"58.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polyline points=\"53.0,124.0 56.0,121.0 60.0,125.0 63.0,122.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"271.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polyline points=\"266.0,124.0 269.0,121.0 273.0,125.0 276.0,122.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><polyline points=\"195.0,30.0 198.0,27.0 202.0,31.0 205.0,28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><polyline points=\"123.0,224.0 126.0,221.0 130.0,225.0 133.0,222.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Write both diagonals as vectors.",
+          "steps": [
+            {
+              "explain": "The diagonals.",
+              "work": "\\(\\overrightarrow{OB}=\\underset{\\sim}{a}+\\underset{\\sim}{c},\\quad\\overrightarrow{CA}=\\underset{\\sim}{a}-\\underset{\\sim}{c}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 235\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"205.0\" x2=\"290.0\" y2=\"42.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"218.0\" y1=\"205.0\" x2=\"112.0\" y2=\"42.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"112.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"124.3\" x2=\"79.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"72.7\" y1=\"121.1\" x2=\"79.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"42.0\" x2=\"290.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"201.9\" y1=\"46.0\" x2=\"209.9\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"201.9\" y1=\"38.0\" x2=\"209.9\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"218.0\" y1=\"205.0\" x2=\"290.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"124.3\" x2=\"257.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.7\" y1=\"121.1\" x2=\"257.6\" y2=\"115.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"218.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"129.9\" y1=\"209.0\" x2=\"137.9\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"129.9\" y1=\"201.0\" x2=\"137.9\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"31.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"110.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"299.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"220.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"58.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polyline points=\"53.0,124.0 56.0,121.0 60.0,125.0 63.0,122.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"271.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polyline points=\"266.0,124.0 269.0,121.0 273.0,125.0 276.0,122.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><polyline points=\"195.0,30.0 198.0,27.0 202.0,31.0 205.0,28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><polyline points=\"123.0,224.0 126.0,221.0 130.0,225.0 133.0,222.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Perpendicular means the dot product is zero.",
+              "work": "\\((\\underset{\\sim}{a}-\\underset{\\sim}{c})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{c})=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B say a diagonal has length zero; D says the sides are perpendicular."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "diagonals",
+              "note": "Two diagonals, one dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((\\underset{\\sim}{a}+\\underset{\\sim}{c})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{c})=0\\).",
+            "\\((\\underset{\\sim}{a}-\\underset{\\sim}{c})\\cdot(\\underset{\\sim}{a}-\\underset{\\sim}{c})=0\\).",
+            "\\((\\underset{\\sim}{a}-\\underset{\\sim}{c})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{c})=0\\).",
+            "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=0\\)."
+          ],
+          "answer": 2
         }
       ]
     },
@@ -8007,6 +8112,151 @@
             "\\(\\dfrac{3\\sqrt{13}}{10}\\) units"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2020-e1-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The work done, \\(W\\), by a constant force, \\(\\underset{\\sim}{F}\\), in moving a particle through a displacement, \\(\\underset{\\sim}{s}\\), is defined by the formula \\(W=\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}\\). A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}4\\\\ -2\\end{pmatrix}\\) moves a particle along the line \\(l\\) from \\(P(-1,2)\\) to \\(Q(2,-2)\\).",
+          "parts": [
+            {
+              "id": "riverview2020-e1-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\underset{\\sim}{s}=\\overrightarrow{PQ}\\) and hence find the value of \\(W\\).",
+              "hint": "Subtract the coordinates of P from Q.",
+              "steps": [
+                {
+                  "explain": "Displacement.",
+                  "work": "\\(\\underset{\\sim}{s}=\\begin{pmatrix}2-(-1)\\\\ -2-2\\end{pmatrix}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(W=4(3)+(-2)(-4)=20\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These subtract the wrong way or add the points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "hence",
+                  "note": "Use \\(W=F\\cdot s\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{s}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix},\\ W=20\\)",
+                "\\(\\underset{\\sim}{s}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix},\\ W=4\\)",
+                "\\(\\underset{\\sim}{s}=\\begin{pmatrix}1\\\\ 0\\end{pmatrix},\\ W=4\\)",
+                "\\(\\underset{\\sim}{s}=\\begin{pmatrix}-3\\\\ 4\\end{pmatrix},\\ W=-20\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2020-e1-q11dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, verify that \\(W\\) is also given by \\(W=(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}})|\\underset{\\sim}{s}|\\).",
+              "hint": "Find the unit vector first.",
+              "steps": [
+                {
+                  "explain": "Length.",
+                  "work": "\\(|\\underset{\\sim}{s}|=5\\)"
+                },
+                {
+                  "explain": "Unit vector.",
+                  "work": "\\(\\hat{\\underset{\\sim}{s}}=\\dfrac{1}{5}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Dot with \\(F\\).",
+                  "work": "\\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=\\dfrac{12+8}{5}=4\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(4\\times5=20=W\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "verify",
+                  "note": "Compute the right side."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\hat s=\\dfrac{1}{5}(3,-4)\\), \\(F\\cdot\\hat s=4\\), \\(4\\times5=20\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2020-e1-q11diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the component of \\(\\underset{\\sim}{F}\\) in the direction of \\(l\\).",
+              "hint": "Project F onto s.",
+              "steps": [
+                {
+                  "explain": "Projection formula.",
+                  "work": "\\(\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}}{|\\underset{\\sim}{s}|^2}\\underset{\\sim}{s}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{20}{25}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}=\\begin{pmatrix}\\dfrac{12}{5}\\\\ -\\dfrac{16}{5}\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These project onto the wrong vector, reverse it or forget to divide."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "component",
+                  "note": "A projection along \\(l\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\begin{pmatrix}\\dfrac{12}{5}\\\\ -\\dfrac{16}{5}\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}\\dfrac{16}{5}\\\\ -\\dfrac{8}{5}\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-\\dfrac{12}{5}\\\\ \\dfrac{16}{5}\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}12\\\\ -16\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     }

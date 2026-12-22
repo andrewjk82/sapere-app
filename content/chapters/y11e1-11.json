@@ -7118,6 +7118,53 @@
             "\\(\\dfrac{11}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(P(x)=x^2+bx+c\\) where \\(b\\) and \\(c\\) are constants. The zeros of \\(P(x)\\) are \\(\\alpha\\) and \\(\\alpha+1\\).\nWhat are the correct expressions for \\(b\\) and \\(c\\) in terms of \\(\\alpha\\)?",
+          "hint": "Use the sum and product of the zeros.",
+          "steps": [
+            {
+              "explain": "Sum of zeros.",
+              "work": "\\(\\alpha+(\\alpha+1)=2\\alpha+1=-b\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(b=-(2\\alpha+1)\\)"
+            },
+            {
+              "explain": "Product of zeros.",
+              "work": "\\(c=\\alpha(\\alpha+1)=\\alpha^2+\\alpha\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the wrong sign or swap \\(b\\) and \\(c\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "zeros",
+              "note": "Sum and product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(b=-(2\\alpha+1)\\) and \\(c=\\alpha^2+\\alpha\\)",
+            "\\(b=2\\alpha+1\\) and \\(c=\\alpha^2+\\alpha\\)",
+            "\\(b=\\alpha^2+\\alpha\\) and \\(c=-(2\\alpha+1)\\)",
+            "\\(b=\\alpha^2+\\alpha\\) and \\(c=2\\alpha+1\\)"
+          ],
+          "answer": 0
         }
       ]
     }
