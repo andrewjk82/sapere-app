@@ -2323,6 +2323,100 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2023-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the derivative of \\(y=\\tan^{-1}[2f(x)]\\)?",
+          "hint": "Use the chain rule with \\(u=2f(x)\\).",
+          "steps": [
+            {
+              "explain": "Inverse tangent rule.",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)"
+            },
+            {
+              "explain": "Here \\(u=2f(x)\\).",
+              "work": "\\(u'=2f'(x),\\quad u^2=4[f(x)]^2\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\dfrac{2f'(x)}{1+4[f(x)]^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Each of the others misses part of the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{dy}{dx}=\\dfrac{1}{1+[f(x)]^2}\\)",
+            "\\(\\dfrac{dy}{dx}=\\dfrac{2}{1+4[f(x)]^2}\\)",
+            "\\(\\dfrac{dy}{dx}=\\dfrac{f'(x)}{1+4[f(x)]^2}\\)",
+            "\\(\\dfrac{dy}{dx}=\\dfrac{2f'(x)}{1+4[f(x)]^2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "pymble2023-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{4x^2+9}\\,dx\\).",
+          "hint": "Take out the \\(4\\) to use the inverse tangent standard form.",
+          "steps": [
+            {
+              "explain": "Factor out \\(4\\).",
+              "work": "\\(\\dfrac{1}{4}\\int\\dfrac{dx}{x^2+\\dfrac{9}{4}}\\)"
+            },
+            {
+              "explain": "Standard form with \\(a=\\dfrac{3}{2}\\).",
+              "work": "\\(\\dfrac{1}{4}\\times\\dfrac{2}{3}\\tan^{-1}\\dfrac{2x}{3}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{1}{6}\\tan^{-1}\\dfrac{2x}{3}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have the wrong factor or the wrong angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Match the standard integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\tan^{-1}\\dfrac{2x}{3}+C\\)",
+            "\\(\\dfrac{1}{3}\\tan^{-1}\\dfrac{2x}{3}+C\\)",
+            "\\(\\dfrac{1}{4}\\tan^{-1}\\dfrac{2x}{3}+C\\)",
+            "\\(\\dfrac{1}{6}\\tan^{-1}\\dfrac{3x}{2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4563,6 +4657,57 @@
             "\\(\\dfrac{8}{15}\\)",
             "\\(-\\dfrac{4}{15}\\)",
             "\\(-\\dfrac{32}{15}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2023-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{3x}{\\sqrt{9-x^2}}\\,dx\\) using the substitution \\(u=9-x^2\\).",
+          "hint": "Differentiate u and replace x dx.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=-2x\\,dx\\Rightarrow x\\,dx=-\\dfrac{du}{2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int\\dfrac{3}{\\sqrt u}\\left(-\\dfrac{du}{2}\\right)=-\\dfrac{3}{2}\\int u^{-\\frac{1}{2}}du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac{3}{2}\\times2\\sqrt u=-3\\sqrt u\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(-3\\sqrt{9-x^2}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These lose the sign or a factor of \\(2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Replace \\(x\\,dx\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-3\\sqrt{9-x^2}+C\\)",
+            "\\(3\\sqrt{9-x^2}+C\\)",
+            "\\(-\\dfrac{3}{2}\\sqrt{9-x^2}+C\\)",
+            "\\(-6\\sqrt{9-x^2}+C\\)"
           ],
           "answer": 0
         }
@@ -7782,6 +7927,112 @@
             "\\(\\dfrac{1}{8}\\sin4x-\\dfrac{1}{4}\\sin2x\\)",
             "\\(\\dfrac{1}{4}\\cos2x-\\dfrac{1}{8}\\cos4x\\)",
             "\\(\\dfrac{1}{8}\\cos4x-\\dfrac{1}{4}\\cos2x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2023-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the anti-derivative of \\(\\cos^22x\\)?",
+          "hint": "Use the double angle formula to remove the square.",
+          "steps": [
+            {
+              "explain": "Double angle formula with angle \\(2x\\).",
+              "work": "\\(\\cos^22x=\\dfrac{1}{2}(1+\\cos4x)\\)"
+            },
+            {
+              "explain": "Integrate the constant.",
+              "work": "\\(\\int\\dfrac{1}{2}\\,dx=\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Integrate the cosine.",
+              "work": "\\(\\int\\dfrac{1}{2}\\cos4x\\,dx=\\dfrac{\\sin4x}{8}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\dfrac{x}{2}+\\dfrac{\\sin4x}{8}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "D is the integrand itself; A and B ignore the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "anti-derivative",
+              "note": "Reduce the power first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\cos^32x}{3}+C\\)",
+            "\\(\\dfrac{1}{2}\\sin^22x+C\\)",
+            "\\(\\dfrac{x}{2}+\\dfrac{\\sin4x}{8}+C\\)",
+            "\\(\\dfrac{1}{2}+\\dfrac{1}{2}\\cos4x+C\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "pymble2023-e1-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\displaystyle\\int_0^{\\frac{\\pi}{6}}\\sin4x\\cos2x\\,dx\\).",
+          "hint": "Change the product into a sum.",
+          "steps": [
+            {
+              "explain": "Product to sum.",
+              "work": "\\(\\sin4x\\cos2x=\\dfrac{1}{2}(\\sin6x+\\sin2x)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\dfrac{\\cos6x}{12}-\\dfrac{\\cos2x}{4}\\right]_0^{\\frac{\\pi}{6}}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(\\dfrac{1}{12}-\\dfrac{1}{8}=-\\dfrac{1}{24}\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(-\\dfrac{1}{12}-\\dfrac{1}{4}=-\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(-\\dfrac{1}{24}+\\dfrac{1}{3}=\\dfrac{7}{24}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These come from sign or coefficient errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Product to sum first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{7}{24}\\)",
+            "\\(\\dfrac{5}{24}\\)",
+            "\\(\\dfrac{7}{12}\\)",
+            "\\(\\dfrac{1}{8}\\)"
           ],
           "answer": 0
         }

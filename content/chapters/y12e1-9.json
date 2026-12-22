@@ -1884,6 +1884,132 @@
             "\\(\\dfrac{1}{2}(\\overrightarrow{BC}-\\overrightarrow{AB})\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "pymble2023-e1-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "\\(ABC\\) is a right-angled triangle. \\(M\\) is the midpoint of the hypotenuse \\(AC\\), as shown below. Let \\(\\overrightarrow{AM}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{BM}=\\underset{\\sim}{b}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"68.0\" y1=\"62.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"62.0\" x2=\"120.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"120.0,115.0 112.3,107.1 120.1,99.4 127.8,107.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"210.0\" cy=\"25.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"120.0\" cy=\"115.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"68.0\" cy=\"62.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"139.0\" cy=\"43.5\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"124.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"56.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"131.0\" y=\"35.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "pymble2023-e1-q13bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Express \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{BC}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
+              "hint": "Go through M.",
+              "steps": [
+                {
+                  "explain": "\\(A\\) to \\(B\\) through \\(M\\).",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{AM}+\\overrightarrow{MB}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"68.0\" y1=\"62.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"62.0\" x2=\"120.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"120.0,115.0 112.3,107.1 120.1,99.4 127.8,107.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"210.0\" y1=\"25.0\" x2=\"146.0\" y2=\"41.7\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"139.0,43.5 146.8,37.7 148.6,44.7\" fill=\"#16a34a\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"137.2\" y2=\"50.5\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"139.0,43.5 140.2,53.1 133.2,51.3\" fill=\"#2563eb\"/><line x1=\"210.0\" y1=\"25.0\" x2=\"125.1\" y2=\"109.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,115.0 123.8,106.1 128.9,111.2\" fill=\"#dc2626\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"73.0\" y2=\"67.1\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"68.0,62.0 76.9,65.9 71.7,70.9\" fill=\"#d97706\"/><circle cx=\"210.0\" cy=\"25.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"120.0\" cy=\"115.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"68.0\" cy=\"62.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"139.0\" cy=\"43.5\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"124.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"56.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"131.0\" y=\"35.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "\\(M\\) is the midpoint.",
+                  "work": "\\(\\overrightarrow{MC}=\\overrightarrow{AM}=\\underset{\\sim}{a}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"68.0\" y1=\"62.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"62.0\" x2=\"120.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"120.0,115.0 112.3,107.1 120.1,99.4 127.8,107.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"210.0\" y1=\"25.0\" x2=\"146.0\" y2=\"41.7\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"139.0,43.5 146.8,37.7 148.6,44.7\" fill=\"#16a34a\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"137.2\" y2=\"50.5\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"139.0,43.5 140.2,53.1 133.2,51.3\" fill=\"#2563eb\"/><circle cx=\"210.0\" cy=\"25.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"120.0\" cy=\"115.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"68.0\" cy=\"62.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"139.0\" cy=\"43.5\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"124.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"56.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"131.0\" y=\"35.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "\\(B\\) to \\(C\\) through \\(M\\).",
+                  "work": "\\(\\overrightarrow{BC}=\\overrightarrow{BM}+\\overrightarrow{MC}=\\underset{\\sim}{b}+\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These reverse a direction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Travel through M."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}-\\underset{\\sim}{b},\\ \\overrightarrow{BC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}+\\underset{\\sim}{b},\\ \\overrightarrow{BC}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a},\\ \\overrightarrow{BC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}-\\underset{\\sim}{b},\\ \\overrightarrow{BC}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-e1-q13bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Prove that \\(M\\) is equidistant from the three vertices of \\(\\Delta ABC\\).",
+              "hint": "Use the right angle: a dot product is zero.",
+              "steps": [
+                {
+                  "explain": "The right angle at \\(B\\).",
+                  "work": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=0\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\((\\underset{\\sim}{a}-\\underset{\\sim}{b})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{b})=0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(|\\underset{\\sim}{a}|^2-|\\underset{\\sim}{b}|^2=0\\)"
+                },
+                {
+                  "explain": "So the lengths are equal.",
+                  "work": "\\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|\\)"
+                },
+                {
+                  "explain": "\\(M\\) is the midpoint.",
+                  "work": "\\(MA=MC=|\\underset{\\sim}{a}|,\\quad MB=|\\underset{\\sim}{b}|\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"120.0\" y1=\"115.0\" x2=\"139.0\" y2=\"43.5\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"62.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"62.0\" x2=\"120.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"210.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"120.0,115.0 112.3,107.1 120.1,99.4 127.8,107.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"210.0\" y1=\"25.0\" x2=\"146.0\" y2=\"41.7\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"139.0,43.5 146.8,37.7 148.6,44.7\" fill=\"#16a34a\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"137.2\" y2=\"50.5\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"139.0,43.5 140.2,53.1 133.2,51.3\" fill=\"#2563eb\"/><line x1=\"139.0\" y1=\"43.5\" x2=\"68.0\" y2=\"62.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"139.0\" y1=\"43.5\" x2=\"210.0\" y2=\"25.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"25.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"120.0\" cy=\"115.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"68.0\" cy=\"62.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"139.0\" cy=\"43.5\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"124.0\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"56.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"131.0\" y=\"35.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Therefore:",
+                  "work": "\\(MA=MB=MC\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "equidistant",
+                  "note": "Show three equal lengths."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(AB\\cdot BC=0\\) gives \\(|a|=|b|\\), and \\(MA=MC=|a|\\), \\(MB=|b|\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3498,6 +3624,57 @@
             "\\(\\sqrt{145}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "pymble2023-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given the points \\(A(-2,-5)\\) and \\(B(0,7)\\), which of the following represents the displacement vector \\(\\overrightarrow{BA}\\)?",
+          "hint": "The vector from B to A is A minus B.",
+          "steps": [
+            {
+              "explain": "The vector from \\(B\\) to \\(A\\) is end minus start.",
+              "work": "\\(\\overrightarrow{BA}=\\overrightarrow{OA}-\\overrightarrow{OB}\\)"
+            },
+            {
+              "explain": "Horizontal component.",
+              "work": "\\(-2-0=-2\\)"
+            },
+            {
+              "explain": "Vertical component.",
+              "work": "\\(-5-7=-12\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\overrightarrow{BA}=-2\\underset{\\sim}{i}-12\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the vector from A to B; C and D add the coordinates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "displacement vector",
+              "note": "End point minus start point."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\underset{\\sim}{i}-12\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}+12\\underset{\\sim}{j}\\)",
+            "\\(-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6358,6 +6535,191 @@
           },
           "answer": "\\(|a+b|^2+|a-b|^2=2|a|^2+2|b|^2\\).",
           "manual": true
+        },
+        {
+          "id": "pymble2023-e1-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Given \\(\\underset{\\sim}{a}=\\begin{bmatrix}-2\\\\ 3\\end{bmatrix}\\) and \\(\\underset{\\sim}{b}=\\begin{bmatrix}-6\\\\ 4\\end{bmatrix}\\), find:",
+          "parts": [
+            {
+              "id": "pymble2023-e1-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) \\(|\\underset{\\sim}{a}|\\)",
+              "hint": "Use Pythagoras on the components.",
+              "steps": [
+                {
+                  "explain": "Magnitude.",
+                  "work": "\\(\\sqrt{(-2)^2+3^2}=\\sqrt{13}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These forget the root or subtract the squares."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "|",
+                  "note": "Length of the vector."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{13}\\)",
+                "\\(13\\)",
+                "\\(\\sqrt5\\)",
+                "\\(5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-e1-q11eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\)",
+              "hint": "Multiply matching components and add.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\((-2)(-6)+(3)(4)=12+12=24\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These have sign errors or one term only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\cdot",
+                  "note": "Matching components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(24\\)",
+                "\\(0\\)",
+                "\\(-24\\)",
+                "\\(12\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-e1-q11eiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) the angle between \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\), to the nearest degree.",
+              "hint": "Use the dot product formula for the angle.",
+              "steps": [
+                {
+                  "explain": "Lengths.",
+                  "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{13},\\quad|\\underset{\\sim}{b}|=\\sqrt{52}=2\\sqrt{13}\\)"
+                },
+                {
+                  "explain": "Cosine.",
+                  "work": "\\(\\cos\\theta=\\dfrac{24}{26}=\\dfrac{12}{13}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\theta\\approx23^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These are the complement or supplement, or a guess."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest degree",
+                  "note": "Round at the end."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "11eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(23^\\circ\\)",
+                "\\(67^\\circ\\)",
+                "\\(157^\\circ\\)",
+                "\\(45^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-e1-q11eiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) \\(\\text{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a}\\)",
+              "hint": "Divide the dot product by the squared length of b, then multiply b.",
+              "steps": [
+                {
+                  "explain": "Scalar.",
+                  "work": "\\(\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|^2}=\\dfrac{24}{52}=\\dfrac{6}{13}\\)"
+                },
+                {
+                  "explain": "Multiply \\(\\underset{\\sim}{b}\\).",
+                  "work": "\\(\\dfrac{6}{13}\\begin{bmatrix}-6\\\\ 4\\end{bmatrix}=\\begin{bmatrix}-\\dfrac{36}{13}\\\\ \\dfrac{24}{13}\\end{bmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B projects onto the wrong vector; C has the wrong sign; D is only a length."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "proj",
+                  "note": "A vector along b."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "11eiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\begin{bmatrix}-\\dfrac{36}{13}\\\\ \\dfrac{24}{13}\\end{bmatrix}\\)",
+                "\\(\\begin{bmatrix}-\\dfrac{48}{13}\\\\ \\dfrac{72}{13}\\end{bmatrix}\\)",
+                "\\(\\begin{bmatrix}\\dfrac{36}{13}\\\\ -\\dfrac{24}{13}\\end{bmatrix}\\)",
+                "\\(\\dfrac{12}{\\sqrt{13}}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -2207,6 +2207,100 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2023-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following expressions is the correct rate of change of the area of a circle (\\(A\\)) with respect to time (\\(t\\))?",
+          "hint": "Start from the area formula and use the chain rule.",
+          "steps": [
+            {
+              "explain": "Area of a circle.",
+              "work": "\\(A=\\pi r^2\\)"
+            },
+            {
+              "explain": "Differentiate with respect to \\(r\\).",
+              "work": "\\(\\dfrac{dA}{dr}=2\\pi r\\)"
+            },
+            {
+              "explain": "Chain rule.",
+              "work": "\\(\\dfrac{dA}{dt}=\\dfrac{dA}{dr}\\times\\dfrac{dr}{dt}=2\\pi r\\times\\dfrac{dr}{dt}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others put the factor on the wrong rate."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rate of change of the area",
+              "note": "We need \\(dA\\) over \\(dt\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{dr}{dt}=2\\pi r\\times\\dfrac{dA}{dt}\\)",
+            "\\(\\dfrac{dr}{dt}=2\\pi r\\times\\dfrac{dA}{dr}\\)",
+            "\\(\\dfrac{dA}{dr}=2\\pi r\\times\\dfrac{dt}{dr}\\)",
+            "\\(\\dfrac{dA}{dt}=2\\pi r\\times\\dfrac{dr}{dt}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "pymble2023-e1-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A square metal sheet is heated so that its side length is increasing at a uniform rate of \\(0.05\\) cms\\(^{-1}\\). Find the rate its area is changing at the instant when the side length is \\(3.1\\) cm.",
+          "hint": "Write the area in terms of the side and use the chain rule.",
+          "steps": [
+            {
+              "explain": "Area.",
+              "work": "\\(A=s^2\\)"
+            },
+            {
+              "explain": "Chain rule.",
+              "work": "\\(\\dfrac{dA}{dt}=2s\\dfrac{ds}{dt}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2\\times3.1\\times0.05=0.31\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These forget the \\(2\\), double it or square the rate."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "uniform rate",
+              "note": "\\(ds\\) over \\(dt\\) is \\(0.05\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.31\\) cm\\(^2\\)s\\(^{-1}\\)",
+            "\\(0.155\\) cm\\(^2\\)s\\(^{-1}\\)",
+            "\\(0.62\\) cm\\(^2\\)s\\(^{-1}\\)",
+            "\\(0.0025\\) cm\\(^2\\)s\\(^{-1}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

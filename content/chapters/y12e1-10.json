@@ -4237,6 +4237,121 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2023-e1-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Paddington Bear hits a golf ball with velocity \\(V\\) m/s at an angle of projection \\(\\theta\\) degrees to the horizontal.\nThe golf ball's position at any time \\(t\\), is given by the position vector\n\\(\\underset{\\sim}{r}(t)=(Vt\\cos\\theta)\\underset{\\sim}{i}+\\left(Vt\\sin\\theta-\\dfrac{1}{2}gt^2\\right)\\underset{\\sim}{j}\\). [Do not prove this]",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 215\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"170.0\" x2=\"367.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"375.0,170.0 366.0,173.6 366.0,166.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"40.0\" y2=\"27.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,20.0 43.6,29.0 36.4,29.0\" fill=\"#1e293b\"/><text x=\"382.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"40.0,170.0 43.0,165.2 46.0,160.6 49.0,156.0 52.0,151.6 55.0,147.2 58.0,142.9 61.0,138.8 64.0,134.7 67.0,130.7 70.0,126.8 73.0,123.0 76.0,119.3 79.0,115.7 82.0,112.2 85.0,108.8 88.0,105.5 91.0,102.3 94.0,99.2 97.0,96.1 100.0,93.2 103.0,90.4 106.0,87.6 109.0,85.0 112.0,82.4 115.0,80.0 118.0,77.6 121.0,75.4 124.0,73.2 127.0,71.2 130.0,69.2 133.0,67.3 136.0,65.6 139.0,63.9 142.0,62.3 145.0,60.8 148.0,59.4 151.0,58.1 154.0,56.9 157.0,55.8 160.0,54.8 163.0,53.9 166.0,53.1 169.0,52.4 172.0,51.7 175.0,51.2 178.0,50.8 181.0,50.4 184.0,50.2 187.0,50.0 190.0,50.0 193.0,50.0 196.0,50.2 199.0,50.4 202.0,50.8 205.0,51.2 208.0,51.7 211.0,52.4 214.0,53.1 217.0,53.9 220.0,54.8 223.0,55.8 226.0,56.9 229.0,58.1 232.0,59.4 235.0,60.8 238.0,62.3 241.0,63.9 244.0,65.6 247.0,67.3 250.0,69.2 253.0,71.2 256.0,73.2 259.0,75.4 262.0,77.6 265.0,80.0 268.0,82.4 271.0,85.0 274.0,87.6 277.0,90.4 280.0,93.2 283.0,96.1 286.0,99.2 289.0,102.3 292.0,105.5 295.0,108.8 298.0,112.2 301.0,115.7 304.0,119.3 307.0,123.0 310.0,126.8 313.0,130.7 316.0,134.7 319.0,138.8 322.0,142.9 325.0,147.2 328.0,151.6 331.0,156.0 334.0,160.6 337.0,165.2 340.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"81.2\" y2=\"104.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"85.0,98.0 83.3,107.5 77.2,103.7\" fill=\"#2563eb\"/><text x=\"96.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><polyline points=\"68.0,170.0 68.0,169.1 67.9,168.1 67.9,167.2 67.7,166.2 67.6,165.3 67.4,164.4 67.2,163.4 67.0,162.5 66.7,161.6 66.4,160.7 66.1,159.8 65.7,159.0 65.3,158.1 64.9,157.3 64.5,156.4 64.0,155.6 63.5,154.8 63.0,154.0 62.4,153.3 61.9,152.5 61.3,151.8 60.6,151.1 60.0,150.4 59.3,149.7 58.6,149.1 57.9,148.5 57.2,147.9 56.4,147.3 55.6,146.8 54.8,146.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "pymble2023-e1-q12ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that Paddington's golf ball reaches a maximum height of \\(\\dfrac{V^2\\sin^2\\theta}{2g}\\) metres.",
+              "hint": "At the highest point the vertical velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Vertical velocity.",
+                  "work": "\\(\\dot y=V\\sin\\theta-gt\\)"
+                },
+                {
+                  "explain": "Maximum height when \\(\\dot y=0\\).",
+                  "work": "\\(t=\\dfrac{V\\sin\\theta}{g}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 215\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"170.0\" x2=\"367.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"375.0,170.0 366.0,173.6 366.0,166.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"40.0\" y2=\"27.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,20.0 43.6,29.0 36.4,29.0\" fill=\"#1e293b\"/><text x=\"382.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"40.0,170.0 43.0,165.2 46.0,160.6 49.0,156.0 52.0,151.6 55.0,147.2 58.0,142.9 61.0,138.8 64.0,134.7 67.0,130.7 70.0,126.8 73.0,123.0 76.0,119.3 79.0,115.7 82.0,112.2 85.0,108.8 88.0,105.5 91.0,102.3 94.0,99.2 97.0,96.1 100.0,93.2 103.0,90.4 106.0,87.6 109.0,85.0 112.0,82.4 115.0,80.0 118.0,77.6 121.0,75.4 124.0,73.2 127.0,71.2 130.0,69.2 133.0,67.3 136.0,65.6 139.0,63.9 142.0,62.3 145.0,60.8 148.0,59.4 151.0,58.1 154.0,56.9 157.0,55.8 160.0,54.8 163.0,53.9 166.0,53.1 169.0,52.4 172.0,51.7 175.0,51.2 178.0,50.8 181.0,50.4 184.0,50.2 187.0,50.0 190.0,50.0 193.0,50.0 196.0,50.2 199.0,50.4 202.0,50.8 205.0,51.2 208.0,51.7 211.0,52.4 214.0,53.1 217.0,53.9 220.0,54.8 223.0,55.8 226.0,56.9 229.0,58.1 232.0,59.4 235.0,60.8 238.0,62.3 241.0,63.9 244.0,65.6 247.0,67.3 250.0,69.2 253.0,71.2 256.0,73.2 259.0,75.4 262.0,77.6 265.0,80.0 268.0,82.4 271.0,85.0 274.0,87.6 277.0,90.4 280.0,93.2 283.0,96.1 286.0,99.2 289.0,102.3 292.0,105.5 295.0,108.8 298.0,112.2 301.0,115.7 304.0,119.3 307.0,123.0 310.0,126.8 313.0,130.7 316.0,134.7 319.0,138.8 322.0,142.9 325.0,147.2 328.0,151.6 331.0,156.0 334.0,160.6 337.0,165.2 340.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"81.2\" y2=\"104.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"85.0,98.0 83.3,107.5 77.2,103.7\" fill=\"#2563eb\"/><text x=\"96.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><polyline points=\"68.0,170.0 68.0,169.1 67.9,168.1 67.9,167.2 67.7,166.2 67.6,165.3 67.4,164.4 67.2,163.4 67.0,162.5 66.7,161.6 66.4,160.7 66.1,159.8 65.7,159.0 65.3,158.1 64.9,157.3 64.5,156.4 64.0,155.6 63.5,154.8 63.0,154.0 62.4,153.3 61.9,152.5 61.3,151.8 60.6,151.1 60.0,150.4 59.3,149.7 58.6,149.1 57.9,148.5 57.2,147.9 56.4,147.3 55.6,146.8 54.8,146.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><circle cx=\"190.0\" cy=\"50.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"190.0\" y1=\"50.0\" x2=\"190.0\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"202.0\" y=\"110.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max height</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute into \\(y\\).",
+                  "work": "\\(y=\\dfrac{V^2\\sin^2\\theta}{g}-\\dfrac{g}{2}\\times\\dfrac{V^2\\sin^2\\theta}{g^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y=\\dfrac{V^2\\sin^2\\theta}{2g}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "\\(\\dot y=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dot y=0\\) at \\(t=\\dfrac{V\\sin\\theta}{g}\\); substitute into \\(y\\).",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-e1-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) What is the range of flight of the golf ball?",
+              "hint": "Find the time when the ball lands, then the horizontal distance.",
+              "steps": [
+                {
+                  "explain": "Lands when \\(y=0\\), \\(t>0\\).",
+                  "work": "\\(t=\\dfrac{2V\\sin\\theta}{g}\\)"
+                },
+                {
+                  "explain": "Horizontal distance.",
+                  "work": "\\(x=V\\cos\\theta\\times\\dfrac{2V\\sin\\theta}{g}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 215\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"170.0\" x2=\"367.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"375.0,170.0 366.0,173.6 366.0,166.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"40.0\" y2=\"27.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,20.0 43.6,29.0 36.4,29.0\" fill=\"#1e293b\"/><text x=\"382.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"40.0,170.0 43.0,165.2 46.0,160.6 49.0,156.0 52.0,151.6 55.0,147.2 58.0,142.9 61.0,138.8 64.0,134.7 67.0,130.7 70.0,126.8 73.0,123.0 76.0,119.3 79.0,115.7 82.0,112.2 85.0,108.8 88.0,105.5 91.0,102.3 94.0,99.2 97.0,96.1 100.0,93.2 103.0,90.4 106.0,87.6 109.0,85.0 112.0,82.4 115.0,80.0 118.0,77.6 121.0,75.4 124.0,73.2 127.0,71.2 130.0,69.2 133.0,67.3 136.0,65.6 139.0,63.9 142.0,62.3 145.0,60.8 148.0,59.4 151.0,58.1 154.0,56.9 157.0,55.8 160.0,54.8 163.0,53.9 166.0,53.1 169.0,52.4 172.0,51.7 175.0,51.2 178.0,50.8 181.0,50.4 184.0,50.2 187.0,50.0 190.0,50.0 193.0,50.0 196.0,50.2 199.0,50.4 202.0,50.8 205.0,51.2 208.0,51.7 211.0,52.4 214.0,53.1 217.0,53.9 220.0,54.8 223.0,55.8 226.0,56.9 229.0,58.1 232.0,59.4 235.0,60.8 238.0,62.3 241.0,63.9 244.0,65.6 247.0,67.3 250.0,69.2 253.0,71.2 256.0,73.2 259.0,75.4 262.0,77.6 265.0,80.0 268.0,82.4 271.0,85.0 274.0,87.6 277.0,90.4 280.0,93.2 283.0,96.1 286.0,99.2 289.0,102.3 292.0,105.5 295.0,108.8 298.0,112.2 301.0,115.7 304.0,119.3 307.0,123.0 310.0,126.8 313.0,130.7 316.0,134.7 319.0,138.8 322.0,142.9 325.0,147.2 328.0,151.6 331.0,156.0 334.0,160.6 337.0,165.2 340.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"81.2\" y2=\"104.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"85.0,98.0 83.3,107.5 77.2,103.7\" fill=\"#2563eb\"/><text x=\"96.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><polyline points=\"68.0,170.0 68.0,169.1 67.9,168.1 67.9,167.2 67.7,166.2 67.6,165.3 67.4,164.4 67.2,163.4 67.0,162.5 66.7,161.6 66.4,160.7 66.1,159.8 65.7,159.0 65.3,158.1 64.9,157.3 64.5,156.4 64.0,155.6 63.5,154.8 63.0,154.0 62.4,153.3 61.9,152.5 61.3,151.8 60.6,151.1 60.0,150.4 59.3,149.7 58.6,149.1 57.9,148.5 57.2,147.9 56.4,147.3 55.6,146.8 54.8,146.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><circle cx=\"340.0\" cy=\"170.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"190.0\" y1=\"192.0\" x2=\"45.6\" y2=\"192.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,192.0 47.0,189.2 47.0,194.8\" fill=\"#dc2626\"/><line x1=\"190.0\" y1=\"192.0\" x2=\"334.4\" y2=\"192.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"340.0,192.0 333.0,194.8 333.0,189.2\" fill=\"#dc2626\"/><text x=\"190.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">range</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Double angle.",
+                  "work": "\\(x=\\dfrac{V^2\\sin2\\theta}{g}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B is half the range; C is the time of flight; D is twice the maximum height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "range of flight",
+                  "note": "Horizontal distance on landing."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+                "school": "Pymble Ladies' College",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{V^2\\sin2\\theta}{g}\\) m",
+                "\\(\\dfrac{V^2\\sin2\\theta}{2g}\\) m",
+                "\\(\\dfrac{2V\\sin\\theta}{g}\\) m",
+                "\\(\\dfrac{V^2\\sin^2\\theta}{g}\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },

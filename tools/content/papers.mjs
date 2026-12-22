@@ -114,6 +114,7 @@ export const PAPERS = [
   ['northsydneyboys2020-e2', 'North Sydney Boys High School', 2020, 12, 'Task 3', E2],
   ['northsydneygirls2020-e1', 'North Sydney Girls High School', 2020, 12, 'Trial', E1],
   ['penrith2020-e1', 'Penrith Selective High School', 2020, 12, 'Trial', E1],
+  ['pymble2023-e1', "Pymble Ladies' College", 2023, 12, 'Trial', E1],
   ['northsydneygirls2020-adv', 'North Sydney Girls High School', 2020, 12, 'Trial', A],
   ['northsydneygirls2020-e2', 'North Sydney Girls High School', 2020, 12, 'Trial', E2],
   ['sydneygirls2020-ext2', 'Sydney Girls High School', 2020, 12, 'Trial', E2],

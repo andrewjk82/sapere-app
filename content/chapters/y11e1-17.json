@@ -872,6 +872,57 @@
             "\\(29568\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-e1-q13a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "What is the value of the term independent of \\(x\\) in the expansion of \\(\\left(2-\\dfrac{3}{x^3}\\right)\\left(2x+\\dfrac{5}{x^2}\\right)^6\\)?",
+          "hint": "You need the constant term and the x cubed term of the sixth power.",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\(\\dbinom{6}{k}(2x)^{6-k}\\left(\\dfrac{5}{x^2}\\right)^k,\\quad\\text{power }6-3k\\)"
+            },
+            {
+              "explain": "Constant term, \\(k=2\\).",
+              "work": "\\(\\dbinom{6}{2}\\times16\\times25=6000\\)"
+            },
+            {
+              "explain": "\\(x^3\\) term, \\(k=1\\).",
+              "work": "\\(\\dbinom{6}{1}\\times32\\times5=960\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(2\\times6000-3\\times960=9120\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B adds instead of subtracting; C and D are only one part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of \\(x\\)",
+              "note": "Two products give a constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(9120\\)",
+            "\\(14880\\)",
+            "\\(12000\\)",
+            "\\(-2880\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6585,6 +6636,103 @@
             "origin": "teacher"
           },
           "answer": "Choose 3 from 2n: all of one gender in \\(2\\binom n3\\) ways, or two of one gender and one of the other in \\(2n\\binom n2\\) ways.",
+          "manual": true
+        },
+        {
+          "id": "pymble2023-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Students at a school are required to study \\(4\\) subjects from a selection of \\(10\\). The ten subjects are placed in two lines, each containing \\(5\\) subjects.\nHow many possible combinations of subjects exist if a student must take at least \\(1\\) subject from each line?",
+          "hint": "Count all choices, then remove those from one line only.",
+          "steps": [
+            {
+              "explain": "All choices of \\(4\\) from \\(10\\).",
+              "work": "\\(\\dbinom{10}{4}=210\\)"
+            },
+            {
+              "explain": "All four from one line.",
+              "work": "\\(\\dbinom{5}{4}=5\\)"
+            },
+            {
+              "explain": "There are two lines.",
+              "work": "\\(2\\times5=10\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(210-10=200\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not remove the one-line cases correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least \\(1\\) subject from each line",
+              "note": "Use the complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(200\\)",
+            "\\(250\\)",
+            "\\(309\\)",
+            "\\(356\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2023-e1-q14b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "A Maths club has \\(2n\\) members, half of which are male and half female.\nA Pi Day committee is made up of \\(3\\) members of this club. By considering all different combinations for this committee, show that\n\\(n\\,{}^nC_2+{}^nC_3=\\dfrac{1}{2}\\,{}^{2n}C_3\\), where \\(n\\ge3\\).",
+          "hint": "Split the committees by how many males are chosen.",
+          "steps": [
+            {
+              "explain": "Total committees.",
+              "work": "\\({}^{2n}C_3\\)"
+            },
+            {
+              "explain": "Three males or three females.",
+              "work": "\\({}^nC_3+{}^nC_3=2\\,{}^nC_3\\)"
+            },
+            {
+              "explain": "Two of one gender and one of the other (either way).",
+              "work": "\\(2\\times{}^nC_2\\times n=2n\\,{}^nC_2\\)"
+            },
+            {
+              "explain": "These cover all cases.",
+              "work": "\\({}^{2n}C_3=2\\,{}^nC_3+2n\\,{}^nC_2\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\).",
+              "work": "\\(n\\,{}^nC_2+{}^nC_3=\\dfrac{1}{2}\\,{}^{2n}C_3\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By considering",
+              "note": "Count the same thing two ways."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "answer": "Split by the number of males: \\({}^{2n}C_3=2\\,{}^nC_3+2n\\,{}^nC_2\\).",
           "manual": true
         }
       ]

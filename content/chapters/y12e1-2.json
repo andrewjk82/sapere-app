@@ -2154,6 +2154,56 @@
           },
           "answer": "\\(n=1\\) gives \\(x\\); if \\((1+x)^k-1=xP\\) then \\((1+x)^{k+1}-1=x(1+P+xP)\\).",
           "manual": true
+        },
+        {
+          "id": "pymble2023-e1-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(4^n+14\\) is divisible by \\(6\\) for all positive integers \\(n\\ge1\\).",
+          "hint": "Use the assumption to replace \\(4^k\\).",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(4+14=18=6\\times3\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(4^k=6M-14,\\ M\\text{ an integer}\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(4^{k+1}+14=4(6M-14)+14\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(=24M-42\\)"
+            },
+            {
+              "explain": "Factor out \\(6\\).",
+              "work": "\\(=6(4M-7)\\)"
+            },
+            {
+              "explain": "So it holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(6\\)",
+              "note": "Factor out \\(6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2023 HSC Trial Examination Mathematics Extension 1",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(18=6\\times3\\). If \\(4^k+14=6M\\) then \\(4^{k+1}+14=6(4M-7)\\).",
+          "manual": true
         }
       ]
     }
