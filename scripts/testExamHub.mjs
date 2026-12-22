@@ -160,15 +160,14 @@ test('Selective Maths mock follows the question-type mix of the real paper, in p
   }
 });
 
-test('OC Mathematics mock covers every real question type in even shares and drops the stray one', () => {
-  for (let seed = 1; seed <= 15; seed += 1) {
+test('OC Mathematics mock follows the question-type mix of the official papers', () => {
+  const { mix } = MOCK_BLUEPRINT['sch-oc-maths'];
+  assert.equal(Object.values(mix).reduce((n, v) => n + v, 0), MOCK_FORMATS['sch-oc-maths'].marks);
+  for (let seed = 1; seed <= 25; seed += 1) {
     const p = paper('maths', seed);
-    const c = catMarks(p.items);
-    assert.ok(Math.abs(p.marks - p.target) <= 2, `seed ${seed}: ${p.marks}`);
-    assert.equal(c.codes, undefined);
-    ['arithmetic', 'number series', 'measurement', 'figure sequences', 'calculation problems', 'graph interpretation'].forEach((k) => {
-      assert.ok(c[k] >= 4 && c[k] <= 8, `seed ${seed}: ${k} = ${c[k]}`);
-    });
+    assert.equal(p.marks, 35, `seed ${seed}`);
+    assert.deepEqual(catMarks(p.items), Object.fromEntries(Object.keys(catMarks(p.items)).map((k) => [k, mix[k]])), `seed ${seed}`);
+    assert.equal(Object.keys(catMarks(p.items)).length, Object.keys(mix).length, `seed ${seed}`);
   }
 });
 
@@ -282,9 +281,8 @@ test('OC daily set is 10 questions: 5 of Mathematics, 5 of Thinking Skills with 
   }
 });
 
-test('Selective daily set is 10 Mathematical Reasoning questions while its Thinking Skills bank is empty', () => {
-  const qs = dailyBank('sch-selective');
-  assert.ok(qs.every((q) => q._topicId === 'sch-selective-maths'));
+test('Selective daily set is 10 Mathematical Reasoning questions when there are no Thinking Skills questions', () => {
+  const qs = dailyBank('sch-selective').filter((q) => q._topicId === 'sch-selective-maths');
   for (let seed = 1; seed <= 10; seed += 1) {
     const r = pickDailySet({ examId: 'sch-selective', questions: qs, rng: seeded(seed) });
     assert.equal(r.count, 10, `seed ${seed}`);

@@ -156,16 +156,31 @@ export const pickNextStep = (sections, weak = []) => {
 //   4. Put the questions in paper order (the position they have in their own paper), so it ramps up like the real one.
 
 /** OC Reading: the five passages of the official paper and their marks (all three NSW practice tests). */
-export const OC_READING_PASSAGES = { story: 6, cloze: 8, poem: 5, 'missing sentences': 6, 'comparing extracts': 8 };
+export const OC_READING_MIX = { story: 6, cloze: 8, poem: 5, 'missing sentences': 6, 'comparing extracts': 8 };
+
+/** OC Mathematical Reasoning: marks per question type in a 35-question paper, the average of the three NSW practice tests. */
+export const OC_MATHS_MIX = {
+  'Measurement and money': 7,
+  'Space and geometry': 6,
+  'Unknowns and relationships': 5,
+  'Number and operations': 4,
+  'Fractions and decimals': 3,
+  'Perimeter and area': 3,
+  'Multiples, factors and patterns': 3,
+  'Data and graphs': 2,
+  'Chance and counting': 2,
+};
+/** The official OC papers in the bank: only these say what a real Thinking Skills paper is made of. */
+const OC_OFFICIAL_SOURCE = 'NSW Opportunity Class Placement Test';
 
 /** How each section's mock is built. `weight`: 'marks' = share of the bank's marks · 'paper' = average per real paper · 'equal'. */
 export const MOCK_BLUEPRINT = {
-  // The official Reading paper is always the same five passages: 6 + 8 + 5 + 6 + 8 = 33 marks. `passages` (not `shares`)
+  // The official Reading paper is always the same five passages: 6 + 8 + 5 + 6 + 8 = 33 marks. `mix` (not `shares`)
   // so the page keeps its weak-spot list instead of the question-type list.
-  'sch-oc-english': { by: 'category', weight: 'fixed', passages: OC_READING_PASSAGES, order: 'position' },
-  'sch-oc-maths': { by: 'category', weight: 'marks', order: 'position' },
+  'sch-oc-english': { by: 'category', weight: 'fixed', mix: OC_READING_MIX, order: 'position' },
+  'sch-oc-maths': { by: 'category', weight: 'fixed', mix: OC_MATHS_MIX, order: 'position' },
   // The official practice papers use 15–21 different question types out of 30 and never more than 6 of one.
-  'sch-oc-thinking': { by: 'category', weight: 'paper', cap: 6, order: 'position' },
+  'sch-oc-thinking': { by: 'category', weight: 'paper', source: OC_OFFICIAL_SOURCE, cap: 6, order: 'position' },
   // Selective Maths papers get harder with the question number: equal marks from each quarter of the paper.
   'sch-selective-maths': { by: 'category', weight: 'fixed', shares: SELECTIVE_MATHS_SHARES, order: 'position' },
   'sch-selective-reading': { by: 'category', weight: 'marks', order: 'position' },
@@ -240,18 +255,21 @@ export const pickMockPaper = ({ questions, done = [], targetMarks, blueprint = {
 
   // Weights per stratum.
   let weights;
-  if (blueprint.weight === 'fixed') weights = Object.fromEntries(keys.map((k) => [k, (blueprint.shares || blueprint.passages)?.[k] || 0]));
+  if (blueprint.weight === 'fixed') weights = Object.fromEntries(keys.map((k) => [k, (blueprint.shares || blueprint.mix)?.[k] || 0]));
   else if (blueprint.weight === 'equal') weights = Object.fromEntries(keys.map((k) => [k, 1]));
   else if (blueprint.weight === 'paper') {
-    // Average marks per stratum over the bank's FULL papers (those that are at least 80% of a real paper).
+    // Average marks per stratum over the bank's FULL papers (those that are at least 80% of a real paper),
+    // from `source` only when the blueprint names one: other books' papers have their own mix.
     const papers = new Map();
-    questions.forEach((q) => { const p = papers.get(paperKey(q)) || papers.set(paperKey(q), { total: 0, by: {} }).get(paperKey(q)); p.total += weigh(q); p.by[stratumOf(q)] = (p.by[stratumOf(q)] || 0) + weigh(q); });
+    questions.filter((q) => !blueprint.source || String(q.source || '').startsWith(blueprint.source)).forEach((q) => { const p = papers.get(paperKey(q)) || papers.set(paperKey(q), { total: 0, by: {} }).get(paperKey(q)); p.total += weigh(q); p.by[stratumOf(q)] = (p.by[stratumOf(q)] || 0) + weigh(q); });
     const full = [...papers.values()].filter((p) => p.total >= targetMarks * 0.8);
     weights = full.length
       ? Object.fromEntries(keys.map((k) => [k, full.reduce((s, p) => s + (p.by[k] || 0), 0) / full.length]))
       : Object.fromEntries(keys.map((k) => [k, capacity[k]]));
     keys.forEach((k) => { if (!(weights[k] > 0)) weights[k] = 0; });
   } else weights = Object.fromEntries(keys.map((k) => [k, capacity[k]]));
+  // None of the listed types is in this bank (questions without a type): fall back to what the bank holds.
+  if (!keys.some((k) => weights[k] > 0)) weights = Object.fromEntries(keys.map((k) => [k, capacity[k]]));
   // A stray type that is under 3% of the section (one 'codes' question among Maths) is not part of the real paper's mix.
   const wTotal = keys.reduce((n, k) => n + weights[k], 0);
   if (by === 'category' && blueprint.weight !== 'paper' && blueprint.weight !== 'fixed') keys.forEach((k) => { if (weights[k] < wTotal * 0.03) weights[k] = 0; });
@@ -276,15 +294,17 @@ export const pickMockPaper = ({ questions, done = [], targetMarks, blueprint = {
   keys.forEach((k) => {
     const want = quota[k] || 0;
     if (!want) return;
-    const pool = [...shuffled(groups.get(k).filter((q) => !doneSet.has(String(q.id))), rng), ...shuffled(groups.get(k).filter((q) => doneSet.has(String(q.id))), rng)];
+    // New questions before done ones; in each, those that fit the marks left before one that runs over by up to half.
+    const fresh = shuffled(groups.get(k).filter((q) => !doneSet.has(String(q.id))), rng);
+    const seen = shuffled(groups.get(k).filter((q) => doneSet.has(String(q.id))), rng);
+    const taken = new Set();
     let acc = 0;
-    for (const q of pool) {
+    [[fresh, 1], [fresh, 0.5], [seen, 1], [seen, 0.5]].forEach(([pool, fit]) => pool.forEach((q) => {
       const m = weigh(q);
-      if (acc + m / 2 > want) continue;
-      chosen.push(q); acc += m; strata[k] = acc;
-      if (doneSet.has(String(q.id))) reused = true;
-      if (acc >= want) break;
-    }
+      if (acc >= want || taken.has(q) || acc + m * fit > want) return;
+      taken.add(q); chosen.push(q); acc += m; strata[k] = acc;
+      if (pool === seen) reused = true;
+    }));
   });
 
   if (blueprint.order === 'position') {
