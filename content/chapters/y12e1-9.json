@@ -1776,6 +1776,62 @@
             "\\(\\dfrac{2}{3}\\underset{\\sim}{c}+\\dfrac{2}{3}\\underset{\\sim}{a}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurst2020-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the following diagram, \\(M\\) is the midpoint of line segment \\(AB\\), and \\(\\overrightarrow{ON}=\\dfrac{4}{5}\\overrightarrow{OM}\\). It is given that \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\).\n\nWhich of the following expressions correctly relates \\(\\overrightarrow{NM}\\) with \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"145.2\" y2=\"40.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,35.0 146.7,44.1 141.3,39.3\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"383.3\" y2=\"37.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"390.0,35.0 382.8,41.5 380.3,34.8\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"263.7\" y2=\"38.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,35.0 263.9,42.6 260.4,36.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"390.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"215.7\" y2=\"65.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"222.0,62.0 215.9,69.6 212.4,63.3\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"390.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"222.0\" cy=\"62.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"270.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"392.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"14.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"236.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"72.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"225.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+          },
+          "hint": "\\(NM\\) is what is left of \\(OM\\) after \\(ON\\).",
+          "steps": [
+            {
+              "explain": "\\(M\\) is the midpoint.",
+              "work": "\\(\\overrightarrow{OM}=\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"145.2\" y2=\"40.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,35.0 146.7,44.1 141.3,39.3\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"383.3\" y2=\"37.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"390.0,35.0 382.8,41.5 380.3,34.8\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"263.7\" y2=\"38.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,35.0 263.9,42.6 260.4,36.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"390.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"215.7\" y2=\"65.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"222.0,62.0 215.9,69.6 212.4,63.3\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"270.0\" y2=\"35.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"270.0\" cy=\"35.0\" r=\"6\" fill=\"#d97706\"/><circle cx=\"150.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"390.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"222.0\" cy=\"62.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"270.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"392.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"14.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"236.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"72.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"225.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(N\\) is four fifths of the way, so \\(NM\\) is one fifth of \\(OM\\).",
+              "work": "\\(\\overrightarrow{NM}=\\dfrac{1}{5}\\overrightarrow{OM}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"145.2\" y2=\"40.4\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,35.0 146.7,44.1 141.3,39.3\" fill=\"#16a34a\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"383.3\" y2=\"37.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"390.0,35.0 382.8,41.5 380.3,34.8\" fill=\"#2563eb\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"263.7\" y2=\"38.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,35.0 263.9,42.6 260.4,36.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"390.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"215.7\" y2=\"65.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"222.0,62.0 215.9,69.6 212.4,63.3\" fill=\"#1e293b\"/><line x1=\"222.0\" y1=\"62.0\" x2=\"263.7\" y2=\"38.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"270.0,35.0 263.9,42.6 260.4,36.3\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"390.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"222.0\" cy=\"62.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"270.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"392.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"14.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"236.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"72.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"225.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\overrightarrow{NM}=\\dfrac{1}{10}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is \\(ON\\); A and D subtract the vectors, which gives the direction of \\(AB\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Average of \\(a\\) and \\(b\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\overrightarrow{NM}=\\dfrac{4}{5}(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)",
+            "\\(\\overrightarrow{NM}=\\dfrac{2}{5}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)",
+            "\\(\\overrightarrow{NM}=\\dfrac{1}{10}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)",
+            "\\(\\overrightarrow{NM}=\\dfrac{1}{10}(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -5851,6 +5907,58 @@
           },
           "answer": "\\(OM\\cdot AB=\\dfrac{1}{2}\\left(|b|^2-|a|^2\\right)=0\\).",
           "manual": true
+        },
+        {
+          "id": "normanhurst2020-e1-q12c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "The diagram below shows \\(\\Delta OAB\\), where \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\).\n\nGiven that \\(\\theta\\) is the angle between vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\), show that the area of the triangle is \\(A=\\dfrac{1}{2}\\sqrt{\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}\\right)\\left(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}\\right)-\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\right)^2}\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"145.2\" y2=\"40.4\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,35.0 146.8,44.1 141.4,39.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"293.0\" y2=\"101.6\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,100.0 292.0,105.5 290.4,98.5\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"300.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"71.2,152.8 71.0,152.2 70.9,151.5 70.7,150.9 70.5,150.2 70.3,149.6 70.0,149.0 69.8,148.4 69.6,147.8 69.3,147.1 69.0,146.5 68.7,145.9 68.4,145.3 68.1,144.8 67.8,144.2 67.5,143.6 67.1,143.0 66.8,142.5 66.4,141.9 66.0,141.4 65.6,140.8 65.2,140.3 64.8,139.8 64.4,139.3 64.0,138.8 63.5,138.3 63.1,137.8 62.6,137.3 62.1,136.9 61.6,136.4 61.1,136.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"26.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"316.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"80.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"180.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"86.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "hint": "Start with \\(\\dfrac{1}{2}ab\\sin\\theta\\) and replace \\(\\sin\\theta\\).",
+          "steps": [
+            {
+              "explain": "Area of the triangle.",
+              "work": "\\(A=\\dfrac{1}{2}|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"145.2\" y2=\"40.4\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,35.0 146.8,44.1 141.4,39.4\" fill=\"#16a34a\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"293.0\" y2=\"101.6\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,100.0 292.0,105.5 290.4,98.5\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"300.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"71.2,152.8 71.0,152.2 70.9,151.5 70.7,150.9 70.5,150.2 70.3,149.6 70.0,149.0 69.8,148.4 69.6,147.8 69.3,147.1 69.0,146.5 68.7,145.9 68.4,145.3 68.1,144.8 67.8,144.2 67.5,143.6 67.1,143.0 66.8,142.5 66.4,141.9 66.0,141.4 65.6,140.8 65.2,140.3 64.8,139.8 64.4,139.3 64.0,138.8 63.5,138.3 63.1,137.8 62.6,137.3 62.1,136.9 61.6,136.4 61.1,136.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"171.8\" y2=\"129.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"171.8,129.6 169.6,119.8 159.8,122.1 162.1,131.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"200.9\" y=\"82.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|a| sin θ</text><text x=\"26.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"316.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"80.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"180.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"86.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Square.",
+              "work": "\\(A^2=\\dfrac{1}{4}|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2\\left(1-\\cos^2\\theta\\right)\\)"
+            },
+            {
+              "explain": "Use the dot product.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(A^2=\\dfrac{1}{4}\\left(|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2\\right)\\)"
+            },
+            {
+              "explain": "Use \\(|v|^2=v\\cdot v\\) and take the positive root.",
+              "work": "\\(A=\\dfrac{1}{2}\\sqrt{(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a})(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b})-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Use \\(\\sin^2\\theta+\\cos^2\\theta=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "\\(A=\\dfrac{1}{2}|a||b|\\sin\\theta\\) with \\(\\sin^2\\theta=1-\\cos^2\\theta\\).",
+          "manual": true
         }
       ]
     },
@@ -6738,6 +6846,117 @@
           ],
           "answer": 0,
           "solution": "\\(-\\dfrac{11}{10}(3\\mathbf{i}+\\mathbf{j})\\)"
+        },
+        {
+          "id": "normanhurst2020-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A force, described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\), moves a particle along the line \\(\\ell\\) from \\(A(-1,-1)\\) to \\(B(2,-3)\\).",
+          "parts": [
+            {
+              "id": "normanhurst2020-e1-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the unit vector that is in the direction of \\(\\overrightarrow{AB}\\).",
+              "hint": "Subtract, then divide by the length.",
+              "steps": [
+                {
+                  "explain": "Vector \\(AB\\).",
+                  "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Length.",
+                  "work": "\\(\\sqrt{9+4}=\\sqrt{13}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{1}{\\sqrt{13}}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others reverse the direction, forget the square root or add the points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "unit vector",
+                  "note": "Length \\(1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{\\sqrt{13}}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)",
+                "\\(\\dfrac{1}{\\sqrt{13}}\\begin{pmatrix}-3\\\\ 2\\end{pmatrix}\\)",
+                "\\(\\dfrac{1}{13}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)",
+                "\\(\\dfrac{1}{\\sqrt{17}}\\begin{pmatrix}1\\\\ -4\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2020-e1-q12bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the component of \\(\\underset{\\sim}{F}\\) in the direction of line \\(\\ell\\).",
+              "hint": "Project \\(F\\) onto \\(AB\\).",
+              "steps": [
+                {
+                  "explain": "Projection formula.",
+                  "work": "\\(\\dfrac{\\underset{\\sim}{F}\\cdot\\overrightarrow{AB}}{|\\overrightarrow{AB}|^2}\\,\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\((2)(3)+(5)(-2)=-4\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(-\\dfrac{4}{13}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have the wrong sign, project onto \\(F\\), or divide only by the length once."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "component of",
+                  "note": "Vector projection."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{4}{13}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)",
+                "\\(\\dfrac{4}{13}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)",
+                "\\(-\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+                "\\(-\\dfrac{4}{\\sqrt{13}}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     }

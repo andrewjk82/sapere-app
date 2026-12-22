@@ -3578,6 +3578,48 @@
             "school": "Moriah College",
             "number": "11a"
           }
+        },
+        {
+          "id": "normanhurst2020-e1-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\(x=\\alpha\\) is a double root of a polynomial \\(P(x)\\), show that \\(x=\\alpha\\) is also a root of \\(P'(x)\\).\nHint: Let \\(P(x)=(x-\\alpha)^2Q(x)\\)",
+          "hint": "Differentiate using the product rule.",
+          "steps": [
+            {
+              "explain": "Write \\(P\\) with the repeated factor.",
+              "work": "\\(P(x)=(x-\\alpha)^2Q(x)\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(P'(x)=2(x-\\alpha)Q(x)+(x-\\alpha)^2Q'(x)\\)"
+            },
+            {
+              "explain": "Substitute \\(x=\\alpha\\).",
+              "work": "\\(P'(\\alpha)=0+0=0\\)"
+            },
+            {
+              "explain": "So \\(\\alpha\\) is a root of \\(P'(x)\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "double root",
+              "note": "Factor \\((x-\\alpha)^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "\\(P'(x)=(x-\\alpha)\\left[2Q(x)+(x-\\alpha)Q'(x)\\right]\\), so \\(P'(\\alpha)=0\\).",
+          "manual": true
         }
       ]
     },
@@ -6411,6 +6453,57 @@
             "number": "6b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the polynomial \\(P(x)=x^3+x^2+cx-10\\). It is known that two of its zeros are equal in magnitude but opposite in sign.\n\nWhat is the value of \\(c\\)?",
+          "hint": "Let the zeros be \\(a,-a,b\\).",
+          "steps": [
+            {
+              "explain": "Sum of zeros.",
+              "work": "\\(a-a+b=-1\\ \\Rightarrow\\ b=-1\\)"
+            },
+            {
+              "explain": "Product of zeros.",
+              "work": "\\(-a^2b=10\\ \\Rightarrow\\ a^2=10\\)"
+            },
+            {
+              "explain": "Sum in pairs.",
+              "work": "\\(c=-a^2+ab-ab=-a^2\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(c=-10\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(10\\) has the sign wrong; the roots of \\(10\\) are the zeros, not \\(c\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "opposite in sign",
+              "note": "Zeros \\(a\\) and \\(-a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt{10}\\)",
+            "\\(10\\)",
+            "\\(-10\\)",
+            "\\(-\\sqrt{10}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

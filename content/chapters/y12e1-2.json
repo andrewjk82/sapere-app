@@ -1958,6 +1958,56 @@
           },
           "answer": "\\(n=1\\) gives \\(80\\); if \\(13\\times6^k+2=10M\\) then \\(13\\times6^{k+1}+2=10(6M-1)\\).",
           "manual": true
+        },
+        {
+          "id": "normanhurst2020-e1-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(3^{3n}+2^{n+2}\\) is a multiple of \\(5\\) for all positive integers \\(n\\).",
+          "hint": "Replace \\(3^{3k}\\) using the assumption.",
+          "steps": [
+            {
+              "explain": "Base case.",
+              "work": "\\(3^3+2^3=35=5\\times7\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assume.",
+              "work": "\\(3^{3k}+2^{k+2}=5M\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(3^{3k+3}+2^{k+3}=27\\times3^{3k}+2\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(=27\\left(5M-2^{k+2}\\right)+2\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=135M-25\\times2^{k+2}=5\\left(27M-5\\times2^{k+2}\\right)\\)"
+            },
+            {
+              "explain": "A multiple of \\(5\\), so true for all positive integers \\(n\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "multiple of \\(5\\)",
+              "note": "Factor out \\(5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\) gives \\(35\\); the step gives \\(5(27M-5\\times2^{k+2})\\).",
+          "manual": true
         }
       ]
     }

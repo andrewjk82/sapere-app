@@ -3530,6 +3530,173 @@
             "\\(4g\\) metres"
           ],
           "answer": 2
+        },
+        {
+          "id": "normanhurst2020-e1-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A basketball player aims to throw a basketball through a ring, the centre of which is at a horizontal distance of \\(4.5\\) m from the point of release of the ball and \\(3\\) m above floor level. The ball is released at a height of \\(1.75\\) m above floor level, at an angle of projection \\(\\alpha\\) to the horizontal and at a speed of \\(V\\) ms\\(^{-1}\\). Air resistance is assumed to be negligible.\n\nThe position vector of the centre of the ball at any time \\(t\\) seconds, for \\(t\\ge0\\), relative to the point of release is given by \\(\\underset{\\sim}{r}=\\begin{pmatrix}Vt\\cos\\alpha\\\\ Vt\\sin\\alpha-5t^2\\end{pmatrix}\\)\nDisplacement components are measured in metres. For the player’s first shot at goal, \\(V=7\\) ms\\(^{-1}\\) and \\(\\alpha=45^\\circ\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"230.0\" x2=\"450.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#1e293b\"><circle cx=\"78\" cy=\"128\" r=\"9\"/></g><line x1=\"78.0\" y1=\"137.0\" x2=\"80.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"175.0\" x2=\"70.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"175.0\" x2=\"92.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"144.0\" x2=\"95.0\" y2=\"123.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"95.0\" cy=\"121.5\" r=\"7\" fill=\"#fff\"/><circle cx=\"95.0\" cy=\"121.5\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"121.5\" x2=\"133.0\" y2=\"83.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"95.0\" y1=\"121.5\" x2=\"150.0\" y2=\"121.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"125.0,121.5 125.0,120.7 125.0,119.9 124.9,119.1 124.8,118.4 124.7,117.6 124.6,116.8 124.5,116.0 124.3,115.3 124.2,114.5 124.0,113.7 123.8,113.0 123.5,112.2 123.3,111.5 123.0,110.7 122.7,110.0 122.4,109.3 122.1,108.6 121.7,107.9 121.4,107.2 121.0,106.5 120.6,105.8 120.2,105.2 119.7,104.5 119.3,103.9 118.8,103.2 118.3,102.6 117.8,102.0 117.3,101.4 116.8,100.8 116.2,100.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"111.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><ellipse cx=\"374.0\" cy=\"44.0\" rx=\"18\" ry=\"6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"392.0\" y1=\"44.0\" x2=\"408.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"408.0,8.0 444.0,26.0 444.0,74.0 408.0,56.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"444.0\" y1=\"54.0\" x2=\"464.0\" y2=\"54.0\" stroke=\"#94a3b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"464.0\" y1=\"54.0\" x2=\"464.0\" y2=\"230.0\" stroke=\"#94a3b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"146.5\" x2=\"60.0\" y2=\"127.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,121.5 62.8,128.5 57.2,128.5\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,230.0 57.2,223.0 62.8,223.0\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"121.5\" x2=\"60.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"34.0\" y=\"179.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.75 m</text><line x1=\"374.0\" y1=\"64.0\" x2=\"374.0\" y2=\"53.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,48.0 376.8,55.0 371.2,55.0\" fill=\"#1e293b\"/><line x1=\"374.0\" y1=\"210.0\" x2=\"374.0\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,230.0 371.2,223.0 376.8,223.0\" fill=\"#1e293b\"/><line x1=\"374.0\" y1=\"52.0\" x2=\"374.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"398.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><line x1=\"115.0\" y1=\"244.0\" x2=\"100.6\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"95.0,244.0 102.0,241.2 102.0,246.8\" fill=\"#1e293b\"/><line x1=\"354.0\" y1=\"244.0\" x2=\"368.4\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,244.0 367.0,246.8 367.0,241.2\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"244.0\" x2=\"374.0\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"234.5\" y=\"260.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.5 m</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "normanhurst2020-e1-q12di",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the time, in seconds, taken for the ball to reach its maximum height. Give your answer in the form \\(\\dfrac{a\\sqrt b}{c}\\), where \\(a,b\\) and \\(c\\) are positive integers.",
+              "hint": "The vertical velocity is zero at the top.",
+              "steps": [
+                {
+                  "explain": "Differentiate the vertical position.",
+                  "work": "\\(\\dot y=7\\sin45^\\circ-10t=\\dfrac{7}{\\sqrt2}-10t\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(t=\\dfrac{7}{10\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Rationalise.",
+                  "work": "\\(t=\\dfrac{7\\sqrt2}{20}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These use the wrong acceleration or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "\\(\\dot y=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{7\\sqrt2}{20}\\)",
+                "\\(\\dfrac{7\\sqrt2}{10}\\)",
+                "\\(\\dfrac{7\\sqrt2}{40}\\)",
+                "\\(\\dfrac{7\\sqrt3}{20}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2020-e1-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the maximum height, in metres, above floor level, reached by the centre of the ball. Give your answer correct to two decimal places.",
+              "hint": "Add the release height.",
+              "steps": [
+                {
+                  "explain": "Height above release at that time.",
+                  "work": "\\(y=\\dfrac{7}{\\sqrt2}\\times\\dfrac{7\\sqrt2}{20}-5\\left(\\dfrac{7\\sqrt2}{20}\\right)^2=2.45-1.225=1.225\\)"
+                },
+                {
+                  "explain": "Add the release height.",
+                  "work": "\\(1.225+1.75=2.975\\approx2.98\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(1.23\\) forgets the release height; \\(2.45\\) is the horizontal distance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "above floor level",
+                  "note": "Add \\(1.75\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2.98\\)",
+                "\\(1.23\\)",
+                "\\(4.20\\)",
+                "\\(2.45\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2020-e1-q12diii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Find the distance between the centre of the ball and the centre of the ring when the ball reaches its maximum height. Give your answer in metres, correct to two decimal places.",
+              "hint": "Find the horizontal and vertical gaps, then use Pythagoras.",
+              "steps": [
+                {
+                  "explain": "Horizontal position.",
+                  "work": "\\(x=\\dfrac{7}{\\sqrt2}\\times\\dfrac{7\\sqrt2}{20}=2.45\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"230.0\" x2=\"450.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#1e293b\"><circle cx=\"78\" cy=\"128\" r=\"9\"/></g><line x1=\"78.0\" y1=\"137.0\" x2=\"80.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"175.0\" x2=\"70.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"175.0\" x2=\"92.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"144.0\" x2=\"95.0\" y2=\"123.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"95.0\" cy=\"121.5\" r=\"7\" fill=\"#fff\"/><circle cx=\"95.0\" cy=\"121.5\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"121.5\" x2=\"133.0\" y2=\"83.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"95.0\" y1=\"121.5\" x2=\"150.0\" y2=\"121.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"125.0,121.5 125.0,120.7 125.0,119.9 124.9,119.1 124.8,118.4 124.7,117.6 124.6,116.8 124.5,116.0 124.3,115.3 124.2,114.5 124.0,113.7 123.8,113.0 123.5,112.2 123.3,111.5 123.0,110.7 122.7,110.0 122.4,109.3 122.1,108.6 121.7,107.9 121.4,107.2 121.0,106.5 120.6,105.8 120.2,105.2 119.7,104.5 119.3,103.9 118.8,103.2 118.3,102.6 117.8,102.0 117.3,101.4 116.8,100.8 116.2,100.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"111.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><ellipse cx=\"374.0\" cy=\"44.0\" rx=\"18\" ry=\"6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"392.0\" y1=\"44.0\" x2=\"408.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"408.0,8.0 444.0,26.0 444.0,74.0 408.0,56.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"444.0\" y1=\"54.0\" x2=\"464.0\" y2=\"54.0\" stroke=\"#94a3b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"464.0\" y1=\"54.0\" x2=\"464.0\" y2=\"230.0\" stroke=\"#94a3b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"146.5\" x2=\"60.0\" y2=\"127.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,121.5 62.8,128.5 57.2,128.5\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,230.0 57.2,223.0 62.8,223.0\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"121.5\" x2=\"60.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"34.0\" y=\"179.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.75 m</text><line x1=\"374.0\" y1=\"64.0\" x2=\"374.0\" y2=\"53.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,48.0 376.8,55.0 371.2,55.0\" fill=\"#1e293b\"/><line x1=\"374.0\" y1=\"210.0\" x2=\"374.0\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,230.0 371.2,223.0 376.8,223.0\" fill=\"#1e293b\"/><line x1=\"374.0\" y1=\"52.0\" x2=\"374.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"398.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><line x1=\"115.0\" y1=\"244.0\" x2=\"100.6\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"95.0,244.0 102.0,241.2 102.0,246.8\" fill=\"#1e293b\"/><line x1=\"354.0\" y1=\"244.0\" x2=\"368.4\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,244.0 367.0,246.8 367.0,241.2\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"244.0\" x2=\"374.0\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"234.5\" y=\"260.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.5 m</text><polyline points=\"95.0,121.5 98.8,117.7 102.6,114.1 106.4,110.5 110.2,107.1 114.0,103.7 117.8,100.4 121.6,97.2 125.4,94.2 129.2,91.2 133.0,88.3 136.8,85.5 140.6,82.8 144.4,80.2 148.2,77.6 152.0,75.2 155.8,72.9 159.6,70.7 163.4,68.5 167.2,66.5 170.9,64.5 174.7,62.7 178.5,60.9 182.3,59.3 186.1,57.7 189.9,56.2 193.7,54.9 197.5,53.6 201.3,52.4 205.1,51.3 208.9,50.3 212.7,49.4 216.5,48.6 220.3,47.9 224.1,47.3 227.9,46.7 231.7,46.3 235.5,46.0 239.3,45.7 243.1,45.6 246.9,45.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"246.9\" cy=\"45.5\" r=\"6\" fill=\"#dc2626\"/><text x=\"240.9\" y=\"33.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max height</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Horizontal gap.",
+                  "work": "\\(4.5-2.45=2.05\\)"
+                },
+                {
+                  "explain": "Vertical gap.",
+                  "work": "\\(3-2.975=0.025\\)"
+                },
+                {
+                  "explain": "Pythagoras.",
+                  "work": "\\(d=\\sqrt{2.05^2+0.025^2}\\approx2.05\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"230.0\" x2=\"450.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#1e293b\"><circle cx=\"78\" cy=\"128\" r=\"9\"/></g><line x1=\"78.0\" y1=\"137.0\" x2=\"80.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"175.0\" x2=\"70.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"175.0\" x2=\"92.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"144.0\" x2=\"95.0\" y2=\"123.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"95.0\" cy=\"121.5\" r=\"7\" fill=\"#fff\"/><circle cx=\"95.0\" cy=\"121.5\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"121.5\" x2=\"133.0\" y2=\"83.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"95.0\" y1=\"121.5\" x2=\"150.0\" y2=\"121.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"125.0,121.5 125.0,120.7 125.0,119.9 124.9,119.1 124.8,118.4 124.7,117.6 124.6,116.8 124.5,116.0 124.3,115.3 124.2,114.5 124.0,113.7 123.8,113.0 123.5,112.2 123.3,111.5 123.0,110.7 122.7,110.0 122.4,109.3 122.1,108.6 121.7,107.9 121.4,107.2 121.0,106.5 120.6,105.8 120.2,105.2 119.7,104.5 119.3,103.9 118.8,103.2 118.3,102.6 117.8,102.0 117.3,101.4 116.8,100.8 116.2,100.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"111.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><ellipse cx=\"374.0\" cy=\"44.0\" rx=\"18\" ry=\"6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"392.0\" y1=\"44.0\" x2=\"408.0\" y2=\"44.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"408.0,8.0 444.0,26.0 444.0,74.0 408.0,56.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"444.0\" y1=\"54.0\" x2=\"464.0\" y2=\"54.0\" stroke=\"#94a3b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"464.0\" y1=\"54.0\" x2=\"464.0\" y2=\"230.0\" stroke=\"#94a3b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"146.5\" x2=\"60.0\" y2=\"127.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,121.5 62.8,128.5 57.2,128.5\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,230.0 57.2,223.0 62.8,223.0\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"121.5\" x2=\"60.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"34.0\" y=\"179.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.75 m</text><line x1=\"374.0\" y1=\"64.0\" x2=\"374.0\" y2=\"53.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,48.0 376.8,55.0 371.2,55.0\" fill=\"#1e293b\"/><line x1=\"374.0\" y1=\"210.0\" x2=\"374.0\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,230.0 371.2,223.0 376.8,223.0\" fill=\"#1e293b\"/><line x1=\"374.0\" y1=\"52.0\" x2=\"374.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"398.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><line x1=\"115.0\" y1=\"244.0\" x2=\"100.6\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"95.0,244.0 102.0,241.2 102.0,246.8\" fill=\"#1e293b\"/><line x1=\"354.0\" y1=\"244.0\" x2=\"368.4\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"374.0,244.0 367.0,246.8 367.0,241.2\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"244.0\" x2=\"374.0\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"234.5\" y=\"260.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.5 m</text><polyline points=\"95.0,121.5 98.8,117.7 102.6,114.1 106.4,110.5 110.2,107.1 114.0,103.7 117.8,100.4 121.6,97.2 125.4,94.2 129.2,91.2 133.0,88.3 136.8,85.5 140.6,82.8 144.4,80.2 148.2,77.6 152.0,75.2 155.8,72.9 159.6,70.7 163.4,68.5 167.2,66.5 170.9,64.5 174.7,62.7 178.5,60.9 182.3,59.3 186.1,57.7 189.9,56.2 193.7,54.9 197.5,53.6 201.3,52.4 205.1,51.3 208.9,50.3 212.7,49.4 216.5,48.6 220.3,47.9 224.1,47.3 227.9,46.7 231.7,46.3 235.5,46.0 239.3,45.7 243.1,45.6 246.9,45.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"246.9\" cy=\"45.5\" r=\"6\" fill=\"#dc2626\"/><text x=\"240.9\" y=\"33.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max height</text><line x1=\"246.9\" y1=\"45.5\" x2=\"374.0\" y2=\"44.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"310.4\" y=\"63.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><line x1=\"246.9\" y1=\"45.5\" x2=\"246.9\" y2=\"230.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"250.9\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These use only one gap or the wrong one."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance between",
+                  "note": "Both directions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "12diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2.05\\)",
+                "\\(2.45\\)",
+                "\\(2.08\\)",
+                "\\(0.03\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },

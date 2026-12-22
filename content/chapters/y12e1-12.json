@@ -4668,6 +4668,69 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-e1-q14a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use the substitution \\(u=1+\\sqrt x\\) to evaluate \\(\\displaystyle\\int_1^9\\dfrac{\\sqrt x+2}{\\sqrt x\\sqrt{1+\\sqrt x}}\\,dx\\), expressing the answer in the form \\(\\sqrt n\\) where \\(n\\) is a positive integer.",
+          "hint": "Change the limits and write everything in \\(u\\).",
+          "steps": [
+            {
+              "explain": "Substitution.",
+              "work": "\\(u=1+\\sqrt x,\\quad\\sqrt x=u-1,\\quad dx=2(u-1)\\,du\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=1:u=2,\\quad x=9:u=4\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_2^4\\dfrac{u+1}{(u-1)\\sqrt u}\\times2(u-1)\\,du\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2\\int_2^4\\left(u^{\\frac{1}{2}}+u^{-\\frac{1}{2}}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[\\dfrac{2}{3}u^{\\frac{3}{2}}+2u^{\\frac{1}{2}}\\right]_2^4\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{56}{3}-\\dfrac{20\\sqrt2}{3}\\)"
+            },
+            {
+              "explain": "Note: this exact value (about \\(9.24\\)) is not of the form \\(\\sqrt n\\) with \\(n\\) an integer, so that instruction in the paper is an error.",
+              "work": "\\(\\dfrac{56}{3}-\\dfrac{20\\sqrt2}{3}\\approx9.24\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These change a sign or lose the factor \\(2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits too."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{56}{3}-\\dfrac{20\\sqrt2}{3}\\)",
+            "\\(\\dfrac{56}{3}+\\dfrac{20\\sqrt2}{3}\\)",
+            "\\(\\dfrac{28}{3}-\\dfrac{10\\sqrt2}{3}\\)",
+            "\\(\\dfrac{32}{3}-\\dfrac{8\\sqrt2}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6889,6 +6952,53 @@
             "\\(\\dfrac{11}{24}\\)",
             "\\(\\dfrac{1}{24}\\)",
             "\\(\\dfrac{9}{64}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "normanhurst2020-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\cos3x\\,\\cos2x\\,dx\\)?",
+          "hint": "Change the product into a sum first.",
+          "steps": [
+            {
+              "explain": "Products to sums.",
+              "work": "\\(\\cos3x\\cos2x=\\dfrac{1}{2}\\left(\\cos5x+\\cos x\\right)\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(\\dfrac{1}{2}\\left(\\dfrac{\\sin5x}{5}+\\sin x\\right)+c\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{1}{10}\\sin5x+\\dfrac{1}{2}\\sin x+c\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C have not integrated to sines; D forgets to divide by \\(5\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{10}\\sin5x+\\dfrac{1}{2}\\sin x+c\\)",
+            "\\(\\dfrac{1}{2}(\\cos5x+\\cos x)+c\\)",
+            "\\(\\dfrac{1}{10}\\cos5x+\\dfrac{1}{2}\\cos x+c\\)",
+            "\\(\\dfrac{1}{2}(\\sin5x+\\sin x)+c\\)"
           ],
           "answer": 0
         }

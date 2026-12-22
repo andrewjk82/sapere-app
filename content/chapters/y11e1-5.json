@@ -268,6 +268,57 @@
             "\\(y=\\cos^{-1}\\left(\\dfrac{x+3}{2}\\right)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "normanhurst2020-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which one of the following transformations is **not** required to obtain \\(g(x)=-1+\\dfrac{1}{2}f(3-2x)\\) from \\(f(x)\\)?",
+          "hint": "Look at which signs are negative, and where they are.",
+          "steps": [
+            {
+              "explain": "Rewrite the inside.",
+              "work": "\\(3-2x=-2\\left(x-\\dfrac{3}{2}\\right)\\)"
+            },
+            {
+              "explain": "The negative inside reflects in the \\(y\\) axis, the \\(2\\) compresses horizontally, and the shift is a horizontal translation.",
+              "work": "\\(x\\to-2\\left(x-\\dfrac{3}{2}\\right)\\)"
+            },
+            {
+              "explain": "Outside: \\(\\dfrac{1}{2}\\) compresses vertically and \\(-1\\) translates down.",
+              "work": "\\(y=\\dfrac{1}{2}f(\\ldots)-1\\)"
+            },
+            {
+              "explain": "The multiplier of \\(f\\) is positive, so there is no reflection in the \\(x\\) axis.",
+              "work": "\\(\\dfrac{1}{2}>0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other three are all used."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "**not** required",
+              "note": "Check each transformation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "A reflection in the \\(y\\) axis",
+            "A reflection in the \\(x\\) axis",
+            "A translation parallel to the \\(x\\) axis",
+            "A compression in the \\(y\\) direction"
+          ],
+          "answer": 1
         }
       ]
     }

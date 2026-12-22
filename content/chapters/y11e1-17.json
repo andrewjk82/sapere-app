@@ -633,6 +633,57 @@
             "school": "Newcastle Grammar School",
             "number": "4"
           }
+        },
+        {
+          "id": "normanhurst2020-e1-q11g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the term independent of \\(x\\) in the expansion of \\(\\left(3x-\\dfrac{1}{2x^2}\\right)^9\\)",
+          "hint": "Write the general term and set the power of \\(x\\) to zero.",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\(\\dbinom{9}{k}(3x)^{9-k}\\left(-\\dfrac{1}{2x^2}\\right)^k\\)"
+            },
+            {
+              "explain": "Power of \\(x\\).",
+              "work": "\\(9-k-2k=9-3k=0\\ \\Rightarrow\\ k=3\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dbinom{9}{3}3^6\\left(-\\dfrac{1}{2}\\right)^3\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(84\\times729\\times\\left(-\\dfrac{1}{8}\\right)=-\\dfrac{15309}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These lose the sign or the binomial coefficient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of",
+              "note": "Power of \\(x\\) is \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "11g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{15309}{2}\\)",
+            "\\(\\dfrac{15309}{2}\\)",
+            "\\(-\\dfrac{5103}{2}\\)",
+            "\\(-\\dfrac{729}{8}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6076,6 +6127,69 @@
             "\\(770\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "normanhurst2020-e1-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The diagram below shows a shape made by \\(9\\) points.\n\nHow many combinations of \\(3\\) points are collinear?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"150.2\" x2=\"60.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"110.0\" y1=\"150.2\" x2=\"110.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"160.0\" y1=\"150.2\" x2=\"160.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"210.0\" y1=\"150.2\" x2=\"210.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"260.0\" y1=\"150.2\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"19.7\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"150.2\" x2=\"260.0\" y2=\"150.2\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"60.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "Find every line that holds at least three points.",
+          "steps": [
+            {
+              "explain": "The middle row has \\(5\\) points.",
+              "work": "\\(\\dbinom{5}{3}=10\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"150.2\" x2=\"60.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"110.0\" y1=\"150.2\" x2=\"110.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"160.0\" y1=\"150.2\" x2=\"160.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"210.0\" y1=\"150.2\" x2=\"210.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"260.0\" y1=\"150.2\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"19.7\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"150.2\" x2=\"260.0\" y2=\"150.2\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"60.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"60.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "The two outer columns have \\(3\\) points each.",
+              "work": "\\(1+1=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"150.2\" x2=\"60.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"110.0\" y1=\"150.2\" x2=\"110.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"160.0\" y1=\"150.2\" x2=\"160.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"210.0\" y1=\"150.2\" x2=\"210.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"260.0\" y1=\"150.2\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"19.7\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"150.2\" x2=\"260.0\" y2=\"150.2\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"60.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"60.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Two slanting lines each pass through two corners and the centre.",
+              "work": "\\(1+1=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"150.2\" x2=\"60.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"110.0\" y1=\"150.2\" x2=\"110.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"160.0\" y1=\"150.2\" x2=\"160.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"210.0\" y1=\"150.2\" x2=\"210.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"260.0\" y1=\"150.2\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"19.7\" x2=\"260.0\" y2=\"19.7\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"150.2\" x2=\"260.0\" y2=\"150.2\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 3\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"260.0\" y2=\"85.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"60.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"130.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"40.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"85.0\" r=\"6\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Total.",
+              "work": "\\(10+2+2=14\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(10\\) counts only the row; \\(12\\) misses the slanting lines."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "On one straight line."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(10\\)",
+            "\\(14\\)",
+            "\\(12\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -7253,6 +7367,53 @@
             "school": "Newcastle Grammar School",
             "number": "14b"
           }
+        },
+        {
+          "id": "normanhurst2020-e1-q11f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "At a soccer club a team of \\(13\\) players is to be chosen from a pool of \\(25\\) players consisting of \\(20\\) female players and \\(5\\) male players.\n\nWhat is the probability that the team will consist of only female players?",
+          "hint": "Count the all-female teams and all possible teams.",
+          "steps": [
+            {
+              "explain": "All possible teams.",
+              "work": "\\(\\dbinom{25}{13}=5200300\\)"
+            },
+            {
+              "explain": "All-female teams.",
+              "work": "\\(\\dbinom{20}{13}=77520\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{77520}{5200300}=\\dfrac{12}{805}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others treat the choice as a single draw or cancel wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "only female players",
+              "note": "Choose all \\(13\\) from \\(20\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{12}{805}\\)",
+            "\\(\\dfrac{13}{25}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{12}{161}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

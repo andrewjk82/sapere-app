@@ -57,6 +57,53 @@
               "note": "A limiting sum needs |r| = |1/x| < 1, so |x| > 1."
             }
           ]
+        },
+        {
+          "id": "normanhurst2020-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the limiting sum of the following geometric series?\n\\(1-\\cos(2x)+\\cos^2(2x)-\\cos^3(2x)+\\ldots\\)",
+          "hint": "Identify the common ratio, then use a double angle formula.",
+          "steps": [
+            {
+              "explain": "First term \\(1\\), common ratio \\(-\\cos2x\\).",
+              "work": "\\(S=\\dfrac{a}{1-r}=\\dfrac{1}{1+\\cos2x}\\)"
+            },
+            {
+              "explain": "Double angle.",
+              "work": "\\(1+\\cos2x=2\\cos^2x\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(S=\\dfrac{1}{2\\cos^2x}=\\dfrac{1}{2}\\sec^2x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses \\(1-\\cos2x\\); C and D are not reciprocals."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(\\dfrac{a}{1-r}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\sec^2x\\)",
+            "\\(\\dfrac{1}{2}\\operatorname{cosec}^2x\\)",
+            "\\(\\dfrac{1}{2}\\cos^2x\\)",
+            "\\(\\dfrac{1}{2}\\sin^2x\\)"
+          ],
+          "answer": 0
         }
       ]
     }
