@@ -47219,6 +47219,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2021-adv-b-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "An infinite geometric series has a first term of 12 and a limiting sum of 15. What is the common ratio?",
+          "hint": "Write the limiting sum formula with the numbers you are given, then solve for \\(r\\). Check that your answer satisfies \\(|r|<1\\).",
+          "steps": [
+            {
+              "explain": "The sum to infinity of a geometric series is \\(S_{\\infty}=\\dfrac{a}{1-r}\\), valid when \\(|r|<1\\).",
+              "work": "\\(a=12,\\qquad S_{\\infty}=15\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(15=\\dfrac{12}{1-r}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(1-r\\).",
+              "work": "\\(15(1-r)=12\\)\n\\(15-15r=12\\)"
+            },
+            {
+              "explain": "Solve for \\(r\\).",
+              "work": "\\(-15r=12-15=-3\\)\n\\(r=\\dfrac{-3}{-15}=\\dfrac{1}{5}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{1}{5}\\) lies between \\(-1\\) and \\(1\\), and the sum is \\(12\\div\\dfrac{4}{5}=12\\times\\dfrac{5}{4}=15\\) ✔",
+              "work": "\\(1-\\dfrac{1}{5}=\\dfrac{4}{5}\\)\n\\(S_{\\infty}=12\\div\\dfrac{4}{5}=15\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(\\dfrac{4}{5}\\) is \\(1-r\\): it is the denominator, not \\(r\\).\n\\(-\\dfrac{1}{5}\\): a sign error when dividing by \\(-15\\).\n\\(\\dfrac{5}{4}\\) is larger than 1, so the series would not converge."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "common ratio",
+              "note": "Limiting sum: \\(S_{\\infty}=\\dfrac{a}{1-r}\\) with \\(|r|<1\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(-\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{5}{4}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{1}{5}\\)",
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
+            "school": "Saint Ignatius College Riverview",
+            "number": "b-q1"
+          }
         }
       ]
     },

@@ -16412,6 +16412,204 @@
             "school": "Ravenswood",
             "number": "3"
           }
+        },
+        {
+          "id": "riverview2021-adv-e-q1",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Alison decides to start saving for a deposit for a new apartment by investing \\(\\$1000\\) into a bank account at the start of every month. Interest is paid at a rate of 3% per annum compounded monthly.",
+          "parts": [
+            {
+              "id": "riverview2021-adv-e-q1-i",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Show that the amount in \\(A_{n}\\) in the account after \\(n\\) months is: \\(A_{n}=401000\\left(1.0025^{n}-1\\right)\\).",
+              "hint": "The monthly rate is \\(\\dfrac{3\\%}{12}=0.25\\%\\). Each deposit earns interest for a different number of months: the first deposit for \\(n\\) months, the last for just 1. Add them up as a geometric series.",
+              "steps": [
+                {
+                  "explain": "Monthly interest rate: \\(3\\%\\) per year, compounded 12 times a year.",
+                  "work": "\\(\\dfrac{3}{12}\\%=0.25\\%=0.0025\\)\n\\(\\text{growth factor}=1.0025\\)"
+                },
+                {
+                  "explain": "Deposits are made at the START of each month, so the first deposit earns interest for all \\(n\\) months, the second for \\(n-1\\), …, the last for 1 month.",
+                  "work": "\\(1000(1.0025)^{n},\\ 1000(1.0025)^{n-1},\\ \\ldots,\\ 1000(1.0025)^{1}\\)"
+                },
+                {
+                  "explain": "Add them, writing the smallest power first.",
+                  "work": "\\(A_{n}=1000(1.0025)+1000(1.0025)^{2}+\\cdots+1000(1.0025)^{n}\\)"
+                },
+                {
+                  "explain": "This is a geometric series with first term \\(a=1000(1.0025)\\), common ratio \\(r=1.0025\\) and \\(n\\) terms. Use \\(S_{n}=\\dfrac{a\\left(r^{n}-1\\right)}{r-1}\\).",
+                  "work": "\\(A_{n}=\\dfrac{1000(1.0025)\\left(1.0025^{n}-1\\right)}{1.0025-1}\\)"
+                },
+                {
+                  "explain": "Simplify the constant.",
+                  "work": "\\(\\dfrac{1000\\times1.0025}{0.0025}=\\dfrac{1002.5}{0.0025}=401000\\)\n\\(A_{n}=401000\\left(1.0025^{n}-1\\right)\\)  ✔"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Deposits at the START of each month: terms \\(1000(1.0025)^{k}\\) form a geometric series."
+                }
+              ],
+              "answer": "Total \\(A_{n}=1000(1.0025)+1000(1.0025)^{2}+\\cdots+1000(1.0025)^{n}\\) is a geometric series with \\(a=1000(1.0025)\\), \\(r=1.0025\\), giving \\(A_{n}=401000\\left(1.0025^{n}-1\\right)\\).",
+              "solution": "Total \\(A_{n}=1000(1.0025)+1000(1.0025)^{2}+\\cdots+1000(1.0025)^{n}\\) is a geometric series with \\(a=1000(1.0025)\\), \\(r=1.0025\\), giving \\(A_{n}=401000\\left(1.0025^{n}-1\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2021-adv-e-q1-ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Calculate the amount in the account at the end of 12 months. Give your answer to the nearest dollar.",
+              "hint": "Substitute \\(n=12\\) into the formula from part (i) and round to the nearest dollar.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(n=12\\).",
+                  "work": "\\(A_{12}=401000\\left(1.0025^{12}-1\\right)\\)"
+                },
+                {
+                  "explain": "Calculate the power first: \\(1.0025^{12}\\approx1.030416\\).",
+                  "work": "\\(A_{12}=401000\\times0.030416\\)"
+                },
+                {
+                  "explain": "Multiply and round to the nearest dollar.",
+                  "work": "\\(A_{12}\\approx12\\,196.80\\approx\\$12\\,197\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"225.0\" x2=\"461.2\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"466.8,225.0 459.8,227.8 459.8,222.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"231.0\" x2=\"70.0\" y2=\"19.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,13.8 72.8,20.8 67.2,20.8\" fill=\"#475569\"/><text x=\"462.8\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"81.0\" y=\"22.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><line x1=\"132.0\" y1=\"222.0\" x2=\"132.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"194.0\" y1=\"222.0\" x2=\"194.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"256.0\" y1=\"222.0\" x2=\"256.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"256.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"318.0\" y1=\"222.0\" x2=\"318.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"380.0\" y1=\"222.0\" x2=\"380.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"442.0\" y1=\"222.0\" x2=\"442.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"442.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"67.0\" y1=\"159.0\" x2=\"73.0\" y2=\"159.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"163.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 000</text><line x1=\"67.0\" y1=\"93.0\" x2=\"73.0\" y2=\"93.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"97.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 000</text><line x1=\"67.0\" y1=\"27.0\" x2=\"73.0\" y2=\"27.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"31.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 000</text><polyline points=\"70.0,225.0 71.9,224.0 73.7,223.0 75.6,222.0 77.4,221.0 79.3,220.0 81.2,219.0 83.0,218.0 84.9,217.0 86.7,216.0 88.6,215.1 90.5,214.1 92.3,213.1 94.2,212.1 96.0,211.0 97.9,210.0 99.8,209.0 101.6,208.0 103.5,207.0 105.3,206.0 107.2,205.0 109.1,204.0 110.9,203.0 112.8,202.0 114.6,201.0 116.5,200.0 118.4,199.0 120.2,198.0 122.1,197.0 123.9,195.9 125.8,194.9 127.7,193.9 129.5,192.9 131.4,191.9 133.2,190.9 135.1,189.8 137.0,188.8 138.8,187.8 140.7,186.8 142.5,185.8 144.4,184.8 146.3,183.7 148.1,182.7 150.0,181.7 151.8,180.7 153.7,179.6 155.6,178.6 157.4,177.6 159.3,176.6 161.1,175.5 163.0,174.5 164.9,173.5 166.7,172.4 168.6,171.4 170.4,170.4 172.3,169.3 174.2,168.3 176.0,167.3 177.9,166.2 179.7,165.2 181.6,164.2 183.5,163.1 185.3,162.1 187.2,161.1 189.0,160.0 190.9,159.0 192.8,157.9 194.6,156.9 196.5,155.8 198.3,154.8 200.2,153.8 202.1,152.7 203.9,151.7 205.8,150.6 207.6,149.6 209.5,148.5 211.4,147.5 213.2,146.4 215.1,145.4 216.9,144.3 218.8,143.3 220.7,142.2 222.5,141.2 224.4,140.1 226.2,139.1 228.1,138.0 230.0,136.9 231.8,135.9 233.7,134.8 235.5,133.8 237.4,132.7 239.3,131.7 241.1,130.6 243.0,129.5 244.8,128.5 246.7,127.4 248.6,126.3 250.4,125.3 252.3,124.2 254.1,123.1 256.0,122.1 257.9,121.0 259.7,119.9 261.6,118.9 263.4,117.8 265.3,116.7 267.2,115.6 269.0,114.6 270.9,113.5 272.7,112.4 274.6,111.3 276.5,110.3 278.3,109.2 280.2,108.1 282.0,107.0 283.9,106.0 285.8,104.9 287.6,103.8 289.5,102.7 291.3,101.6 293.2,100.5 295.1,99.5 296.9,98.4 298.8,97.3 300.6,96.2 302.5,95.1 304.4,94.0 306.2,92.9 308.1,91.8 309.9,90.7 311.8,89.7 313.7,88.6 315.5,87.5 317.4,86.4 319.2,85.3 321.1,84.2 323.0,83.1 324.8,82.0 326.7,80.9 328.5,79.8 330.4,78.7 332.3,77.6 334.1,76.5 336.0,75.4 337.8,74.3 339.7,73.2 341.6,72.1 343.4,71.0 345.3,69.9 347.1,68.7 349.0,67.6 350.9,66.5 352.7,65.4 354.6,64.3 356.4,63.2 358.3,62.1 360.2,61.0 362.0,59.9 363.9,58.7 365.7,57.6 367.6,56.5 369.5,55.4 371.3,54.3 373.2,53.2 375.0,52.0 376.9,50.9 378.8,49.8 380.6,48.7 382.5,47.5 384.3,46.4 386.2,45.3 388.1,44.2 389.9,43.0 391.8,41.9 393.6,40.8 395.5,39.7 397.4,38.5 399.2,37.4 401.1,36.3 402.9,35.1 404.8,34.0 406.7,32.9 408.5,31.7 410.4,30.6 412.2,29.4 414.1,28.3 416.0,27.2 417.8,26.0 419.7,24.9 421.5,23.7 423.4,22.6 425.3,21.5 427.1,20.3 429.0,19.2 430.8,18.0 432.7,16.9 434.6,15.7 436.4,14.6 438.3,13.4 440.1,12.3 442.0,11.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"144.4\" y1=\"225.0\" x2=\"144.4\" y2=\"184.8\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"184.8\" x2=\"144.4\" y2=\"184.8\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"144.4\" cy=\"184.8\" r=\"5.5\" fill=\"#d97706\"/><text x=\"156.4\" y=\"206.8\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(12, 12 197)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\$12\\,000\\) ignores the interest (12 × \\(\\$1000\\)).\n\\(\\$12\\,166\\) treats the deposits as made at the END of each month (one month less interest).\n\\(\\$413\\,197\\) forgets to subtract 1 inside the bracket."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "end of 12 months",
+                  "note": "Substitute \\(n=12\\) into \\(A_{n}\\) and round to the nearest dollar."
+                }
+              ],
+              "options": [
+                "\\(\\$12\\,000\\)",
+                "\\(\\$12\\,166\\)",
+                "\\(\\$12\\,197\\)",
+                "\\(\\$413\\,197\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\$12\\,197\\)"
+            },
+            {
+              "id": "riverview2021-adv-e-q1-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Determine how many deposits in total Alison will have made when her account first exceeds \\(\\$60\\,000\\).",
+              "hint": "Solve \\(401000\\left(1.0025^{n}-1\\right)>60000\\) for \\(n\\) using logarithms. \\(n\\) is a whole number of deposits, so round UP.",
+              "steps": [
+                {
+                  "explain": "Set up the inequality using the formula from part (i).",
+                  "work": "\\(401000\\left(1.0025^{n}-1\\right)>60000\\)"
+                },
+                {
+                  "explain": "Divide by 401 000 and add 1.",
+                  "work": "\\(1.0025^{n}-1>\\dfrac{60000}{401000}\\approx0.149626\\)\n\\(1.0025^{n}>1.149626\\)"
+                },
+                {
+                  "explain": "Take logs of both sides (the logarithm of a power is the power times the logarithm).",
+                  "work": "\\(n\\ln1.0025>\\ln1.149626\\)\n\\(n>\\dfrac{\\ln1.149626}{\\ln1.0025}\\approx55.84\\)"
+                },
+                {
+                  "explain": "The account must EXCEED \\(\\$60\\,000\\) and \\(n\\) is a whole number, so round up.",
+                  "work": "\\(n=56\\)"
+                },
+                {
+                  "explain": "Check: \\(n=55\\) gives \\(401000(1.0025^{55}-1)\\approx\\$59\\,029\\) (below) and \\(n=56\\) gives \\(\\approx\\$60\\,179\\) (above).",
+                  "work": "\\(A_{55}\\approx59\\,029<60\\,000<60\\,179\\approx A_{56}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"225.0\" x2=\"461.2\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"466.8,225.0 459.8,227.8 459.8,222.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"231.0\" x2=\"70.0\" y2=\"19.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,13.8 72.8,20.8 67.2,20.8\" fill=\"#475569\"/><text x=\"462.8\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"81.0\" y=\"22.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><line x1=\"132.0\" y1=\"222.0\" x2=\"132.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"194.0\" y1=\"222.0\" x2=\"194.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"256.0\" y1=\"222.0\" x2=\"256.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"256.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"318.0\" y1=\"222.0\" x2=\"318.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"380.0\" y1=\"222.0\" x2=\"380.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"442.0\" y1=\"222.0\" x2=\"442.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"442.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"67.0\" y1=\"159.0\" x2=\"73.0\" y2=\"159.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"163.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 000</text><line x1=\"67.0\" y1=\"93.0\" x2=\"73.0\" y2=\"93.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"97.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 000</text><line x1=\"67.0\" y1=\"27.0\" x2=\"73.0\" y2=\"27.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"31.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 000</text><polyline points=\"70.0,225.0 71.9,224.0 73.7,223.0 75.6,222.0 77.4,221.0 79.3,220.0 81.2,219.0 83.0,218.0 84.9,217.0 86.7,216.0 88.6,215.1 90.5,214.1 92.3,213.1 94.2,212.1 96.0,211.0 97.9,210.0 99.8,209.0 101.6,208.0 103.5,207.0 105.3,206.0 107.2,205.0 109.1,204.0 110.9,203.0 112.8,202.0 114.6,201.0 116.5,200.0 118.4,199.0 120.2,198.0 122.1,197.0 123.9,195.9 125.8,194.9 127.7,193.9 129.5,192.9 131.4,191.9 133.2,190.9 135.1,189.8 137.0,188.8 138.8,187.8 140.7,186.8 142.5,185.8 144.4,184.8 146.3,183.7 148.1,182.7 150.0,181.7 151.8,180.7 153.7,179.6 155.6,178.6 157.4,177.6 159.3,176.6 161.1,175.5 163.0,174.5 164.9,173.5 166.7,172.4 168.6,171.4 170.4,170.4 172.3,169.3 174.2,168.3 176.0,167.3 177.9,166.2 179.7,165.2 181.6,164.2 183.5,163.1 185.3,162.1 187.2,161.1 189.0,160.0 190.9,159.0 192.8,157.9 194.6,156.9 196.5,155.8 198.3,154.8 200.2,153.8 202.1,152.7 203.9,151.7 205.8,150.6 207.6,149.6 209.5,148.5 211.4,147.5 213.2,146.4 215.1,145.4 216.9,144.3 218.8,143.3 220.7,142.2 222.5,141.2 224.4,140.1 226.2,139.1 228.1,138.0 230.0,136.9 231.8,135.9 233.7,134.8 235.5,133.8 237.4,132.7 239.3,131.7 241.1,130.6 243.0,129.5 244.8,128.5 246.7,127.4 248.6,126.3 250.4,125.3 252.3,124.2 254.1,123.1 256.0,122.1 257.9,121.0 259.7,119.9 261.6,118.9 263.4,117.8 265.3,116.7 267.2,115.6 269.0,114.6 270.9,113.5 272.7,112.4 274.6,111.3 276.5,110.3 278.3,109.2 280.2,108.1 282.0,107.0 283.9,106.0 285.8,104.9 287.6,103.8 289.5,102.7 291.3,101.6 293.2,100.5 295.1,99.5 296.9,98.4 298.8,97.3 300.6,96.2 302.5,95.1 304.4,94.0 306.2,92.9 308.1,91.8 309.9,90.7 311.8,89.7 313.7,88.6 315.5,87.5 317.4,86.4 319.2,85.3 321.1,84.2 323.0,83.1 324.8,82.0 326.7,80.9 328.5,79.8 330.4,78.7 332.3,77.6 334.1,76.5 336.0,75.4 337.8,74.3 339.7,73.2 341.6,72.1 343.4,71.0 345.3,69.9 347.1,68.7 349.0,67.6 350.9,66.5 352.7,65.4 354.6,64.3 356.4,63.2 358.3,62.1 360.2,61.0 362.0,59.9 363.9,58.7 365.7,57.6 367.6,56.5 369.5,55.4 371.3,54.3 373.2,53.2 375.0,52.0 376.9,50.9 378.8,49.8 380.6,48.7 382.5,47.5 384.3,46.4 386.2,45.3 388.1,44.2 389.9,43.0 391.8,41.9 393.6,40.8 395.5,39.7 397.4,38.5 399.2,37.4 401.1,36.3 402.9,35.1 404.8,34.0 406.7,32.9 408.5,31.7 410.4,30.6 412.2,29.4 414.1,28.3 416.0,27.2 417.8,26.0 419.7,24.9 421.5,23.7 423.4,22.6 425.3,21.5 427.1,20.3 429.0,19.2 430.8,18.0 432.7,16.9 434.6,15.7 436.4,14.6 438.3,13.4 440.1,12.3 442.0,11.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"27.0\" x2=\"442.0\" y2=\"27.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"416.2\" y1=\"225.0\" x2=\"416.2\" y2=\"27.0\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"416.2\" cy=\"27.0\" r=\"5.5\" fill=\"#d97706\"/><text x=\"410.2\" y=\"19.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n ≈ 55.8</text><text x=\"82.4\" y=\"45.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 000</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(55\\) is \\(55.84\\) rounded down: that balance is still below \\(\\$60\\,000\\).\n\\(57\\): the account already exceeds \\(\\$60\\,000\\) at 56 deposits.\n\\(60\\) is 5 years × 12 and has no connection with the inequality."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "how many deposits",
+                  "note": "Solve \\(A_{n}>60000\\) with logs and round UP to a whole number of deposits."
+                }
+              ],
+              "options": [
+                "56",
+                "55",
+                "57",
+                "60"
+              ],
+              "answer": 0,
+              "solution": "56"
+            },
+            {
+              "id": "riverview2021-adv-e-q1-iv",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "After twelve months Alison changes her contributions to \\(\\$1500\\) per month. Determine if Alison will have saved \\(\\$60\\,000\\) by the end of the third year. Justify your answer.",
+              "hint": "Split the three years into two parts: (1) the first-year balance keeps growing for 24 more months; (2) the new \\(\\$1500\\) deposits form a new geometric series over 24 months. Add the two.",
+              "steps": [
+                {
+                  "explain": "After 12 months Alison has \\(\\$12\\,196.80\\). That money keeps earning interest for the remaining 24 months of the 3 years.",
+                  "work": "\\(12\\,196.80\\times1.0025^{24}\\approx\\$12\\,950.04\\)"
+                },
+                {
+                  "explain": "From month 13 she deposits \\(\\$1500\\) at the start of each month for 24 months: a geometric series with first term \\(1500(1.0025)\\), ratio \\(1.0025\\) and 24 terms.",
+                  "work": "\\(\\dfrac{1500(1.0025)\\left(1.0025^{24}-1\\right)}{0.0025}\\approx\\$37\\,146.86\\)"
+                },
+                {
+                  "explain": "Add the two parts.",
+                  "work": "\\(12\\,950.04+37\\,146.86=\\$50\\,096.90\\approx\\$50\\,097\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"225.0\" x2=\"442.4\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"448.0,225.0 441.0,227.8 441.0,222.2\" fill=\"#475569\"/><line x1=\"70.0\" y1=\"231.0\" x2=\"70.0\" y2=\"19.4\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,13.8 72.8,20.8 67.2,20.8\" fill=\"#475569\"/><text x=\"444.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"81.0\" y=\"22.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><line x1=\"178.0\" y1=\"222.0\" x2=\"178.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"178.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"286.0\" y1=\"222.0\" x2=\"286.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"286.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><line x1=\"394.0\" y1=\"222.0\" x2=\"394.0\" y2=\"228.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">36</text><line x1=\"67.0\" y1=\"159.0\" x2=\"73.0\" y2=\"159.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"163.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 000</text><line x1=\"67.0\" y1=\"93.0\" x2=\"73.0\" y2=\"93.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"97.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 000</text><line x1=\"67.0\" y1=\"27.0\" x2=\"73.0\" y2=\"27.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"31.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 000</text><line x1=\"70.0\" y1=\"27.0\" x2=\"430.0\" y2=\"27.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"142.0\" y=\"19.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">target 60 000</text><polyline points=\"70.0,225.0 71.8,224.3 73.6,223.7 75.4,223.0 77.2,222.4 79.0,221.7 80.8,221.0 82.6,220.4 84.4,219.7 86.2,219.0 88.0,218.4 89.8,217.7 91.6,217.0 93.4,216.4 95.2,215.7 97.0,215.1 98.8,214.4 100.6,213.7 102.4,213.1 104.2,212.4 106.0,211.7 107.8,211.0 109.6,210.4 111.4,209.7 113.2,209.0 115.0,208.4 116.8,207.7 118.6,207.0 120.4,206.4 122.2,205.7 124.0,205.0 125.8,204.4 127.6,203.7 129.4,203.0 131.2,202.3 133.0,201.7 134.8,201.0 136.6,200.3 138.4,199.6 140.2,199.0 142.0,198.3 143.8,197.6 145.6,197.0 147.4,196.3 149.2,195.6 151.0,194.9 152.8,194.3 154.6,193.6 156.4,192.9 158.2,192.2 160.0,191.5 161.8,190.9 163.6,190.2 165.4,189.5 167.2,188.8 169.0,188.2 170.8,187.5 172.6,186.8 174.4,186.1 176.2,185.4 178.0,184.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"178.0,184.8 179.8,183.7 181.6,182.7 183.4,181.7 185.2,180.7 187.0,179.7 188.8,178.7 190.6,177.7 192.4,176.6 194.2,175.6 196.0,174.6 197.8,173.6 199.6,172.6 201.4,171.6 203.2,170.5 205.0,169.5 206.8,168.5 208.6,167.5 210.4,166.5 212.2,165.4 214.0,164.4 215.8,163.4 217.6,162.4 219.4,161.4 221.2,160.3 223.0,159.3 224.8,158.3 226.6,157.3 228.4,156.2 230.2,155.2 232.0,154.2 233.8,153.2 235.6,152.1 237.4,151.1 239.2,150.1 241.0,149.0 242.8,148.0 244.6,147.0 246.4,146.0 248.2,144.9 250.0,143.9 251.8,142.9 253.6,141.8 255.4,140.8 257.2,139.8 259.0,138.7 260.8,137.7 262.6,136.7 264.4,135.6 266.2,134.6 268.0,133.5 269.8,132.5 271.6,131.5 273.4,130.4 275.2,129.4 277.0,128.4 278.8,127.3 280.6,126.3 282.4,125.2 284.2,124.2 286.0,123.2 287.8,122.1 289.6,121.1 291.4,120.0 293.2,119.0 295.0,117.9 296.8,116.9 298.6,115.8 300.4,114.8 302.2,113.8 304.0,112.7 305.8,111.7 307.6,110.6 309.4,109.6 311.2,108.5 313.0,107.5 314.8,106.4 316.6,105.4 318.4,104.3 320.2,103.3 322.0,102.2 323.8,101.2 325.6,100.1 327.4,99.0 329.2,98.0 331.0,96.9 332.8,95.9 334.6,94.8 336.4,93.8 338.2,92.7 340.0,91.7 341.8,90.6 343.6,89.5 345.4,88.5 347.2,87.4 349.0,86.4 350.8,85.3 352.6,84.2 354.4,83.2 356.2,82.1 358.0,81.0 359.8,80.0 361.6,78.9 363.4,77.9 365.2,76.8 367.0,75.7 368.8,74.7 370.6,73.6 372.4,72.5 374.2,71.5 376.0,70.4 377.8,69.3 379.6,68.3 381.4,67.2 383.2,66.1 385.0,65.0 386.8,64.0 388.6,62.9 390.4,61.8 392.2,60.8 394.0,59.7\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"178.0\" cy=\"184.8\" r=\"5\" fill=\"#d97706\"/><circle cx=\"394.0\" cy=\"59.7\" r=\"6\" fill=\"#d97706\"/><text x=\"186.0\" y=\"208.8\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(12, 12 197)</text><text x=\"386.0\" y=\"47.7\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(36, 50 097)</text><text x=\"439.0\" y=\"195.3\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">$1500 deposits from month 13</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Compare with the target: \\(\\$50\\,097<\\$60\\,000\\), so Alison will NOT have saved \\(\\$60\\,000\\) by the end of the third year (she is about \\(\\$9\\,903\\) short).",
+                  "work": "\\(60\\,000-50\\,097=9\\,903\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\$60\\,179\\) is the balance after 56 months with \\(\\$1000\\) deposits (part iii).\n\\(\\$37\\,147\\) leaves out the first year's money growing.\n\\(\\$12\\,950\\) counts only the first-year money with interest and forgets the new deposits."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Justify",
+                  "note": "Add: (first-year balance grown 24 months) + (new \\(\\$1500\\) annuity over 24 months)."
+                }
+              ],
+              "options": [
+                "Yes: the balance is about \\(\\$60\\,179\\)",
+                "No: the balance is about \\(\\$37\\,147\\)",
+                "No: the balance is about \\(\\$12\\,950\\)",
+                "No: the balance is about \\(\\$50\\,097\\), which is less than \\(\\$60\\,000\\)"
+              ],
+              "answer": 3,
+              "solution": "No: the balance is about \\(\\$50\\,097\\), which is less than \\(\\$60\\,000\\)"
+            }
+          ],
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
+            "school": "Saint Ignatius College Riverview",
+            "number": "e-q1"
+          }
         }
       ]
     },

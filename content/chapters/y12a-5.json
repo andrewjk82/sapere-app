@@ -7857,6 +7857,52 @@
             "origin": "teacher",
             "part": "d"
           }
+        },
+        {
+          "id": "riverview2021-adv-a-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Differentiate \\(y=\\dfrac{\\ln\\left(x^{3}\\right)}{2}\\) with respect to \\(x\\).",
+          "hint": "Before differentiating, use a log law to bring the power 3 in front of the logarithm. The expression becomes much simpler.",
+          "steps": [
+            {
+              "explain": "Use the log law \\(\\ln a^{n}=n\\ln a\\) to simplify first.",
+              "work": "\\(y=\\dfrac{\\ln x^{3}}{2}=\\dfrac{3\\ln x}{2}=\\dfrac{3}{2}\\ln x\\)"
+            },
+            {
+              "explain": "Differentiate: \\(\\dfrac{d}{dx}\\ln x=\\dfrac{1}{x}\\) and the constant \\(\\dfrac{3}{2}\\) stays.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{3}{2}\\times\\dfrac{1}{x}\\)\n\\(=\\dfrac{3}{2x}\\)"
+            },
+            {
+              "explain": "Check the alternative: the chain rule on \\(\\ln x^{3}\\) gives \\(\\dfrac{3x^{2}}{x^{3}}=\\dfrac{3}{x}\\), and dividing by 2 gives \\(\\dfrac{3}{2x}\\) as well.",
+              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{3x^{2}}{x^{3}}=\\dfrac{3}{2x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is \\(\\dfrac{3}{4x}\\): the factor \\(\\dfrac{1}{2}\\) was applied twice.\nC is \\(\\dfrac{1}{2x^{3}}\\), differentiating only the argument \\(x^3\\) incorrectly.\nD is \\(\\dfrac{3}{x}\\): the division by 2 was forgotten."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Use \\(\\ln x^{3}=3\\ln x\\) first, then \\(\\dfrac{d}{dx}\\ln x=\\dfrac{1}{x}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{3}{2x}\\)",
+            "\\(\\dfrac{3}{4x}\\)",
+            "\\(\\dfrac{1}{2x^{3}}\\)",
+            "\\(\\dfrac{3}{x}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(\\dfrac{3}{2x}\\)",
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
+            "school": "Saint Ignatius College Riverview",
+            "number": "a-q2"
+          }
         }
       ]
     },

@@ -17617,6 +17617,53 @@
             "marks": 3,
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2021-adv-a-q5",
+          "type": "review",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The function \\(y=f(x)\\) is continuous for all values of \\(x\\).\nThe following is known of the function's properties.\n• \\(x>-2,\\ f'(x)<0,\\ f''(x)<0\\)\n• \\(x<-2,\\ f'(x)<0,\\ f''(x)>0\\)\n• \\(f(-2)=f'(-2)=f''(-2)=0\\)\nSketch the graph of \\(y=f(x)\\), labelling any \\(x\\)-intercepts in your own booklet.",
+          "hint": "Translate each condition into words: \\(f'\\) tells you increasing or decreasing; \\(f''\\) tells you concave up or down. Then look at what happens exactly at \\(x=-2\\).",
+          "steps": [
+            {
+              "explain": "Read the sign of \\(f'\\): it is negative on both sides of \\(x=-2\\), so the function is DECREASING on both sides.",
+              "work": "\\(x<-2:\\ f'(x)<0\\ \\Rightarrow\\ \\text{decreasing}\\)\n\\(x>-2:\\ f'(x)<0\\ \\Rightarrow\\ \\text{decreasing}\\)"
+            },
+            {
+              "explain": "Read the sign of \\(f''\\): positive for \\(x<-2\\) (concave up, like a cup) and negative for \\(x>-2\\) (concave down, like a cap). The concavity CHANGES at \\(x=-2\\), so \\(x=-2\\) is a point of inflexion.",
+              "work": "\\(x<-2:\\ f''(x)>0\\ \\Rightarrow\\ \\text{concave up}\\)\n\\(x>-2:\\ f''(x)<0\\ \\Rightarrow\\ \\text{concave down}\\)"
+            },
+            {
+              "explain": "Use the point conditions: \\(f(-2)=0\\) means the curve passes through \\((-2,0)\\), which is the \\(x\\)-intercept. \\(f'(-2)=0\\) means the tangent there is horizontal. Together: a horizontal point of inflexion on the \\(x\\)-axis.",
+              "work": "\\((-2,0)\\ \\text{is the only}\\ x\\text{-intercept; tangent horizontal}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"150.0\" x2=\"344.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,150.0 343.0,152.8 343.0,147.2\" fill=\"#475569\"/><line x1=\"290.0\" y1=\"282.6\" x2=\"290.0\" y2=\"23.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"290.0,17.4 292.8,24.4 287.2,24.4\" fill=\"#475569\"/><text x=\"346.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"301.0\" y=\"26.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"91.3,19.2 92.6,24.3 93.9,29.3 95.2,34.1 96.5,38.8 97.8,43.4 99.1,47.9 100.4,52.2 101.7,56.4 103.0,60.4 104.3,64.4 105.6,68.2 106.9,72.0 108.2,75.6 109.5,79.1 110.8,82.4 112.1,85.7 113.4,88.9 114.7,91.9 116.0,94.9 117.3,97.7 118.6,100.5 119.9,103.2 121.2,105.7 122.5,108.2 123.8,110.5 125.1,112.8 126.4,115.0 127.7,117.1 129.0,119.1 130.3,121.1 131.6,122.9 132.9,124.7 134.2,126.4 135.5,128.0 136.8,129.5 138.1,131.0 139.4,132.4 140.7,133.7 142.0,135.0 143.3,136.1 144.6,137.3 145.9,138.3 147.2,139.3 148.5,140.3 149.8,141.2 151.1,142.0 152.4,142.8 153.7,143.5 155.0,144.2 156.3,144.8 157.6,145.4 158.9,145.9 160.2,146.4 161.5,146.9 162.8,147.3 164.1,147.6 165.4,148.0 166.7,148.3 168.0,148.6 169.3,148.8 170.6,149.0 171.9,149.2 173.2,149.4 174.5,149.5 175.8,149.6 177.1,149.7 178.4,149.8 179.7,149.9 181.0,149.9 182.3,149.9 183.6,150.0 184.9,150.0 186.2,150.0 187.5,150.0 188.8,150.0 190.1,150.0 191.4,150.0 192.7,150.0 194.0,150.0 195.3,150.0 196.6,150.0 197.9,150.1 199.2,150.1 200.5,150.2 201.8,150.2 203.1,150.3 204.4,150.4 205.7,150.5 207.0,150.7 208.3,150.8 209.6,151.0 210.9,151.2 212.2,151.5 213.5,151.8 214.8,152.1 216.1,152.4 217.4,152.8 218.7,153.2 220.0,153.7 221.3,154.2 222.6,154.7 223.9,155.3 225.2,155.9 226.5,156.6 227.8,157.3 229.1,158.1 230.4,159.0 231.7,159.9 233.0,160.8 234.3,161.8 235.6,162.9 236.9,164.0 238.2,165.2 239.5,166.5 240.8,167.8 242.1,169.2 243.4,170.7 244.7,172.3 246.0,173.9 247.3,175.6 248.6,177.4 249.9,179.2 251.2,181.2 252.5,183.2 253.8,185.3 255.1,187.5 256.4,189.8 257.7,192.2 259.0,194.7 260.3,197.3 261.6,199.9 262.9,202.7 264.2,205.6 265.5,208.5 266.8,211.6 268.1,214.8 269.4,218.1 270.7,221.5 272.0,225.0 273.3,228.6 274.6,232.3 275.9,236.2 277.2,240.2 278.5,244.3 279.8,248.5 281.1,252.8 282.4,257.3 283.7,261.9 285.0,266.6 286.3,271.5 287.6,276.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"6\" fill=\"#d97706\"/><text x=\"190.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"110.0\" y=\"95.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">concave up</text><text x=\"305.0\" y=\"228.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">concave down</text><text x=\"176.0\" y=\"188.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f′(−2) = 0, f″(−2) = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Draw it: coming down from the top left (concave up), flatten out at \\((-2,0)\\), then continue down to the bottom right (concave down). Label \\(-2\\) on the \\(x\\)-axis.",
+              "work": "\\(\\text{like } y=-(x+2)^{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"150.0\" x2=\"344.4\" y2=\"150.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,150.0 343.0,152.8 343.0,147.2\" fill=\"#475569\"/><line x1=\"290.0\" y1=\"282.6\" x2=\"290.0\" y2=\"23.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"290.0,17.4 292.8,24.4 287.2,24.4\" fill=\"#475569\"/><text x=\"346.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"301.0\" y=\"26.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"91.3,19.2 92.6,24.3 93.9,29.3 95.2,34.1 96.5,38.8 97.8,43.4 99.1,47.9 100.4,52.2 101.7,56.4 103.0,60.4 104.3,64.4 105.6,68.2 106.9,72.0 108.2,75.6 109.5,79.1 110.8,82.4 112.1,85.7 113.4,88.9 114.7,91.9 116.0,94.9 117.3,97.7 118.6,100.5 119.9,103.2 121.2,105.7 122.5,108.2 123.8,110.5 125.1,112.8 126.4,115.0 127.7,117.1 129.0,119.1 130.3,121.1 131.6,122.9 132.9,124.7 134.2,126.4 135.5,128.0 136.8,129.5 138.1,131.0 139.4,132.4 140.7,133.7 142.0,135.0 143.3,136.1 144.6,137.3 145.9,138.3 147.2,139.3 148.5,140.3 149.8,141.2 151.1,142.0 152.4,142.8 153.7,143.5 155.0,144.2 156.3,144.8 157.6,145.4 158.9,145.9 160.2,146.4 161.5,146.9 162.8,147.3 164.1,147.6 165.4,148.0 166.7,148.3 168.0,148.6 169.3,148.8 170.6,149.0 171.9,149.2 173.2,149.4 174.5,149.5 175.8,149.6 177.1,149.7 178.4,149.8 179.7,149.9 181.0,149.9 182.3,149.9 183.6,150.0 184.9,150.0 186.2,150.0 187.5,150.0 188.8,150.0 190.1,150.0 191.4,150.0 192.7,150.0 194.0,150.0 195.3,150.0 196.6,150.0 197.9,150.1 199.2,150.1 200.5,150.2 201.8,150.2 203.1,150.3 204.4,150.4 205.7,150.5 207.0,150.7 208.3,150.8 209.6,151.0 210.9,151.2 212.2,151.5 213.5,151.8 214.8,152.1 216.1,152.4 217.4,152.8 218.7,153.2 220.0,153.7 221.3,154.2 222.6,154.7 223.9,155.3 225.2,155.9 226.5,156.6 227.8,157.3 229.1,158.1 230.4,159.0 231.7,159.9 233.0,160.8 234.3,161.8 235.6,162.9 236.9,164.0 238.2,165.2 239.5,166.5 240.8,167.8 242.1,169.2 243.4,170.7 244.7,172.3 246.0,173.9 247.3,175.6 248.6,177.4 249.9,179.2 251.2,181.2 252.5,183.2 253.8,185.3 255.1,187.5 256.4,189.8 257.7,192.2 259.0,194.7 260.3,197.3 261.6,199.9 262.9,202.7 264.2,205.6 265.5,208.5 266.8,211.6 268.1,214.8 269.4,218.1 270.7,221.5 272.0,225.0 273.3,228.6 274.6,232.3 275.9,236.2 277.2,240.2 278.5,244.3 279.8,248.5 281.1,252.8 282.4,257.3 283.7,261.9 285.0,266.6 286.3,271.5 287.6,276.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"6\" fill=\"#d97706\"/><text x=\"190.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"110.0\" y=\"95.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">concave up</text><text x=\"305.0\" y=\"228.2\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">concave down</text><text x=\"176.0\" y=\"188.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f′(−2) = 0, f″(−2) = 0</text></svg>"
+              }
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Sketch",
+              "note": "Decreasing on both sides, concavity changes at \\(x=-2\\): a horizontal inflexion at \\((-2,0)\\)."
+            }
+          ],
+          "answer": "A curve that decreases everywhere, concave up for \\(x<-2\\) and concave down for \\(x>-2\\), touching the \\(x\\)-axis at \\((-2,0)\\) with a horizontal tangent (a horizontal point of inflexion). The only \\(x\\)-intercept is \\(-2\\).",
+          "solution": "A curve that decreases everywhere, concave up for \\(x<-2\\) and concave down for \\(x>-2\\), touching the \\(x\\)-axis at \\((-2,0)\\) with a horizontal tangent (a horizontal point of inflexion). The only \\(x\\)-intercept is \\(-2\\).",
+          "manual": true,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
+            "school": "Saint Ignatius College Riverview",
+            "number": "a-q5"
+          }
         }
       ]
     },
@@ -29509,6 +29556,157 @@
             "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
             "school": "Ravenswood",
             "number": "19"
+          }
+        },
+        {
+          "id": "riverview2021-adv-d-q2",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "An open cylindrical water tank has base radius \\(x\\) metres and height \\(h\\) metres. Each square metre of the base costs \\(a\\) dollars to manufacture and each square metre of the curved surface costs \\(b\\) dollars, where \\(a\\) and \\(b\\) are constants. The combined cost of the base and curved surface is \\(c\\) dollars.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90,60 L90,230 A80,22 0 0 0 250,230 L250,60\" fill=\"none\" fill-opacity=\".22\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"170\" cy=\"60\" rx=\"80\" ry=\"22\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><path d=\"M90,230 A80,22 0 0 1 250,230\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"274.0\" y1=\"60.0\" x2=\"274.0\" y2=\"224.4\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,230.0 271.2,223.0 276.8,223.0\" fill=\"#d97706\"/><line x1=\"274.0\" y1=\"230.0\" x2=\"274.0\" y2=\"65.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,60.0 276.8,67.0 271.2,67.0\" fill=\"#d97706\"/><text x=\"284.0\" y=\"149.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "riverview2021-adv-d-q2-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find \\(c\\) in terms of \\(a\\), \\(b\\), \\(x\\) and \\(h\\). (Note that the curved surface has area \\(2\\pi xh\\).)",
+              "hint": "Cost = (area) × (cost per square metre) for each surface. The tank is OPEN, so there is only a base and a curved side.",
+              "steps": [
+                {
+                  "explain": "Base: a circle of radius \\(x\\), area \\(\\pi x^{2}\\), at \\(a\\) dollars per square metre.",
+                  "work": "\\(\\text{base cost}=a\\times\\pi x^{2}=a\\pi x^{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90,60 L90,230 A80,22 0 0 0 250,230 L250,60\" fill=\"none\" fill-opacity=\".22\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"170\" cy=\"60\" rx=\"80\" ry=\"22\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><path d=\"M90,230 A80,22 0 0 1 250,230\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><ellipse cx=\"170\" cy=\"230\" rx=\"80\" ry=\"22\" fill=\"#2563eb\" fill-opacity=\".3\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"170.0\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"274.0\" y1=\"60.0\" x2=\"274.0\" y2=\"224.4\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,230.0 271.2,223.0 276.8,223.0\" fill=\"#d97706\"/><line x1=\"274.0\" y1=\"230.0\" x2=\"274.0\" y2=\"65.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,60.0 276.8,67.0 271.2,67.0\" fill=\"#d97706\"/><text x=\"284.0\" y=\"149.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"170.0\" y=\"274.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">base: area πx², cost a per m²</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Curved surface: area \\(2\\pi xh\\) (given), at \\(b\\) dollars per square metre.",
+                  "work": "\\(\\text{curved cost}=b\\times2\\pi xh=2b\\pi xh\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90,60 L90,230 A80,22 0 0 0 250,230 L250,60\" fill=\"#16a34a\" fill-opacity=\".22\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"170\" cy=\"60\" rx=\"80\" ry=\"22\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><path d=\"M90,230 A80,22 0 0 1 250,230\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"274.0\" y1=\"60.0\" x2=\"274.0\" y2=\"224.4\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,230.0 271.2,223.0 276.8,223.0\" fill=\"#d97706\"/><line x1=\"274.0\" y1=\"230.0\" x2=\"274.0\" y2=\"65.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,60.0 276.8,67.0 271.2,67.0\" fill=\"#d97706\"/><text x=\"284.0\" y=\"149.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"170.0\" y=\"274.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">curved surface: area 2πxh, cost b per m²</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The tank is open, so there is no top. Add the two costs.",
+                  "work": "\\(c=a\\pi x^{2}+2b\\pi xh\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A uses \\(\\pi xh\\) for the curved area: the factor 2 was lost.\nC uses \\(2\\pi x\\) (a circumference) for the base area.\nD multiplies the base area by \\(h\\): that is a volume, not an area."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Cost = area × price per square metre for each of the base and the curved surface."
+                }
+              ],
+              "options": [
+                "\\(c=a\\pi x^{2}+b\\pi xh\\)",
+                "\\(c=a\\pi x^{2}+2b\\pi xh\\)",
+                "\\(c=2a\\pi x+2b\\pi xh\\)",
+                "\\(c=a\\pi x^{2}h+2b\\pi xh\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(c=a\\pi x^{2}+2b\\pi xh\\)"
+            },
+            {
+              "id": "riverview2021-adv-d-q2-ii",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Show that the volume \\(V\\) of the tank in cubic metres is given by \\(V=\\dfrac{x}{2b}\\left(c-\\pi ax^{2}\\right)\\).",
+              "hint": "The volume of a cylinder is \\(V=\\pi x^{2}h\\). Rearrange your answer from part (i) to get \\(h\\) in terms of \\(c\\), \\(x\\) and the constants, and substitute.",
+              "steps": [
+                {
+                  "explain": "Start from the cost equation of part (i) and make \\(h\\) the subject.",
+                  "work": "\\(c=a\\pi x^{2}+2b\\pi xh\\)\n\\(2b\\pi xh=c-a\\pi x^{2}\\)"
+                },
+                {
+                  "explain": "Divide by \\(2b\\pi x\\).",
+                  "work": "\\(h=\\dfrac{c-a\\pi x^{2}}{2b\\pi x}\\)"
+                },
+                {
+                  "explain": "The volume of a cylinder is base area × height.",
+                  "work": "\\(V=\\pi x^{2}h\\)"
+                },
+                {
+                  "explain": "Substitute \\(h\\) and cancel \\(\\pi\\) and one \\(x\\).",
+                  "work": "\\(V=\\pi x^{2}\\times\\dfrac{c-a\\pi x^{2}}{2b\\pi x}\\)\n\\(V=\\dfrac{x\\left(c-a\\pi x^{2}\\right)}{2b}\\)"
+                },
+                {
+                  "explain": "Write it with the factor \\(\\dfrac{x}{2b}\\) in front, as required.",
+                  "work": "\\(V=\\dfrac{x}{2b}\\left(c-\\pi ax^{2}\\right)\\)  ✔"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use \\(V=\\pi x^{2}h\\) and replace \\(h\\) using the cost equation."
+                }
+              ],
+              "answer": "From \\(c=a\\pi x^{2}+2b\\pi xh\\): \\(h=\\dfrac{c-a\\pi x^{2}}{2b\\pi x}\\). Then \\(V=\\pi x^{2}h=\\dfrac{x}{2b}\\left(c-\\pi ax^{2}\\right)\\).",
+              "solution": "From \\(c=a\\pi x^{2}+2b\\pi xh\\): \\(h=\\dfrac{c-a\\pi x^{2}}{2b\\pi x}\\). Then \\(V=\\pi x^{2}h=\\dfrac{x}{2b}\\left(c-\\pi ax^{2}\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2021-adv-d-q2-iii",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "If \\(x\\) can vary, prove that \\(V\\) is maximised when the cost of the base is \\(\\dfrac{c}{3}\\) dollars.",
+              "hint": "Expand \\(V\\) into powers of \\(x\\), differentiate with respect to \\(x\\) (keep \\(a,b,c\\) as constants), set the derivative to 0, then check it is a maximum. Finally compare with the base cost \\(a\\pi x^{2}\\).",
+              "steps": [
+                {
+                  "explain": "Expand \\(V\\) so each term is a power of \\(x\\).",
+                  "work": "\\(V=\\dfrac{x}{2b}\\left(c-\\pi ax^{2}\\right)=\\dfrac{c}{2b}x-\\dfrac{\\pi a}{2b}x^{3}\\)"
+                },
+                {
+                  "explain": "Differentiate with respect to \\(x\\): \\(a,b,c\\) are constants.",
+                  "work": "\\(\\dfrac{dV}{dx}=\\dfrac{c}{2b}-\\dfrac{3\\pi a}{2b}x^{2}=\\dfrac{c-3\\pi ax^{2}}{2b}\\)"
+                },
+                {
+                  "explain": "Stationary point: set \\(\\dfrac{dV}{dx}=0\\).",
+                  "work": "\\(c-3\\pi ax^{2}=0\\)\n\\(\\pi ax^{2}=\\dfrac{c}{3}\\)"
+                },
+                {
+                  "explain": "Interpret: \\(\\pi ax^{2}\\) is the area \\(\\pi x^{2}\\) of the base times its price \\(a\\) per square metre, i.e. the COST of the base.",
+                  "work": "\\(\\text{cost of base}=a\\pi x^{2}=\\dfrac{c}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90,60 L90,230 A80,22 0 0 0 250,230 L250,60\" fill=\"none\" fill-opacity=\".22\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"170\" cy=\"60\" rx=\"80\" ry=\"22\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><path d=\"M90,230 A80,22 0 0 1 250,230\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><ellipse cx=\"170\" cy=\"230\" rx=\"80\" ry=\"22\" fill=\"#2563eb\" fill-opacity=\".3\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"170.0\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"274.0\" y1=\"60.0\" x2=\"274.0\" y2=\"224.4\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,230.0 271.2,223.0 276.8,223.0\" fill=\"#d97706\"/><line x1=\"274.0\" y1=\"230.0\" x2=\"274.0\" y2=\"65.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,60.0 276.8,67.0 271.2,67.0\" fill=\"#d97706\"/><text x=\"284.0\" y=\"149.0\" text-anchor=\"start\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"170.0\" y=\"274.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">base: area πx², cost a per m²</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Show it is a maximum with the second derivative (valid for \\(x>0\\)).",
+                  "work": "\\(\\dfrac{d^{2}V}{dx^{2}}=-\\dfrac{6\\pi ax}{2b}=-\\dfrac{3\\pi ax}{b}<0\\)"
+                },
+                {
+                  "explain": "Since \\(\\dfrac{d^{2}V}{dx^{2}}<0\\), the volume is maximised when the cost of the base is \\(\\dfrac{c}{3}\\) dollars.",
+                  "work": "\\(\\therefore\\ V\\ \\text{is maximum when the base costs}\\ \\dfrac{c}{3}\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Maximum volume: \\(\\dfrac{dV}{dx}=0\\) and \\(\\dfrac{d^{2}V}{dx^{2}}<0\\); then recognise \\(a\\pi x^{2}\\) as the base cost."
+                }
+              ],
+              "answer": "Setting \\(\\dfrac{dV}{dx}=\\dfrac{c-3a\\pi x^{2}}{2b}=0\\) gives \\(a\\pi x^{2}=\\dfrac{c}{3}\\), which is exactly the cost of the base. \\(\\dfrac{d^{2}V}{dx^{2}}=-\\dfrac{3a\\pi x}{b}<0\\) so it is a maximum.",
+              "solution": "Setting \\(\\dfrac{dV}{dx}=\\dfrac{c-3a\\pi x^{2}}{2b}=0\\) gives \\(a\\pi x^{2}=\\dfrac{c}{3}\\), which is exactly the cost of the base. \\(\\dfrac{d^{2}V}{dx^{2}}=-\\dfrac{3a\\pi x}{b}<0\\) so it is a maximum.",
+              "manual": true
+            }
+          ],
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
+            "school": "Saint Ignatius College Riverview",
+            "number": "d-q2"
           }
         }
       ]

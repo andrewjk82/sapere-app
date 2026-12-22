@@ -12570,6 +12570,151 @@
             "school": "Ravenswood",
             "number": "10"
           }
+        },
+        {
+          "id": "riverview2021-adv-c-q2",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "For events \\(A\\) and \\(B\\) from a sample space, \\(P(A|B)=\\dfrac{1}{5}\\) and \\(P(B|A)=\\dfrac{1}{4}\\).\nLet \\(P(A\\cap B)=p\\).",
+          "parts": [
+            {
+              "id": "riverview2021-adv-c-q2-i",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find \\(P(A)\\) in terms of \\(p\\).",
+              "hint": "Write the conditional probability formula for \\(P(B|A)\\), put in what you know and solve for \\(P(A)\\).",
+              "steps": [
+                {
+                  "explain": "Conditional probability: \\(P(B|A)=\\dfrac{P(A\\cap B)}{P(A)}\\).",
+                  "work": "\\(\\dfrac{1}{4}=\\dfrac{p}{P(A)}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"400.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"165\" cy=\"130\" r=\"72\" fill=\"#2563eb\" fill-opacity=\".10\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"255\" cy=\"130\" r=\"72\" fill=\"#16a34a\" fill-opacity=\".10\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"129.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"291.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"210.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Cross-multiply and solve for \\(P(A)\\).",
+                  "work": "\\(P(A)=4p\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"400.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"165\" cy=\"130\" r=\"72\" fill=\"#2563eb\" fill-opacity=\".10\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"255\" cy=\"130\" r=\"72\" fill=\"#16a34a\" fill-opacity=\".10\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"129.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"291.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"210.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"134.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3p</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{p}{4}\\) multiplies by \\(\\dfrac{1}{4}\\) instead of dividing by it.\n\\(5p\\) is \\(P(B)\\), which comes from \\(P(A|B)\\), not \\(P(B|A)\\).\n\\(\\dfrac{4}{p}\\) inverts the roles of \\(p\\) and \\(P(A)\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Use \\(P(B|A)=\\dfrac{P(A\\cap B)}{P(A)}\\) and rearrange for \\(P(A)\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{p}{4}\\)",
+                "\\(5p\\)",
+                "\\(4p\\)",
+                "\\(\\dfrac{4}{p}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(4p\\)"
+            },
+            {
+              "id": "riverview2021-adv-c-q2-ii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find \\(P(A'\\cap B')\\) in terms of \\(p\\).",
+              "hint": "The event \\(A'\\cap B'\\) (neither A nor B) is the complement of \\(A\\cup B\\). First find \\(P(B)\\), then \\(P(A\\cup B)\\) with the addition rule.",
+              "steps": [
+                {
+                  "explain": "Find \\(P(B)\\) the same way, using \\(P(A|B)\\).",
+                  "work": "\\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\ \\Rightarrow\\ \\dfrac{1}{5}=\\dfrac{p}{P(B)}\\ \\Rightarrow\\ P(B)=5p\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"400.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"165\" cy=\"130\" r=\"72\" fill=\"#2563eb\" fill-opacity=\".10\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"255\" cy=\"130\" r=\"72\" fill=\"#16a34a\" fill-opacity=\".10\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"129.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"291.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"210.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"134.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3p</text><text x=\"286.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4p</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Addition rule: \\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\).",
+                  "work": "\\(P(A\\cup B)=4p+5p-p=8p\\)"
+                },
+                {
+                  "explain": "Complement: \\(A'\\cap B'=(A\\cup B)'\\) (De Morgan), so its probability is \\(1\\) minus that.",
+                  "work": "\\(P(A'\\cap B')=1-P(A\\cup B)=1-8p\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"400.0\" height=\"230.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"24.0\" y=\"32.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"165\" cy=\"130\" r=\"72\" fill=\"#2563eb\" fill-opacity=\".10\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"255\" cy=\"130\" r=\"72\" fill=\"#16a34a\" fill-opacity=\".10\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><text x=\"129.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"291.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"210.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"134.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3p</text><text x=\"286.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4p</text><text x=\"340.0\" y=\"218.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − 8p</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(1-9p\\) subtracts \\(P(A)+P(B)=9p\\) and forgets to add back the overlap \\(p\\).\n\\(1-5p\\) only removes \\(P(B)\\).\n\\(8p\\) is \\(P(A\\cup B)\\), not its complement."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Neither = \\(1-P(A\\cup B)\\) and \\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)."
+                }
+              ],
+              "options": [
+                "\\(1-9p\\)",
+                "\\(1-5p\\)",
+                "\\(8p\\)",
+                "\\(1-8p\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(1-8p\\)"
+            },
+            {
+              "id": "riverview2021-adv-c-q2-iii",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Given that \\(P(A\\cup B)\\le\\dfrac{1}{5}\\), state the largest possible interval for \\(p\\).",
+              "hint": "Use \\(P(A\\cup B)=8p\\) from the last part to get an upper bound for \\(p\\). For the lower bound ask: can \\(p\\) be 0 when \\(P(A|B)=\\dfrac{1}{5}\\)?",
+              "steps": [
+                {
+                  "explain": "Put \\(P(A\\cup B)=8p\\) into the given inequality.",
+                  "work": "\\(8p\\le\\dfrac{1}{5}\\)"
+                },
+                {
+                  "explain": "Divide by 8 to get the upper bound.",
+                  "work": "\\(p\\le\\dfrac{1}{5}\\div8=\\dfrac{1}{40}\\)"
+                },
+                {
+                  "explain": "Lower bound: \\(P(A|B)=\\dfrac{1}{5}\\) is not 0, so \\(P(A\\cap B)\\) cannot be 0. Hence \\(p>0\\).",
+                  "work": "\\(0<p\\le\\dfrac{1}{40}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{1}{5}\\) is the bound for \\(8p\\), not for \\(p\\).\n\\(\\dfrac{1}{8}\\) comes from \\(8p\\le1\\), which ignores the extra condition.\n\\(p\\ge\\dfrac{1}{40}\\) reverses the inequality."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "largest possible interval",
+                  "note": "From \\(8p\\) ≤ the given bound, then check whether \\(p=0\\) is allowed."
+                }
+              ],
+              "options": [
+                "\\(0<p\\le\\dfrac{1}{5}\\)",
+                "\\(0<p\\le\\dfrac{1}{40}\\)",
+                "\\(0<p\\le\\dfrac{1}{8}\\)",
+                "\\(p\\ge\\dfrac{1}{40}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(0<p\\le\\dfrac{1}{40}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
+            "school": "Saint Ignatius College Riverview",
+            "number": "c-q2"
+          }
         }
       ]
     }
