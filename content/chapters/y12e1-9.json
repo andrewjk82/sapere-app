@@ -2296,6 +2296,66 @@
           },
           "answer": "\\(PS=\\dfrac{1}{2}(a+b)\\), \\(QS=\\dfrac{1}{2}(b-a)\\); expand with dot products.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The position vectors of the points A and B are \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) respectively.\nPoint C is the midpoint of OB and point D is such that ABDC is a parallelogram.\nO is the origin.\nWhich of the following is the position vector of D?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"210.0\" x2=\"80.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"250.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"250.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"166.0,32.6 173.5,38.2 165.1,42.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"177.9,33.6 185.4,39.3 177.0,43.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"127.5\" x2=\"315.0\" y2=\"142.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"231.0,130.1 238.5,135.8 230.1,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"242.9,131.1 250.4,136.8 242.0,141.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"145.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"115.5,74.2 115.8,83.6 107.2,79.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"45.0\" x2=\"315.0\" y2=\"142.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"285.5,89.2 285.8,98.6 277.2,94.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"88.5\" y1=\"164.8\" x2=\"96.5\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"88.5\" y1=\"172.8\" x2=\"96.5\" y2=\"164.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"193.5\" y1=\"82.2\" x2=\"201.5\" y2=\"90.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"193.5\" y1=\"90.2\" x2=\"201.5\" y2=\"82.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"70.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"260.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"151.0\" y=\"149.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"329.0\" y=\"150.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"365.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "hint": "Go from O to C, then along the side parallel to AB.",
+          "steps": [
+            {
+              "explain": "\\(C\\) is the midpoint of \\(OB\\).",
+              "work": "\\(\\overrightarrow{OC}=\\dfrac{1}{2}\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"210.0\" x2=\"80.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"250.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"250.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"166.0,32.6 173.5,38.2 165.1,42.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"177.9,33.6 185.4,39.3 177.0,43.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"127.5\" x2=\"315.0\" y2=\"142.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"231.0,130.1 238.5,135.8 230.1,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"242.9,131.1 250.4,136.8 242.0,141.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"145.0\" y2=\"127.5\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"115.5,74.2 115.8,83.6 107.2,79.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"45.0\" x2=\"315.0\" y2=\"142.5\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"285.5,89.2 285.8,98.6 277.2,94.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"88.5\" y1=\"164.8\" x2=\"96.5\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"88.5\" y1=\"172.8\" x2=\"96.5\" y2=\"164.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"193.5\" y1=\"82.2\" x2=\"201.5\" y2=\"90.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"193.5\" y1=\"90.2\" x2=\"201.5\" y2=\"82.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"70.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"260.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"151.0\" y=\"149.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"329.0\" y=\"150.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"365.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Opposite sides of the parallelogram are equal.",
+              "work": "\\(\\overrightarrow{CD}=\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\overrightarrow{OD}=\\dfrac{1}{2}\\underset{\\sim}{b}+\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"210.0\" x2=\"80.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"250.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"250.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"166.0,32.6 173.5,38.2 165.1,42.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"177.9,33.6 185.4,39.3 177.0,43.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"127.5\" x2=\"315.0\" y2=\"142.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"231.0,130.1 238.5,135.8 230.1,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"242.9,131.1 250.4,136.8 242.0,141.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"145.0\" y2=\"127.5\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"115.5,74.2 115.8,83.6 107.2,79.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"45.0\" x2=\"315.0\" y2=\"142.5\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"285.5,89.2 285.8,98.6 277.2,94.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"88.5\" y1=\"164.8\" x2=\"96.5\" y2=\"172.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"88.5\" y1=\"172.8\" x2=\"96.5\" y2=\"164.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"193.5\" y1=\"82.2\" x2=\"201.5\" y2=\"90.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"193.5\" y1=\"90.2\" x2=\"201.5\" y2=\"82.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"308.0\" y2=\"144.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"315.0,142.5 307.1,148.1 305.4,141.1\" fill=\"#dc2626\"/><text x=\"32.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"70.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"260.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"151.0\" y=\"149.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"329.0\" y=\"150.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"365.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\dfrac{3}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These use the wrong sign or miss one copy of \\(\\underset{\\sim}{b}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Equal opposite sides."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{2}\\underset{\\sim}{b}+\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{3}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{b}-\\dfrac{1}{2}\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -4006,6 +4066,114 @@
             "\\(\\dfrac{7}{6}\\)",
             "\\(-\\dfrac{21}{2}\\)",
             "\\(\\dfrac{21}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{a}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{b}=-3\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{c}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}\\).\nWhich of the following vectors is parallel to \\(\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}\\)?",
+          "hint": "Add the three vectors, then look for a scalar multiple.",
+          "steps": [
+            {
+              "explain": "Add the \\(\\underset{\\sim}{i}\\) components.",
+              "work": "\\(2+(-3)+2=1\\)"
+            },
+            {
+              "explain": "Add the \\(\\underset{\\sim}{j}\\) components.",
+              "work": "\\(3+2+(-1)=4\\)"
+            },
+            {
+              "explain": "So the sum is:",
+              "work": "\\(\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}=\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "A parallel vector is a multiple of the sum.",
+              "work": "\\(2\\underset{\\sim}{i}+8\\underset{\\sim}{j}=2(\\underset{\\sim}{i}+4\\underset{\\sim}{j})\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "For A, B and C the two components are not in the ratio \\(1:4\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallel to",
+              "note": "Scalar multiple."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\underset{\\sim}{i}-6\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}-8\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}-6\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}+8\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Forces of magnitude 8 N and 5 N act on a particle \\(P\\). The angle between the directions of the two forces is \\(60^\\circ\\) as shown in the diagram.\nWhich of the following is the correct magnitude and direction of the resultant force acting on \\(P\\) ?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"210.0\" x2=\"292.8\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 291.0,213.6 291.0,206.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"131.4\" y2=\"86.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"135.0,80.1 133.6,89.7 127.4,86.1\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"210.0\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"98.0,210.0 98.0,208.7 97.9,207.3 97.8,206.0 97.6,204.7 97.4,203.4 97.2,202.1 96.9,200.8 96.5,199.5 96.1,198.3 95.7,197.0 95.2,195.8 94.7,194.5 94.2,193.3 93.6,192.2 92.9,191.0 92.2,189.9 91.5,188.8 90.7,187.7 89.9,186.6 89.1,185.6 88.2,184.6 87.3,183.6 86.4,182.7 85.4,181.8 84.4,180.9 83.4,180.1 82.3,179.3 81.2,178.5 80.1,177.8 79.0,177.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"48.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"131.0\" y=\"71.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 N</text><text x=\"288.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 N</text><text x=\"370.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "hint": "Add the horizontal and vertical components.",
+          "steps": [
+            {
+              "explain": "Horizontal components.",
+              "work": "\\(x=8+5\\cos60^\\circ=10.5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"210.0\" x2=\"292.8\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 291.0,213.6 291.0,206.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"131.4\" y2=\"86.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"135.0,80.1 133.6,89.7 127.4,86.1\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"210.0\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"98.0,210.0 98.0,208.7 97.9,207.3 97.8,206.0 97.6,204.7 97.4,203.4 97.2,202.1 96.9,200.8 96.5,199.5 96.1,198.3 95.7,197.0 95.2,195.8 94.7,194.5 94.2,193.3 93.6,192.2 92.9,191.0 92.2,189.9 91.5,188.8 90.7,187.7 89.9,186.6 89.1,185.6 88.2,184.6 87.3,183.6 86.4,182.7 85.4,181.8 84.4,180.9 83.4,180.1 82.3,179.3 81.2,178.5 80.1,177.8 79.0,177.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"48.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"131.0\" y=\"71.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 N</text><text x=\"288.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 N</text><text x=\"370.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text><line x1=\"135.0\" y1=\"80.1\" x2=\"375.0\" y2=\"80.1\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"300.0\" y1=\"210.0\" x2=\"375.0\" y2=\"80.1\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"368.3\" y2=\"82.8\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"375.0,80.1 368.1,86.9 365.3,80.2\" fill=\"#dc2626\"/><text x=\"257.5\" y=\"131.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><polyline points=\"146.0,210.0 146.0,208.9 146.0,207.8 145.9,206.6 145.9,205.5 145.8,204.4 145.7,203.3 145.6,202.2 145.5,201.1 145.4,199.9 145.3,198.8 145.1,197.7 145.0,196.6 144.8,195.5 144.6,194.4 144.4,193.3 144.1,192.2 143.9,191.1 143.6,190.0 143.4,188.9 143.1,187.8 142.8,186.8 142.5,185.7 142.2,184.6 141.8,183.5 141.5,182.5 141.1,181.4 140.7,180.4 140.3,179.3 139.9,178.3 139.5,177.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"162.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Vertical components.",
+              "work": "\\(y=5\\sin60^\\circ=\\dfrac{5\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Magnitude.",
+              "work": "\\(R=\\sqrt{10.5^2+\\left(\\dfrac{5\\sqrt3}{2}\\right)^2}=\\sqrt{129}\\approx11.36\\)"
+            },
+            {
+              "explain": "Direction.",
+              "work": "\\(\\tan\\theta=\\dfrac{y}{x}\\Rightarrow\\theta\\approx22^\\circ25'\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The angle must be smaller than \\(30^\\circ\\) because the larger force is horizontal."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "resultant force",
+              "note": "Resolve into components."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(11.36\\) N, \\(22^\\circ25'\\) to the horizontal",
+            "\\(11.36\\) N, \\(67^\\circ35'\\) to the horizontal",
+            "\\(12.58\\) N, \\(22^\\circ25'\\) to the horizontal",
+            "\\(12.58\\) N, \\(67^\\circ35'\\) to the horizontal"
           ],
           "answer": 0
         }
@@ -7502,6 +7670,178 @@
             "\\(31^\\circ\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q15c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "An acute-angled triangle \\(XYZ\\) has an area of 40 square units.\nThe vector \\(\\overrightarrow{YX}=\\begin{pmatrix}6\\\\ 2\\end{pmatrix}\\) and \\(\\overrightarrow{YZ}=\\begin{pmatrix}p\\\\ q\\end{pmatrix}\\). Given \\(|\\overrightarrow{YZ}|=8\\sqrt5\\), find the possible values of \\(p\\) and \\(q\\).",
+          "hint": "Use the area to find the angle at Y, then the dot product.",
+          "steps": [
+            {
+              "explain": "Length.",
+              "work": "\\(|\\overrightarrow{YX}|=\\sqrt{40}\\)"
+            },
+            {
+              "explain": "Area gives the angle at \\(Y\\).",
+              "work": "\\(40=\\dfrac{1}{2}\\sqrt{40}\\times8\\sqrt5\\sin Y\\Rightarrow\\sin Y=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Acute, so \\(Y=45^\\circ\\).",
+              "work": "\\(6p+2q=\\sqrt{40}\\times8\\sqrt5\\times\\dfrac{1}{\\sqrt2}=80\\)"
+            },
+            {
+              "explain": "So \\(q=40-3p\\).",
+              "work": "\\(p^2+(40-3p)^2=320\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p^2-24p+128=0\\Rightarrow p=8,\\ 16\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\((8,16)\\ \\text{or}\\ (16,-8)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 480\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"330.0\" x2=\"434.4\" y2=\"330.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"440.0,330.0 433.0,332.8 433.0,327.2\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"470.0\" x2=\"150.0\" y2=\"45.6\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"150.0,40.0 152.8,47.0 147.2,47.0\" fill=\"#94a3b8\"/><polygon points=\"150.0,330.0 240.0,300.0 270.0,90.0\" fill=\"#93c5fd\" fill-opacity=\"0.45\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"150.0,330.0 240.0,300.0 390.0,450.0\" fill=\"#fde68a\" fill-opacity=\"0.55\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"330.0\" x2=\"233.2\" y2=\"302.3\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"240.0,300.0 232.6,306.3 230.3,299.4\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"330.0\" x2=\"266.8\" y2=\"96.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"270.0,90.0 269.2,99.7 262.8,96.4\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"330.0\" x2=\"383.6\" y2=\"446.8\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"390.0,450.0 380.3,449.2 383.6,442.8\" fill=\"#d97706\"/><line x1=\"240.0\" y1=\"300.0\" x2=\"270.0\" y2=\"90.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"240.0\" y1=\"300.0\" x2=\"390.0\" y2=\"450.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"191.8,316.1 191.4,315.0 191.0,313.9 190.5,312.9 190.1,311.8 189.6,310.8 189.1,309.8 188.5,308.7 188.0,307.7 187.4,306.7 186.7,305.8 186.1,304.8 185.4,303.9 184.7,303.0 184.0,302.1 183.3,301.2 182.5,300.3 181.7,299.5 180.9,298.7 180.1,297.9 179.2,297.1 178.3,296.3 177.5,295.6 176.5,294.9 175.6,294.2 174.7,293.6 173.7,292.9 172.7,292.3 171.7,291.7 170.7,291.2 169.7,290.7\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"182.2,346.1 182.6,345.3 183.0,344.4 183.4,343.5 183.7,342.7 184.0,341.8 184.3,340.9 184.6,340.0 184.8,339.1 185.1,338.2 185.3,337.2 185.4,336.3 185.6,335.4 185.7,334.4 185.8,333.5 185.9,332.6 186.0,331.6 186.0,330.7 186.0,329.7 186.0,328.8 185.9,327.9 185.9,326.9 185.8,326.0 185.7,325.1 185.5,324.1 185.4,323.2 185.2,322.3 184.9,321.4 184.7,320.4 184.4,319.5 184.2,318.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"285.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"204.0\" y=\"332.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"138.0\" y=\"346.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"254.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"270.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z (8, 16)</text><text x=\"390.0\" y=\"468.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z (16, −8)</text></svg>"
+              }
+            },
+            {
+              "explain": "Note: the paper says acute-angled, but in both triangles the angle at \\(X\\) is obtuse. The intended condition is that the angle at \\(Y\\) is acute.",
+              "work": "\\(|\\overrightarrow{YZ}|^2=320>|\\overrightarrow{YX}|^2+|\\overrightarrow{XZ}|^2=240\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B makes the angle at \\(Y\\) obtuse; C and D do not give an area of \\(40\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acute-angled",
+              "note": "Take the acute angle at \\(Y\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((p,q)=(8,16)\\) or \\((16,-8)\\)",
+            "\\((p,q)=(-16,8)\\) or \\((-8,-16)\\)",
+            "\\((p,q)=(16,8)\\) or \\((-8,16)\\)",
+            "\\((p,q)=(8,16)\\) or \\((-16,8)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q16b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For the unit circle, centre \\(O\\), \\(\\overrightarrow{OP}=\\underset{\\sim}{p}\\), \\(\\overrightarrow{OQ}=\\underset{\\sim}{q}\\) , \\(\\angle POR=\\alpha\\) and \\(\\angle QOR=\\beta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160\" cy=\"150\" r=\"115\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"160.0\" y2=\"42.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"160.0,35.0 163.6,44.0 156.4,44.0\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"267.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"275.0,150.0 266.0,153.6 266.0,146.4\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"226.4\" y2=\"65.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"230.8,59.4 228.1,68.7 222.4,64.3\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"244.9\" y2=\"216.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"250.6,220.8 241.3,218.1 245.7,212.4\" fill=\"#1e293b\"/><polyline points=\"186.0,150.0 186.0,149.2 186.0,148.4 185.9,147.6 185.8,146.9 185.7,146.1 185.6,145.3 185.4,144.5 185.2,143.8 185.0,143.0 184.8,142.3 184.6,141.5 184.3,140.8 184.0,140.0 183.7,139.3 183.4,138.6 183.0,137.9 182.6,137.2 182.2,136.5 181.8,135.9 181.4,135.2 180.9,134.6 180.5,133.9 180.0,133.3 179.4,132.7 178.9,132.2 178.4,131.6 177.8,131.0 177.2,130.5 176.6,130.0 176.0,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"183.6,168.5 184.0,167.9 184.4,167.4 184.8,166.9 185.2,166.3 185.5,165.7 185.9,165.2 186.2,164.6 186.5,164.0 186.8,163.4 187.1,162.8 187.4,162.2 187.7,161.6 187.9,161.0 188.1,160.4 188.4,159.8 188.6,159.1 188.8,158.5 189.0,157.9 189.1,157.2 189.3,156.6 189.4,155.9 189.5,155.3 189.6,154.6 189.7,154.0 189.8,153.3 189.9,152.6 189.9,152.0 190.0,151.3 190.0,150.7 190.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"200.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"241.8\" y=\"55.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"262.6\" y=\"230.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"147.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"288.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"206.8\" y=\"83.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"206.8\" y=\"96.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"218.6\" y=\"216.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"218.6\" y=\"229.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"248.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"248.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"146.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"146.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"355.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-e1-q16bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\underset{\\sim}{p}\\cdot \\underset{\\sim}{q}=\\cos(\\alpha+\\beta)\\).",
+              "hint": "Use the geometric form of the dot product.",
+              "steps": [
+                {
+                  "explain": "The angle between the vectors.",
+                  "work": "\\(\\angle POQ=\\alpha+\\beta\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160\" cy=\"150\" r=\"115\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"160.0\" y2=\"42.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"160.0,35.0 163.6,44.0 156.4,44.0\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"267.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"275.0,150.0 266.0,153.6 266.0,146.4\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"226.4\" y2=\"65.1\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"230.8,59.4 228.1,68.7 222.4,64.3\" fill=\"#dc2626\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"244.9\" y2=\"216.4\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"250.6,220.8 241.3,218.1 245.7,212.4\" fill=\"#2563eb\"/><polyline points=\"186.0,150.0 186.0,149.2 186.0,148.4 185.9,147.6 185.8,146.9 185.7,146.1 185.6,145.3 185.4,144.5 185.2,143.8 185.0,143.0 184.8,142.3 184.6,141.5 184.3,140.8 184.0,140.0 183.7,139.3 183.4,138.6 183.0,137.9 182.6,137.2 182.2,136.5 181.8,135.9 181.4,135.2 180.9,134.6 180.5,133.9 180.0,133.3 179.4,132.7 178.9,132.2 178.4,131.6 177.8,131.0 177.2,130.5 176.6,130.0 176.0,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"183.6,168.5 184.0,167.9 184.4,167.4 184.8,166.9 185.2,166.3 185.5,165.7 185.9,165.2 186.2,164.6 186.5,164.0 186.8,163.4 187.1,162.8 187.4,162.2 187.7,161.6 187.9,161.0 188.1,160.4 188.4,159.8 188.6,159.1 188.8,158.5 189.0,157.9 189.1,157.2 189.3,156.6 189.4,155.9 189.5,155.3 189.6,154.6 189.7,154.0 189.8,153.3 189.9,152.6 189.9,152.0 190.0,151.3 190.0,150.7 190.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"200.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><polyline points=\"201.0,182.0 202.6,179.8 204.1,177.6 205.5,175.2 206.7,172.8 207.9,170.3 208.9,167.8 209.7,165.2 210.5,162.6 211.0,159.9 211.5,157.2 211.8,154.5 212.0,151.8 212.0,149.1 211.9,146.4 211.6,143.7 211.2,141.0 210.7,138.3 210.0,135.7 209.2,133.1 208.2,130.5 207.1,128.0 205.9,125.6 204.6,123.2 203.1,120.9 201.5,118.7 199.8,116.6 198.0,114.5 196.1,112.6 194.1,110.8 192.0,109.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α + β</text><text x=\"241.8\" y=\"55.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"262.6\" y=\"230.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"147.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"288.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"206.8\" y=\"83.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"206.8\" y=\"96.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"218.6\" y=\"216.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"218.6\" y=\"229.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"248.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"248.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"146.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"146.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"355.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Both are radii of the unit circle.",
+                  "work": "\\(|\\underset{\\sim}{p}|=|\\underset{\\sim}{q}|=1\\)"
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(\\underset{\\sim}{p}\\cdot \\underset{\\sim}{q}=1\\times1\\times\\cos(\\alpha+\\beta)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Dot product definition."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "Both have length 1 and the angle between them is \\(\\alpha+\\beta\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2020-e1-q16bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) By expressing \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{q}\\) as vectors in component form, and using your result in (i), derive the expansion of \\(\\cos(\\alpha+\\beta)\\).",
+              "hint": "Q is below the axis, so watch its second component.",
+              "steps": [
+                {
+                  "explain": "Components of \\(\\underset{\\sim}{p}\\).",
+                  "work": "\\(\\underset{\\sim}{p}=\\begin{pmatrix}\\cos\\alpha\\\\ \\sin\\alpha\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160\" cy=\"150\" r=\"115\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"160.0\" y2=\"42.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"160.0,35.0 163.6,44.0 156.4,44.0\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"267.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"275.0,150.0 266.0,153.6 266.0,146.4\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"226.4\" y2=\"65.1\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"230.8,59.4 228.1,68.7 222.4,64.3\" fill=\"#dc2626\"/><line x1=\"160.0\" y1=\"150.0\" x2=\"244.9\" y2=\"216.4\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"250.6,220.8 241.3,218.1 245.7,212.4\" fill=\"#2563eb\"/><polyline points=\"186.0,150.0 186.0,149.2 186.0,148.4 185.9,147.6 185.8,146.9 185.7,146.1 185.6,145.3 185.4,144.5 185.2,143.8 185.0,143.0 184.8,142.3 184.6,141.5 184.3,140.8 184.0,140.0 183.7,139.3 183.4,138.6 183.0,137.9 182.6,137.2 182.2,136.5 181.8,135.9 181.4,135.2 180.9,134.6 180.5,133.9 180.0,133.3 179.4,132.7 178.9,132.2 178.4,131.6 177.8,131.0 177.2,130.5 176.6,130.0 176.0,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"183.6,168.5 184.0,167.9 184.4,167.4 184.8,166.9 185.2,166.3 185.5,165.7 185.9,165.2 186.2,164.6 186.5,164.0 186.8,163.4 187.1,162.8 187.4,162.2 187.7,161.6 187.9,161.0 188.1,160.4 188.4,159.8 188.6,159.1 188.8,158.5 189.0,157.9 189.1,157.2 189.3,156.6 189.4,155.9 189.5,155.3 189.6,154.6 189.7,154.0 189.8,153.3 189.9,152.6 189.9,152.0 190.0,151.3 190.0,150.7 190.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"200.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><polyline points=\"201.0,182.0 202.6,179.8 204.1,177.6 205.5,175.2 206.7,172.8 207.9,170.3 208.9,167.8 209.7,165.2 210.5,162.6 211.0,159.9 211.5,157.2 211.8,154.5 212.0,151.8 212.0,149.1 211.9,146.4 211.6,143.7 211.2,141.0 210.7,138.3 210.0,135.7 209.2,133.1 208.2,130.5 207.1,128.0 205.9,125.6 204.6,123.2 203.1,120.9 201.5,118.7 199.8,116.6 198.0,114.5 196.1,112.6 194.1,110.8 192.0,109.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α + β</text><line x1=\"230.8\" y1=\"59.4\" x2=\"230.8\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"250.6\" y1=\"220.8\" x2=\"250.6\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"241.8\" y=\"55.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"262.6\" y=\"230.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"147.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"288.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"206.8\" y=\"83.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"206.8\" y=\"96.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"218.6\" y=\"216.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"218.6\" y=\"229.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"248.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"248.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"146.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"146.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"355.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+                  }
+                },
+                {
+                  "explain": "\\(Q\\) is below the \\(x\\)-axis.",
+                  "work": "\\(\\underset{\\sim}{q}=\\begin{pmatrix}\\cos\\beta\\\\ -\\sin\\beta\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta\\)"
+                },
+                {
+                  "explain": "Equate with part (i).",
+                  "work": "\\(\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "component form",
+                  "note": "Note the negative component."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta\\)",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9045,6 +9385,120 @@
             "\\(\\dfrac{7}{25}\\begin{pmatrix}3\\\\ 4\\end{pmatrix}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the points \\(P(a,2a)\\), \\(Q(-a,5a)\\), \\(R(3a,4a)\\) and \\(S(9a,12a)\\),\nwhere \\(a\\) is a positive real number.",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-e1-q14bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Express \\(\\overrightarrow{PQ}\\) in component form.",
+              "hint": "Subtract the start point from the end point.",
+              "steps": [
+                {
+                  "explain": "End minus start.",
+                  "work": "\\(\\overrightarrow{PQ}=\\begin{pmatrix}-a-a\\\\ 5a-2a\\end{pmatrix}=\\begin{pmatrix}-2a\\\\ 3a\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B is reversed; C and D add instead of subtracting."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "component form",
+                  "note": "End minus start."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\begin{pmatrix}-2a\\\\ 3a\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}2a\\\\ -3a\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}0\\\\ 7a\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-2a\\\\ 7a\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2020-e1-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Given the length of the projection of \\(\\overrightarrow{PQ}\\) onto \\(\\overrightarrow{RS}\\) is 12, find the value of \\(a\\).",
+              "hint": "Divide the dot product by the length of the vector projected onto.",
+              "steps": [
+                {
+                  "explain": "The other vector.",
+                  "work": "\\(\\overrightarrow{RS}=\\begin{pmatrix}6a\\\\ 8a\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(\\overrightarrow{PQ}\\cdot\\overrightarrow{RS}=-12a^2+24a^2=12a^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 225\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"200.0\" x2=\"269.7\" y2=\"13.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"274.0,8.0 271.5,17.4 265.7,13.0\" fill=\"#2563eb\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"86.0\" y2=\"134.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"82.0,128.0 90.0,133.5 84.0,137.5\" fill=\"#16a34a\"/><line x1=\"82.0\" y1=\"128.0\" x2=\"147.3\" y2=\"177.0\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"147.3\" y2=\"177.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"296.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">RS</text><text x=\"62.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PQ</text><text x=\"192.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">projection = 12</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Length.",
+                  "work": "\\(|\\overrightarrow{RS}|=10a\\)"
+                },
+                {
+                  "explain": "Projection length.",
+                  "work": "\\(\\dfrac{12a^2}{10a}=\\dfrac{6a}{5}=12\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(a=10\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These divide by \\(|RS|^2\\) or forget the division."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "projection",
+                  "note": "Scalar projection."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=10\\)",
+                "\\(a=100\\)",
+                "\\(a=12\\)",
+                "\\(a=2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     }

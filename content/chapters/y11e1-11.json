@@ -7730,6 +7730,57 @@
             "\\(25\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The polynomial \\(2x^3-4x^2+3x-6=0\\) has roots \\(\\alpha,\\beta\\) and \\(\\gamma\\).\nCalculate the value of \\(\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}+\\dfrac{1}{\\gamma}\\) .",
+          "hint": "Put the three fractions over one denominator.",
+          "steps": [
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha}{\\alpha\\beta\\gamma}\\)"
+            },
+            {
+              "explain": "Sum of pairs.",
+              "work": "\\(\\dfrac{c}{a}=\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Product.",
+              "work": "\\(-\\dfrac{d}{a}=3\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{3}{2}\\div3=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These use a wrong sign or invert the ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "roots",
+              "note": "Symmetric sums."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(2\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

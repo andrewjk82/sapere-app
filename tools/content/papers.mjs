@@ -143,6 +143,7 @@ export const PAPERS = [
   ['smithshill2025-e1', 'Smiths Hill High School', 2025, 12, 'Trial', E1],
   ['stgeorgegirls2020-ext2', 'St George Girls High School', 2020, 12, 'Trial', E2],
   ['stgeorgegirls2020-adv', 'St George Girls High School', 2020, 12, 'Trial', A],
+  ['stgeorgegirls2020-e1', 'St George Girls High School', 2020, 12, 'Trial', E1],
   ['sydneyboys2020-ext2', 'Sydney Boys High School', 2020, 12, 'Trial', E2],
   ['y12adv-task1', 'School not recorded', null, 12, 'Task 1', A],
   // Year 11

@@ -2854,6 +2854,53 @@
             "Domain \\([\\dfrac{1}{2},0]\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of the function \\(y=\\tan^{-1}\\dfrac{1}{2}(x-2)\\) is to be transformed by a translation left by 1 unit, then a horizontal dilation with a scale factor of 2.\nThe equation of the transformed graph is:",
+          "hint": "Apply the changes to x one at a time, in order.",
+          "steps": [
+            {
+              "explain": "Translate left \\(1\\): replace \\(x\\) with \\(x+1\\).",
+              "work": "\\(y=\\tan^{-1}\\dfrac{1}{2}(x-1)\\)"
+            },
+            {
+              "explain": "Dilate by \\(2\\): replace \\(x\\) with \\(\\dfrac{x}{2}\\).",
+              "work": "\\(y=\\tan^{-1}\\dfrac{1}{2}\\left(\\dfrac{x}{2}-1\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=\\tan^{-1}\\left(\\dfrac{x-2}{4}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A swaps the order; C and D multiply \\(x\\) by \\(2\\) instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "translation",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\tan^{-1}\\left(\\dfrac{x-3}{4}\\right)\\)",
+            "\\(y=\\tan^{-1}\\left(\\dfrac{x-2}{4}\\right)\\)",
+            "\\(y=\\tan^{-1}(x-2)\\)",
+            "\\(y=\\tan^{-1}\\left(x-\\dfrac{1}{2}\\right)\\)"
+          ],
+          "answer": 1
         }
       ]
     }

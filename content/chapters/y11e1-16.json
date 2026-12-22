@@ -2107,6 +2107,57 @@
             "\\(\\sin(3x-y)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equivalent to \\(\\cos5x\\cos2x-\\sin6x\\sin3x\\) ?",
+          "hint": "Turn each product into a sum.",
+          "steps": [
+            {
+              "explain": "First product.",
+              "work": "\\(\\cos5x\\cos2x=\\dfrac{1}{2}(\\cos3x+\\cos7x)\\)"
+            },
+            {
+              "explain": "Second product.",
+              "work": "\\(\\sin6x\\sin3x=\\dfrac{1}{2}(\\cos3x-\\cos9x)\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{1}{2}(\\cos7x+\\cos9x)\\)"
+            },
+            {
+              "explain": "Sum to product.",
+              "work": "\\(\\cos8x\\cos x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Test \\(x=0\\): the value is \\(1\\), which rules out C; A and B do not match the identity."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent to",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos7x-\\sin9x\\)",
+            "\\(\\cos3x-\\sin3x\\)",
+            "\\(\\sin8x\\sin x\\)",
+            "\\(\\cos8x\\cos x\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -4173,6 +4224,145 @@
           },
           "answer": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\) gives \\(\\dfrac{2}{1+\\cos x}=1+t^2=\\sec^2\\dfrac{x}{2}\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the expansion of \\(\\sin3A\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-e1-q16ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Prove the trigonometric identity \\(\\sin3A=3\\sin A-4\\sin^3A\\).",
+              "hint": "Split the angle into a double angle and a single angle.",
+              "steps": [
+                {
+                  "explain": "Compound angle.",
+                  "work": "\\(\\sin(2A+A)=\\sin2A\\cos A+\\cos2A\\sin A\\)"
+                },
+                {
+                  "explain": "Double angles.",
+                  "work": "\\(2\\sin A\\cos^2A+(1-2\\sin^2A)\\sin A\\)"
+                },
+                {
+                  "explain": "Replace \\(\\cos^2A\\).",
+                  "work": "\\(2\\sin A(1-\\sin^2A)+\\sin A-2\\sin^3A\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(3\\sin A-4\\sin^3A\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Compound angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\(\\sin(2A+A)\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2020-e1-q16aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, show that the equation \\(6x-8x^3=1\\) has the roots \\(\\sin\\dfrac{\\pi}{18}\\), \\(\\sin\\dfrac{5\\pi}{18}\\) and \\(\\sin\\dfrac{25\\pi}{18}\\). Hint: Let \\(x=\\sin A\\).",
+              "hint": "Halve the equation and compare with part (i).",
+              "steps": [
+                {
+                  "explain": "Let \\(x=\\sin A\\).",
+                  "work": "\\(2(3\\sin A-4\\sin^3A)=1\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\sin3A=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Solutions.",
+                  "work": "\\(3A=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6},\\ \\dfrac{25\\pi}{6}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(A=\\dfrac{\\pi}{18},\\ \\dfrac{5\\pi}{18},\\ \\dfrac{25\\pi}{18}\\)"
+                },
+                {
+                  "explain": "The three sines are different, and a cubic has at most three roots.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use \\(\\sin3A\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sin3A=\\dfrac{1}{2}\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2020-e1-q16aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Hence show that \\(\\sin\\dfrac{\\pi}{18}\\times\\sin\\dfrac{5\\pi}{18}\\times\\sin\\dfrac{25\\pi}{18}=-\\dfrac{1}{8}\\) .",
+              "hint": "Use the product of the roots.",
+              "steps": [
+                {
+                  "explain": "Standard form.",
+                  "work": "\\(8x^3-6x+1=0\\)"
+                },
+                {
+                  "explain": "Product of roots.",
+                  "work": "\\(-\\dfrac{d}{a}=-\\dfrac{1}{8}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Product of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "answer": "Product of roots of \\(8x^3-6x+1=0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6634,6 +6824,61 @@
             "\\(x=\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12},\\ 1\\)",
             "\\(x=\\tan\\dfrac{\\pi}{4},\\ \\tan\\dfrac{5\\pi}{4},\\ \\tan\\dfrac{9\\pi}{4}\\)",
             "\\(x=\\tan\\dfrac{\\pi}{9},\\ \\tan\\dfrac{4\\pi}{9},\\ \\tan\\dfrac{7\\pi}{9}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the t-formulae to solve the equation \\(\\cos x-\\sin x=1\\) where \\(0\\le x\\le2\\pi\\).",
+          "hint": "Replace with t, and check the value the substitution misses.",
+          "steps": [
+            {
+              "explain": "With \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\dfrac{1-t^2-2t}{1+t^2}=1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-2t^2-2t=0\\Rightarrow t=0,\\ -1\\)"
+            },
+            {
+              "explain": "Solve with \\(0\\le\\dfrac{x}{2}\\le\\pi\\).",
+              "work": "\\(\\dfrac{x}{2}=0,\\ \\pi,\\ \\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(x=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)"
+            },
+            {
+              "explain": "Check \\(x=\\pi\\), where \\(t\\) is undefined.",
+              "work": "\\(\\cos\\pi-\\sin\\pi=-1\\ne1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C miss solutions; \\(\\dfrac{\\pi}{2}\\) gives \\(-1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "t-formulae",
+              "note": "Check \\(x=\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)",
+            "\\(x=0,\\ \\dfrac{3\\pi}{2}\\)",
+            "\\(x=\\dfrac{3\\pi}{2}\\) only",
+            "\\(x=0,\\ \\dfrac{\\pi}{2},\\ 2\\pi\\)"
           ],
           "answer": 0
         }
@@ -9946,6 +10191,57 @@
             "\\(x=1.97\\) only",
             "\\(x=2.62,\\ 0.52\\)",
             "\\(x=1.29,\\ 6.16\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Express \\(2\\sqrt3\\sin x-2\\cos x\\) in the form \\(R\\cos(x+\\alpha)\\), where \\(R>0\\) and \\([0,2\\pi]\\) .",
+          "hint": "Expand and match both coefficients, watching the quadrant.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(R\\cos x\\cos\\alpha-R\\sin x\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match.",
+              "work": "\\(R\\cos\\alpha=-2,\\qquad R\\sin\\alpha=-2\\sqrt3\\)"
+            },
+            {
+              "explain": "Length.",
+              "work": "\\(R=\\sqrt{4+12}=4\\)"
+            },
+            {
+              "explain": "Both are negative, so third quadrant.",
+              "work": "\\(\\alpha=\\pi+\\dfrac{\\pi}{3}=\\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "At \\(x=0\\) the value must be \\(-2\\); B, C and D fail that test or the sine term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the form",
+              "note": "Check the quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\cos\\left(x+\\dfrac{4\\pi}{3}\\right)\\)",
+            "\\(4\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(4\\cos\\left(x+\\dfrac{2\\pi}{3}\\right)\\)",
+            "\\(4\\cos\\left(x+\\dfrac{5\\pi}{3}\\right)\\)"
           ],
           "answer": 0
         }

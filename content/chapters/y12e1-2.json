@@ -1129,6 +1129,199 @@
           },
           "answer": "\\(n=1\\): \\(8\\). If \\(3^{2k}-1=8P\\) then \\(3^{2k+2}-1=8(9P+1)\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q12c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Consider the statement \\(P(n)\\):\n\\(2^0+2^1+2^2+\\cdots+2^{n-1}=2^n-1\\) for integers \\(n\\ge1\\).\nAn attempted proof of this statement by induction is given below.\nProof:\nAssume the statement is true for \\(n=k+1\\).\nThat is, \\(2^0+2^1+2^2+\\cdots+2^{k-1}+2^k=2^{k+1}-1\\)   (1)\nNext, we shall show it is true for \\(n=k\\) by noting that if\n\\(2^0+2^1+2^2+\\cdots+2^{k-1}+2^k=2^{k+1}-1\\)\nis true, then\n\\(2^0+2^1+2^2+\\cdots+2^{k-1}+2^k=2\\times2^k-1\\)\n\\(2^0+2^1+2^2+\\cdots+2^{k-1}+2^k=2^k+2^k-1\\)\nNow subtracting \\(2^k\\) from both sides of this equation, we have\n\\(2^0+2^1+2^2+\\cdots+2^{k-1}=2^k-1\\)\nWhich is true by statement (1). Therefore, by the principle of induction, the statement \\(P(n)\\) is true.\nGive two reasons why the given proof is incorrect and does not prove \\(P(n)\\).",
+          "hint": "Compare with the usual structure of induction.",
+          "steps": [
+            {
+              "explain": "Reason 1: no first case is checked.",
+              "work": "\\(n=1:\\ 2^0=1=2^1-1\\ \\text{was never shown}\\)"
+            },
+            {
+              "explain": "Reason 2: the step goes the wrong way.",
+              "work": "It assumes the case \\(n=k+1\\) and deduces \\(n=k\\). Induction must assume \\(n=k\\) and prove \\(n=k+1\\)."
+            },
+            {
+              "explain": "So the chain of cases never starts and never moves upward.",
+              "work": "\\(P(1)\\Rightarrow P(2)\\Rightarrow\\cdots\\ \\text{is not established}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two reasons",
+              "note": "Base case and direction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "1. There is no base case \\(n=1\\). 2. The induction step runs backwards: it assumes \\(n=k+1\\) and deduces \\(n=k\\), instead of assuming \\(n=k\\) and proving \\(n=k+1\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q14a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\(3^{3n}+2^{n+2}\\) is divisible by 5 for all positive integers \\(n\\ge1\\).",
+          "hint": "Use the assumption to replace one of the powers.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(3^3+2^3=35=5\\times7\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(3^{3k}=5M-2^{k+2}\\)"
+            },
+            {
+              "explain": "Consider \\(k+1\\).",
+              "work": "\\(3^{3k+3}+2^{k+3}=27\\times3^{3k}+2\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(27(5M-2^{k+2})+2\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(135M-25\\times2^{k+2}=5\\left(27M-5\\times2^{k+2}\\right)\\)"
+            },
+            {
+              "explain": "So it holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 5",
+              "note": "Take out \\(5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(35\\). If \\(3^{3k}+2^{k+2}=5M\\) then the next term is \\(5(27M-5\\cdot2^{k+2})\\).",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the expression \\(2\\sin x\\cos(2k+1)x\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-e1-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(2\\sin x\\cos(2k+1)x=\\sin2(k+1)x-\\sin2kx\\).",
+              "hint": "Use the product to sum identity.",
+              "steps": [
+                {
+                  "explain": "Identity.",
+                  "work": "\\(2\\sin A\\cos B=\\sin(A+B)+\\sin(A-B)\\)"
+                },
+                {
+                  "explain": "With \\(A=x\\), \\(B=(2k+1)x\\).",
+                  "work": "\\(\\sin(2k+2)x+\\sin(-2kx)\\)"
+                },
+                {
+                  "explain": "Sine is odd.",
+                  "work": "\\(\\sin2(k+1)x-\\sin2kx\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product to sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "Product to sum.",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2020-e1-q15bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Using the result from part (i), prove by mathematical induction that\n\\(\\cos x+\\cos3x+\\cos5x+\\cdots+\\cos(2n-1)x=\\dfrac{\\sin2nx}{2\\sin x}\\)\nfor all integers \\(n\\), \\(n\\ge1\\).",
+              "hint": "Add the next term and use part (i).",
+              "steps": [
+                {
+                  "explain": "\\(n=1\\).",
+                  "work": "\\(\\dfrac{\\sin2x}{2\\sin x}=\\dfrac{2\\sin x\\cos x}{2\\sin x}=\\cos x\\)"
+                },
+                {
+                  "explain": "Assume true for \\(n=k\\).",
+                  "work": "\\(\\cos x+\\cdots+\\cos(2k-1)x=\\dfrac{\\sin2kx}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "Add the next term.",
+                  "work": "\\(\\dfrac{\\sin2kx}{2\\sin x}+\\cos(2k+1)x\\)"
+                },
+                {
+                  "explain": "One denominator.",
+                  "work": "\\(\\dfrac{\\sin2kx+2\\sin x\\cos(2k+1)x}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\dfrac{\\sin2(k+1)x}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "So it holds for all \\(n\\ge1\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "induction",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "Base: \\(\\dfrac{\\sin2x}{2\\sin x}=\\cos x\\). Step uses part (i).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },

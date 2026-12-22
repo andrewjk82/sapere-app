@@ -1213,6 +1213,53 @@
             "\\(45\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the coefficient of \\(x^4\\) in the expansion \\(\\left(x+\\dfrac{3}{x}\\right)^8\\) ?",
+          "hint": "Write the general term and find which one has the required power.",
+          "steps": [
+            {
+              "explain": "General term.",
+              "work": "\\({}^8C_k\\,x^{8-k}\\left(\\dfrac{3}{x}\\right)^k={}^8C_k\\,3^k\\,x^{8-2k}\\)"
+            },
+            {
+              "explain": "Set the power to \\(4\\).",
+              "work": "\\(8-2k=4\\Rightarrow k=2\\)"
+            },
+            {
+              "explain": "Coefficient.",
+              "work": "\\({}^8C_2\\times3^2=28\\times9=252\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(28\\) forgets the power of \\(3\\); \\(84\\) multiplies by \\(3\\) only; \\(56\\) is \\({}^8C_3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "Include the constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(28\\)",
+            "\\(56\\)",
+            "\\(84\\)",
+            "\\(252\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -5391,6 +5438,109 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the word STATISTICS.",
+          "parts": [
+            {
+              "id": "stgeorgegirls2020-e1-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) How many arrangements of the letters are there?",
+              "hint": "Divide by the factorial of each repeated letter.",
+              "steps": [
+                {
+                  "explain": "Count the letters.",
+                  "work": "\\(S\\times3,\\ T\\times3,\\ A\\times1,\\ I\\times2,\\ C\\times1\\quad(10)\\)"
+                },
+                {
+                  "explain": "Formula.",
+                  "work": "\\(\\dfrac{10!}{3!\\,3!\\,2!}=50\\,400\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These ignore one or more repeated letters."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "arrangements",
+                  "note": "Repeated letters."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(50\\,400\\)",
+                "\\(3\\,628\\,800\\)",
+                "\\(100\\,800\\)",
+                "\\(5\\,040\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2020-e1-q11cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) How many arrangements of the letters are there where the A and C are next to each other?",
+              "hint": "Treat the pair as one object, then order the pair.",
+              "steps": [
+                {
+                  "explain": "Join A and C into one block: \\(9\\) objects.",
+                  "work": "\\(\\dfrac{9!}{3!\\,3!\\,2!}=5040\\)"
+                },
+                {
+                  "explain": "A and C can swap.",
+                  "work": "\\(5040\\times2=10\\,080\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(5040\\) forgets the order inside the block."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "next to each other",
+                  "note": "One block."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10\\,080\\)",
+                "\\(5\\,040\\)",
+                "\\(20\\,160\\)",
+                "\\(40\\,320\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8835,6 +8985,53 @@
             "\\(\\dfrac{6}{19}\\times\\dfrac{5}{18}\\times\\dfrac{13}{17}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "stgeorgegirls2020-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In a barrel there are 50 marbles of various colours. Of these, 5 are green, 17 are blue, 12 are yellow, 12 are purple and 4 are orange.\nWhat is the least number of marbles that can be selected from the barrel to ensure that 7 of the selected marbles are of the same colour?",
+          "hint": "Think about the worst possible selection.",
+          "steps": [
+            {
+              "explain": "Take as many as possible with no colour reaching \\(7\\).",
+              "work": "\\(5+6+6+6+4=27\\)"
+            },
+            {
+              "explain": "Green and orange have fewer than \\(6\\), so take all of them.",
+              "work": "\\(\\text{blue, yellow, purple: }6\\text{ each}\\)"
+            },
+            {
+              "explain": "The next marble forces a seventh.",
+              "work": "\\(27+1=28\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(31\\) assumes every colour has at least \\(6\\); \\(27\\) is one short."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "ensure",
+              "note": "Pigeonhole, worst case."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2020 HSC Trial Examination Mathematics Extension 1",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(28\\)",
+            "\\(31\\)",
+            "\\(27\\)",
+            "\\(35\\)"
+          ],
+          "answer": 0
         }
       ]
     }
