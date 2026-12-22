@@ -32,8 +32,8 @@ export default function TestScoresChart({ scores, color = 'var(--h-ac)', intro =
         <strong><CountUp value={percentOf(latest)} intro={intro} delay={600} />%{change ? `, ${change > 0 ? 'up' : 'down'} ${Math.abs(change)}` : ''}</strong>
         {recent.length > 1 && (
           <svg viewBox="0 0 210 56" aria-hidden="true">
-            <polyline pathLength="1" points={dots.map((d) => d.join(',')).join(' ')} fill="none" stroke="var(--h-ac)" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
-            {dots.map(([cx, cy], i) => <circle key={entries[entries.length - recent.length + i].id} cx={cx} cy={cy} r="5" fill="var(--h-ac)" style={{ '--i': i }} />)}
+            <polyline points={dots.map((d) => d.join(',')).join(' ')} fill="none" stroke="var(--h-ac)" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
+            {dots.map(([cx, cy], i) => <circle key={entries[entries.length - recent.length + i].id} cx={cx} cy={cy} r="5" fill="var(--h-ac)" style={{ '--drop': `${56 - cy}px` }} />)}
           </svg>
         )}
       </button>

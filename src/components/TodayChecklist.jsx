@@ -10,6 +10,15 @@ import './daily-bingo.css';
 const MAX_CUSTOM = 8;
 const read = (key) => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } };
 
+// Ticks this device has already drawn. A tick is drawn by hand once: when the app opens, or when the student comes back
+// to the Dashboard after finishing a task. After that it is simply there.
+const drawnTicks = new Set();
+function Tick({ id }) {
+  const [fresh] = useState(() => !drawnTicks.has(id));
+  useEffect(() => { drawnTicks.add(id); }, [id]);
+  return <Check size={16} strokeWidth={3.5} className={fresh ? 'is-drawing' : undefined} />;
+}
+
 export default function TodayChecklist({ uid, planItems }) {
   const storeKey = `sapere:todoExtra:v1:${uid}:${todayKey()}`;
   const [extra, setExtra] = useState(() => read(storeKey)); // { keys: string[], custom: {id,text,done}[] }
@@ -31,7 +40,7 @@ export default function TodayChecklist({ uid, planItems }) {
     ...picked.map((p) => ({ ...p, removable: true, onRemove: () => save({ ...extra, keys: keys.filter((k) => k !== p.key) }) })),
     ...custom.map((c) => ({
       key: `c-${c.id}`, title: c.text, sub: 'My task', done: c.done, removable: true,
-      onClick: () => save({ ...extra, custom: custom.map((x) => (x.id === c.id ? { ...x, done: !x.done } : x)) }),
+      onClick: () => { drawnTicks.delete(`${storeKey}:c-${c.id}`); save({ ...extra, custom: custom.map((x) => (x.id === c.id ? { ...x, done: !x.done } : x)) }); },
       onRemove: () => save({ ...extra, custom: custom.filter((x) => x.id !== c.id) }),
     })),
   ];
@@ -51,13 +60,13 @@ export default function TodayChecklist({ uid, planItems }) {
         <span className={`todo-count${left === 0 ? ' is-all' : ''}`}>{left === 0 ? 'All done' : `${rows.length - left}/${rows.length}`}</span>
       </header>
       <ul className="todo-list">
-        {rows.map((p) => {
+        {rows.map((p, i) => {
           const Icon = p.icon;
           const done = p.done === true;
           return (
-            <li key={p.key} className="todo-li">
+            <li key={p.key} className="todo-li" style={{ '--i': i }}>
               <button type="button" className={`todo-item${done ? ' is-done' : ''}`} onClick={p.onClick} aria-label={`${p.title}${done ? ', done' : ', not done'}`}>
-                <span className="todo-box" aria-hidden="true">{done && <Check size={16} strokeWidth={3.5} />}</span>
+                <span className="todo-box" aria-hidden="true">{done && <Tick id={`${storeKey}:${p.key}`} />}</span>
                 <span className="todo-text">
                   <b>{p.title}</b>
                   <small>{p.sub}</small>

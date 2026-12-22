@@ -14,7 +14,7 @@ const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eig
 const WEEK = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((day) => ({ day, score: 0, total: 0, completed: false, isToday: false }));
 const daysText = (n) => (n === 0 ? 'Today' : `${n} day${n === 1 ? '' : 's'}`);
 // The opening animation plays once per app start, not every time the student comes back to this page.
-const INTRO_MS = 2600;
+const INTRO_MS = 3400;
 let introPlayed = false;
 
 export default function StudentHome({ uid, profile, name, streak, plan, week, lesson, exams, feedback, studyRoomOn, setActiveTab, showToast, compact, medals, studyRoom, journeyMap }) {
