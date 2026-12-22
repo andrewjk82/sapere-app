@@ -19395,6 +19395,56 @@
             "origin": "teacher",
             "part": "a"
           }
+        },
+        {
+          "id": "roseville2022-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "If \\(y=\\log_{2}4x\\), what is \\(\\dfrac{dy}{dx}\\)?",
+          "hint": "You can only differentiate natural logarithms directly. First use the change of base rule to write \\(\\log_2 4x\\) as a quotient of natural logarithms, then differentiate; the denominator \\(\\log_e2\\) is a constant.",
+          "steps": [
+            {
+              "explain": "Change the base to \\(e\\): \\(\\log_ab=\\dfrac{\\log_eb}{\\log_ea}\\).",
+              "work": "\\(y=\\log_{2}4x=\\dfrac{\\log_{e}4x}{\\log_{e}2}\\)"
+            },
+            {
+              "explain": "Split the numerator using a log law, or differentiate directly. Here differentiate directly: \\(\\log_e2\\) is just a constant.",
+              "work": "\\(y=\\dfrac{1}{\\log_{e}2}\\cdot\\log_{e}4x\\)"
+            },
+            {
+              "explain": "Differentiate \\(\\log_e4x\\): the chain rule gives \\(\\dfrac{4}{4x}=\\dfrac{1}{x}\\).",
+              "work": "\\(\\dfrac{d}{dx}\\log_{e}4x=\\dfrac{4}{4x}=\\dfrac{1}{x}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{\\log_{e}2}\\times\\dfrac{1}{x}=\\dfrac{1}{x\\log_{e}2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, C and D are not derivatives: they still contain \\(\\log_e\\) of \\(x\\) in the numerator, so they are not the result of differentiating."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "what is",
+              "note": "Change of base first: \\(\\log_24x=\\dfrac{\\ln4x}{\\ln2}\\), then \\(\\dfrac{d}{dx}\\ln4x=\\dfrac{1}{x}\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{\\log_{e}4x}{\\log_{e}8}\\)",
+            "\\(\\dfrac{1}{x\\log_{e}2}\\)",
+            "\\(\\dfrac{\\log_{e}2x}{\\log_{e}2}\\)",
+            "\\(\\dfrac{\\log_{e}4}{\\log_{e}2x}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{1}{x\\log_{e}2}\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q8"
+          }
         }
       ]
     },

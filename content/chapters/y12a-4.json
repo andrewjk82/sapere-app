@@ -18298,6 +18298,93 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2022-adv-q25",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Answer both parts of this question.",
+          "parts": [
+            {
+              "id": "roseville2022-adv-q25-a",
+              "type": "review",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Show that \\(\\dfrac{d}{dx}\\left(3x^{2}e^{2x+1}\\right)=6xe^{2x+1}(x+1)\\).",
+              "hint": "The expression is a product of \\(3x^{2}\\) and \\(e^{2x+1}\\). Use the product rule, and the chain rule for \\(e^{2x+1}\\).",
+              "steps": [
+                {
+                  "explain": "Let \\(u=3x^{2}\\) and \\(v=e^{2x+1}\\).",
+                  "work": "\\(u'=6x\\)\n\\(v'=2e^{2x+1}\\) (chain rule: \\(\\dfrac{d}{dx}e^{2x+1}=2e^{2x+1}\\))"
+                },
+                {
+                  "explain": "Apply the product rule \\((uv)'=u'v+uv'\\).",
+                  "work": "\\(\\dfrac{d}{dx}\\left(3x^{2}e^{2x+1}\\right)=6x\\,e^{2x+1}+3x^{2}\\cdot2e^{2x+1}\\)\n\\(=6xe^{2x+1}+6x^{2}e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Factorise out the common factor \\(6xe^{2x+1}\\).",
+                  "work": "\\(=6xe^{2x+1}(1+x)\\)\n\\(=6xe^{2x+1}(x+1)\\)\nas required."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product rule with the chain rule for \\(e^{2x+1}\\), then factorise \\(6xe^{2x+1}\\)."
+                }
+              ],
+              "answer": "Product rule: 6x e^(2x+1) + 3x^2 * 2e^(2x+1) = 6x e^(2x+1) + 6x^2 e^(2x+1) = 6x e^(2x+1)(1+x).",
+              "solution": "Product rule: 6x e^(2x+1) + 3x^2 * 2e^(2x+1) = 6x e^(2x+1) + 6x^2 e^(2x+1) = 6x e^(2x+1)(1+x).",
+              "manual": true
+            },
+            {
+              "id": "roseville2022-adv-q25-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Hence, evaluate \\(\\displaystyle\\int_{1}^{2}x(x+1)e^{2x+1}dx\\).",
+              "hint": "Part (a) tells you that \\(6xe^{2x+1}(x+1)\\) is the derivative of \\(3x^{2}e^{2x+1}\\). Your integrand is one sixth of that expression, so integrate by comparing with the result of part (a).",
+              "steps": [
+                {
+                  "explain": "From part (a): \\(\\displaystyle\\int6x(x+1)e^{2x+1}dx=3x^{2}e^{2x+1}+C\\).",
+                  "work": "\\(\\displaystyle\\int x(x+1)e^{2x+1}dx=\\dfrac{1}{6}\\times3x^{2}e^{2x+1}+C\\)\n\\(=\\dfrac{1}{2}x^{2}e^{2x+1}+C\\)"
+                },
+                {
+                  "explain": "Evaluate between the limits \\(1\\) and \\(2\\).",
+                  "work": "\\(\\left[\\dfrac{1}{2}x^{2}e^{2x+1}\\right]_{1}^{2}=\\dfrac{1}{2}(4)e^{5}-\\dfrac{1}{2}(1)e^{3}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=2e^{5}-\\dfrac{1}{2}e^{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A is the integral of \\(6x(x+1)e^{2x+1}\\): the factor \\(\\dfrac{1}{6}\\) is forgotten.\nC subtracts \\(e^3\\) instead of \\(\\dfrac{1}{2}e^{3}\\): the \\(\\dfrac{1}{2}\\) on the lower limit is missed.\nD uses a factor of \\(\\dfrac{1}{2}\\) instead of \\(\\dfrac{1}{6}\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a): \\(\\dfrac{d}{dx}\\left(3x^2e^{2x+1}\\right)=6xe^{2x+1}(x+1)\\), so divide by 6 when integrating."
+                }
+              ],
+              "options": [
+                "\\(12e^{5}-3e^{3}\\)",
+                "\\(2e^{5}-\\dfrac{1}{2}e^{3}\\)",
+                "\\(2e^{5}-e^{3}\\)",
+                "\\(6e^{5}-\\dfrac{3}{2}e^{3}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(2e^{5}-\\dfrac{1}{2}e^{3}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q25"
+          }
         }
       ]
     },

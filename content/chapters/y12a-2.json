@@ -6642,6 +6642,112 @@
             "marks": 1,
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Consider the curve \\(y=\\dfrac{x^{2}}{x-2}\\).",
+          "parts": [
+            {
+              "id": "roseville2022-adv-q27-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "State the domain of the curve.",
+              "hint": "A fraction is undefined when its denominator is zero. Find the \\(x\\)-value that makes the denominator zero.",
+              "steps": [
+                {
+                  "explain": "The denominator is \\(x-2\\); it equals zero when \\(x=2\\). The function is undefined there (the curve has a vertical asymptote at \\(x=2\\)).",
+                  "work": "\\(x-2=0\\Rightarrow x=2\\)"
+                },
+                {
+                  "explain": "Every other real number is allowed.",
+                  "work": "\\(\\text{Domain: }x\\in\\mathbb{R},\\ x\\neq2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 380\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.4\" y1=\"210.0\" x2=\"366.4\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"372.0,210.0 365.0,212.8 365.0,207.2\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"310.8\" x2=\"120.0\" y2=\"-29.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"120.0,-34.8 122.8,-27.8 117.2,-27.8\" fill=\"#475569\"/><text x=\"368.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"131.0\" y=\"-25.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"168.0\" y1=\"207.0\" x2=\"168.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"216.0\" y1=\"207.0\" x2=\"216.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"264.0\" y1=\"207.0\" x2=\"264.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"312.0\" y1=\"207.0\" x2=\"312.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"312.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"117.0\" y1=\"114.0\" x2=\"123.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"118.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"117.0\" y1=\"18.0\" x2=\"123.0\" y2=\"18.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"22.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"168.0\" y1=\"308.4\" x2=\"168.0\" y2=\"-30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"174.0\" y=\"-26.0\" text-anchor=\"start\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 2</text><polyline points=\"33.6,265.5 34.3,265.0 34.9,264.4 35.6,263.8 36.3,263.2 36.9,262.7 37.6,262.1 38.2,261.5 38.9,260.9 39.6,260.4 40.2,259.8 40.9,259.2 41.6,258.7 42.2,258.1 42.9,257.5 43.6,257.0 44.2,256.4 44.9,255.8 45.5,255.3 46.2,254.7 46.9,254.1 47.5,253.6 48.2,253.0 48.9,252.5 49.5,251.9 50.2,251.4 50.9,250.8 51.5,250.3 52.2,249.7 52.8,249.2 53.5,248.6 54.2,248.1 54.8,247.5 55.5,247.0 56.2,246.4 56.8,245.9 57.5,245.4 58.2,244.8 58.8,244.3 59.5,243.8 60.1,243.2 60.8,242.7 61.5,242.2 62.1,241.6 62.8,241.1 63.5,240.6 64.1,240.1 64.8,239.5 65.5,239.0 66.1,238.5 66.8,238.0 67.4,237.5 68.1,237.0 68.8,236.4 69.4,235.9 70.1,235.4 70.8,234.9 71.4,234.4 72.1,233.9 72.8,233.4 73.4,232.9 74.1,232.5 74.7,232.0 75.4,231.5 76.1,231.0 76.7,230.5 77.4,230.0 78.1,229.6 78.7,229.1 79.4,228.6 80.1,228.1 80.7,227.7 81.4,227.2 82.0,226.8 82.7,226.3 83.4,225.9 84.0,225.4 84.7,225.0 85.4,224.5 86.0,224.1 86.7,223.6 87.4,223.2 88.0,222.8 88.7,222.4 89.3,221.9 90.0,221.5 90.7,221.1 91.3,220.7 92.0,220.3 92.7,219.9 93.3,219.5 94.0,219.1 94.7,218.8 95.3,218.4 96.0,218.0 96.6,217.6 97.3,217.3 98.0,216.9 98.6,216.6 99.3,216.2 100.0,215.9 100.6,215.6 101.3,215.2 102.0,214.9 102.6,214.6 103.3,214.3 103.9,214.0 104.6,213.7 105.3,213.5 105.9,213.2 106.6,212.9 107.3,212.7 107.9,212.4 108.6,212.2 109.3,212.0 109.9,211.8 110.6,211.5 111.2,211.4 111.9,211.2 112.6,211.0 113.2,210.8 113.9,210.7 114.6,210.6 115.2,210.4 115.9,210.3 116.5,210.2 117.2,210.2 117.9,210.1 118.5,210.0 119.2,210.0 119.9,210.0 120.5,210.0 121.2,210.0 121.9,210.1 122.5,210.1 123.2,210.2 123.8,210.3 124.5,210.5 125.2,210.6 125.8,210.8 126.5,211.0 127.2,211.3 127.8,211.5 128.5,211.8 129.2,212.2 129.8,212.5 130.5,212.9 131.1,213.4 131.8,213.9 132.5,214.4 133.1,215.0 133.8,215.6 134.5,216.2 135.1,217.0 135.8,217.7 136.5,218.6 137.1,219.5 137.8,220.5 138.4,221.5 139.1,222.6 139.8,223.9 140.4,225.2 141.1,226.6 141.8,228.1 142.4,229.7 143.1,231.4 143.8,233.3 144.4,235.3 145.1,237.5 145.7,239.8 146.4,242.3 147.1,245.0 147.7,248.0 148.4,251.2 149.1,254.6 149.7,258.4 150.4,262.5 151.1,266.9 151.7,271.8 152.4,277.2 153.0,283.0 153.7,289.5 154.4,296.7 155.0,304.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"186.8,-27.1 187.7,-22.5 188.6,-18.4 189.5,-14.6 190.4,-11.3 191.3,-8.2 192.2,-5.5 193.1,-3.0 194.0,-0.7 194.9,1.3 195.7,3.2 196.6,4.9 197.5,6.4 198.4,7.8 199.3,9.1 200.2,10.2 201.1,11.3 202.0,12.2 202.9,13.1 203.8,13.8 204.6,14.5 205.5,15.1 206.4,15.6 207.3,16.1 208.2,16.5 209.1,16.8 210.0,17.1 210.9,17.4 211.8,17.6 212.7,17.8 213.5,17.9 214.4,17.9 215.3,18.0 216.2,18.0 217.1,18.0 218.0,17.9 218.9,17.8 219.8,17.7 220.7,17.6 221.6,17.4 222.5,17.2 223.3,17.0 224.2,16.8 225.1,16.5 226.0,16.3 226.9,16.0 227.8,15.7 228.7,15.3 229.6,15.0 230.5,14.6 231.4,14.3 232.2,13.9 233.1,13.5 234.0,13.1 234.9,12.7 235.8,12.2 236.7,11.8 237.6,11.3 238.5,10.8 239.4,10.3 240.3,9.9 241.2,9.4 242.0,8.8 242.9,8.3 243.8,7.8 244.7,7.3 245.6,6.7 246.5,6.2 247.4,5.6 248.3,5.0 249.2,4.4 250.1,3.9 250.9,3.3 251.8,2.7 252.7,2.1 253.6,1.5 254.5,0.9 255.4,0.2 256.3,-0.4 257.2,-1.0 258.1,-1.6 259.0,-2.3 259.9,-2.9 260.7,-3.6 261.6,-4.2 262.5,-4.9 263.4,-5.6 264.3,-6.2 265.2,-6.9 266.1,-7.6 267.0,-8.3 267.9,-8.9 268.8,-9.6 269.6,-10.3 270.5,-11.0 271.4,-11.7 272.3,-12.4 273.2,-13.1 274.1,-13.8 275.0,-14.5 275.9,-15.2 276.8,-16.0 277.7,-16.7 278.5,-17.4 279.4,-18.1 280.3,-18.8 281.2,-19.6 282.1,-20.3 283.0,-21.0 283.9,-21.8 284.8,-22.5 285.7,-23.3 286.6,-24.0 287.5,-24.7 288.3,-25.5 289.2,-26.2 290.1,-27.0 291.0,-27.7 291.9,-28.5 292.8,-29.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B includes \\(x=2\\), where division by zero occurs. C removes values of \\(x\\) that are allowed (the curve exists for \\(x<2\\) too). D removes \\(x=0\\), but the curve is defined there: \\(y=0\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "domain",
+                  "note": "The domain excludes any \\(x\\) making the denominator zero."
+                }
+              ],
+              "options": [
+                "All real \\(x\\) except \\(x=2\\)",
+                "All real \\(x\\)",
+                "All real \\(x\\) with \\(x>2\\)",
+                "All real \\(x\\) except \\(x=0\\)"
+              ],
+              "answer": 0,
+              "solution": "All real \\(x\\) except \\(x=2\\)"
+            },
+            {
+              "id": "roseville2022-adv-q27-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the coordinates and nature of the stationary points on the curve.",
+              "hint": "Use the quotient rule to find \\(\\dfrac{dy}{dx}\\), set it to zero, then test the sign of \\(\\dfrac{dy}{dx}\\) on either side of each stationary point (or use the second derivative).",
+              "steps": [
+                {
+                  "explain": "Differentiate with the quotient rule: \\(u=x^{2}\\), \\(v=x-2\\).",
+                  "work": "\\(u'=2x,\\ v'=1\\)\n\\(\\dfrac{dy}{dx}=\\dfrac{2x(x-2)-x^{2}\\cdot1}{(x-2)^{2}}\\)\n\\(=\\dfrac{2x^{2}-4x-x^{2}}{(x-2)^{2}}=\\dfrac{x^{2}-4x}{(x-2)^{2}}\\)\n\\(=\\dfrac{x(x-4)}{(x-2)^{2}}\\)"
+                },
+                {
+                  "explain": "Set the derivative equal to zero: the numerator must be zero (the denominator is never zero in the domain).",
+                  "work": "\\(x(x-4)=0\\Rightarrow x=0\\ \\text{or}\\ x=4\\)"
+                },
+                {
+                  "explain": "Find the \\(y\\)-coordinates.",
+                  "work": "\\(x=0:\\ y=\\dfrac{0}{-2}=0\\)\n\\(x=4:\\ y=\\dfrac{16}{2}=8\\)\nStationary points: \\((0,0)\\) and \\((4,8)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 380\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.4\" y1=\"210.0\" x2=\"366.4\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"372.0,210.0 365.0,212.8 365.0,207.2\" fill=\"#475569\"/><line x1=\"120.0\" y1=\"310.8\" x2=\"120.0\" y2=\"-29.2\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"120.0,-34.8 122.8,-27.8 117.2,-27.8\" fill=\"#475569\"/><text x=\"368.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"131.0\" y=\"-25.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"168.0\" y1=\"207.0\" x2=\"168.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"216.0\" y1=\"207.0\" x2=\"216.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"264.0\" y1=\"207.0\" x2=\"264.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"312.0\" y1=\"207.0\" x2=\"312.0\" y2=\"213.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"312.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"117.0\" y1=\"114.0\" x2=\"123.0\" y2=\"114.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"118.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"117.0\" y1=\"18.0\" x2=\"123.0\" y2=\"18.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"22.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"168.0\" y1=\"308.4\" x2=\"168.0\" y2=\"-30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"174.0\" y=\"-26.0\" text-anchor=\"start\" fill=\"#64748b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 2</text><polyline points=\"33.6,265.5 34.3,265.0 34.9,264.4 35.6,263.8 36.3,263.2 36.9,262.7 37.6,262.1 38.2,261.5 38.9,260.9 39.6,260.4 40.2,259.8 40.9,259.2 41.6,258.7 42.2,258.1 42.9,257.5 43.6,257.0 44.2,256.4 44.9,255.8 45.5,255.3 46.2,254.7 46.9,254.1 47.5,253.6 48.2,253.0 48.9,252.5 49.5,251.9 50.2,251.4 50.9,250.8 51.5,250.3 52.2,249.7 52.8,249.2 53.5,248.6 54.2,248.1 54.8,247.5 55.5,247.0 56.2,246.4 56.8,245.9 57.5,245.4 58.2,244.8 58.8,244.3 59.5,243.8 60.1,243.2 60.8,242.7 61.5,242.2 62.1,241.6 62.8,241.1 63.5,240.6 64.1,240.1 64.8,239.5 65.5,239.0 66.1,238.5 66.8,238.0 67.4,237.5 68.1,237.0 68.8,236.4 69.4,235.9 70.1,235.4 70.8,234.9 71.4,234.4 72.1,233.9 72.8,233.4 73.4,232.9 74.1,232.5 74.7,232.0 75.4,231.5 76.1,231.0 76.7,230.5 77.4,230.0 78.1,229.6 78.7,229.1 79.4,228.6 80.1,228.1 80.7,227.7 81.4,227.2 82.0,226.8 82.7,226.3 83.4,225.9 84.0,225.4 84.7,225.0 85.4,224.5 86.0,224.1 86.7,223.6 87.4,223.2 88.0,222.8 88.7,222.4 89.3,221.9 90.0,221.5 90.7,221.1 91.3,220.7 92.0,220.3 92.7,219.9 93.3,219.5 94.0,219.1 94.7,218.8 95.3,218.4 96.0,218.0 96.6,217.6 97.3,217.3 98.0,216.9 98.6,216.6 99.3,216.2 100.0,215.9 100.6,215.6 101.3,215.2 102.0,214.9 102.6,214.6 103.3,214.3 103.9,214.0 104.6,213.7 105.3,213.5 105.9,213.2 106.6,212.9 107.3,212.7 107.9,212.4 108.6,212.2 109.3,212.0 109.9,211.8 110.6,211.5 111.2,211.4 111.9,211.2 112.6,211.0 113.2,210.8 113.9,210.7 114.6,210.6 115.2,210.4 115.9,210.3 116.5,210.2 117.2,210.2 117.9,210.1 118.5,210.0 119.2,210.0 119.9,210.0 120.5,210.0 121.2,210.0 121.9,210.1 122.5,210.1 123.2,210.2 123.8,210.3 124.5,210.5 125.2,210.6 125.8,210.8 126.5,211.0 127.2,211.3 127.8,211.5 128.5,211.8 129.2,212.2 129.8,212.5 130.5,212.9 131.1,213.4 131.8,213.9 132.5,214.4 133.1,215.0 133.8,215.6 134.5,216.2 135.1,217.0 135.8,217.7 136.5,218.6 137.1,219.5 137.8,220.5 138.4,221.5 139.1,222.6 139.8,223.9 140.4,225.2 141.1,226.6 141.8,228.1 142.4,229.7 143.1,231.4 143.8,233.3 144.4,235.3 145.1,237.5 145.7,239.8 146.4,242.3 147.1,245.0 147.7,248.0 148.4,251.2 149.1,254.6 149.7,258.4 150.4,262.5 151.1,266.9 151.7,271.8 152.4,277.2 153.0,283.0 153.7,289.5 154.4,296.7 155.0,304.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"186.8,-27.1 187.7,-22.5 188.6,-18.4 189.5,-14.6 190.4,-11.3 191.3,-8.2 192.2,-5.5 193.1,-3.0 194.0,-0.7 194.9,1.3 195.7,3.2 196.6,4.9 197.5,6.4 198.4,7.8 199.3,9.1 200.2,10.2 201.1,11.3 202.0,12.2 202.9,13.1 203.8,13.8 204.6,14.5 205.5,15.1 206.4,15.6 207.3,16.1 208.2,16.5 209.1,16.8 210.0,17.1 210.9,17.4 211.8,17.6 212.7,17.8 213.5,17.9 214.4,17.9 215.3,18.0 216.2,18.0 217.1,18.0 218.0,17.9 218.9,17.8 219.8,17.7 220.7,17.6 221.6,17.4 222.5,17.2 223.3,17.0 224.2,16.8 225.1,16.5 226.0,16.3 226.9,16.0 227.8,15.7 228.7,15.3 229.6,15.0 230.5,14.6 231.4,14.3 232.2,13.9 233.1,13.5 234.0,13.1 234.9,12.7 235.8,12.2 236.7,11.8 237.6,11.3 238.5,10.8 239.4,10.3 240.3,9.9 241.2,9.4 242.0,8.8 242.9,8.3 243.8,7.8 244.7,7.3 245.6,6.7 246.5,6.2 247.4,5.6 248.3,5.0 249.2,4.4 250.1,3.9 250.9,3.3 251.8,2.7 252.7,2.1 253.6,1.5 254.5,0.9 255.4,0.2 256.3,-0.4 257.2,-1.0 258.1,-1.6 259.0,-2.3 259.9,-2.9 260.7,-3.6 261.6,-4.2 262.5,-4.9 263.4,-5.6 264.3,-6.2 265.2,-6.9 266.1,-7.6 267.0,-8.3 267.9,-8.9 268.8,-9.6 269.6,-10.3 270.5,-11.0 271.4,-11.7 272.3,-12.4 273.2,-13.1 274.1,-13.8 275.0,-14.5 275.9,-15.2 276.8,-16.0 277.7,-16.7 278.5,-17.4 279.4,-18.1 280.3,-18.8 281.2,-19.6 282.1,-20.3 283.0,-21.0 283.9,-21.8 284.8,-22.5 285.7,-23.3 286.6,-24.0 287.5,-24.7 288.3,-25.5 289.2,-26.2 290.1,-27.0 291.0,-27.7 291.9,-28.5 292.8,-29.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"210.0\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"216.0\" cy=\"18.0\" r=\"6\" fill=\"#16a34a\"/><line x1=\"98.4\" y1=\"210.0\" x2=\"141.6\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"192.0\" y1=\"18.0\" x2=\"240.0\" y2=\"18.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"196.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0) maximum</text><text x=\"224.0\" y=\"44.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 8) minimum</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Test the sign of \\(\\dfrac{dy}{dx}\\) on either side. The denominator \\((x-2)^{2}\\) is always positive, so only \\(x(x-4)\\) matters.",
+                  "work": "\\(x=-1:\\ \\dfrac{(-1)(-5)}{9}=\\dfrac{5}{9}>0\\)\n\\(x=1:\\ \\dfrac{(1)(-3)}{1}=-3<0\\)\n\\(x=3:\\ \\dfrac{(3)(-1)}{1}=-3<0\\)\n\\(x=5:\\ \\dfrac{(5)(1)}{9}=\\dfrac{5}{9}>0\\)"
+                },
+                {
+                  "explain": "Decide the nature. At \\(x=0\\) the sign changes from positive to negative: a local maximum. At \\(x=4\\) it changes from negative to positive: a local minimum.",
+                  "work": "\\((0,0)\\ \\text{local maximum},\\qquad(4,8)\\ \\text{local minimum}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A has the nature reversed. B misses the second stationary point at \\(x=4\\). C has the wrong nature at \\((0,0)\\): the sign of \\(\\dfrac{dy}{dx}\\) changes from \\(+\\) to \\(-\\), not \\(-\\) to \\(+\\)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "stationary points",
+                  "note": "Set \\(\\dfrac{dy}{dx}=0\\), then test the sign of \\(\\dfrac{dy}{dx}\\) either side of each stationary point."
+                }
+              ],
+              "options": [
+                "(\\(0,0\\)) local minimum and (\\(4,8\\)) local maximum",
+                "(\\(0,0\\)) local maximum only; no other stationary points",
+                "(\\(0,0\\)) and (\\(4,8\\)) are both local minima",
+                "(\\(0,0\\)) local maximum and (\\(4,8\\)) local minimum"
+              ],
+              "answer": 3,
+              "solution": "(\\(0,0\\)) local maximum and (\\(4,8\\)) local minimum"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q27"
+          }
         }
       ]
     },
@@ -17663,6 +17769,51 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "a-q5"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q16",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Show that the curve \\(y=x^{2}-8\\ln x\\) is concave up for all values of \\(x>0\\).",
+          "hint": "A curve is concave up where the second derivative is positive. Differentiate twice, then explain why the result is positive for every \\(x>0\\).",
+          "steps": [
+            {
+              "explain": "State the condition: the curve is concave up when \\(\\dfrac{d^{2}y}{dx^{2}}>0\\).",
+              "work": "\\(\\dfrac{d^{2}y}{dx^{2}}>0\\Rightarrow\\text{concave up}\\)"
+            },
+            {
+              "explain": "Find the first derivative: \\(\\dfrac{d}{dx}\\ln x=\\dfrac{1}{x}\\).",
+              "work": "\\(y=x^{2}-8\\ln x\\)\n\\(\\dfrac{dy}{dx}=2x-\\dfrac{8}{x}\\)"
+            },
+            {
+              "explain": "Write \\(\\dfrac{8}{x}\\) as \\(8x^{-1}\\) and differentiate again.",
+              "work": "\\(\\dfrac{dy}{dx}=2x-8x^{-1}\\)\n\\(\\dfrac{d^{2}y}{dx^{2}}=2+8x^{-2}=2+\\dfrac{8}{x^{2}}\\)"
+            },
+            {
+              "explain": "Explain the sign. For all \\(x>0\\), \\(x^{2}>0\\) so \\(\\dfrac{8}{x^{2}}>0\\).",
+              "work": "\\(\\dfrac{d^{2}y}{dx^{2}}=2+\\dfrac{8}{x^{2}}>2>0\\)"
+            },
+            {
+              "explain": "Conclude: the second derivative is positive for every \\(x>0\\), so the curve is concave up for all \\(x>0\\).",
+              "work": "Hence the curve is concave up for all \\(x>0\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "concave up",
+              "note": "Concave up means \\(y''>0\\): show \\(y''=2+\\dfrac{8}{x^2}\\) is positive for all \\(x>0\\)."
+            }
+          ],
+          "answer": "y'=2x-8/x, y''=2+8/x^2. For x>0, x^2>0 so 8/x^2>0 and y''>2>0, so the curve is concave up for all x>0.",
+          "solution": "y'=2x-8/x, y''=2+8/x^2. For x>0, x^2>0 so 8/x^2>0 and y''>2>0, so the curve is concave up for all x>0.",
+          "manual": true,
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q16"
           }
         }
       ]
@@ -29707,6 +29858,119 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "d-q2"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q34",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "An isosceles triangle \\(\\triangle ABC\\) is inscribed inside a circle of fixed radius 2 and centre \\(O\\). Let \\(\\theta\\) be defined as in the diagram below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 380\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"210\" cy=\"170\" r=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"210.0,40.0 110.4,253.6 309.6,253.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"309.6\" y2=\"253.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"210.0\" y2=\"253.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"110.4\" y2=\"253.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"166.6\" y1=\"149.7\" x2=\"153.9\" y2=\"143.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.1\" y1=\"143.8\" x2=\"253.4\" y2=\"149.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M220,253.5623892592501 L220,243.5623892592501 L210,243.5623892592501\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"210.0\" cy=\"40.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"210.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"110.4\" cy=\"253.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"94.4\" y=\"259.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"309.6\" cy=\"253.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"323.6\" y=\"259.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"210.0\" cy=\"253.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"210.0\" y=\"273.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"210.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"194.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M210,210 A40,40 0 0 0 240.6,195.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"234.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"275.8\" y=\"209.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "roseville2022-adv-q34-a",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Show that the area of the triangle \\(\\triangle ABC\\) is given by \\(A=4\\sin\\theta(1+\\cos\\theta)\\).",
+              "hint": "Use the right-angled triangle \\(ODC\\) to find the half-base and the distance \\(OD\\). Then the height of the triangle is the radius plus \\(OD\\). Finally use area \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\).",
+              "steps": [
+                {
+                  "explain": "Use the right-angled triangle \\(ODC\\) (\\(OC=2\\) is a radius).",
+                  "work": "\\(DC=OC\\sin\\theta=2\\sin\\theta\\)\n\\(OD=OC\\cos\\theta=2\\cos\\theta\\)"
+                },
+                {
+                  "explain": "The perpendicular from the centre bisects the chord, so the base of the triangle is twice \\(DC\\).",
+                  "work": "\\(BC=2\\times DC=4\\sin\\theta\\)"
+                },
+                {
+                  "explain": "The height of the triangle is \\(AD=AO+OD\\) (\\(AO=2\\) is a radius).",
+                  "work": "\\(AD=2+2\\cos\\theta=2(1+\\cos\\theta)\\)"
+                },
+                {
+                  "explain": "Area of a triangle \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\).",
+                  "work": "\\(A=\\dfrac{1}{2}\\times4\\sin\\theta\\times2(1+\\cos\\theta)\\)\n\\(=4\\sin\\theta(1+\\cos\\theta)\\)\nas required."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "In right triangle \\(ODC\\): \\(DC=2\\sin\\theta\\), \\(OD=2\\cos\\theta\\); height \\(=2+2\\cos\\theta\\)."
+                }
+              ],
+              "answer": "In right triangle ODC: DC=2sin(theta), OD=2cos(theta). Base BC=4sin(theta). Height AD=AO+OD=2+2cos(theta). Area=(1/2)(4sin(theta))(2+2cos(theta))=4sin(theta)(1+cos(theta)).",
+              "solution": "In right triangle ODC: DC=2sin(theta), OD=2cos(theta). Base BC=4sin(theta). Height AD=AO+OD=2+2cos(theta). Area=(1/2)(4sin(theta))(2+2cos(theta))=4sin(theta)(1+cos(theta)).",
+              "manual": true
+            },
+            {
+              "id": "roseville2022-adv-q34-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the value of \\(\\theta\\) that maximises the area of \\(\\triangle ABC\\).",
+              "hint": "To maximise the area, differentiate \\(A=4\\sin\\theta(1+\\cos\\theta)\\) with respect to \\(\\theta\\) (product rule), set the derivative to zero, solve, and confirm it is a maximum.",
+              "steps": [
+                {
+                  "explain": "Differentiate using the product rule: \\(u=\\sin\\theta\\) and \\(v=1+\\cos\\theta\\).",
+                  "work": "\\(\\dfrac{dA}{d\\theta}=4\\left[\\cos\\theta(1+\\cos\\theta)+\\sin\\theta(-\\sin\\theta)\\right]\\)"
+                },
+                {
+                  "explain": "Expand and use \\(\\sin^{2}\\theta=1-\\cos^{2}\\theta\\).",
+                  "work": "\\(=4\\left[\\cos\\theta+\\cos^{2}\\theta-\\left(1-\\cos^{2}\\theta\\right)\\right]\\)\n\\(=4\\left[2\\cos^{2}\\theta+\\cos\\theta-1\\right]\\)"
+                },
+                {
+                  "explain": "Factorise the quadratic in \\(\\cos\\theta\\): \\(2c^{2}+c-1=(2c-1)(c+1)\\).",
+                  "work": "\\(\\dfrac{dA}{d\\theta}=4(2\\cos\\theta-1)(\\cos\\theta+1)\\)"
+                },
+                {
+                  "explain": "Set equal to zero (stationary points).",
+                  "work": "\\(\\cos\\theta=\\dfrac{1}{2}\\quad\\text{or}\\quad\\cos\\theta=-1\\)"
+                },
+                {
+                  "explain": "For a triangle \\(0<\\theta<\\pi\\): \\(\\cos\\theta=-1\\) gives \\(\\theta=\\pi\\) (a degenerate triangle with zero area), so the only valid solution is \\(\\cos\\theta=\\dfrac{1}{2}\\).",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 380\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"210\" cy=\"170\" r=\"130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"210.0,40.0 110.4,253.6 309.6,253.6\" fill=\"#2563eb\" fill-opacity=\"0.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"309.6\" y2=\"253.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"210.0\" y2=\"253.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"170.0\" x2=\"110.4\" y2=\"253.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"253.6\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"166.6\" y1=\"149.7\" x2=\"153.9\" y2=\"143.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.1\" y1=\"143.8\" x2=\"253.4\" y2=\"149.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M220,253.5623892592501 L220,243.5623892592501 L210,243.5623892592501\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"210.0\" cy=\"40.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"210.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"110.4\" cy=\"253.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"94.4\" y=\"259.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"309.6\" cy=\"253.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"323.6\" y=\"259.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"210.0\" cy=\"253.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"210.0\" y=\"273.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"210.0\" cy=\"170.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"194.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M210,210 A40,40 0 0 0 240.6,195.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"234.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"275.8\" y=\"209.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"210.0\" y1=\"170.0\" x2=\"210.0\" y2=\"253.6\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"253.6\" x2=\"309.6\" y2=\"253.6\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"238.0\" text-anchor=\"end\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2cos θ</text><text x=\"259.8\" y=\"275.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2sin θ</text><text x=\"200.0\" y=\"105.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Confirm it is a maximum: \\((\\cos\\theta+1)>0\\) always, so the sign of \\(\\dfrac{dA}{d\\theta}\\) is the sign of \\(2\\cos\\theta-1\\): positive for \\(\\theta<\\dfrac{\\pi}{3}\\) and negative for \\(\\theta>\\dfrac{\\pi}{3}\\).",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{3}\\ \\text{is a maximum}\\)"
+                },
+                {
+                  "explain": "The maximum area: \\(A=4\\sin\\dfrac{\\pi}{3}\\left(1+\\cos\\dfrac{\\pi}{3}\\right)=4\\times\\dfrac{\\sqrt{3}}{2}\\times\\dfrac{3}{2}=3\\sqrt{3}\\).",
+                  "work": "\\(A_{\\max}=3\\sqrt{3}\\approx5.20\\)"
+                },
+                {
+                  "explain": "Why not the other options? Compare the areas.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{6}:\\ A=4(0.5)(1.866)\\approx3.73\\)\n\\(\\theta=\\dfrac{\\pi}{4}:\\ A=4(0.707)(1.707)\\approx4.83\\)\n\\(\\theta=\\dfrac{\\pi}{3}:\\ A\\approx5.20\\ (\\text{largest})\\)\n\\(\\theta=\\dfrac{\\pi}{2}:\\ A=4(1)(1)=4\\)"
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "maximises the area",
+                  "note": "Maximise \\(A=4\\sin\\theta(1+\\cos\\theta)\\): set \\(\\dfrac{dA}{d\\theta}=4(2\\cos\\theta-1)(\\cos\\theta+1)=0\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{\\pi}{6}\\)",
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\dfrac{\\pi}{3}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q34"
           }
         }
       ]

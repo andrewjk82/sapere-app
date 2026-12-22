@@ -5706,6 +5706,64 @@
             "school": "Saint Ignatius College Riverview",
             "number": "a-q1"
           }
+        },
+        {
+          "id": "roseville2022-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Find the equation of the normal to the curve \\(y=x^{4}-3x^{2}+18x+24\\) at the point where \\(x=-2\\).",
+          "hint": "You need a point and a gradient. Find the \\(y\\)-coordinate by substitution, then the tangent gradient from the derivative. The normal is perpendicular to the tangent, so its gradient is the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Find the point on the curve where \\(x=-2\\).",
+              "work": "\\(y=(-2)^{4}-3(-2)^{2}+18(-2)+24\\)\n\\(=16-12-36+24=-8\\)\nPoint: \\((-2,-8)\\)"
+            },
+            {
+              "explain": "Differentiate to get the gradient function of the tangent.",
+              "work": "\\(\\dfrac{dy}{dx}=4x^{3}-6x+18\\)"
+            },
+            {
+              "explain": "Find the tangent gradient at \\(x=-2\\).",
+              "work": "\\(m_{T}=4(-2)^{3}-6(-2)+18\\)\n\\(=-32+12+18=-2\\)"
+            },
+            {
+              "explain": "The normal is perpendicular, so \\(m_{N}=-\\dfrac{1}{m_{T}}\\).",
+              "work": "\\(m_{N}=-\\dfrac{1}{-2}=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Write the equation of the normal through \\((-2,-8)\\) using \\(y-y_{1}=m(x-x_{1})\\).",
+              "work": "\\(y+8=\\dfrac{1}{2}(x+2)\\)\n\\(2y+16=x+2\\)"
+            },
+            {
+              "explain": "Rearrange into general form \\(ax+by+c=0\\).",
+              "work": "\\(x-2y-14=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the TANGENT (\\(y+8=-2(x+2)\\)), not the normal.\nC uses the normal gradient \\(-\\dfrac{1}{2}\\) instead of \\(\\dfrac{1}{2}\\) (forgot to change the sign).\nD has the correct gradient but the wrong constant: the line must pass through \\((-2,-8)\\): \\(-2-2(-8)+14=28\\neq0\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "equation of the normal",
+              "note": "Normal gradient = negative reciprocal of the tangent gradient \\(m_T=f'(-2)=-2\\)."
+            }
+          ],
+          "options": [
+            "\\(x-2y-14=0\\)",
+            "\\(2x+y+12=0\\)",
+            "\\(x+2y+18=0\\)",
+            "\\(x-2y+14=0\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(x-2y-14=0\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q13"
+          }
         }
       ]
     },
@@ -6972,6 +7030,52 @@
             "source": "Ravenswood 2021 Higher School Certificate Trial Examination Mathematics Advanced",
             "school": "Ravenswood",
             "number": "6"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Differentiate \\(\\dfrac{2x}{3x^{2}+1}\\).",
+          "hint": "The function is a quotient, so use the quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\) with \\(u=2x\\) and \\(v=3x^{2}+1\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u\\) and \\(v\\) and differentiate each.",
+              "work": "\\(u=2x,\\quad u'=2\\)\n\\(v=3x^{2}+1,\\quad v'=6x\\)"
+            },
+            {
+              "explain": "Substitute into the quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\).",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{2\\left(3x^{2}+1\\right)-2x\\cdot6x}{\\left(3x^{2}+1\\right)^{2}}\\)"
+            },
+            {
+              "explain": "Expand the numerator and collect like terms.",
+              "work": "\\(=\\dfrac{6x^{2}+2-12x^{2}}{\\left(3x^{2}+1\\right)^{2}}\\)\n\\(=\\dfrac{2-6x^{2}}{\\left(3x^{2}+1\\right)^{2}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A has the numerator the wrong way round: \\(uv'-u'v\\) instead of \\(u'v-uv'\\).\nB has a sign error: \\(+uv'\\) instead of \\(-uv'\\).\nD divides the derivatives, \\(\\dfrac{2}{6x}\\), which is not a rule for differentiating a quotient."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\) with \\(u=2x\\) and \\(v=3x^2+1\\)."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{6x^{2}-2}{\\left(3x^{2}+1\\right)^{2}}\\)",
+            "\\(\\dfrac{2+6x^{2}}{\\left(3x^{2}+1\\right)^{2}}\\)",
+            "\\(\\dfrac{2-6x^{2}}{\\left(3x^{2}+1\\right)^{2}}\\)",
+            "\\(\\dfrac{1}{3x}\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(\\dfrac{2-6x^{2}}{\\left(3x^{2}+1\\right)^{2}}\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q12"
           }
         }
       ]

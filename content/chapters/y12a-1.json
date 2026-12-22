@@ -31961,6 +31961,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2022-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "The seats in a theatre are numbered in numerical order from the first row to the last row. The first row has 14 seats. Each successive row has 4 more seats than the previous one.",
+          "parts": [
+            {
+              "id": "roseville2022-adv-q21-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "How many seats are there in the fourth row?",
+              "hint": "Each row has 4 more seats than the one before. Start at 14 and add 4 each time, or use the formula for the \\(n\\)th term of an arithmetic sequence.",
+              "steps": [
+                {
+                  "explain": "Recognise an arithmetic sequence with first term \\(a=14\\) and common difference \\(d=4\\).",
+                  "work": "\\(T_{1}=14,\\quad d=4\\)"
+                },
+                {
+                  "explain": "List the first four rows.",
+                  "work": "\\(T_{1}=14,\\ T_{2}=18,\\ T_{3}=22,\\ T_{4}=26\\)"
+                },
+                {
+                  "explain": "Check with the formula \\(T_{n}=a+(n-1)d\\).",
+                  "work": "\\(T_{4}=14+(4-1)\\times4=14+12=26\\) ✓"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (\\(22\\)) is the third row. B (\\(30\\)) is \\(14+4\\times4\\), the fifth row: one row too far. D (\\(18\\)) is the second row."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "fourth row",
+                  "note": "Arithmetic sequence: \\(T_n=14+(n-1)\\times4\\)."
+                }
+              ],
+              "options": [
+                "\\(22\\)",
+                "\\(30\\)",
+                "\\(26\\)",
+                "\\(18\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(26\\)"
+            },
+            {
+              "id": "roseville2022-adv-q21-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "The theatre has a maximum capacity of 1320 seats, what is the greatest number of rows of seats in the theatre?",
+              "hint": "The total number of seats after \\(n\\) rows is the sum of the first \\(n\\) terms, \\(S_n=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]\\). Find the largest whole \\(n\\) with \\(S_n\\le1320\\).",
+              "steps": [
+                {
+                  "explain": "Write the sum formula with \\(a=14\\) and \\(d=4\\).",
+                  "work": "\\(S_{n}=\\dfrac{n}{2}\\left[2(14)+(n-1)\\times4\\right]\\)\n\\(=\\dfrac{n}{2}\\left(24+4n\\right)=12n+2n^{2}\\)"
+                },
+                {
+                  "explain": "The total number of seats must not exceed 1320.",
+                  "work": "\\(2n^{2}+12n\\le1320\\)\n\\(n^{2}+6n-660\\le0\\)"
+                },
+                {
+                  "explain": "Solve the boundary equation with the quadratic formula.",
+                  "work": "\\(n=\\dfrac{-6\\pm\\sqrt{36+2640}}{2}=\\dfrac{-6\\pm\\sqrt{2676}}{2}\\)\n\\(n\\approx\\dfrac{-6+51.73}{2}=22.87\\)"
+                },
+                {
+                  "explain": "So \\(n\\le22.87\\), and the number of rows is a whole number, so the greatest value is 22.",
+                  "work": "\\(n=22\\)"
+                },
+                {
+                  "explain": "Check with the sum: 22 rows fit but 23 do not.",
+                  "work": "\\(S_{22}=12(22)+2(22)^{2}=264+968=1232\\le1320\\)\n\\(S_{23}=12(23)+2(23)^{2}=276+1058=1334>1320\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A (23 rows) gives 1334 seats, which is above the capacity of 1320. B (24) is even larger. C (21) fits but it is not the greatest number: 22 rows also fit."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "greatest number of rows",
+                  "note": "Find the largest whole \\(n\\) with \\(S_n=2n^2+12n\\le1320\\)."
+                }
+              ],
+              "options": [
+                "\\(23\\)",
+                "\\(24\\)",
+                "\\(21\\)",
+                "\\(22\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(22\\)"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q21"
+          }
         }
       ]
     },
@@ -47272,6 +47376,68 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "b-q1"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Consider the geometric series \\(1+\\left(6-\\sqrt{a}\\right)+\\left(6-\\sqrt{a}\\right)^{2}+\\left(6-\\sqrt{a}\\right)^{3}+\\dots\\) If the above series is to have a limiting sum, which of the following statements is correct?",
+          "hint": "A geometric series has a limiting sum when the common ratio satisfies \\(|r|<1\\). Here the ratio is \\(6-\\sqrt{a}\\). Solve the inequality for \\(\\sqrt{a}\\), then square (remember \\(a>0\\)). Check whether the series is still geometric for any special value.",
+          "steps": [
+            {
+              "explain": "Find the common ratio: each term is the previous one multiplied by \\(6-\\sqrt{a}\\).",
+              "work": "\\(r=6-\\sqrt{a}\\)"
+            },
+            {
+              "explain": "A limiting sum exists when \\(|r|<1\\).",
+              "work": "\\(-1<6-\\sqrt{a}<1\\)"
+            },
+            {
+              "explain": "Subtract 6 from every part.",
+              "work": "\\(-7<-\\sqrt{a}<-5\\)"
+            },
+            {
+              "explain": "Multiply by \\(-1\\) and reverse the inequalities.",
+              "work": "\\(5<\\sqrt{a}<7\\)"
+            },
+            {
+              "explain": "Square all parts (all positive, so the order stays).",
+              "work": "\\(25<a<49\\)"
+            },
+            {
+              "explain": "Check the special case \\(r=0\\): if \\(6-\\sqrt{a}=0\\), the series is \\(1+0+0+\\dots\\), which has the sum 1 but is not a geometric series with a non-zero ratio. This happens when \\(a=36\\), so it is excluded.",
+              "work": "\\(6-\\sqrt{a}=0\\Rightarrow a=36\\)"
+            },
+            {
+              "explain": "Combine: \\(25<a<49\\) and \\(a\\neq36\\).",
+              "work": "Answer C"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and D use the wrong range (they do not come from \\(5<\\sqrt{a}<7\\)).\nB is only part of the interval: it excludes \\(25<a<36\\) values that also work."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "Limiting sum exists when \\(|r|<1\\) with \\(r=6-\\sqrt{a}\\); exclude \\(r=0\\) (which gives \\(a=36\\))."
+            }
+          ],
+          "options": [
+            "\\(9<a<64\\) and \\(a\\neq36\\)",
+            "\\(36<a<49\\)",
+            "\\(25<a<49\\) and \\(a\\neq36\\)",
+            "\\(9<a<81\\)"
+          ],
+          "answer": 2,
+          "solution": "\\(25<a<49\\) and \\(a\\neq36\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q10"
           }
         }
       ]

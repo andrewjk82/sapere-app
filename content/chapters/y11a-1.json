@@ -17973,6 +17973,60 @@
             "origin": "teacher",
             "part": "b"
           }
+        },
+        {
+          "id": "roseville2022-adv-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "What is \\(25-(2x-3y)^{2}\\) in fully factorised form?",
+          "hint": "Write 25 as \\(5^2\\). The expression is then a difference of two squares: \\(a^2-b^2=(a-b)(a+b)\\) with \\(a=5\\) and \\(b=2x-3y\\). Take care with the brackets when you remove the minus sign.",
+          "steps": [
+            {
+              "explain": "Write both terms as perfect squares so the difference of two squares applies.",
+              "work": "\\(25-(2x-3y)^{2}=5^{2}-(2x-3y)^{2}\\)\nHere \\(a=5\\) and \\(b=2x-3y\\)."
+            },
+            {
+              "explain": "Apply \\(a^2-b^2=(a-b)(a+b)\\) and keep the whole of \\(b\\) inside brackets.",
+              "work": "\\(=\\left(5-(2x-3y)\\right)\\left(5+(2x-3y)\\right)\\)"
+            },
+            {
+              "explain": "Remove the inner brackets. The minus sign in front of \\((2x-3y)\\) changes the sign of BOTH terms.",
+              "work": "\\(5-(2x-3y)=5-2x+3y\\)\n\\(5+(2x-3y)=5+2x-3y\\)"
+            },
+            {
+              "explain": "Write the final factorised form.",
+              "work": "\\(25-(2x-3y)^{2}=(5-2x+3y)(5+2x-3y)\\)"
+            },
+            {
+              "explain": "Check by expanding the product (difference of squares in reverse): \\((5+(3y-2x))(5-(3y-2x))=25-(3y-2x)^2\\), and \\((3y-2x)^2=(2x-3y)^2\\), so it agrees.",
+              "work": "\\((5-2x+3y)(5+2x-3y)=25-(2x-3y)^{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A gives \\((5-2x-3y)(5+2x+3y)=25-(2x+3y)^2\\), which uses \\(2x+3y\\) instead of \\(2x-3y\\).\nB has \\(-3y\\) in BOTH brackets, so it equals \\((5-3y)^2-(2x)^2\\), a different expression.\nC has \\(+3y\\) in BOTH brackets, so it equals \\((5+3y)^2-(2x)^2\\), also different. The correct answer needs \\(+3y\\) in one bracket and \\(-3y\\) in the other."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "fully factorised",
+              "note": "Difference of two squares: \\(a^2-b^2=(a-b)(a+b)\\) with \\(a=5\\) and \\(b=2x-3y\\)."
+            }
+          ],
+          "options": [
+            "\\((5-2x-3y)(5+2x+3y)\\)",
+            "\\((5-2x-3y)(5+2x-3y)\\)",
+            "\\((5-2x+3y)(5+2x+3y)\\)",
+            "\\((5-2x+3y)(5+2x-3y)\\)"
+          ],
+          "answer": 3,
+          "solution": "\\((5-2x+3y)(5+2x-3y)\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q1"
+          }
         }
       ]
     },
@@ -22667,6 +22721,60 @@
             "marks": 3,
             "origin": "teacher",
             "part": "e(ii)"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q11",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Express \\(\\dfrac{2x}{x^{2}-4}-\\dfrac{x+1}{x^{2}-x-2}\\) as a single algebraic fraction, in simplest form.",
+          "hint": "Factorise both denominators first. Then find the lowest common denominator, combine, and cancel any common factor in the numerator and denominator.",
+          "steps": [
+            {
+              "explain": "Factorise both denominators.",
+              "work": "\\(x^{2}-4=(x-2)(x+2)\\)\n\\(x^{2}-x-2=(x-2)(x+1)\\)"
+            },
+            {
+              "explain": "Simplify the second fraction by cancelling the common factor \\((x+1)\\).",
+              "work": "\\(\\dfrac{x+1}{x^{2}-x-2}=\\dfrac{x+1}{(x-2)(x+1)}=\\dfrac{1}{x-2}\\)"
+            },
+            {
+              "explain": "Rewrite the whole expression. The lowest common denominator is \\((x-2)(x+2)\\).",
+              "work": "\\(\\dfrac{2x}{(x-2)(x+2)}-\\dfrac{1}{x-2}=\\dfrac{2x}{(x-2)(x+2)}-\\dfrac{1\\cdot(x+2)}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Subtract the numerators. Put \\(x+2\\) in brackets: the minus sign applies to both terms.",
+              "work": "\\(=\\dfrac{2x-(x+2)}{(x-2)(x+2)}\\)\n\\(=\\dfrac{2x-x-2}{(x-2)(x+2)}\\)\n\\(=\\dfrac{x-2}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(x-2\\) (valid for \\(x\\neq2\\)).",
+              "work": "\\(=\\dfrac{1}{x+2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A uses the denominator \\(x^2-4\\) for both fractions, without noticing the second one has a different denominator, giving \\(2x-(x+1)=x-1\\).\nC adds instead of subtracts: \\(2x+(x+2)=3x+2\\).\nD cancels the wrong factor: \\(x+2\\) instead of \\(x-2\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "single algebraic fraction",
+              "note": "Factorise first: \\(x^2-4=(x-2)(x+2)\\) and \\(x^2-x-2=(x-2)(x+1)\\); then cancel."
+            }
+          ],
+          "options": [
+            "\\(\\dfrac{x-1}{x^{2}-4}\\)",
+            "\\(\\dfrac{1}{x+2}\\)",
+            "\\(\\dfrac{3x+2}{(x-2)(x+2)}\\)",
+            "\\(\\dfrac{1}{x-2}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(\\dfrac{1}{x+2}\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q11"
           }
         }
       ]

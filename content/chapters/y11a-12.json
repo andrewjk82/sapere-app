@@ -10059,6 +10059,159 @@
             "origin": "teacher",
             "part": "b(iii)"
           }
+        },
+        {
+          "id": "roseville2022-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A bag contains 1 blue and 4 red balls. A first ball is chosen at random without replacement from the bag. If this first ball is blue, no further balls are chosen. If the first ball is red, a second ball is chosen at random without replacement from the remaining balls. If this second ball is blue, no further balls are chosen. If the second ball is red, a third ball is chosen at random without replacement from the remaining balls.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"168.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1st ball</text><text x=\"332.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2nd ball</text><text x=\"478.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3rd ball</text><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"295.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"54.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"146.0\" y=\"204.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"306.0\" y=\"154.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"306.0\" y=\"264.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"456.0\" y=\"229.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"456.0\" y=\"299.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"69.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"69.0\" y=\"97.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"86.0\" x2=\"73.5\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"69.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"69.0\" y=\"208.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"197.0\" x2=\"73.5\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "roseville2022-adv-q17-a",
+              "type": "mc",
+              "difficulty": "easy",
+              "timeLimit": 60,
+              "stem": "Complete the probability tree diagram above.",
+              "hint": "The balls are NOT replaced, so after each red ball there is one fewer red ball and one fewer ball in total. Count the balls left before each draw.",
+              "steps": [
+                {
+                  "explain": "Start: 5 balls (1 blue, 4 red). After a RED first ball, 4 balls remain: 1 blue and 3 red.",
+                  "work": "\\(P(\\text{blue})=\\dfrac{1}{4},\\qquad P(\\text{red})=\\dfrac{3}{4}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"168.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1st ball</text><text x=\"332.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2nd ball</text><text x=\"478.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3rd ball</text><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"295.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"54.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"146.0\" y=\"204.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"306.0\" y=\"154.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"306.0\" y=\"264.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"456.0\" y=\"229.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"456.0\" y=\"299.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"69.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"69.0\" y=\"97.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"86.0\" x2=\"73.5\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"69.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"69.0\" y=\"208.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"197.0\" x2=\"73.5\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"229.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"229.0\" y=\"174.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"224.5\" y1=\"163.0\" x2=\"233.5\" y2=\"163.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"229.0\" y=\"251.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"229.0\" y=\"265.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"224.5\" y1=\"254.0\" x2=\"233.5\" y2=\"254.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"227.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"387.0\" y=\"241.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"382.5\" y1=\"230.5\" x2=\"391.5\" y2=\"230.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"298.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"387.0\" y=\"312.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"382.5\" y1=\"301.5\" x2=\"391.5\" y2=\"301.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "After a red then a red, 3 balls remain: 1 blue and 2 red.",
+                  "work": "\\(P(\\text{blue})=\\dfrac{1}{3},\\qquad P(\\text{red})=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Check that each pair of branches adds to 1.",
+                  "work": "\\(\\dfrac{1}{4}+\\dfrac{3}{4}=1,\\qquad\\dfrac{1}{3}+\\dfrac{2}{3}=1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B treats the draws as WITH replacement (the bag would still have 5 balls).\nC keeps 4 balls for the third draw: it forgets that a second ball has also been removed.\nD has the number of balls reduced too much for the second draw."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Complete",
+                  "note": "Without replacement: after each red ball, one fewer red and one fewer ball in total."
+                }
+              ],
+              "options": [
+                "2nd ball: Blue \\(\\dfrac{1}{4}\\), Red \\(\\dfrac{3}{4}\\); 3rd ball: Blue \\(\\dfrac{1}{3}\\), Red \\(\\dfrac{2}{3}\\)",
+                "2nd ball: Blue \\(\\dfrac{1}{5}\\), Red \\(\\dfrac{4}{5}\\); 3rd ball: Blue \\(\\dfrac{1}{5}\\), Red \\(\\dfrac{4}{5}\\)",
+                "2nd ball: Blue \\(\\dfrac{1}{4}\\), Red \\(\\dfrac{3}{4}\\); 3rd ball: Blue \\(\\dfrac{1}{4}\\), Red \\(\\dfrac{3}{4}\\)",
+                "2nd ball: Blue \\(\\dfrac{1}{3}\\), Red \\(\\dfrac{2}{3}\\); 3rd ball: Blue \\(\\dfrac{1}{2}\\), Red \\(\\dfrac{1}{2}\\)"
+              ],
+              "answer": 0,
+              "solution": "2nd ball: Blue \\(\\dfrac{1}{4}\\), Red \\(\\dfrac{3}{4}\\); 3rd ball: Blue \\(\\dfrac{1}{3}\\), Red \\(\\dfrac{2}{3}\\)"
+            },
+            {
+              "id": "roseville2022-adv-q17-b",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the probability that 3 red balls are chosen.",
+              "hint": "3 red balls are chosen only along the path red, red, red. Multiply the probabilities along that branch.",
+              "steps": [
+                {
+                  "explain": "Identify the path: RED, then RED, then RED.",
+                  "work": "\\(P(RRR)=P(R)\\times P(R\\mid R)\\times P(R\\mid RR)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"168.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1st ball</text><text x=\"332.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2nd ball</text><text x=\"478.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3rd ball</text><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"260.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"295.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"54.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"146.0\" y=\"204.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"306.0\" y=\"154.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"306.0\" y=\"264.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"456.0\" y=\"229.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"456.0\" y=\"299.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"69.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"69.0\" y=\"97.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"86.0\" x2=\"73.5\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"69.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"69.0\" y=\"208.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"197.0\" x2=\"73.5\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"229.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"229.0\" y=\"174.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"224.5\" y1=\"163.0\" x2=\"233.5\" y2=\"163.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"229.0\" y=\"251.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"229.0\" y=\"265.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"224.5\" y1=\"254.0\" x2=\"233.5\" y2=\"254.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"227.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"387.0\" y=\"241.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"382.5\" y1=\"230.5\" x2=\"391.5\" y2=\"230.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"298.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"387.0\" y=\"312.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"382.5\" y1=\"301.5\" x2=\"391.5\" y2=\"301.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply the three branch probabilities from the tree.",
+                  "work": "\\(=\\dfrac{4}{5}\\times\\dfrac{3}{4}\\times\\dfrac{2}{3}\\)\n\\(=\\dfrac{24}{60}=\\dfrac{2}{5}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A is \\(\\left(\\dfrac{4}{5}\\right)^3\\): it treats the draws as WITH replacement.\nC is \\(1-\\dfrac{2}{5}\\), the probability that a blue ball IS chosen.\nD is only the probability \\(\\dfrac{3}{4}\\) of the second branch."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "3 red balls",
+                  "note": "All three balls red: multiply along the branch \\(R\\to R\\to R\\)."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{64}{125}\\)",
+                "\\(\\dfrac{2}{5}\\)",
+                "\\(\\dfrac{3}{5}\\)",
+                "\\(\\dfrac{3}{4}\\)"
+              ],
+              "answer": 1,
+              "solution": "\\(\\dfrac{2}{5}\\)"
+            },
+            {
+              "id": "roseville2022-adv-q17-c",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the probability that at least one ball of each colour is chosen.",
+              "hint": "The draws stop at the first blue ball. To have BOTH colours, a red ball must come first, and then a blue must appear on the 2nd or 3rd draw. Add the probabilities of the two such branches.",
+              "steps": [
+                {
+                  "explain": "List the branches that contain both a red and a blue ball. A blue first ball gives no red, and \\(RRR\\) gives no blue, so neither counts.",
+                  "work": "Valid: \\(RB\\) and \\(RRB\\)"
+                },
+                {
+                  "explain": "Find \\(P(RB)\\).",
+                  "work": "\\(P(RB)=\\dfrac{4}{5}\\times\\dfrac{1}{4}=\\dfrac{1}{5}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 330\" width=\"100%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"168.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1st ball</text><text x=\"332.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2nd ball</text><text x=\"478.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3rd ball</text><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"140.0\" y2=\"200.0\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"186.0\" y1=\"200.0\" x2=\"300.0\" y2=\"260.0\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"225.0\" stroke=\"#16a34a\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"260.0\" x2=\"450.0\" y2=\"295.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"54.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"146.0\" y=\"204.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"306.0\" y=\"154.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"306.0\" y=\"264.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"456.0\" y=\"229.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Blue</text><text x=\"456.0\" y=\"299.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Red</text><text x=\"69.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"69.0\" y=\"97.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"86.0\" x2=\"73.5\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"69.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"69.0\" y=\"208.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"64.5\" y1=\"197.0\" x2=\"73.5\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"229.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"229.0\" y=\"174.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"224.5\" y1=\"163.0\" x2=\"233.5\" y2=\"163.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"229.0\" y=\"251.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"229.0\" y=\"265.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"224.5\" y1=\"254.0\" x2=\"233.5\" y2=\"254.0\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"227.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"387.0\" y=\"241.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"382.5\" y1=\"230.5\" x2=\"391.5\" y2=\"230.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"298.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"387.0\" y=\"312.9\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10.75\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"382.5\" y1=\"301.5\" x2=\"391.5\" y2=\"301.5\" stroke=\"#2563eb\" stroke-width=\"1.2\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Find \\(P(RRB)\\).",
+                  "work": "\\(P(RRB)=\\dfrac{4}{5}\\times\\dfrac{3}{4}\\times\\dfrac{1}{3}=\\dfrac{1}{5}\\)"
+                },
+                {
+                  "explain": "Add the two probabilities (the branches cannot happen together).",
+                  "work": "\\(P=\\dfrac{1}{5}+\\dfrac{1}{5}=\\dfrac{2}{5}\\)"
+                },
+                {
+                  "explain": "Check: \\(P(B)+P(RB)+P(RRB)+P(RRR)=\\dfrac{1}{5}+\\dfrac{1}{5}+\\dfrac{1}{5}+\\dfrac{2}{5}=1\\).",
+                  "work": "\\(\\dfrac{1+1+1+2}{5}=1\\) ✓"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A is \\(1-\\dfrac{2}{5}\\), which also counts the case of a blue first ball (no red).\nB is \\(P(\\text{first ball red})=\\dfrac{4}{5}\\), which also counts the all-red branch.\nC is only the single branch \\(RB\\) (or just \\(RRB\\))."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "at least one ball of each colour",
+                  "note": "Need both colours: only the branches \\(RB\\) and \\(RRB\\) qualify."
+                }
+              ],
+              "options": [
+                "\\(\\dfrac{3}{5}\\)",
+                "\\(\\dfrac{4}{5}\\)",
+                "\\(\\dfrac{1}{5}\\)",
+                "\\(\\dfrac{2}{5}\\)"
+              ],
+              "answer": 3,
+              "solution": "\\(\\dfrac{2}{5}\\)"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q17"
+          }
         }
       ]
     },
@@ -12714,6 +12867,68 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "c-q2"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q33",
+          "type": "mc",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "Henry goes to the gym on Fridays. He uses only the swimming pool or the rowing machines. On any given Friday, \\(P(R\\mid S)=\\dfrac{3}{8}\\), \\(P(S\\mid R)=\\dfrac{3}{10}\\) and \\(P(R\\cup S)=\\dfrac{7}{9}\\) where \\(R\\) represents the event he uses the rowing machines and \\(S\\) represents the event he uses the swimming pool. Calculate the values of \\(P(R)\\) and \\(P(S)\\).",
+          "hint": "Write the conditional probabilities using \\(P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}\\). Both give \\(P(R\\cap S)\\), so you can relate \\(P(R)\\) and \\(P(S)\\). Then use the union formula \\(P(R\\cup S)=P(R)+P(S)-P(R\\cap S)\\).",
+          "steps": [
+            {
+              "explain": "Use the definition of conditional probability for both given values.",
+              "work": "\\(P(R\\mid S)=\\dfrac{P(R\\cap S)}{P(S)}=\\dfrac{3}{8}\\Rightarrow P(R\\cap S)=\\dfrac{3}{8}P(S)\\)\n\\(P(S\\mid R)=\\dfrac{P(R\\cap S)}{P(R)}=\\dfrac{3}{10}\\Rightarrow P(R\\cap S)=\\dfrac{3}{10}P(R)\\)"
+            },
+            {
+              "explain": "Both expressions equal \\(P(R\\cap S)\\), so set them equal.",
+              "work": "\\(\\dfrac{3}{8}P(S)=\\dfrac{3}{10}P(R)\\)\n\\(P(S)=\\dfrac{8}{10}P(R)=\\dfrac{4}{5}P(R)\\)"
+            },
+            {
+              "explain": "Express the intersection in terms of \\(P(R)\\) only.",
+              "work": "\\(P(R\\cap S)=\\dfrac{3}{10}P(R)\\)"
+            },
+            {
+              "explain": "Use the union formula \\(P(R\\cup S)=P(R)+P(S)-P(R\\cap S)\\) and substitute.",
+              "work": "\\(\\dfrac{7}{9}=P(R)+\\dfrac{4}{5}P(R)-\\dfrac{3}{10}P(R)\\)"
+            },
+            {
+              "explain": "Combine the coefficients: \\(1+\\dfrac{8}{10}-\\dfrac{3}{10}=\\dfrac{15}{10}=\\dfrac{3}{2}\\).",
+              "work": "\\(\\dfrac{3}{2}P(R)=\\dfrac{7}{9}\\)\n\\(P(R)=\\dfrac{7}{9}\\times\\dfrac{2}{3}=\\dfrac{14}{27}\\)"
+            },
+            {
+              "explain": "Find \\(P(S)\\).",
+              "work": "\\(P(S)=\\dfrac{4}{5}\\times\\dfrac{14}{27}=\\dfrac{56}{135}\\)"
+            },
+            {
+              "explain": "Check with the union formula: \\(P(R\\cap S)=\\dfrac{3}{10}\\times\\dfrac{14}{27}=\\dfrac{7}{45}\\).",
+              "work": "\\(\\dfrac{14}{27}+\\dfrac{56}{135}-\\dfrac{7}{45}=\\dfrac{70+56-21}{135}=\\dfrac{105}{135}=\\dfrac{7}{9}\\) ✓"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A swaps the two probabilities. C uses \\(P(R\\cup S)=\\dfrac{7}{9}\\) as \\(P(R)\\). D is a guess: the union of \\(\\dfrac{1}{2}\\) and \\(\\dfrac{2}{5}\\) would be at most \\(0.9\\), and it does not satisfy the conditional probabilities."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Calculate the values",
+              "note": "Both conditional probabilities equal \\(P(R\\cap S)\\) over a different total, so \\(P(S)=\\dfrac{4}{5}P(R)\\)."
+            }
+          ],
+          "options": [
+            "\\(P(R)=\\dfrac{56}{135},\\ P(S)=\\dfrac{14}{27}\\)",
+            "\\(P(R)=\\dfrac{14}{27},\\ P(S)=\\dfrac{56}{135}\\)",
+            "\\(P(R)=\\dfrac{7}{9},\\ P(S)=\\dfrac{28}{45}\\)",
+            "\\(P(R)=\\dfrac{1}{2},\\ P(S)=\\dfrac{2}{5}\\)"
+          ],
+          "answer": 1,
+          "solution": "\\(P(R)=\\dfrac{14}{27},\\ P(S)=\\dfrac{56}{135}\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q33"
           }
         }
       ]

@@ -7950,6 +7950,117 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "At the start of year 2000, a colony of 600 animals was established in a sanctuary. Each year the population size grows at a rate of 10% per year and at the end of each year 50 of the animals are released into the wild. The population size \\(P_{n}\\) at the end of the \\(n\\)th year can be determined using the recurrence relation \\(P_{n}=1.1\\times P_{n-1}-50\\) where \\(n=1,2,3,\\dots\\) and \\(P_{0}=600\\).",
+          "parts": [
+            {
+              "id": "roseville2022-adv-q31-a",
+              "type": "review",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Write down expressions for \\(P_{1},P_{2},P_{3}\\) in terms of \\(P_{0}\\) and hence show that \\(P_{n}=100\\times(1.1)^{n}+500\\).",
+              "hint": "Apply the recurrence repeatedly and look for the pattern: a power of \\(1.1\\) times \\(P_0\\) minus 50 times a sum of powers of \\(1.1\\) (a geometric series). Then use the geometric series sum formula.",
+              "steps": [
+                {
+                  "explain": "Apply the recurrence once: \\(P_{1}\\).",
+                  "work": "\\(P_{1}=1.1P_{0}-50\\)"
+                },
+                {
+                  "explain": "Apply it again, substituting the expression for \\(P_{1}\\).",
+                  "work": "\\(P_{2}=1.1P_{1}-50=1.1\\left(1.1P_{0}-50\\right)-50\\)\n\\(=1.1^{2}P_{0}-50(1.1)-50=1.1^{2}P_{0}-50(1.1+1)\\)"
+                },
+                {
+                  "explain": "Apply it a third time.",
+                  "work": "\\(P_{3}=1.1P_{2}-50=1.1\\left(1.1^{2}P_{0}-50(1.1+1)\\right)-50\\)\n\\(=1.1^{3}P_{0}-50\\left(1.1^{2}+1.1+1\\right)\\)"
+                },
+                {
+                  "explain": "Spot the pattern and write the general form.",
+                  "work": "\\(P_{n}=1.1^{n}P_{0}-50\\left(1+1.1+1.1^{2}+\\dots+1.1^{n-1}\\right)\\)"
+                },
+                {
+                  "explain": "The bracket is a geometric series with \\(a=1\\), \\(r=1.1\\) and \\(n\\) terms: \\(S_{n}=\\dfrac{a(r^{n}-1)}{r-1}\\).",
+                  "work": "\\(1+1.1+\\dots+1.1^{n-1}=\\dfrac{1.1^{n}-1}{1.1-1}=\\dfrac{1.1^{n}-1}{0.1}=10\\left(1.1^{n}-1\\right)\\)"
+                },
+                {
+                  "explain": "Substitute \\(P_{0}=600\\) and the sum.",
+                  "work": "\\(P_{n}=600\\times1.1^{n}-50\\times10\\left(1.1^{n}-1\\right)\\)\n\\(=600\\times1.1^{n}-500\\times1.1^{n}+500\\)"
+                },
+                {
+                  "explain": "Collect like terms.",
+                  "work": "\\(P_{n}=100\\times(1.1)^{n}+500\\)\nas required."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Write down expressions",
+                  "note": "Pattern: \\(P_n=1.1^nP_0-50\\left(1+1.1+\\dots+1.1^{n-1}\\right)\\), then use the geometric series sum."
+                }
+              ],
+              "answer": "P1=1.1P0-50; P2=1.1^2P0-50(1.1+1); P3=1.1^3P0-50(1.1^2+1.1+1). So Pn=1.1^nP0-50(1+1.1+...+1.1^(n-1)). The sum is (1.1^n-1)/0.1=10(1.1^n-1). With P0=600: Pn=600(1.1)^n-500(1.1^n-1)=100(1.1)^n+500.",
+              "solution": "P1=1.1P0-50; P2=1.1^2P0-50(1.1+1); P3=1.1^3P0-50(1.1^2+1.1+1). So Pn=1.1^nP0-50(1+1.1+...+1.1^(n-1)). The sum is (1.1^n-1)/0.1=10(1.1^n-1). With P0=600: Pn=600(1.1)^n-500(1.1^n-1)=100(1.1)^n+500.",
+              "manual": true
+            },
+            {
+              "id": "roseville2022-adv-q31-b",
+              "type": "mc",
+              "difficulty": "hard",
+              "timeLimit": 60,
+              "stem": "Find the year in which the growth in population size from the beginning of that year to the start of the next year first exceeds 100.",
+              "hint": "The year \\(2000+k\\) begins when \\(P_{k}\\) has been reached, so its growth is \\(P_{k+1}-P_{k}\\). Use the formula from part (a) to find this difference, then solve the inequality with logarithms.",
+              "steps": [
+                {
+                  "explain": "The year \\(2000+k\\) starts with population \\(P_{k}\\) (the end of year \\(k\\)) and the next year starts with \\(P_{k+1}\\). So the growth in that year is \\(P_{k+1}-P_{k}\\).",
+                  "work": "\\(k=0\\to\\text{year }2000,\\quad k=1\\to\\text{year }2001,\\ \\dots\\)"
+                },
+                {
+                  "explain": "Find the growth using \\(P_{n}=100(1.1)^{n}+500\\).",
+                  "work": "\\(P_{k+1}-P_{k}=100(1.1)^{k+1}-100(1.1)^{k}\\)\n\\(=100(1.1)^{k}(1.1-1)=10(1.1)^{k}\\)"
+                },
+                {
+                  "explain": "Set up the inequality: growth exceeds 100.",
+                  "work": "\\(10(1.1)^{k}>100\\)\n\\((1.1)^{k}>10\\)"
+                },
+                {
+                  "explain": "Take logarithms (the base 1.1 is greater than 1, so the inequality keeps its direction).",
+                  "work": "\\(k\\log(1.1)>\\log10\\)\n\\(k>\\dfrac{\\log10}{\\log1.1}\\approx24.16\\)"
+                },
+                {
+                  "explain": "The first whole number \\(k\\) is \\(25\\). Check: \\(k=24\\) gives growth \\(10(1.1)^{24}\\approx98.5\\) (not enough) and \\(k=25\\) gives \\(10(1.1)^{25}\\approx108.3\\).",
+                  "work": "\\(k=25\\)\n\\(\\text{year }=2000+25=2025\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B (2024) is \\(k=24\\), growth about 98.5, still below 100. C (2026) and D (2027) are later years: they also exceed 100, but the question asks for the FIRST year. C is what you get by counting from \\(n=1\\) as 2001 instead of 2000 (a one-year slip)."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "first exceeds 100",
+                  "note": "Year \\(2000+k\\) has growth \\(P_{k+1}-P_k=10(1.1)^k\\); solve \\(10(1.1)^k>100\\)."
+                }
+              ],
+              "options": [
+                "\\(2025\\)",
+                "\\(2024\\)",
+                "\\(2026\\)",
+                "\\(2027\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(2025\\)"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q31"
+          }
         }
       ]
     },
@@ -16609,6 +16720,102 @@
             "source": "Saint Ignatius College Riverview 2021 Year 12 Mathematics Task 4 Trial HSC Replacement Task",
             "school": "Saint Ignatius College Riverview",
             "number": "e-q1"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q23",
+          "type": "multipart",
+          "difficulty": "hard",
+          "timeLimit": 60,
+          "stem": "The table below shows the future values of an annuity of \\(\\$1\\) for different rates of interest and for different numbers of compounding periods. The contributions are made at the end of each time period.\n\\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Periods}&1\\%&2\\%&3\\%&4\\%&5\\%\\\\ \\hline 1&1.0000&1.0000&1.0000&1.0000&1.0000\\\\ \\hline 2&2.0100&2.0200&2.0300&2.0400&2.0500\\\\ \\hline 3&3.0301&3.0604&3.0909&3.1216&3.1525\\\\ \\hline 4&4.0604&4.1216&4.1836&4.2465&4.3101\\\\ \\hline 5&5.1010&5.2040&5.3091&5.4163&5.5256\\\\ \\hline 6&6.1520&6.3081&6.4684&6.6330&6.8019\\\\ \\hline 7&7.2135&7.4343&7.6625&7.8983&8.1420\\\\ \\hline 8&8.2857&8.5830&8.8923&9.2142&9.5491\\\\ \\hline\\end{array}\\)",
+          "parts": [
+            {
+              "id": "roseville2022-adv-q23-a",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "An annuity account is to be opened in order to save \\(\\$5000\\) in 2 years' time. Equal instalments are to be made at the end of each quarter for 2 years at an interest rate of 12% p.a. compounding quarterly. Find the amount of each quarterly instalment.",
+              "hint": "Find the interest rate per period and the number of periods, then read the factor from the table. The future value is \\(FV=M\\times\\text{factor}\\), so the instalment is \\(M=\\dfrac{FV}{\\text{factor}}\\).",
+              "steps": [
+                {
+                  "explain": "Convert to quarterly figures: 12% p.a. compounding quarterly is 3% per quarter, and 2 years is 8 quarters.",
+                  "work": "\\(r=\\dfrac{12\\%}{4}=3\\%\\ \\text{per quarter}\\)\n\\(n=2\\times4=8\\)"
+                },
+                {
+                  "explain": "Read the table at \\(8\\) periods and \\(3\\%\\).",
+                  "work": "\\(\\text{factor}=8.8923\\)"
+                },
+                {
+                  "explain": "Set up: instalment \\(M\\) times the factor equals the target \\(\\$5000\\).",
+                  "work": "\\(M\\times8.8923=5000\\)"
+                },
+                {
+                  "explain": "Solve for the instalment.",
+                  "work": "\\(M=\\dfrac{5000}{8.8923}=\\$562.28\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B reads the 2% column (factor \\(8.5830\\)), the wrong rate per quarter.\nC divides by 8 (\\(5000\\div8\\)): it ignores the interest earned.\nD divides by 4: it uses the number of years' quarters per year, not the 8 periods."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "Find the amount of each quarterly instalment",
+                  "note": "Instalment \\(=\\dfrac{FV}{\\text{table factor}}\\): 3% per quarter, 8 periods."
+                }
+              ],
+              "options": [
+                "\\(\\$562.28\\)",
+                "\\(\\$582.54\\)",
+                "\\(\\$625.00\\)",
+                "\\(\\$1250.00\\)"
+              ],
+              "answer": 0,
+              "solution": "\\(\\$562.28\\)"
+            },
+            {
+              "id": "roseville2022-adv-q23-b",
+              "type": "mc",
+              "difficulty": "medium",
+              "timeLimit": 60,
+              "stem": "Find the amount in the annuity account after 1 year.",
+              "hint": "After 1 year there have been 4 instalments. Use the same instalment from part (a) with the table factor for 4 periods at the same rate.",
+              "steps": [
+                {
+                  "explain": "After 1 year: \\(n=4\\) periods at \\(3\\%\\).",
+                  "work": "\\(\\text{factor}=4.1836\\)"
+                },
+                {
+                  "explain": "Multiply the instalment from part (a) by this factor.",
+                  "work": "\\(FV=562.28\\times4.1836\\)\n\\(=\\$2352.35\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A is \\(4\\times562.28\\): the total paid in, with no interest.\nB uses the factor for 4 periods at 2% (\\(4.1216\\)).\nD is half of the \\(\\$5000\\) target; the account does not grow linearly because of the interest."
+                }
+              ],
+              "xp": 1,
+              "keyPoints": [
+                {
+                  "text": "after 1 year",
+                  "note": "After 1 year there are 4 payments: \\(FV=M\\times4.1836\\)."
+                }
+              ],
+              "options": [
+                "\\(\\$2249.12\\)",
+                "\\(\\$2317.49\\)",
+                "\\(\\$2352.35\\)",
+                "\\(\\$2500.00\\)"
+              ],
+              "answer": 2,
+              "solution": "\\(\\$2352.35\\)"
+            }
+          ],
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q23"
           }
         }
       ]

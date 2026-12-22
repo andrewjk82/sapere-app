@@ -121,6 +121,7 @@ export const PAPERS = [
   ['ravenswood2021-adv', 'Ravenswood School', 2021, 12, 'Trial', A],
   ['riverview2021-adv', 'Saint Ignatius College Riverview', 2021, 12, 'Task 4', A],
   ['riverview2024-ext2', 'Saint Ignatius College Riverview', 2024, 12, 'Trial', E2],
+  ['roseville2022-adv', 'Roseville College', 2022, 12, 'Trial', A],
   ['scots2021-ext2', 'The Scots College', 2021, 12, 'Trial', E2],
   ['shore2022-ext2', 'Shore School', 2022, 12, 'Trial', E2],
   ['smithshill2021-ext2', 'Smiths Hill High School', 2021, 12, 'Trial', E2],

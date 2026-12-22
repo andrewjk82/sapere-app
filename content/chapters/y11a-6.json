@@ -21968,6 +21968,51 @@
             "origin": "teacher",
             "part": "b"
           }
+        },
+        {
+          "id": "roseville2022-adv-q26",
+          "type": "review",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "Prove that \\(\\sin^{2}x+\\cot^{2}x=\\operatorname{cosec}^{2}x-\\cos^{2}x\\).",
+          "hint": "Start with the left side. Replace \\(\\cot^{2}x\\) with an identity that involves \\(\\operatorname{cosec}^{2}x\\), then use \\(\\sin^2x+\\cos^2x=1\\).",
+          "steps": [
+            {
+              "explain": "Start from the left-hand side (LHS). Use the identity \\(1+\\cot^{2}x=\\operatorname{cosec}^{2}x\\) to rewrite \\(\\cot^{2}x\\).",
+              "work": "\\(\\cot^{2}x=\\operatorname{cosec}^{2}x-1\\)"
+            },
+            {
+              "explain": "Substitute into the LHS.",
+              "work": "\\(\\text{LHS}=\\sin^{2}x+\\cot^{2}x=\\sin^{2}x+\\operatorname{cosec}^{2}x-1\\)"
+            },
+            {
+              "explain": "Group the terms with the sine and the constant: \\(\\sin^{2}x-1=-\\left(1-\\sin^{2}x\\right)\\).",
+              "work": "\\(=\\operatorname{cosec}^{2}x-\\left(1-\\sin^{2}x\\right)\\)"
+            },
+            {
+              "explain": "Use \\(1-\\sin^{2}x=\\cos^{2}x\\).",
+              "work": "\\(=\\operatorname{cosec}^{2}x-\\cos^{2}x=\\text{RHS}\\)"
+            },
+            {
+              "explain": "Therefore LHS = RHS, which proves the identity.",
+              "work": "\\(\\sin^{2}x+\\cot^{2}x=\\operatorname{cosec}^{2}x-\\cos^{2}x\\)"
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Use \\(\\cot^2x=\\operatorname{cosec}^2x-1\\) and \\(1-\\sin^2x=\\cos^2x\\)."
+            }
+          ],
+          "answer": "LHS = sin^2 x + cot^2 x = sin^2 x + cosec^2 x - 1 = cosec^2 x - (1 - sin^2 x) = cosec^2 x - cos^2 x = RHS.",
+          "solution": "LHS = sin^2 x + cot^2 x = sin^2 x + cosec^2 x - 1 = cosec^2 x - (1 - sin^2 x) = cosec^2 x - cos^2 x = RHS.",
+          "manual": true,
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q26"
+          }
         }
       ]
     },
@@ -30506,6 +30551,65 @@
             "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "roseville2022-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "From the diagram, what is the value of \\(y\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,262.0 330.0,262.0 146.0,34.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M70,262 A30,30 0 0 0 52.7,234.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"80.0\" y=\"250.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M138.0,61.8 A28,28 0 0 0 160.0,58.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"146.0\" y=\"80.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">43°</text><text x=\"75.0\" y=\"148.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"254.0\" y=\"148.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"320.0\" y=\"50.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "hint": "You know two angles of the triangle, so you can find the third. Then use the sine rule: each side is proportional to the sine of the angle OPPOSITE it. Decide which angle is opposite \\(y\\) and which is opposite \\(x\\).",
+          "steps": [
+            {
+              "explain": "Find the third angle: the angles of a triangle add to \\(180^\\circ\\).",
+              "work": "\\(180^{\\circ}-43^{\\circ}-65^{\\circ}=72^{\\circ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,262.0 330.0,262.0 146.0,34.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M70,262 A30,30 0 0 0 52.7,234.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"80.0\" y=\"250.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M138.0,61.8 A28,28 0 0 0 160.0,58.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"146.0\" y=\"80.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">43°</text><text x=\"75.0\" y=\"148.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"254.0\" y=\"148.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><path d=\"M296,262 A34,34 0 0 1 319.5,229.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"280.0\" y=\"250.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"320.0\" y=\"50.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the opposite angles. \\(y\\) is the left side, opposite the bottom-right angle \\(72^\\circ\\). \\(x\\) is the right side, opposite the bottom-left angle \\(65^\\circ\\).",
+              "work": "side \\(y\\) opposite \\(72^\\circ\\); side \\(x\\) opposite \\(65^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,262.0 330.0,262.0 146.0,34.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M70,262 A30,30 0 0 0 52.7,234.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"80.0\" y=\"250.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><path d=\"M138.0,61.8 A28,28 0 0 0 160.0,58.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"146.0\" y=\"80.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">43°</text><text x=\"75.0\" y=\"148.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"254.0\" y=\"148.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><path d=\"M296,262 A34,34 0 0 1 319.5,229.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"280.0\" y=\"250.0\" text-anchor=\"end\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12.5\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"320.0\" y=\"50.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the sine rule: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\).",
+              "work": "\\(\\dfrac{y}{\\sin72^{\\circ}}=\\dfrac{x}{\\sin65^{\\circ}}\\)"
+            },
+            {
+              "explain": "Solve for \\(y\\): multiply both sides by \\(\\sin72^\\circ\\).",
+              "work": "\\(y=\\dfrac{x\\sin72^{\\circ}}{\\sin65^{\\circ}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses \\(\\sin43^\\circ\\), the angle at the top, which is opposite the base, not the side \\(y\\).\nC has the ratio upside down: it would give the side opposite \\(65^\\circ\\).\nD uses the wrong pair of angles: \\(\\sin43^\\circ\\) is opposite the bottom edge, not \\(x\\)."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "what is the value of",
+              "note": "Sine rule: \\(\\dfrac{y}{\\sin72^\\circ}=\\dfrac{x}{\\sin65^\\circ}\\) (each side over the sine of its opposite angle)."
+            }
+          ],
+          "options": [
+            "\\(y=\\dfrac{x\\sin72^{\\circ}}{\\sin65^{\\circ}}\\)",
+            "\\(y=\\dfrac{x\\sin43^{\\circ}}{\\sin65^{\\circ}}\\)",
+            "\\(y=\\dfrac{x\\sin65^{\\circ}}{\\sin72^{\\circ}}\\)",
+            "\\(y=\\dfrac{x\\sin72^{\\circ}}{\\sin43^{\\circ}}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(y=\\dfrac{x\\sin72^{\\circ}}{\\sin65^{\\circ}}\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q6"
           }
         }
       ]

@@ -4585,6 +4585,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2022-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "timeLimit": 60,
+          "stem": "A discrete random variable \\(X\\) with mean 4 has the following probability distribution for some constants \\(a\\) and \\(p\\).\n\\(\\begin{array}{|c|c|c|c|c|}\\hline x&a&2a&3a&4a\\\\ \\hline p(x)&4p&3p&2p&p\\\\ \\hline\\end{array}\\)\nFind the values of \\(a\\) and \\(p\\).",
+          "hint": "Two conditions give you two equations: the probabilities add to 1, and the mean \\(E(X)=\\sum x\\,p(x)\\) equals 4. Use the first to find \\(p\\), then the second to find \\(a\\).",
+          "steps": [
+            {
+              "explain": "The probabilities in a distribution add to 1.",
+              "work": "\\(4p+3p+2p+p=1\\)\n\\(10p=1\\)\n\\(p=\\dfrac{1}{10}\\)"
+            },
+            {
+              "explain": "The mean is \\(E(X)=\\sum x\\,p(x)\\). Write the sum term by term.",
+              "work": "\\(E(X)=a(4p)+2a(3p)+3a(2p)+4a(p)\\)\n\\(=4ap+6ap+6ap+4ap=20ap\\)"
+            },
+            {
+              "explain": "Set the mean equal to 4 and substitute \\(p=\\dfrac{1}{10}\\).",
+              "work": "\\(20a\\left(\\dfrac{1}{10}\\right)=4\\)\n\\(2a=4\\)\n\\(a=2\\)"
+            },
+            {
+              "explain": "Check: the values of \\(X\\) are \\(2,4,6,8\\) with probabilities \\(0.4,0.3,0.2,0.1\\).",
+              "work": "\\(2(0.4)+4(0.3)+6(0.2)+8(0.1)=0.8+1.2+1.2+0.8=4\\) ✓"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B: with \\(a=1\\) the mean is \\(2\\), not 4, and \\(p=\\dfrac{1}{5}\\) makes the probabilities add to \\(2\\).\nC: \\(a=4\\) gives mean \\(8\\), not 4.\nD: \\(a=\\dfrac{1}{2}\\) gives mean \\(1\\), not 4."
+            }
+          ],
+          "xp": 1,
+          "keyPoints": [
+            {
+              "text": "mean 4",
+              "note": "Two equations: \\(\\sum p=1\\) and \\(E(X)=\\sum x\\,p(x)=4\\)."
+            }
+          ],
+          "options": [
+            "\\(a=2,\\ p=\\dfrac{1}{10}\\)",
+            "\\(a=1,\\ p=\\dfrac{1}{5}\\)",
+            "\\(a=4,\\ p=\\dfrac{1}{10}\\)",
+            "\\(a=\\dfrac{1}{2},\\ p=\\dfrac{1}{10}\\)"
+          ],
+          "answer": 0,
+          "solution": "\\(a=2,\\ p=\\dfrac{1}{10}\\)",
+          "meta": {
+            "source": "Roseville 2022 Higher School Certificate Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "number": "Q14"
+          }
         }
       ]
     },
