@@ -1,12 +1,14 @@
 import { useState } from 'react';
 import MeetLinkField from '../MeetLinkField';
 import { setLessonOnline } from '../../utils/onlineLesson';
+import { isOnlineFor } from '../../utils/meetLink';
 
 // Class header: choose whether this lesson is online. Only online lessons show students a Join button.
-export default function OnlineToggle({ unit, teacherUid }) {
+// accountOf(session) → the student's record, so an "always online" student's lesson already reads Online.
+export default function OnlineToggle({ unit, teacherUid, accountOf }) {
   const [busy, setBusy] = useState(false);
   const [open, setOpen] = useState(false);
-  const on = unit.sessions.every((s) => s.online === true);
+  const on = unit.sessions.every((s) => isOnlineFor(s, accountOf?.(s)));
 
   const toggle = async () => {
     setBusy(true);

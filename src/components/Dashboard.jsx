@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, PenLine, Zap, Calculator, Award } from 'lucide-react';
-import { meetLinkOf } from '../utils/meetLink';
+import { joinLinkFor } from '../utils/meetLink';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -273,14 +273,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     return studentSessions.map((s) => ({ s, at: getTime(s) })).sort((a, b) => a.at - b.at);
   }, [studentSessions]);
   const nextLesson = useMemo(() => lessons.find((l) => l.at > Date.now())?.s, [lessons]);
-  // Join button: only for a lesson the teacher marked online. It stays up for 3 hours after the start time,
-  // because by then `nextLesson` has already moved on to the following lesson.
-  const joinLink = (() => {
-    const now = Date.now();
-    const live = lessons.find((l) => l.s.online === true && l.s.attendance !== 'cancelled' && l.at <= now && now - l.at < 3 * 60 * 60 * 1000);
-    const lesson = live?.s || (nextLesson?.online === true && nextLesson.attendance !== 'cancelled' ? nextLesson : null);
-    return meetLinkOf(lesson?.meetLink);
-  })();
+  // Join button: only for a lesson the teacher marked online, or any lesson of an "always online" student.
+  const joinLink = joinLinkFor(lessons, profile);
 
   // Consecutive Daily Practice streak ending today (or yesterday if today
   // is still open). Computed from the Mon→Sun week bars we already load.

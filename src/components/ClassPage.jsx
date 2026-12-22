@@ -595,7 +595,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
         <button type="button" className={`cls-pad-btn${padOpen ? ' is-on' : ''}${note.exists ? ' has-notes' : ''}`} onClick={() => setPadOpen((v) => !v)}>
           Notes
         </button>
-        <OnlineToggle unit={unit} teacherUid={user?.uid} />
+        <OnlineToggle unit={unit} teacherUid={user?.uid} accountOf={(s) => findStudent(sessionStudentId(s))} />
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setSmsOpen(true)}>Message</button>
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setMakeupOpen(true)}>Make-up</button>
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button>
