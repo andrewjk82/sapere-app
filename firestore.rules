@@ -236,7 +236,9 @@ service cloud.firestore {
 
     // User profiles and their subcollections
     match /users/{userId} {
-      allow read: if isSignedIn();
+      // Address, phone, school, email and test scores live here: only the student and the teacher may read it.
+      // Never open it to every signed-in user; what other students need goes in `leaderboard`.
+      allow read: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
       allow write: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
 
       match /daily_stats/{statId} {

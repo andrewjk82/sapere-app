@@ -44,7 +44,7 @@ export const upsertRegisteredUserLeaderboard = async (userId, userData) => {
   if (SKIP_ROLES.includes(role) || userData.email === ADMIN_EMAIL) return;
 
   const name = buildDisplayName(userData);
-  const avatarUrl = buildAvatarUrl(userData, userData.email || userId);
+  const avatarUrl = buildAvatarUrl(userData, userId);
 
   await setDoc(
     doc(db, 'leaderboard', userId),

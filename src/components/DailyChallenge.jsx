@@ -1971,7 +1971,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         const leaderboardAvatarUrl = studentProfile?.dreamImageUrl || studentProfile?.avatarUrl ||
           (studentProfile?.avatarStyle && studentProfile?.avatarSeed
             ? `https://api.dicebear.com/7.x/${studentProfile.avatarStyle}/svg?seed=${encodeURIComponent(studentProfile.avatarSeed)}`
-            : `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user?.email || leaderboardName || 'sapere')}`);
+            : `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user.uid)}`);
         const [resultSaved, xpSaved] = queueWriteGroups(() => writeBatch(db), [
           // The result and what the teacher's dashboard shows.
           [

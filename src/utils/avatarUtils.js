@@ -32,7 +32,8 @@ export const compressAvatarImage = (img) => {
  * Builds the best available avatar URL for a user/student data object.
  * Priority: dreamImageUrl → custom avatarStyle+Seed → avatarUrl → dicebear fallback.
  * @param {object} data  — any user/student/profile object
- * @param {string} [fallbackSeed] — seed for the dicebear fallback (email, id, etc.)
+ * @param {string} [fallbackSeed] — seed for the dicebear fallback (the account id; never an email: the URL is
+ *   shown to other students and sent to dicebear.com)
  */
 export const buildAvatarUrl = (data, fallbackSeed) => {
   if (!data) return `${DICEBEAR_BASE}/avataaars/svg?seed=${encodeURIComponent(fallbackSeed || 'sapere')}`;
@@ -41,7 +42,7 @@ export const buildAvatarUrl = (data, fallbackSeed) => {
     return `${DICEBEAR_BASE}/${data.avatarStyle}/svg?seed=${encodeURIComponent(data.avatarSeed)}`;
   }
   if (data.avatarUrl) return data.avatarUrl;
-  const seed = fallbackSeed || data.email || data.id || 'sapere';
+  const seed = fallbackSeed || data.id || 'sapere';
   return `${DICEBEAR_BASE}/avataaars/svg?seed=${encodeURIComponent(seed)}`;
 };
 

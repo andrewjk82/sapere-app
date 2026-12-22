@@ -69,8 +69,8 @@ const Settings = () => {
   const displayName = useMemo(() => profile?.firstName ? `${profile.firstName} ${profile.lastName}` : (user?.displayName || user?.email?.split('@')[0] || 'Account'), [profile, user]);
   const fallbackUrl = useMemo(() => {
     if (user?.photoURL) return user.photoURL;
-    return `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user?.email || 'sapere')}`;
-  }, [user?.photoURL, user?.email]);
+    return `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user?.uid || 'sapere')}`;
+  }, [user?.photoURL, user?.uid]);
 
   const avatarUrl = profile?.avatarUrl || (profile?.avatarStyle && profile?.avatarSeed
     ? `https://api.dicebear.com/7.x/${profile.avatarStyle}/svg?seed=${encodeURIComponent(profile.avatarSeed)}`

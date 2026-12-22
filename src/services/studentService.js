@@ -202,7 +202,7 @@ export const studentService = {
               ...data,
               source: 'registered',
               name: buildDisplayName(data),
-              avatarUrl: buildAvatarUrl(data, data.email || data.id),
+              avatarUrl: buildAvatarUrl(data, data.id),
               level: data.assignedYear?.[0] || data.year || data.level || "Year 11",
               subject: data.assignedCourse?.[0] || data.subject || "Maths",
             }));
@@ -330,7 +330,7 @@ export const studentService = {
                 subject: displaySubject,
                 status: "Active",
                 email: data.email,
-                avatarUrl: buildAvatarUrl(data, data.email || data.id),
+                avatarUrl: buildAvatarUrl(data, data.id),
               };
             });
           localCache.set(getStudentsCacheKey(tutorId, isAdmin), {

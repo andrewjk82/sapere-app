@@ -29,7 +29,7 @@ export const adjustXp = (id, delta, { extra = {}, alsoInTx } = {}) => runTransac
   if (role !== 'admin' && role !== 'teacher') {
     tx.set(doc(db, 'leaderboard', manual ? `manual-${id}` : id), {
       name: buildDisplayName(data),
-      avatarUrl: buildAvatarUrl(data, data.email || id),
+      avatarUrl: buildAvatarUrl(data, id),
       totalXP: total,
       role: role || 'student',
       year: data.year || data.assignedYear || '',
