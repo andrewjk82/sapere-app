@@ -975,6 +975,60 @@
           },
           "answer": "Base case gives \\(a\\); adding \\(a^{2k+1}\\) to the assumed sum gives \\(\\dfrac{a(a^{2k+2}-1)}{(a+1)(a-1)}\\).",
           "manual": true
+        },
+        {
+          "id": "scots2021-e1-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction for all positive integers \\(n\\), that:\n\\(1\\times1+3\\times2+5\\times3+\\cdots+(2n-1)\\times2^{n-1}=3+2^n(2n-3)\\).",
+          "hint": "Follow the general term, not the pattern of the numbers.",
+          "steps": [
+            {
+              "explain": "The general term is \\((2r-1)\\times2^{r-1}\\). The printed third term \\(5\\times3\\) should be \\(5\\times4\\); we prove the statement for the general term.",
+              "work": "\\(T_3=5\\times2^2=20\\)"
+            },
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(\\text{LHS}=1,\\quad\\text{RHS}=3+2(-1)=1\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(S_k=3+2^k(2k-3)\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}=3+2^k(2k-3)+(2k+1)2^k\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(=3+2^k(4k-2)\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(=3+2^{k+1}(2k-1)=3+2^{k+1}\\big(2(k+1)-3\\big)\\)"
+            },
+            {
+              "explain": "So it holds for all positive integers \\(n\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Add the next term to the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): both sides \\(1\\). Adding \\((2k+1)2^k\\) to \\(3+2^k(2k-3)\\) gives \\(3+2^{k+1}(2k-1)\\). The printed third term should read \\(5\\times4\\).",
+          "manual": true
         }
       ]
     },

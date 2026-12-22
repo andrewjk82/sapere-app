@@ -970,6 +970,112 @@
             "\\(15\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "scots2021-e1-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the binomial expansion of \\((1+x)^{m+n}\\).",
+          "parts": [
+            {
+              "id": "scots2021-e1-q13bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Given the identity \\((1+x)^{m+n}=(1+x)^m(1+x)^n\\), prove that \\(\\dbinom{m+n}{4}=\\dbinom{n}{4}+\\dbinom{n}{3}\\dbinom{m}{1}+\\dbinom{n}{2}\\dbinom{m}{2}+\\dbinom{n}{1}\\dbinom{m}{3}+\\dbinom{m}{4}\\).",
+              "hint": "Compare the coefficient of one power of x.",
+              "steps": [
+                {
+                  "explain": "Coefficient of \\(x^4\\) on the left.",
+                  "work": "\\(\\dbinom{m+n}{4}\\)"
+                },
+                {
+                  "explain": "On the right, \\(x^4\\) comes from \\(x^i\\) in \\((1+x)^m\\) and \\(x^{4-i}\\) in \\((1+x)^n\\).",
+                  "work": "\\(\\sum_{i=0}^{4}\\dbinom{m}{i}\\dbinom{n}{4-i}\\)"
+                },
+                {
+                  "explain": "Write out the five terms.",
+                  "work": "\\(\\dbinom{n}{4}+\\dbinom{m}{1}\\dbinom{n}{3}+\\dbinom{m}{2}\\dbinom{n}{2}+\\dbinom{m}{3}\\dbinom{n}{1}+\\dbinom{m}{4}\\)"
+                },
+                {
+                  "explain": "The two sides are identical polynomials, so the coefficients are equal.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove that",
+                  "note": "Coefficient of \\(x^4\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+                "school": "The Scots College",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "Equate the coefficients of \\(x^4\\) on both sides.",
+              "manual": true
+            },
+            {
+              "id": "scots2021-e1-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, by showing working, find the value of \\(\\dbinom{16}{3}\\dbinom{4}{1}+\\dbinom{16}{2}\\dbinom{4}{2}+\\dbinom{16}{1}\\dbinom{4}{3}\\)",
+              "hint": "Choose n and m to match, then remove the missing end terms.",
+              "steps": [
+                {
+                  "explain": "Take \\(n=16\\) and \\(m=4\\).",
+                  "work": "\\(\\dbinom{20}{4}=4845\\)"
+                },
+                {
+                  "explain": "The two end terms are missing.",
+                  "work": "\\(\\dbinom{16}{4}=1820,\\quad\\dbinom{4}{4}=1\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(4845-1820-1=3024\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others keep one or both end terms."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+                "school": "The Scots College",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3024\\)",
+                "\\(4845\\)",
+                "\\(3025\\)",
+                "\\(4844\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4102,6 +4208,53 @@
             "\\(48\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "scots2021-e1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Five Year 11 students and five Year 12 students are seated around a circular table.\nHow many ways can the students be seated if the Year 11 students and Year 12 students must alternate?",
+          "hint": "Seat one year group around the circle first.",
+          "steps": [
+            {
+              "explain": "Seat the five Year 11 students around a circle.",
+              "work": "\\((5-1)!=24\\)"
+            },
+            {
+              "explain": "There are now five distinct gaps for the Year 12 students.",
+              "work": "\\(5!=120\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(24\\times120=2880\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(576=4!\\times4!\\) forgets that the gaps are distinct; \\(14\\,400=5!\\times5!\\) forgets the rotations."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "alternate",
+              "note": "Seat one group, then fill the gaps."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(576\\)",
+            "\\(2\\,880\\)",
+            "\\(5\\,040\\)",
+            "\\(14\\,400\\)"
+          ],
+          "answer": 1
         }
       ]
     },

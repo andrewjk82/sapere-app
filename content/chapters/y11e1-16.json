@@ -2060,6 +2060,53 @@
             "\\(\\dfrac{11}{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "scots2021-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\cos(2x-y)\\cos x+\\sin(2x-y)\\sin x\\) ?",
+          "hint": "Match the expression with a compound angle formula.",
+          "steps": [
+            {
+              "explain": "Recall the formula.",
+              "work": "\\(\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B\\)"
+            },
+            {
+              "explain": "Here \\(A=2x-y\\) and \\(B=x\\).",
+              "work": "\\(\\cos\\big((2x-y)-x\\big)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\cos(x-y)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(\\cos(3x-y)\\) is \\(\\cos(A+B)\\); the expression has no sine compound form."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent to",
+              "note": "Compound angles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos(x-y)\\)",
+            "\\(\\cos(3x-y)\\)",
+            "\\(\\sin(x-y)\\)",
+            "\\(\\sin(3x-y)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9359,6 +9406,125 @@
             "\\(2\\sin\\left(x-\\dfrac{\\pi}{4}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "scots2021-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(\\sqrt3\\sin x+\\cos x\\).",
+          "parts": [
+            {
+              "id": "scots2021-e1-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Express \\(\\sqrt3\\sin x+\\cos x\\) in the form \\(R\\sin(x+\\alpha)\\), where \\(R>0\\) and \\(0<\\alpha<\\dfrac{\\pi}{2}\\).",
+              "hint": "Expand the target form and compare coefficients.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(R\\sin x\\cos\\alpha+R\\cos x\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(R\\cos\\alpha=\\sqrt3,\\quad R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(R=2,\\quad\\tan\\alpha=\\dfrac{1}{\\sqrt3}\\Rightarrow\\alpha=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These have the wrong \\(R\\) or \\(\\alpha\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "form",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+                "school": "The Scots College",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(2\\sin\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(\\sqrt2\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(4\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "scots2021-e1-q11cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise solve \\(\\sqrt3\\sin x=1-\\cos x\\) for \\(0\\le x\\le2\\pi\\).",
+              "hint": "Rearrange so the left side matches part (i).",
+              "steps": [
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\sqrt3\\sin x+\\cos x=1\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Range of the angle.",
+                  "work": "\\(\\dfrac{\\pi}{6}\\le x+\\dfrac{\\pi}{6}\\le\\dfrac{13\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Solutions.",
+                  "work": "\\(x+\\dfrac{\\pi}{6}=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6},\\ \\dfrac{13\\pi}{6}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(x=0,\\ \\dfrac{2\\pi}{3},\\ 2\\pi\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These miss end points or give the angle instead of \\(x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(0\\le x\\le2\\pi\\)",
+                  "note": "Include both end points."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+                "school": "The Scots College",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=0,\\ \\dfrac{2\\pi}{3},\\ 2\\pi\\)",
+                "\\(x=\\dfrac{2\\pi}{3}\\)",
+                "\\(x=0,\\ \\dfrac{\\pi}{3},\\ 2\\pi\\)",
+                "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     }

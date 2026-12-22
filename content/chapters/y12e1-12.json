@@ -2562,6 +2562,61 @@
             "\\(2e^{2x}\\cos^{-1}(3x)+\\dfrac{3e^{2x}}{\\sqrt{1-3x^2}}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "scots2021-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the primitive of \\(\\dfrac{1}{\\sqrt{4-9x^2}}\\) ?",
+          "hint": "Factor so that the expression inside the root looks like a square minus a square.",
+          "steps": [
+            {
+              "explain": "Write as \\(a^2-u^2\\).",
+              "work": "\\(4-9x^2=2^2-(3x)^2\\)"
+            },
+            {
+              "explain": "Let \\(u=3x\\).",
+              "work": "\\(du=3\\,dx\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{1}{3}\\int\\dfrac{du}{\\sqrt{4-u^2}}\\)"
+            },
+            {
+              "explain": "Standard integral.",
+              "work": "\\(\\dfrac{1}{3}\\sin^{-1}\\dfrac{u}{2}+C\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\dfrac{1}{3}\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B invert the fraction; D has the wrong constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Watch the factor from the chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)\\)",
+            "\\(\\dfrac{1}{6}\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)\\)",
+            "\\(\\dfrac{1}{3}\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)",
+            "\\(\\dfrac{1}{6}\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -4994,6 +5049,61 @@
             "\\(1\\)",
             "\\(2\\)",
             "\\(\\dfrac{\\sqrt3}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "scots2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(u=3+e^x\\), evaluate the integral below:\n\\(\\displaystyle\\int_0^{\\log_e6}\\dfrac{e^x}{\\sqrt{3+e^x}}\\,dx\\).",
+          "hint": "Change the limits to values of u.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=e^x\\,dx\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0:u=4,\\quad x=\\log_e6:u=9\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_4^9u^{-\\frac12}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[2\\sqrt u\\right]_4^9\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(6-4=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(1\\) forgets the factor \\(2\\); \\(6\\) ignores the lower limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "New limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\)",
+            "\\(1\\)",
+            "\\(4\\)",
+            "\\(6\\)"
           ],
           "answer": 0
         }
@@ -8478,6 +8588,57 @@
             "\\(\\dfrac{3x}{8}+\\dfrac{\\sin2x}{2}+\\dfrac{\\sin4x}{8}+C\\)",
             "\\(\\dfrac{x}{4}+\\dfrac{\\sin2x}{4}+C\\)",
             "\\(\\dfrac{\\cos^5x}{5}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "scots2021-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate the following indefinite integral:\n\\(\\displaystyle\\int\\sin5x\\cos3x\\,dx\\).",
+          "hint": "Turn the product into a sum.",
+          "steps": [
+            {
+              "explain": "Product to sum.",
+              "work": "\\(\\sin A\\cos B=\\dfrac{1}{2}\\big[\\sin(A+B)+\\sin(A-B)\\big]\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\dfrac{1}{2}(\\sin8x+\\sin2x)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\left(-\\dfrac{\\cos8x}{8}-\\dfrac{\\cos2x}{2}\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-\\dfrac{\\cos8x}{16}-\\dfrac{\\cos2x}{4}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have the wrong sign, miss the half, or treat a product as if it could be integrated factor by factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "indefinite integral",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The Scots College 2021 HSC Trial Examination Mathematics Extension 1",
+            "school": "The Scots College",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\cos8x}{16}-\\dfrac{\\cos2x}{4}+C\\)",
+            "\\(\\dfrac{\\cos8x}{16}+\\dfrac{\\cos2x}{4}+C\\)",
+            "\\(-\\dfrac{\\cos8x}{8}-\\dfrac{\\cos2x}{2}+C\\)",
+            "\\(-\\dfrac{\\cos5x\\sin3x}{15}+C\\)"
           ],
           "answer": 0
         }
