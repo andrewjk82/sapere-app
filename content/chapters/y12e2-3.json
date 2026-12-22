@@ -3201,6 +3201,57 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2025-ext2-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "It is given that \\(2+3i\\) is a zero of \\(P(z)=z^3-2z^2+5z+26\\). Solve \\(P(z)=0\\).",
+          "hint": "Real coefficients mean the conjugate is also a zero.",
+          "steps": [
+            {
+              "explain": "Conjugate root.",
+              "work": "\\(2-3i\\ \\text{is also a zero}\\)"
+            },
+            {
+              "explain": "Sum of zeros is \\(2\\).",
+              "work": "\\((2+3i)+(2-3i)+\\alpha=2\\ \\Rightarrow\\ \\alpha=-2\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(z=2\\pm3i,\\ -2\\)"
+            },
+            {
+              "explain": "Check.",
+              "work": "\\(P(-2)=-8-8-10+26=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others fail the sum of zeros or \\(P(z)=0\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "It is given",
+              "note": "Use the conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(z=2\\pm3i,\\ -2\\)",
+            "\\(z=2\\pm3i,\\ 2\\)",
+            "\\(z=-2\\pm3i,\\ -2\\)",
+            "\\(z=2+3i,\\ -2,\\ 1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4801,6 +4852,203 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "11b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "trinity2025-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\left(\\sqrt2e^{\\frac{\\pi}{4}i}\\right)^3\\)?",
+          "hint": "Cube the modulus and triple the argument.",
+          "steps": [
+            {
+              "explain": "de Moivre.",
+              "work": "\\(\\left(\\sqrt2\\right)^3e^{\\frac{3\\pi}{4}i}=2\\sqrt2e^{\\frac{3\\pi}{4}i}\\)"
+            },
+            {
+              "explain": "Convert.",
+              "work": "\\(2\\sqrt2\\left(\\cos\\dfrac{3\\pi}{4}+i\\sin\\dfrac{3\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(2\\sqrt2\\left(-\\dfrac{1}{\\sqrt2}+\\dfrac{i}{\\sqrt2}\\right)=-2+2i\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These are in other quadrants; the argument \\(\\dfrac{3\\pi}{4}\\) is in the second."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Second quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2+2i\\)",
+            "\\(2-2i\\)",
+            "\\(-2+2i\\)",
+            "\\(-2-2i\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "trinity2025-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the complex number \\(z=1+\\sqrt3i\\).",
+          "parts": [
+            {
+              "id": "trinity2025-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write \\(z\\) in mod-arg form.",
+              "hint": "Find the modulus and argument.",
+              "steps": [
+                {
+                  "explain": "Modulus.",
+                  "work": "\\(r=\\sqrt{1+3}=2\\)"
+                },
+                {
+                  "explain": "Argument.",
+                  "work": "\\(\\tan\\theta=\\sqrt3\\ \\Rightarrow\\ \\theta=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(z=2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Wrong modulus or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mod-arg form",
+                  "note": "\\(r\\) and \\(\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(2\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(4\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(\\sqrt2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2025-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Evaluate \\(z^6\\).",
+              "hint": "de Moivre.",
+              "steps": [
+                {
+                  "explain": "Raise.",
+                  "work": "\\(z^6=2^6(\\cos2\\pi+i\\sin2\\pi)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=64\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The argument is \\(2\\pi\\), so the value is positive real."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "\\(6\\times\\dfrac{\\pi}{3}=2\\pi\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-64\\)",
+                "\\(64\\)",
+                "\\(64i\\)",
+                "\\(12\\)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "trinity2025-ext2-q12aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find all values of \\(n\\) for which \\(z^n\\) is purely real.",
+              "hint": "Purely real means the sine of the argument is zero.",
+              "steps": [
+                {
+                  "explain": "Argument of \\(z^n\\).",
+                  "work": "\\(\\arg z^n=\\dfrac{n\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Purely real when the argument is a multiple of \\(\\pi\\).",
+                  "work": "\\(\\dfrac{n\\pi}{3}=k\\pi\\ \\Rightarrow\\ n=3k\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(6k\\) gives only positive reals; \\(2k\\) includes non-real values."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "all values",
+                  "note": "Include negative reals."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(n=6k,\\ k\\in\\mathbf{Z}\\)",
+                "\\(n=3k,\\ k\\in\\mathbf{Z}\\)",
+                "\\(n=2k,\\ k\\in\\mathbf{Z}\\)",
+                "\\(n=3\\) only"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12a",
             "origin": "teacher"
           }
         }
@@ -13043,6 +13291,301 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "trinity2025-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the perimeter of a regular \\(n\\)-gon formed by the solutions of \\(z^n=1\\), for \\(n\\ge3\\)?",
+          "hint": "Find one side length: the distance between neighbouring roots.",
+          "steps": [
+            {
+              "explain": "The roots lie on the unit circle, spaced \\(\\dfrac{2\\pi}{n}\\) apart.",
+              "work": "\\(z_0=1,\\ z_1=e^{\\frac{2\\pi}{n}i}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"120.0\" r=\"90.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polygon points=\"240.0,120.0 195.0,42.1 105.0,42.1 60.0,120.0 105.0,197.9 195.0,197.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"240.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"60.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"176.0,120.0 176.0,119.1 175.9,118.2 175.9,117.3 175.7,116.4 175.6,115.5 175.4,114.6 175.2,113.7 175.0,112.8 174.7,112.0 174.4,111.1 174.1,110.3 173.8,109.4 173.4,108.6 173.0,107.8 172.5,107.0 172.0,106.2 171.6,105.5 171.0,104.7 170.5,104.0 169.9,103.3 169.3,102.6 168.7,101.9 168.1,101.3 167.4,100.7 166.7,100.1 166.0,99.5 165.3,99.0 164.5,98.4 163.8,98.0 163.0,97.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"92.8\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"194.7\" y1=\"96.1\" x2=\"209.3\" y2=\"96.1\" stroke=\"#7c3aed\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"109.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"254.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"195.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "Half the central angle gives half a side.",
+              "work": "\\(\\text{side}=2\\sin\\left(\\dfrac{\\pi}{n}\\right)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"120.0\" r=\"90.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polygon points=\"240.0,120.0 195.0,42.1 105.0,42.1 60.0,120.0 105.0,197.9 195.0,197.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"240.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"60.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"176.0,120.0 176.0,119.1 175.9,118.2 175.9,117.3 175.7,116.4 175.6,115.5 175.4,114.6 175.2,113.7 175.0,112.8 174.7,112.0 174.4,111.1 174.1,110.3 173.8,109.4 173.4,108.6 173.0,107.8 172.5,107.0 172.0,106.2 171.6,105.5 171.0,104.7 170.5,104.0 169.9,103.3 169.3,102.6 168.7,101.9 168.1,101.3 167.4,100.7 166.7,100.1 166.0,99.5 165.3,99.0 164.5,98.4 163.8,98.0 163.0,97.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"92.8\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"194.7\" y1=\"96.1\" x2=\"209.3\" y2=\"96.1\" stroke=\"#7c3aed\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"109.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"254.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"195.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"120.0\" x2=\"217.5\" y2=\"81.0\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by \\(n\\) sides.",
+              "work": "\\(P=2n\\sin\\left(\\dfrac{\\pi}{n}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Cosine gives the distance to a side, not its length; \\(\\sin\\dfrac{2\\pi}{n}\\) uses the whole angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "\\(n\\) times one side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2n\\cos\\left(\\dfrac{2\\pi}{n}\\right)\\)",
+            "\\(2n\\cos\\left(\\dfrac{\\pi}{n}\\right)\\)",
+            "\\(2n\\sin\\left(\\dfrac{2\\pi}{n}\\right)\\)",
+            "\\(2n\\sin\\left(\\dfrac{\\pi}{n}\\right)\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "trinity2025-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The complex number \\(z\\) lies on the unit circle with \\(\\text{Arg}(z)=\\theta\\).",
+          "parts": [
+            {
+              "id": "trinity2025-ext2-q14di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(\\dfrac{1+z}{1-z}=i\\cot\\left(\\dfrac{\\theta}{2}\\right)\\).",
+              "hint": "Write \\(z=e^{i\\theta}\\) and factor out \\(e^{\\frac{\\theta}{2}i}\\).",
+              "steps": [
+                {
+                  "explain": "Factor out half the angle.",
+                  "work": "\\(\\dfrac{1+e^{i\\theta}}{1-e^{i\\theta}}=\\dfrac{e^{-\\frac{\\theta}{2}i}+e^{\\frac{\\theta}{2}i}}{e^{-\\frac{\\theta}{2}i}-e^{\\frac{\\theta}{2}i}}\\)"
+                },
+                {
+                  "explain": "Use Euler's formula.",
+                  "work": "\\(=\\dfrac{2\\cos\\dfrac{\\theta}{2}}{-2i\\sin\\dfrac{\\theta}{2}}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=i\\cot\\dfrac{\\theta}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Half angles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "Divide numerator and denominator by \\(e^{\\frac{\\theta}{2}i}\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2025-ext2-q14dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, or otherwise, solve \\(\\left(\\dfrac{w-1}{w+1}\\right)^8=1\\), where \\(w\\) is a complex number.",
+              "hint": "Let \\(\\dfrac{w-1}{w+1}\\) be an eighth root of unity, then make \\(w\\) the subject.",
+              "steps": [
+                {
+                  "explain": "Roots of unity.",
+                  "work": "\\(\\dfrac{w-1}{w+1}=e^{i\\theta},\\quad\\theta=\\dfrac{k\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Make \\(w\\) the subject.",
+                  "work": "\\(w=\\dfrac{1+e^{i\\theta}}{1-e^{i\\theta}}\\)"
+                },
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(w=i\\cot\\dfrac{\\theta}{2}=i\\cot\\dfrac{k\\pi}{8}\\)"
+                },
+                {
+                  "explain": "\\(k=0\\) gives \\(w-1=w+1\\), which has no solution. \\(k=4\\) gives \\(w=0\\).",
+                  "work": "\\(k=1,\\ldots,7\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others include \\(k=0\\) or use the wrong half angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i) with \\(\\theta=\\dfrac{k\\pi}{4}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(w=i\\cot\\dfrac{k\\pi}{8},\\ k=1,2,\\ldots,7\\)",
+                "\\(w=i\\cot\\dfrac{k\\pi}{8},\\ k=0,1,\\ldots,7\\)",
+                "\\(w=i\\cot\\dfrac{k\\pi}{4},\\ k=1,2,\\ldots,7\\)",
+                "\\(w=i\\tan\\dfrac{k\\pi}{8},\\ k=1,2,\\ldots,7\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "trinity2025-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the complex number \\(z=\\cos\\theta+i\\sin\\theta\\).",
+          "parts": [
+            {
+              "id": "trinity2025-ext2-q15bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Expand and simplify \\((z^3-1)(z^6+z^3+1)\\).",
+              "hint": "Multiply out; the middle terms cancel.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(z^9+z^6+z^3-z^6-z^3-1\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(=z^9-1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Indices add, they do not multiply."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Expand",
+                  "note": "Difference of powers."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(z^9-1\\)",
+                "\\(z^9+1\\)",
+                "\\(z^9-2z^3-1\\)",
+                "\\(z^{18}-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2025-ext2-q15bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Show that \\(z^6+z^3+1=\\left(z^2-2z\\cos\\left(\\dfrac{2\\pi}{9}\\right)+1\\right)\\left(z^2-2z\\cos\\left(\\dfrac{4\\pi}{9}\\right)+1\\right)\\left(z^2-2z\\cos\\left(\\dfrac{8\\pi}{9}\\right)+1\\right)\\).",
+              "hint": "Which ninth roots of unity are left after removing the cube roots?",
+              "steps": [
+                {
+                  "explain": "By (i), the zeros of \\(z^6+z^3+1\\) are ninth roots of unity that are not cube roots.",
+                  "work": "\\(e^{\\pm\\frac{2\\pi}{9}i},\\ e^{\\pm\\frac{4\\pi}{9}i},\\ e^{\\pm\\frac{8\\pi}{9}i}\\)"
+                },
+                {
+                  "explain": "A conjugate pair multiplies to a real quadratic.",
+                  "work": "\\((z-\\omega)(z-\\bar\\omega)=z^2-2z\\cos\\alpha+1\\)"
+                },
+                {
+                  "explain": "Multiply the three quadratics (both sides monic, degree 6).",
+                  "work": "\\(z^6+z^3+1=\\left(z^2-2z\\cos\\left(\\dfrac{2\\pi}{9}\\right)+1\\right)\\left(z^2-2z\\cos\\left(\\dfrac{4\\pi}{9}\\right)+1\\right)\\left(z^2-2z\\cos\\left(\\dfrac{8\\pi}{9}\\right)+1\\right)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Conjugate pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "The roots of \\(z^6+z^3+1\\) are the ninth roots of unity that are not cube roots of unity; pair conjugates.",
+              "manual": true
+            },
+            {
+              "id": "trinity2025-ext2-q15biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence, show that \\(2\\cos(3\\theta)+1=8\\left(\\cos\\theta-\\cos\\left(\\dfrac{2\\pi}{9}\\right)\\right)\\left(\\cos\\theta-\\cos\\left(\\dfrac{4\\pi}{9}\\right)\\right)\\left(\\cos\\theta-\\cos\\left(\\dfrac{8\\pi}{9}\\right)\\right)\\).",
+              "hint": "Divide both sides by \\(z^3\\), one \\(z\\) into each bracket.",
+              "steps": [
+                {
+                  "explain": "Divide by \\(z^3\\).",
+                  "work": "\\(z^3+1+z^{-3}=\\left(z+\\dfrac{1}{z}-2\\cos\\left(\\dfrac{2\\pi}{9}\\right)\\right)\\left(z+\\dfrac{1}{z}-2\\cos\\left(\\dfrac{4\\pi}{9}\\right)\\right)\\left(z+\\dfrac{1}{z}-2\\cos\\left(\\dfrac{8\\pi}{9}\\right)\\right)\\)"
+                },
+                {
+                  "explain": "Use \\(z^n+z^{-n}=2\\cos n\\theta\\).",
+                  "work": "\\(2\\cos3\\theta+1=\\prod\\left(2\\cos\\theta-2\\cos\\alpha\\right)\\)"
+                },
+                {
+                  "explain": "Take out the factor 2 from each.",
+                  "work": "\\(=8\\left(\\cos\\theta-\\cos\\left(\\dfrac{2\\pi}{9}\\right)\\right)\\left(\\cos\\theta-\\cos\\left(\\dfrac{4\\pi}{9}\\right)\\right)\\left(\\cos\\theta-\\cos\\left(\\dfrac{8\\pi}{9}\\right)\\right)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by \\(z^3\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "Divide (ii) by \\(z^3\\) and use \\(z^n+z^{-n}=2\\cos n\\theta\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "15b",
             "origin": "teacher"
           }
         }

@@ -5004,6 +5004,53 @@
             "\\(\\displaystyle\\int_1^{\\ln(3)}u^3\\,du\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2025-ext2-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int x\\sqrt{1+x}\\,dx\\)?",
+          "hint": "Let \\(u=1+x\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=1+x,\\ x=u-1,\\ dx=du\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int(u-1)\\sqrt u\\,du=\\int\\left(u^{\\frac32}-u^{\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{2}{5}u^{\\frac52}-\\dfrac{2}{3}u^{\\frac32}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The signs of the two terms must be \\(+\\) then \\(-\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is equal to",
+              "note": "Substitute to remove the root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{5}(1+x)^{\\frac52}+\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)",
+            "\\(-\\dfrac{2}{5}(1+x)^{\\frac52}-\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)",
+            "\\(-\\dfrac{2}{5}(1+x)^{\\frac52}+\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)",
+            "\\(\\dfrac{2}{5}(1+x)^{\\frac52}-\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -7925,6 +7972,52 @@
             "\\(\\ln(x^2+1)-\\tan^{-1}x+3\\ln|x-2|+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2025-ext2-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use partial fractions to show that \\(\\displaystyle\\int_0^1\\dfrac{x+7}{(x-2)(x+1)}\\,dx=-5\\ln2\\).",
+          "hint": "Write the integrand as \\(\\dfrac{A}{x-2}+\\dfrac{B}{x+1}\\).",
+          "steps": [
+            {
+              "explain": "Set up.",
+              "work": "\\(x+7=A(x+1)+B(x-2)\\)"
+            },
+            {
+              "explain": "\\(x=2\\).",
+              "work": "\\(9=3A\\ \\Rightarrow\\ A=3\\)"
+            },
+            {
+              "explain": "\\(x=-1\\).",
+              "work": "\\(6=-3B\\ \\Rightarrow\\ B=-2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[3\\ln|x-2|-2\\ln|x+1|\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\((0-2\\ln2)-(3\\ln2-0)=-5\\ln2\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Use absolute values in the logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\), giving \\(-3\\ln2-2\\ln2=-5\\ln2\\).",
+          "manual": true
         }
       ]
     },
@@ -9790,6 +9883,65 @@
             "\\(\\dfrac{1}{4}\\tan^{-1}\\dfrac{x+1}{4}+c\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2025-ext2-q14b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac12}\\dfrac{4x-3}{4x^2-4x+5}\\,dx\\).",
+          "hint": "Split the numerator into a multiple of the derivative of the denominator plus a constant.",
+          "steps": [
+            {
+              "explain": "Derivative of the denominator.",
+              "work": "\\(\\dfrac{d}{dx}(4x^2-4x+5)=8x-4\\)"
+            },
+            {
+              "explain": "Split.",
+              "work": "\\(4x-3=\\dfrac{1}{2}(8x-4)-1\\)"
+            },
+            {
+              "explain": "Log part.",
+              "work": "\\(\\dfrac{1}{2}\\left[\\ln(4x^2-4x+5)\\right]_0^{\\frac12}=\\dfrac{1}{2}\\ln\\dfrac{4}{5}\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(4x^2-4x+5=(2x-1)^2+4\\)"
+            },
+            {
+              "explain": "Inverse tangent part.",
+              "work": "\\(\\int_0^{\\frac12}\\dfrac{dx}{(2x-1)^2+4}=\\dfrac{1}{4}\\left[\\tan^{-1}\\dfrac{2x-1}{2}\\right]_0^{\\frac12}=\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{5}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have errors in the constant or the order of limits."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Log part plus inverse tangent part."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{5}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{5}{4}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{5}-\\dfrac{1}{2}\\tan^{-1}\\dfrac{1}{2}\\)",
+            "\\(\\ln\\dfrac{4}{5}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17745,6 +17897,141 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "16a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "trinity2025-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Double factorials are defined as follows:\n\\(n!!=n(n-2)(n-4)\\ldots6\\times4\\times2\\), where \\(n\\) is an even positive integer\ne.g. \\(10!!=10\\times8\\times6\\times4\\times2\\)\n\\(n!!=n(n-2)(n-4)\\ldots5\\times3\\times1\\), where \\(n\\) is an odd positive integer\ne.g. \\(11!!=11\\times9\\times7\\times5\\times3\\times1\\)",
+          "parts": [
+            {
+              "id": "trinity2025-ext2-q15ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\((2k)!!=k!\\,2^k\\) for even integers \\(n=2k\\).",
+              "hint": "Take 2 out of every factor.",
+              "steps": [
+                {
+                  "explain": "Write out.",
+                  "work": "\\((2k)!!=(2k)(2k-2)\\cdots4\\cdot2\\)"
+                },
+                {
+                  "explain": "Take 2 from each of the \\(k\\) factors.",
+                  "work": "\\(=2^k\\,k(k-1)\\cdots2\\cdot1=2^kk!\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Count the factors."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "answer": "Take a factor 2 from each of the \\(k\\) terms.",
+              "manual": true
+            },
+            {
+              "id": "trinity2025-ext2-q15cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, prove that \\((2k+1)!!=\\dfrac{(2k+1)!}{k!\\,2^k}\\) for odd integers \\(n=2k+1\\).",
+              "hint": "Split \\((2k+1)!\\) into odd and even factors.",
+              "steps": [
+                {
+                  "explain": "Split.",
+                  "work": "\\((2k+1)!=(2k+1)!!\\times(2k)!!\\)"
+                },
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(=(2k+1)!!\\times k!\\,2^k\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\((2k+1)!!=\\dfrac{(2k+1)!}{k!\\,2^k}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "answer": "\\((2k+1)!=(2k+1)!!\\,(2k)!!\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2025-ext2-q15ciii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence, or otherwise, prove that \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^{2n}(x)\\,dx=\\dfrac{(2n)!\\,\\pi}{2^{2n+1}(n!)^2}\\).",
+              "hint": "Find a reduction formula by parts, then apply it repeatedly.",
+              "steps": [
+                {
+                  "explain": "Let \\(I_m=\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^mx\\,dx\\). Integrate by parts with \\(u=\\cos^{m-1}x\\), \\(dv=\\cos x\\,dx\\).",
+                  "work": "\\(I_m=\\left[\\cos^{m-1}x\\sin x\\right]_0^{\\frac{\\pi}{2}}+(m-1)\\int_0^{\\frac{\\pi}{2}}\\cos^{m-2}x\\sin^2x\\,dx\\)"
+                },
+                {
+                  "explain": "Use \\(\\sin^2x=1-\\cos^2x\\).",
+                  "work": "\\(I_m=(m-1)(I_{m-2}-I_m)\\ \\Rightarrow\\ I_m=\\dfrac{m-1}{m}I_{m-2}\\)"
+                },
+                {
+                  "explain": "Apply down to \\(I_0=\\dfrac{\\pi}{2}\\).",
+                  "work": "\\(I_{2n}=\\dfrac{(2n-1)!!}{(2n)!!}\\cdot\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Use (ii) with \\(k=n-1\\) and (i).",
+                  "work": "\\((2n-1)!!=\\dfrac{(2n)!}{n!\\,2^n},\\qquad(2n)!!=n!\\,2^n\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(I_{2n}=\\dfrac{(2n)!}{(n!)^2\\,2^{2n}}\\cdot\\dfrac{\\pi}{2}=\\dfrac{(2n)!\\,\\pi}{2^{2n+1}(n!)^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Reduction formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "answer": "Reduction formula \\(I_{2n}=\\dfrac{2n-1}{2n}I_{2n-2}\\), so \\(I_{2n}=\\dfrac{(2n-1)!!}{(2n)!!}\\cdot\\dfrac{\\pi}{2}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2025 Trial Examination Mathematics Extension 2",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "15c",
             "origin": "teacher"
           }
         }
