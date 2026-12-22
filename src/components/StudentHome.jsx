@@ -5,6 +5,7 @@ import TodayChecklist from './TodayChecklist';
 import DailyBingoCard from './DailyBingoCard';
 import TestScoresChart from './TestScoresChart';
 import CountUp from './CountUp';
+import Brand from './Brand';
 import './student-home.css';
 
 // The student's Dashboard: must-do list and week on the left, the Bingo in the middle, lesson / exams / last test on the
@@ -29,6 +30,7 @@ export default function StudentHome({ uid, profile, name, streak, plan, week, le
   const [firstExam, ...otherExams] = exams;
   return (
     <div className={`home${intro ? ' is-intro' : ''}`}>
+      <Brand className="brand--home" />
       <header className="home-top">
         <span className="home-face" aria-hidden="true"><Face hero={profile?.avatar} /></span>
         <h1>Hi {name}, {left ? `${WORDS[left] || left} more must-do${left === 1 ? '' : 's'} today` : 'all must-dos done'}</h1>

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import '../utils/clayStyle';
 import './clay-sidebar.css';
 import './sidebar-dock.css';
+import Brand from './Brand';
 import {
   LayoutDashboard,
   Presentation,
@@ -187,6 +188,7 @@ const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowN
         </div>
       </motion.div>
 
+      {!isAdmin && <Brand className="brand--dock" />}
       {/* Students' bottom dock: their avatar at the left end (opens the hero page). CSS shows it only in the dock. */}
       {!isAdmin && (
         <button type="button" className="app-sidebar__dock-avatar" aria-label="My avatar" title="My avatar"
