@@ -1742,6 +1742,162 @@
           "answer": "\\(\\tan3\\theta=\\tan(\\theta+2\\theta)=\\dfrac{\\tan\\theta+\\tan2\\theta}{1-\\tan\\theta\\tan2\\theta}=\\dfrac{\\tan\\theta+\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}{1-\\tan\\theta\\cdot\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}\\)\nMultiply top and bottom by \\(1-\\tan^2\\theta\\): \\(=\\dfrac{\\tan\\theta(1-\\tan^2\\theta)+2\\tan\\theta}{(1-\\tan^2\\theta)-2\\tan^2\\theta}=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\).",
           "solution": "\\(\\tan3\\theta=\\tan(\\theta+2\\theta)=\\dfrac{\\tan\\theta+\\tan2\\theta}{1-\\tan\\theta\\tan2\\theta}=\\dfrac{\\tan\\theta+\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}{1-\\tan\\theta\\cdot\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}}\\)\nMultiply top and bottom by \\(1-\\tan^2\\theta\\): \\(=\\dfrac{\\tan\\theta(1-\\tan^2\\theta)+2\\tan\\theta}{(1-\\tan^2\\theta)-2\\tan^2\\theta}=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\).",
           "manual": true
+        },
+        {
+          "id": "newington2021-e1-q13e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\sin\\left[\\cos^{-1}\\dfrac{3}{5}+\\tan^{-1}\\left(\\dfrac{-3}{4}\\right)\\right]\\)",
+          "hint": "Name the two angles and draw a \\(3,4,5\\) triangle for each.",
+          "steps": [
+            {
+              "explain": "Let \\(\\alpha=\\cos^{-1}\\dfrac{3}{5}\\) (first quadrant).",
+              "work": "\\(\\sin\\alpha=\\dfrac{4}{5},\\quad\\cos\\alpha=\\dfrac{3}{5}\\)"
+            },
+            {
+              "explain": "Let \\(\\beta=\\tan^{-1}\\left(-\\dfrac{3}{4}\\right)\\) (fourth quadrant).",
+              "work": "\\(\\sin\\beta=-\\dfrac{3}{5},\\quad\\cos\\beta=\\dfrac{4}{5}\\)"
+            },
+            {
+              "explain": "Compound angle.",
+              "work": "\\(\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(=\\dfrac{16}{25}-\\dfrac{9}{25}=\\dfrac{7}{25}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These ignore that \\(\\beta\\) is negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Use compound angles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{7}{25}\\)",
+            "\\(1\\)",
+            "\\(-\\dfrac{7}{25}\\)",
+            "\\(\\dfrac{24}{25}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "newington2021-e1-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "",
+          "parts": [
+            {
+              "id": "newington2021-e1-q14di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(\\tan(\\alpha+\\beta+\\gamma)=\\dfrac{\\tan\\alpha+\\tan\\beta+\\tan\\gamma-\\tan\\alpha\\tan\\beta\\tan\\gamma}{1-\\tan\\alpha\\tan\\beta-\\tan\\alpha\\tan\\gamma-\\tan\\beta\\tan\\gamma}\\)",
+              "hint": "Group as \\((\\alpha+\\beta)+\\gamma\\).",
+              "steps": [
+                {
+                  "explain": "Group the angles.",
+                  "work": "\\(\\tan\\big((\\alpha+\\beta)+\\gamma\\big)=\\dfrac{\\tan(\\alpha+\\beta)+\\tan\\gamma}{1-\\tan(\\alpha+\\beta)\\tan\\gamma}\\)"
+                },
+                {
+                  "explain": "Let \\(a,b,c\\) be the three tangents.",
+                  "work": "\\(\\tan(\\alpha+\\beta)=\\dfrac{a+b}{1-ab}\\)"
+                },
+                {
+                  "explain": "Substitute and multiply top and bottom by \\(1-ab\\).",
+                  "work": "\\(\\dfrac{a+b+c(1-ab)}{1-ab-(a+b)c}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\dfrac{a+b+c-abc}{1-ab-ac-bc}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use \\(\\tan(A+B)\\) twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "Apply \\(\\tan(A+B)\\) with \\(A=\\alpha+\\beta\\), \\(B=\\gamma\\) and simplify.",
+              "manual": true
+            },
+            {
+              "id": "newington2021-e1-q14dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) If \\(\\tan\\alpha,\\tan\\beta,\\tan\\gamma\\) are the roots of the equation \\(x^3-(a+1)x^2+(b-a)x-b=0\\), show that \\(\\alpha+\\beta+\\gamma=n\\pi+\\dfrac{\\pi}{4}\\).",
+              "hint": "Use the relations between roots and coefficients in part (i).",
+              "steps": [
+                {
+                  "explain": "Sum of roots.",
+                  "work": "\\(\\tan\\alpha+\\tan\\beta+\\tan\\gamma=a+1\\)"
+                },
+                {
+                  "explain": "Sum in pairs.",
+                  "work": "\\(\\tan\\alpha\\tan\\beta+\\tan\\alpha\\tan\\gamma+\\tan\\beta\\tan\\gamma=b-a\\)"
+                },
+                {
+                  "explain": "Product.",
+                  "work": "\\(\\tan\\alpha\\tan\\beta\\tan\\gamma=b\\)"
+                },
+                {
+                  "explain": "Substitute into (i).",
+                  "work": "\\(\\tan(\\alpha+\\beta+\\gamma)=\\dfrac{a+1-b}{1-(b-a)}=\\dfrac{a+1-b}{a+1-b}=1\\)"
+                },
+                {
+                  "explain": "This assumes \\(a+1\\ne b\\). Then:",
+                  "work": "\\(\\alpha+\\beta+\\gamma=n\\pi+\\dfrac{\\pi}{4}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "roots",
+                  "note": "Sum, pairs, product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "Sum \\(=a+1\\), pairs \\(=b-a\\), product \\(=b\\), so \\(\\tan(\\alpha+\\beta+\\gamma)=1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5178,6 +5334,117 @@
             "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
             "school": "Moriah College",
             "number": "11e"
+          }
+        },
+        {
+          "id": "newington2021-e1-q6e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "newington2021-e1-q6ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write the expression \\(\\cos x+\\cos5x\\) as the product of trigonometric ratios.",
+              "hint": "Use the sum to product formula.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(\\cos A+\\cos B=2\\cos\\dfrac{A+B}{2}\\cos\\dfrac{A-B}{2}\\)"
+                },
+                {
+                  "explain": "With \\(A=5x,\\ B=x\\).",
+                  "work": "\\(2\\cos3x\\cos2x\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These use sines, forget to halve, or drop the \\(2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "product",
+                  "note": "Half sum, half difference."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "6ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos3x\\cos2x\\)",
+                "\\(2\\sin3x\\sin2x\\)",
+                "\\(2\\cos6x\\cos4x\\)",
+                "\\(\\cos3x\\cos2x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "newington2021-e1-q6eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence solve the equation \\(\\cos x+\\cos3x+\\cos5x=0\\) for \\(0\\le x\\le\\pi\\).",
+              "hint": "Replace \\(\\cos x+\\cos5x\\) and take out the common factor.",
+              "steps": [
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(2\\cos3x\\cos2x+\\cos3x=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(\\cos3x\\,(2\\cos2x+1)=0\\)"
+                },
+                {
+                  "explain": "First factor, with \\(0\\le3x\\le3\\pi\\).",
+                  "work": "\\(3x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2}\\ \\Rightarrow\\ x=\\dfrac{\\pi}{6},\\dfrac{\\pi}{2},\\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Second factor, with \\(0\\le2x\\le2\\pi\\).",
+                  "work": "\\(\\cos2x=-\\dfrac{1}{2}\\ \\Rightarrow\\ 2x=\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3}\\ \\Rightarrow\\ x=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others lose a factor or a solution."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "6eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{\\pi}{6},\\dfrac{\\pi}{3},\\dfrac{\\pi}{2},\\dfrac{2\\pi}{3},\\dfrac{5\\pi}{6}\\)",
+                "\\(x=\\dfrac{\\pi}{6},\\dfrac{\\pi}{2},\\dfrac{5\\pi}{6}\\)",
+                "\\(x=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3}\\)",
+                "\\(x=\\dfrac{\\pi}{6},\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3},\\dfrac{5\\pi}{6}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "6e",
+            "origin": "teacher"
           }
         }
       ]

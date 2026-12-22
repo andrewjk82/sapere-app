@@ -1257,6 +1257,53 @@
             "school": "Newcastle Grammar School",
             "number": "1"
           }
+        },
+        {
+          "id": "newington2021-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the remainder when the polynomial \\(P(x)=x^3-8x^2-4x+5\\) is divided by \\(2x+1\\)?",
+          "hint": "The remainder theorem: substitute the zero of the divisor.",
+          "steps": [
+            {
+              "explain": "Zero of the divisor.",
+              "work": "\\(2x+1=0\\ \\Rightarrow\\ x=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(P\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{1}{8}-2+2+5\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(=\\dfrac{39}{8}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These come from sign errors in the substitution."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "remainder",
+              "note": "\\(P\\left(-\\dfrac{1}{2}\\right)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-1}{72}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{39}{8}\\)",
+            "\\(\\dfrac{9}{8}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -6252,6 +6299,117 @@
             "source": "Moriah College 2021 Higher School Certificate Trial Examination Mathematics Extension 1",
             "school": "Moriah College",
             "number": "12e"
+          }
+        },
+        {
+          "id": "newington2021-e1-q6b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the polynomial \\(P(x)=x^3-4x^2+kx+12\\), where \\(k\\) is a constant. It is given that \\(\\alpha,\\beta\\), and \\(\\gamma\\) are the roots of the equation \\(P(x)=0\\).",
+          "parts": [
+            {
+              "id": "newington2021-e1-q6bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the values of \\(\\alpha+\\beta+\\gamma\\) and \\(\\alpha\\beta\\gamma\\).",
+              "hint": "Use the sum and product of roots of a cubic.",
+              "steps": [
+                {
+                  "explain": "For \\(ax^3+bx^2+cx+d=0\\):",
+                  "work": "\\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a},\\qquad\\alpha\\beta\\gamma=-\\dfrac{d}{a}\\)"
+                },
+                {
+                  "explain": "Here \\(a=1,\\ b=-4,\\ d=12\\).",
+                  "work": "\\(\\alpha+\\beta+\\gamma=4,\\qquad\\alpha\\beta\\gamma=-12\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These drop one of the minus signs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the values",
+                  "note": "Read \\(a,b,d\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "6bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\alpha+\\beta+\\gamma=4,\\ \\alpha\\beta\\gamma=-12\\)",
+                "\\(\\alpha+\\beta+\\gamma=-4,\\ \\alpha\\beta\\gamma=12\\)",
+                "\\(\\alpha+\\beta+\\gamma=4,\\ \\alpha\\beta\\gamma=12\\)",
+                "\\(\\alpha+\\beta+\\gamma=-4,\\ \\alpha\\beta\\gamma=-12\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "newington2021-e1-q6bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) If two of the roots are equal in magnitude but opposite in sign, find the value of the roots and the value of \\(k\\).",
+              "hint": "Let the roots be \\(a,-a,\\gamma\\).",
+              "steps": [
+                {
+                  "explain": "Let the roots be \\(a\\), \\(-a\\) and \\(\\gamma\\).",
+                  "work": "\\(a+(-a)+\\gamma=4\\ \\Rightarrow\\ \\gamma=4\\)"
+                },
+                {
+                  "explain": "Use the product.",
+                  "work": "\\(-a^2\\times4=-12\\ \\Rightarrow\\ a^2=3\\)"
+                },
+                {
+                  "explain": "So the roots are:",
+                  "work": "\\(\\sqrt3,\\ -\\sqrt3,\\ 4\\)"
+                },
+                {
+                  "explain": "\\(k\\) is the sum of the products in pairs.",
+                  "work": "\\(k=-a^2+a\\gamma-a\\gamma=-3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have a sign error or forget the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "opposite in sign",
+                  "note": "Roots \\(a\\) and \\(-a\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "6bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt3,\\ -\\sqrt3,\\ 4;\\ k=-3\\)",
+                "\\(\\sqrt3,\\ -\\sqrt3,\\ 4;\\ k=3\\)",
+                "\\(3,\\ -3,\\ 4;\\ k=-9\\)",
+                "\\(\\sqrt3,\\ -\\sqrt3,\\ -4;\\ k=-3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "6b",
+            "origin": "teacher"
           }
         }
       ]

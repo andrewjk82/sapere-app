@@ -3307,6 +3307,229 @@
             "school": "Newcastle Grammar School",
             "number": "14c"
           }
+        },
+        {
+          "id": "newington2021-e1-q7c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A stone \\(P\\) is projected from a point \\(O\\) with an initial velocity of \\(30\\sqrt2\\) \\(ms^{-1}\\) at an angle of \\(45^\\circ\\) from the horizontal. At the same instant a second stone \\(Q\\) is projected in the opposite direction with an initial speed of \\(40\\) \\(ms^{-1}\\) from the same horizontal plane \\(60\\) metres from \\(O\\).\n\nAfter \\(T\\) seconds, the stones collide. Assume \\(g=10\\) \\(ms^{-2}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 290\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"75.0\" y1=\"210.0\" x2=\"435.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"449.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"255.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 metres</text><line x1=\"75.0\" y1=\"210.0\" x2=\"265.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"210.0\" x2=\"352.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"155.0,210.0 155.0,207.9 154.9,205.8 154.8,203.7 154.6,201.6 154.3,199.6 154.0,197.5 153.7,195.4 153.3,193.4 152.8,191.3 152.3,189.3 151.7,187.3 151.1,185.3 150.4,183.3 149.7,181.3 148.9,179.4 148.1,177.5 147.2,175.6 146.3,173.7 145.3,171.8 144.3,170.0 143.2,168.2 142.1,166.4 140.9,164.7 139.7,163.0 138.5,161.3 137.2,159.7 135.8,158.0 134.5,156.5 133.0,154.9 131.6,153.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"395.8,149.6 393.8,150.9 391.9,152.3 390.0,153.8 388.1,155.3 386.4,156.9 384.6,158.6 382.9,160.3 381.3,162.0 379.8,163.8 378.3,165.7 376.8,167.6 375.5,169.5 374.1,171.5 372.9,173.6 371.7,175.6 370.6,177.8 369.6,179.9 368.6,182.1 367.7,184.3 366.9,186.6 366.2,188.8 365.5,191.1 364.9,193.4 364.4,195.8 364.0,198.1 363.6,200.5 363.4,202.8 363.2,205.2 363.0,207.6 363.0,210.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"396.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ°</text><path d=\"M75,210 C150,125 250,62 332,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><path d=\"M230,22 C285,24 360,90 435,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"9 4\"/><circle cx=\"332.0\" cy=\"86.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"112.0\" y=\"128.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30√2 ms⁻¹</text><text x=\"392.0\" y=\"112.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 ms⁻¹</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "newington2021-e1-q7ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that the position vector of stone \\(P\\) is given by \\(\\underset{\\sim}{r}(t)=30t\\,\\underset{\\sim}{i}+\\left(30t-5t^2\\right)\\underset{\\sim}{j}\\).",
+              "hint": "Resolve the initial velocity, then integrate the acceleration.",
+              "steps": [
+                {
+                  "explain": "Resolve the initial velocity.",
+                  "work": "\\(u_x=30\\sqrt2\\cos45^\\circ=30,\\qquad u_y=30\\sqrt2\\sin45^\\circ=30\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 290\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"75.0\" y1=\"210.0\" x2=\"435.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"449.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"255.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 metres</text><line x1=\"75.0\" y1=\"210.0\" x2=\"265.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"210.0\" x2=\"352.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"155.0,210.0 155.0,207.9 154.9,205.8 154.8,203.7 154.6,201.6 154.3,199.6 154.0,197.5 153.7,195.4 153.3,193.4 152.8,191.3 152.3,189.3 151.7,187.3 151.1,185.3 150.4,183.3 149.7,181.3 148.9,179.4 148.1,177.5 147.2,175.6 146.3,173.7 145.3,171.8 144.3,170.0 143.2,168.2 142.1,166.4 140.9,164.7 139.7,163.0 138.5,161.3 137.2,159.7 135.8,158.0 134.5,156.5 133.0,154.9 131.6,153.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"395.8,149.6 393.8,150.9 391.9,152.3 390.0,153.8 388.1,155.3 386.4,156.9 384.6,158.6 382.9,160.3 381.3,162.0 379.8,163.8 378.3,165.7 376.8,167.6 375.5,169.5 374.1,171.5 372.9,173.6 371.7,175.6 370.6,177.8 369.6,179.9 368.6,182.1 367.7,184.3 366.9,186.6 366.2,188.8 365.5,191.1 364.9,193.4 364.4,195.8 364.0,198.1 363.6,200.5 363.4,202.8 363.2,205.2 363.0,207.6 363.0,210.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"396.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ°</text><path d=\"M75,210 C150,125 250,62 332,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><path d=\"M230,22 C285,24 360,90 435,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"9 4\"/><circle cx=\"332.0\" cy=\"86.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"112.0\" y=\"128.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30√2 ms⁻¹</text><text x=\"392.0\" y=\"112.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 ms⁻¹</text><line x1=\"75.0\" y1=\"210.0\" x2=\"117.8\" y2=\"210.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"125.0,210.0 116.0,213.6 116.0,206.4\" fill=\"#16a34a\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"167.2\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"75.0,160.0 78.6,169.0 71.4,169.0\" fill=\"#16a34a\"/><text x=\"135.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"60.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Horizontal: no acceleration.",
+                  "work": "\\(\\dot x=30\\ \\Rightarrow\\ x=30t\\)"
+                },
+                {
+                  "explain": "Vertical: acceleration \\(-10\\).",
+                  "work": "\\(\\dot y=30-10t\\ \\Rightarrow\\ y=30t-5t^2\\)"
+                },
+                {
+                  "explain": "Both start at \\(O\\), so the constants are zero.",
+                  "work": "\\(r(t)=30t\\,i+(30t-5t^2)\\,j\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Components, then integrate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "7ci",
+                "origin": "teacher"
+              },
+              "answer": "Initial components are \\(30\\) and \\(30\\); integrate \\(\\ddot y=-10\\) twice.",
+              "manual": true
+            },
+            {
+              "id": "newington2021-e1-q7cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Given that the position vector of stone \\(Q\\) is given by \\(\\underset{\\sim}{r}(t)=40t\\cos\\theta\\,\\underset{\\sim}{i}+\\left(40t\\sin\\theta-5t^2\\right)\\underset{\\sim}{j}\\) (DO NOT SHOW THIS), find the angle of projection of stone \\(Q\\) to the nearest degree.",
+              "hint": "At the collision both stones are at the same height at the same time.",
+              "steps": [
+                {
+                  "explain": "Vertical positions are equal at time \\(T\\).",
+                  "work": "\\(30T-5T^2=40T\\sin\\theta-5T^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 290\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"75.0\" y1=\"210.0\" x2=\"435.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"449.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"255.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 metres</text><line x1=\"75.0\" y1=\"210.0\" x2=\"265.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"210.0\" x2=\"352.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"155.0,210.0 155.0,207.9 154.9,205.8 154.8,203.7 154.6,201.6 154.3,199.6 154.0,197.5 153.7,195.4 153.3,193.4 152.8,191.3 152.3,189.3 151.7,187.3 151.1,185.3 150.4,183.3 149.7,181.3 148.9,179.4 148.1,177.5 147.2,175.6 146.3,173.7 145.3,171.8 144.3,170.0 143.2,168.2 142.1,166.4 140.9,164.7 139.7,163.0 138.5,161.3 137.2,159.7 135.8,158.0 134.5,156.5 133.0,154.9 131.6,153.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"395.8,149.6 393.8,150.9 391.9,152.3 390.0,153.8 388.1,155.3 386.4,156.9 384.6,158.6 382.9,160.3 381.3,162.0 379.8,163.8 378.3,165.7 376.8,167.6 375.5,169.5 374.1,171.5 372.9,173.6 371.7,175.6 370.6,177.8 369.6,179.9 368.6,182.1 367.7,184.3 366.9,186.6 366.2,188.8 365.5,191.1 364.9,193.4 364.4,195.8 364.0,198.1 363.6,200.5 363.4,202.8 363.2,205.2 363.0,207.6 363.0,210.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"396.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ°</text><path d=\"M75,210 C150,125 250,62 332,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><path d=\"M230,22 C285,24 360,90 435,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"9 4\"/><circle cx=\"332.0\" cy=\"86.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"112.0\" y=\"128.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30√2 ms⁻¹</text><text x=\"392.0\" y=\"112.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 ms⁻¹</text><line x1=\"435.0\" y1=\"210.0\" x2=\"405.2\" y2=\"210.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"398.0,210.0 407.0,206.4 407.0,213.6\" fill=\"#16a34a\"/><line x1=\"435.0\" y1=\"210.0\" x2=\"435.0\" y2=\"175.2\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"435.0,168.0 438.6,177.0 431.4,177.0\" fill=\"#16a34a\"/><text x=\"398.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 cos θ</text><text x=\"462.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 sin θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Since \\(T>0\\):",
+                  "work": "\\(\\sin\\theta=\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(\\theta\\approx48.6^\\circ\\approx49^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(41^\\circ\\) is \\(\\cos^{-1}\\dfrac{3}{4}\\); the others come from other ratios."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle of projection",
+                  "note": "Equate heights."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "7cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(49^\\circ\\)",
+                "\\(41^\\circ\\)",
+                "\\(37^\\circ\\)",
+                "\\(53^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "newington2021-e1-q7ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Find the **exact** value of \\(T\\), the time when the stones collide and the horizontal distance from O at the point of collision.",
+              "hint": "The two horizontal distances add to \\(60\\) m. Find \\(\\cos\\theta\\) exactly.",
+              "steps": [
+                {
+                  "explain": "Exact cosine.",
+                  "work": "\\(\\sin\\theta=\\dfrac{3}{4}\\ \\Rightarrow\\ \\cos\\theta=\\dfrac{\\sqrt7}{4}\\)"
+                },
+                {
+                  "explain": "The stones travel towards each other, so their horizontal distances add to \\(60\\).",
+                  "work": "\\(30T+40T\\cos\\theta=60\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 290\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"75.0\" y1=\"210.0\" x2=\"435.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"48.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"22\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"449.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"255.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 metres</text><line x1=\"75.0\" y1=\"210.0\" x2=\"265.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"210.0\" x2=\"352.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"155.0,210.0 155.0,207.9 154.9,205.8 154.8,203.7 154.6,201.6 154.3,199.6 154.0,197.5 153.7,195.4 153.3,193.4 152.8,191.3 152.3,189.3 151.7,187.3 151.1,185.3 150.4,183.3 149.7,181.3 148.9,179.4 148.1,177.5 147.2,175.6 146.3,173.7 145.3,171.8 144.3,170.0 143.2,168.2 142.1,166.4 140.9,164.7 139.7,163.0 138.5,161.3 137.2,159.7 135.8,158.0 134.5,156.5 133.0,154.9 131.6,153.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"395.8,149.6 393.8,150.9 391.9,152.3 390.0,153.8 388.1,155.3 386.4,156.9 384.6,158.6 382.9,160.3 381.3,162.0 379.8,163.8 378.3,165.7 376.8,167.6 375.5,169.5 374.1,171.5 372.9,173.6 371.7,175.6 370.6,177.8 369.6,179.9 368.6,182.1 367.7,184.3 366.9,186.6 366.2,188.8 365.5,191.1 364.9,193.4 364.4,195.8 364.0,198.1 363.6,200.5 363.4,202.8 363.2,205.2 363.0,207.6 363.0,210.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"396.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"17\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ°</text><path d=\"M75,210 C150,125 250,62 332,86\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><path d=\"M230,22 C285,24 360,90 435,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"9 4\"/><circle cx=\"332.0\" cy=\"86.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"112.0\" y=\"128.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30√2 ms⁻¹</text><text x=\"392.0\" y=\"112.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 ms⁻¹</text><line x1=\"332.0\" y1=\"86.0\" x2=\"332.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"75.0\" y1=\"262.0\" x2=\"320.8\" y2=\"262.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,262.0 319.0,265.6 319.0,258.4\" fill=\"#dc2626\"/><line x1=\"435.0\" y1=\"262.0\" x2=\"339.2\" y2=\"262.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"332.0,262.0 341.0,258.4 341.0,265.6\" fill=\"#2563eb\"/><text x=\"200.0\" y=\"280.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30T</text><text x=\"385.0\" y=\"280.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(40 cos θ) T</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(T\\left(30+10\\sqrt7\\right)=60\\ \\Rightarrow\\ T=\\dfrac{6}{3+\\sqrt7}\\)"
+                },
+                {
+                  "explain": "Rationalise.",
+                  "work": "\\(T=\\dfrac{6(3-\\sqrt7)}{9-7}=9-3\\sqrt7\\)"
+                },
+                {
+                  "explain": "Distance from \\(O\\).",
+                  "work": "\\(30T=270-90\\sqrt7\\approx31.9\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second is larger than the time to cover \\(60\\) m; the others use a wrong cosine or rationalisation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "**exact**",
+                  "note": "Keep surds."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+                "school": "Newington College",
+                "grade": "12",
+                "number": "7ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(T=9-3\\sqrt7\\) s, distance \\(=270-90\\sqrt7\\) m",
+                "\\(T=9+3\\sqrt7\\) s, distance \\(=270+90\\sqrt7\\) m",
+                "\\(T=3-\\sqrt7\\) s, distance \\(=90-30\\sqrt7\\) m",
+                "\\(T=\\dfrac{6}{7}\\) s, distance \\(=\\dfrac{180}{7}\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "7c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2021-e1-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A vertical tower of height \\(h\\) metres stands with its base on horizontal ground. A stone projected horizontally from the top of the tower \\(O\\) with speed \\(V\\) \\(ms^{-1}\\). The stone moves in a vertical plane under gravity, where the acceleration due to gravity is \\(g\\) \\(ms^{-2}\\). At time \\(t\\) seconds its position vector **relative to \\(O\\)** is given by \\(\\underset{\\sim}{r}(t)=Vt\\,\\underset{\\sim}{i}-\\dfrac{1}{2}gt^2\\,\\underset{\\sim}{j}\\). The stone hits the ground at a horizontal distance \\(2V\\) metres from the base of the tower. What is the height of the tower in terms of \\(g\\)?",
+          "hint": "Use the horizontal distance to find the time of flight.",
+          "steps": [
+            {
+              "explain": "Horizontal position is \\(Vt\\).",
+              "work": "\\(Vt=2V\\ \\Rightarrow\\ t=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 245\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"30.0\" x2=\"60.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"350.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"60.0,30.0 62.5,30.0 65.0,30.1 67.5,30.2 70.0,30.3 72.5,30.4 75.0,30.6 77.5,30.8 80.0,31.1 82.5,31.4 85.0,31.7 87.5,32.1 90.0,32.4 92.5,32.9 95.0,33.3 97.5,33.8 100.0,34.4 102.5,34.9 105.0,35.5 107.5,36.1 110.0,36.8 112.5,37.5 115.0,38.2 117.5,39.0 120.0,39.8 122.5,40.6 125.0,41.5 127.5,42.4 130.0,43.3 132.5,44.3 135.0,45.3 137.5,46.3 140.0,47.4 142.5,48.5 145.0,49.7 147.5,50.8 150.0,52.0 152.5,53.3 155.0,54.5 157.5,55.9 160.0,57.2 162.5,58.6 165.0,60.0 167.5,61.4 170.0,62.9 172.5,64.4 175.0,66.0 177.5,67.6 180.0,69.2 182.5,70.8 185.0,72.5 187.5,74.2 190.0,76.0 192.5,77.8 195.0,79.6 197.5,81.4 200.0,83.3 202.5,85.2 205.0,87.2 207.5,89.2 210.0,91.2 212.5,93.3 215.0,95.3 217.5,97.5 220.0,99.6 222.5,101.8 225.0,104.1 227.5,106.3 230.0,108.6 232.5,110.9 235.0,113.3 237.5,115.7 240.0,118.1 242.5,120.6 245.0,123.1 247.5,125.6 250.0,128.2 252.5,130.8 255.0,133.4 257.5,136.1 260.0,138.8 262.5,141.5 265.0,144.3 267.5,147.1 270.0,150.0 272.5,152.8 275.0,155.7 277.5,158.7 280.0,161.6 282.5,164.7 285.0,167.7 287.5,170.8 290.0,173.9 292.5,177.0 295.0,180.2 297.5,183.4 300.0,186.7 302.5,190.0 305.0,193.3 307.5,196.6 310.0,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"60.0\" cy=\"30.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"310.0\" cy=\"200.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"46.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"60.0\" y1=\"30.0\" x2=\"117.8\" y2=\"30.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"125.0,30.0 116.0,33.6 116.0,26.4\" fill=\"#16a34a\"/><text x=\"100.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><line x1=\"40.0\" y1=\"120.0\" x2=\"40.0\" y2=\"39.2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,32.0 43.6,41.0 36.4,41.0\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"120.0\" x2=\"40.0\" y2=\"190.8\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,198.0 36.4,189.0 43.6,189.0\" fill=\"#dc2626\"/><text x=\"24.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"180.0\" y1=\"218.0\" x2=\"69.2\" y2=\"218.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"62.0,218.0 71.0,214.4 71.0,221.6\" fill=\"#d97706\"/><line x1=\"180.0\" y1=\"218.0\" x2=\"300.8\" y2=\"218.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,218.0 299.0,221.6 299.0,214.4\" fill=\"#d97706\"/><text x=\"185.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2V</text></svg>"
+              }
+            },
+            {
+              "explain": "Vertical position at \\(t=2\\).",
+              "work": "\\(y=-\\dfrac{1}{2}g(2)^2=-2g\\)"
+            },
+            {
+              "explain": "The stone has fallen the height of the tower.",
+              "work": "\\(h=2g\\ \\text{metres}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These use the wrong time, \\(t=1\\) or \\(t=\\sqrt8\\), or forget the \\(\\dfrac{1}{2}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "relative to \\(O\\)",
+              "note": "\\(y\\) is negative below \\(O\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}g\\) metres",
+            "\\(g\\) metres",
+            "\\(2g\\) metres",
+            "\\(4g\\) metres"
+          ],
+          "answer": 2
         }
       ]
     },

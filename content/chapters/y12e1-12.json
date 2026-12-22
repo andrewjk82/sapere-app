@@ -1799,6 +1799,53 @@
             "school": "Newcastle Grammar School",
             "number": "2"
           }
+        },
+        {
+          "id": "newington2021-e1-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(y=\\sin^{-1}\\dfrac{1}{x}\\) for \\(x\\ge1\\), what is \\(\\dfrac{dy}{dx}\\)?",
+          "hint": "Write \\(x\\) in terms of \\(y\\) first.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\sin y=\\dfrac{1}{x}\\ \\Rightarrow\\ x=\\operatorname{cosec}y\\)"
+            },
+            {
+              "explain": "Differentiate with respect to \\(y\\).",
+              "work": "\\(\\dfrac{dx}{dy}=-\\operatorname{cosec}y\\cot y=-\\dfrac{\\cos y}{\\sin^2y}\\)"
+            },
+            {
+              "explain": "Take the reciprocal.",
+              "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{\\sin^2y}{\\cos y}=-\\sin y\\tan y\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is not a derivative; B has the wrong sign and power; C inverts incorrectly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "what is",
+              "note": "Answer in terms of \\(y\\) or \\(x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos^{-1}\\dfrac{1}{x}\\)",
+            "\\(\\dfrac{x}{\\sqrt{x^2-1}}\\)",
+            "\\(-\\operatorname{cosec}^2y\\,\\sec y\\)",
+            "\\(-\\sin y\\tan y\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -3778,6 +3825,57 @@
             "school": "Newcastle Grammar School",
             "number": "12c"
           }
+        },
+        {
+          "id": "newington2021-e1-q6a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the substitution \\(u=x+3\\), find \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{x+3}}\\,dx\\).",
+          "hint": "Write \\(x\\) in terms of \\(u\\) and split the fraction.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=x+3,\\quad x=u-3,\\quad dx=du\\)"
+            },
+            {
+              "explain": "Rewrite and split.",
+              "work": "\\(\\int\\dfrac{u-3}{\\sqrt u}\\,du=\\int\\left(u^{\\frac{1}{2}}-3u^{-\\frac{1}{2}}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{2}{3}u^{\\frac{3}{2}}-6u^{\\frac{1}{2}}+C\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac{2}{3}(x+3)^{\\frac{3}{2}}-6\\sqrt{x+3}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These have an error in a coefficient or sign: dividing by the new power \\(\\dfrac{1}{2}\\) doubles the \\(3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change both \\(x\\) and \\(dx\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "6a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{3}(x+3)^{\\frac{3}{2}}-6\\sqrt{x+3}+C\\)",
+            "\\(\\dfrac{2}{3}(x+3)^{\\frac{3}{2}}-3\\sqrt{x+3}+C\\)",
+            "\\(\\dfrac{3}{2}(x+3)^{\\frac{3}{2}}-6\\sqrt{x+3}+C\\)",
+            "\\(\\dfrac{2}{3}(x+3)^{\\frac{3}{2}}+6\\sqrt{x+3}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6738,6 +6836,61 @@
             "school": "Newcastle Grammar School",
             "number": "12d"
           }
+        },
+        {
+          "id": "newington2021-e1-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\sin^3x\\,dx\\)",
+          "hint": "Write \\(\\sin^3x\\) as \\(\\sin x(1-\\cos^2x)\\).",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\sin^3x=\\sin x\\left(1-\\cos^2x\\right)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\cos x+\\dfrac{\\cos^3x}{3}\\right]_0^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(-\\dfrac{1}{2}+\\dfrac{1}{24}=-\\dfrac{11}{24}\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(-1+\\dfrac{1}{3}=-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(-\\dfrac{11}{24}+\\dfrac{2}{3}=\\dfrac{5}{24}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These miss one limit or treat it like \\(\\dfrac{\\sin^4x}{4}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Use \\(\\sin^2x=1-\\cos^2x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{5}{24}\\)",
+            "\\(\\dfrac{11}{24}\\)",
+            "\\(\\dfrac{1}{24}\\)",
+            "\\(\\dfrac{9}{64}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

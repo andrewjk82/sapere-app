@@ -383,6 +383,57 @@
           "answer": "Differentiate \\((1+x)^{2n}=\\sum_{r=0}^{2n}\\binom{2n}{r}x^r\\) to get \\(2n(1+x)^{2n-1}=\\sum_{r=1}^{2n}r\\binom{2n}{r}x^{r-1}\\), then put \\(x=1\\): \\(2n\\times2^{2n-1}=n\\times2^{2n}\\).",
           "solution": "Differentiate \\((1+x)^{2n}=\\sum_{r=0}^{2n}\\binom{2n}{r}x^r\\) to get \\(2n(1+x)^{2n-1}=\\sum_{r=1}^{2n}r\\binom{2n}{r}x^{r-1}\\), then put \\(x=1\\): \\(2n\\times2^{2n-1}=n\\times2^{2n}\\).",
           "manual": true
+        },
+        {
+          "id": "newington2021-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\((1+x)^n(1+x)^n=(1+x)^{2n}\\), which of the following is equivalent to \\(\\dbinom n0^2+\\dbinom n1^2+\\dbinom n2^2+\\cdots+\\dbinom nn^2\\)?",
+          "hint": "Compare the coefficient of \\(x^n\\) on both sides.",
+          "steps": [
+            {
+              "explain": "Right side: the coefficient of \\(x^n\\) in \\((1+x)^{2n}\\).",
+              "work": "\\(\\dbinom{2n}{n}\\)"
+            },
+            {
+              "explain": "Left side: an \\(x^k\\) from the first bracket pairs with \\(x^{n-k}\\) from the second.",
+              "work": "\\(\\sum_{k=0}^{n}\\dbinom nk\\dbinom{n}{n-k}\\)"
+            },
+            {
+              "explain": "Use the symmetry of binomial coefficients.",
+              "work": "\\(\\dbinom{n}{n-k}=\\dbinom nk\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\sum_{k=0}^{n}\\dbinom nk^2=\\dbinom{2n}{n}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The last option equals \\(2^{2n}\\); the others do not come from the coefficient of \\(x^n\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Compare coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dbinom{2n}{n}\\)",
+            "\\(\\dbinom{2n}{n}^2\\)",
+            "\\(\\dbinom{2n}{0}+\\dbinom{2n}{1}+\\dbinom{2n}{2}+\\cdots+\\dbinom{2n}{n}\\)",
+            "\\(\\dbinom{2n}{0}+\\dbinom{2n}{1}+\\dbinom{2n}{2}+\\cdots+\\dbinom{2n}{2n}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

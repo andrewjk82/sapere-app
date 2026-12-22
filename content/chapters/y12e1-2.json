@@ -1908,6 +1908,56 @@
             "school": "Newcastle Grammar School",
             "number": "10"
           }
+        },
+        {
+          "id": "newington2021-e1-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(13\\times6^n+2\\) is divisible by \\(10\\) for all integers \\(n\\ge1\\)",
+          "hint": "Use the assumption to replace \\(13\\times6^k\\).",
+          "steps": [
+            {
+              "explain": "Base case \\(n=1\\).",
+              "work": "\\(13\\times6+2=80=10\\times8\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(13\\times6^k+2=10M,\\quad M\\in\\mathbf{Z}\\)"
+            },
+            {
+              "explain": "Consider \\(n=k+1\\).",
+              "work": "\\(13\\times6^{k+1}+2=6\\left(13\\times6^k\\right)+2\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(=6(10M-2)+2\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=60M-10=10(6M-1)\\)"
+            },
+            {
+              "explain": "\\(6M-1\\) is an integer, so it is true for \\(k+1\\), and by induction for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(10\\)",
+              "note": "Show a factor of \\(10\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\) gives \\(80\\); if \\(13\\times6^k+2=10M\\) then \\(13\\times6^{k+1}+2=10(6M-1)\\).",
+          "manual": true
         }
       ]
     }

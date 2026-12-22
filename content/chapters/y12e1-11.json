@@ -2157,6 +2157,57 @@
             "school": "Newcastle Grammar School",
             "number": "8"
           }
+        },
+        {
+          "id": "newington2021-e1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the range of the function \\(y=\\sin^{-1}x+\\tan^{-1}x\\)?",
+          "hint": "Find the domain first. Is each part increasing?",
+          "steps": [
+            {
+              "explain": "\\(\\sin^{-1}x\\) needs \\(-1\\le x\\le1\\), while \\(\\tan^{-1}x\\) accepts any \\(x\\).",
+              "work": "\\(\\text{domain: }-1\\le x\\le1\\)"
+            },
+            {
+              "explain": "Both functions are increasing, so the sum is increasing. The range runs from the value at \\(-1\\) to the value at \\(1\\).",
+              "work": "\\(y(1)=\\dfrac{\\pi}{2}+\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Both functions are odd.",
+              "work": "\\(y(-1)=-\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(-\\dfrac{3\\pi}{4}\\le y\\le\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the range of only one of the two functions, or add the full ranges without using the domain."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Restrict to the common domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\pi}{2}<y<\\dfrac{\\pi}{2}\\)",
+            "\\(-\\dfrac{\\pi}{2}\\le y\\le\\dfrac{\\pi}{2}\\)",
+            "\\(-\\dfrac{3\\pi}{4}\\le y\\le\\dfrac{3\\pi}{4}\\)",
+            "\\(-\\pi<y<\\pi\\)"
+          ],
+          "answer": 2
         }
       ]
     }

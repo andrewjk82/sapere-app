@@ -221,6 +221,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2021-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\cos^{-1}(x+2)\\) is transformed by being dilated horizontally with a scale factor of \\(\\dfrac{1}{2}\\) then translated to the right by \\(1\\).\n\nWhat is the equation of the transformed graph?",
+          "hint": "A horizontal change acts on \\(x\\) inside the function. Do the steps in order.",
+          "steps": [
+            {
+              "explain": "Dilating horizontally by factor \\(\\dfrac{1}{2}\\) replaces \\(x\\) with \\(2x\\).",
+              "work": "\\(y=\\cos^{-1}(2x+2)\\)"
+            },
+            {
+              "explain": "Translating right \\(1\\) replaces \\(x\\) with \\(x-1\\).",
+              "work": "\\(y=\\cos^{-1}\\big(2(x-1)+2\\big)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=\\cos^{-1}2x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B change the height, not the width; D uses a factor of \\(2\\) instead of \\(\\dfrac{1}{2}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "then translated",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2021 Trial HSC Examination Mathematics Extension 1",
+            "school": "Newington College",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\dfrac{1}{2}\\cos^{-1}(x+1)\\)",
+            "\\(y=2\\cos^{-1}(x+1)\\)",
+            "\\(y=\\cos^{-1}2x\\)",
+            "\\(y=\\cos^{-1}\\left(\\dfrac{x+3}{2}\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     }
