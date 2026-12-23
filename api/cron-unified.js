@@ -6,6 +6,7 @@ import { buildProfile, examPrepD1StudentEmail, examPrepD1TeacherEmail } from './
 import { settleSprintWeek } from './_lib/timesTableSprintSettlement.js';
 import { purgeCheckedHomeworkOriginals } from './_lib/homeworkRetention.js';
 import { purgeOldLogs } from './_lib/logRetention.js';
+import { purgeOldPictures } from './_lib/pictureRetention.js';
 import { syncPoolMembership, isOffPeak } from './_lib/poolMembershipSync.js';
 import { sendWeeklyParentReports, isParentReportWindow } from './_lib/parentWeeklySend.js';
 
@@ -629,6 +630,13 @@ export default async function handler(req, res) {
         if (total > 0) logs.push(`[Retention] Deleted ${Object.entries(purged).map(([k, v]) => `${k} ${v}`).join(', ')}.`);
       } catch (e) {
         logs.push(`[Retention] Error: ${e.message}`);
+      }
+      // Working-out pictures older than PICTURE_DAYS (pictureRetention.js).
+      try {
+        const old = await purgeOldPictures(db, { todayStr });
+        if (old.pictures + old.details > 0) logs.push(`[Pictures] Deleted ${old.pictures} picture doc(s) and ${old.details} detail doc(s) from ${old.dates} day(s).`);
+      } catch (e) {
+        logs.push(`[Pictures] Error: ${e.message}`);
       }
     }
 
