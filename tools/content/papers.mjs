@@ -35,6 +35,7 @@ export const PAPERS = [
   ['amity2020-ma', 'Amity College', 2020, 12, 'Trial', A],
   ['amity2021-ma', 'Amity College', 2021, 12, 'Trial', A],
   ['ascham2020-adv', 'Ascham School', 2020, 12, 'Trial', A],
+  ['ascham2022-adv', 'Ascham School', 2022, 12, 'Trial', A],
   ['ascham2020e1', 'Ascham School', 2020, 12, 'Trial', E1],
   ['ascham2020-ext2', 'Ascham School', 2020, 12, 'Trial', E2],
   ['bar2020', 'Barker College', 2020, 12, 'Trial', A],

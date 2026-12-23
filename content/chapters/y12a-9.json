@@ -5148,6 +5148,59 @@
             "\\(10\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "ascham2022-adv-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The discrete random variable X has the following distribution:\nGiven that \\(E(X)=1.8\\), find the values of \\(m\\) and \\(n\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 72\" width=\"100%\" height=\"auto\" style=\"max-width:326px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"90\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"51.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"96\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"124.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"152\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"180.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"208\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"236.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"264\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"292.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"36\" width=\"90\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"51.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"96\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"124.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"152\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"180.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><rect x=\"208\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"236.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><rect x=\"264\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"292.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text></svg>"
+          },
+          "hint": "Make two equations.",
+          "steps": [
+            {
+              "explain": "Total probability.",
+              "work": "\\(m+n=0.5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 72\" width=\"100%\" height=\"auto\" style=\"max-width:326px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"90\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"51.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"96\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"124.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"152\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"180.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"208\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"236.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"264\" y=\"6\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"292.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"36\" width=\"90\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"51.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"96\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"124.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"152\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"180.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><rect x=\"208\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"236.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><rect x=\"264\" y=\"36\" width=\"56\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"292.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text></svg>"
+              }
+            },
+            {
+              "explain": "Expected value.",
+              "work": "\\(m+0.6+3n=1.8\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(2n=0.7\\)\n\\(n=0.35,\\ m=0.15\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not give the required expected value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the values",
+              "note": "Two equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=0.15\\) and \\(n=0.35\\)",
+            "\\(n=0.15\\) and \\(m=0.35\\)",
+            "\\(m=0.5\\) and \\(n=0\\)",
+            "\\(n=0.5\\) and \\(m=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },

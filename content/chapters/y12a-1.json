@@ -13352,6 +13352,113 @@
             "\\(\\ln8\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "ascham2022-adv-q12",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the arithmetic sequence 16, 12, 8, ....",
+          "parts": [
+            {
+              "id": "ascham2022-adv-q12a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the 58th term.",
+              "hint": "Use the nth term formula.",
+              "steps": [
+                {
+                  "explain": "First term and difference.",
+                  "work": "\\(a=16,\\ d=-4\\)"
+                },
+                {
+                  "explain": "Formula.",
+                  "work": "\\(T_{58}=16+57(-4)\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(-212\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use 58 or 56 steps, or the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "58th term",
+                  "note": "57 steps."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "12a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-212\\)",
+                "\\(-216\\)",
+                "\\(244\\)",
+                "\\(-208\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2022-adv-q12b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find the sum of the first 35 terms.",
+              "hint": "Use the sum formula.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_{35}=\\dfrac{35}{2}\\left(2(16)+34(-4)\\right)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{35}{2}(-104)=-1820\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong number of steps or forget to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first 35 terms",
+                  "note": "Sum formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "12b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-1820\\)",
+                "\\(-1890\\)",
+                "\\(2940\\)",
+                "\\(-3640\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -48264,6 +48371,113 @@
             "\\(x=\\dfrac{1-\\sqrt5}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2022-adv-q28",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A tennis ball is dropped from a height of 12 metres. After it first hits the ground, it rebounds to a height of 8 metres. It continues to rebound to a height of two thirds its previous rebound height.",
+          "parts": [
+            {
+              "id": "ascham2022-adv-q28a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) How high will the ball rise after the 6th time it rebounds from the ground?",
+              "hint": "The first rebound is 8 m.",
+              "steps": [
+                {
+                  "explain": "Geometric sequence.",
+                  "work": "\\(a=8,\\ r=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Sixth rebound.",
+                  "work": "\\(T_6=8\\left(\\dfrac{2}{3}\\right)^5\\approx1.05\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "6th time",
+                  "note": "Power 5."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "28a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.05\\) m",
+                "\\(0.70\\) m",
+                "\\(1.58\\) m",
+                "\\(2.37\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2022-adv-q28b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) What is the total vertical distance that the ball will eventually travel?",
+              "hint": "Every rebound goes up and comes down.",
+              "steps": [
+                {
+                  "explain": "First drop once, rebounds twice.",
+                  "work": "\\(12+2(8+\\dfrac{16}{3}+\\cdots)\\)"
+                },
+                {
+                  "explain": "Limiting sum.",
+                  "work": "\\(\\dfrac{8}{1-\\dfrac{2}{3}}=24\\)"
+                },
+                {
+                  "explain": "Total.",
+                  "work": "\\(12+2\\times24=60\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "36 counts rebounds once; 48 forgets the drop; 72 doubles the drop."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total vertical distance",
+                  "note": "Up and down."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "28b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(60\\) m",
+                "\\(36\\) m",
+                "\\(48\\) m",
+                "\\(72\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          }
         }
       ]
     },

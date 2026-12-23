@@ -10064,6 +10064,53 @@
             "\\(x^2e^x(3x+1)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of the gradient of the tangent to \\(y=e^{2x}(x+2)\\) at the point where \\(x=1\\).",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\(y'=2e^{2x}(x+2)+e^{2x}\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(y'=e^{2x}(2x+5)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(y'(1)=7e^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miss part of the product rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Keep \\(e^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(7e^2\\)",
+            "\\(5e^2\\)",
+            "\\(2e^2\\)",
+            "\\(3e^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

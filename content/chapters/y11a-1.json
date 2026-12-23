@@ -18121,6 +18121,53 @@
             "\\((2x+5)^3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2022-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise: \\(4x^2-(w+y)^2\\)",
+          "hint": "It is a difference of two squares.",
+          "steps": [
+            {
+              "explain": "Two squares.",
+              "work": "\\((2x)^2-(w+y)^2\\)"
+            },
+            {
+              "explain": "Difference of squares.",
+              "work": "\\((2x-(w+y))(2x+(w+y))\\)"
+            },
+            {
+              "explain": "Remove inner brackets.",
+              "work": "\\((2x-w-y)(2x+w+y)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose a sign or are not a difference of squares."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Two squares."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2022 HSC Trial Examination Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((2x-w-y)(2x+w+y)\\)",
+            "\\((2x-w+y)(2x+w-y)\\)",
+            "\\((4x-w-y)(x+w+y)\\)",
+            "\\((2x-w-y)^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
