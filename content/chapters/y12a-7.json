@@ -5851,6 +5851,49 @@
             "number": "20",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2022-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A particle is moving with velocity \\(v=t^2-10t+21\\) for \\(t\\ge0\\). For what value(s) of \\(t\\) is the particle stationary?",
+          "hint": "Stationary means zero velocity.",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\((t-3)(t-7)=0\\)"
+            },
+            {
+              "explain": "Both times.",
+              "work": "\\(t=3,\\ 7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The minimum velocity occurs at \\(t=5\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "stationary",
+              "note": "\\(v=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "When \\(t=3\\)",
+            "When \\(t=5\\)",
+            "When \\(t=3\\) and \\(t=7\\)",
+            "When \\(t=5\\) and \\(t=7\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -12904,6 +12947,182 @@
             "school": "Hornsby Girls High School",
             "grade": "12",
             "number": "21",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "huntershill2022-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Coal is extracted from a mine at a rate that is proportional to the amount of coal remaining in the mine. Hence, the amount \\(R\\) remaining after \\(t\\) years is given by \\(R=250e^{-kt}\\). \\(k\\) is a positive constant and \\(R\\) is measured in tonnes.",
+          "parts": [
+            {
+              "id": "huntershill2022-adv-q23a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) If 80% of the coal remains after 2 years, show that the value of \\(k\\) is approximately 0.1116.",
+              "hint": "80% means 0.8 of 250.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(200=250e^{-2k}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=-\\dfrac{\\ln0.8}{2}=0.1116\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Take logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "answer": "\\(0.8=e^{-2k}\\), \\(k=-\\dfrac{\\ln0.8}{2}\\approx0.1116\\).",
+              "manual": true
+            },
+            {
+              "id": "huntershill2022-adv-q23b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the amount of coal remaining after 8 years, correct to the nearest tonne.",
+              "hint": "Substitute \\(t=8\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(250e^{-0.1116\\times8}=102\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use a linear or wrong model."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "after 8 years",
+                  "note": "\\(t=8\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "options": [
+                "102 tonnes",
+                "148 tonnes",
+                "25 tonnes",
+                "160 tonnes"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-adv-q23c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) At what rate is the amount of coal decreasing after 1 year? Give your answer correct to the nearest whole number.",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(\\dfrac{dR}{dt}=-250ke^{-kt}\\)"
+                },
+                {
+                  "explain": "At 1.",
+                  "work": "\\(-24.95\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "28 is the initial rate; 223 is the amount."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "\\(R'(1)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "23c",
+                "origin": "teacher"
+              },
+              "options": [
+                "25 tonnes per year",
+                "28 tonnes per year",
+                "223 tonnes per year",
+                "20 tonnes per year"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-adv-q23d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(d) The coal mine is abandoned when the amount of coal remaining is less than 80 tonnes. After how many years will the coal mine be abandoned? Express your answer in years, correct to one decimal place.",
+              "hint": "Solve \\(R=80\\).",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(e^{-kt}=0.32\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=10.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use a wrong fraction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "less than 80",
+                  "note": "Solve the boundary."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "23d",
+                "origin": "teacher"
+              },
+              "options": [
+                "10.2 years",
+                "9.1 years",
+                "12.4 years",
+                "5.1 years"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "23",
             "origin": "teacher"
           }
         }

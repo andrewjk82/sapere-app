@@ -28798,6 +28798,49 @@
             "\\(\\dfrac{7+3\\sqrt5}{9}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2022-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(x+\\dfrac{10+x}{3}=18\\).",
+          "hint": "Multiply through by 3.",
+          "steps": [
+            {
+              "explain": "Clear the fraction.",
+              "work": "\\(3x+10+x=54\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x=11\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others forget to multiply every term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Every term times 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=11\\)",
+            "\\(x=2\\)",
+            "\\(x=16\\)",
+            "\\(x=13.5\\)"
+          ],
+          "answer": 0
         }
       ]
     },

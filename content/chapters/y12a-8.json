@@ -8061,6 +8061,53 @@
             "school": "Roseville College",
             "number": "Q31"
           }
+        },
+        {
+          "id": "huntershill2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The amount of money gained by an entrepreneur doubles every day. On day 1, she earns \\(\\$9\\) and on day 2 she earns \\(\\$18\\). On which day did she first earn more than a total of \\(\\$1\\) million?",
+          "hint": "Total means the sum of a geometric series.",
+          "steps": [
+            {
+              "explain": "Condition.",
+              "work": "\\(9(2^n-1)>1000000\\)"
+            },
+            {
+              "explain": "Power.",
+              "work": "\\(2^n>111112.1\\)"
+            },
+            {
+              "explain": "Logs.",
+              "work": "\\(n>16.76\\Rightarrow n=17\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "After 16 days the total is below the target."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "total",
+              "note": "Sum, not one term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "Day 17",
+            "Day 16",
+            "Day 18",
+            "Day 14"
+          ],
+          "answer": 0
         }
       ]
     },

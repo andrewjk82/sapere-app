@@ -18000,6 +18000,45 @@
             "Many-to-Many"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2022-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which interval gives the domain of the function \\(y=\\dfrac{3}{\\sqrt{x+3}}\\)?",
+          "hint": "The root is in the denominator.",
+          "steps": [
+            {
+              "explain": "Need a positive number under the root.",
+              "work": "\\(x+3>0\\Rightarrow x>-3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "−3 makes the denominator zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Strictly positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([-3,\\infty)\\)",
+            "\\((-\\infty,-3)\\)",
+            "\\((-3,\\infty)\\)",
+            "\\((-\\infty,-3]\\)"
+          ],
+          "answer": 2
         }
       ]
     },

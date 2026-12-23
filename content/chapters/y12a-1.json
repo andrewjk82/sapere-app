@@ -20163,6 +20163,49 @@
             "8"
           ],
           "answer": 2
+        },
+        {
+          "id": "huntershill2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A geometric sequence has a common ratio of −1.5 and the second term is 30. Find the fifth term.",
+          "hint": "Three steps from the second term to the fifth.",
+          "steps": [
+            {
+              "explain": "Multiply by the ratio three times.",
+              "work": "\\(30(-1.5)^3\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(-101.25\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong number of steps or lose the sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "fifth term",
+              "note": "\\(T_5=T_2r^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "−101.25",
+            "67.5",
+            "−67.5",
+            "151.875"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -34170,6 +34213,106 @@
             "40°"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2022-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A simple instrument has many strings, attached as shown in the diagram. The difference between the lengths of adjacent strings is a constant, so that the lengths of the strings are the terms of an arithmetic sequence. The shortest string is 30 cm long and the longest string is 50 cm. The sum of the lengths of all the strings is 1240 cm.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 265\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,20.0 290.0,70.0 290.0,200.0 40.0,250.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"45.0\" x2=\"70.0\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"55.0\" x2=\"105.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"69.0\" x2=\"140.0\" y2=\"201.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"93.0\" x2=\"262.0\" y2=\"177.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">………</text><text x=\"62.0\" y=\"242.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 cm</text><text x=\"262.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 cm</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "huntershill2022-adv-q17a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that there are 31 strings on the instrument.",
+              "hint": "Use the first and last terms.",
+              "steps": [
+                {
+                  "explain": "Sum formula (first red, last blue).",
+                  "work": "\\(1240=\\dfrac{n}{2}(50+30)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 265\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,20.0 290.0,70.0 290.0,200.0 40.0,250.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"45.0\" x2=\"70.0\" y2=\"225.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"55.0\" x2=\"105.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"69.0\" x2=\"140.0\" y2=\"201.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"93.0\" x2=\"262.0\" y2=\"177.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"16\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">………</text><text x=\"62.0\" y=\"242.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 cm</text><text x=\"262.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 cm</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(40n=1240\\Rightarrow n=31\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "\\(S_n=\\frac n2(a+l)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "answer": "\\(1240=\\dfrac n2(30+50)\\) gives \\(n=31\\).",
+              "manual": true
+            },
+            {
+              "id": "huntershill2022-adv-q17b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the difference in length between adjacent strings.",
+              "hint": "There are 30 gaps.",
+              "steps": [
+                {
+                  "explain": "Last term.",
+                  "work": "\\(30=50+30d\\)"
+                },
+                {
+                  "explain": "Size.",
+                  "work": "\\(|d|=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "20 over 31 counts 31 gaps."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "adjacent",
+                  "note": "\\(n-1\\) gaps."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{3}\\) cm",
+                "\\(\\dfrac{20}{31}\\) cm",
+                "\\(\\dfrac{3}{2}\\) cm",
+                "40 cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -50189,6 +50332,49 @@
             "60",
             "48",
             "128"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "huntershill2022-adv-q18",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Calculate the limiting sum of the geometric series \\(4-2+1-\\dfrac{1}{2}+\\dfrac{1}{4}-\\cdots\\)",
+          "hint": "Ratio is negative.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(r=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(\\dfrac{4}{1+\\dfrac{1}{2}}=\\dfrac{8}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "8 uses a positive ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(\\frac{a}{1-r}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{8}{3}\\)",
+            "8",
+            "\\(\\dfrac{3}{8}\\)",
+            "6"
           ],
           "answer": 0
         }

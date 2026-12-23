@@ -2812,6 +2812,49 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2022-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions correctly represents the derivative of \\(3^{2x}\\)?",
+          "hint": "Write it with base 9.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(3^{2x}=9^x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\ln9\\cdot9^x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miss or misuse the logarithm."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "\\(\\frac{d}{dx}a^x=\\ln a\\cdot a^x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln9\\cdot9^x\\)",
+            "\\(\\ln6\\cdot3^{2x}\\)",
+            "\\(2\\cdot3^{2x}\\)",
+            "\\(6^{2x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18050,6 +18093,49 @@
             "\\(\\dfrac{1}{2}\\ln(x^2+1)+C\\)",
             "\\(4\\ln(x^2+1)+C\\)",
             "\\(4\\tan x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "huntershill2022-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^1\\dfrac{x^2}{1+x^3}\\,dx\\) and express your answer in exact form.",
+          "hint": "The top is nearly the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Adjust.",
+              "work": "\\(\\dfrac{1}{3}\\int_0^1\\dfrac{3x^2}{1+x^3}\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{3}\\left[\\ln(1+x^3)\\right]_0^1=\\dfrac{1}{3}\\ln2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miss the factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact form",
+              "note": "Keep the log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\ln2\\)",
+            "\\(\\ln2\\)",
+            "\\(3\\ln2\\)",
+            "\\(\\dfrac{1}{3}\\)"
           ],
           "answer": 0
         }
