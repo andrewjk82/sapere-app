@@ -24093,6 +24093,53 @@
             "\\(\\dfrac{\\pi^2}{32}+\\dfrac{\\sqrt2}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2021-adv-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Determine \\(f(x)\\) given that \\(f'(x)=\\sec^22x+\\sin2x\\) and \\(f(0)=1\\).",
+          "hint": "Integrate each term, then use f(0).",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(f(x)=\\dfrac{1}{2}\\tan2x-\\dfrac{1}{2}\\cos2x+C\\)"
+            },
+            {
+              "explain": "At zero.",
+              "work": "\\(1=0-\\dfrac{1}{2}+C\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(C=\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have sign or coefficient slips."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that",
+              "note": "Use the condition."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "1b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=\\dfrac{1}{2}\\tan2x-\\dfrac{1}{2}\\cos2x+\\dfrac{3}{2}\\)",
+            "\\(f(x)=\\dfrac{1}{2}\\tan2x+\\dfrac{1}{2}\\cos2x+\\dfrac{1}{2}\\)",
+            "\\(f(x)=2\\tan2x-2\\cos2x+3\\)",
+            "\\(f(x)=\\dfrac{1}{2}\\tan2x-\\dfrac{1}{2}\\cos2x+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },

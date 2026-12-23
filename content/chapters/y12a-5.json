@@ -8711,6 +8711,104 @@
             "\\(\\dfrac{1}{2x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2021-adv-q3a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about the function \\(\\ln\\left(\\dfrac{3+x}{3-x}\\right)\\).",
+          "parts": [
+            {
+              "id": "fortst2021-adv-q3ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(\\dfrac{d}{dx}\\left(\\ln\\left(\\dfrac{3+x}{3-x}\\right)\\right)=\\dfrac{6}{9-x^2}\\).",
+              "hint": "Split the log with a log law first.",
+              "steps": [
+                {
+                  "explain": "Log law.",
+                  "work": "\\(\\ln(3+x)-\\ln(3-x)\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{1}{3+x}+\\dfrac{1}{3-x}\\)"
+                },
+                {
+                  "explain": "Common denominator.",
+                  "work": "\\(\\dfrac{(3-x)+(3+x)}{9-x^2}=\\dfrac{6}{9-x^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Log laws first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "3ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{1}{3+x}+\\dfrac{1}{3-x}=\\dfrac{6}{9-x^2}\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-adv-q3aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find \\(\\displaystyle\\int\\dfrac{dx}{9-x^2}\\).",
+              "hint": "Reverse part (i).",
+              "steps": [
+                {
+                  "explain": "From part (i).",
+                  "work": "\\(\\int\\dfrac{6}{9-x^2}\\,dx=\\ln\\left(\\dfrac{3+x}{3-x}\\right)\\)"
+                },
+                {
+                  "explain": "Divide by 6.",
+                  "work": "\\(\\dfrac{1}{6}\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others mishandle the constant or invert the fraction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "3aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{6}\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)",
+                "\\(6\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)",
+                "\\(\\ln(9-x^2)+C\\)",
+                "\\(\\dfrac{1}{6}\\ln\\left(\\dfrac{3-x}{3+x}\\right)+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "3a",
+            "origin": "teacher"
+          }
         }
       ]
     },

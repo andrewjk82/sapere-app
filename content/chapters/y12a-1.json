@@ -19873,6 +19873,202 @@
             "number": "36",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2021-adv-q4a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The first term of a geometric series is \\(e^x\\) and the fifth term is \\(81e^{9x}\\).",
+          "parts": [
+            {
+              "id": "fortst2021-adv-q4ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that the common ratio can be expressed by \\(r=3e^{2x}\\).",
+              "hint": "Use the formula for the nth term.",
+              "steps": [
+                {
+                  "explain": "Fifth term.",
+                  "work": "\\(e^x\\,r^4=81e^{9x}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(r^4=81e^{8x}\\)"
+                },
+                {
+                  "explain": "Fourth root.",
+                  "work": "\\(r=3e^{2x}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "\\(T_5=ar^4\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "4ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(e^xr^4=81e^{9x}\\Rightarrow r^4=81e^{8x}\\Rightarrow r=3e^{2x}\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-adv-q4aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find an expression for the 8th term of the series.",
+              "hint": "Use T = a times r to the power 7.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(T_8=ar^7=e^x\\times3^7e^{14x}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(2187e^{15x}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "8th term",
+                  "note": "\\(ar^7\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "4aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2187e^{15x}\\)",
+                "\\(2187e^{14x}\\)",
+                "\\(6561e^{17x}\\)",
+                "\\(729e^{13x}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-adv-q4aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) For what values of \\(x\\) does the series have a limiting sum?",
+              "hint": "The ratio must be between −1 and 1.",
+              "steps": [
+                {
+                  "explain": "Condition.",
+                  "work": "\\(\\left|3e^{2x}\\right|<1\\)"
+                },
+                {
+                  "explain": "The ratio is positive, so.",
+                  "work": "\\(e^{2x}<\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(x<-\\dfrac{1}{2}\\ln3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others reverse the sign or forget the 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting sum",
+                  "note": "\\(|r|<1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "4aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x<-\\dfrac{1}{2}\\ln3\\)",
+                "\\(x>-\\dfrac{1}{2}\\ln3\\)",
+                "\\(x<\\dfrac{1}{2}\\ln3\\)",
+                "\\(x<-\\ln3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-adv-q4aiv",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iv) Find the exact value of \\(x\\) if the limiting sum is 3.",
+              "hint": "Let u equal e to the x and solve a quadratic.",
+              "steps": [
+                {
+                  "explain": "Limiting sum.",
+                  "work": "\\(3=\\dfrac{e^x}{1-3e^{2x}}\\)"
+                },
+                {
+                  "explain": "Let u be the exponential.",
+                  "work": "\\(9u^2+u-3=0\\)"
+                },
+                {
+                  "explain": "Positive root.",
+                  "work": "\\(u=\\dfrac{-1+\\sqrt{109}}{18}\\)"
+                },
+                {
+                  "explain": "Back to x.",
+                  "work": "\\(x=\\ln\\left(\\dfrac{\\sqrt{109}-1}{18}\\right)\\approx-0.65\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have algebra slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting sum is 3",
+                  "note": "\\(\\dfrac{a}{1-r}=3\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "4aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\ln\\left(\\dfrac{\\sqrt{109}-1}{18}\\right)\\)",
+                "\\(x=\\ln\\left(\\dfrac{\\sqrt{109}+1}{18}\\right)\\)",
+                "\\(x=\\dfrac{1}{2}\\ln\\left(\\dfrac{\\sqrt{109}-1}{18}\\right)\\)",
+                "\\(x=\\ln\\left(\\dfrac{\\sqrt{37}-1}{6}\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Fort Street High School 2021 Year 12 Assessment Task 4 Mathematics Advanced",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "4a",
+            "origin": "teacher"
+          }
         }
       ]
     },
