@@ -257,6 +257,10 @@ to be repeated; no one has to ask. (The class marking screen scores a paper from
    `npm run content:paper-marks -- <paperId> --skip "reason"`.
 6. Commit `tools/content/paper-marks.json` and `paper-marks-status.json` with the questions. `npm run content:validate` lists any
    paper still without marks: that list must be empty before you push.
+7. Add the paper to the Given paper list in the same commit: `npm run papers:add -- "<name>"` (`src/data/paperLibrary.js`, the
+   "Give papers" picker). Name = short school name, year, exam, then the course: `Barker 2021 Trial Advanced`, `Shore 2022 Trial Ext1`,
+   `Trinity 2025 Trial Ext2`. Years 7-11 end with `Year N` (`Scots 2020 Yearly Year 10`; not `Y10`, the year filter misses that).
+   If the teacher gave the NAS file name, use that exactly. Never rename a name already in the list: "Given" ticks are stored by name.
 
 Adding more questions to a paper that already has marks: run `npm run content:paper-marks` again; it reports labels with no mark.
 

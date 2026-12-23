@@ -151,6 +151,9 @@ export const PAPER_LIBRARY = [
   'Manly 2027 Assessment 1 Advanced',
   'Sydney Boys 2004 Yearly Year 10',
   'Manly 2017 Yearly Year 10',
+  'Barker 2021 Trial Advanced',
+  'Baulkham Hills 2022 Trial Advanced',
+  'Blacktown Boys 2022 Trial Advanced',
 ];
 
 /** Same paper whatever the spacing, case, ".pdf" or underscores. */
