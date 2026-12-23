@@ -5791,6 +5791,56 @@
             "origin": "teacher",
             "part": "a(i)"
           }
+        },
+        {
+          "id": "sydneygirls2020-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The solution to \\(h^2>3h+4\\) is given by:",
+          "hint": "Move everything to one side and factorise.",
+          "steps": [
+            {
+              "explain": "Make one side zero.",
+              "work": "\\(h^2-3h-4>0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((h-4)(h+1)>0\\)"
+            },
+            {
+              "explain": "The parabola is above the axis outside the roots.",
+              "work": "\\(h<-1\\quad\\text{or}\\quad h>4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 82\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"210.0\" y1=\"45.0\" x2=\"15.6\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"10.0,45.0 17.0,42.2 17.0,47.8\" fill=\"#1e293b\"/><line x1=\"210.0\" y1=\"45.0\" x2=\"404.4\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,45.0 403.0,47.8 403.0,42.2\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"45.0\" x2=\"128.2\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"291.8\" y1=\"45.0\" x2=\"390.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"128.2\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"128.2\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><circle cx=\"291.8\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"291.8\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is where the expression is negative; B and C give only one branch."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solution",
+              "note": "Look outside the two roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-1<h<4\\)",
+            "\\(h>4\\)",
+            "\\(h<-1\\)",
+            "\\(h>4\\) or \\(h<-1\\)"
+          ],
+          "answer": 3
         }
       ]
     },

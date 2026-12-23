@@ -5160,6 +5160,57 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2020-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f(x)=b^x+b^{-x}\\), then \\(\\left(f(-x)\\right)^2=\\)",
+          "hint": "Replace x with −x, then expand the square.",
+          "steps": [
+            {
+              "explain": "Replace \\(x\\) with \\(-x\\).",
+              "work": "\\(f(-x)=b^{-x}+b^{x}\\)"
+            },
+            {
+              "explain": "Square.",
+              "work": "\\(\\left(b^x+b^{-x}\\right)^2=b^{2x}+2b^xb^{-x}+b^{-2x}\\)"
+            },
+            {
+              "explain": "Since \\(b^xb^{-x}=1\\).",
+              "work": "\\(b^{2x}+b^{-2x}+2\\)"
+            },
+            {
+              "explain": "Recognise \\(f(2x)\\).",
+              "work": "\\(f(2x)+2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The middle term is \\(+2\\), so the other constants are wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(f(x)=b^x+b^{-x}\\)",
+              "note": "The middle term is constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(2x)-1\\)",
+            "\\(2+f(2x)\\)",
+            "\\(f(2x)-2\\)",
+            "\\(2-f(2x)\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -7052,6 +7103,52 @@
             "origin": "teacher",
             "part": "a"
           }
+        },
+        {
+          "id": "sydneygirls2020-adv-q29",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\(a=\\log_{\\frac{1}{x}}\\dfrac{1}{N}\\) such that \\(x>0\\) and \\(N>0\\), show that \\(a=\\log_xN\\) .",
+          "hint": "Rewrite the logarithm as an index statement.",
+          "steps": [
+            {
+              "explain": "Definition of a logarithm.",
+              "work": "\\(\\left(\\dfrac{1}{x}\\right)^a=\\dfrac{1}{N}\\)"
+            },
+            {
+              "explain": "Index law.",
+              "work": "\\(\\dfrac{1}{x^a}=\\dfrac{1}{N}\\)"
+            },
+            {
+              "explain": "Take reciprocals.",
+              "work": "\\(x^a=N\\)"
+            },
+            {
+              "explain": "Back to logarithm form.",
+              "work": "\\(a=\\log_xN\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Another way: change of base to \\(x\\).",
+              "work": "\\(a=\\dfrac{\\log_xN^{-1}}{\\log_xx^{-1}}=\\dfrac{-\\log_xN}{-1}=\\log_xN\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Convert to index form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          },
+          "answer": "\\(a=\\log_{\\frac{1}{x}}\\dfrac{1}{N}\\) means \\(\\left(\\dfrac{1}{x}\\right)^a=\\dfrac{1}{N}\\), so \\(x^a=N\\) and \\(a=\\log_xN\\).",
+          "manual": true
         }
       ]
     },

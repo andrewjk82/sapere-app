@@ -3260,6 +3260,51 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2020-adv-q22",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(f(x)=-x^3-5x+1\\) is always decreasing.",
+          "hint": "What sign must the derivative have?",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(f'(x)=-3x^2-5\\)"
+            },
+            {
+              "explain": "A square is never negative.",
+              "work": "\\(x^2\\ge0\\Rightarrow-3x^2\\le0\\)"
+            },
+            {
+              "explain": "So the derivative is always negative.",
+              "work": "\\(f'(x)\\le-5<0\\ \\text{for all }x\\)"
+            },
+            {
+              "explain": "Therefore the function always falls.",
+              "work": "\\(f(x)\\ \\text{is always decreasing}\\ \\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.8\" y1=\"130.0\" x2=\"306.2\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"311.8,130.0 304.8,132.8 304.8,127.2\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"251.0\" x2=\"160.0\" y2=\"14.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,9.0 162.8,16.0 157.2,16.0\" fill=\"#1e293b\"/><text x=\"321.8\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"148.0\" y=\"17.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"64.3,5.7 64.9,6.9 65.6,8.1 66.2,9.3 66.9,10.5 67.5,11.7 68.2,12.9 68.8,14.1 69.5,15.2 70.1,16.4 70.8,17.5 71.4,18.6 72.1,19.7 72.7,20.9 73.4,22.0 74.0,23.1 74.7,24.1 75.3,25.2 76.0,26.3 76.6,27.4 77.3,28.4 77.9,29.5 78.6,30.5 79.2,31.5 79.9,32.5 80.5,33.6 81.2,34.6 81.8,35.6 82.5,36.6 83.1,37.5 83.8,38.5 84.4,39.5 85.1,40.5 85.7,41.4 86.4,42.4 87.0,43.3 87.7,44.2 88.3,45.2 89.0,46.1 89.6,47.0 90.3,47.9 90.9,48.8 91.6,49.7 92.2,50.6 92.9,51.5 93.5,52.3 94.2,53.2 94.8,54.1 95.5,54.9 96.1,55.8 96.8,56.6 97.4,57.4 98.0,58.3 98.7,59.1 99.3,59.9 100.0,60.7 100.6,61.5 101.3,62.3 101.9,63.1 102.6,63.9 103.2,64.7 103.9,65.5 104.5,66.3 105.2,67.0 105.8,67.8 106.5,68.5 107.1,69.3 107.8,70.0 108.4,70.8 109.1,71.5 109.7,72.2 110.4,73.0 111.0,73.7 111.7,74.4 112.3,75.1 113.0,75.8 113.6,76.5 114.3,77.2 114.9,77.9 115.6,78.6 116.2,79.3 116.9,80.0 117.5,80.7 118.2,81.3 118.8,82.0 119.5,82.7 120.1,83.3 120.8,84.0 121.4,84.6 122.1,85.3 122.7,85.9 123.4,86.6 124.0,87.2 124.7,87.9 125.3,88.5 126.0,89.1 126.6,89.7 127.3,90.4 127.9,91.0 128.6,91.6 129.2,92.2 129.8,92.8 130.5,93.4 131.1,94.0 131.8,94.6 132.4,95.2 133.1,95.8 133.7,96.4 134.4,97.0 135.0,97.6 135.7,98.2 136.3,98.8 137.0,99.4 137.6,99.9 138.3,100.5 138.9,101.1 139.6,101.7 140.2,102.2 140.9,102.8 141.5,103.4 142.2,103.9 142.8,104.5 143.5,105.1 144.1,105.6 144.8,106.2 145.4,106.7 146.1,107.3 146.7,107.8 147.4,108.4 148.0,109.0 148.7,109.5 149.3,110.1 150.0,110.6 150.6,111.1 151.3,111.7 151.9,112.2 152.6,112.8 153.2,113.3 153.9,113.9 154.5,114.4 155.2,115.0 155.8,115.5 156.5,116.0 157.1,116.6 157.8,117.1 158.4,117.7 159.1,118.2 159.7,118.8 160.4,119.3 161.0,119.8 161.7,120.4 162.3,120.9 162.9,121.5 163.6,122.0 164.2,122.5 164.9,123.1 165.5,123.6 166.2,124.2 166.8,124.7 167.5,125.3 168.1,125.8 168.8,126.4 169.4,126.9 170.1,127.4 170.7,128.0 171.4,128.5 172.0,129.1 172.7,129.6 173.3,130.2 174.0,130.8 174.6,131.3 175.3,131.9 175.9,132.4 176.6,133.0 177.2,133.6 177.9,134.1 178.5,134.7 179.2,135.2 179.8,135.8 180.5,136.4 181.1,137.0 181.8,137.5 182.4,138.1 183.1,138.7 183.7,139.3 184.4,139.9 185.0,140.4 185.7,141.0 186.3,141.6 187.0,142.2 187.6,142.8 188.3,143.4 188.9,144.0 189.6,144.6 190.2,145.2 190.9,145.8 191.5,146.4 192.2,147.1 192.8,147.7 193.5,148.3 194.1,148.9 194.7,149.6 195.4,150.2 196.0,150.8 196.7,151.5 197.3,152.1 198.0,152.8 198.6,153.4 199.3,154.1 199.9,154.7 200.6,155.4 201.2,156.0 201.9,156.7 202.5,157.4 203.2,158.1 203.8,158.8 204.5,159.4 205.1,160.1 205.8,160.8 206.4,161.5 207.1,162.2 207.7,162.9 208.4,163.6 209.0,164.4 209.7,165.1 210.3,165.8 211.0,166.5 211.6,167.3 212.3,168.0 212.9,168.8 213.6,169.5 214.2,170.3 214.9,171.0 215.5,171.8 216.2,172.6 216.8,173.4 217.5,174.1 218.1,174.9 218.8,175.7 219.4,176.5 220.1,177.3 220.7,178.2 221.4,179.0 222.0,179.8 222.7,180.6 223.3,181.5 224.0,182.3 224.6,183.2 225.3,184.0 225.9,184.9 226.6,185.7 227.2,186.6 227.8,187.5 228.5,188.4 229.1,189.3 229.8,190.2 230.4,191.1 231.1,192.0 231.7,192.9 232.4,193.8 233.0,194.8 233.7,195.7 234.3,196.7 235.0,197.6 235.6,198.6 236.3,199.6 236.9,200.5 237.6,201.5 238.2,202.5 238.9,203.5 239.5,204.5 240.2,205.5 240.8,206.6 241.5,207.6 242.1,208.6 242.8,209.7 243.4,210.7 244.1,211.8 244.7,212.9 245.4,213.9 246.0,215.0 246.7,216.1 247.3,217.2 248.0,218.4 248.6,219.5 249.3,220.6 249.9,221.7 250.6,222.9 251.2,224.0 251.9,225.2 252.5,226.4 253.2,227.6 253.8,228.8 254.5,230.0 255.1,231.2 255.8,232.4 256.4,233.6 257.1,234.9 257.7,236.1 258.4,237.4 259.0,238.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"119.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"188.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 1)</text><text x=\"286.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "always decreasing",
+              "note": "\\(f'(x)<0\\) everywhere."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=-3x^2-5\\). Since \\(x^2\\ge0\\), \\(f'(x)\\le-5<0\\) for all \\(x\\), so \\(f\\) is always decreasing.",
+          "manual": true
         }
       ]
     },
@@ -21309,6 +21354,213 @@
             "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
             "school": "St George Girls High School",
             "number": "Q28"
+          }
+        },
+        {
+          "id": "sydneygirls2020-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=2x^3-x^4\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2020-adv-q26a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the coordinates of any stationary points on the curve \\(y=f(x)\\).",
+              "hint": "Set the first derivative to zero.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(f'(x)=6x^2-4x^3\\)"
+                },
+                {
+                  "explain": "Set to zero and factorise.",
+                  "work": "\\(2x^2(3-2x)=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=0,\\qquad x=\\dfrac{3}{2}\\)"
+                },
+                {
+                  "explain": "Find \\(y\\).",
+                  "work": "\\(f(0)=0,\\qquad f\\left(\\dfrac{3}{2}\\right)=\\dfrac{27}{16}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\((2,0)\\) is an intercept; \\((1,1)\\) is an inflection; D misses the root \\(x=0\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary points",
+                  "note": "\\(f'(x)=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((0,0)\\) and \\(\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\)",
+                "\\((0,0)\\) and \\((2,0)\\)",
+                "\\((1,1)\\) only",
+                "\\(\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\) only"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Determine their nature.",
+              "hint": "Make a sign table for the first derivative.",
+              "steps": [
+                {
+                  "explain": "Test the gradient on each side.",
+                  "work": "\\(f'(-1)=10>0,\\quad f'(1)=2>0,\\quad f'(2)=-8<0\\)"
+                },
+                {
+                  "explain": "At \\(x=0\\) the gradient does not change sign.",
+                  "work": "\\(\\text{horizontal point of inflection}\\)"
+                },
+                {
+                  "explain": "At \\(x=\\dfrac{3}{2}\\) it changes from positive to negative.",
+                  "work": "\\(\\text{maximum}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These need a sign change at \\(x=0\\) that does not happen."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nature",
+                  "note": "Sign table."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((0,0)\\) is a horizontal point of inflection and \\(\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\) is a maximum",
+                "\\((0,0)\\) is a minimum and \\(\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\) is a maximum",
+                "\\((0,0)\\) is a maximum and \\(\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\) is a minimum",
+                "Both are maximum points"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q26c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find any points of inflection on the curve \\(y=f(x)\\).",
+              "hint": "Solve for where the second derivative is zero and check concavity changes.",
+              "steps": [
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(f''(x)=12x-12x^2=12x(1-x)\\)"
+                },
+                {
+                  "explain": "Zeros.",
+                  "work": "\\(x=0,\\qquad x=1\\)"
+                },
+                {
+                  "explain": "Concavity changes at both.",
+                  "work": "\\(f''(-1)<0,\\quad f''\\left(\\dfrac{1}{2}\\right)>0,\\quad f''(2)<0\\)"
+                },
+                {
+                  "explain": "Points.",
+                  "work": "\\((0,0),\\qquad(1,1)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B and C miss one; D is the maximum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "points of inflection",
+                  "note": "Concavity changes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((0,0)\\) and \\((1,1)\\)",
+                "\\((1,1)\\) only",
+                "\\((0,0)\\) only",
+                "\\(\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q26d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Sketch the function \\(y=f(x)\\) for \\(x\\in[-2,2]\\).",
+              "hint": "Plot the endpoints and the special points first.",
+              "steps": [
+                {
+                  "explain": "End points.",
+                  "work": "\\(f(-2)=-32,\\qquad f(2)=0\\)"
+                },
+                {
+                  "explain": "Special points from (a) to (c).",
+                  "work": "\\((0,0),\\quad(1,1),\\quad\\left(\\dfrac{3}{2},\\dfrac{27}{16}\\right)\\)"
+                },
+                {
+                  "explain": "Join with a smooth curve showing the changes in concavity.",
+                  "work": "The vertical scale is compressed because of the left end point.",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"0.0\" y1=\"90.0\" x2=\"369.4\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"375.0,90.0 368.0,92.8 368.0,87.2\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"328.0\" x2=\"180.0\" y2=\"32.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"180.0,27.0 182.8,34.0 177.2,34.0\" fill=\"#1e293b\"/><text x=\"385.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"168.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"30.0\" y1=\"86.0\" x2=\"30.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"105.0\" y1=\"86.0\" x2=\"105.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"255.0\" y1=\"86.0\" x2=\"255.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"330.0\" y1=\"86.0\" x2=\"330.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"330.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"30.0,314.0 31.0,308.8 32.0,303.7 33.0,298.7 34.0,293.8 35.0,289.0 36.0,284.2 37.0,279.6 38.0,275.0 39.0,270.5 40.0,266.0 41.0,261.7 42.0,257.4 43.0,253.3 44.0,249.2 45.0,245.1 46.0,241.2 47.0,237.3 48.0,233.5 49.0,229.8 50.0,226.1 51.0,222.5 52.0,219.0 53.0,215.5 54.0,212.1 55.0,208.8 56.0,205.6 57.0,202.4 58.0,199.3 59.0,196.2 60.0,193.2 61.0,190.3 62.0,187.4 63.0,184.6 64.0,181.9 65.0,179.2 66.0,176.5 67.0,174.0 68.0,171.4 69.0,169.0 70.0,166.6 71.0,164.2 72.0,161.9 73.0,159.7 74.0,157.5 75.0,155.3 76.0,153.2 77.0,151.2 78.0,149.2 79.0,147.2 80.0,145.3 81.0,143.5 82.0,141.6 83.0,139.9 84.0,138.2 85.0,136.5 86.0,134.8 87.0,133.2 88.0,131.7 89.0,130.2 90.0,128.7 91.0,127.3 92.0,125.9 93.0,124.5 94.0,123.2 95.0,121.9 96.0,120.7 97.0,119.5 98.0,118.3 99.0,117.2 100.0,116.1 101.0,115.0 102.0,113.9 103.0,112.9 104.0,111.9 105.0,111.0 106.0,110.1 107.0,109.2 108.0,108.3 109.0,107.5 110.0,106.7 111.0,105.9 112.0,105.2 113.0,104.4 114.0,103.7 115.0,103.1 116.0,102.4 117.0,101.8 118.0,101.2 119.0,100.6 120.0,100.0 121.0,99.5 122.0,99.0 123.0,98.5 124.0,98.0 125.0,97.5 126.0,97.1 127.0,96.7 128.0,96.3 129.0,95.9 130.0,95.5 131.0,95.2 132.0,94.8 133.0,94.5 134.0,94.2 135.0,93.9 136.0,93.7 137.0,93.4 138.0,93.1 139.0,92.9 140.0,92.7 141.0,92.5 142.0,92.3 143.0,92.1 144.0,91.9 145.0,91.8 146.0,91.6 147.0,91.5 148.0,91.3 149.0,91.2 150.0,91.1 151.0,91.0 152.0,90.9 153.0,90.8 154.0,90.7 155.0,90.6 156.0,90.5 157.0,90.5 158.0,90.4 159.0,90.4 160.0,90.3 161.0,90.3 162.0,90.2 163.0,90.2 164.0,90.2 165.0,90.1 166.0,90.1 167.0,90.1 168.0,90.1 169.0,90.0 170.0,90.0 171.0,90.0 172.0,90.0 173.0,90.0 174.0,90.0 175.0,90.0 176.0,90.0 177.0,90.0 178.0,90.0 179.0,90.0 180.0,90.0 181.0,90.0 182.0,90.0 183.0,90.0 184.0,90.0 185.0,90.0 186.0,90.0 187.0,90.0 188.0,90.0 189.0,90.0 190.0,90.0 191.0,90.0 192.0,89.9 193.0,89.9 194.0,89.9 195.0,89.9 196.0,89.9 197.0,89.9 198.0,89.8 199.0,89.8 200.0,89.8 201.0,89.7 202.0,89.7 203.0,89.7 204.0,89.6 205.0,89.6 206.0,89.5 207.0,89.5 208.0,89.4 209.0,89.3 210.0,89.3 211.0,89.2 212.0,89.1 213.0,89.1 214.0,89.0 215.0,88.9 216.0,88.8 217.0,88.7 218.0,88.6 219.0,88.5 220.0,88.4 221.0,88.3 222.0,88.2 223.0,88.1 224.0,88.0 225.0,87.9 226.0,87.8 227.0,87.6 228.0,87.5 229.0,87.4 230.0,87.2 231.0,87.1 232.0,87.0 233.0,86.8 234.0,86.7 235.0,86.5 236.0,86.3 237.0,86.2 238.0,86.0 239.0,85.9 240.0,85.7 241.0,85.5 242.0,85.4 243.0,85.2 244.0,85.0 245.0,84.8 246.0,84.7 247.0,84.5 248.0,84.3 249.0,84.1 250.0,83.9 251.0,83.7 252.0,83.6 253.0,83.4 254.0,83.2 255.0,83.0 256.0,82.8 257.0,82.6 258.0,82.4 259.0,82.3 260.0,82.1 261.0,81.9 262.0,81.7 263.0,81.5 264.0,81.3 265.0,81.2 266.0,81.0 267.0,80.8 268.0,80.7 269.0,80.5 270.0,80.3 271.0,80.2 272.0,80.0 273.0,79.9 274.0,79.7 275.0,79.6 276.0,79.4 277.0,79.3 278.0,79.2 279.0,79.1 280.0,78.9 281.0,78.8 282.0,78.7 283.0,78.6 284.0,78.6 285.0,78.5 286.0,78.4 287.0,78.3 288.0,78.3 289.0,78.3 290.0,78.2 291.0,78.2 292.0,78.2 293.0,78.2 294.0,78.2 295.0,78.2 296.0,78.3 297.0,78.3 298.0,78.4 299.0,78.4 300.0,78.5 301.0,78.6 302.0,78.8 303.0,78.9 304.0,79.0 305.0,79.2 306.0,79.4 307.0,79.6 308.0,79.8 309.0,80.0 310.0,80.3 311.0,80.6 312.0,80.8 313.0,81.2 314.0,81.5 315.0,81.8 316.0,82.2 317.0,82.6 318.0,83.0 319.0,83.5 320.0,83.9 321.0,84.4 322.0,84.9 323.0,85.5 324.0,86.0 325.0,86.6 326.0,87.2 327.0,87.9 328.0,88.6 329.0,89.3 330.0,90.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"90.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"255.0\" cy=\"83.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"292.5\" cy=\"78.2\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"330.0\" cy=\"90.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"30.0\" cy=\"314.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"74.0\" y=\"318.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, −32)</text><text x=\"156.0\" y=\"83.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0)</text><text x=\"237.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 1)</text><text x=\"312.5\" y=\"58.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max (1.5, 1.6875)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(x\\in[-2,2]\\)",
+                  "note": "Mark both end points."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "26d",
+                "origin": "teacher"
+              },
+              "answer": "From (−2, −32) rising to a flat inflection at (0, 0), through the inflection (1, 1), up to the maximum (1.5, 27/16) and down to (2, 0).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
           }
         }
       ]
@@ -39752,6 +40004,51 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2020-adv-q18",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Draw a graph that is continuous, but not differentiable at \\(x=1\\) .",
+          "hint": "Think about what stops a curve having one tangent at a point.",
+          "steps": [
+            {
+              "explain": "Continuous means the curve has no break at \\(x=1\\).",
+              "work": "The pen does not leave the page."
+            },
+            {
+              "explain": "Not differentiable means no single tangent gradient there.",
+              "work": "A sharp corner, or a vertical tangent."
+            },
+            {
+              "explain": "Draw two pieces that meet at \\(x=1\\) with different gradients.",
+              "work": "The gradient jumps at the corner.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"12.0\" y1=\"130.0\" x2=\"330.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"336.0,130.0 329.0,132.8 329.0,127.2\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"221.0\" x2=\"120.0\" y2=\"23.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,18.0 122.8,25.0 117.2,25.0\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"108.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"180.0\" y1=\"126.0\" x2=\"180.0\" y2=\"134.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polyline points=\"18.0,196.1 18.5,195.1 19.1,194.0 19.6,193.0 20.2,191.9 20.7,190.9 21.2,189.8 21.8,188.8 22.3,187.8 22.9,186.7 23.4,185.7 23.9,184.7 24.5,183.7 25.0,182.7 25.6,181.7 26.1,180.7 26.6,179.7 27.2,178.8 27.7,177.8 28.3,176.8 28.8,175.9 29.3,174.9 29.9,174.0 30.4,173.0 31.0,172.1 31.5,171.1 32.0,170.2 32.6,169.3 33.1,168.4 33.7,167.5 34.2,166.6 34.7,165.7 35.3,164.8 35.8,163.9 36.4,163.0 36.9,162.1 37.4,161.3 38.0,160.4 38.5,159.5 39.1,158.7 39.6,157.8 40.1,157.0 40.7,156.2 41.2,155.3 41.8,154.5 42.3,153.7 42.8,152.9 43.4,152.1 43.9,151.3 44.5,150.5 45.0,149.7 45.5,148.9 46.1,148.1 46.6,147.4 47.2,146.6 47.7,145.8 48.2,145.1 48.8,144.3 49.3,143.6 49.9,142.8 50.4,142.1 50.9,141.4 51.5,140.6 52.0,139.9 52.6,139.2 53.1,138.5 53.6,137.8 54.2,137.1 54.7,136.4 55.3,135.7 55.8,135.1 56.3,134.4 56.9,133.7 57.4,133.1 58.0,132.4 58.5,131.8 59.0,131.1 59.6,130.5 60.1,129.9 60.7,129.2 61.2,128.6 61.7,128.0 62.3,127.4 62.8,126.8 63.4,126.2 63.9,125.6 64.4,125.0 65.0,124.4 65.5,123.9 66.1,123.3 66.6,122.7 67.1,122.2 67.7,121.6 68.2,121.1 68.8,120.5 69.3,120.0 69.8,119.5 70.4,118.9 70.9,118.4 71.5,117.9 72.0,117.4 72.5,116.9 73.1,116.4 73.6,115.9 74.2,115.4 74.7,115.0 75.2,114.5 75.8,114.0 76.3,113.5 76.9,113.1 77.4,112.6 77.9,112.2 78.5,111.8 79.0,111.3 79.6,110.9 80.1,110.5 80.6,110.1 81.2,109.7 81.7,109.2 82.3,108.8 82.8,108.5 83.3,108.1 83.9,107.7 84.4,107.3 85.0,106.9 85.5,106.6 86.0,106.2 86.6,105.9 87.1,105.5 87.7,105.2 88.2,104.8 88.7,104.5 89.3,104.2 89.8,103.9 90.4,103.5 90.9,103.2 91.4,102.9 92.0,102.6 92.5,102.3 93.1,102.1 93.6,101.8 94.1,101.5 94.7,101.2 95.2,101.0 95.8,100.7 96.3,100.5 96.8,100.2 97.4,100.0 97.9,99.7 98.5,99.5 99.0,99.3 99.5,99.1 100.1,98.9 100.6,98.7 101.2,98.5 101.7,98.3 102.2,98.1 102.8,97.9 103.3,97.7 103.9,97.5 104.4,97.4 104.9,97.2 105.5,97.0 106.0,96.9 106.6,96.8 107.1,96.6 107.6,96.5 108.2,96.4 108.7,96.2 109.3,96.1 109.8,96.0 110.3,95.9 110.9,95.8 111.4,95.7 112.0,95.6 112.5,95.5 113.0,95.5 113.6,95.4 114.1,95.3 114.7,95.3 115.2,95.2 115.7,95.2 116.3,95.1 116.8,95.1 117.4,95.1 117.9,95.0 118.4,95.0 119.0,95.0 119.5,95.0 120.1,95.0 120.6,95.0 121.1,95.0 121.7,95.0 122.2,95.0 122.8,95.1 123.3,95.1 123.8,95.1 124.4,95.2 124.9,95.2 125.5,95.3 126.0,95.3 126.5,95.4 127.1,95.5 127.6,95.6 128.2,95.6 128.7,95.7 129.2,95.8 129.8,95.9 130.3,96.0 130.9,96.1 131.4,96.3 131.9,96.4 132.5,96.5 133.0,96.6 133.6,96.8 134.1,96.9 134.6,97.1 135.2,97.2 135.7,97.4 136.3,97.6 136.8,97.7 137.3,97.9 137.9,98.1 138.4,98.3 139.0,98.5 139.5,98.7 140.0,98.9 140.6,99.1 141.1,99.3 141.7,99.6 142.2,99.8 142.7,100.0 143.3,100.3 143.8,100.5 144.4,100.8 144.9,101.0 145.4,101.3 146.0,101.6 146.5,101.8 147.1,102.1 147.6,102.4 148.1,102.7 148.7,103.0 149.2,103.3 149.8,103.6 150.3,103.9 150.8,104.2 151.4,104.6 151.9,104.9 152.5,105.2 153.0,105.6 153.5,105.9 154.1,106.3 154.6,106.7 155.2,107.0 155.7,107.4 156.2,107.8 156.8,108.2 157.3,108.5 157.9,108.9 158.4,109.3 158.9,109.7 159.5,110.2 160.0,110.6 160.6,111.0 161.1,111.4 161.6,111.9 162.2,112.3 162.7,112.7 163.3,113.2 163.8,113.7 164.3,114.1 164.9,114.6 165.4,115.1 166.0,115.5 166.5,116.0 167.0,116.5 167.6,117.0 168.1,117.5 168.7,118.0 169.2,118.5 169.7,119.1 170.3,119.6 170.8,120.1 171.4,120.6 171.9,121.2 172.4,121.7 173.0,122.3 173.5,122.8 174.1,123.4 174.6,124.0 175.1,124.6 175.7,125.1 176.2,125.7 176.8,126.3 177.3,126.9 177.8,127.5 178.4,128.1 178.9,128.8 179.5,129.4 180.0,130.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180.0,130.0 180.3,129.7 180.6,129.3 180.8,129.0 181.1,128.7 181.4,128.4 181.7,128.0 182.0,127.7 182.2,127.4 182.5,127.1 182.8,126.7 183.1,126.4 183.4,126.1 183.6,125.8 183.9,125.4 184.2,125.1 184.5,124.8 184.8,124.4 185.0,124.1 185.3,123.8 185.6,123.5 185.9,123.1 186.2,122.8 186.4,122.5 186.7,122.2 187.0,121.8 187.3,121.5 187.6,121.2 187.8,120.9 188.1,120.5 188.4,120.2 188.7,119.9 189.0,119.5 189.2,119.2 189.5,118.9 189.8,118.6 190.1,118.2 190.4,117.9 190.6,117.6 190.9,117.3 191.2,116.9 191.5,116.6 191.8,116.3 192.0,116.0 192.3,115.6 192.6,115.3 192.9,115.0 193.2,114.6 193.4,114.3 193.7,114.0 194.0,113.7 194.3,113.3 194.6,113.0 194.8,112.7 195.1,112.4 195.4,112.0 195.7,111.7 196.0,111.4 196.2,111.1 196.5,110.7 196.8,110.4 197.1,110.1 197.4,109.7 197.6,109.4 197.9,109.1 198.2,108.8 198.5,108.4 198.8,108.1 199.0,107.8 199.3,107.5 199.6,107.1 199.9,106.8 200.2,106.5 200.4,106.2 200.7,105.8 201.0,105.5 201.3,105.2 201.6,104.8 201.8,104.5 202.1,104.2 202.4,103.9 202.7,103.5 203.0,103.2 203.2,102.9 203.5,102.6 203.8,102.2 204.1,101.9 204.4,101.6 204.6,101.3 204.9,100.9 205.2,100.6 205.5,100.3 205.8,99.9 206.0,99.6 206.3,99.3 206.6,99.0 206.9,98.6 207.2,98.3 207.4,98.0 207.7,97.7 208.0,97.3 208.3,97.0 208.6,96.7 208.8,96.4 209.1,96.0 209.4,95.7 209.7,95.4 210.0,95.0 210.2,94.7 210.5,94.4 210.8,94.1 211.1,93.7 211.4,93.4 211.6,93.1 211.9,92.8 212.2,92.4 212.5,92.1 212.8,91.8 213.0,91.5 213.3,91.1 213.6,90.8 213.9,90.5 214.2,90.1 214.4,89.8 214.7,89.5 215.0,89.2 215.3,88.8 215.6,88.5 215.8,88.2 216.1,87.9 216.4,87.5 216.7,87.2 217.0,86.9 217.2,86.6 217.5,86.2 217.8,85.9 218.1,85.6 218.4,85.2 218.6,84.9 218.9,84.6 219.2,84.3 219.5,83.9 219.8,83.6 220.0,83.3 220.3,83.0 220.6,82.6 220.9,82.3 221.2,82.0 221.4,81.7 221.7,81.3 222.0,81.0 222.3,80.7 222.6,80.3 222.8,80.0 223.1,79.7 223.4,79.4 223.7,79.0 224.0,78.7 224.2,78.4 224.5,78.1 224.8,77.7 225.1,77.4 225.4,77.1 225.6,76.8 225.9,76.4 226.2,76.1 226.5,75.8 226.8,75.4 227.0,75.1 227.3,74.8 227.6,74.5 227.9,74.1 228.2,73.8 228.4,73.5 228.7,73.2 229.0,72.8 229.3,72.5 229.6,72.2 229.8,71.9 230.1,71.5 230.4,71.2 230.7,70.9 231.0,70.5 231.2,70.2 231.5,69.9 231.8,69.6 232.1,69.2 232.4,68.9 232.6,68.6 232.9,68.3 233.2,67.9 233.5,67.6 233.8,67.3 234.0,67.0 234.3,66.6 234.6,66.3 234.9,66.0 235.2,65.6 235.4,65.3 235.7,65.0 236.0,64.7 236.3,64.3 236.6,64.0 236.8,63.7 237.1,63.4 237.4,63.0 237.7,62.7 238.0,62.4 238.2,62.1 238.5,61.7 238.8,61.4 239.1,61.1 239.4,60.7 239.6,60.4 239.9,60.1 240.2,59.8 240.5,59.4 240.8,59.1 241.0,58.8 241.3,58.5 241.6,58.1 241.9,57.8 242.2,57.5 242.4,57.2 242.7,56.8 243.0,56.5 243.3,56.2 243.6,55.8 243.8,55.5 244.1,55.2 244.4,54.9 244.7,54.5 245.0,54.2 245.2,53.9 245.5,53.6 245.8,53.2 246.1,52.9 246.4,52.6 246.6,52.3 246.9,51.9 247.2,51.6 247.5,51.3 247.8,50.9 248.0,50.6 248.3,50.3 248.6,50.0 248.9,49.6 249.2,49.3 249.4,49.0 249.7,48.7 250.0,48.3 250.3,48.0 250.6,47.7 250.8,47.4 251.1,47.0 251.4,46.7 251.7,46.4 252.0,46.0 252.2,45.7 252.5,45.4 252.8,45.1 253.1,44.7 253.4,44.4 253.6,44.1 253.9,43.8 254.2,43.4 254.5,43.1 254.8,42.8 255.0,42.5 255.3,42.1 255.6,41.8 255.9,41.5 256.2,41.1 256.4,40.8 256.7,40.5 257.0,40.2 257.3,39.8 257.6,39.5 257.8,39.2 258.1,38.9 258.4,38.5 258.7,38.2 259.0,37.9 259.2,37.6 259.5,37.2 259.8,36.9 260.1,36.6 260.4,36.2 260.6,35.9 260.9,35.6 261.2,35.3 261.5,34.9 261.8,34.6 262.0,34.3 262.3,34.0 262.6,33.6 262.9,33.3 263.2,33.0 263.4,32.7 263.7,32.3 264.0,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"208.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">corner</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "continuous",
+              "note": "No break."
+            },
+            {
+              "text": "not differentiable",
+              "note": "Corner."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "answer": "Any unbroken curve with a sharp corner at x = 1, for example a curve joined at (1, 0) to a straight line of a different gradient. A vertical tangent at x = 1 is also acceptable.",
+          "manual": true
         }
       ]
     }

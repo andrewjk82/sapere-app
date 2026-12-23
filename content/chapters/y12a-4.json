@@ -9906,6 +9906,117 @@
             "\\(8e^x(x-1)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Differentiate the following:",
+          "parts": [
+            {
+              "id": "sydneygirls2020-adv-q21a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) \\(f(x)=e^{-2x}(1+x^2)\\)",
+              "hint": "Product rule.",
+              "steps": [
+                {
+                  "explain": "Let \\(u=e^{-2x}\\) and \\(v=1+x^2\\).",
+                  "work": "\\(u'=-2e^{-2x},\\qquad v'=2x\\)"
+                },
+                {
+                  "explain": "Product rule.",
+                  "work": "\\(f'(x)=-2e^{-2x}(1+x^2)+2xe^{-2x}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(-2e^{-2x}(x^2-x+1)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B multiplies the derivatives; C has sign errors; D leaves out \\(uv'\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(f(x)=e^{-2x}(1+x^2)\\)",
+                  "note": "A product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-2e^{-2x}(x^2-x+1)\\)",
+                "\\(-4xe^{-2x}\\)",
+                "\\(2e^{-2x}(x^2+x+1)\\)",
+                "\\(-2e^{-2x}(x^2+1)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) \\(f(x)=\\ln\\left(\\dfrac{x^3+4}{6-x}\\right)\\)",
+              "hint": "Split the logarithm of a quotient first.",
+              "steps": [
+                {
+                  "explain": "Log law.",
+                  "work": "\\(f(x)=\\ln(x^3+4)-\\ln(6-x)\\)"
+                },
+                {
+                  "explain": "Differentiate each.",
+                  "work": "\\(f'(x)=\\dfrac{3x^2}{x^3+4}-\\dfrac{-1}{6-x}\\)"
+                },
+                {
+                  "explain": "Simplify the signs.",
+                  "work": "\\(\\dfrac{3x^2}{x^3+4}+\\dfrac{1}{6-x}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B misses the \\(-1\\) from \\(6-x\\); C is just the reciprocal; D is not a logarithm derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(f(x)=\\ln\\left(\\dfrac{x^3+4}{6-x}\\right)\\)",
+                  "note": "Quotient becomes a difference."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{3x^2}{x^3+4}+\\dfrac{1}{6-x}\\)",
+                "\\(\\dfrac{3x^2}{x^3+4}-\\dfrac{1}{6-x}\\)",
+                "\\(\\dfrac{6-x}{x^3+4}\\)",
+                "\\(-3x^2\\ln(x^3+4)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },

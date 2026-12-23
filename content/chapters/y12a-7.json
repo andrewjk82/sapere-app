@@ -5839,6 +5839,217 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2020-adv-q32",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The velocity of a particle travelling along the \\(x\\) axis is given by \\(v=2-\\dfrac{10}{t+2}\\) \\(ms^{-1}\\), where \\(t\\) is the time in seconds.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-adv-q32a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) When is the particle stationary?",
+              "hint": "Stationary means the velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Set \\(v=0\\).",
+                  "work": "\\(\\dfrac{10}{t+2}=2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(10=2t+4\\Rightarrow t=3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These do not give \\(v=0\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=3\\)",
+                "\\(t=5\\)",
+                "\\(t=8\\)",
+                "\\(t=0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q32b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) What happens to the velocity as \\(t\\to\\infty\\) ?",
+              "hint": "What happens to the fraction for very large t?",
+              "steps": [
+                {
+                  "explain": "The fraction shrinks.",
+                  "work": "\\(\\dfrac{10}{t+2}\\to0\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(v\\to2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(-3\\) is the initial velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(t\\to\\infty\\)",
+                  "note": "Limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "It approaches \\(2\\ ms^{-1}\\)",
+                "It approaches \\(0\\ ms^{-1}\\)",
+                "It increases without bound",
+                "It approaches \\(-3\\ ms^{-1}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q32c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the acceleration when the particle is stationary.",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Write as a power.",
+                  "work": "\\(v=2-10(t+2)^{-1}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=10(t+2)^{-2}\\)"
+                },
+                {
+                  "explain": "At \\(t=3\\).",
+                  "work": "\\(a=\\dfrac{10}{25}=0.4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The sign is positive; 2 and 0.1 drop part of the expression."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(a=\\dfrac{dv}{dt}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "32c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.4\\ ms^{-2}\\)",
+                "\\(-0.4\\ ms^{-2}\\)",
+                "\\(2\\ ms^{-2}\\)",
+                "\\(0.1\\ ms^{-2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q32d",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(d) Find the distance travelled in the first 5 seconds, in exact form.",
+              "hint": "The particle turns around once; treat the two parts separately.",
+              "steps": [
+                {
+                  "explain": "It moves left until \\(t=3\\), then right.",
+                  "work": "\\(v<0\\ (0\\le t<3),\\qquad v>0\\ (t>3)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,110.0 60.0,230.0 62.2,226.3 64.5,222.8 66.8,219.3 69.0,216.0 71.2,212.9 73.5,209.8 75.8,206.8 78.0,203.9 80.2,201.1 82.5,198.4 84.8,195.8 87.0,193.3 89.2,190.8 91.5,188.4 93.8,186.1 96.0,183.8 98.2,181.7 100.5,179.5 102.8,177.5 105.0,175.5 107.2,173.5 109.5,171.6 111.8,169.7 114.0,167.9 116.2,166.2 118.5,164.5 120.8,162.8 123.0,161.1 125.2,159.6 127.5,158.0 129.8,156.5 132.0,155.0 134.2,153.6 136.5,152.1 138.8,150.8 141.0,149.4 143.2,148.1 145.5,146.8 147.8,145.5 150.0,144.3 152.2,143.1 154.5,141.9 156.8,140.7 159.0,139.6 161.2,138.5 163.5,137.4 165.8,136.3 168.0,135.3 170.2,134.2 172.5,133.2 174.8,132.2 177.0,131.3 179.2,130.3 181.5,129.4 183.8,128.5 186.0,127.6 188.2,126.7 190.5,125.8 192.8,125.0 195.0,124.1 197.2,123.3 199.5,122.5 201.8,121.7 204.0,120.9 206.2,120.1 208.5,119.4 210.8,118.6 213.0,117.9 215.2,117.2 217.5,116.5 219.8,115.8 222.0,115.1 224.2,114.4 226.5,113.8 228.8,113.1 231.0,112.5 233.2,111.8 235.5,111.2 237.8,110.6 240.0,110.0 240.0,110.0\" fill=\"#fca5a5\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"240.0,110.0 240.0,110.0 241.5,109.6 243.0,109.2 244.5,108.8 246.0,108.4 247.5,108.0 249.0,107.7 250.5,107.3 252.0,106.9 253.5,106.6 255.0,106.2 256.5,105.8 258.0,105.5 259.5,105.1 261.0,104.8 262.5,104.4 264.0,104.1 265.5,103.7 267.0,103.4 268.5,103.1 270.0,102.7 271.5,102.4 273.0,102.1 274.5,101.7 276.0,101.4 277.5,101.1 279.0,100.8 280.5,100.5 282.0,100.2 283.5,99.9 285.0,99.6 286.5,99.3 288.0,99.0 289.5,98.7 291.0,98.4 292.5,98.1 294.0,97.8 295.5,97.5 297.0,97.2 298.5,96.9 300.0,96.7 301.5,96.4 303.0,96.1 304.5,95.8 306.0,95.6 307.5,95.3 309.0,95.0 310.5,94.8 312.0,94.5 313.5,94.3 315.0,94.0 316.5,93.7 318.0,93.5 319.5,93.2 321.0,93.0 322.5,92.7 324.0,92.5 325.5,92.3 327.0,92.0 328.5,91.8 330.0,91.5 331.5,91.3 333.0,91.1 334.5,90.8 336.0,90.6 337.5,90.4 339.0,90.2 340.5,89.9 342.0,89.7 343.5,89.5 345.0,89.3 346.5,89.0 348.0,88.8 349.5,88.6 351.0,88.4 352.5,88.2 354.0,88.0 355.5,87.8 357.0,87.6 358.5,87.3 360.0,87.1 360.0,110.0\" fill=\"#93c5fd\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"110.0\" x2=\"408.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"414.0,110.0 407.0,112.8 407.0,107.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"250.0\" x2=\"60.0\" y2=\"11.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,6.0 62.8,13.0 57.2,13.0\" fill=\"#1e293b\"/><text x=\"424.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"48.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"56.0\" y1=\"230.0\" x2=\"64.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"56.0\" y1=\"30.0\" x2=\"64.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"60.0,230.0 61.1,228.2 62.2,226.3 63.4,224.6 64.5,222.8 65.6,221.1 66.7,219.4 67.8,217.7 69.0,216.1 70.1,214.5 71.2,212.9 72.3,211.4 73.4,209.9 74.6,208.4 75.7,206.9 76.8,205.4 77.9,204.0 79.0,202.6 80.2,201.2 81.3,199.9 82.4,198.5 83.5,197.2 84.6,195.9 85.8,194.7 86.9,193.4 88.0,192.2 89.1,190.9 90.2,189.7 91.4,188.6 92.5,187.4 93.6,186.2 94.7,185.1 95.8,184.0 97.0,182.9 98.1,181.8 99.2,180.8 100.3,179.7 101.4,178.7 102.6,177.6 103.7,176.6 104.8,175.6 105.9,174.6 107.0,173.7 108.2,172.7 109.3,171.8 110.4,170.8 111.5,169.9 112.6,169.0 113.8,168.1 114.9,167.2 116.0,166.4 117.1,165.5 118.2,164.6 119.4,163.8 120.5,163.0 121.6,162.2 122.7,161.3 123.8,160.5 125.0,159.8 126.1,159.0 127.2,158.2 128.3,157.4 129.4,156.7 130.6,155.9 131.7,155.2 132.8,154.5 133.9,153.8 135.0,153.1 136.2,152.3 137.3,151.7 138.4,151.0 139.5,150.3 140.6,149.6 141.8,149.0 142.9,148.3 144.0,147.6 145.1,147.0 146.2,146.4 147.4,145.7 148.5,145.1 149.6,144.5 150.7,143.9 151.8,143.3 153.0,142.7 154.1,142.1 155.2,141.5 156.3,140.9 157.4,140.4 158.6,139.8 159.7,139.2 160.8,138.7 161.9,138.1 163.0,137.6 164.2,137.1 165.3,136.5 166.4,136.0 167.5,135.5 168.6,135.0 169.8,134.5 170.9,134.0 172.0,133.4 173.1,133.0 174.2,132.5 175.4,132.0 176.5,131.5 177.6,131.0 178.7,130.5 179.8,130.1 181.0,129.6 182.1,129.1 183.2,128.7 184.3,128.2 185.4,127.8 186.6,127.3 187.7,126.9 188.8,126.5 189.9,126.0 191.0,125.6 192.2,125.2 193.3,124.8 194.4,124.3 195.5,123.9 196.6,123.5 197.8,123.1 198.9,122.7 200.0,122.3 201.1,121.9 202.2,121.5 203.4,121.1 204.5,120.7 205.6,120.4 206.7,120.0 207.8,119.6 209.0,119.2 210.1,118.9 211.2,118.5 212.3,118.1 213.4,117.8 214.6,117.4 215.7,117.1 216.8,116.7 217.9,116.4 219.0,116.0 220.2,115.7 221.3,115.3 222.4,115.0 223.5,114.7 224.6,114.3 225.8,114.0 226.9,113.7 228.0,113.3 229.1,113.0 230.2,112.7 231.4,112.4 232.5,112.1 233.6,111.7 234.7,111.4 235.8,111.1 237.0,110.8 238.1,110.5 239.2,110.2 240.3,109.9 241.4,109.6 242.6,109.3 243.7,109.0 244.8,108.7 245.9,108.5 247.0,108.2 248.2,107.9 249.3,107.6 250.4,107.3 251.5,107.0 252.6,106.8 253.8,106.5 254.9,106.2 256.0,105.9 257.1,105.7 258.2,105.4 259.4,105.2 260.5,104.9 261.6,104.6 262.7,104.4 263.8,104.1 265.0,103.9 266.1,103.6 267.2,103.3 268.3,103.1 269.4,102.9 270.6,102.6 271.7,102.4 272.8,102.1 273.9,101.9 275.0,101.6 276.2,101.4 277.3,101.2 278.4,100.9 279.5,100.7 280.6,100.5 281.8,100.2 282.9,100.0 284.0,99.8 285.1,99.5 286.2,99.3 287.4,99.1 288.5,98.9 289.6,98.6 290.7,98.4 291.8,98.2 293.0,98.0 294.1,97.8 295.2,97.6 296.3,97.4 297.4,97.1 298.6,96.9 299.7,96.7 300.8,96.5 301.9,96.3 303.0,96.1 304.2,95.9 305.3,95.7 306.4,95.5 307.5,95.3 308.6,95.1 309.8,94.9 310.9,94.7 312.0,94.5 313.1,94.3 314.2,94.1 315.4,93.9 316.5,93.7 317.6,93.6 318.7,93.4 319.8,93.2 321.0,93.0 322.1,92.8 323.2,92.6 324.3,92.4 325.4,92.3 326.6,92.1 327.7,91.9 328.8,91.7 329.9,91.6 331.0,91.4 332.2,91.2 333.3,91.0 334.4,90.9 335.5,90.7 336.6,90.5 337.8,90.3 338.9,90.2 340.0,90.0 341.1,89.8 342.2,89.7 343.4,89.5 344.5,89.3 345.6,89.2 346.7,89.0 347.8,88.8 349.0,88.7 350.1,88.5 351.2,88.4 352.3,88.2 353.4,88.0 354.6,87.9 355.7,87.7 356.8,87.6 357.9,87.4 359.0,87.3 360.2,87.1 361.3,87.0 362.4,86.8 363.5,86.7 364.6,86.5 365.8,86.4 366.9,86.2 368.0,86.1 369.1,85.9 370.2,85.8 371.4,85.6 372.5,85.5 373.6,85.4 374.7,85.2 375.8,85.1 377.0,84.9 378.1,84.8 379.2,84.6 380.3,84.5 381.4,84.4 382.6,84.2 383.7,84.1 384.8,84.0 385.9,83.8 387.0,83.7 388.2,83.6 389.3,83.4 390.4,83.3 391.5,83.2 392.6,83.0 393.8,82.9 394.9,82.8 396.0,82.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"396.0\" y2=\"30.0\" stroke=\"#7c3aed\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"360.0\" y1=\"110.0\" x2=\"360.0\" y2=\"87.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"360.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Primitive.",
+                  "work": "\\(x=2t-10\\ln(t+2)+c\\)"
+                },
+                {
+                  "explain": "First part (red).",
+                  "work": "\\(\\int_0^3v\\,dt=6-10\\ln\\dfrac{5}{2}<0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,110.0 60.0,230.0 62.2,226.3 64.5,222.8 66.8,219.3 69.0,216.0 71.2,212.9 73.5,209.8 75.8,206.8 78.0,203.9 80.2,201.1 82.5,198.4 84.8,195.8 87.0,193.3 89.2,190.8 91.5,188.4 93.8,186.1 96.0,183.8 98.2,181.7 100.5,179.5 102.8,177.5 105.0,175.5 107.2,173.5 109.5,171.6 111.8,169.7 114.0,167.9 116.2,166.2 118.5,164.5 120.8,162.8 123.0,161.1 125.2,159.6 127.5,158.0 129.8,156.5 132.0,155.0 134.2,153.6 136.5,152.1 138.8,150.8 141.0,149.4 143.2,148.1 145.5,146.8 147.8,145.5 150.0,144.3 152.2,143.1 154.5,141.9 156.8,140.7 159.0,139.6 161.2,138.5 163.5,137.4 165.8,136.3 168.0,135.3 170.2,134.2 172.5,133.2 174.8,132.2 177.0,131.3 179.2,130.3 181.5,129.4 183.8,128.5 186.0,127.6 188.2,126.7 190.5,125.8 192.8,125.0 195.0,124.1 197.2,123.3 199.5,122.5 201.8,121.7 204.0,120.9 206.2,120.1 208.5,119.4 210.8,118.6 213.0,117.9 215.2,117.2 217.5,116.5 219.8,115.8 222.0,115.1 224.2,114.4 226.5,113.8 228.8,113.1 231.0,112.5 233.2,111.8 235.5,111.2 237.8,110.6 240.0,110.0 240.0,110.0\" fill=\"#fca5a5\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"240.0,110.0 240.0,110.0 241.5,109.6 243.0,109.2 244.5,108.8 246.0,108.4 247.5,108.0 249.0,107.7 250.5,107.3 252.0,106.9 253.5,106.6 255.0,106.2 256.5,105.8 258.0,105.5 259.5,105.1 261.0,104.8 262.5,104.4 264.0,104.1 265.5,103.7 267.0,103.4 268.5,103.1 270.0,102.7 271.5,102.4 273.0,102.1 274.5,101.7 276.0,101.4 277.5,101.1 279.0,100.8 280.5,100.5 282.0,100.2 283.5,99.9 285.0,99.6 286.5,99.3 288.0,99.0 289.5,98.7 291.0,98.4 292.5,98.1 294.0,97.8 295.5,97.5 297.0,97.2 298.5,96.9 300.0,96.7 301.5,96.4 303.0,96.1 304.5,95.8 306.0,95.6 307.5,95.3 309.0,95.0 310.5,94.8 312.0,94.5 313.5,94.3 315.0,94.0 316.5,93.7 318.0,93.5 319.5,93.2 321.0,93.0 322.5,92.7 324.0,92.5 325.5,92.3 327.0,92.0 328.5,91.8 330.0,91.5 331.5,91.3 333.0,91.1 334.5,90.8 336.0,90.6 337.5,90.4 339.0,90.2 340.5,89.9 342.0,89.7 343.5,89.5 345.0,89.3 346.5,89.0 348.0,88.8 349.5,88.6 351.0,88.4 352.5,88.2 354.0,88.0 355.5,87.8 357.0,87.6 358.5,87.3 360.0,87.1 360.0,110.0\" fill=\"#93c5fd\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"110.0\" x2=\"408.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"414.0,110.0 407.0,112.8 407.0,107.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"250.0\" x2=\"60.0\" y2=\"11.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,6.0 62.8,13.0 57.2,13.0\" fill=\"#1e293b\"/><text x=\"424.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"48.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"56.0\" y1=\"230.0\" x2=\"64.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"56.0\" y1=\"30.0\" x2=\"64.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"60.0,230.0 61.1,228.2 62.2,226.3 63.4,224.6 64.5,222.8 65.6,221.1 66.7,219.4 67.8,217.7 69.0,216.1 70.1,214.5 71.2,212.9 72.3,211.4 73.4,209.9 74.6,208.4 75.7,206.9 76.8,205.4 77.9,204.0 79.0,202.6 80.2,201.2 81.3,199.9 82.4,198.5 83.5,197.2 84.6,195.9 85.8,194.7 86.9,193.4 88.0,192.2 89.1,190.9 90.2,189.7 91.4,188.6 92.5,187.4 93.6,186.2 94.7,185.1 95.8,184.0 97.0,182.9 98.1,181.8 99.2,180.8 100.3,179.7 101.4,178.7 102.6,177.6 103.7,176.6 104.8,175.6 105.9,174.6 107.0,173.7 108.2,172.7 109.3,171.8 110.4,170.8 111.5,169.9 112.6,169.0 113.8,168.1 114.9,167.2 116.0,166.4 117.1,165.5 118.2,164.6 119.4,163.8 120.5,163.0 121.6,162.2 122.7,161.3 123.8,160.5 125.0,159.8 126.1,159.0 127.2,158.2 128.3,157.4 129.4,156.7 130.6,155.9 131.7,155.2 132.8,154.5 133.9,153.8 135.0,153.1 136.2,152.3 137.3,151.7 138.4,151.0 139.5,150.3 140.6,149.6 141.8,149.0 142.9,148.3 144.0,147.6 145.1,147.0 146.2,146.4 147.4,145.7 148.5,145.1 149.6,144.5 150.7,143.9 151.8,143.3 153.0,142.7 154.1,142.1 155.2,141.5 156.3,140.9 157.4,140.4 158.6,139.8 159.7,139.2 160.8,138.7 161.9,138.1 163.0,137.6 164.2,137.1 165.3,136.5 166.4,136.0 167.5,135.5 168.6,135.0 169.8,134.5 170.9,134.0 172.0,133.4 173.1,133.0 174.2,132.5 175.4,132.0 176.5,131.5 177.6,131.0 178.7,130.5 179.8,130.1 181.0,129.6 182.1,129.1 183.2,128.7 184.3,128.2 185.4,127.8 186.6,127.3 187.7,126.9 188.8,126.5 189.9,126.0 191.0,125.6 192.2,125.2 193.3,124.8 194.4,124.3 195.5,123.9 196.6,123.5 197.8,123.1 198.9,122.7 200.0,122.3 201.1,121.9 202.2,121.5 203.4,121.1 204.5,120.7 205.6,120.4 206.7,120.0 207.8,119.6 209.0,119.2 210.1,118.9 211.2,118.5 212.3,118.1 213.4,117.8 214.6,117.4 215.7,117.1 216.8,116.7 217.9,116.4 219.0,116.0 220.2,115.7 221.3,115.3 222.4,115.0 223.5,114.7 224.6,114.3 225.8,114.0 226.9,113.7 228.0,113.3 229.1,113.0 230.2,112.7 231.4,112.4 232.5,112.1 233.6,111.7 234.7,111.4 235.8,111.1 237.0,110.8 238.1,110.5 239.2,110.2 240.3,109.9 241.4,109.6 242.6,109.3 243.7,109.0 244.8,108.7 245.9,108.5 247.0,108.2 248.2,107.9 249.3,107.6 250.4,107.3 251.5,107.0 252.6,106.8 253.8,106.5 254.9,106.2 256.0,105.9 257.1,105.7 258.2,105.4 259.4,105.2 260.5,104.9 261.6,104.6 262.7,104.4 263.8,104.1 265.0,103.9 266.1,103.6 267.2,103.3 268.3,103.1 269.4,102.9 270.6,102.6 271.7,102.4 272.8,102.1 273.9,101.9 275.0,101.6 276.2,101.4 277.3,101.2 278.4,100.9 279.5,100.7 280.6,100.5 281.8,100.2 282.9,100.0 284.0,99.8 285.1,99.5 286.2,99.3 287.4,99.1 288.5,98.9 289.6,98.6 290.7,98.4 291.8,98.2 293.0,98.0 294.1,97.8 295.2,97.6 296.3,97.4 297.4,97.1 298.6,96.9 299.7,96.7 300.8,96.5 301.9,96.3 303.0,96.1 304.2,95.9 305.3,95.7 306.4,95.5 307.5,95.3 308.6,95.1 309.8,94.9 310.9,94.7 312.0,94.5 313.1,94.3 314.2,94.1 315.4,93.9 316.5,93.7 317.6,93.6 318.7,93.4 319.8,93.2 321.0,93.0 322.1,92.8 323.2,92.6 324.3,92.4 325.4,92.3 326.6,92.1 327.7,91.9 328.8,91.7 329.9,91.6 331.0,91.4 332.2,91.2 333.3,91.0 334.4,90.9 335.5,90.7 336.6,90.5 337.8,90.3 338.9,90.2 340.0,90.0 341.1,89.8 342.2,89.7 343.4,89.5 344.5,89.3 345.6,89.2 346.7,89.0 347.8,88.8 349.0,88.7 350.1,88.5 351.2,88.4 352.3,88.2 353.4,88.0 354.6,87.9 355.7,87.7 356.8,87.6 357.9,87.4 359.0,87.3 360.2,87.1 361.3,87.0 362.4,86.8 363.5,86.7 364.6,86.5 365.8,86.4 366.9,86.2 368.0,86.1 369.1,85.9 370.2,85.8 371.4,85.6 372.5,85.5 373.6,85.4 374.7,85.2 375.8,85.1 377.0,84.9 378.1,84.8 379.2,84.6 380.3,84.5 381.4,84.4 382.6,84.2 383.7,84.1 384.8,84.0 385.9,83.8 387.0,83.7 388.2,83.6 389.3,83.4 390.4,83.3 391.5,83.2 392.6,83.0 393.8,82.9 394.9,82.8 396.0,82.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"396.0\" y2=\"30.0\" stroke=\"#7c3aed\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"360.0\" y1=\"110.0\" x2=\"360.0\" y2=\"87.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"360.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Second part (blue).",
+                  "work": "\\(\\int_3^5v\\,dt=4-10\\ln\\dfrac{7}{5}>0\\)"
+                },
+                {
+                  "explain": "Add the sizes.",
+                  "work": "\\(\\left(10\\ln\\dfrac{5}{2}-6\\right)+\\left(4-10\\ln\\dfrac{7}{5}\\right)=10\\ln\\dfrac{25}{14}-2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B and C are the displacement or its negative, not the distance; D has the wrong sign on 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance travelled",
+                  "note": "Split at the turning time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "32d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10\\ln\\left(\\dfrac{25}{14}\\right)-2\\) m",
+                "\\(10-10\\ln\\left(\\dfrac{7}{2}\\right)\\) m",
+                "\\(10\\ln\\left(\\dfrac{7}{2}\\right)-10\\) m",
+                "\\(10\\ln\\left(\\dfrac{25}{14}\\right)+2\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7631,6 +7842,117 @@
             "school": "Sydney Boys High School",
             "grade": "12",
             "number": "32",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneygirls2020-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The world population was approximately 6.04 billion at the beginning of 2000. It has been estimated that the population is growing exponentially at the rate of 0.016 per year. The world population \\(P\\) is modelled by the equation \\(P=P_0e^{kt}\\), where \\(k\\) and \\(P_0\\) are constants and \\(t\\) is the amount of time (in years) since the beginning of 2000.",
+          "parts": [
+            {
+              "id": "sydneygirls2020-adv-q24a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Estimate the world population at the end of 2030.",
+              "hint": "Count the years from the beginning of 2000 to the end of 2030.",
+              "steps": [
+                {
+                  "explain": "Constants.",
+                  "work": "\\(P_0=6.04,\\qquad k=0.016\\)"
+                },
+                {
+                  "explain": "The end of 2030 is 31 years later.",
+                  "work": "\\(t=31\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(P=6.04e^{0.016\\times31}\\approx9.92\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "9.76 uses \\(t=30\\); 9.04 is linear growth; 10.08 uses \\(t=32\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "end of 2030",
+                  "note": "\\(t=31\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "options": [
+                "About \\(9.92\\) billion",
+                "About \\(9.76\\) billion",
+                "About \\(9.04\\) billion",
+                "About \\(10.08\\) billion"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) After how many years will the population be double the population in 2000?",
+              "hint": "Set P equal to twice the starting value.",
+              "steps": [
+                {
+                  "explain": "Double.",
+                  "work": "\\(2P_0=P_0e^{0.016t}\\)"
+                },
+                {
+                  "explain": "Divide by \\(P_0\\).",
+                  "work": "\\(e^{0.016t}=2\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(t=\\dfrac{\\ln2}{0.016}\\approx43.32\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "62.5 is linear doubling; the others use the logarithm wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "double",
+                  "note": "\\(P=2P_0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "About \\(43.32\\) years",
+                "About \\(62.50\\) years",
+                "About \\(125\\) years",
+                "About \\(18.81\\) years"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "24",
             "origin": "teacher"
           }
         }
