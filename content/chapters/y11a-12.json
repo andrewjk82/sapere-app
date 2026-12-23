@@ -11830,6 +11830,156 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2021-adv-q20",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Six red balls and four green balls are placed in a hat. One ball is selected and is not replaced back into the hat. A second ball is then selected.",
+          "parts": [
+            {
+              "id": "glenwood2021-adv-q20a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Draw a tree diagram to show the possible outcomes. Include the probability on each branch.",
+              "hint": "The second totals are out of 9.",
+              "steps": [
+                {
+                  "explain": "First selection.",
+                  "work": "\\(P(R)=\\dfrac{6}{10},\\ P(G)=\\dfrac{4}{10}\\)"
+                },
+                {
+                  "explain": "Second selection has 9 balls.",
+                  "work": "\\(\\dfrac{5}{9},\\ \\dfrac{4}{9},\\ \\dfrac{6}{9},\\ \\dfrac{3}{9}\\)"
+                },
+                {
+                  "explain": "Draw.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"135.0\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"135.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/10</text><text x=\"70.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/10</text><text x=\"150.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"150.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><line x1=\"164.0\" y1=\"50.0\" x2=\"286.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5/9</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"164.0\" y1=\"50.0\" x2=\"286.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"78.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/9</text><text x=\"300.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><line x1=\"164.0\" y1=\"150.0\" x2=\"286.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"128.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/9</text><text x=\"300.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"164.0\" y1=\"150.0\" x2=\"286.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"178.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/9</text><text x=\"300.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Include the probability",
+                  "note": "No replacement, so totals change."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "answer": "First branches 6/10 and 4/10; second branches 5/9, 4/9 after red and 6/9, 3/9 after green.",
+              "manual": true
+            },
+            {
+              "id": "glenwood2021-adv-q20b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the probability that a red and green ball is selected.",
+              "hint": "Two orders are possible.",
+              "steps": [
+                {
+                  "explain": "Red-green and green-red (red branches).",
+                  "work": "\\(\\dfrac{6}{10}\\times\\dfrac{4}{9}+\\dfrac{4}{10}\\times\\dfrac{6}{9}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"135.0\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"135.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/10</text><text x=\"70.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/10</text><text x=\"150.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"150.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><line x1=\"164.0\" y1=\"50.0\" x2=\"286.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5/9</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"164.0\" y1=\"50.0\" x2=\"286.0\" y2=\"75.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"78.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/9</text><text x=\"300.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><line x1=\"164.0\" y1=\"150.0\" x2=\"286.0\" y2=\"125.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"128.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/9</text><text x=\"300.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"164.0\" y1=\"150.0\" x2=\"286.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"178.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/9</text><text x=\"300.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Total.",
+                  "work": "\\(\\dfrac{8}{15}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "One choice counts one order only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "red and green",
+                  "note": "Either order."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{8}{15}\\)",
+                "\\(\\dfrac{4}{15}\\)",
+                "\\(\\dfrac{12}{25}\\)",
+                "\\(\\dfrac{2}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-adv-q20c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) Find the probability that at least one red ball is selected.",
+              "hint": "Use the complement.",
+              "steps": [
+                {
+                  "explain": "Every path except green-green.",
+                  "work": "\\(1-\\dfrac{4}{10}\\times\\dfrac{3}{9}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"135.0\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"135.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/10</text><text x=\"70.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/10</text><text x=\"150.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"150.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><line x1=\"164.0\" y1=\"50.0\" x2=\"286.0\" y2=\"25.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5/9</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"164.0\" y1=\"50.0\" x2=\"286.0\" y2=\"75.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"78.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/9</text><text x=\"300.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><line x1=\"164.0\" y1=\"150.0\" x2=\"286.0\" y2=\"125.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"128.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/9</text><text x=\"300.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"164.0\" y1=\"150.0\" x2=\"286.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"178.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/9</text><text x=\"300.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Value.",
+                  "work": "\\(\\dfrac{13}{15}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The smallest choice is the chance of two greens."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{13}{15}\\)",
+                "\\(\\dfrac{2}{15}\\)",
+                "\\(\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{3}{5}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },

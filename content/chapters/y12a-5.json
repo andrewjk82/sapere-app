@@ -17849,6 +17849,49 @@
             "\\(\\dfrac{1}{4}\\ln6\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q22",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x-3}{x^2-6x+5}\\,dx\\).",
+          "hint": "Compare the top with the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Derivative of the bottom.",
+              "work": "\\(2x-6=2(x-3)\\)"
+            },
+            {
+              "explain": "So halve.",
+              "work": "\\(\\dfrac{1}{2}\\ln|x^2-6x+5|+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the wrong constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "\\(\\int\\dfrac{f'}{f}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln|x^2-6x+5|+C\\)",
+            "\\(\\ln|x^2-6x+5|+C\\)",
+            "\\(2\\ln|x^2-6x+5|+C\\)",
+            "\\(\\dfrac{1}{2}\\ln|x-3|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

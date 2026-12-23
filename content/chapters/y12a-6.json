@@ -6561,6 +6561,92 @@
             "\\(y=3\\cos\\left(x+\\dfrac{\\pi}{4}\\right)+2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which interval gives the range of the function \\(y=6\\sin x-10\\)?",
+          "hint": "Sine lies between −1 and 1.",
+          "steps": [
+            {
+              "explain": "Smallest value.",
+              "work": "\\(6(-1)-10=-16\\)"
+            },
+            {
+              "explain": "Largest value.",
+              "work": "\\(6(1)-10=-4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others forget the shift or its sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Amplitude and shift."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([-16,-4]\\)",
+            "\\([6,-10]\\)",
+            "\\([4,16]\\)",
+            "\\([-4,16]\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the amplitude and period for the function \\(f(x)=4\\sin\\left(\\dfrac{x+\\pi}{3}\\right)\\)?",
+          "hint": "Read the coefficient of x.",
+          "steps": [
+            {
+              "explain": "Amplitude.",
+              "work": "\\(4\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(\\dfrac{2\\pi}{\\dfrac{1}{3}}=6\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others swap the numbers or use 3 as the coefficient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "amplitude and period",
+              "note": "\\(\\dfrac{2\\pi}{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "Amplitude 3 and period \\(\\dfrac{\\pi}{2}\\)",
+            "Amplitude 3 and period \\(2\\pi\\)",
+            "Amplitude 4 and period \\(\\dfrac{2\\pi}{3}\\)",
+            "Amplitude 4 and period \\(6\\pi\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -14712,6 +14798,91 @@
             "\\(\\dfrac{e^x(\\cos x-\\sin x)}{\\sin^2x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the equation of the tangent to the curve \\(y=\\sin x\\) at the origin?",
+          "hint": "Gradient is the derivative at 0.",
+          "steps": [
+            {
+              "explain": "Gradient.",
+              "work": "\\(y'=\\cos x,\\ \\cos0=1\\)"
+            },
+            {
+              "explain": "Line through the origin.",
+              "work": "\\(y=x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others are not the tangent line."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Use \\(y'(0)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=x\\)",
+            "\\(y=-x\\)",
+            "\\(y=\\cos x\\)",
+            "\\(y=\\sin x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q15",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\dfrac{1}{y}\\left(\\dfrac{d^2y}{dx^2}\\right)\\div\\dfrac{dy}{dx}=2\\) when \\(y=\\tan x\\).",
+          "hint": "Differentiate twice with the chain rule.",
+          "steps": [
+            {
+              "explain": "First derivative.",
+              "work": "\\(y'=\\sec^2x\\)"
+            },
+            {
+              "explain": "Second derivative.",
+              "work": "\\(y''=2\\sec x\\cdot\\sec x\\tan x=2\\sec^2x\\tan x\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{1}{\\tan x}\\times2\\sec^2x\\tan x\\div\\sec^2x\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(=2\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Work from the left side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "answer": "\\(y'=\\sec^2x\\), \\(y''=2\\sec^2x\\tan x\\), so \\(\\dfrac{y''}{y\\,y'}=2\\).",
+          "manual": true
         }
       ]
     },
@@ -18769,6 +18940,54 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2021-adv-q30",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "By drawing graphs on the number plane, determine how many solutions there are to the equation \\(\\sin x=\\dfrac{3}{4}\\left|\\dfrac{x}{7}\\right|\\) in the domain \\((-\\infty,\\infty)\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 275\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"260.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"260.0\" x2=\"34.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"260.0\" x2=\"48.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"260.0\" x2=\"62.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"76.0\" y1=\"260.0\" x2=\"76.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"260.0\" x2=\"90.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"260.0\" x2=\"104.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"118.0\" y1=\"260.0\" x2=\"118.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"132.0\" y1=\"260.0\" x2=\"132.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"260.0\" x2=\"146.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"260.0\" x2=\"160.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"260.0\" x2=\"174.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"260.0\" x2=\"188.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"260.0\" x2=\"202.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"260.0\" x2=\"216.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"260.0\" x2=\"230.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"260.0\" x2=\"244.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"260.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"260.0\" x2=\"272.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"260.0\" x2=\"286.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"260.0\" x2=\"300.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"314.0\" y1=\"260.0\" x2=\"314.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"328.0\" y1=\"260.0\" x2=\"328.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"356.0\" y1=\"260.0\" x2=\"356.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"260.0\" x2=\"370.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"384.0\" y1=\"260.0\" x2=\"384.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"398.0\" y1=\"260.0\" x2=\"398.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"412.0\" y1=\"260.0\" x2=\"412.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"426.0\" y1=\"260.0\" x2=\"426.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"440.0\" y1=\"260.0\" x2=\"440.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"440.0\" y2=\"260.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"230.0\" x2=\"440.0\" y2=\"230.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"440.0\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"440.0\" y2=\"170.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"440.0\" y2=\"140.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"110.0\" x2=\"440.0\" y2=\"110.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"440.0\" y2=\"80.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"50.0\" x2=\"440.0\" y2=\"50.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"440.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"13.0\" y1=\"140.0\" x2=\"444.8\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"451.2,140.0 443.2,143.2 443.2,136.8\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"266.0\" x2=\"230.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,8.0 233.2,16.0 226.8,16.0\" fill=\"#1e293b\"/><text x=\"90.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"160.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"300.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"219.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"219.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"457.2\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"243.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "Draw both graphs and count crossings.",
+          "steps": [
+            {
+              "explain": "Draw the sine curve.",
+              "work": "\\(y=\\sin x\\)"
+            },
+            {
+              "explain": "The other graph is a V with gentle arms.",
+              "work": "\\(y=\\dfrac{3|x|}{28}\\)"
+            },
+            {
+              "explain": "The arms pass height 1 when the size of x is about 9.3, so there are no crossings further out.",
+              "work": "\\(|x|=\\dfrac{28}{3}\\)"
+            },
+            {
+              "explain": "Count the crossings (green).",
+              "work": "\\(6\\text{ solutions}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 275\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"260.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"260.0\" x2=\"34.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"260.0\" x2=\"48.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"260.0\" x2=\"62.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"76.0\" y1=\"260.0\" x2=\"76.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"260.0\" x2=\"90.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"260.0\" x2=\"104.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"118.0\" y1=\"260.0\" x2=\"118.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"132.0\" y1=\"260.0\" x2=\"132.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"260.0\" x2=\"146.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"260.0\" x2=\"160.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"260.0\" x2=\"174.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"260.0\" x2=\"188.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"260.0\" x2=\"202.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"260.0\" x2=\"216.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"260.0\" x2=\"230.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"260.0\" x2=\"244.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"260.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"260.0\" x2=\"272.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"260.0\" x2=\"286.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"260.0\" x2=\"300.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"314.0\" y1=\"260.0\" x2=\"314.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"328.0\" y1=\"260.0\" x2=\"328.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"356.0\" y1=\"260.0\" x2=\"356.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"260.0\" x2=\"370.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"384.0\" y1=\"260.0\" x2=\"384.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"398.0\" y1=\"260.0\" x2=\"398.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"412.0\" y1=\"260.0\" x2=\"412.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"426.0\" y1=\"260.0\" x2=\"426.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"440.0\" y1=\"260.0\" x2=\"440.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"440.0\" y2=\"260.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"230.0\" x2=\"440.0\" y2=\"230.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"440.0\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"440.0\" y2=\"170.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"440.0\" y2=\"140.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"110.0\" x2=\"440.0\" y2=\"110.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"440.0\" y2=\"80.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"50.0\" x2=\"440.0\" y2=\"50.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"440.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"13.0\" y1=\"140.0\" x2=\"444.8\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"451.2,140.0 443.2,143.2 443.2,136.8\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"266.0\" x2=\"230.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,8.0 233.2,16.0 226.8,16.0\" fill=\"#1e293b\"/><polyline points=\"20.0,179.0 21.4,183.4 22.8,187.3 24.2,190.7 25.6,193.7 27.0,196.1 28.4,197.9 29.8,199.2 31.2,199.9 32.6,200.0 34.0,199.4 35.4,198.3 36.8,196.6 38.2,194.4 39.6,191.5 41.0,188.2 42.4,184.4 43.8,180.2 45.2,175.5 46.6,170.5 48.0,165.2 49.4,159.6 50.8,153.9 52.2,148.0 53.6,142.0 55.0,136.0 56.4,130.1 57.8,124.2 59.2,118.5 60.6,113.0 62.0,107.8 63.4,102.9 64.8,98.4 66.2,94.3 67.6,90.6 69.0,87.5 70.4,84.8 71.8,82.8 73.2,81.2 74.6,80.3 76.0,80.0 77.4,80.3 78.8,81.1 80.2,82.6 81.6,84.6 83.0,87.2 84.4,90.3 85.8,93.9 87.2,98.0 88.6,102.5 90.0,107.4 91.4,112.5 92.8,118.0 94.2,123.7 95.6,129.5 97.0,135.5 98.4,141.5 99.8,147.5 101.2,153.4 102.6,159.1 104.0,164.7 105.4,170.1 106.8,175.1 108.2,179.8 109.6,184.1 111.0,187.9 112.4,191.3 113.8,194.1 115.2,196.4 116.6,198.2 118.0,199.4 119.4,199.9 120.8,199.9 122.2,199.3 123.6,198.1 125.0,196.3 126.4,193.9 127.8,191.0 129.2,187.6 130.6,183.7 132.0,179.4 133.4,174.7 134.8,169.6 136.2,164.3 137.6,158.7 139.0,152.9 140.4,147.0 141.8,141.0 143.2,135.0 144.6,129.1 146.0,123.2 147.4,117.6 148.8,112.1 150.2,107.0 151.6,102.1 153.0,97.7 154.4,93.6 155.8,90.1 157.2,87.0 158.6,84.5 160.0,82.5 161.4,81.1 162.8,80.2 164.2,80.0 165.6,80.4 167.0,81.3 168.4,82.9 169.8,85.0 171.2,87.7 172.6,90.9 174.0,94.6 175.4,98.7 176.8,103.3 178.2,108.2 179.6,113.4 181.0,119.0 182.4,124.7 183.8,130.5 185.2,136.5 186.6,142.5 188.0,148.5 189.4,154.4 190.8,160.1 192.2,165.6 193.6,170.9 195.0,175.9 196.4,180.5 197.8,184.7 199.2,188.5 200.6,191.8 202.0,194.6 203.4,196.8 204.8,198.4 206.2,199.5 207.6,200.0 209.0,199.8 210.4,199.1 211.8,197.8 213.2,195.9 214.6,193.5 216.0,190.5 217.4,187.0 218.8,183.0 220.2,178.7 221.6,173.9 223.0,168.8 224.4,163.4 225.8,157.7 227.2,151.9 228.6,146.0 230.0,140.0 231.4,134.0 232.8,128.1 234.2,122.3 235.6,116.6 237.0,111.2 238.4,106.1 239.8,101.3 241.2,97.0 242.6,93.0 244.0,89.5 245.4,86.5 246.8,84.1 248.2,82.2 249.6,80.9 251.0,80.2 252.4,80.0 253.8,80.5 255.2,81.6 256.6,83.2 258.0,85.4 259.4,88.2 260.8,91.5 262.2,95.3 263.6,99.5 265.0,104.1 266.4,109.1 267.8,114.4 269.2,119.9 270.6,125.6 272.0,131.5 273.4,137.5 274.8,143.5 276.2,149.5 277.6,155.3 279.0,161.0 280.4,166.6 281.8,171.8 283.2,176.7 284.6,181.3 286.0,185.4 287.4,189.1 288.8,192.3 290.2,195.0 291.6,197.1 293.0,198.7 294.4,199.6 295.8,200.0 297.2,199.8 298.6,198.9 300.0,197.5 301.4,195.5 302.8,193.0 304.2,189.9 305.6,186.4 307.0,182.3 308.4,177.9 309.8,173.0 311.2,167.9 312.6,162.4 314.0,156.8 315.4,150.9 316.8,145.0 318.2,139.0 319.6,133.0 321.0,127.1 322.4,121.3 323.8,115.7 325.2,110.4 326.6,105.3 328.0,100.6 329.4,96.3 330.8,92.4 332.2,89.0 333.6,86.1 335.0,83.7 336.4,81.9 337.8,80.7 339.2,80.1 340.6,80.1 342.0,80.6 343.4,81.8 344.8,83.6 346.2,85.9 347.6,88.7 349.0,92.1 350.4,95.9 351.8,100.2 353.2,104.9 354.6,109.9 356.0,115.3 357.4,120.9 358.8,126.6 360.2,132.5 361.6,138.5 363.0,144.5 364.4,150.5 365.8,156.3 367.2,162.0 368.6,167.5 370.0,172.6 371.4,177.5 372.8,182.0 374.2,186.1 375.6,189.7 377.0,192.8 378.4,195.4 379.8,197.4 381.2,198.9 382.6,199.7 384.0,200.0 385.4,199.7 386.8,198.8 388.2,197.2 389.6,195.2 391.0,192.5 392.4,189.4 393.8,185.7 395.2,181.6 396.6,177.1 398.0,172.2 399.4,167.0 400.8,161.5 402.2,155.8 403.6,149.9 405.0,144.0 406.4,138.0 407.8,132.0 409.2,126.1 410.6,120.4 412.0,114.8 413.4,109.5 414.8,104.5 416.2,99.8 417.6,95.6 419.0,91.8 420.4,88.5 421.8,85.6 423.2,83.4 424.6,81.7 426.0,80.6 427.4,80.0 428.8,80.1 430.2,80.8 431.6,82.1 433.0,83.9 434.4,86.3 435.8,89.3 437.2,92.7 438.6,96.6 440.0,101.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"140.0\" x2=\"440.0\" y2=\"43.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"140.0\" x2=\"20.0\" y2=\"43.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"230.0\" cy=\"140.0\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"151.1\" cy=\"103.8\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"180.6\" cy=\"117.3\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"269.7\" cy=\"121.8\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"330.2\" cy=\"94.0\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"346.5\" cy=\"86.5\" r=\"4\" fill=\"#16a34a\"/><text x=\"405.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line</text><text x=\"104.0\" y=\"227.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sine curve</text><text x=\"90.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10</text><text x=\"160.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><text x=\"300.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"219.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"219.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"457.2\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"243.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how many solutions",
+              "note": "Include \\(x=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          },
+          "answer": "Six solutions.",
+          "manual": true
         }
       ]
     },
@@ -24411,6 +24630,100 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2021-adv-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{4\\sin\\left(\\dfrac{5x}{3}\\right)}{7}\\,dx\\).",
+          "hint": "Divide by the inside coefficient.",
+          "steps": [
+            {
+              "explain": "Take out the constant.",
+              "work": "\\(\\dfrac{4}{7}\\int\\sin\\dfrac{5x}{3}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{4}{7}\\times\\left(-\\dfrac{3}{5}\\cos\\dfrac{5x}{3}\\right)+C\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-\\dfrac{12}{35}\\cos\\dfrac{5x}{3}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have sign or coefficient slips."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{12}{35}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)",
+            "\\(\\dfrac{12}{35}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)",
+            "\\(-\\dfrac{20}{21}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)",
+            "\\(-\\dfrac{4}{7}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q33",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By first differentiating \\(\\ln(\\cos x)\\), find \\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\tan x\\,dx\\).",
+          "hint": "The derivative is the negative of what you want.",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(\\dfrac{d}{dx}\\ln\\cos x=-\\tan x\\)"
+            },
+            {
+              "explain": "So integrate.",
+              "work": "\\(\\left[-\\ln\\cos x\\right]_0^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(-\\ln\\dfrac{1}{2}=\\ln2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The area under a positive curve is positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By first differentiating",
+              "note": "Reverse it."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(-\\ln2\\)",
+            "\\(\\ln\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\sqrt3\\)"
+          ],
+          "answer": 0
         }
       ]
     },

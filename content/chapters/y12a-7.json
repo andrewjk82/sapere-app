@@ -5412,6 +5412,199 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2021-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves such that its velocity at a given time is given by: \\(v(t)=8-16\\sin t\\).",
+          "parts": [
+            {
+              "id": "glenwood2021-adv-q21a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) What is the initial acceleration of the particle?",
+              "hint": "Differentiate, then put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(a=-16\\cos t\\)"
+                },
+                {
+                  "explain": "At zero.",
+                  "work": "\\(-16\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "8 is the initial velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial acceleration",
+                  "note": "\\(a=v'(0)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "−16",
+                "8",
+                "16",
+                "0"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-adv-q21b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find when the particle first comes to rest.",
+              "hint": "At rest means zero velocity.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\sin t=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "First positive time.",
+                  "work": "\\(t=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are later or wrong angles."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first comes to rest",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{\\pi}{6}\\)",
+                "\\(t=\\dfrac{\\pi}{3}\\)",
+                "\\(t=\\dfrac{\\pi}{2}\\)",
+                "\\(t=\\dfrac{5\\pi}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-adv-q21c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) Given that the particle is initially at the origin, find an equation for the displacement, \\(x(t)\\).",
+              "hint": "Integrate and use the start.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=8t+16\\cos t+C\\)"
+                },
+                {
+                  "explain": "Start at zero.",
+                  "work": "\\(C=-16\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others fail the start or the sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially at the origin",
+                  "note": "\\(x(0)=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "21c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=8t+16\\cos t-16\\)",
+                "\\(x=8t+16\\cos t\\)",
+                "\\(x=8t-16\\cos t+16\\)",
+                "\\(x=-16\\cos t\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-adv-q21d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(d) Find the distance travelled between the first two times when the particle is at rest.",
+              "hint": "Subtract the two positions.",
+              "steps": [
+                {
+                  "explain": "Rest times.",
+                  "work": "\\(t=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Positions.",
+                  "work": "\\(x\\left(\\dfrac{\\pi}{6}\\right)=\\dfrac{4\\pi}{3}+8\\sqrt3-16,\\ x\\left(\\dfrac{5\\pi}{6}\\right)=\\dfrac{20\\pi}{3}-8\\sqrt3-16\\)"
+                },
+                {
+                  "explain": "Size of the change.",
+                  "work": "\\(16\\sqrt3-\\dfrac{16\\pi}{3}\\approx10.96\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The velocity keeps one sign between these times, so the distance is the change in position."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance travelled",
+                  "note": "Between stops."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "21d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(16\\sqrt3-\\dfrac{16\\pi}{3}\\) m",
+                "\\(16\\sqrt3+\\dfrac{16\\pi}{3}\\) m",
+                "\\(8\\sqrt3-\\dfrac{8\\pi}{3}\\) m",
+                "\\(\\dfrac{16\\pi}{3}\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11915,6 +12108,109 @@
             "school": "Girraween High School",
             "grade": "12",
             "number": "16b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2021-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The concentration of a pesticide in the soil is modelled by the equation given by \\(P=P_0e^{-kt}\\), where \\(P_0\\) and \\(k\\) are constants, and \\(t\\) is the number of days after the application of the pesticide.",
+          "parts": [
+            {
+              "id": "glenwood2021-adv-q17a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Once in the soil, the half-life of the pesticide is the time taken for its concentration to be reduced to one half of its initial value. If the half-life of the pesticide is 25 days, find the value of \\(k\\). Answer correct to 2 significant figures.",
+              "hint": "Set P equal to half of the start.",
+              "steps": [
+                {
+                  "explain": "Half at 25 days.",
+                  "work": "\\(\\dfrac{1}{2}=e^{-25k}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=\\dfrac{\\ln2}{25}=0.028\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "k is positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "half-life",
+                  "note": "\\(P=0.5P_0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.028",
+                "0.040",
+                "0.012",
+                "−0.028"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-adv-q17b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) What is the percentage decrease in concentration of the pesticide after 80 days? Answer to the nearest whole number.",
+              "hint": "Find what remains first.",
+              "steps": [
+                {
+                  "explain": "Fraction left.",
+                  "work": "\\(e^{-80k}=0.11\\)"
+                },
+                {
+                  "explain": "Decrease.",
+                  "work": "\\(1-0.11=89\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "11% is what remains."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "percentage decrease",
+                  "note": "Subtract from 100%."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "89%",
+                "11%",
+                "80%",
+                "96%"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "17",
             "origin": "teacher"
           }
         }

@@ -7337,6 +7337,49 @@
             "\\(1000x^3\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "glenwood2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(\\log_ab=3.75\\) and \\(\\log_ac=0.25\\). Find \\(\\log_a(bc)^2\\).",
+          "hint": "Use the product and power laws.",
+          "steps": [
+            {
+              "explain": "Power law.",
+              "work": "\\(2(\\log_ab+\\log_ac)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2(4)=8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "0.9375 multiplies the logs; 0.879 squares the product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Log laws."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.9375",
+            "3.5",
+            "8",
+            "0.879"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -9969,6 +10012,57 @@
             "\\(x=3\\) or \\(x=-2\\)",
             "\\(x=2\\)",
             "\\(x=6\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(2\\log_2(x)-\\log_2(x+3)=2\\).",
+          "hint": "Combine into one logarithm.",
+          "steps": [
+            {
+              "explain": "Combine.",
+              "work": "\\(\\log_2\\dfrac{x^2}{x+3}=2\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(x^2=4x+12\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-6)(x+2)=0\\)"
+            },
+            {
+              "explain": "x must be positive.",
+              "work": "\\(x=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "−2 makes the first log undefined."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=6\\)",
+            "\\(x=6\\) or \\(x=-2\\)",
+            "\\(x=4\\)",
+            "\\(x=3\\)"
           ],
           "answer": 0
         }

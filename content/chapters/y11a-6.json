@@ -22574,6 +22574,44 @@
           },
           "answer": "\\(\\cos x\\cot x-\\text{cosec}\\,x=\\dfrac{\\cos^2x-1}{\\sin x}=-\\sin x\\), so the left side is \\(1\\).",
           "manual": true
+        },
+        {
+          "id": "glenwood2021-adv-q27",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\sin x+1+\\cos x\\cot x-\\operatorname{cosec}x=1\\)",
+          "hint": "Write everything with sine and cosine.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\sin x+1+\\dfrac{\\cos^2x}{\\sin x}-\\dfrac{1}{\\sin x}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{\\sin^2x+\\cos^2x-1}{\\sin x}+1\\)"
+            },
+            {
+              "explain": "Pythagorean identity.",
+              "work": "\\(\\dfrac{0}{\\sin x}+1=1\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Left side to right side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\cos x\\cot x=\\dfrac{\\cos^2x}{\\sin x}\\), so the left side is \\(\\dfrac{\\sin^2x+\\cos^2x-1}{\\sin x}+1=1\\).",
+          "manual": true
         }
       ]
     },
@@ -35141,6 +35179,117 @@
             "school": "Girraween High School",
             "grade": "12",
             "number": "13b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2021-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(ABC\\) is a triangle where \\(AC=CB\\), \\(\\angle ABC=65^\\circ\\) and the area of the triangle is 70 cm\\(^2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 170\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,150.0 330.0,150.0 190.0,70.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"124.5\" y1=\"117.8\" x2=\"115.5\" y2=\"102.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"255.5\" y1=\"117.8\" x2=\"264.5\" y2=\"102.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"288.0,150.0 288.0,148.2 288.2,146.4 288.4,144.6 288.6,142.8 289.0,141.0 289.4,139.2 289.9,137.5 290.5,135.8 291.1,134.1 291.9,132.4 292.7,130.8 293.5,129.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><text x=\"36.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"344.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"190.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"330.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "glenwood2021-adv-q16a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(AC=\\sqrt{\\dfrac{140}{\\sin50^\\circ}}\\).",
+              "hint": "Find the angle at C.",
+              "steps": [
+                {
+                  "explain": "Base angles are equal (red sides).",
+                  "work": "\\(\\angle C=180^\\circ-2(65^\\circ)=50^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 170\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,150.0 330.0,150.0 190.0,70.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"190.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"70.0\" x2=\"330.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"124.5\" y1=\"117.8\" x2=\"115.5\" y2=\"102.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"255.5\" y1=\"117.8\" x2=\"264.5\" y2=\"102.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"288.0,150.0 288.0,148.2 288.2,146.4 288.4,144.6 288.6,142.8 289.0,141.0 289.4,139.2 289.9,137.5 290.5,135.8 291.1,134.1 291.9,132.4 292.7,130.8 293.5,129.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><text x=\"36.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"344.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"190.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"330.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Area formula.",
+                  "work": "\\(\\dfrac{1}{2}AC^2\\sin50^\\circ=70\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(AC=\\sqrt{\\dfrac{140}{\\sin50^\\circ}}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use \\(\\dfrac12ab\\sin C\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\angle C=50^\\circ\\) and \\(\\dfrac12AC^2\\sin50^\\circ=70\\).",
+              "manual": true
+            },
+            {
+              "id": "glenwood2021-adv-q16b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the perimeter of triangle \\(ABC\\), correct to 1 decimal place.",
+              "hint": "Find AB from the isosceles triangle.",
+              "steps": [
+                {
+                  "explain": "AC.",
+                  "work": "\\(AC=13.52\\)"
+                },
+                {
+                  "explain": "Base (blue) is twice half the base.",
+                  "work": "\\(AB=2(13.52)\\cos65^\\circ=11.43\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 170\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,150.0 330.0,150.0 190.0,70.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"330.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"190.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"70.0\" x2=\"330.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"124.5\" y1=\"117.8\" x2=\"115.5\" y2=\"102.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"255.5\" y1=\"117.8\" x2=\"264.5\" y2=\"102.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"288.0,150.0 288.0,148.2 288.2,146.4 288.4,144.6 288.6,142.8 289.0,141.0 289.4,139.2 289.9,137.5 290.5,135.8 291.1,134.1 291.9,132.4 292.7,130.8 293.5,129.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"141.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text><text x=\"36.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"344.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"190.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"330.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add the three sides.",
+                  "work": "\\(2(13.52)+11.43=38.5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "27.0 leaves out the base."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perimeter",
+                  "note": "All three sides."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "38.5 cm",
+                "27.0 cm",
+                "33.9 cm",
+                "40.6 cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "16",
             "origin": "teacher"
           }
         }

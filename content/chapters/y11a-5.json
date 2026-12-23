@@ -29233,6 +29233,100 @@
             "\\(-y=(x-2)^2+4(x-2)+7\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "glenwood2021-adv-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The point \\(P(8,-3)\\) lies on the graph of \\(y=f(x)\\). Find the coordinates of the image of \\(P\\) if the function is transformed to: \\(y=-2f(x+7)+5\\).",
+          "hint": "Change x and y separately.",
+          "steps": [
+            {
+              "explain": "The input of f must still be 8.",
+              "work": "\\(x+7=8\\Rightarrow x=1\\)"
+            },
+            {
+              "explain": "Apply the outside changes to the output.",
+              "work": "\\(y=-2(-3)+5=11\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "15 moves the point the wrong way; −1 loses the sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "image",
+              "note": "Inside changes x, outside changes y."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((1,11)\\)",
+            "\\((1,-1)\\)",
+            "\\((15,11)\\)",
+            "\\((15,-1)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "glenwood2021-adv-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\sqrt{x}\\) undergoes the following transformation:\n• Translation 3 units right\n• Dilation horizontally by a factor of \\(\\dfrac{1}{2}\\)\n• Translation 1 unit down\n• Dilation vertically by a factor of 4\nFind the rule of the resulting graph.",
+          "hint": "Apply the steps in the order given.",
+          "steps": [
+            {
+              "explain": "Right 3.",
+              "work": "\\(y=\\sqrt{x-3}\\)"
+            },
+            {
+              "explain": "Horizontal factor one half: replace x with 2x.",
+              "work": "\\(y=\\sqrt{2x-3}\\)"
+            },
+            {
+              "explain": "Down 1.",
+              "work": "\\(y=\\sqrt{2x-3}-1\\)"
+            },
+            {
+              "explain": "Vertical factor 4.",
+              "work": "\\(y=4\\sqrt{2x-3}-4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others change the order or the direction of the dilation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "resulting graph",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=4\\sqrt{2x-3}-4\\)",
+            "\\(y=4\\sqrt{2x-6}-4\\)",
+            "\\(y=4\\sqrt{2x-3}-1\\)",
+            "\\(y=4\\sqrt{\\dfrac{x}{2}-3}-4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
