@@ -6885,6 +6885,53 @@
             "\\(x=0,\\ \\dfrac{2\\pi}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bbhs2022-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\cot\\dfrac{4\\pi}{3}\\times\\sin\\dfrac{5\\pi}{4}\\).",
+          "hint": "Find the quadrant and the related angle for each.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{4\\pi}{3}\\) is in quadrant 3 with related angle \\(\\dfrac{\\pi}{3}\\); tan is positive there.",
+              "work": "\\(\\cot\\dfrac{4\\pi}{3}=\\dfrac{1}{\\tan\\dfrac{\\pi}{3}}=\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{5\\pi}{4}\\) is in quadrant 3 with related angle \\(\\dfrac{\\pi}{4}\\); sin is negative there.",
+              "work": "\\(\\sin\\dfrac{5\\pi}{4}=-\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(\\dfrac{1}{\\sqrt3}\\times\\left(-\\dfrac{1}{\\sqrt2}\\right)=-\\dfrac{1}{\\sqrt6}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B loses the negative sign; C uses tan instead of cot; D uses \\(\\sin\\dfrac{\\pi}{3}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Exact values and signs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt6}\\)",
+            "\\(\\dfrac{1}{\\sqrt6}\\)",
+            "\\(-\\sqrt{\\dfrac{3}{2}}\\)",
+            "\\(-\\dfrac{\\sqrt6}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

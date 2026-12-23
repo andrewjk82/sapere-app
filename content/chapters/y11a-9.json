@@ -1844,6 +1844,53 @@
             "marks": 1,
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The average rate of change of the function \\(f(x)=3x^2-2\\sqrt{x+1}\\), between \\(x=0\\) and \\(x=3\\), is",
+          "hint": "It is the gradient of the line joining the two end points.",
+          "steps": [
+            {
+              "explain": "Value at 0.",
+              "work": "\\(f(0)=0-2\\sqrt1=-2\\)"
+            },
+            {
+              "explain": "Value at 3.",
+              "work": "\\(f(3)=27-2\\sqrt4=23\\)"
+            },
+            {
+              "explain": "Change in y over change in x.",
+              "work": "\\(\\dfrac{23-(-2)}{3-0}=\\dfrac{25}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "25 forgets to divide by 3; 8 and 53 over 9 use wrong values."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "average rate of change",
+              "note": "Gradient of the chord."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "8",
+            "25",
+            "\\(\\dfrac{53}{9}\\)",
+            "\\(\\dfrac{25}{3}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -10673,6 +10720,57 @@
             "\\(-x\\sin x+\\cos x\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "bbhs2022-adv-q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate the following function and simplify your answer where necessary. \\(y=\\dfrac{10x-3}{x^2+1}\\)",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(u=10x-3,\\ v=x^2+1,\\ u'=10,\\ v'=2x\\)"
+            },
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{10(x^2+1)-2x(10x-3)}{(x^2+1)^2}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\dfrac{10x^2+10-20x^2+6x}{(x^2+1)^2}\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(\\dfrac{-10x^2+6x+10}{(x^2+1)^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B reverses the order; C divides the derivatives; D adds instead of subtracting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-10x^2+6x+10}{(x^2+1)^2}\\)",
+            "\\(\\dfrac{10x^2-6x-10}{(x^2+1)^2}\\)",
+            "\\(\\dfrac{5}{x}\\)",
+            "\\(\\dfrac{30x^2-6x+10}{(x^2+1)^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

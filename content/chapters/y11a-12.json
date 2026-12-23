@@ -3207,6 +3207,57 @@
             "\\(\\dfrac{3}{14}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "bbhs2022-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A jar of lollies contains 8 strawberry flavoured lollies and 9 apple flavoured lollies. Dianne takes two lollies at random. What is the probability that she takes two of the same flavour?",
+          "hint": "Two strawberries or two apples, without replacement.",
+          "steps": [
+            {
+              "explain": "There are 17 lollies. After one is taken, 16 remain.",
+              "work": "\\(8+9=17\\)"
+            },
+            {
+              "explain": "Both strawberry.",
+              "work": "\\(\\dfrac{8}{17}\\times\\dfrac{7}{16}=\\dfrac{56}{272}\\)"
+            },
+            {
+              "explain": "Both apple.",
+              "work": "\\(\\dfrac{9}{17}\\times\\dfrac{8}{16}=\\dfrac{72}{272}\\)"
+            },
+            {
+              "explain": "Add the two cases.",
+              "work": "\\(\\dfrac{128}{272}=\\dfrac{8}{17}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "9 over 34 is only two apples; one half guesses two equal outcomes."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "same flavour",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{9}{34}\\)",
+            "\\(\\dfrac{8}{17}\\)",
+            "\\(\\dfrac{145}{269}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -15006,6 +15057,53 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In a group of 60 students, 26 students study Mathematics Advanced, 29 students study Biology, and 14 study both. Find the probability that a student studies Biology given that they study Mathematics Advanced.",
+          "hint": "Given that: only look at the Mathematics Advanced students.",
+          "steps": [
+            {
+              "explain": "The condition limits the group to the 26 Mathematics Advanced students.",
+              "work": "\\(n(M)=26\\)"
+            },
+            {
+              "explain": "Of these, 14 also study Biology.",
+              "work": "\\(n(M\\cap B)=14\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(P(B|M)=\\dfrac{14}{26}=\\dfrac{7}{13}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "7 over 30 divides by all 60; the others use the wrong group."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that",
+              "note": "Reduced sample space."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{7}{30}\\)",
+            "\\(\\dfrac{7}{20}\\)",
+            "\\(\\dfrac{7}{13}\\)",
+            "\\(\\dfrac{29}{40}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

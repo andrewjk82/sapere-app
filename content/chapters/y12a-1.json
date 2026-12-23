@@ -19522,6 +19522,57 @@
             "250"
           ],
           "answer": 1
+        },
+        {
+          "id": "bbhs2022-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the 19th term of the given geometric series \\(2-6+18-54+\\ldots\\)",
+          "hint": "Find a and r, then use the nth term formula.",
+          "steps": [
+            {
+              "explain": "First term and ratio.",
+              "work": "\\(a=2,\\quad r=\\dfrac{-6}{2}=-3\\)"
+            },
+            {
+              "explain": "nth term.",
+              "work": "\\(T_n=ar^{n-1}\\)"
+            },
+            {
+              "explain": "Substitute \\(n=19\\).",
+              "work": "\\(T_{19}=2\\times(-3)^{18}\\)"
+            },
+            {
+              "explain": "An even power is positive.",
+              "work": "\\(T_{19}=774840978\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the wrong sign or power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "19th term",
+              "note": "Power is \\(18\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "774840978",
+            "−774840978",
+            "258280326",
+            "2324522934"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -32939,6 +32990,218 @@
             "school": "Barker College",
             "grade": "12",
             "number": "16",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bbhs2022-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the sum of the given arithmetic series. \\(9+16+23+\\ldots+2963\\)",
+          "hint": "First find how many terms there are.",
+          "steps": [
+            {
+              "explain": "First term and difference.",
+              "work": "\\(a=9,\\ d=7\\)"
+            },
+            {
+              "explain": "Set the last term.",
+              "work": "\\(9+(n-1)\\times7=2963\\)"
+            },
+            {
+              "explain": "Solve for n.",
+              "work": "\\(n=423\\)"
+            },
+            {
+              "explain": "Sum formula with first and last terms.",
+              "work": "\\(S=\\dfrac{423}{2}(9+2963)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(S=628578\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use 422 or 424 terms, or forget to halve."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum",
+              "note": "Find \\(n\\) first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "628578",
+            "627092",
+            "1257156",
+            "630064"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bbhs2022-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Leonard and Howard start jobs at the beginning of the same year. Leonard's annual salary in the first year is \\(\\$53000\\) and increases by 3% at the beginning of each subsequent year. Howard's annual salary in the first year is \\(\\$59000\\) and increases by \\(\\$1500\\) at the beginning of each subsequent year.",
+          "parts": [
+            {
+              "id": "bbhs2022-adv-q24a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "a) Show that in the 15\\(^{\\text{th}}\\) year, Leonard's annual salary is higher than Howard's annual salary.",
+              "hint": "One salary is geometric, the other arithmetic.",
+              "steps": [
+                {
+                  "explain": "Leonard is geometric with ratio 1.03.",
+                  "work": "\\(L_{15}=53000\\times1.03^{14}=80167.26\\)"
+                },
+                {
+                  "explain": "Howard is arithmetic with difference 1500.",
+                  "work": "\\(H_{15}=59000+14\\times1500=80000\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(80167.26>80000\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Find both."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "answer": "\\(L_{15}=53000(1.03)^{14}=80167.26>H_{15}=59000+14\\times1500=80000\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) In the first 15 years, how much in total, does Leonard earn?",
+              "hint": "Sum of a geometric series.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(S_{15}=\\dfrac{53000(1.03^{15}-1)}{0.03}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(985742.44\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "1042500 is Howard's total; 905575 is only 14 years."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in total",
+                  "note": "Series sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$985742\\).44",
+                "\\(\\$1042500\\).00",
+                "\\(\\$905575\\).18",
+                "\\(\\$1202508\\).90"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-adv-q24c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "c) In which year will Leonard start to earn a salary more than \\(\\$90000\\) a year?",
+              "hint": "Solve the term inequality with logarithms.",
+              "steps": [
+                {
+                  "explain": "Term in year n.",
+                  "work": "\\(53000\\times1.03^{n-1}>90000\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(1.03^{n-1}>\\dfrac{90}{53}\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(n-1>\\dfrac{\\ln\\dfrac{90}{53}}{\\ln1.03}=17.91\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(n>18.91\\)"
+                },
+                {
+                  "explain": "Next whole year.",
+                  "work": "\\(n=19\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "18 is still below 90000; 20 is a year late."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "more than",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "24c",
+                "origin": "teacher"
+              },
+              "options": [
+                "19th year",
+                "18th year",
+                "20th year",
+                "16th year"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "24",
             "origin": "teacher"
           }
         }
@@ -48780,6 +49043,53 @@
             "\\(w=\\dfrac{1}{3}\\) only",
             "\\(w=-\\dfrac{1}{3}\\) or \\(w=-\\dfrac{2}{3}\\)",
             "\\(w=\\dfrac{7}{9}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bbhs2022-adv-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "An object rolls 0.5 metres in the first second. Then each second after, it rolls by two thirds of the distance of its previous roll. How far will it roll altogether eventually?",
+          "hint": "Use the limiting sum of a geometric series.",
+          "steps": [
+            {
+              "explain": "First term and ratio.",
+              "work": "\\(a=0.5,\\ r=\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "The ratio is between −1 and 1, so the sum is finite.",
+              "work": "\\(S_\\infty=\\dfrac{a}{1-r}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{0.5}{1-\\dfrac{2}{3}}=1.5\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use only a few terms or the wrong formula."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "eventually",
+              "note": "Limiting sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "options": [
+            "1.5 m",
+            "0.83 m",
+            "1.0 m",
+            "0.75 m"
           ],
           "answer": 0
         }

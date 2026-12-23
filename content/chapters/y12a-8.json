@@ -23170,6 +23170,117 @@
             "number": "30",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The bank has approved Raj's loan of \\(\\$70000\\) for him to get a new car. The bank charges interest at 0.85% per month. Raj pays \\(\\$2000\\) at the beginning of every month to pay off his loan.\nThe amount in the account immediately after the \\(n\\)th repayment can be determined using the recurrence relation \\(A_n=A_{n-1}(1.0085)-2000\\), where \\(n=1,2,3,\\ldots\\) and \\(A_0=70000\\)",
+          "parts": [
+            {
+              "id": "bbhs2022-adv-q19a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) Use the recurrence relation to find the amount of money in the account immediately after the third repayment.",
+              "hint": "Apply the rule three times.",
+              "steps": [
+                {
+                  "explain": "First month.",
+                  "work": "\\(A_1=70000\\times1.0085-2000=68595\\)"
+                },
+                {
+                  "explain": "Second month.",
+                  "work": "\\(A_2=68595\\times1.0085-2000=67178.06\\)"
+                },
+                {
+                  "explain": "Third month.",
+                  "work": "\\(A_3=67178.0575\\times1.0085-2000=65749.07\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "64000 ignores interest; 67178.06 stops after two months."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "third repayment",
+                  "note": "Three steps."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$65749\\).07",
+                "\\(\\$64000\\).00",
+                "\\(\\$67178\\).06",
+                "\\(\\$71749\\).07"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-adv-q19b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) Calculate the amount of interest added in the first three months.",
+              "hint": "Compare with what would be owing without interest.",
+              "steps": [
+                {
+                  "explain": "Without interest.",
+                  "work": "\\(70000-3\\times2000=64000\\)"
+                },
+                {
+                  "explain": "With interest (part a).",
+                  "work": "\\(65749.07\\)"
+                },
+                {
+                  "explain": "Difference.",
+                  "work": "\\(65749.07-64000=1749.07\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "4250.93 is the drop in the balance; 6000 is the repayments; 1785 is three months of the first interest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "interest added",
+                  "note": "Difference."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$1749\\).07",
+                "\\(\\$4250\\).93",
+                "\\(\\$1785\\).00",
+                "\\(\\$6000\\).00"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          }
         }
       ]
     },

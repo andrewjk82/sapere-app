@@ -2629,6 +2629,53 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(y=f(x)\\) is an odd function. The value of \\(\\displaystyle\\int_{-a}^{a}f(x)\\,dx\\) is:",
+          "hint": "Think about the symmetry of an odd function.",
+          "steps": [
+            {
+              "explain": "Odd means rotational symmetry about the origin.",
+              "work": "\\(f(-x)=-f(x)\\)"
+            },
+            {
+              "explain": "The signed area left of 0 is the negative of the signed area right of 0.",
+              "work": "\\(\\int_{-a}^{0}f(x)\\,dx=-\\int_0^a f(x)\\,dx\\)"
+            },
+            {
+              "explain": "Add them.",
+              "work": "\\(0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Twice the integral from 0 to a is the rule for even functions."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "odd function",
+              "note": "Areas cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(a)\\)",
+            "\\(2\\displaystyle\\int_0^a f(x)\\,dx\\)",
+            "0",
+            "\\(a\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -15302,6 +15349,53 @@
             "\\(\\dfrac{(5-3x^2)^6}{36}+C\\)",
             "\\(-\\dfrac{(5-3x^2)^6}{6}+C\\)",
             "\\(\\dfrac{x^2(5-3x^2)^6}{12}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bbhs2022-adv-q16b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{(5x-7)^3}\\,dx\\)",
+          "hint": "Write it as a negative power and use the reverse chain rule.",
+          "steps": [
+            {
+              "explain": "Negative power.",
+              "work": "\\(\\int(5x-7)^{-3}\\,dx\\)"
+            },
+            {
+              "explain": "Raise the power by 1 and divide by the new power and by 5.",
+              "work": "\\(\\dfrac{(5x-7)^{-2}}{-2\\times5}+C\\)"
+            },
+            {
+              "explain": "Tidy.",
+              "work": "\\(-\\dfrac{1}{10(5x-7)^2}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets the 5; C lowers the power; D uses a log, which is only for power −1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{10(5x-7)^2}+C\\)",
+            "\\(-\\dfrac{1}{2(5x-7)^2}+C\\)",
+            "\\(\\dfrac{1}{20(5x-7)^4}+C\\)",
+            "\\(\\dfrac{1}{5}\\ln(5x-7)^3+C\\)"
           ],
           "answer": 0
         }

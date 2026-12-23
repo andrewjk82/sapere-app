@@ -14396,6 +14396,53 @@
             "\\(3\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "bbhs2022-adv-q16a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\left(\\dfrac{2}{x}+e^{2x}\\right)dx\\)",
+          "hint": "Integrate term by term.",
+          "steps": [
+            {
+              "explain": "First term.",
+              "work": "\\(\\int\\dfrac{2}{x}\\,dx=2\\ln|x|\\)"
+            },
+            {
+              "explain": "Second term: divide by the coefficient of x.",
+              "work": "\\(\\int e^{2x}\\,dx=\\dfrac{1}{2}e^{2x}\\)"
+            },
+            {
+              "explain": "Add the constant.",
+              "work": "\\(2\\ln|x|+\\dfrac{1}{2}e^{2x}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B multiplies by 2; C differentiates; D misplaces the numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Integrate each term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\ln|x|+\\dfrac{1}{2}e^{2x}+C\\)",
+            "\\(2\\ln|x|+2e^{2x}+C\\)",
+            "\\(-\\dfrac{2}{x^2}+2e^{2x}+C\\)",
+            "\\(\\dfrac{1}{2}\\ln|x|+e^{2x}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
