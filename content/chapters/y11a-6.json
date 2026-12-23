@@ -19281,6 +19281,49 @@
             "\\(\\dfrac{4}{3}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "hornsbygirls2021-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(\\cos\\theta=\\dfrac{-2}{3}\\) and \\(\\pi<\\theta<\\dfrac{3\\pi}{2}\\), what is the value of \\(\\tan\\theta\\)?",
+          "hint": "Draw a right triangle and check the quadrant.",
+          "steps": [
+            {
+              "explain": "Missing side.",
+              "work": "\\(\\sqrt{9-4}=\\sqrt5\\)"
+            },
+            {
+              "explain": "Third quadrant: tangent is positive.",
+              "work": "\\(\\tan\\theta=\\dfrac{\\sqrt5}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The negative options ignore the quadrant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of",
+              "note": "Check the sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt5}{2}\\)",
+            "\\(\\dfrac{2}{\\sqrt5}\\)",
+            "\\(-\\dfrac{\\sqrt5}{2}\\)",
+            "\\(-\\dfrac{2}{\\sqrt5}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -25377,6 +25420,100 @@
             "\\(4\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "hornsbygirls2021-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about the equation \\(2\\cos^2x=4-5\\sin x\\).",
+          "parts": [
+            {
+              "id": "hornsbygirls2021-adv-q24a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that the equation \\(2\\cos^2x=4-5\\sin x\\) may be written as \\(2\\sin^2x-5\\sin x+2=0\\).",
+              "hint": "Use the Pythagorean identity.",
+              "steps": [
+                {
+                  "explain": "Identity.",
+                  "work": "\\(2-2\\sin^2x=4-5\\sin x\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(2\\sin^2x-5\\sin x+2=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "One ratio only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "answer": "\\(2(1-\\sin^2x)=4-5\\sin x\\) rearranges to the result.",
+              "manual": true
+            },
+            {
+              "id": "hornsbygirls2021-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence solve \\(2\\cos^2x=4-5\\sin x\\), for \\(0^\\circ\\le x\\le360^\\circ\\).",
+              "hint": "Factorise.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((2\\sin x-1)(\\sin x-2)=0\\)"
+                },
+                {
+                  "explain": "Only one half is possible.",
+                  "work": "\\(x=30^\\circ,\\ 150^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Sine cannot be 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=30^\\circ,150^\\circ\\)",
+                "\\(x=60^\\circ,300^\\circ\\)",
+                "\\(x=30^\\circ,330^\\circ\\)",
+                "\\(x=30^\\circ,90^\\circ,150^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     },

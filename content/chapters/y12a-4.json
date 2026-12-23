@@ -14879,6 +14879,53 @@
             "\\(1-e^e\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsbygirls2021-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the tangent to \\(f(x)=e^{2x}\\) at the point where \\(x=\\dfrac{1}{2}\\).",
+          "hint": "Gradient from the derivative.",
+          "steps": [
+            {
+              "explain": "Point.",
+              "work": "\\(\\left(\\dfrac{1}{2},e\\right)\\)"
+            },
+            {
+              "explain": "Gradient.",
+              "work": "\\(f'\\left(\\dfrac{1}{2}\\right)=2e\\)"
+            },
+            {
+              "explain": "Line.",
+              "work": "\\(y-e=2e\\left(x-\\dfrac{1}{2}\\right)\\Rightarrow y=2ex\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have a wrong constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Point and gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2ex\\)",
+            "\\(y=2ex+e\\)",
+            "\\(y=ex+\\dfrac{e}{2}\\)",
+            "\\(y=2ex-2e\\)"
+          ],
+          "answer": 0
         }
       ]
     },

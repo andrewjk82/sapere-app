@@ -167,6 +167,7 @@ export const PAPERS = [
   ['girr2021-adv', 'Girraween High School', 2021, 12, 'Trial', A],
   ['glenwood2021-adv', 'Glenwood High School', 2021, 12, 'Trial', A],
   ['gosford2022-adv', 'Gosford High School', 2022, 12, 'Trial', A],
+  ['hornsbygirls2021-adv', 'Hornsby Girls High School', 2021, 12, 'Trial', A],
   ['barker2023-y11e1', 'Barker College', 2023, 11, 'Preliminary', E1],
   ['bh2020-y11e1', 'Baulkham Hills High School', 2020, 11, 'Yearly', E1],
   ['blacktown2020-y11e1', 'Blacktown Boys High School', 2020, 11, 'Yearly', E1],

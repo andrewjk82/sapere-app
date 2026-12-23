@@ -15970,6 +15970,193 @@
             "number": "21",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2021-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The probability that a student plays badminton is 0.3. The probability that a student plays neither table tennis or badminton is 0.5, and the probability that a student plays both sports is \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"20\" width=\"270\" height=\"150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"120\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"190\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"92.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"265.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "hornsbygirls2021-adv-q18a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Using the Venn diagram, or otherwise, complete the probabilities below. \\(P(B)\\) and \\(P(B\\cap T)\\).",
+              "hint": "Both sports is the overlap.",
+              "steps": [
+                {
+                  "explain": "Read the information.",
+                  "work": "\\(P(B)=0.3,\\ P(B\\cap T)=x\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.5 is the probability of neither."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "complete",
+                  "note": "Read the text."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(P(B)=0.3\\), \\(P(B\\cap T)=x\\)",
+                "\\(P(B)=0.5\\), \\(P(B\\cap T)=x\\)",
+                "\\(P(B)=0.3\\), \\(P(B\\cap T)=0.3x\\)",
+                "\\(P(B)=x\\), \\(P(B\\cap T)=0.3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the probability that a student plays table tennis but not badminton",
+              "hint": "Everything inside the circles adds to 0.5.",
+              "steps": [
+                {
+                  "explain": "Inside the circles.",
+                  "work": "\\(1-0.5=0.5\\)"
+                },
+                {
+                  "explain": "Remove badminton.",
+                  "work": "\\(0.5-0.3=0.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.5 is everything inside."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "but not",
+                  "note": "Outside B."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.2",
+                "0.5",
+                "0.3",
+                "0.1"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q18c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) It is known that if a student plays table tennis, the probability that they also play badminton is 0.5. Find the probability that a student plays both badminton and table tennis.",
+              "hint": "Conditional probability.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(\\dfrac{x}{x+0.2}=0.5\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=0.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others ignore that T includes x."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "if a student plays table tennis",
+                  "note": "Given T."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "18c",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.2",
+                "0.1",
+                "0.15",
+                "0.25"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q18d",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(d) Hence, or otherwise, determine the probability that a student plays only badminton.",
+              "hint": "Take the overlap from B.",
+              "steps": [
+                {
+                  "explain": "Only badminton (blue).",
+                  "work": "\\(0.3-0.2=0.1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"20\" width=\"270\" height=\"150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"120\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"190\" cy=\"92\" r=\"58\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"90.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><text x=\"155.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><text x=\"220.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><text x=\"92.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"265.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.3 includes the overlap."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "only badminton",
+                  "note": "Remove the overlap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "18d",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.1",
+                "0.3",
+                "0.2",
+                "0.5"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     }

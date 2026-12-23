@@ -23335,6 +23335,49 @@
           },
           "answer": "\\(y=5-x\\) for \\(x\\le7\\), ending at the closed point \\((7,-2)\\).",
           "manual": true
+        },
+        {
+          "id": "hornsbygirls2021-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given that \\(f(x)=3x+1\\) and \\(g(x)=x^3\\), evaluate \\(f(g(2))\\)",
+          "hint": "Work from the inside.",
+          "steps": [
+            {
+              "explain": "Inside.",
+              "work": "\\(g(2)=8\\)"
+            },
+            {
+              "explain": "Outside.",
+              "work": "\\(f(8)=25\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "343 is g(f(2))."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Inside first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "25",
+            "2",
+            "7",
+            "343"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -29416,6 +29459,95 @@
           },
           "answer": "\\(y=4-2^{x-3}\\); asymptote \\(y=4\\), intercepts \\(\\left(0,\\dfrac{31}{8}\\right)\\) and \\((5,0)\\).",
           "manual": true
+        },
+        {
+          "id": "hornsbygirls2021-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The relation \\((x-1)^2+y^2=4\\) is transformed to \\((x-3)^2+(y+1)^2=4\\) by a horizontal translation followed by a vertical translation. Which row of the table shows the correct direction and distance of the translation?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 162\" width=\"100%\" height=\"auto\" style=\"max-width:362px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Option</text><rect x=\"66\" y=\"6\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"141.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Horizontal Translation</text><rect x=\"216\" y=\"6\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"286.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Vertical Translation</text><rect x=\"6\" y=\"36\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(A)</text><rect x=\"66\" y=\"36\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"141.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift right 2 units</text><rect x=\"216\" y=\"36\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"286.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift down 1 unit</text><rect x=\"6\" y=\"66\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(B)</text><rect x=\"66\" y=\"66\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"141.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift left 2 units</text><rect x=\"216\" y=\"66\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"286.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift down 1 unit</text><rect x=\"6\" y=\"96\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C)</text><rect x=\"66\" y=\"96\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"141.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift right 2 units</text><rect x=\"216\" y=\"96\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"286.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift up 1 unit</text><rect x=\"6\" y=\"126\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(D)</text><rect x=\"66\" y=\"126\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"141.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift left 2 units</text><rect x=\"216\" y=\"126\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"286.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Shift up 1 unit</text></svg>"
+          },
+          "hint": "Compare the two centres.",
+          "steps": [
+            {
+              "explain": "Centres.",
+              "work": "\\((1,0)\\to(3,-1)\\)"
+            },
+            {
+              "explain": "Movement.",
+              "work": "\\(\\text{right }2,\\ \\text{down }1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other rows move the wrong way."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "direction and distance",
+              "note": "Centres."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsbygirls2021-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=f(x)\\) has a vertical asymptote at \\(x=1\\) and a horizontal asymptote at \\(y=2\\). The graph of \\(y=-f(-x)\\) has a vertical asymptote and horizontal asymptote respectively:",
+          "hint": "Two reflections.",
+          "steps": [
+            {
+              "explain": "Replacing x with −x reflects in the y-axis.",
+              "work": "\\(x=-1\\)"
+            },
+            {
+              "explain": "The outside minus reflects in the x-axis.",
+              "work": "\\(y=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others reflect only once."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "respectively",
+              "note": "Vertical first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-1\\), \\(y=-2\\)",
+            "\\(x=2\\), \\(y=1\\)",
+            "\\(x=-1\\), \\(y=2\\)",
+            "\\(x=1\\), \\(y=-2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -28755,6 +28755,49 @@
             "1.1"
           ],
           "answer": 3
+        },
+        {
+          "id": "hornsbygirls2021-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Rationalise \\(\\dfrac{\\sqrt5+1}{\\sqrt5-2}\\), giving your answer in simplest form.",
+          "hint": "Multiply by the conjugate.",
+          "steps": [
+            {
+              "explain": "Conjugate.",
+              "work": "\\(\\dfrac{(\\sqrt5+1)(\\sqrt5+2)}{5-4}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(7+3\\sqrt5\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong conjugate or denominator."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Rationalise",
+              "note": "Conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(7+3\\sqrt5\\)",
+            "\\(3+\\sqrt5\\)",
+            "\\(7-3\\sqrt5\\)",
+            "\\(\\dfrac{7+3\\sqrt5}{9}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

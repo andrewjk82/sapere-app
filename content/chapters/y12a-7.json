@@ -5705,6 +5705,152 @@
             "number": "28",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsbygirls2021-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves such that its velocity, \\(v\\) ms\\(^{-1}\\), at a time \\(t\\) seconds is given by \\(\\dot x=4-8\\cos t\\). The particle is initially at the origin.",
+          "parts": [
+            {
+              "id": "hornsbygirls2021-adv-q20a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the two times the particle is first at rest?",
+              "hint": "Velocity zero.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\cos t=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Two times.",
+                  "work": "\\(t=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others solve a different equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at rest",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3}\\)",
+                "\\(t=\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\)",
+                "\\(t=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3}\\)",
+                "\\(t=\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q20b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the equation for displacement \\(x\\) in terms of time \\(t\\).",
+              "hint": "Integrate.",
+              "steps": [
+                {
+                  "explain": "Integrate with x(0) = 0.",
+                  "work": "\\(x=4t-8\\sin t\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have a sign or term slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "Integrate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=4t-8\\sin t\\)",
+                "\\(x=4t+8\\sin t\\)",
+                "\\(x=8\\sin t\\)",
+                "\\(x=4-8\\sin t\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q20c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the exact distance travelled by the particle between the first two times it is at rest.",
+              "hint": "The velocity keeps one sign between the two rests.",
+              "steps": [
+                {
+                  "explain": "First position.",
+                  "work": "\\(x\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac{4\\pi}{3}-4\\sqrt3\\)"
+                },
+                {
+                  "explain": "Second position.",
+                  "work": "\\(x\\left(\\dfrac{5\\pi}{3}\\right)=\\dfrac{20\\pi}{3}+4\\sqrt3\\)"
+                },
+                {
+                  "explain": "Difference.",
+                  "work": "\\(\\dfrac{16\\pi}{3}+8\\sqrt3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have sign slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance travelled",
+                  "note": "Change in position."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{16\\pi}{3}+8\\sqrt3\\) m",
+                "\\(\\dfrac{16\\pi}{3}-8\\sqrt3\\) m",
+                "\\(\\dfrac{8\\pi}{3}+4\\sqrt3\\) m",
+                "\\(\\dfrac{16\\pi}{3}\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12612,6 +12758,152 @@
             "school": "Gosford High School",
             "grade": "12",
             "number": "19",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsbygirls2021-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The population of an island is increasing according to the formula \\(P=20+10e^{\\frac{t}{50}}\\) where \\(P\\) is the population in thousands and \\(t\\) is the time in years after January 1\\(^{\\text{st}}\\) 2020.",
+          "parts": [
+            {
+              "id": "hornsbygirls2021-adv-q21a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the initial rate of change of the population of the island.",
+              "hint": "Differentiate, then put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(\\dfrac{dP}{dt}=\\dfrac{1}{5}e^{\\frac{t}{50}}\\)"
+                },
+                {
+                  "explain": "At zero, in thousands.",
+                  "work": "\\(0.2=200\\text{ people}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "30 000 is the initial population."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial rate",
+                  "note": "\\(P'(0)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "200 people per year",
+                "10 000 people per year",
+                "30 000 people per year",
+                "5000 people per year"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q21b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Use the model to predict the population on 1\\(^{\\text{st}}\\) January 2040, correct to the nearest thousand.",
+              "hint": "t is 20.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(P=20+10e^{0.4}=34.9\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Round to the nearest thousand."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "1",
+                  "note": "\\(t=20\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "35 000",
+                "34 000",
+                "30 000",
+                "50 000"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsbygirls2021-adv-q21c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Using the model, predict in what year will the population reach 40 000.",
+              "hint": "P is 40 in thousands.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(e^{\\frac{t}{50}}=2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=50\\ln2=34.7\\)"
+                },
+                {
+                  "explain": "Year.",
+                  "work": "\\(2020+34=2054\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong units or target."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "what year",
+                  "note": "Add to 2020."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "21c",
+                "origin": "teacher"
+              },
+              "options": [
+                "2054",
+                "2040",
+                "2034",
+                "2089"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "21",
             "origin": "teacher"
           }
         }

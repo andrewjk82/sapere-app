@@ -1942,6 +1942,49 @@
             "\\(x-2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsbygirls2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(y=x(x^2+1)^3\\) then \\(\\dfrac{dy}{dx}=\\)",
+          "hint": "Product rule with a chain rule.",
+          "steps": [
+            {
+              "explain": "Chain rule on the bracket.",
+              "work": "\\(3(x^2+1)^2(2x)\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\((x^2+1)^3+x\\cdot6x(x^2+1)^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miss the inner derivative or the product rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "then",
+              "note": "Product and chain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((x^2+1)^3+6x^2(x^2+1)^2\\)",
+            "\\((x^2+1)^3+3x(x^2+1)^2\\)",
+            "\\((x^2+1)^3+3x^2(x^2+1)^2\\)",
+            "\\(1+6x(x^2+1)^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

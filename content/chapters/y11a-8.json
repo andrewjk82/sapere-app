@@ -10202,6 +10202,104 @@
             "\\(x=\\dfrac{1}{e^3}\\) or \\(x=e\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsbygirls2021-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about the equation \\(\\log_2x+\\log_2(x-3)=2\\).",
+          "parts": [
+            {
+              "id": "hornsbygirls2021-adv-q16a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Given that \\(\\log_2x+\\log_2(x-3)=2\\), show that \\(x^2-3x-4=0\\).",
+              "hint": "Combine the logs.",
+              "steps": [
+                {
+                  "explain": "Product law.",
+                  "work": "\\(\\log_2x(x-3)=2\\)"
+                },
+                {
+                  "explain": "Index form.",
+                  "work": "\\(x^2-3x=2^2\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(x^2-3x-4=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Log laws."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\log_2x(x-3)=2\\), so \\(x(x-3)=4\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsbygirls2021-adv-q16b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Hence, find the solution(s) of the equation \\(\\log_2x+\\log_2(x-3)=2\\).",
+              "hint": "Check the domain.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((x-4)(x+1)=0\\)"
+                },
+                {
+                  "explain": "Need x greater than 3.",
+                  "work": "\\(x=4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "−1 makes a log undefined."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solution",
+                  "note": "Domain."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=4\\)",
+                "\\(x=4\\) or \\(x=-1\\)",
+                "\\(x=-1\\)",
+                "\\(x=1\\) or \\(x=4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          }
         }
       ]
     },

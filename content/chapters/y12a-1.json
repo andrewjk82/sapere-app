@@ -13561,6 +13561,49 @@
             "2043"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsbygirls2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The third term of an arithmetic series is 8 and the sixth term is 23. The first term of the series is",
+          "hint": "Subtract the two terms to get d.",
+          "steps": [
+            {
+              "explain": "Difference.",
+              "work": "\\(3d=15\\Rightarrow d=5\\)"
+            },
+            {
+              "explain": "First term.",
+              "work": "\\(a=8-2(5)=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "3 and 2 are slips with the number of steps."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first term",
+              "note": "\\(a+(n-1)d\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "−2",
+            "0",
+            "2",
+            "3"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -34078,6 +34121,53 @@
             "5",
             "20",
             "\\(\\dfrac{10}{3}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsbygirls2021-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A circular disc is cut into twelve sectors whose angles are in an arithmetic sequence. The angle of the largest sector is twice the angle of the smallest sector. Find the size of the angle, in degrees, of the smallest sector.",
+          "hint": "Use the sum of 12 terms.",
+          "steps": [
+            {
+              "explain": "Terms.",
+              "work": "\\(T_1=a,\\ T_{12}=2a\\)"
+            },
+            {
+              "explain": "Sum is a full turn.",
+              "work": "\\(\\dfrac{12}{2}(a+2a)=360\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=20\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "30° is the average if all were equal."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest sector",
+              "note": "\\(S_n=\\dfrac n2(a+l)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "20°",
+            "15°",
+            "30°",
+            "40°"
           ],
           "answer": 0
         }
