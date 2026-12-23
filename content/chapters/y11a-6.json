@@ -22532,6 +22532,48 @@
           },
           "answer": "Multiply the first fraction by \\(\\dfrac{1+\\sin\\theta}{1+\\sin\\theta}\\) to get \\(\\sec\\theta+\\tan\\theta\\), then subtract \\(\\tan\\theta\\).",
           "manual": true
+        },
+        {
+          "id": "cths2021-adv-q21",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\sin x+1+\\cos x\\cot x-\\text{cosec}\\,x=1\\)",
+          "hint": "Write cot and cosec using sine and cosine.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\sin x+1+\\dfrac{\\cos^2x}{\\sin x}-\\dfrac{1}{\\sin x}\\)"
+            },
+            {
+              "explain": "Combine the fractions.",
+              "work": "\\(\\sin x+1+\\dfrac{\\cos^2x-1}{\\sin x}\\)"
+            },
+            {
+              "explain": "Identity.",
+              "work": "\\(\\cos^2x-1=-\\sin^2x\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\sin x+1-\\sin x=1\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use sine and cosine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\cos x\\cot x-\\text{cosec}\\,x=\\dfrac{\\cos^2x-1}{\\sin x}=-\\sin x\\), so the left side is \\(1\\).",
+          "manual": true
         }
       ]
     },
@@ -34885,6 +34927,63 @@
             "\\(106^\\circ4'\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "cths2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the area of the triangle given below?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,120.0 232.7,155.7 287.0,16.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"71.4,127.3 71.5,126.5 71.6,125.7 71.7,125.0 71.8,124.2 71.9,123.4 71.9,122.6 72.0,121.9 72.0,121.1 72.0,120.3 72.0,119.5 72.0,118.7 71.9,117.9 71.9,117.2 71.8,116.4 71.8,115.6 71.7,114.8 71.6,114.1 71.5,113.3 71.3,112.5 71.2,111.7 71.0,111.0 70.8,110.2 70.7,109.5 70.5,108.7 70.2,108.0 70.0,107.2 69.8,106.5 69.5,105.7 69.2,105.0 68.9,104.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88.7\" y=\"117.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text><polyline points=\"251.8,30.4 252.2,31.3 252.6,32.3 253.1,33.2 253.5,34.1 254.0,35.0 254.6,35.9 255.1,36.8 255.7,37.7 256.3,38.5 256.9,39.3 257.5,40.1 258.2,40.9 258.9,41.7 259.6,42.5 260.3,43.2 261.1,43.9 261.8,44.6 262.6,45.3 263.4,45.9 264.2,46.6 265.1,47.2 265.9,47.8 266.8,48.3 267.7,48.9 268.6,49.4 269.5,49.9 270.4,50.3 271.3,50.8 272.3,51.2 273.2,51.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"248.4\" y=\"59.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48°</text><text x=\"125.3\" y=\"157.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">49 cm</text><text x=\"287.8\" y=\"85.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35 cm</text><text x=\"360.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "hint": "Find the angle between the two given sides first.",
+          "steps": [
+            {
+              "explain": "The third angle lies between the sides 49 cm and 35 cm.",
+              "work": "\\(180^\\circ-32^\\circ-48^\\circ=100^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,120.0 232.7,155.7 287.0,16.2\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"71.4,127.3 71.5,126.5 71.6,125.7 71.7,125.0 71.8,124.2 71.9,123.4 71.9,122.6 72.0,121.9 72.0,121.1 72.0,120.3 72.0,119.5 72.0,118.7 71.9,117.9 71.9,117.2 71.8,116.4 71.8,115.6 71.7,114.8 71.6,114.1 71.5,113.3 71.3,112.5 71.2,111.7 71.0,111.0 70.8,110.2 70.7,109.5 70.5,108.7 70.2,108.0 70.0,107.2 69.8,106.5 69.5,105.7 69.2,105.0 68.9,104.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88.7\" y=\"117.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text><polyline points=\"251.8,30.4 252.2,31.3 252.6,32.3 253.1,33.2 253.5,34.1 254.0,35.0 254.6,35.9 255.1,36.8 255.7,37.7 256.3,38.5 256.9,39.3 257.5,40.1 258.2,40.9 258.9,41.7 259.6,42.5 260.3,43.2 261.1,43.9 261.8,44.6 262.6,45.3 263.4,45.9 264.2,46.6 265.1,47.2 265.9,47.8 266.8,48.3 267.7,48.9 268.6,49.4 269.5,49.9 270.4,50.3 271.3,50.8 272.3,51.2 273.2,51.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"248.4\" y=\"59.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48°</text><polyline points=\"242.1,131.5 240.7,131.0 239.2,130.6 237.7,130.2 236.2,130.0 234.7,129.8 233.1,129.7 231.6,129.8 230.1,129.9 228.6,130.1 227.1,130.4 225.6,130.7 224.1,131.2 222.7,131.7 221.3,132.4 219.9,133.1 218.6,133.9 217.3,134.7 216.1,135.7 215.0,136.7 213.9,137.8 212.9,138.9 211.9,140.1 211.0,141.3 210.2,142.6 209.5,144.0 208.8,145.4 208.3,146.8 207.8,148.2 207.4,149.7 207.1,151.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"211.6\" y=\"122.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100°</text><line x1=\"30.0\" y1=\"120.0\" x2=\"232.7\" y2=\"155.7\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"232.7\" y1=\"155.7\" x2=\"287.0\" y2=\"16.2\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"125.3\" y=\"157.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">49 cm</text><text x=\"287.8\" y=\"85.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35 cm</text><text x=\"360.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Area formula.",
+              "work": "\\(A=\\dfrac{1}{2}ab\\sin C\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(A=\\dfrac{1}{2}\\times49\\times35\\times\\sin100^\\circ\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(A\\approx844\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "422 halves twice; 858 treats the angle as 90°."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the triangle",
+              "note": "Included angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "422 \\(cm^2\\)",
+            "637 \\(cm^2\\)",
+            "844 \\(cm^2\\)",
+            "858 \\(cm^2\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -41993,6 +42092,125 @@
             "school": "Blacktown Boys High School",
             "grade": "12",
             "number": "22",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cths2021-adv-q15",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A hiking group walked 8 km from their camp (\\(C\\)) on a bearing of \\(230^\\circ\\) to point \\(A\\). They then walked 6 km on a bearing of \\(015^\\circ\\) to point \\(B\\). The diagram below shows their path.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 243\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"134.5\" y1=\"213.8\" x2=\"300.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"176.5\" y2=\"57.4\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"134.5\" y2=\"165.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"134.5,158.8 137.7,166.8 131.3,166.8\" fill=\"#1e293b\"/><text x=\"134.5\" y=\"151.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"300.0\" y1=\"75.0\" x2=\"300.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,20.0 303.2,28.0 296.8,28.0\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"134.5\" cy=\"213.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"176.5\" cy=\"57.4\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"300.0\" cy=\"75.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"138.5\" y=\"231.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"172.5\" y=\"48.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"344.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C (camp)</text><text x=\"131.5\" y=\"135.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 km</text><text x=\"239.3\" y=\"162.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 km</text><text x=\"365.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "cths2021-adv-q15a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) What is the size of \\(\\angle CAB\\)?",
+              "hint": "Find the bearing of C from A first.",
+              "steps": [
+                {
+                  "explain": "The bearing of C from A is the back bearing of 230°.",
+                  "work": "\\(230^\\circ-180^\\circ=050^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 243\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"134.5,213.8 176.5,57.4 300.0,75.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"300.0\" y2=\"75.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"176.5\" y2=\"57.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"134.5\" y2=\"165.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"134.5,158.8 137.7,166.8 131.3,166.8\" fill=\"#1e293b\"/><text x=\"134.5\" y=\"151.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"300.0\" y1=\"75.0\" x2=\"300.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,20.0 303.2,28.0 296.8,28.0\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"148.0,163.6 149.0,163.9 150.0,164.2 151.0,164.5 152.0,164.9 153.0,165.2 154.0,165.6 155.0,166.0 156.0,166.5 156.9,166.9 157.9,167.4 158.8,167.9 159.7,168.4 160.7,168.9 161.6,169.4 162.5,170.0 163.4,170.6 164.2,171.2 165.1,171.8 165.9,172.4 166.8,173.1 167.6,173.7 168.4,174.4 169.2,175.1 170.0,175.8 170.8,176.5 171.5,177.3 172.3,178.0 173.0,178.8 173.7,179.6 174.4,180.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"171.6\" y=\"160.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35°</text><circle cx=\"134.5\" cy=\"213.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"176.5\" cy=\"57.4\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"300.0\" cy=\"75.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"138.5\" y=\"231.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"172.5\" y=\"48.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"344.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C (camp)</text><text x=\"131.5\" y=\"135.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 km</text><text x=\"239.3\" y=\"162.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 km</text><text x=\"365.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the bearing of B from A.",
+                  "work": "\\(50^\\circ-15^\\circ=35^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 243\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"134.5,213.8 176.5,57.4 300.0,75.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"300.0\" y2=\"75.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"176.5\" y2=\"57.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"134.5\" y2=\"165.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"134.5,158.8 137.7,166.8 131.3,166.8\" fill=\"#1e293b\"/><text x=\"134.5\" y=\"151.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"300.0\" y1=\"75.0\" x2=\"300.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,20.0 303.2,28.0 296.8,28.0\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"148.0,163.6 149.0,163.9 150.0,164.2 151.0,164.5 152.0,164.9 153.0,165.2 154.0,165.6 155.0,166.0 156.0,166.5 156.9,166.9 157.9,167.4 158.8,167.9 159.7,168.4 160.7,168.9 161.6,169.4 162.5,170.0 163.4,170.6 164.2,171.2 165.1,171.8 165.9,172.4 166.8,173.1 167.6,173.7 168.4,174.4 169.2,175.1 170.0,175.8 170.8,176.5 171.5,177.3 172.3,178.0 173.0,178.8 173.7,179.6 174.4,180.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"171.6\" y=\"160.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35°</text><circle cx=\"134.5\" cy=\"213.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"176.5\" cy=\"57.4\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"300.0\" cy=\"75.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"138.5\" y=\"231.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"172.5\" y=\"48.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"344.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C (camp)</text><text x=\"131.5\" y=\"135.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 km</text><text x=\"239.3\" y=\"162.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 km</text><text x=\"365.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "65° adds the two; 145° is the supplement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "size of",
+                  "note": "Compare bearings at \\(A\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(35^\\circ\\)",
+                "\\(65^\\circ\\)",
+                "\\(50^\\circ\\)",
+                "\\(145^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-adv-q15b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Calculate the distance from \\(B\\) to \\(C\\), correct to 1 decimal place.",
+              "hint": "Cosine rule with the two sides from A.",
+              "steps": [
+                {
+                  "explain": "Cosine rule (red side).",
+                  "work": "\\(BC^2=8^2+6^2-2\\times8\\times6\\cos35^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 243\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"134.5,213.8 176.5,57.4 300.0,75.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"300.0\" y2=\"75.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"176.5\" y2=\"57.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"176.5\" y1=\"57.4\" x2=\"300.0\" y2=\"75.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.5\" y1=\"213.8\" x2=\"134.5\" y2=\"165.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"134.5,158.8 137.7,166.8 131.3,166.8\" fill=\"#1e293b\"/><text x=\"134.5\" y=\"151.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"300.0\" y1=\"75.0\" x2=\"300.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,20.0 303.2,28.0 296.8,28.0\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"13.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"148.0,163.6 149.0,163.9 150.0,164.2 151.0,164.5 152.0,164.9 153.0,165.2 154.0,165.6 155.0,166.0 156.0,166.5 156.9,166.9 157.9,167.4 158.8,167.9 159.7,168.4 160.7,168.9 161.6,169.4 162.5,170.0 163.4,170.6 164.2,171.2 165.1,171.8 165.9,172.4 166.8,173.1 167.6,173.7 168.4,174.4 169.2,175.1 170.0,175.8 170.8,176.5 171.5,177.3 172.3,178.0 173.0,178.8 173.7,179.6 174.4,180.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"171.6\" y=\"160.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35°</text><circle cx=\"134.5\" cy=\"213.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"176.5\" cy=\"57.4\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"300.0\" cy=\"75.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"138.5\" y=\"231.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"172.5\" y=\"48.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"344.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C (camp)</text><text x=\"131.5\" y=\"135.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 km</text><text x=\"239.3\" y=\"162.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 km</text><text x=\"365.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(BC^2=100-78.64=21.36\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(BC=4.6\\text{ km}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "10 treats it as a right angle; 13.4 uses a plus sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance",
+                  "note": "Cosine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.6 km",
+                "10.0 km",
+                "13.4 km",
+                "5.3 km"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "15",
             "origin": "teacher"
           }
         }

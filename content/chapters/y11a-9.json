@@ -2905,6 +2905,52 @@
           },
           "answer": "\\(f'(x)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}=10x-3\\).",
           "manual": true
+        },
+        {
+          "id": "cths2021-adv-q27",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(f(x)=2x^2+5x\\) from first principles.",
+          "hint": "Start with the limit definition.",
+          "steps": [
+            {
+              "explain": "Definition.",
+              "work": "\\(f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\)"
+            },
+            {
+              "explain": "Expand f(x + h).",
+              "work": "\\(2x^2+4xh+2h^2+5x+5h\\)"
+            },
+            {
+              "explain": "Subtract f(x).",
+              "work": "\\(4xh+2h^2+5h\\)"
+            },
+            {
+              "explain": "Divide by h.",
+              "work": "\\(4x+2h+5\\)"
+            },
+            {
+              "explain": "Let h go to 0.",
+              "work": "\\(f'(x)=4x+5\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first principles",
+              "note": "Use the limit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}=4x+5\\).",
+          "manual": true
         }
       ]
     },

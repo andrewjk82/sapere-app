@@ -3365,6 +3365,156 @@
             "number": "13",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cths2021-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "From a packet of mixed seeds it was estimated that the probability of any seed planted yielding a red rose was 0.02.",
+          "parts": [
+            {
+              "id": "cths2021-adv-q26a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Calculate the probability that from any two seeds planted there will be: (i) two red roses",
+              "hint": "Both seeds must give a red rose.",
+              "steps": [
+                {
+                  "explain": "Multiply the two probabilities.",
+                  "work": "\\(0.02\\times0.02=0.0004\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.04 adds; 0.0396 is at least one."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two red roses",
+                  "note": "Multiply."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.0004",
+                "0.04",
+                "0.0396",
+                "0.02"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Calculate the probability that from any two seeds planted there will be: (ii) at least one red rose",
+              "hint": "One minus the chance of no red rose.",
+              "steps": [
+                {
+                  "explain": "No red rose.",
+                  "work": "\\(0.98^2=0.9604\\)"
+                },
+                {
+                  "explain": "Complement.",
+                  "work": "\\(1-0.9604=0.0396\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.04 adds; 0.9604 is none."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.0396",
+                "0.04",
+                "0.9604",
+                "0.0004"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-adv-q26c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) How many seeds must be planted for you to be at least 98% certain of obtaining at least one red rose?",
+              "hint": "Set up an inequality with 0.98 to the power n.",
+              "steps": [
+                {
+                  "explain": "Condition.",
+                  "work": "\\(1-0.98^n\\ge0.98\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(0.98^n\\le0.02\\)"
+                },
+                {
+                  "explain": "Logs; the sign flips because ln 0.98 is negative.",
+                  "work": "\\(n\\ge\\dfrac{\\ln0.02}{\\ln0.98}=193.6\\)"
+                },
+                {
+                  "explain": "Round up.",
+                  "work": "\\(n=194\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "193 is just short; 49 divides 0.98 by 0.02."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least 98% certain",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "options": [
+                "194",
+                "193",
+                "49",
+                "98"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },

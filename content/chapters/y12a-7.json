@@ -4625,6 +4625,110 @@
             "\\(t=5\\) or \\(7\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "cths2021-adv-q32",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The graph below shows the velocity, \\(v\\) m/s, of a particle moving on a straight line, for \\(0\\le t\\le9\\). State all times, or interval of time, for which:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 140\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"80.0\" x2=\"443.6\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"450.0,80.0 442.0,83.2 442.0,76.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"130.0\" x2=\"50.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.0 53.2,16.0 46.8,16.0\" fill=\"#1e293b\"/><polyline points=\"50.0,80.0 50.5,79.7 51.2,79.3 51.9,78.9 52.7,78.5 53.6,78.0 54.5,77.5 55.5,77.0 56.6,76.5 57.6,75.9 58.8,75.3 59.9,74.6 61.0,73.9 62.2,73.2 63.4,72.5 64.5,71.7 65.7,70.8 66.8,69.9 67.9,69.0 69.0,68.0 70.0,67.0 71.0,65.9 71.9,64.7 72.8,63.4 73.7,62.1 74.5,60.6 75.4,59.2 76.2,57.6 77.0,56.1 77.9,54.5 78.8,52.9 79.6,51.3 80.6,49.7 81.5,48.1 82.5,46.5 83.6,45.0 84.7,43.5 85.9,42.1 87.2,40.8 88.5,39.6 90.0,38.4 91.5,37.3 93.2,36.2 94.9,35.1 96.7,34.1 98.6,33.0 100.5,32.0 102.5,31.0 104.6,30.1 106.6,29.2 108.8,28.3 110.9,27.5 113.0,26.7 115.2,26.0 117.4,25.4 119.5,24.7 121.7,24.2 123.8,23.7 125.9,23.4 128.0,23.0 130.0,22.8 132.0,22.6 134.0,22.6 136.0,22.6 138.0,22.7 140.0,22.8 142.0,23.0 144.0,23.3 146.0,23.6 148.0,24.0 150.0,24.4 152.0,24.9 154.0,25.4 156.0,26.0 158.0,26.6 160.0,27.2 162.0,27.8 164.0,28.5 166.0,29.2 168.0,29.9 170.0,30.6 172.0,31.3 174.0,32.1 176.0,32.9 178.0,33.8 180.0,34.7 182.0,35.6 184.0,36.6 186.0,37.6 188.0,38.6 190.0,39.7 192.0,40.8 194.0,41.9 196.0,43.0 198.0,44.2 200.0,45.3 202.0,46.5 204.0,47.7 206.0,48.9 208.0,50.2 210.0,51.4 212.0,52.7 214.0,54.0 216.0,55.3 218.0,56.7 220.0,58.2 222.0,59.6 224.0,61.1 226.0,62.6 228.0,64.1 230.0,65.6 232.0,67.1 234.0,68.7 236.0,70.2 238.0,71.7 240.0,73.1 242.0,74.6 244.0,76.0 246.0,77.4 248.0,78.7 250.0,80.0 252.0,81.3 254.0,82.5 256.0,83.8 258.0,85.0 260.0,86.3 262.0,87.5 264.0,88.7 266.0,89.9 268.0,91.1 270.0,92.3 272.0,93.4 274.0,94.5 276.0,95.6 278.0,96.6 280.0,97.6 282.0,98.6 284.0,99.6 286.0,100.4 288.0,101.3 290.0,102.1 292.0,102.9 294.0,103.6 296.0,104.3 298.0,105.0 300.0,105.7 302.0,106.4 304.0,107.0 306.0,107.5 308.0,108.1 310.0,108.6 312.0,109.1 314.0,109.5 316.0,109.9 318.0,110.2 320.0,110.5 322.0,110.8 324.0,110.9 326.0,111.1 328.0,111.2 330.0,111.2 332.0,111.2 334.0,111.1 336.0,110.9 338.0,110.8 340.0,110.5 342.0,110.2 344.0,109.9 346.0,109.5 348.0,109.1 350.0,108.6 352.0,108.1 354.0,107.5 356.0,107.0 358.0,106.4 360.0,105.7 362.0,105.0 364.0,104.3 366.0,103.6 368.0,102.9 370.0,102.1 372.0,101.3 374.2,100.3 376.4,99.3 378.6,98.2 380.9,97.0 383.3,95.7 385.6,94.4 387.9,93.1 390.2,91.8 392.5,90.5 394.7,89.2 396.9,87.9 399.0,86.6 400.9,85.4 402.8,84.3 404.6,83.2 406.2,82.2 407.6,81.4 408.9,80.6 410.0,80.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"80.0\" x2=\"130.0\" y2=\"22.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"330.0\" y1=\"80.0\" x2=\"330.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"56.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"130.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"250.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"330.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"410.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"458.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "cths2021-adv-q32a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) the particle is stationary",
+              "hint": "Stationary means zero velocity.",
+              "steps": [
+                {
+                  "explain": "Where the graph meets the t-axis.",
+                  "work": "\\(t=0,\\ 5,\\ 9\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 140\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"80.0\" x2=\"443.6\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"450.0,80.0 442.0,83.2 442.0,76.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"130.0\" x2=\"50.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.0 53.2,16.0 46.8,16.0\" fill=\"#1e293b\"/><polyline points=\"50.0,80.0 50.5,79.7 51.2,79.3 51.9,78.9 52.7,78.5 53.6,78.0 54.5,77.5 55.5,77.0 56.6,76.5 57.6,75.9 58.8,75.3 59.9,74.6 61.0,73.9 62.2,73.2 63.4,72.5 64.5,71.7 65.7,70.8 66.8,69.9 67.9,69.0 69.0,68.0 70.0,67.0 71.0,65.9 71.9,64.7 72.8,63.4 73.7,62.1 74.5,60.6 75.4,59.2 76.2,57.6 77.0,56.1 77.9,54.5 78.8,52.9 79.6,51.3 80.6,49.7 81.5,48.1 82.5,46.5 83.6,45.0 84.7,43.5 85.9,42.1 87.2,40.8 88.5,39.6 90.0,38.4 91.5,37.3 93.2,36.2 94.9,35.1 96.7,34.1 98.6,33.0 100.5,32.0 102.5,31.0 104.6,30.1 106.6,29.2 108.8,28.3 110.9,27.5 113.0,26.7 115.2,26.0 117.4,25.4 119.5,24.7 121.7,24.2 123.8,23.7 125.9,23.4 128.0,23.0 130.0,22.8 132.0,22.6 134.0,22.6 136.0,22.6 138.0,22.7 140.0,22.8 142.0,23.0 144.0,23.3 146.0,23.6 148.0,24.0 150.0,24.4 152.0,24.9 154.0,25.4 156.0,26.0 158.0,26.6 160.0,27.2 162.0,27.8 164.0,28.5 166.0,29.2 168.0,29.9 170.0,30.6 172.0,31.3 174.0,32.1 176.0,32.9 178.0,33.8 180.0,34.7 182.0,35.6 184.0,36.6 186.0,37.6 188.0,38.6 190.0,39.7 192.0,40.8 194.0,41.9 196.0,43.0 198.0,44.2 200.0,45.3 202.0,46.5 204.0,47.7 206.0,48.9 208.0,50.2 210.0,51.4 212.0,52.7 214.0,54.0 216.0,55.3 218.0,56.7 220.0,58.2 222.0,59.6 224.0,61.1 226.0,62.6 228.0,64.1 230.0,65.6 232.0,67.1 234.0,68.7 236.0,70.2 238.0,71.7 240.0,73.1 242.0,74.6 244.0,76.0 246.0,77.4 248.0,78.7 250.0,80.0 252.0,81.3 254.0,82.5 256.0,83.8 258.0,85.0 260.0,86.3 262.0,87.5 264.0,88.7 266.0,89.9 268.0,91.1 270.0,92.3 272.0,93.4 274.0,94.5 276.0,95.6 278.0,96.6 280.0,97.6 282.0,98.6 284.0,99.6 286.0,100.4 288.0,101.3 290.0,102.1 292.0,102.9 294.0,103.6 296.0,104.3 298.0,105.0 300.0,105.7 302.0,106.4 304.0,107.0 306.0,107.5 308.0,108.1 310.0,108.6 312.0,109.1 314.0,109.5 316.0,109.9 318.0,110.2 320.0,110.5 322.0,110.8 324.0,110.9 326.0,111.1 328.0,111.2 330.0,111.2 332.0,111.2 334.0,111.1 336.0,110.9 338.0,110.8 340.0,110.5 342.0,110.2 344.0,109.9 346.0,109.5 348.0,109.1 350.0,108.6 352.0,108.1 354.0,107.5 356.0,107.0 358.0,106.4 360.0,105.7 362.0,105.0 364.0,104.3 366.0,103.6 368.0,102.9 370.0,102.1 372.0,101.3 374.2,100.3 376.4,99.3 378.6,98.2 380.9,97.0 383.3,95.7 385.6,94.4 387.9,93.1 390.2,91.8 392.5,90.5 394.7,89.2 396.9,87.9 399.0,86.6 400.9,85.4 402.8,84.3 404.6,83.2 406.2,82.2 407.6,81.4 408.9,80.6 410.0,80.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"80.0\" x2=\"130.0\" y2=\"22.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"330.0\" y1=\"80.0\" x2=\"330.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"56.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"130.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"250.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"330.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"410.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><circle cx=\"50.0\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"250.0\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"410.0\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"458.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "At \\(t=2\\) and \\(t=7\\) it is the acceleration that is zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=0,5,9\\)",
+                "\\(t=2,7\\)",
+                "\\(t=5\\)",
+                "\\(t=2,5,7\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-adv-q32b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) the acceleration is negative.",
+              "hint": "Acceleration is the gradient of the velocity graph.",
+              "steps": [
+                {
+                  "explain": "Find where the graph is going down (red).",
+                  "work": "\\(2<t<7\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 140\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"80.0\" x2=\"443.6\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"450.0,80.0 442.0,83.2 442.0,76.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"130.0\" x2=\"50.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.0 53.2,16.0 46.8,16.0\" fill=\"#1e293b\"/><polyline points=\"50.0,80.0 50.5,79.7 51.2,79.3 51.9,78.9 52.7,78.5 53.6,78.0 54.5,77.5 55.5,77.0 56.6,76.5 57.6,75.9 58.8,75.3 59.9,74.6 61.0,73.9 62.2,73.2 63.4,72.5 64.5,71.7 65.7,70.8 66.8,69.9 67.9,69.0 69.0,68.0 70.0,67.0 71.0,65.9 71.9,64.7 72.8,63.4 73.7,62.1 74.5,60.6 75.4,59.2 76.2,57.6 77.0,56.1 77.9,54.5 78.8,52.9 79.6,51.3 80.6,49.7 81.5,48.1 82.5,46.5 83.6,45.0 84.7,43.5 85.9,42.1 87.2,40.8 88.5,39.6 90.0,38.4 91.5,37.3 93.2,36.2 94.9,35.1 96.7,34.1 98.6,33.0 100.5,32.0 102.5,31.0 104.6,30.1 106.6,29.2 108.8,28.3 110.9,27.5 113.0,26.7 115.2,26.0 117.4,25.4 119.5,24.7 121.7,24.2 123.8,23.7 125.9,23.4 128.0,23.0 130.0,22.8 132.0,22.6 134.0,22.6 136.0,22.6 138.0,22.7 140.0,22.8 142.0,23.0 144.0,23.3 146.0,23.6 148.0,24.0 150.0,24.4 152.0,24.9 154.0,25.4 156.0,26.0 158.0,26.6 160.0,27.2 162.0,27.8 164.0,28.5 166.0,29.2 168.0,29.9 170.0,30.6 172.0,31.3 174.0,32.1 176.0,32.9 178.0,33.8 180.0,34.7 182.0,35.6 184.0,36.6 186.0,37.6 188.0,38.6 190.0,39.7 192.0,40.8 194.0,41.9 196.0,43.0 198.0,44.2 200.0,45.3 202.0,46.5 204.0,47.7 206.0,48.9 208.0,50.2 210.0,51.4 212.0,52.7 214.0,54.0 216.0,55.3 218.0,56.7 220.0,58.2 222.0,59.6 224.0,61.1 226.0,62.6 228.0,64.1 230.0,65.6 232.0,67.1 234.0,68.7 236.0,70.2 238.0,71.7 240.0,73.1 242.0,74.6 244.0,76.0 246.0,77.4 248.0,78.7 250.0,80.0 252.0,81.3 254.0,82.5 256.0,83.8 258.0,85.0 260.0,86.3 262.0,87.5 264.0,88.7 266.0,89.9 268.0,91.1 270.0,92.3 272.0,93.4 274.0,94.5 276.0,95.6 278.0,96.6 280.0,97.6 282.0,98.6 284.0,99.6 286.0,100.4 288.0,101.3 290.0,102.1 292.0,102.9 294.0,103.6 296.0,104.3 298.0,105.0 300.0,105.7 302.0,106.4 304.0,107.0 306.0,107.5 308.0,108.1 310.0,108.6 312.0,109.1 314.0,109.5 316.0,109.9 318.0,110.2 320.0,110.5 322.0,110.8 324.0,110.9 326.0,111.1 328.0,111.2 330.0,111.2 332.0,111.2 334.0,111.1 336.0,110.9 338.0,110.8 340.0,110.5 342.0,110.2 344.0,109.9 346.0,109.5 348.0,109.1 350.0,108.6 352.0,108.1 354.0,107.5 356.0,107.0 358.0,106.4 360.0,105.7 362.0,105.0 364.0,104.3 366.0,103.6 368.0,102.9 370.0,102.1 372.0,101.3 374.2,100.3 376.4,99.3 378.6,98.2 380.9,97.0 383.3,95.7 385.6,94.4 387.9,93.1 390.2,91.8 392.5,90.5 394.7,89.2 396.9,87.9 399.0,86.6 400.9,85.4 402.8,84.3 404.6,83.2 406.2,82.2 407.6,81.4 408.9,80.6 410.0,80.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"130.0,22.8 132.0,22.6 134.0,22.6 136.0,22.6 138.0,22.7 140.0,22.8 142.0,23.0 144.0,23.3 146.0,23.6 148.0,24.0 150.0,24.4 152.0,24.9 154.0,25.4 156.0,26.0 158.0,26.6 160.0,27.2 162.0,27.8 164.0,28.5 166.0,29.2 168.0,29.9 170.0,30.6 172.0,31.3 174.0,32.1 176.0,32.9 178.0,33.8 180.0,34.7 182.0,35.6 184.0,36.6 186.0,37.6 188.0,38.6 190.0,39.7 192.0,40.8 194.0,41.9 196.0,43.0 198.0,44.2 200.0,45.3 202.0,46.5 204.0,47.7 206.0,48.9 208.0,50.2 210.0,51.4 212.0,52.7 214.0,54.0 216.0,55.3 218.0,56.7 220.0,58.2 222.0,59.6 224.0,61.1 226.0,62.6 228.0,64.1 230.0,65.6 232.0,67.1 234.0,68.7 236.0,70.2 238.0,71.7 240.0,73.1 242.0,74.6 244.0,76.0 246.0,77.4 248.0,78.7 250.0,80.0 252.0,81.3 254.0,82.5 256.0,83.8 258.0,85.0 260.0,86.3 262.0,87.5 264.0,88.7 266.0,89.9 268.0,91.1 270.0,92.3 272.0,93.4 274.0,94.5 276.0,95.6 278.0,96.6 280.0,97.6 282.0,98.6 284.0,99.6 286.0,100.4 288.0,101.3 290.0,102.1 292.0,102.9 294.0,103.6 296.0,104.3 298.0,105.0 300.0,105.7 302.0,106.4 304.0,107.0 306.0,107.5 308.0,108.1 310.0,108.6 312.0,109.1 314.0,109.5 316.0,109.9 318.0,110.2 320.0,110.5 322.0,110.8 324.0,110.9 326.0,111.1 328.0,111.2 330.0,111.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"80.0\" x2=\"130.0\" y2=\"22.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"330.0\" y1=\"80.0\" x2=\"330.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"56.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"130.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"250.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"330.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"410.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"458.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"62.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "5 < t < 9 is where velocity is negative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration is negative",
+                  "note": "Falling graph."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2<t<7\\)",
+                "\\(5<t<9\\)",
+                "\\(0<t<2\\)",
+                "\\(7<t<9\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          }
         }
       ]
     },

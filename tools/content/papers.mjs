@@ -161,6 +161,7 @@ export const PAPERS = [
   ['bhhs2022-adv', 'Baulkham Hills High School', 2022, 12, 'Trial', A],
   ['bbhs2022-adv', 'Blacktown Boys High School', 2022, 12, 'Trial', A],
   ['caringbah2021-adv', 'Caringbah High School', 2021, 12, 'Trial', A],
+  ['cths2021-adv', 'Cherrybrook Technology High School', 2021, 12, 'Trial', A],
   ['barker2023-y11e1', 'Barker College', 2023, 11, 'Preliminary', E1],
   ['bh2020-y11e1', 'Baulkham Hills High School', 2020, 11, 'Yearly', E1],
   ['blacktown2020-y11e1', 'Blacktown Boys High School', 2020, 11, 'Yearly', E1],

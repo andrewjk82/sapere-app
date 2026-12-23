@@ -6932,6 +6932,53 @@
             "\\(-\\dfrac{\\sqrt6}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cths2021-adv-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(2\\cos(2x)=-\\sqrt3\\) for \\(x\\) where \\(0\\le x\\le\\pi\\)",
+          "hint": "Solve for 2x over twice the interval.",
+          "steps": [
+            {
+              "explain": "Isolate.",
+              "work": "\\(\\cos2x=-\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "The range for \\(2x\\) is \\(0\\) to \\(2\\pi\\).",
+              "work": "\\(2x=\\dfrac{5\\pi}{6},\\ \\dfrac{7\\pi}{6}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(x=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets to halve; C solves the positive value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Interval doubles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{5\\pi}{12},\\dfrac{7\\pi}{12}\\)",
+            "\\(x=\\dfrac{5\\pi}{6},\\dfrac{7\\pi}{6}\\)",
+            "\\(x=\\dfrac{\\pi}{12},\\dfrac{11\\pi}{12}\\)",
+            "\\(x=\\dfrac{5\\pi}{12}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
