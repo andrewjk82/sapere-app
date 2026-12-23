@@ -5,9 +5,10 @@ import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
 import { getAssignedCurriculumTopics } from '../../utils/curriculumTopicOptions';
-import { baselineOf, examsSoon, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, SOURCE_LABEL, SOURCES, studentWeakness, topicsSet, weaknessByChapter } from '../../utils/studentWeakness';
+import { baselineOf, examsSoon, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, studentWeakness, topicsSet, WATCH_BELOW, WEAK_BELOW, weaknessByChapter } from '../../utils/studentWeakness';
 import { loadTopicHistory } from '../../services/topicHistoryService';
 import { withHistory } from '../../utils/topicHistory';
+import { examGap, monthlyResults } from '../../utils/lessonBrief';
 import { useToast } from '../../context/ToastContext';
 import { ReviewPage } from '../class/ExamMistakes';
 import ClassHomeworkModal from '../ClassHomeworkModal';
@@ -19,12 +20,32 @@ const TONE = { weak: 'r', watch: 'a', good: 'g', few: 'n' };
 const LEVEL = { weak: 'Weak', watch: 'Watch', good: 'Good', few: 'Too few' };
 const FOLLOW = { weak: ['r', 'Still weak'], better: ['a', 'Better'], waiting: ['n', 'Waiting'], fixed: ['g', 'Fixed'] };
 const FOLLOW_NEXT = { weak: 'Teach it again before more practice.', better: 'One more set should do it.' };
-const FILTERS = [['attention', 'Weak and watch'], ['all', 'All topics']];
+const FILTERS = [['attention', 'Weak and watch'], ['gap', 'Good at home, weak in papers'], ['all', 'All topics']];
+const COLUMNS = [['homework', 'Homework'], ['practice', 'Practice'], ['examPrep', 'Exam Prep'], ['paper', 'Papers']];
+const tone = (pct) => (pct < WEAK_BELOW ? 'r' : pct < WATCH_BELOW ? 'a' : 'g');
+const monthName = (key) => new Date(`${key}-15T12:00:00`).toLocaleDateString('en-AU', { month: 'short' });
 const shortDate = (k) => (k ? new Date(`${k}T12:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' }) : '');
 const num = (n) => (Number.isInteger(n) ? n : n.toFixed(1));
 const name = (t) => [t.code, t.title].filter(Boolean).join(' ');
 const inDays = (n) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
 const EVIDENCE_SHOWN = 8;
+
+// How one topic has gone, a bar a month. Only drawn when there are at least two months to compare.
+function Months({ topic }) {
+  const months = monthlyResults(topic);
+  if (months.length < 2) return null;
+  return (
+    <ol className="sd-wp-months" aria-label="Right answers by month">
+      {months.map((m) => (
+        <li key={m.month} title={`${m.n} questions`}>
+          <b>{m.pct}%</b>
+          <span className="sd-wp-bar"><i className={`is-${tone(m.pct)}`} style={{ height: `${Math.max(4, m.pct)}%` }} /></span>
+          <small>{monthName(m.month)}</small>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 function Evidence({ topic, onSolve, onOpenHomework }) {
   const [all, setAll] = useState(false);
@@ -129,7 +150,7 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
   const view = useMemo(() => studentWeakness({
     exams, sessions, papers, practice: allPractice, calculation, examPrep: examPrep.uid === accountUid ? examPrep.state : null,
   }), [exams, sessions, papers, allPractice, calculation, examPrep, accountUid]);
-  const chapters = useMemo(() => weaknessByChapter(filter === 'all' ? view.topics : view.topics.filter((t) => t.level === 'weak' || t.level === 'watch')), [view, filter]);
+  const chapters = useMemo(() => weaknessByChapter(filter === 'all' ? view.topics : filter === 'gap' ? view.topics.filter(examGap) : view.topics.filter((t) => t.level === 'weak' || t.level === 'watch')), [view, filter]);
 
   const already = useMemo(() => topicsSet(sessions), [sessions]);
   const canSet = useMemo(() => homeworkLessons(sessions).length > 0, [sessions]);
@@ -218,7 +239,8 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
             {FILTERS.map(([key, label]) => <button key={key} type="button" className={`sd-ch-pill${filter === key ? ' is-active' : ''}`} aria-pressed={filter === key} onClick={() => setFilter(key)}>{label}</button>)}
           </span>
         </h3>
-        {!chapters.length && <p className="sd-muted" style={{ margin: 0 }}>Nothing weak or to watch.</p>}
+        {!chapters.length && <p className="sd-muted" style={{ margin: 0 }}>{filter === 'gap' ? 'No topic like this. It needs at least two marked paper questions and five others on the same topic.' : 'Nothing weak or to watch.'}</p>}
+        {chapters.length > 0 && <p className="sd-wp-heads" aria-hidden="true">{COLUMNS.map(([key, label]) => <span key={key}>{label}</span>)}<span>Overall</span></p>}
         {chapters.map((ch) => (
           <div key={ch.id}>
             <p className="sd-ch-group sd-wp-ch">{ch.year} · {ch.title}</p>
@@ -228,15 +250,24 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
                   <span className={`sd-tag sd-tag--${TONE[t.level]}`}>{LEVEL[t.level]}</span>
                   <span className="sd-wp-name">
                     <b>{name(t)}</b>
-                    <small>{SOURCES.filter((s) => t.sources[s]).map((s) => `${SOURCE_LABEL[s]} ${t.sources[s].pct}%`).join(' · ')}{t.exam ? ` · in the ${t.exam.label}` : ''}</small>
+                    {t.exam && <small>In the {t.exam.label}</small>}
                   </span>
                   {t.change !== null && Math.abs(t.change) >= 10 && <span className={`sd-wp-change ${t.change > 0 ? 'sd-up' : 'sd-down'}`} title="Last 30 days compared with before">{t.change > 0 ? '▲' : '▼'} {Math.abs(t.change)}</span>}
+                  <span className="sd-wp-cells">
+                    {COLUMNS.map(([key, label]) => {
+                      const s = t.sources[key];
+                      return s
+                        ? <span key={key} className={`sd-wp-cell is-${tone(s.pct)}`}><em>{label} </em>{s.pct}%</span>
+                        : <span key={key} className="sd-wp-cell is-none"><em>{label} </em>–</span>;
+                    })}
+                  </span>
                   <span className="sd-wp-mastery">{t.level === 'few' ? '—' : `${t.mastery}%`}</span>
                 </button>
                 {open === t.topicId && (
                   <>
                     {t.kind && <p className="sd-wp-why"><b>{kindInfo(t.kind).label}.</b> {t.reason} {kindInfo(t.kind).next}</p>}
                     {t.level === 'few' && <p className="sd-wp-why">{t.n === 0 ? 'No question' : `Only ${t.n} ${t.n === 1 ? 'question' : 'questions'}`} counted so far; {MIN_QUESTIONS} are needed to judge.</p>}
+                    <Months topic={t} />
                     <p className="sd-wp-acts sd-wp-acts--row">{setButton(t)}{setTag(t)}</p>
                     <Evidence topic={t} onSolve={solve} onOpenHomework={() => onGoTab('homework')} />
                   </>
@@ -245,7 +276,7 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
             ))}
           </div>
         ))}
-        <p className="sd-muted sd-wp-foot">The % weighs past papers double and recent work more. Under 60% is weak, under 80% is to watch. Daily Practice covers the last 60 results; extra rounds are not included.</p>
+        <p className="sd-muted sd-wp-foot">The % weighs past papers double and recent work more. Under 60% is weak, under 80% is to watch. Daily Practice includes extra rounds and goes back to December 2026.</p>
       </section>
       {setting && <SetHomework topic={setting} student={student} sessions={sessions} onClose={() => setSetting(null)} />}
       {review && <ReviewPage items={review.items} onDone={solved} onClose={() => setReview(null)} />}

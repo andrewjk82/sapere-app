@@ -22,6 +22,7 @@ import ErrorBoundary from './ErrorBoundary';
 import ClassHomeworkModal from './ClassHomeworkModal';
 import PaperMarkList from './class/PaperMarkList';
 import ClassProgressCard from './ClassProgressCard';
+import LessonBrief from './class/LessonBrief';
 import { courseTopics } from '../utils/topicProgress';
 import HomeworkRedo from './homework/HomeworkRedo';
 import HomeworkSubmissionViewer from './homework/HomeworkSubmissionViewer';
@@ -712,6 +713,8 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
       </section>
 
       {lessonNav}
+
+      {student && <LessonBrief key={`brief:${studentId}`} student={student} sessions={sessions} date={lesson.date} />}
 
       <ClassMonthCalendar
         studentId={studentId}
