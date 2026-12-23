@@ -471,3 +471,17 @@
 .cls-pm-foot > span { margin-right: auto; }
 .cls-pm-q--marks { display: grid; align-content: center; justify-items: center; min-height: 54px; }
 .cls-pm-q--marks small { font-weight: 700; font-size: 0.78rem; opacity: 0.8; }
+
+/* Three lines before a lesson (class/LessonBrief.jsx) */
+.cls-brief { background: var(--clay-card, #fffaf2); border-radius: 22px; padding: 8px 24px; margin: 0 0 16px; color: var(--clay-ink, #4a2f2a); }
+.cls-brief--wait { min-height: 158px; }
+.cls-brief p { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; margin: 0; padding: 11px 0; line-height: 1.45; align-items: baseline; }
+.cls-brief p + p { border-top: 1px solid var(--clay-inset, #f3e7d5); }
+.cls-brief p[role='alert'] { grid-template-columns: 1fr; }
+.cls-brief span { font-size: 0.86rem; font-weight: 800; color: var(--clay-soft, #7a6a64); }
+.cls-brief b { font-weight: 800; overflow-wrap: anywhere; }
+.cls-brief em { font-style: normal; white-space: nowrap; margin-left: 6px; font-variant-numeric: tabular-nums; }
+.cls-brief em.is-g { color: #1f6b43; } .cls-brief em.is-r { color: #b3372f; }
+.cls-brief small { display: block; font-size: 0.88rem; font-weight: 600; color: var(--clay-soft, #7a6a64); }
+.cls-brief i { font-style: normal; font-weight: 600; color: var(--clay-soft, #7a6a64); }
+@media (max-width: 600px) { .cls-brief { padding: 6px 16px; } .cls-brief p { grid-template-columns: 1fr; gap: 2px; } }
