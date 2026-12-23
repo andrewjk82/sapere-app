@@ -53,6 +53,7 @@ export const flushExtraRounds = ({ uid, profile = null, extraRounds = [] }) => {
     };
   });
 
+  saveTopicHistory(uid, rounds.map((round) => ({ key: `${round.date}~x${round.finishedAt}`, topics: round.topics })));
   const [xpSaved, poolSaved, detailSaved] = queueWriteGroups(() => writeBatch(db), [
     [
       (batch) => batch.set(doc(db, 'users', uid), {
@@ -69,7 +70,6 @@ export const flushExtraRounds = ({ uid, profile = null, extraRounds = [] }) => {
     [(batch) => queueExtraRoundDone(batch, uid, rounds.flatMap((round) => round.shown || []))],
     detailWrites,
   ]);
-  saveTopicHistory(uid, rounds.map((round) => ({ key: `${round.date}~x${round.finishedAt}`, topics: round.topics })));
   // Only a refused XP write is retried: the rest are records, and XP must not be sent twice.
   xpSaved.catch((err) => {
     console.error('Extra round XP save failed:', err?.code || err);

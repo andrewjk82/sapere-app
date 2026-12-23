@@ -1975,6 +1975,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
           (studentProfile?.avatarStyle && studentProfile?.avatarSeed
             ? `https://api.dicebear.com/7.x/${studentProfile.avatarStyle}/svg?seed=${encodeURIComponent(studentProfile.avatarSeed)}`
             : `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(user.uid)}`);
+        // First, so it is already there when the result below tells the teacher's screens to look.
+        if (challengeType === 'daily' && !isAbandoned) saveTopicHistory(user.uid, [{ key: today, topics: encodeTopics(topicStats) }]);
         const [resultSaved, xpSaved] = queueWriteGroups(() => writeBatch(db), [
           // The result and what the teacher's dashboard shows.
           [
@@ -2026,7 +2028,6 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             }, { merge: true }),
           ],
         ]);
-        if (challengeType === 'daily' && !isAbandoned) saveTopicHistory(user.uid, [{ key: today, topics: encodeTopics(topicStats) }]);
         resultSaved.catch((err) => {
           console.error('Challenge result save failed:', err);
           showToast(`Save Failed: ${err?.message || 'Database error'}. Your score was ${actualScore}/${TOTAL_QUESTIONS}`, 'error');

@@ -484,6 +484,14 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
     });
     return () => { cancelled = true; };
   }, [weekKeys, today]);
+  // Changes when the student finishes (or the teacher resets) Daily Practice this week, and when a new week starts; null while loading.
+  const practiceSignalOf = (studentId) => {
+    if (todaySummary.status === 'loading' || weekKeys.some((k) => k < today && !pastWeek[k])) return null;
+    return [weekKeys[0], ...weekKeys.filter((k) => k <= today).map((k) => {
+      const d = (k === today ? todaySummary.data?.students : pastWeek[k])?.[studentId];
+      return d?.dailyDone ? `${d.dailyScore ?? ''}/${d.dailyTotal ?? ''}` : '';
+    })].join(',');
+  };
   const weekFor = (studentId, calcEnabled) => weekKeys.map((k) => {
     const summary = k === today ? (todaySummary.data?.students || {}) : (pastWeek[k] || {});
     return { key: k, future: k > today, state: k > today ? 'future' : dailyState(summary[studentId], calcEnabled) };
@@ -584,7 +592,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
       ))}
     </div>
   );
-  const shared = { typeSwitch, historyFresh, openReports, pendingGrading, onOpenReports, lessonNav, openLesson, mistakes, onCheckMistake: setMistakeReview, onAssignHomework: () => setHwOpen(true), unit, sessions, patchSessions, isNow, today, weekFor, findStudent, onSelectStudent, offline: todaySummary.status === 'offline' };
+  const shared = { typeSwitch, historyFresh, openReports, pendingGrading, onOpenReports, lessonNav, openLesson, mistakes, onCheckMistake: setMistakeReview, onAssignHomework: () => setHwOpen(true), unit, sessions, patchSessions, isNow, today, weekFor, practiceSignalOf, findStudent, onSelectStudent, offline: todaySummary.status === 'offline' };
 
   return (
     <div className="cls cls--clay">
@@ -670,7 +678,7 @@ function LessonTime({ unit, isNow }) {
   );
 }
 
-function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, patchSessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
+function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, patchSessions, isNow, today, weekFor, practiceSignalOf, findStudent, onSelectStudent, offline }) {
   const lesson = unit.sessions[0];
   const studentId = sessionStudentId(lesson);
   const student = findStudent(studentId);
@@ -714,7 +722,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
 
       {lessonNav}
 
-      {student && <LessonBrief key={`brief:${studentId}`} student={student} sessions={sessions} date={lesson.date} />}
+      {student && <LessonBrief key={`brief:${studentId}`} student={student} sessions={sessions} date={lesson.date} practiceSignal={practiceSignalOf(studentId)} />}
 
       <ClassMonthCalendar
         studentId={studentId}

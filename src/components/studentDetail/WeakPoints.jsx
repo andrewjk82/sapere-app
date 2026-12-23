@@ -6,7 +6,7 @@ import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
 import { getAssignedCurriculumTopics } from '../../utils/curriculumTopicOptions';
 import { baselineOf, examsSoon, homeworkLessons, kindInfo, markedPaperIds, MIN_QUESTIONS, studentWeakness, topicsSet, WATCH_BELOW, WEAK_BELOW, weaknessByChapter } from '../../utils/studentWeakness';
-import { loadTopicHistory } from '../../services/topicHistoryService';
+import useTopicHistory from '../../hooks/useTopicHistory';
 import { withHistory } from '../../utils/topicHistory';
 import { examGap, monthlyResults } from '../../utils/lessonBrief';
 import { useToast } from '../../context/ToastContext';
@@ -14,8 +14,8 @@ import { ReviewPage } from '../class/ExamMistakes';
 import ClassHomeworkModal from '../ClassHomeworkModal';
 
 // Teacher only: one student's weak points from past papers, homework, Daily Practice and Exam Prep together.
-// Lessons and practice results are already loaded by the page; opening this tab adds two or three Firestore reads (Exam Prep, and the
-// year's Daily Practice results per topic, since the full results are deleted after a week).
+// Lessons and practice results are already loaded by the page; opening this tab adds one Firestore read (Exam Prep), and
+// the year's Daily Practice results per topic when the student has practised since they were last read on this device.
 const TONE = { weak: 'r', watch: 'a', good: 'g', few: 'n' };
 const LEVEL = { weak: 'Weak', watch: 'Watch', good: 'Good', few: 'Too few' };
 const FOLLOW = { weak: ['r', 'Still weak'], better: ['a', 'Better'], waiting: ['n', 'Waiting'], fixed: ['g', 'Fixed'] };
@@ -109,7 +109,6 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
   const [papers, setPapers] = useState({});
   const [paperProblem, setPaperProblem] = useState(false);
   const [examPrep, setExamPrep] = useState({ uid: '', state: null, failed: false });
-  const [history, setHistory] = useState({ uid: '', days: null });
   const [filter, setFilter] = useState('attention');
   const [open, setOpen] = useState('');
   const [review, setReview] = useState(null);
@@ -136,15 +135,13 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
     return () => { cancelled = true; };
   }, [accountUid]);
 
-  useEffect(() => {
-    if (!accountUid) return undefined;
-    let cancelled = false;
-    loadTopicHistory(accountUid)
-      .then((days) => { if (!cancelled) setHistory({ uid: accountUid, days }); })
-      .catch((err) => console.warn('Older practice results not loaded:', err?.code || err));
-    return () => { cancelled = true; };
-  }, [accountUid]);
-  const allPractice = useMemo(() => withHistory(practice, history.uid === accountUid ? history.days : null), [practice, history, accountUid]);
+  // The recent results are live on this page: read the older ones again only when these change.
+  const practiceSignal = useMemo(() => (practice || []).map((s) => `${s.id}:${s.score ?? ''}:${s.extraSummary?.rounds ?? ''}:${s.offlineSets?.length ?? ''}`).sort().join(','), [practice]);
+  // No recent result: still loading, or none at all. Wait before believing it, or every visit would look like a change.
+  const [waited, setWaited] = useState(false);
+  useEffect(() => { const t = window.setTimeout(() => setWaited(true), 3000); return () => window.clearTimeout(t); }, []);
+  const { days: olderDays } = useTopicHistory(accountUid, 'page', practiceSignal || waited ? practiceSignal : null);
+  const allPractice = useMemo(() => withHistory(practice, olderDays), [practice, olderDays]);
 
   const exams = useMemo(() => examsSoon(student), [student]);
   const view = useMemo(() => studentWeakness({
