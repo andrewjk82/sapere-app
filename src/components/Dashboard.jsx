@@ -29,6 +29,7 @@ import { seedLeaderboardFromExistingData } from '../services/leaderboardService'
 import JourneyMapSnapshot from './JourneyMapSnapshot';
 import MedalShelf from './MedalShelf';
 import OnlineStudySessionCard from './OnlineStudySessionCard';
+import { lessonsOnly, paperOnlyExtras } from '../utils/extraHomework';
 import { getHomeworkItems, getHomeworkHistory, curriculumDocIdsForProfile } from '../utils/homework';
 import { loadHomeworkLocal } from '../utils/homeworkLocalStore';
 import { wrongQuestions, redoStoreUid, redoRemaining, OPEN_REDO_FLAG } from '../utils/homeworkRedo';
@@ -254,6 +255,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     setActiveTab?.('Curriculum');
   };
 
+  const ownLessons = useMemo(() => lessonsOnly(studentSessions), [studentSessions]);
   const lessons = useMemo(() => {
     const getTime = (s) => {
       try {
@@ -270,8 +272,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         return new Date(y, m - 1, d, hours, minutes).getTime();
       } catch (e) { return 0; }
     };
-    return studentSessions.map((s) => ({ s, at: getTime(s) })).sort((a, b) => a.at - b.at);
-  }, [studentSessions]);
+    return ownLessons.map((s) => ({ s, at: getTime(s) })).sort((a, b) => a.at - b.at);
+  }, [ownLessons]);
   const nextLesson = useMemo(() => lessons.find((l) => l.at > Date.now())?.s, [lessons]);
   // Join button: only for a lesson the teacher marked online, or any lesson of an "always online" student.
   const joinLink = joinLinkFor(lessons, profile);
@@ -452,8 +454,9 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       });
     });
     const hwItems = getHomeworkItems(studentSessions);
-    const pending = hwItems.filter(i => i.status === 'todo');
-    if (hwItems.length > 0) rows.push({
+    const onPaper = paperOnlyExtras(studentSessions);
+    const pending = [...hwItems.filter(i => i.status === 'todo'), ...onPaper];
+    if (hwItems.length + onPaper.length > 0) rows.push({
       key: 'homework',
       kind: 'must',
       icon: PenLine,
@@ -502,8 +505,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   // opens in Curriculum with those notes. "This lesson" = the topic after them (3C).
   const lessonDates = useMemo(() => {
     const today = new Date().toLocaleDateString('en-CA');
-    return studentSessions.filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id).map((s) => s.date);
-  }, [studentSessions, nextLesson?.id]);
+    return ownLessons.filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id).map((s) => s.date);
+  }, [ownLessons, nextLesson?.id]);
   const [noteDates, setNoteDates] = useState([]);
   useEffect(() => {
     if (isAdmin || !user?.uid) return undefined;
@@ -516,14 +519,14 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     // The teacher's "Today covered" on the latest past lesson wins; the topics the student happened to write notes on
     // (any year, any day) are only the fallback. Otherwise notes on an older-year topic send "This lesson" backwards.
     const today = new Date().toLocaleDateString('en-CA');
-    const covered = studentSessions
+    const covered = ownLessons
       .filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id && Array.isArray(s.learnedTopics) && s.learnedTopics.length > 0)
       .sort((a, b) => b.date.localeCompare(a.date))[0];
     const coveredIds = (covered?.learnedTopics || []).map((t) => t?.id).filter(Boolean);
     if (coveredIds.length) return { topicIds: coveredIds, date: covered.date };
     const picked = pickLastLessonTopics(mergeNoteDates(loadTopicWriting(user.uid), noteDates), lessonDates);
     return picked ? { topicIds: picked.topicIds, date: picked.date } : { topicIds: [], date: '' };
-  }, [isAdmin, user?.uid, noteDates, lessonDates, studentSessions, nextLesson?.id]);
+  }, [isAdmin, user?.uid, noteDates, lessonDates, ownLessons, nextLesson?.id]);
   const lastLessonTopicIds = lastLesson.topicIds;
   // A topic the student opened themselves after that lesson day beats "the next topic" (e.g. revision
   // homework recorded 5A–5F while the class is really up to 7G).

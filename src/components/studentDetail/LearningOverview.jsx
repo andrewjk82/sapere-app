@@ -1,3 +1,4 @@
+import { isHomeworkLate } from "../../utils/extraHomework";
 import { useMemo } from "react";
 import { mistakeItemFromSession, MISTAKES_REVIEWED_FIELD } from "../../utils/lessonMistakes";
 
@@ -31,7 +32,7 @@ export default function LearningOverview({ student, dailyStats = [], sessions, t
     const accLast = accuracy(dailyStats, lastStart, lastEnd);
 
     const list = Array.isArray(sessions) ? sessions : [];
-    const notIn = list.filter((s) => homeworkOpen(s) && (s.date || "") < today).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    const notIn = list.filter((s) => homeworkOpen(s) && isHomeworkLate(s, today)).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     const toCheck = list.filter((s) => s.homeworkStatus === "submitted");
     const mistakes = list.filter((s) => !s[MISTAKES_REVIEWED_FIELD] && (s.homeworkStatus === "checked" || s.isHomeworkCompleted === true) && mistakeItemFromSession(s));
     const exams = ["", "ext1"].flatMap((p) => [1, 2, 3, 4].map((t) => ({ label: `${p ? "Ext 1 " : ""}Term ${t} exam`, date: student?.[`${p}term${t}ExamDate`] })))

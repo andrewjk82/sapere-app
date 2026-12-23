@@ -1,3 +1,4 @@
+import { lessonsOnly } from '../utils/extraHomework';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useBodyScrollLock } from '../utils/useBodyScrollLock';
 import { createPortal } from 'react-dom';
@@ -236,7 +237,7 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   const lessonDate = session.date || '';
   const buildCovered = () => {
     const map = new Map();
-    (Array.isArray(sessions) ? sessions : []).forEach((s) => {
+    lessonsOnly(sessions).forEach((s) => {
       const mine = memberIds.includes(s?.studentId) || (Array.isArray(s?.groupStudents) && s.groupStudents.some((g) => memberIds.includes(g.studentId)));
       if (!mine || !Array.isArray(s.learnedTopics) || (s.date || '') > (lessonDate || '9999')) return;
       s.learnedTopics.forEach((t) => {

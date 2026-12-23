@@ -1,3 +1,5 @@
+import { isExtraHomework } from './extraHomework.js';
+
 // Pure helpers for the lesson "Today covered" picker (Schedule).
 // Topic options are flat, in curriculum order:
 //   { id, label, chapterId, chapterTitle, code, title, groupKey, groupLabel, groupShort, completed }
@@ -53,7 +55,7 @@ export const findPreviousCoveredSession = (sessions = [], current = {}) => {
   const before = current.date || '9999-99-99';
   let best = null;
   for (const s of sessions) {
-    if (!s || s.id === current.id) continue;
+    if (!s || s.id === current.id || isExtraHomework(s)) continue;
     const sid = s.studentId || s.groupStudents?.[0]?.studentId;
     if (sid !== studentId || !(s.date < before)) continue;
     if (!Array.isArray(s.learnedTopics) || s.learnedTopics.length === 0) continue;

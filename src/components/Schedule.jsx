@@ -15,6 +15,7 @@ import { normalizeExamEntry, formatExamTime } from '../utils/examCountdown';
 import { keyDatesFor, keyDatesOn } from '../utils/nswKeyDates';
 import { localCache } from '../services/localCacheService';
 import { getCachedSessions } from '../utils/sessionsCache';
+import { lessonsOnly } from '../utils/extraHomework';
 import { subscribeStudentSessions, fetchStudentSessionsRange, sessionWindowStart } from '../services/studentSessionsService';
 import ScheduleLessonModal from './ScheduleLessonModal';
 import LessonTopicPicker from './schedule/LessonTopicPicker';
@@ -336,7 +337,8 @@ const Schedule = ({ students = [] }) => {
         }
 
         // Shared, date-windowed listener (services/studentSessionsService) — it also refreshes the sessions cache.
-        unsub1 = subscribeStudentSessions(user.uid, (docs) => {
+        unsub1 = subscribeStudentSessions(user.uid, (all) => {
+          const docs = lessonsOnly(all);
           studentWindowDocsRef.current = docs;
           const byId = new Map();
           olderStudentWeeksRef.current.forEach((week) => (week || []).forEach((d) => byId.set(d.id, d)));
@@ -813,7 +815,8 @@ const Schedule = ({ students = [] }) => {
     if (visibleWeekStart >= sessionWindowStart() || older.has(visibleWeekStart)) return undefined;
     older.set(visibleWeekStart, null);
     fetchStudentSessionsRange(user.uid, visibleWeekStart, visibleWeekEnd)
-      .then((docs) => {
+      .then((all) => {
+        const docs = lessonsOnly(all);
         older.set(visibleWeekStart, docs);
         if (docs.length === 0) return;
         const byId = new Map();

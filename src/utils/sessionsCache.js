@@ -7,6 +7,7 @@
  * receives data (i.e. only on real changes after the initial snapshot).
  */
 import { localCache } from '../services/localCacheService';
+import { lessonsOnly } from './extraHomework';
 
 export const sessionsCacheKey = (uid) => `student-sessions-v2-${uid || 'anon'}`;
 
@@ -57,7 +58,7 @@ export const getCachedSessions = (uid) => {
 
 export const setCachedSessions = (uid, sessions, { notify = true } = {}) => {
   if (!uid) return;
-  const slim = (Array.isArray(sessions) ? sessions : []).map(slimSession).filter(Boolean);
+  const slim = lessonsOnly(sessions).map(slimSession).filter(Boolean);
   const fingerprint = sessionsFingerprint(slim);
   const prev = localCache.get(sessionsCacheKey(uid));
   if (prev?.fingerprint === fingerprint) {

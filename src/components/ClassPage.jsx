@@ -1,3 +1,4 @@
+import { lessonsOnly } from '../utils/extraHomework';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { doc, getDoc, writeBatch, updateDoc, serverTimestamp } from 'firebase/firestore';
@@ -684,9 +685,9 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
   const studentId = sessionStudentId(lesson);
   const student = findStudent(studentId);
 
-  const past = useMemo(() => (sessions || []).filter((s) => s.id !== lesson.id && (s.date || '') < (lesson.date || '') && s.attendance !== 'cancelled').sort(byTime), [sessions, lesson]);
+  const past = useMemo(() => lessonsOnly(sessions).filter((s) => s.id !== lesson.id && (s.date || '') < (lesson.date || '') && s.attendance !== 'cancelled').sort(byTime), [sessions, lesson]);
   const lastLesson = past[past.length - 1] || null;
-  const nextLesson = useMemo(() => (sessions || []).filter((s) => s.id !== lesson.id && (s.date || '') > (lesson.date || '')).sort(byTime)[0] || null, [sessions, lesson]);
+  const nextLesson = useMemo(() => lessonsOnly(sessions).filter((s) => s.id !== lesson.id && (s.date || '') > (lesson.date || '')).sort(byTime)[0] || null, [sessions, lesson]);
   const openHomework = useMemo(() => (sessions || []).filter((s) => s.id !== lesson.id && homeworkOpen(s)).sort((a, b) => (b.date || '').localeCompare(a.date || '')), [sessions, lesson]);
   // The Homework card lists everything still open, including what was just set in this lesson.
   const allOpenHomework = useMemo(() => (sessions || []).filter(homeworkOpen).sort((a, b) => (b.date || '').localeCompare(a.date || '')), [sessions]);
@@ -696,7 +697,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
     if (!topics.length || !sessions) return { year, topics, index: -1 };
     const at = new Map(topics.map((t, i) => [t.id, i]));
     let index = -1;
-    sessions.forEach((s) => (s.learnedTopics || []).forEach((t) => { const i = at.get(t?.id); if (i !== undefined && i > index) index = i; }));
+    lessonsOnly(sessions).forEach((s) => (s.learnedTopics || []).forEach((t) => { const i = at.get(t?.id); if (i !== undefined && i > index) index = i; }));
     return { year, topics, index };
   })();
   const suggested = progress.index >= 0 ? progress.topics[progress.index + 1] || null : null;
@@ -729,7 +730,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
         studentId={studentId}
         student={student}
         studentName={studentName}
-        lessons={sessions || []}
+        lessons={lessonsOnly(sessions)}
         loading={!sessions}
         currentId={lesson.id}
         defaultDate={lesson.date}

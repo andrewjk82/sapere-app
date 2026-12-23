@@ -194,6 +194,8 @@
 @media (prefers-reduced-motion: reduce) { .sd-switch::after { transition: none; } }
 
 .sd-hw-groups { display: grid; gap: 16px; }
+.sd-hw-add { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.sd-hw-add .sd-h { margin: 0 0 2px; } .sd-hw-add p { margin: 0; }
 .sd-count { display: inline-block; margin-left: 6px; min-width: 22px; text-align: center; border-radius: 999px; padding: 0 7px; background: #f3ebdf; color: #7a6a64; font-size: 0.78rem; font-variant-numeric: tabular-nums; }
 .sd-hw-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .sd-hw { background: #fff; border: 1px solid #f0e2cc; border-radius: 18px; padding: 12px 14px; display: grid; gap: 8px; min-width: 0; }
