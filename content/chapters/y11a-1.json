@@ -28661,6 +28661,57 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(2+\\dfrac{t^2}{t+1}-\\left(1+\\dfrac{1}{t+1}\\right)\\).",
+          "hint": "Remove the bracket, then put everything over t + 1.",
+          "steps": [
+            {
+              "explain": "Remove the bracket.",
+              "work": "\\(2+\\dfrac{t^2}{t+1}-1-\\dfrac{1}{t+1}\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(1+\\dfrac{t^2-1}{t+1}\\)"
+            },
+            {
+              "explain": "Difference of two squares.",
+              "work": "\\(1+\\dfrac{(t-1)(t+1)}{t+1}\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(1+t-1=t\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C lose the minus in front of the bracket; D forgets the 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Watch the minus sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(t\\)",
+            "\\(t+2\\)",
+            "\\(\\dfrac{t^2+1}{t+1}\\)",
+            "\\(t-1\\)"
+          ],
+          "answer": 0
         }
       ]
     },

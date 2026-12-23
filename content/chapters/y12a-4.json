@@ -10111,6 +10111,53 @@
             "\\(3e^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(y=x^2e^{6x}\\).",
+          "hint": "Product rule.",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(u=x^2,\\ v=e^{6x}\\)"
+            },
+            {
+              "explain": "Derivatives.",
+              "work": "\\(u'=2x,\\ v'=6e^{6x}\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(2xe^{6x}+6x^2e^{6x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B multiplies the derivatives; C forgets the 6; D subtracts."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2xe^{6x}+6x^2e^{6x}\\)",
+            "\\(12xe^{6x}\\)",
+            "\\(2xe^{6x}+x^2e^{6x}\\)",
+            "\\(2xe^{6x}-6x^2e^{6x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -21953,6 +22000,57 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area bounded by the curve \\(y=3e^{2x}\\), the \\(x\\)-axis and the lines \\(x=1\\) and \\(x=5\\).\nLeave your answer correct to 1 decimal place.",
+          "hint": "Integrate between 1 and 5.",
+          "steps": [
+            {
+              "explain": "Set up.",
+              "work": "\\(A=\\int_1^5 3e^{2x}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{3}{2}\\left[e^{2x}\\right]_1^5\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{3}{2}(e^{10}-e^2)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(33028.6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others forget to divide by 2 or drop the 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "1 decimal place",
+              "note": "Round at the end."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "33028.6",
+            "66057.2",
+            "22019.1",
+            "99085.7"
+          ],
+          "answer": 0
         }
       ]
     },

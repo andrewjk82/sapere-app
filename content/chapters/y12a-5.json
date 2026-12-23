@@ -8477,6 +8477,53 @@
             "3"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the second derivative of \\(y=\\ln(4x-1)\\).",
+          "hint": "Differentiate, write it as a power, differentiate again.",
+          "steps": [
+            {
+              "explain": "First derivative.",
+              "work": "\\(y'=\\dfrac{4}{4x-1}=4(4x-1)^{-1}\\)"
+            },
+            {
+              "explain": "Differentiate again with the chain rule.",
+              "work": "\\(y''=-4(4x-1)^{-2}\\times4\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{-16}{(4x-1)^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B misses the inner 4; C is the first derivative; D loses the sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "second derivative",
+              "note": "Differentiate twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-16}{(4x-1)^2}\\)",
+            "\\(\\dfrac{-4}{(4x-1)^2}\\)",
+            "\\(\\dfrac{4}{4x-1}\\)",
+            "\\(\\dfrac{16}{(4x-1)^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17203,6 +17250,57 @@
             "\\(p=2\\)",
             "\\(p=-2\\)",
             "\\(p=\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_1^3\\dfrac{2\\,dx}{5x-2}\\) correct to 2 decimal places.",
+          "hint": "The top must be adjusted to the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Adjust.",
+              "work": "\\(\\dfrac{2}{5}\\int_1^3\\dfrac{5}{5x-2}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{2}{5}\\left[\\ln(5x-2)\\right]_1^3\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{2}{5}(\\ln13-\\ln3)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(0.59\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1.47 forgets the 2 over 5; 2.93 multiplies by 2; 0.23 uses one limit wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "2 decimal places",
+              "note": "Round last."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.59",
+            "1.47",
+            "2.93",
+            "0.23"
           ],
           "answer": 0
         }

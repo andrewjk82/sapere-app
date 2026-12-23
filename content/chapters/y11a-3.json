@@ -17364,6 +17364,49 @@
             "Many-to-one"
           ],
           "answer": 1
+        },
+        {
+          "id": "bhhs2022-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the domain for \\(y=\\dfrac{1}{x-4}\\)?",
+          "hint": "You cannot divide by zero.",
+          "steps": [
+            {
+              "explain": "The bottom cannot be zero.",
+              "work": "\\(x-4\\ne0\\)"
+            },
+            {
+              "explain": "So x can be anything except 4.",
+              "work": "\\((-\\infty,4)\\cup(4,\\infty)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "C includes 4; D includes 4; B leaves out most numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Exclude zero denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\infty,4)\\cup(4,\\infty)\\)",
+            "\\((-4,4)\\)",
+            "\\((-\\infty,4]\\cup[4,\\infty)\\)",
+            "\\((-\\infty,\\infty)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -20500,6 +20543,62 @@
             "\\(y=\\dfrac{2}{5}x-\\dfrac{3}{5}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "bhhs2022-adv-q18",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Determine the angle of inclination \\(\\theta\\) of the line \\(x+y+1=0\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"66.0\" y1=\"100.0\" x2=\"268.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"274.0,100.0 267.0,102.8 267.0,97.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"164.0\" x2=\"170.0\" y2=\"17.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 172.8,19.0 167.2,19.0\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"79.1\" y2=\"49.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"74.0,44.0 82.9,47.8 77.8,52.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"188.9\" y2=\"158.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"194.0,164.0 185.1,160.2 190.2,155.1\" fill=\"#1e293b\"/><path d=\"M150,100 A20,20 0 0 0 115.9,85.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"138.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"232.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y + 1 = 0</text></svg>"
+          },
+          "hint": "The gradient is the tangent of the angle of inclination.",
+          "steps": [
+            {
+              "explain": "Gradient.",
+              "work": "\\(y=-x-1\\Rightarrow m=-1\\)"
+            },
+            {
+              "explain": "Tangent of the angle.",
+              "work": "\\(\\tan\\theta=-1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"66.0\" y1=\"100.0\" x2=\"268.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"274.0,100.0 267.0,102.8 267.0,97.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"164.0\" x2=\"170.0\" y2=\"17.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 172.8,19.0 167.2,19.0\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"79.1\" y2=\"49.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"74.0,44.0 82.9,47.8 77.8,52.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"188.9\" y2=\"158.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"194.0,164.0 185.1,160.2 190.2,155.1\" fill=\"#1e293b\"/><path d=\"M150,100 A20,20 0 0 0 115.9,85.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"138.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"232.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y + 1 = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "The related acute angle is 45°, and the angle is obtuse.",
+              "work": "\\(\\theta=180^\\circ-45^\\circ=135^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"66.0\" y1=\"100.0\" x2=\"268.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"274.0,100.0 267.0,102.8 267.0,97.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"164.0\" x2=\"170.0\" y2=\"17.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 172.8,19.0 167.2,19.0\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"79.1\" y2=\"49.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"74.0,44.0 82.9,47.8 77.8,52.9\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"188.9\" y2=\"158.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"194.0,164.0 185.1,160.2 190.2,155.1\" fill=\"#1e293b\"/><path d=\"M150,100 A20,20 0 0 0 115.9,85.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"138.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"232.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y + 1 = 0</text><path d=\"M164,100 A34,34 0 0 1 154.0,124.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"182.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "45° is the acute angle; −45° is not an inclination; 120° has a different gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle of inclination",
+              "note": "\\(m=\\tan\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(135^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(-45^\\circ\\)",
+            "\\(120^\\circ\\)"
+          ],
+          "answer": 0
         }
       ]
     },

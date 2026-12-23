@@ -28761,6 +28761,53 @@
             "\\(P(-19,2)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The function \\(y=\\log_{10}x\\) is transformed to \\(y=3\\log_{10}[2(x+5)]-4\\) using only four steps.\nWhich of the following is not one of the correct steps to transform \\(y=\\log_{10}x\\) to the new graph?",
+          "hint": "Think carefully about the dilation factor inside the bracket.",
+          "steps": [
+            {
+              "explain": "Inside: 2 multiplies x, so the graph is compressed horizontally.",
+              "work": "\\(\\text{factor }\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "x + 5 moves left 5; 3 in front stretches vertically; −4 moves down 4.",
+              "work": "\\(\\text{A, B, C are correct}\\)"
+            },
+            {
+              "explain": "So the wrong step is the horizontal factor 2.",
+              "work": "\\(\\text{D}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, B and C are correct steps."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is not one of",
+              "note": "Find the false step."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "Translate down by 4 units",
+            "Translate to the left by 5 units",
+            "Vertical dilation by a factor of 3",
+            "Horizontal dilation by a factor of 2"
+          ],
+          "answer": 3
         }
       ]
     },

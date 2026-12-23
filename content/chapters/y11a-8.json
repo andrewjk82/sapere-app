@@ -9612,6 +9612,108 @@
             "\\(x=-\\dfrac{1}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\log_5(x+1)-\\log_5x=2\\).",
+          "hint": "Combine the logs, then write in index form.",
+          "steps": [
+            {
+              "explain": "Quotient law.",
+              "work": "\\(\\log_5\\dfrac{x+1}{x}=2\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(\\dfrac{x+1}{x}=25\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x+1=25x\\)\n\\(x=\\dfrac{1}{24}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use 2 times 5 or add the 1 wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Log laws."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{1}{24}\\)",
+            "\\(x=\\dfrac{1}{9}\\)",
+            "\\(x=24\\)",
+            "\\(x=\\dfrac{1}{26}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(4^x-2^{x+2}=32\\).",
+          "hint": "Let u equal 2 to the x.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\((2^x)^2-4\\times2^x-32=0\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(u^2-4u-32=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((u-8)(u+4)=0\\)"
+            },
+            {
+              "explain": "A power of 2 is positive.",
+              "work": "\\(2^x=8\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B keeps the impossible root; 8 is u, not x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Quadratic in \\(2^x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=3\\)",
+            "\\(x=3\\) or \\(x=-2\\)",
+            "\\(x=8\\)",
+            "\\(x=2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

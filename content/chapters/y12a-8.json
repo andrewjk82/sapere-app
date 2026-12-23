@@ -17312,6 +17312,240 @@
             "number": "33",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q13",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The table below shows the future value of an annuity with a contribution of $1.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 142\" width=\"100%\" height=\"auto\" style=\"max-width:372px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Period</text><rect x=\"66\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1%</text><rect x=\"126\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2%</text><rect x=\"186\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3%</text><rect x=\"246\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4%</text><rect x=\"306\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5%</text><rect x=\"6\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"66\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0301</text><rect x=\"126\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0604</text><rect x=\"186\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0909</text><rect x=\"246\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.1216</text><rect x=\"306\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.1525</text><rect x=\"6\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"66\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.0604</text><rect x=\"126\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.1216</text><rect x=\"186\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.1836</text><rect x=\"246\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.2465</text><rect x=\"306\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.3101</text><rect x=\"6\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"66\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.1010</text><rect x=\"126\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.2040</text><rect x=\"186\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.3091</text><rect x=\"246\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.4163</text><rect x=\"306\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.5256</text><rect x=\"6\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"66\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.1520</text><rect x=\"126\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.3081</text><rect x=\"186\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.4684</text><rect x=\"246\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.6330</text><rect x=\"306\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.8019</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "bhhs2022-adv-q13a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) Angela is saving for a holiday by contributing $700 into an annuity that pays interest at the rate of 8% p.a., compounded half-yearly. Use the table above to find how much she will have in 3 years' time.",
+              "hint": "Change the rate and the time into half-year periods.",
+              "steps": [
+                {
+                  "explain": "Periods.",
+                  "work": "\\(3\\times2=6\\)"
+                },
+                {
+                  "explain": "Rate per period.",
+                  "work": "\\(8\\%\\div2=4\\%\\)"
+                },
+                {
+                  "explain": "Read the table (highlighted).",
+                  "work": "\\(6.6330\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 142\" width=\"100%\" height=\"auto\" style=\"max-width:372px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Period</text><rect x=\"66\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1%</text><rect x=\"126\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2%</text><rect x=\"186\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3%</text><rect x=\"246\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4%</text><rect x=\"306\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5%</text><rect x=\"6\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"66\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0301</text><rect x=\"126\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0604</text><rect x=\"186\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0909</text><rect x=\"246\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.1216</text><rect x=\"306\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.1525</text><rect x=\"6\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"66\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.0604</text><rect x=\"126\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.1216</text><rect x=\"186\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.1836</text><rect x=\"246\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.2465</text><rect x=\"306\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.3101</text><rect x=\"6\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"66\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.1010</text><rect x=\"126\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.2040</text><rect x=\"186\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.3091</text><rect x=\"246\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.4163</text><rect x=\"306\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.5256</text><rect x=\"6\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"66\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.1520</text><rect x=\"126\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.3081</text><rect x=\"186\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.4684</text><rect x=\"246\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.6330</text><rect x=\"306\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.8019</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(700\\times6.6330=\\$4643.10\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong table entry or no interest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "half-yearly",
+                  "note": "6 periods at 4%."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$4643\\).10",
+                "\\(\\$2271\\).64",
+                "\\(\\$4761\\).33",
+                "\\(\\$4200\\).00"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q13b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) Grace is saving for the same trip and needs $6000 in total. How much more than Angela does she need to contribute each half year, using the same annuity, if she wishes to have enough money in 3 years' time?",
+              "hint": "Find Grace's payment, then compare with 700.",
+              "steps": [
+                {
+                  "explain": "Same table value.",
+                  "work": "\\(x\\times6.6330=6000\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 142\" width=\"100%\" height=\"auto\" style=\"max-width:372px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Period</text><rect x=\"66\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1%</text><rect x=\"126\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2%</text><rect x=\"186\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3%</text><rect x=\"246\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4%</text><rect x=\"306\" y=\"6\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5%</text><rect x=\"6\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"66\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0301</text><rect x=\"126\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0604</text><rect x=\"186\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.0909</text><rect x=\"246\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.1216</text><rect x=\"306\" y=\"32\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.1525</text><rect x=\"6\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"66\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.0604</text><rect x=\"126\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.1216</text><rect x=\"186\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.1836</text><rect x=\"246\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.2465</text><rect x=\"306\" y=\"58\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.3101</text><rect x=\"6\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"66\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.1010</text><rect x=\"126\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.2040</text><rect x=\"186\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.3091</text><rect x=\"246\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.4163</text><rect x=\"306\" y=\"84\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.5256</text><rect x=\"6\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"66\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"96.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.1520</text><rect x=\"126\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"156.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.3081</text><rect x=\"186\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"216.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.4684</text><rect x=\"246\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.6330</text><rect x=\"306\" y=\"110\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"336.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6.8019</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=\\$904.57\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(904.57-700=\\$204.57\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "904.57 is Grace's whole payment; the others do not use the factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "How much more",
+                  "note": "Difference."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$204\\).57",
+                "\\(\\$904\\).57",
+                "\\(\\$300\\).00",
+                "\\(\\$1356\\).90"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bhhs2022-adv-q34",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "$2000 is invested into a credit union account at the beginning of each year and interest is paid at the end of each year, at a rate of 6.5% per annum, on the balance in the account at that time.",
+          "parts": [
+            {
+              "id": "bhhs2022-adv-q34a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "a) Show that the value of the investment at the end of the 3 years is $6814.35.",
+              "hint": "Each deposit earns interest for a different number of years.",
+              "steps": [
+                {
+                  "explain": "First deposit grows 3 years, second 2, third 1.",
+                  "work": "\\(2000(1.065)^3+2000(1.065)^2+2000(1.065)\\)"
+                },
+                {
+                  "explain": "Evaluate each.",
+                  "work": "\\(2415.90+2268.45+2130\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(6814.35\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Track each deposit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "34a",
+                "origin": "teacher"
+              },
+              "answer": "\\(2000(1.065^3+1.065^2+1.065)=6814.35\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-adv-q34b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "b) At the end of how many years, before the next \\(2000 is invested, would the accumulated amount in the account first exceed \\)100 000?",
+              "hint": "Write the balance after n years as a geometric series.",
+              "steps": [
+                {
+                  "explain": "Balance after n years.",
+                  "work": "\\(2000\\times1.065\\times\\dfrac{1.065^n-1}{0.065}\\)"
+                },
+                {
+                  "explain": "Set it above 100 000.",
+                  "work": "\\(\\dfrac{2130}{0.065}(1.065^n-1)>100000\\)"
+                },
+                {
+                  "explain": "Isolate the power.",
+                  "work": "\\(1.065^n>4.0516\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(n>22.22\\)"
+                },
+                {
+                  "explain": "Next whole year.",
+                  "work": "\\(n=23\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "22 is just below the target; 24 is a year late."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first exceed",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "34b",
+                "origin": "teacher"
+              },
+              "options": [
+                "23",
+                "22",
+                "24",
+                "16"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -19475,6 +19475,53 @@
             "\\(1458x^{15}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "bhhs2022-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If three positive numbers are inserted between 2 and 1250 such that the resulting sequence is a geometric progression, which of the following is not among the numbers inserted?",
+          "hint": "There are five terms, so there are four equal multiplications.",
+          "steps": [
+            {
+              "explain": "First term 2 and fifth term 1250.",
+              "work": "\\(2r^4=1250\\)"
+            },
+            {
+              "explain": "Solve, r positive.",
+              "work": "\\(r^4=625\\Rightarrow r=5\\)"
+            },
+            {
+              "explain": "The sequence.",
+              "work": "\\(2,\\ 10,\\ 50,\\ 250,\\ 1250\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "10, 50 and 250 are all in the sequence."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is not among",
+              "note": "Find the missing one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "10",
+            "25",
+            "50",
+            "250"
+          ],
+          "answer": 1
         }
       ]
     },

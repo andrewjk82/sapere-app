@@ -19109,6 +19109,62 @@
             "school": "Ravenswood",
             "number": "4"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\cos A=\\dfrac{3}{5}\\) and \\(0^\\circ<A<90^\\circ\\), which of the following represents the value of \\(\\cot A\\)?",
+          "hint": "Draw a right-angled triangle.",
+          "steps": [
+            {
+              "explain": "Adjacent 3, hypotenuse 5.",
+              "work": "\\(\\cos A=\\dfrac{3}{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,170.0 220.0,170.0 220.0,50.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"220.0,170.0 209.0,170.0 209.0,159.0 220.0,159.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"220.0\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"140.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"125.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Pythagoras gives the opposite side.",
+              "work": "\\(\\sqrt{5^2-3^2}=4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,170.0 220.0,170.0 220.0,50.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"220.0,170.0 209.0,170.0 209.0,159.0 220.0,159.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"220.0\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"170.0\" x2=\"220.0\" y2=\"50.0\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"140.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"125.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"235.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "cot is adjacent over opposite.",
+              "work": "\\(\\cot A=\\dfrac{3}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,170.0 220.0,170.0 220.0,50.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"220.0,170.0 209.0,170.0 209.0,159.0 220.0,159.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"220.0\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"170.0\" x2=\"220.0\" y2=\"50.0\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"140.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"125.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"235.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "3 over 5 is cos; 4 over 5 is sin; 4 over 3 is tan."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cot",
+              "note": "Reciprocal of tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{5}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{4}{3}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -22391,6 +22447,48 @@
             "origin": "teacher"
           },
           "answer": "\\(\\sec\\theta-\\cos\\theta=\\dfrac{1-\\cos^2\\theta}{\\cos\\theta}=\\dfrac{\\sin^2\\theta}{\\cos\\theta}=\\sin\\theta\\tan\\theta\\).",
+          "manual": true
+        },
+        {
+          "id": "bhhs2022-adv-q12",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove \\(\\tan\\theta(1-\\cot^2\\theta)+\\cot\\theta(1-\\tan^2\\theta)=0\\).",
+          "hint": "Expand and use tan times cot equals 1.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(\\tan\\theta-\\tan\\theta\\cot^2\\theta+\\cot\\theta-\\cot\\theta\\tan^2\\theta\\)"
+            },
+            {
+              "explain": "Use the reciprocal property.",
+              "work": "\\(\\tan\\theta\\cot\\theta=1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\tan\\theta-\\cot\\theta+\\cot\\theta-\\tan\\theta\\)"
+            },
+            {
+              "explain": "Everything cancels.",
+              "work": "\\(=0=\\text{RHS}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Work on the left side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "answer": "Expanding gives \\(\\tan\\theta-\\cot\\theta+\\cot\\theta-\\tan\\theta=0\\).",
           "manual": true
         }
       ]
@@ -34688,6 +34786,63 @@
             "\\(16\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In \\(\\triangle ABC\\), \\(a=7\\)cm, \\(b=8\\)cm and \\(c=12\\)cm. What is the size of angle \\(A\\) to the nearest minute?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,160.0 150.0,30.0 220.0,172.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"30.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"150.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"232.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"62.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c = 12cm</text><text x=\"218.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 7cm</text><text x=\"128.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = 8cm</text></svg>"
+          },
+          "hint": "Three sides are known: use the cosine rule.",
+          "steps": [
+            {
+              "explain": "Angle A is opposite the side \\(a=7\\) (red).",
+              "work": "\\(\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,160.0 150.0,30.0 220.0,172.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"30.0\" x2=\"220.0\" y2=\"172.0\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"150.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"232.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"62.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c = 12cm</text><text x=\"218.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 7cm</text><text x=\"128.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = 8cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\cos A=\\dfrac{64+144-49}{2\\times8\\times12}=\\dfrac{159}{192}\\)"
+            },
+            {
+              "explain": "Inverse cosine.",
+              "work": "\\(A=34.09\\ldots^\\circ\\)"
+            },
+            {
+              "explain": "Change to minutes.",
+              "work": "\\(A\\approx34^\\circ6'\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others are another angle of the triangle or a rounding slip."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle \\(A\\)",
+              "note": "Opposite side \\(a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(34^\\circ5'\\)",
+            "\\(34^\\circ6'\\)",
+            "\\(39^\\circ50'\\)",
+            "\\(106^\\circ4'\\)"
+          ],
+          "answer": 1
         }
       ]
     },

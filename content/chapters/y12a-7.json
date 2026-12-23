@@ -4075,6 +4075,297 @@
             "The particle will never go through the origin."
           ],
           "answer": 1
+        },
+        {
+          "id": "bhhs2022-adv-q32",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle moves in a straight line so that its distance \\(x\\) metres from the origin is given by \\(x=4\\cos\\left(t-\\dfrac{\\pi}{3}\\right)\\) for \\(0\\le t\\le\\pi\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-adv-q32a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) Where is the particle initially?",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(x=4\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x=2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "4 is the amplitude; −2 has a sign slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=2\\) m",
+                "\\(x=4\\) m",
+                "\\(x=-2\\) m",
+                "\\(x=0\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q32b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) When does the particle first come to rest?",
+              "hint": "At rest means velocity zero.",
+              "steps": [
+                {
+                  "explain": "Velocity.",
+                  "work": "\\(v=-4\\sin\\left(t-\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(t-\\dfrac{\\pi}{3}=0\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(t=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{5\\pi}{6}\\) is when it is at the origin."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "come to rest",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{\\pi}{3}\\)",
+                "\\(t=\\dfrac{5\\pi}{6}\\)",
+                "\\(t=\\dfrac{\\pi}{6}\\)",
+                "\\(t=\\pi\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q32c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "c) When does the particle first pass through the origin?",
+              "hint": "The origin means \\(x=0\\).",
+              "steps": [
+                {
+                  "explain": "Set x to zero.",
+                  "work": "\\(\\cos\\left(t-\\dfrac{\\pi}{3}\\right)=0\\)"
+                },
+                {
+                  "explain": "First solution.",
+                  "work": "\\(t-\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(t=\\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{\\pi}{3}\\) is the rest time; \\(\\dfrac{\\pi}{2}\\) ignores the shift."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "origin",
+                  "note": "\\(x=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "32c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{5\\pi}{6}\\)",
+                "\\(t=\\dfrac{\\pi}{3}\\)",
+                "\\(t=\\dfrac{\\pi}{2}\\)",
+                "\\(t=\\dfrac{\\pi}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q32d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "d) Find when the rate of change of velocity is zero.",
+              "hint": "The rate of change of velocity is acceleration.",
+              "steps": [
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(a=-4\\cos\\left(t-\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(t-\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(t=\\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{\\pi}{3}\\) is where velocity, not acceleration, is zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate of change of velocity",
+                  "note": "Acceleration."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "32d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{5\\pi}{6}\\)",
+                "\\(t=\\dfrac{\\pi}{3}\\)",
+                "\\(t=\\dfrac{\\pi}{2}\\)",
+                "\\(t=\\dfrac{2\\pi}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q32e",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "e) Hence or otherwise, draw a neat sketch of \\(x=4\\cos\\left(t-\\dfrac{\\pi}{3}\\right)\\) for \\(0\\le t\\le\\pi\\), showing its main features.",
+              "hint": "Use the results of parts a to c.",
+              "steps": [
+                {
+                  "explain": "Key points from earlier parts, and the end value.",
+                  "work": "\\((0,2),\\ \\left(\\dfrac{\\pi}{3},4\\right),\\ \\left(\\dfrac{5\\pi}{6},0\\right),\\ (\\pi,-2)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 190\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"110.0\" x2=\"450.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"456.0,110.0 449.0,112.8 449.0,107.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"60.0\" y2=\"19.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,14.0 62.8,21.0 57.2,21.0\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"60.0\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,170.0 57.2,163.0 62.8,163.0\" fill=\"#1e293b\"/><text x=\"466.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"72.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><circle cx=\"60.0\" cy=\"70.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"175.2\" cy=\"30.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"348.0\" cy=\"110.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"405.6\" cy=\"150.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"205.2\" y=\"28.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max 4</text><text x=\"175.2\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"172.1\" y1=\"112.7\" x2=\"178.3\" y2=\"112.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"175.2\" y=\"123.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"334.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"327.8\" y1=\"112.7\" x2=\"340.1\" y2=\"112.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"123.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"409.6\" y=\"102.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"431.6\" y=\"156.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Join with a cosine shape.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 190\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"110.0\" x2=\"450.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"456.0,110.0 449.0,112.8 449.0,107.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"60.0\" y2=\"19.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,14.0 62.8,21.0 57.2,21.0\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"60.0\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,170.0 57.2,163.0 62.8,163.0\" fill=\"#1e293b\"/><text x=\"466.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"72.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><polyline points=\"60.0,70.0 61.2,69.3 62.3,68.6 63.5,67.8 64.6,67.1 65.8,66.4 66.9,65.7 68.1,65.0 69.2,64.3 70.4,63.7 71.5,63.0 72.7,62.3 73.8,61.6 75.0,61.0 76.1,60.3 77.3,59.7 78.4,59.0 79.6,58.4 80.7,57.7 81.9,57.1 83.0,56.5 84.2,55.8 85.3,55.2 86.5,54.6 87.6,54.0 88.8,53.4 89.9,52.8 91.1,52.3 92.3,51.7 93.4,51.1 94.6,50.5 95.7,50.0 96.9,49.4 98.0,48.9 99.2,48.4 100.3,47.8 101.5,47.3 102.6,46.8 103.8,46.3 104.9,45.8 106.1,45.3 107.2,44.8 108.4,44.3 109.5,43.8 110.7,43.4 111.8,42.9 113.0,42.5 114.1,42.0 115.3,41.6 116.4,41.1 117.6,40.7 118.7,40.3 119.9,39.9 121.1,39.5 122.2,39.1 123.4,38.7 124.5,38.3 125.7,38.0 126.8,37.6 128.0,37.3 129.1,36.9 130.3,36.6 131.4,36.3 132.6,35.9 133.7,35.6 134.9,35.3 136.0,35.0 137.2,34.7 138.3,34.4 139.5,34.2 140.6,33.9 141.8,33.7 142.9,33.4 144.1,33.2 145.2,32.9 146.4,32.7 147.5,32.5 148.7,32.3 149.8,32.1 151.0,31.9 152.2,31.7 153.3,31.6 154.5,31.4 155.6,31.3 156.8,31.1 157.9,31.0 159.1,30.9 160.2,30.7 161.4,30.6 162.5,30.5 163.7,30.4 164.8,30.4 166.0,30.3 167.1,30.2 168.3,30.2 169.4,30.1 170.6,30.1 171.7,30.0 172.9,30.0 174.0,30.0 175.2,30.0 176.3,30.0 177.5,30.0 178.6,30.0 179.8,30.1 181.0,30.1 182.1,30.2 183.3,30.2 184.4,30.3 185.6,30.4 186.7,30.4 187.9,30.5 189.0,30.6 190.2,30.7 191.3,30.9 192.5,31.0 193.6,31.1 194.8,31.3 195.9,31.4 197.1,31.6 198.2,31.7 199.4,31.9 200.5,32.1 201.7,32.3 202.8,32.5 204.0,32.7 205.1,32.9 206.3,33.2 207.4,33.4 208.6,33.7 209.7,33.9 210.9,34.2 212.1,34.4 213.2,34.7 214.4,35.0 215.5,35.3 216.7,35.6 217.8,35.9 219.0,36.3 220.1,36.6 221.3,36.9 222.4,37.3 223.6,37.6 224.7,38.0 225.9,38.3 227.0,38.7 228.2,39.1 229.3,39.5 230.5,39.9 231.6,40.3 232.8,40.7 233.9,41.1 235.1,41.6 236.2,42.0 237.4,42.5 238.5,42.9 239.7,43.4 240.9,43.8 242.0,44.3 243.2,44.8 244.3,45.3 245.5,45.8 246.6,46.3 247.8,46.8 248.9,47.3 250.1,47.8 251.2,48.4 252.4,48.9 253.5,49.4 254.7,50.0 255.8,50.5 257.0,51.1 258.1,51.7 259.3,52.3 260.4,52.8 261.6,53.4 262.7,54.0 263.9,54.6 265.0,55.2 266.2,55.8 267.3,56.5 268.5,57.1 269.6,57.7 270.8,58.4 272.0,59.0 273.1,59.7 274.3,60.3 275.4,61.0 276.6,61.6 277.7,62.3 278.9,63.0 280.0,63.7 281.2,64.3 282.3,65.0 283.5,65.7 284.6,66.4 285.8,67.1 286.9,67.8 288.1,68.6 289.2,69.3 290.4,70.0 291.5,70.7 292.7,71.5 293.8,72.2 295.0,72.9 296.1,73.7 297.3,74.4 298.4,75.2 299.6,75.9 300.8,76.7 301.9,77.5 303.1,78.2 304.2,79.0 305.4,79.8 306.5,80.6 307.7,81.3 308.8,82.1 310.0,82.9 311.1,83.7 312.3,84.5 313.4,85.3 314.6,86.1 315.7,86.9 316.9,87.7 318.0,88.5 319.2,89.3 320.3,90.1 321.5,90.9 322.6,91.7 323.8,92.5 324.9,93.4 326.1,94.2 327.2,95.0 328.4,95.8 329.5,96.7 330.7,97.5 331.9,98.3 333.0,99.1 334.2,100.0 335.3,100.8 336.5,101.6 337.6,102.5 338.8,103.3 339.9,104.1 341.1,105.0 342.2,105.8 343.4,106.6 344.5,107.5 345.7,108.3 346.8,109.2 348.0,110.0 349.1,110.8 350.3,111.7 351.4,112.5 352.6,113.4 353.7,114.2 354.9,115.0 356.0,115.9 357.2,116.7 358.3,117.5 359.5,118.4 360.7,119.2 361.8,120.0 363.0,120.9 364.1,121.7 365.3,122.5 366.4,123.3 367.6,124.2 368.7,125.0 369.9,125.8 371.0,126.6 372.2,127.5 373.3,128.3 374.5,129.1 375.6,129.9 376.8,130.7 377.9,131.5 379.1,132.3 380.2,133.1 381.4,133.9 382.5,134.7 383.7,135.5 384.8,136.3 386.0,137.1 387.1,137.9 388.3,138.7 389.4,139.4 390.6,140.2 391.8,141.0 392.9,141.8 394.1,142.5 395.2,143.3 396.4,144.1 397.5,144.8 398.7,145.6 399.8,146.3 401.0,147.1 402.1,147.8 403.3,148.5 404.4,149.3 405.6,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"70.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"40.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"175.2\" cy=\"30.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"348.0\" cy=\"110.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"405.6\" cy=\"150.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"205.2\" y=\"28.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max 4</text><text x=\"175.2\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"172.1\" y1=\"112.7\" x2=\"178.3\" y2=\"112.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"175.2\" y=\"123.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"334.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"327.8\" y1=\"112.7\" x2=\"340.1\" y2=\"112.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"123.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"409.6\" y=\"102.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"431.6\" y=\"156.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "main features",
+                  "note": "Ends, maximum, intercept."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "32e",
+                "origin": "teacher"
+              },
+              "answer": "From \\((0,2)\\) up to the maximum \\(\\left(\\dfrac{\\pi}{3},4\\right)\\), through \\(\\left(\\dfrac{5\\pi}{6},0\\right)\\) down to \\((\\pi,-2)\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-adv-q32f",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "f) Calculate the total distance travelled between \\(t=\\dfrac{\\pi}{6}\\) and \\(t=\\dfrac{6\\pi}{7}\\).",
+              "hint": "The particle turns around at the maximum, so split the journey there.",
+              "steps": [
+                {
+                  "explain": "Positions.",
+                  "work": "\\(x\\left(\\dfrac{\\pi}{6}\\right)=3.464\\)\n\\(x\\left(\\dfrac{\\pi}{3}\\right)=4\\)\n\\(x\\left(\\dfrac{6\\pi}{7}\\right)=-0.299\\)"
+                },
+                {
+                  "explain": "Forward to 4 (blue), then back to −0.299 (green).",
+                  "work": "\\((4-3.464)+(4+0.299)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 130\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"80.0\" x2=\"433.6\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"440.0,80.0 432.0,83.2 432.0,76.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"74.0\" x2=\"60.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"130.0\" y1=\"74.0\" x2=\"130.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"200.0\" y1=\"74.0\" x2=\"200.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"270.0\" y1=\"74.0\" x2=\"270.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"340.0\" y1=\"74.0\" x2=\"340.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"340.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"410.0\" y1=\"74.0\" x2=\"410.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"372.2\" y1=\"55.0\" x2=\"403.6\" y2=\"55.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,55.0 402.0,58.2 402.0,51.8\" fill=\"#2563eb\"/><line x1=\"410.0\" y1=\"35.0\" x2=\"115.4\" y2=\"35.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"109.0,35.0 117.0,31.8 117.0,38.2\" fill=\"#16a34a\"/><circle cx=\"372.2\" cy=\"80.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"410.0\" cy=\"80.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"109.0\" cy=\"80.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"372.2\" y=\"122.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.46</text><text x=\"109.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0.30</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Total.",
+                  "work": "\\(4.835\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "3.763 is only the change in position; the others miss a part."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total distance",
+                  "note": "Split at the turning point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "32f",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.835 m",
+                "3.763 m",
+                "3.165 m",
+                "8.000 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 360,
+          "xp": 6,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9863,6 +10154,121 @@
             "school": "Abbotsleigh",
             "grade": "12",
             "number": "15c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bhhs2022-adv-q33",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A radioactive substance is decaying such that its mass, \\(m\\) grams, at a time \\(t\\) years after initial observation is given by \\(m=60e^{kt}\\), where \\(k\\) is a constant. After 100 years, the mass of radioactive substance is 42 grams.",
+          "parts": [
+            {
+              "id": "bhhs2022-adv-q33a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) Find the value of \\(k\\), leaving your answer in exact form.",
+              "hint": "Substitute the values at \\(t=100\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(42=60e^{100k}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(e^{100k}=0.7\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(k=\\dfrac{\\ln0.7}{100}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the lost amount, multiply by 100 or forget the 60."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact form",
+                  "note": "Leave as a log."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "33a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\ln0.7}{100}\\)",
+                "\\(\\dfrac{\\ln0.3}{100}\\)",
+                "\\(100\\ln0.7\\)",
+                "\\(\\dfrac{\\ln42}{100}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q33b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) Find the value of \\(t\\) when \\(m=30\\).",
+              "hint": "Substitute \\(m=30\\) and use logs.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(30=60e^{kt}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(e^{kt}=0.5\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=100\\times\\dfrac{\\ln0.5}{\\ln0.7}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx194.34\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "166.67 assumes a straight line decay."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "when",
+                  "note": "Solve for \\(t\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "33b",
+                "origin": "teacher"
+              },
+              "options": [
+                "194.34",
+                "166.67",
+                "138.63",
+                "51.46"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "33",
             "origin": "teacher"
           }
         }

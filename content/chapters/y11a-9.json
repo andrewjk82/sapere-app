@@ -2812,6 +2812,52 @@
             "origin": "teacher",
             "part": "d"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q19",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(f(x)=5x^2-3x\\) from first principles.",
+          "hint": "Start with the limit definition.",
+          "steps": [
+            {
+              "explain": "Definition.",
+              "work": "\\(f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\)"
+            },
+            {
+              "explain": "Work out f(x + h).",
+              "work": "\\(5(x+h)^2-3(x+h)=5x^2+10xh+5h^2-3x-3h\\)"
+            },
+            {
+              "explain": "Subtract f(x).",
+              "work": "\\(10xh+5h^2-3h\\)"
+            },
+            {
+              "explain": "Divide by h.",
+              "work": "\\(10x+5h-3\\)"
+            },
+            {
+              "explain": "Let h go to 0.",
+              "work": "\\(f'(x)=10x-3\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "from first principles",
+              "note": "Use the limit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}=10x-3\\).",
+          "manual": true
         }
       ]
     },

@@ -6955,6 +6955,51 @@
             "Maximum \\((2,-2)\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given the graph below, which of the following points on this curve shows the local maximum?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"110.0\" x2=\"27.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"22.0,110.0 29.0,107.2 29.0,112.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"295.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"301.0,110.0 294.0,112.8 294.0,107.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"180.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,186.0 127.2,179.0 132.8,179.0\" fill=\"#1e293b\"/><text x=\"311.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"142.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"94.0,138.6 94.6,136.9 95.2,135.3 95.7,133.6 96.3,132.0 96.9,130.5 97.5,128.9 98.0,127.4 98.6,126.0 99.2,124.5 99.8,123.1 100.4,121.8 100.9,120.4 101.5,119.1 102.1,117.9 102.7,116.6 103.2,115.4 103.8,114.3 104.4,113.1 105.0,112.0 105.5,110.9 106.1,109.9 106.7,108.9 107.3,107.9 107.9,106.9 108.4,106.0 109.0,105.1 109.6,104.2 110.2,103.4 110.7,102.5 111.3,101.8 111.9,101.0 112.5,100.3 113.1,99.6 113.6,98.9 114.2,98.2 114.8,97.6 115.4,97.0 115.9,96.5 116.5,95.9 117.1,95.4 117.7,94.9 118.3,94.4 118.8,94.0 119.4,93.6 120.0,93.2 120.6,92.8 121.1,92.5 121.7,92.2 122.3,91.9 122.9,91.6 123.5,91.3 124.0,91.1 124.6,90.9 125.2,90.7 125.8,90.5 126.3,90.4 126.9,90.3 127.5,90.2 128.1,90.1 128.7,90.1 129.2,90.0 129.8,90.0 130.4,90.0 131.0,90.0 131.5,90.1 132.1,90.1 132.7,90.2 133.3,90.3 133.8,90.4 134.4,90.6 135.0,90.7 135.6,90.9 136.2,91.1 136.7,91.3 137.3,91.5 137.9,91.7 138.5,92.0 139.0,92.3 139.6,92.5 140.2,92.8 140.8,93.2 141.4,93.5 141.9,93.8 142.5,94.2 143.1,94.6 143.7,95.0 144.2,95.4 144.8,95.8 145.4,96.2 146.0,96.7 146.6,97.1 147.1,97.6 147.7,98.1 148.3,98.6 148.9,99.1 149.4,99.6 150.0,100.1 150.6,100.7 151.2,101.2 151.8,101.8 152.3,102.3 152.9,102.9 153.5,103.5 154.1,104.1 154.6,104.7 155.2,105.3 155.8,105.9 156.4,106.6 156.9,107.2 157.5,107.9 158.1,108.5 158.7,109.2 159.3,109.9 159.8,110.5 160.4,111.2 161.0,111.9 161.6,112.6 162.1,113.3 162.7,114.0 163.3,114.8 163.9,115.5 164.5,116.2 165.0,116.9 165.6,117.7 166.2,118.4 166.8,119.1 167.3,119.9 167.9,120.6 168.5,121.4 169.1,122.1 169.7,122.9 170.2,123.7 170.8,124.4 171.4,125.2 172.0,126.0 172.5,126.7 173.1,127.5 173.7,128.3 174.3,129.0 174.8,129.8 175.4,130.6 176.0,131.3 176.6,132.1 177.2,132.9 177.7,133.6 178.3,134.4 178.9,135.2 179.5,135.9 180.0,136.7 180.6,137.5 181.2,138.2 181.8,139.0 182.4,139.7 182.9,140.5 183.5,141.2 184.1,142.0 184.7,142.7 185.2,143.4 185.8,144.2 186.4,144.9 187.0,145.6 187.6,146.3 188.1,147.0 188.7,147.7 189.3,148.4 189.9,149.1 190.4,149.8 191.0,150.5 191.6,151.1 192.2,151.8 192.8,152.4 193.3,153.1 193.9,153.7 194.5,154.4 195.1,155.0 195.6,155.6 196.2,156.2 196.8,156.8 197.4,157.4 197.9,157.9 198.5,158.5 199.1,159.1 199.7,159.6 200.3,160.1 200.8,160.7 201.4,161.2 202.0,161.7 202.6,162.2 203.1,162.6 203.7,163.1 204.3,163.5 204.9,164.0 205.5,164.4 206.0,164.8 206.6,165.2 207.2,165.6 207.8,166.0 208.3,166.3 208.9,166.7 209.5,167.0 210.1,167.3 210.7,167.6 211.2,167.9 211.8,168.1 212.4,168.4 213.0,168.6 213.5,168.8 214.1,169.0 214.7,169.2 215.3,169.4 215.9,169.5 216.4,169.6 217.0,169.7 217.6,169.8 218.2,169.9 218.7,170.0 219.3,170.0 219.9,170.0 220.5,170.0 221.0,170.0 221.6,169.9 222.2,169.9 222.8,169.8 223.4,169.7 223.9,169.5 224.5,169.4 225.1,169.2 225.7,169.0 226.2,168.8 226.8,168.6 227.4,168.3 228.0,168.0 228.6,167.7 229.1,167.4 229.7,167.0 230.3,166.6 230.9,166.2 231.4,165.8 232.0,165.3 232.6,164.9 233.2,164.4 233.8,163.8 234.3,163.3 234.9,162.7 235.5,162.1 236.1,161.4 236.6,160.8 237.2,160.1 237.8,159.4 238.4,158.6 239.0,157.9 239.5,157.1 240.1,156.2 240.7,155.4 241.3,154.5 241.8,153.6 242.4,152.6 243.0,151.7 243.6,150.7 244.1,149.6 244.7,148.6 245.3,147.5 245.9,146.3 246.5,145.2 247.0,144.0 247.6,142.8 248.2,141.5 248.8,140.2 249.3,138.9 249.9,137.6 250.5,136.2 251.1,134.8 251.7,133.3 252.2,131.9 252.8,130.3 253.4,128.8 254.0,127.2 254.5,125.6 255.1,123.9 255.7,122.3 256.3,120.5 256.9,118.8 257.4,117.0 258.0,115.1 258.6,113.3 259.2,111.4 259.7,109.4 260.3,107.4 260.9,105.4 261.5,103.4 262.1,101.3 262.6,99.2 263.2,97.0 263.8,94.8 264.4,92.5 264.9,90.2 265.5,87.9 266.1,85.5 266.7,83.1 267.2,80.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"94.0\" cy=\"138.6\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"156.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"130.0\" cy=\"90.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"220.0\" cy=\"170.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"222.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"267.2\" cy=\"80.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"267.2\" y=\"71.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "hint": "A local maximum is the top of a hill.",
+          "steps": [
+            {
+              "explain": "Look for a point higher than the points right next to it, where the curve turns.",
+              "work": "\\(B\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"110.0\" x2=\"27.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"22.0,110.0 29.0,107.2 29.0,112.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"295.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"301.0,110.0 294.0,112.8 294.0,107.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"180.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,186.0 127.2,179.0 132.8,179.0\" fill=\"#1e293b\"/><text x=\"311.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"142.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"94.0,138.6 94.6,136.9 95.2,135.3 95.7,133.6 96.3,132.0 96.9,130.5 97.5,128.9 98.0,127.4 98.6,126.0 99.2,124.5 99.8,123.1 100.4,121.8 100.9,120.4 101.5,119.1 102.1,117.9 102.7,116.6 103.2,115.4 103.8,114.3 104.4,113.1 105.0,112.0 105.5,110.9 106.1,109.9 106.7,108.9 107.3,107.9 107.9,106.9 108.4,106.0 109.0,105.1 109.6,104.2 110.2,103.4 110.7,102.5 111.3,101.8 111.9,101.0 112.5,100.3 113.1,99.6 113.6,98.9 114.2,98.2 114.8,97.6 115.4,97.0 115.9,96.5 116.5,95.9 117.1,95.4 117.7,94.9 118.3,94.4 118.8,94.0 119.4,93.6 120.0,93.2 120.6,92.8 121.1,92.5 121.7,92.2 122.3,91.9 122.9,91.6 123.5,91.3 124.0,91.1 124.6,90.9 125.2,90.7 125.8,90.5 126.3,90.4 126.9,90.3 127.5,90.2 128.1,90.1 128.7,90.1 129.2,90.0 129.8,90.0 130.4,90.0 131.0,90.0 131.5,90.1 132.1,90.1 132.7,90.2 133.3,90.3 133.8,90.4 134.4,90.6 135.0,90.7 135.6,90.9 136.2,91.1 136.7,91.3 137.3,91.5 137.9,91.7 138.5,92.0 139.0,92.3 139.6,92.5 140.2,92.8 140.8,93.2 141.4,93.5 141.9,93.8 142.5,94.2 143.1,94.6 143.7,95.0 144.2,95.4 144.8,95.8 145.4,96.2 146.0,96.7 146.6,97.1 147.1,97.6 147.7,98.1 148.3,98.6 148.9,99.1 149.4,99.6 150.0,100.1 150.6,100.7 151.2,101.2 151.8,101.8 152.3,102.3 152.9,102.9 153.5,103.5 154.1,104.1 154.6,104.7 155.2,105.3 155.8,105.9 156.4,106.6 156.9,107.2 157.5,107.9 158.1,108.5 158.7,109.2 159.3,109.9 159.8,110.5 160.4,111.2 161.0,111.9 161.6,112.6 162.1,113.3 162.7,114.0 163.3,114.8 163.9,115.5 164.5,116.2 165.0,116.9 165.6,117.7 166.2,118.4 166.8,119.1 167.3,119.9 167.9,120.6 168.5,121.4 169.1,122.1 169.7,122.9 170.2,123.7 170.8,124.4 171.4,125.2 172.0,126.0 172.5,126.7 173.1,127.5 173.7,128.3 174.3,129.0 174.8,129.8 175.4,130.6 176.0,131.3 176.6,132.1 177.2,132.9 177.7,133.6 178.3,134.4 178.9,135.2 179.5,135.9 180.0,136.7 180.6,137.5 181.2,138.2 181.8,139.0 182.4,139.7 182.9,140.5 183.5,141.2 184.1,142.0 184.7,142.7 185.2,143.4 185.8,144.2 186.4,144.9 187.0,145.6 187.6,146.3 188.1,147.0 188.7,147.7 189.3,148.4 189.9,149.1 190.4,149.8 191.0,150.5 191.6,151.1 192.2,151.8 192.8,152.4 193.3,153.1 193.9,153.7 194.5,154.4 195.1,155.0 195.6,155.6 196.2,156.2 196.8,156.8 197.4,157.4 197.9,157.9 198.5,158.5 199.1,159.1 199.7,159.6 200.3,160.1 200.8,160.7 201.4,161.2 202.0,161.7 202.6,162.2 203.1,162.6 203.7,163.1 204.3,163.5 204.9,164.0 205.5,164.4 206.0,164.8 206.6,165.2 207.2,165.6 207.8,166.0 208.3,166.3 208.9,166.7 209.5,167.0 210.1,167.3 210.7,167.6 211.2,167.9 211.8,168.1 212.4,168.4 213.0,168.6 213.5,168.8 214.1,169.0 214.7,169.2 215.3,169.4 215.9,169.5 216.4,169.6 217.0,169.7 217.6,169.8 218.2,169.9 218.7,170.0 219.3,170.0 219.9,170.0 220.5,170.0 221.0,170.0 221.6,169.9 222.2,169.9 222.8,169.8 223.4,169.7 223.9,169.5 224.5,169.4 225.1,169.2 225.7,169.0 226.2,168.8 226.8,168.6 227.4,168.3 228.0,168.0 228.6,167.7 229.1,167.4 229.7,167.0 230.3,166.6 230.9,166.2 231.4,165.8 232.0,165.3 232.6,164.9 233.2,164.4 233.8,163.8 234.3,163.3 234.9,162.7 235.5,162.1 236.1,161.4 236.6,160.8 237.2,160.1 237.8,159.4 238.4,158.6 239.0,157.9 239.5,157.1 240.1,156.2 240.7,155.4 241.3,154.5 241.8,153.6 242.4,152.6 243.0,151.7 243.6,150.7 244.1,149.6 244.7,148.6 245.3,147.5 245.9,146.3 246.5,145.2 247.0,144.0 247.6,142.8 248.2,141.5 248.8,140.2 249.3,138.9 249.9,137.6 250.5,136.2 251.1,134.8 251.7,133.3 252.2,131.9 252.8,130.3 253.4,128.8 254.0,127.2 254.5,125.6 255.1,123.9 255.7,122.3 256.3,120.5 256.9,118.8 257.4,117.0 258.0,115.1 258.6,113.3 259.2,111.4 259.7,109.4 260.3,107.4 260.9,105.4 261.5,103.4 262.1,101.3 262.6,99.2 263.2,97.0 263.8,94.8 264.4,92.5 264.9,90.2 265.5,87.9 266.1,85.5 266.7,83.1 267.2,80.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"94.0\" cy=\"138.6\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"156.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"130.0\" cy=\"90.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"118.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"220.0\" cy=\"170.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"222.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"267.2\" cy=\"80.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"267.2\" y=\"71.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"105.2\" y1=\"90.0\" x2=\"154.8\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is an end point; C is a local minimum; D is the highest end point, not a turning point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "local maximum",
+              "note": "A turning point."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -22732,6 +22777,174 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider \\(f(x)=x^3-3x^2+3\\) in the domain \\(-1\\le x<3\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-adv-q27a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) Find the stationary point(s) and determine their nature.",
+              "hint": "Set the first derivative to zero, then test with the second.",
+              "steps": [
+                {
+                  "explain": "Derivatives.",
+                  "work": "\\(f'(x)=3x^2-6x,\\quad f''(x)=6x-6\\)"
+                },
+                {
+                  "explain": "Stationary points.",
+                  "work": "\\(3x(x-2)=0\\Rightarrow x=0,\\ 2\\)"
+                },
+                {
+                  "explain": "Heights.",
+                  "work": "\\(f(0)=3,\\ f(2)=-1\\)"
+                },
+                {
+                  "explain": "Nature.",
+                  "work": "\\(f''(0)=-6<0\\ \\text{(maximum)}\\)\n\\(f''(2)=6>0\\ \\text{(minimum)}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"150.0\" x2=\"-14.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"-20.0,150.0 -13.0,147.2 -13.0,152.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"424.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,150.0 423.0,152.8 423.0,147.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"12.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,7.2 132.8,14.2 127.2,14.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"219.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,224.8 127.2,217.8 132.8,217.8\" fill=\"#1e293b\"/><text x=\"440.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"142.0\" y=\"13.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"130.0\" cy=\"48.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"102.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><circle cx=\"280.0\" cy=\"184.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B swaps the nature; C uses the inflection; D uses the end points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "determine their nature",
+                  "note": "Use \\(f''\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Maximum (0, 3), minimum (2, −1)",
+                "Minimum (0, 3), maximum (2, −1)",
+                "Maximum (0, 3), minimum (1, 1)",
+                "Maximum (−1, −1), minimum (3, 3)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) Find the point(s) of inflection.",
+              "hint": "Set the second derivative to zero and check that concavity changes.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(6x-6=0\\Rightarrow x=1\\)"
+                },
+                {
+                  "explain": "Check the change of sign.",
+                  "work": "\\(f''(0.5)=-3,\\ f''(1.5)=3\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(f(1)=1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"150.0\" x2=\"-14.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"-20.0,150.0 -13.0,147.2 -13.0,152.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"424.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,150.0 423.0,152.8 423.0,147.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"12.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,7.2 132.8,14.2 127.2,14.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"219.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,224.8 127.2,217.8 132.8,217.8\" fill=\"#1e293b\"/><text x=\"440.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"142.0\" y=\"13.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"130.0\" cy=\"48.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"102.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><circle cx=\"280.0\" cy=\"184.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><circle cx=\"205.0\" cy=\"116.0\" r=\"5\" fill=\"#7c3aed\"/><text x=\"231.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 1)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are turning points or use the wrong y."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inflection",
+                  "note": "Concavity changes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "(1, 1)",
+                "(0, 3)",
+                "(2, −1)",
+                "(1, 0)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-adv-q27c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "c) Sketch the graph of \\(y=f(x)\\) showing all features. Do not find the \\(x\\)-intercepts.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"130.0\" x2=\"25.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"20.0,130.0 27.0,127.2 27.0,132.8\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"374.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"380.0,130.0 373.0,132.8 373.0,127.2\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"200.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"200.0,10.0 202.8,17.0 197.2,17.0\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"200.0\" y2=\"244.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"200.0,250.0 197.2,243.0 202.8,243.0\" fill=\"#1e293b\"/><text x=\"390.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"212.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+              },
+              "hint": "Include both end points; one is open.",
+              "steps": [
+                {
+                  "explain": "End points.",
+                  "work": "\\(f(-1)=-1\\ \\text{(closed)},\\quad f(3)=3\\ \\text{(open)}\\)"
+                },
+                {
+                  "explain": "Turning points and inflection.",
+                  "work": "\\((0,3),\\ (1,1),\\ (2,-1)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"150.0\" x2=\"-14.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"-20.0,150.0 -13.0,147.2 -13.0,152.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"424.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,150.0 423.0,152.8 423.0,147.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"12.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,7.2 132.8,14.2 127.2,14.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"219.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,224.8 127.2,217.8 132.8,217.8\" fill=\"#1e293b\"/><text x=\"440.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"142.0\" y=\"13.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"130.0\" cy=\"48.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"102.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><circle cx=\"280.0\" cy=\"184.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><circle cx=\"205.0\" cy=\"116.0\" r=\"5\" fill=\"#7c3aed\"/><text x=\"231.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 1)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Join smoothly.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"130.0\" y1=\"150.0\" x2=\"-14.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"-20.0,150.0 -13.0,147.2 -13.0,152.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"424.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,150.0 423.0,152.8 423.0,147.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"12.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,7.2 132.8,14.2 127.2,14.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"130.0\" y2=\"219.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,224.8 127.2,217.8 132.8,217.8\" fill=\"#1e293b\"/><text x=\"440.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"142.0\" y=\"13.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"55.0,184.0 56.0,180.0 57.0,176.0 58.0,172.1 59.0,168.3 60.0,164.5 61.0,160.8 62.0,157.2 63.0,153.6 64.0,150.2 65.0,146.7 66.0,143.4 67.0,140.1 68.0,136.9 69.0,133.8 70.0,130.7 71.0,127.7 72.0,124.7 73.0,121.8 74.0,119.0 75.0,116.3 76.0,113.6 77.0,110.9 78.0,108.4 79.0,105.9 80.0,103.4 81.0,101.0 82.0,98.7 83.0,96.4 84.0,94.2 85.0,92.1 86.0,90.0 87.0,87.9 88.0,86.0 89.0,84.0 90.0,82.2 91.0,80.4 92.0,78.6 93.0,76.9 94.0,75.3 95.0,73.7 96.0,72.1 97.0,70.6 98.0,69.2 99.0,67.8 100.0,66.5 101.0,65.2 102.0,64.0 103.0,62.8 104.0,61.7 105.0,60.6 106.0,59.6 107.0,58.6 108.0,57.6 109.0,56.7 110.0,55.9 111.0,55.1 112.0,54.3 113.0,53.6 114.0,53.0 115.0,52.4 116.0,51.8 117.0,51.2 118.0,50.8 119.0,50.3 120.0,49.9 121.0,49.5 122.0,49.2 123.0,48.9 124.0,48.7 125.0,48.5 126.0,48.3 127.0,48.2 128.0,48.1 129.0,48.0 130.0,48.0 131.0,48.0 132.0,48.1 133.0,48.2 134.0,48.3 135.0,48.4 136.0,48.6 137.0,48.9 138.0,49.1 139.0,49.4 140.0,49.7 141.0,50.1 142.0,50.5 143.0,50.9 144.0,51.3 145.0,51.8 146.0,52.3 147.0,52.8 148.0,53.4 149.0,54.0 150.0,54.6 151.0,55.3 152.0,55.9 153.0,56.6 154.0,57.3 155.0,58.1 156.0,58.8 157.0,59.6 158.0,60.4 159.0,61.3 160.0,62.1 161.0,63.0 162.0,63.9 163.0,64.9 164.0,65.8 165.0,66.8 166.0,67.7 167.0,68.7 168.0,69.8 169.0,70.8 170.0,71.9 171.0,72.9 172.0,74.0 173.0,75.1 174.0,76.2 175.0,77.4 176.0,78.5 177.0,79.7 178.0,80.9 179.0,82.1 180.0,83.3 181.0,84.5 182.0,85.7 183.0,86.9 184.0,88.2 185.0,89.4 186.0,90.7 187.0,92.0 188.0,93.3 189.0,94.6 190.0,95.9 191.0,97.2 192.0,98.5 193.0,99.8 194.0,101.1 195.0,102.5 196.0,103.8 197.0,105.2 198.0,106.5 199.0,107.9 200.0,109.2 201.0,110.6 202.0,111.9 203.0,113.3 204.0,114.6 205.0,116.0 206.0,117.4 207.0,118.7 208.0,120.1 209.0,121.4 210.0,122.8 211.0,124.1 212.0,125.5 213.0,126.8 214.0,128.2 215.0,129.5 216.0,130.9 217.0,132.2 218.0,133.5 219.0,134.8 220.0,136.1 221.0,137.4 222.0,138.7 223.0,140.0 224.0,141.3 225.0,142.6 226.0,143.8 227.0,145.1 228.0,146.3 229.0,147.5 230.0,148.7 231.0,149.9 232.0,151.1 233.0,152.3 234.0,153.5 235.0,154.6 236.0,155.8 237.0,156.9 238.0,158.0 239.0,159.1 240.0,160.1 241.0,161.2 242.0,162.2 243.0,163.3 244.0,164.3 245.0,165.2 246.0,166.2 247.0,167.1 248.0,168.1 249.0,169.0 250.0,169.9 251.0,170.7 252.0,171.6 253.0,172.4 254.0,173.2 255.0,173.9 256.0,174.7 257.0,175.4 258.0,176.1 259.0,176.7 260.0,177.4 261.0,178.0 262.0,178.6 263.0,179.2 264.0,179.7 265.0,180.2 266.0,180.7 267.0,181.1 268.0,181.5 269.0,181.9 270.0,182.3 271.0,182.6 272.0,182.9 273.0,183.1 274.0,183.4 275.0,183.6 276.0,183.7 277.0,183.8 278.0,183.9 279.0,184.0 280.0,184.0 281.0,184.0 282.0,183.9 283.0,183.8 284.0,183.7 285.0,183.5 286.0,183.3 287.0,183.1 288.0,182.8 289.0,182.5 290.0,182.1 291.0,181.7 292.0,181.2 293.0,180.8 294.0,180.2 295.0,179.6 296.0,179.0 297.0,178.4 298.0,177.7 299.0,176.9 300.0,176.1 301.0,175.3 302.0,174.4 303.0,173.4 304.0,172.4 305.0,171.4 306.0,170.3 307.0,169.2 308.0,168.0 309.0,166.8 310.0,165.5 311.0,164.2 312.0,162.8 313.0,161.4 314.0,159.9 315.0,158.3 316.0,156.7 317.0,155.1 318.0,153.4 319.0,151.6 320.0,149.8 321.0,148.0 322.0,146.0 323.0,144.1 324.0,142.0 325.0,139.9 326.0,137.8 327.0,135.6 328.0,133.3 329.0,131.0 330.0,128.6 331.0,126.1 332.0,123.6 333.0,121.1 334.0,118.4 335.0,115.7 336.0,113.0 337.0,110.2 338.0,107.3 339.0,104.3 340.0,101.3 341.0,98.2 342.0,95.1 343.0,91.9 344.0,88.6 345.0,85.3 346.0,81.8 347.0,78.4 348.0,74.8 349.0,71.2 350.0,67.5 351.0,63.7 352.0,59.9 353.0,56.0 354.0,52.0 355.0,48.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"184.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"355\" cy=\"48\" r=\"5\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"55.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−1, −1)</text><text x=\"359.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 3)</text><circle cx=\"130.0\" cy=\"48.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"102.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 3)</text><circle cx=\"280.0\" cy=\"184.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><circle cx=\"205.0\" cy=\"116.0\" r=\"5\" fill=\"#7c3aed\"/><text x=\"231.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 1)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "showing all features",
+                  "note": "End points too."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "27c",
+                "origin": "teacher"
+              },
+              "answer": "Closed point \\((-1,-1)\\), maximum \\((0,3)\\), inflection \\((1,1)\\), minimum \\((2,-1)\\), open circle \\((3,3)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -33124,6 +33337,200 @@
             "number": "33",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-adv-q35",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "From a circular disc of metal whose area is \\(100\\text{ m}^2\\), a sector is cut out and used to make a right cone. The radius of the disc is \\(R\\) metres. The perpendicular height of the cone with radius \\(r\\) metres, is \\(h\\) metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 190\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"100\" cy=\"100\" r=\"75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M100,100 L100,25 A75,75 0 1 1 31.0,129.3 Z\" fill=\"#9ca3af\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M100,84 A16,16 0 1 1 85.3,106.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"66.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><ellipse cx=\"330\" cy=\"140\" rx=\"68\" ry=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"262.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"330.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"330.0\" y1=\"140.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"330.0,140.0 330.0,131.0 339.0,131.0 339.0,140.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"341.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"362.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "bhhs2022-adv-q35a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "a) Show that the height of the cone is given by \\(h=\\sqrt{\\dfrac{100}{\\pi}-r^2}\\).",
+              "hint": "The slant height of the cone is the radius of the disc.",
+              "steps": [
+                {
+                  "explain": "Disc area.",
+                  "work": "\\(\\pi R^2=100\\Rightarrow R^2=\\dfrac{100}{\\pi}\\)"
+                },
+                {
+                  "explain": "R becomes the slant height, so use Pythagoras (blue triangle).",
+                  "work": "\\(h^2+r^2=R^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 190\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"100\" cy=\"100\" r=\"75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M100,100 L100,25 A75,75 0 1 1 31.0,129.3 Z\" fill=\"#9ca3af\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M100,84 A16,16 0 1 1 85.3,106.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"66.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><ellipse cx=\"330\" cy=\"140\" rx=\"68\" ry=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"262.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"330.0,30.0 330.0,140.0 398.0,140.0\" fill=\"#93c5fd\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"330.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"330.0\" y1=\"140.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"330.0,140.0 330.0,131.0 339.0,131.0 339.0,140.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"341.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"362.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"384.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for h.",
+                  "work": "\\(h=\\sqrt{\\dfrac{100}{\\pi}-r^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Pythagoras."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "35a",
+                "origin": "teacher"
+              },
+              "answer": "\\(R^2=\\dfrac{100}{\\pi}\\) and \\(h^2+r^2=R^2\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-adv-q35b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "b) Show that the volume of the cone is given by \\(V=\\dfrac{r^2\\sqrt{100\\pi-\\pi^2r^2}}{3}\\).",
+              "hint": "Substitute h into the cone volume formula.",
+              "steps": [
+                {
+                  "explain": "Volume of a cone.",
+                  "work": "\\(V=\\dfrac{1}{3}\\pi r^2h\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(V=\\dfrac{1}{3}\\pi r^2\\sqrt{\\dfrac{100}{\\pi}-r^2}\\)"
+                },
+                {
+                  "explain": "Take \\(\\pi\\) inside the root as \\(\\pi^2\\).",
+                  "work": "\\(V=\\dfrac{r^2}{3}\\sqrt{\\pi^2\\left(\\dfrac{100}{\\pi}-r^2\\right)}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(V=\\dfrac{r^2\\sqrt{100\\pi-\\pi^2r^2}}{3}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute \\(h\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "35b",
+                "origin": "teacher"
+              },
+              "answer": "\\(V=\\dfrac13\\pi r^2h\\) with \\(\\pi\\) taken inside the square root.",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-adv-q35c",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "c) Show that the volume is maximised when \\(r=\\sqrt{\\dfrac{200}{3\\pi}}\\).",
+              "hint": "Differentiate V, or V squared, and test the sign.",
+              "steps": [
+                {
+                  "explain": "V is positive, so maximise V squared.",
+                  "work": "\\(V^2=\\dfrac{100\\pi r^4-\\pi^2r^6}{9}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{d(V^2)}{dr}=\\dfrac{400\\pi r^3-6\\pi^2r^5}{9}\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(2\\pi r^3(200-3\\pi r^2)=0\\)"
+                },
+                {
+                  "explain": "Positive solution.",
+                  "work": "\\(r=\\sqrt{\\dfrac{200}{3\\pi}}\\)"
+                },
+                {
+                  "explain": "Sign test: positive before, negative after, so a maximum.",
+                  "work": "\\(r\\approx4.61:\\quad +\\to0\\to-\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximised",
+                  "note": "Test the sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "35c",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dV}{dr}=0\\) gives \\(r^2=\\dfrac{200}{3\\pi}\\), with the sign changing from positive to negative.",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-adv-q35d",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "d) Given that the area of the sector used to make the cone is \\(A=\\pi Rr\\), show that the angle in this sector \\(\\theta\\), which gives a maximum volume for the cone, is \\(\\dfrac{2\\pi\\sqrt6}{3}\\) radians.",
+              "hint": "Set the two formulas for the sector area equal.",
+              "steps": [
+                {
+                  "explain": "Sector area (yellow).",
+                  "work": "\\(\\dfrac{1}{2}R^2\\theta=\\pi Rr\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 190\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"100\" cy=\"100\" r=\"75\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M100,100 L100,25 A75,75 0 1 1 31.0,129.3 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M100,84 A16,16 0 1 1 85.3,106.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"128.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"66.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><ellipse cx=\"330\" cy=\"140\" rx=\"68\" ry=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"262.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"30.0\" x2=\"330.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"330.0\" y1=\"140.0\" x2=\"398.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"330.0,140.0 330.0,131.0 339.0,131.0 339.0,140.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"341.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"362.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\theta=\\dfrac{2\\pi r}{R}\\)"
+                },
+                {
+                  "explain": "Ratio of the radii at the maximum.",
+                  "work": "\\(\\dfrac{r^2}{R^2}=\\dfrac{200}{3\\pi}\\times\\dfrac{\\pi}{100}=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\theta=2\\pi\\sqrt{\\dfrac{2}{3}}=\\dfrac{2\\pi\\sqrt6}{3}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Use part c."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "35d",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac12R^2\\theta=\\pi Rr\\) gives \\(\\theta=\\dfrac{2\\pi r}{R}=2\\pi\\sqrt{\\dfrac23}=\\dfrac{2\\pi\\sqrt6}{3}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "35",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -39560,6 +39967,57 @@
             "\\(f(x)=x^4-2x^3+5x+10\\)",
             "\\(f(x)=x^4-2x^3+5x+4\\)",
             "\\(f(x)=12x^2-12x+10\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bhhs2022-adv-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Given \\(f''(t)=t+\\sqrt t\\), find the equation of the curve \\(f(t)\\), given \\(f(1)=1\\) and \\(f'(1)=2\\).",
+          "hint": "Integrate twice and find a constant each time.",
+          "steps": [
+            {
+              "explain": "First integration.",
+              "work": "\\(f'(t)=\\dfrac{t^2}{2}+\\dfrac{2}{3}t^{\\frac{3}{2}}+C\\)"
+            },
+            {
+              "explain": "Use f'(1) = 2.",
+              "work": "\\(2=\\dfrac{1}{2}+\\dfrac{2}{3}+C\\Rightarrow C=\\dfrac{5}{6}\\)"
+            },
+            {
+              "explain": "Second integration.",
+              "work": "\\(f(t)=\\dfrac{t^3}{6}+\\dfrac{4}{15}t^{\\frac{5}{2}}+\\dfrac{5}{6}t+D\\)"
+            },
+            {
+              "explain": "Use f(1) = 1.",
+              "work": "\\(D=1-\\dfrac{1}{6}-\\dfrac{4}{15}-\\dfrac{5}{6}=-\\dfrac{4}{15}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses 2 as the first constant; C does not divide by the new power; D has the wrong last constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given",
+              "note": "Two conditions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(t)=\\dfrac{t^3}{6}+\\dfrac{4}{15}t^{\\frac{5}{2}}+\\dfrac{5}{6}t-\\dfrac{4}{15}\\)",
+            "\\(f(t)=\\dfrac{t^3}{6}+\\dfrac{4}{15}t^{\\frac{5}{2}}+2t-\\dfrac{43}{30}\\)",
+            "\\(f(t)=\\dfrac{t^3}{6}+\\dfrac{2}{3}t^{\\frac{5}{2}}+\\dfrac{5}{6}t-\\dfrac{2}{3}\\)",
+            "\\(f(t)=\\dfrac{t^3}{6}+\\dfrac{4}{15}t^{\\frac{5}{2}}+\\dfrac{5}{6}t+1\\)"
           ],
           "answer": 0
         }
