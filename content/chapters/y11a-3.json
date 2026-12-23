@@ -16751,6 +16751,103 @@
             "school": "Roseville College",
             "number": "Q22"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the domain of the function \\(f(x)=\\dfrac{1}{\\sqrt{4x^2-1}}\\) ?",
+          "hint": "The expression under the root is in the denominator.",
+          "steps": [
+            {
+              "explain": "It must be strictly positive.",
+              "work": "\\(4x^2-1>0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((2x-1)(2x+1)>0\\)"
+            },
+            {
+              "explain": "Positive outside the roots.",
+              "work": "\\(x<-\\dfrac{1}{2}\\ \\text{or}\\ x>\\dfrac{1}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 82\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"210.0\" y1=\"45.0\" x2=\"15.6\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"10.0,45.0 17.0,42.2 17.0,47.8\" fill=\"#1e293b\"/><line x1=\"210.0\" y1=\"45.0\" x2=\"404.4\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,45.0 403.0,47.8 403.0,42.2\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"45.0\" x2=\"165.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"45.0\" x2=\"390.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"165.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0.5</text><circle cx=\"255.0\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"255.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "C includes a point where the denominator is zero; A and D choose the inside."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Strictly positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(-\\dfrac{1}{2},\\dfrac{1}{2}\\right)\\)",
+            "\\(\\left(-\\infty,-\\dfrac{1}{2}\\right)\\cup\\left(\\dfrac{1}{2},\\infty\\right)\\)",
+            "\\(\\left(-\\infty,-\\dfrac{1}{2}\\right]\\cup\\left(\\dfrac{1}{2},\\infty\\right)\\)",
+            "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sydneyboys2020-adv-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Classify the function \\(y=\\sin x\\) as one-to-many, many-to-one, many-to-many or one-to-one.",
+          "hint": "Ask how many x values give one y value, and the reverse.",
+          "steps": [
+            {
+              "explain": "Each \\(x\\) gives exactly one \\(y\\), so it is a function.",
+              "work": "\\(\\text{one output for each input}\\)"
+            },
+            {
+              "explain": "Many \\(x\\) values give the same \\(y\\).",
+              "work": "\\(\\sin0=\\sin\\pi=\\sin2\\pi=0\\)"
+            },
+            {
+              "explain": "So it is:",
+              "work": "many-to-one"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "It is not one-to-one, and no input has two outputs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Classify",
+              "note": "Horizontal line test."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "many-to-one",
+            "one-to-one",
+            "one-to-many",
+            "many-to-many"
+          ],
+          "answer": 0
         }
       ]
     },

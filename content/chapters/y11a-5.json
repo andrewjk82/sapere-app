@@ -20348,6 +20348,49 @@
             "origin": "teacher",
             "part": "a(iii)"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(|2x-1|=5\\)",
+          "hint": "The inside can be positive or negative.",
+          "steps": [
+            {
+              "explain": "First case.",
+              "work": "\\(2x-1=5\\Rightarrow x=3\\)"
+            },
+            {
+              "explain": "Second case.",
+              "work": "\\(2x-1=-5\\Rightarrow x=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B loses a case; C and D have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=3\\) or \\(x=-2\\)",
+            "\\(x=3\\) only",
+            "\\(x=3\\) or \\(x=2\\)",
+            "\\(x=-3\\) or \\(x=2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22177,6 +22220,49 @@
             "school": "St George Girls High School",
             "number": "Q24"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q21",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given that \\(f(x)=2x+1\\) and \\(g(x)=x^2+5\\), find \\(f\\left(g(-3)\\right)\\).",
+          "hint": "Work from the inside.",
+          "steps": [
+            {
+              "explain": "Inside first.",
+              "work": "\\(g(-3)=9+5=14\\)"
+            },
+            {
+              "explain": "Then \\(f\\).",
+              "work": "\\(f(14)=29\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(30\\) is \\(g(f(-3))\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Inside out."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(29\\)",
+            "\\(30\\)",
+            "\\(-7\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0
         }
       ]
     },

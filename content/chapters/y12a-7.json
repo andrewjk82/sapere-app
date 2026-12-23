@@ -5684,6 +5684,161 @@
             "school": "Shore School",
             "number": "Q30"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving along the x-axis. The graph shows its velocity \\(v\\) metres per second at time \\(t\\) seconds.\nWhen \\(t=0\\) the displacement \\(x\\) is equal to 3 metres.\nWhat is the maximum value of the displacement \\(x\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"26.0\" y1=\"190.0\" x2=\"284.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"290.0,190.0 283.0,192.8 283.0,187.2\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"222.0\" x2=\"70.0\" y2=\"19.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 72.8,21.0 67.2,21.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"46.0\" x2=\"184.4\" y2=\"233.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"149.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"60.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"288.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"59.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text></svg>"
+          },
+          "hint": "The displacement stops increasing when the velocity changes sign.",
+          "steps": [
+            {
+              "explain": "Displacement increases while \\(v>0\\), so it is largest at \\(t=4\\).",
+              "work": "\\(t=4\\)"
+            },
+            {
+              "explain": "The distance gained is the area of the triangle.",
+              "work": "\\(\\dfrac{1}{2}\\times4\\times9=18\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"70.0,190.0 70.0,46.0 158.0,190.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><text x=\"98.6\" y=\"158.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"26.0\" y1=\"190.0\" x2=\"284.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"290.0,190.0 283.0,192.8 283.0,187.2\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"222.0\" x2=\"70.0\" y2=\"19.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 72.8,21.0 67.2,21.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"46.0\" x2=\"184.4\" y2=\"233.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><text x=\"149.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"60.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"288.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"59.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the starting position.",
+              "work": "\\(3+18=21\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(18\\) forgets the starting displacement."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum value",
+              "note": "When \\(v=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(9\\) m",
+            "\\(15\\) m",
+            "\\(18\\) m",
+            "\\(21\\) m"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneyboys2020-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The velocity, \\(v\\) metres per second, of a body \\(t\\) seconds after starting from rest, is given by \\(v=3t-t^2\\) .",
+          "parts": [
+            {
+              "id": "sydneyboys2020-adv-q25a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find how far the body has travelled when it next comes to rest.",
+              "hint": "First find when the velocity is zero again.",
+              "steps": [
+                {
+                  "explain": "At rest.",
+                  "work": "\\(t(3-t)=0\\Rightarrow t=3\\)"
+                },
+                {
+                  "explain": "Velocity is positive on the way, so distance is the integral.",
+                  "work": "\\(\\int_0^3(3t-t^2)\\,dt\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{3t^2}{2}-\\dfrac{t^3}{3}\\right]_0^3=13.5-9=4.5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(9\\) and \\(13.5\\) are single terms."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "next comes to rest",
+                  "note": "Solve \\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4.5\\) m",
+                "\\(9\\) m",
+                "\\(13.5\\) m",
+                "\\(2.25\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-adv-q25b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show that the acceleration of the body at this time is negative. Interpret your answer.",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(a=\\dfrac{dv}{dt}=3-2t\\)"
+                },
+                {
+                  "explain": "At \\(t=3\\).",
+                  "work": "\\(a=-3<0\\)"
+                },
+                {
+                  "explain": "Meaning.",
+                  "work": "The velocity is decreasing. The body comes to rest at \\(t=3\\), then changes direction and speeds up backwards."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Interpret",
+                  "note": "Say what happens next."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "answer": "\\(a=-3\\): it is slowing to rest and then moves back.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7362,6 +7517,121 @@
             "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
             "school": "Shore School",
             "number": "Q23"
+          }
+        },
+        {
+          "id": "sydneyboys2020-adv-q32",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The population of a town can be estimated by using the formula \\(P=P_0e^{kt}\\) , where \\(t\\) is the time in years after the year 2020 and \\(P_0\\) and \\(k\\) are constants.\nThe population at the beginning of the year 2020 was 300, and at the beginning of 2024 it was 450.",
+          "parts": [
+            {
+              "id": "sydneyboys2020-adv-q32a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the annual growth rate, \\(k\\), of the population correct to 3 significant figures.",
+              "hint": "Use the value in 2024 to make an equation for k.",
+              "steps": [
+                {
+                  "explain": "\\(P_0=300\\). In 2024, \\(t=4\\).",
+                  "work": "\\(450=300e^{4k}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(e^{4k}=1.5\\)"
+                },
+                {
+                  "explain": "Log.",
+                  "work": "\\(k=\\dfrac{\\ln1.5}{4}\\approx0.101\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0.405\\) forgets to divide by \\(4\\); \\(0.125\\) assumes linear growth."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "growth rate",
+                  "note": "Solve for \\(k\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.101\\)",
+                "\\(0.405\\)",
+                "\\(0.125\\)",
+                "\\(0.0440\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-adv-q32b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) In what year will the town’s population be double that of the year 2020?",
+              "hint": "Set the population to twice the starting value.",
+              "steps": [
+                {
+                  "explain": "Double.",
+                  "work": "\\(600=300e^{kt}\\Rightarrow e^{kt}=2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{\\ln2}{k}\\approx6.84\\)"
+                },
+                {
+                  "explain": "Convert to a year.",
+                  "work": "\\(2020+6.84=2026.84\\)"
+                },
+                {
+                  "explain": "So it happens during:",
+                  "work": "\\(2026\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(2027\\) rounds up, but the population doubles before 2027 begins."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "double",
+                  "note": "Twice \\(300\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2026\\)",
+                "\\(2027\\)",
+                "\\(2028\\)",
+                "\\(2024\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
           }
         }
       ]

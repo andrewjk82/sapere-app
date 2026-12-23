@@ -5202,6 +5202,60 @@
             "school": "St George Girls High School",
             "number": "Q5"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q33",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The water height in an estuary fluctuates according to the tide. Flooding will occur when the water height reaches 1.5 m. One day the high tide of 1.6 m occurred at 3:00 am and the following low tide at 9:30 am. Assume that the following high tide was also 1.6 m and the height of the tide is modelled by the equation\n\\(h=1+0.6\\sin\\left(\\dfrac{2\\pi}{13}(t+0.25)\\right)\\),\nwhere \\(h\\) is the height in metres and \\(t\\) is the time in hours after midnight.\nFind the time when the next flooding would be expected to occur, to the nearest minute.",
+          "hint": "Solve for when the height first reaches the flood level on the next rise.",
+          "steps": [
+            {
+              "explain": "Set \\(h=1.5\\).",
+              "work": "\\(\\sin\\left(\\dfrac{2\\pi}{13}(t+0.25)\\right)=\\dfrac{5}{6}\\)"
+            },
+            {
+              "explain": "The next rise is after the low tide at 9:30 am.",
+              "work": "\\(\\dfrac{2\\pi}{13}(t+0.25)=2\\pi+\\sin^{-1}\\dfrac{5}{6}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"190.0\" x2=\"459.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"465.0,190.0 458.0,192.8 458.0,187.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"190.0\" x2=\"45.0\" y2=\"29.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,24.2 47.8,31.2 42.2,31.2\" fill=\"#1e293b\"/><polyline points=\"45.0,98.9 46.3,97.3 47.7,95.8 49.0,94.2 50.3,92.7 51.6,91.2 53.0,89.7 54.3,88.2 55.6,86.8 57.0,85.3 58.3,83.9 59.6,82.5 61.0,81.1 62.3,79.7 63.6,78.4 65.0,77.1 66.3,75.8 67.6,74.5 68.9,73.3 70.3,72.1 71.6,70.9 72.9,69.7 74.3,68.6 75.6,67.5 76.9,66.5 78.2,65.5 79.6,64.5 80.9,63.6 82.2,62.7 83.6,61.9 84.9,61.0 86.2,60.3 87.6,59.5 88.9,58.9 90.2,58.2 91.6,57.6 92.9,57.1 94.2,56.5 95.5,56.1 96.9,55.7 98.2,55.3 99.5,55.0 100.9,54.7 102.2,54.5 103.5,54.3 104.8,54.1 106.2,54.0 107.5,54.0 108.8,54.0 110.2,54.1 111.5,54.2 112.8,54.3 114.2,54.5 115.5,54.8 116.8,55.0 118.2,55.4 119.5,55.8 120.8,56.2 122.1,56.7 123.5,57.2 124.8,57.8 126.1,58.4 127.5,59.0 128.8,59.7 130.1,60.5 131.4,61.2 132.8,62.1 134.1,62.9 135.4,63.8 136.8,64.8 138.1,65.8 139.4,66.8 140.8,67.8 142.1,68.9 143.4,70.0 144.8,71.2 146.1,72.4 147.4,73.6 148.7,74.8 150.1,76.1 151.4,77.4 152.7,78.7 154.1,80.1 155.4,81.4 156.7,82.8 158.1,84.3 159.4,85.7 160.7,87.1 162.0,88.6 163.4,90.1 164.7,91.6 166.0,93.1 167.4,94.6 168.7,96.2 170.0,97.7 171.3,99.3 172.7,100.8 174.0,102.4 175.3,103.9 176.7,105.5 178.0,107.1 179.3,108.6 180.7,110.2 182.0,111.7 183.3,113.3 184.7,114.8 186.0,116.3 187.3,117.8 188.6,119.3 190.0,120.8 191.3,122.3 192.6,123.8 194.0,125.2 195.3,126.6 196.6,128.0 197.9,129.4 199.3,130.8 200.6,132.1 201.9,133.4 203.3,134.7 204.6,136.0 205.9,137.2 207.3,138.4 208.6,139.6 209.9,140.7 211.2,141.8 212.6,142.8 213.9,143.9 215.2,144.9 216.6,145.8 217.9,146.7 219.2,147.6 220.6,148.5 221.9,149.2 223.2,150.0 224.6,150.7 225.9,151.4 227.2,152.0 228.5,152.6 229.9,153.1 231.2,153.6 232.5,154.1 233.9,154.5 235.2,154.8 236.5,155.1 237.8,155.4 239.2,155.6 240.5,155.8 241.8,155.9 243.2,156.0 244.5,156.0 245.8,156.0 247.2,155.9 248.5,155.8 249.8,155.6 251.2,155.4 252.5,155.1 253.8,154.8 255.1,154.5 256.5,154.1 257.8,153.6 259.1,153.1 260.5,152.6 261.8,152.0 263.1,151.4 264.4,150.7 265.8,150.0 267.1,149.2 268.4,148.5 269.8,147.6 271.1,146.7 272.4,145.8 273.8,144.9 275.1,143.9 276.4,142.8 277.8,141.8 279.1,140.7 280.4,139.6 281.7,138.4 283.1,137.2 284.4,136.0 285.7,134.7 287.1,133.4 288.4,132.1 289.7,130.8 291.1,129.4 292.4,128.0 293.7,126.6 295.0,125.2 296.4,123.8 297.7,122.3 299.0,120.8 300.4,119.3 301.7,117.8 303.0,116.3 304.3,114.8 305.7,113.3 307.0,111.7 308.3,110.2 309.7,108.6 311.0,107.1 312.3,105.5 313.7,103.9 315.0,102.4 316.3,100.8 317.6,99.3 319.0,97.7 320.3,96.2 321.6,94.6 323.0,93.1 324.3,91.6 325.6,90.1 327.0,88.6 328.3,87.1 329.6,85.7 330.9,84.3 332.3,82.8 333.6,81.4 334.9,80.1 336.3,78.7 337.6,77.4 338.9,76.1 340.3,74.8 341.6,73.6 342.9,72.4 344.2,71.2 345.6,70.0 346.9,68.9 348.2,67.8 349.6,66.8 350.9,65.8 352.2,64.8 353.6,63.8 354.9,62.9 356.2,62.1 357.6,61.2 358.9,60.5 360.2,59.7 361.5,59.0 362.9,58.4 364.2,57.8 365.5,57.2 366.9,56.7 368.2,56.2 369.5,55.8 370.9,55.4 372.2,55.0 373.5,54.8 374.8,54.5 376.2,54.3 377.5,54.2 378.8,54.1 380.2,54.0 381.5,54.0 382.8,54.0 384.1,54.1 385.5,54.3 386.8,54.5 388.1,54.7 389.5,55.0 390.8,55.3 392.1,55.7 393.5,56.1 394.8,56.5 396.1,57.1 397.5,57.6 398.8,58.2 400.1,58.9 401.4,59.5 402.8,60.3 404.1,61.0 405.4,61.9 406.8,62.7 408.1,63.6 409.4,64.5 410.8,65.5 412.1,66.5 413.4,67.5 414.7,68.6 416.1,69.7 417.4,70.9 418.7,72.1 420.1,73.3 421.4,74.5 422.7,75.8 424.1,77.1 425.4,78.4 426.7,79.7 428.0,81.1 429.4,82.5 430.7,83.9 432.0,85.3 433.4,86.8 434.7,88.2 436.0,89.7 437.4,91.2 438.7,92.7 440.0,94.2 441.3,95.8 442.7,97.3 444.0,98.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"62.5\" x2=\"444.0\" y2=\"62.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"108.0\" y1=\"186.0\" x2=\"108.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"108.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"171.0\" y1=\"186.0\" x2=\"171.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"234.0\" y1=\"186.0\" x2=\"234.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"297.0\" y1=\"186.0\" x2=\"297.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"297.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"360.0\" y1=\"186.0\" x2=\"360.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"423.0\" y1=\"186.0\" x2=\"423.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"423.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"41.0\" y1=\"156.0\" x2=\"49.0\" y2=\"156.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"31.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><line x1=\"41.0\" y1=\"105.0\" x2=\"49.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"31.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"41.0\" y1=\"54.0\" x2=\"49.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"31.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.6</text><text x=\"462.0\" y=\"66.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text><circle cx=\"108.0\" cy=\"54.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"108.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3:00 am</text><circle cx=\"244.5\" cy=\"156.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"244.5\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9:30 am</text><circle cx=\"355.6\" cy=\"62.5\" r=\"5\" fill=\"#dc2626\"/><text x=\"329.6\" y=\"52.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2:47 pm</text><text x=\"471.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"32.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve in radians.",
+              "work": "\\(t\\approx14.788\\)"
+            },
+            {
+              "explain": "Convert.",
+              "work": "\\(14{:}47=2{:}47\\text{ pm}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(1{:}47\\) am is during the earlier high tide; \\(4\\) pm is the next high tide."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "next flooding",
+              "note": "Choose the right solution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2{:}47\\) pm",
+            "\\(1{:}47\\) am",
+            "\\(4{:}00\\) pm",
+            "\\(5{:}13\\) pm"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12476,6 +12530,193 @@
             "school": "St George Girls High School",
             "number": "Q15"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q23b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate the following.\n\\(y=8\\sin x\\ln x\\)",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "Set \\(u=8\\sin x\\), \\(v=\\ln x\\).",
+              "work": "\\(u'=8\\cos x,\\qquad v'=\\dfrac{1}{x}\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(8\\cos x\\ln x+\\dfrac{8\\sin x}{x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B multiplies the derivatives; C and D have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "23b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8\\cos x\\ln x+\\dfrac{8\\sin x}{x}\\)",
+            "\\(\\dfrac{8\\cos x}{x}\\)",
+            "\\(8\\cos x\\ln x-\\dfrac{8\\sin x}{x}\\)",
+            "\\(-8\\cos x\\ln x+\\dfrac{8\\sin x}{x}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For the curve \\(y=\\dfrac{\\sin x}{1+\\cos x}\\)",
+          "parts": [
+            {
+              "id": "sydneyboys2020-adv-q26a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show \\(\\left(\\dfrac{\\pi}{3},\\dfrac{\\sqrt3}{3}\\right)\\) lies on the curve.",
+              "hint": "Substitute the x value.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(y=\\dfrac{\\sin\\dfrac{\\pi}{3}}{1+\\cos\\dfrac{\\pi}{3}}\\)"
+                },
+                {
+                  "explain": "Exact values.",
+                  "work": "\\(=\\dfrac{\\sqrt3}{2}\\div\\dfrac{3}{2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=\\dfrac{\\sqrt3}{3}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "lies on the curve",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "answer": "Substituting gives \\(\\dfrac{\\sqrt3}{3}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2020-adv-q26b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show \\(\\dfrac{dy}{dx}=\\dfrac{1}{1+\\cos x}\\)",
+              "hint": "Use the quotient rule.",
+              "steps": [
+                {
+                  "explain": "Quotient rule.",
+                  "work": "\\(\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^2}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\dfrac{\\cos x+\\cos^2x+\\sin^2x}{(1+\\cos x)^2}\\)"
+                },
+                {
+                  "explain": "Identity.",
+                  "work": "\\(\\dfrac{1+\\cos x}{(1+\\cos x)^2}\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(\\dfrac{1}{1+\\cos x}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Quotient rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "answer": "Quotient rule and \\(\\sin^2x+\\cos^2x=1\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2020-adv-q26c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the equation of the tangent to the curve at \\(x=\\dfrac{\\pi}{3}\\)",
+              "hint": "Find the gradient at that x value, then use point gradient form.",
+              "steps": [
+                {
+                  "explain": "Gradient.",
+                  "work": "\\(m=\\dfrac{1}{1+\\dfrac{1}{2}}=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Point gradient form.",
+                  "work": "\\(y-\\dfrac{\\sqrt3}{3}=\\dfrac{2}{3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(y=\\dfrac{2}{3}x-\\dfrac{2\\pi}{9}+\\dfrac{\\sqrt3}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B inverts the gradient; C and D lose the constant or its sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "tangent",
+                  "note": "Gradient then point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=\\dfrac{2}{3}x-\\dfrac{2\\pi}{9}+\\dfrac{\\sqrt3}{3}\\)",
+                "\\(y=\\dfrac{3}{2}x-\\dfrac{\\pi}{2}+\\dfrac{\\sqrt3}{3}\\)",
+                "\\(y=\\dfrac{2}{3}x+\\dfrac{2\\pi}{9}+\\dfrac{\\sqrt3}{3}\\)",
+                "\\(y=\\dfrac{2}{3}x+\\dfrac{\\sqrt3}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15433,6 +15674,204 @@
             "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Pymble Ladies' College",
             "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneyboys2020-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(y=e^{\\sin x}\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2020-adv-q18a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Differentiate \\(y=e^{\\sin x}\\)",
+              "hint": "Use the chain rule.",
+              "steps": [
+                {
+                  "explain": "Rule.",
+                  "work": "\\(\\dfrac{d}{dx}e^{f(x)}=f'(x)e^{f(x)}\\)"
+                },
+                {
+                  "explain": "Here \\(f'(x)=\\cos x\\).",
+                  "work": "\\(\\cos x\\,e^{\\sin x}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "These do not follow the rule for exponentials."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos x\\,e^{\\sin x}\\)",
+                "\\(\\sin x\\,e^{\\sin x-1}\\)",
+                "\\(e^{\\cos x}\\)",
+                "\\(-\\cos x\\,e^{\\sin x}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-adv-q18b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show \\(y=e^{\\sin x}\\) has 2 stationary points for \\(0\\le x\\le2\\pi\\) and find the coordinates of these stationary points in simplest exact form.",
+              "hint": "Which factor of the derivative can be zero?",
+              "steps": [
+                {
+                  "explain": "Set the derivative to zero.",
+                  "work": "\\(\\cos x\\,e^{\\sin x}=0\\)"
+                },
+                {
+                  "explain": "The exponential is never zero.",
+                  "work": "\\(e^{\\sin x}>0\\Rightarrow\\cos x=0\\)"
+                },
+                {
+                  "explain": "Solve on the interval.",
+                  "work": "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Find \\(y\\).",
+                  "work": "\\(e^{\\sin\\frac{\\pi}{2}}=e,\\qquad e^{\\sin\\frac{3\\pi}{2}}=\\dfrac{1}{e}\\)"
+                },
+                {
+                  "explain": "So exactly two stationary points.",
+                  "work": "\\(\\left(\\dfrac{\\pi}{2},e\\right),\\ \\left(\\dfrac{3\\pi}{2},\\dfrac{1}{e}\\right)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary points",
+                  "note": "Set \\(y'=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\left(\\dfrac{\\pi}{2},e\\right)\\) and \\(\\left(\\dfrac{3\\pi}{2},\\dfrac{1}{e}\\right)\\)",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2020-adv-q18c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the nature of these stationary points.",
+              "hint": "Check the sign of the derivative on each side.",
+              "steps": [
+                {
+                  "explain": "The sign of \\(y'\\) is the sign of \\(\\cos x\\).",
+                  "work": "\\(e^{\\sin x}>0\\)"
+                },
+                {
+                  "explain": "Around \\(\\dfrac{\\pi}{2}\\).",
+                  "work": "\\(y'(0)=1>0,\\qquad y'(\\pi)=-1<0\\)"
+                },
+                {
+                  "explain": "Around \\(\\dfrac{3\\pi}{2}\\).",
+                  "work": "\\(y'(\\pi)=-1<0,\\qquad y'(2\\pi)=1>0\\)"
+                },
+                {
+                  "explain": "So a maximum, then a minimum.",
+                  "work": "\\(\\text{max at }\\dfrac{\\pi}{2},\\ \\text{min at }\\dfrac{3\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The signs do not support these."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nature",
+                  "note": "Sign table."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "18c",
+                "origin": "teacher"
+              },
+              "options": [
+                "Maximum at \\(x=\\dfrac{\\pi}{2}\\), minimum at \\(x=\\dfrac{3\\pi}{2}\\)",
+                "Minimum at \\(x=\\dfrac{\\pi}{2}\\), maximum at \\(x=\\dfrac{3\\pi}{2}\\)",
+                "Both are maximum points",
+                "Both are horizontal points of inflection"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-adv-q18d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Sketch \\(y=e^{\\sin x}\\) for \\(0\\le x\\le2\\pi\\) .",
+              "hint": "Mark the endpoints and stationary points first.",
+              "steps": [
+                {
+                  "explain": "End points.",
+                  "work": "\\((0,1),\\ (2\\pi,1)\\)"
+                },
+                {
+                  "explain": "Stationary points from (b) and (c).",
+                  "work": "\\(\\left(\\dfrac{\\pi}{2},e\\right)\\ \\text{max},\\quad\\left(\\dfrac{3\\pi}{2},\\dfrac{1}{e}\\right)\\ \\text{min}\\)"
+                },
+                {
+                  "explain": "The curve is always above the axis. Join smoothly.",
+                  "work": "\\(e^{\\sin x}>0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 250\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.5\" y1=\"210.0\" x2=\"429.4\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"435.0,210.0 428.0,212.8 428.0,207.2\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"234.0\" x2=\"50.0\" y2=\"23.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,18.0 52.8,25.0 47.2,25.0\" fill=\"#1e293b\"/><text x=\"443.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"50.0,150.0 51.2,148.7 52.3,147.4 53.5,146.1 54.6,144.8 55.8,143.4 56.9,142.0 58.1,140.6 59.2,139.1 60.4,137.6 61.5,136.1 62.7,134.6 63.8,133.1 65.0,131.5 66.1,129.9 67.3,128.3 68.4,126.6 69.6,125.0 70.7,123.3 71.9,121.6 73.0,119.9 74.2,118.2 75.3,116.4 76.5,114.6 77.6,112.9 78.8,111.1 79.9,109.3 81.1,107.5 82.3,105.7 83.4,103.8 84.6,102.0 85.7,100.2 86.9,98.3 88.0,96.5 89.2,94.7 90.3,92.8 91.5,91.0 92.6,89.2 93.8,87.4 94.9,85.6 96.1,83.8 97.2,82.1 98.4,80.3 99.5,78.6 100.7,76.9 101.8,75.3 103.0,73.6 104.1,72.0 105.3,70.4 106.4,68.9 107.6,67.4 108.7,65.9 109.9,64.4 111.1,63.1 112.2,61.7 113.4,60.4 114.5,59.2 115.7,58.0 116.8,56.8 118.0,55.7 119.1,54.7 120.3,53.7 121.4,52.8 122.6,51.9 123.7,51.2 124.9,50.4 126.0,49.8 127.2,49.2 128.3,48.6 129.5,48.2 130.6,47.8 131.8,47.5 132.9,47.2 134.1,47.0 135.2,46.9 136.4,46.9 137.5,46.9 138.7,47.0 139.8,47.2 141.0,47.5 142.2,47.8 143.3,48.2 144.5,48.6 145.6,49.2 146.8,49.8 147.9,50.4 149.1,51.2 150.2,51.9 151.4,52.8 152.5,53.7 153.7,54.7 154.8,55.7 156.0,56.8 157.1,58.0 158.3,59.2 159.4,60.4 160.6,61.7 161.7,63.1 162.9,64.4 164.0,65.9 165.2,67.4 166.3,68.9 167.5,70.4 168.6,72.0 169.8,73.6 171.0,75.3 172.1,76.9 173.3,78.6 174.4,80.3 175.6,82.1 176.7,83.8 177.9,85.6 179.0,87.4 180.2,89.2 181.3,91.0 182.5,92.8 183.6,94.7 184.8,96.5 185.9,98.3 187.1,100.2 188.2,102.0 189.4,103.8 190.5,105.7 191.7,107.5 192.8,109.3 194.0,111.1 195.1,112.9 196.3,114.6 197.4,116.4 198.6,118.2 199.7,119.9 200.9,121.6 202.1,123.3 203.2,125.0 204.4,126.6 205.5,128.3 206.7,129.9 207.8,131.5 209.0,133.1 210.1,134.6 211.3,136.1 212.4,137.6 213.6,139.1 214.7,140.6 215.9,142.0 217.0,143.4 218.2,144.8 219.3,146.1 220.5,147.4 221.6,148.7 222.8,150.0 223.9,151.2 225.1,152.5 226.2,153.7 227.4,154.8 228.5,156.0 229.7,157.1 230.9,158.2 232.0,159.2 233.2,160.3 234.3,161.3 235.5,162.2 236.6,163.2 237.8,164.1 238.9,165.1 240.1,165.9 241.2,166.8 242.4,167.7 243.5,168.5 244.7,169.3 245.8,170.1 247.0,170.8 248.1,171.5 249.3,172.2 250.4,172.9 251.6,173.6 252.7,174.3 253.9,174.9 255.0,175.5 256.2,176.1 257.3,176.7 258.5,177.2 259.6,177.8 260.8,178.3 262.0,178.8 263.1,179.3 264.3,179.7 265.4,180.2 266.6,180.6 267.7,181.1 268.9,181.5 270.0,181.9 271.2,182.2 272.3,182.6 273.5,182.9 274.6,183.3 275.8,183.6 276.9,183.9 278.1,184.2 279.2,184.5 280.4,184.8 281.5,185.0 282.7,185.3 283.8,185.5 285.0,185.7 286.1,185.9 287.3,186.1 288.4,186.3 289.6,186.5 290.8,186.7 291.9,186.8 293.1,187.0 294.2,187.1 295.4,187.2 296.5,187.3 297.7,187.4 298.8,187.5 300.0,187.6 301.1,187.7 302.3,187.8 303.4,187.8 304.6,187.8 305.7,187.9 306.9,187.9 308.0,187.9 309.2,187.9 310.3,187.9 311.5,187.9 312.6,187.9 313.8,187.8 314.9,187.8 316.1,187.8 317.2,187.7 318.4,187.6 319.5,187.5 320.7,187.4 321.9,187.3 323.0,187.2 324.2,187.1 325.3,187.0 326.5,186.8 327.6,186.7 328.8,186.5 329.9,186.3 331.1,186.1 332.2,185.9 333.4,185.7 334.5,185.5 335.7,185.3 336.8,185.0 338.0,184.8 339.1,184.5 340.3,184.2 341.4,183.9 342.6,183.6 343.7,183.3 344.9,182.9 346.0,182.6 347.2,182.2 348.3,181.9 349.5,181.5 350.7,181.1 351.8,180.6 353.0,180.2 354.1,179.7 355.3,179.3 356.4,178.8 357.6,178.3 358.7,177.8 359.9,177.2 361.0,176.7 362.2,176.1 363.3,175.5 364.5,174.9 365.6,174.3 366.8,173.6 367.9,172.9 369.1,172.2 370.2,171.5 371.4,170.8 372.5,170.1 373.7,169.3 374.8,168.5 376.0,167.7 377.1,166.8 378.3,165.9 379.4,165.1 380.6,164.1 381.8,163.2 382.9,162.2 384.1,161.3 385.2,160.3 386.4,159.2 387.5,158.2 388.7,157.1 389.8,156.0 391.0,154.8 392.1,153.7 393.3,152.5 394.4,151.2 395.6,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"136.4\" y1=\"206.0\" x2=\"136.4\" y2=\"214.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"136.4\" y=\"225.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"133.0\" y1=\"228.4\" x2=\"139.8\" y2=\"228.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"136.4\" y=\"240.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"222.8\" y1=\"206.0\" x2=\"222.8\" y2=\"214.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.8\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"309.2\" y1=\"206.0\" x2=\"309.2\" y2=\"214.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"309.2\" y=\"225.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"302.5\" y1=\"228.4\" x2=\"315.9\" y2=\"228.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"309.2\" y=\"240.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"395.6\" y1=\"206.0\" x2=\"395.6\" y2=\"214.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"395.6\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"46.0\" y1=\"150.0\" x2=\"54.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"46.0\" y1=\"90.0\" x2=\"54.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"46.0\" y1=\"30.0\" x2=\"54.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"50.0\" cy=\"150.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"136.4\" cy=\"46.9\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"309.2\" cy=\"187.9\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"395.6\" cy=\"150.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"82.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 1)</text><text x=\"130.0\" y=\"24.9\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(</text><text x=\"136.4\" y=\"18.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"133.0\" y1=\"21.3\" x2=\"139.8\" y2=\"21.3\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"136.4\" y=\"33.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"160.4\" y=\"28.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">, e)</text><text x=\"285.5\" y=\"159.9\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(</text><text x=\"295.2\" y=\"153.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"288.5\" y1=\"156.3\" x2=\"301.9\" y2=\"156.3\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"295.2\" y=\"168.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"311.2\" y=\"163.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">,</text><text x=\"326.2\" y=\"153.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"322.8\" y1=\"156.3\" x2=\"329.5\" y2=\"156.3\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"326.2\" y=\"168.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"340.2\" y=\"163.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">)</text><text x=\"423.6\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2π, 1)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Label points."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "18d",
+                "origin": "teacher"
+              },
+              "answer": "Starts \\((0,1)\\), maximum \\(\\left(\\dfrac{\\pi}{2},e\\right)\\), minimum \\(\\left(\\dfrac{3\\pi}{2},\\dfrac{1}{e}\\right)\\), ends \\((2\\pi,1)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "18",
             "origin": "teacher"
           }
         }
@@ -19960,6 +20399,92 @@
             "school": "Roseville College",
             "number": "Q15b"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q15c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the following:\n\\(\\displaystyle\\int6\\cos5x\\,dx\\)",
+          "hint": "Divide by the coefficient of x.",
+          "steps": [
+            {
+              "explain": "Rule.",
+              "work": "\\(\\int\\cos ax\\,dx=\\dfrac{\\sin ax}{a}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\dfrac{6\\sin5x}{5}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C do not divide by \\(5\\); D has the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Divide by \\(5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{6\\sin5x}{5}+C\\)",
+            "\\(6\\sin5x+C\\)",
+            "\\(30\\sin5x+C\\)",
+            "\\(-\\dfrac{6\\sin5x}{5}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-adv-q24a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Determine\n\\(\\displaystyle\\int1+\\tan^2\\theta\\,d\\theta\\)",
+          "hint": "Use a Pythagorean identity first.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int\\sec^2\\theta\\,d\\theta=\\tan\\theta+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "C integrates the square as a power; D differentiates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Determine",
+              "note": "Use the identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "24a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan\\theta+C\\)",
+            "\\(\\sec\\theta+C\\)",
+            "\\(\\theta+\\dfrac{\\tan^3\\theta}{3}+C\\)",
+            "\\(2\\tan\\theta\\sec^2\\theta+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

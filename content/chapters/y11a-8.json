@@ -9025,6 +9025,53 @@
             "school": "Shore School",
             "number": "Q22"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the solution of \\(5^x=4\\) ?",
+          "hint": "Take logarithms of both sides.",
+          "steps": [
+            {
+              "explain": "Take logs.",
+              "work": "\\(\\log_e5^x=\\log_e4\\)"
+            },
+            {
+              "explain": "Power law.",
+              "work": "\\(x\\log_e5=\\log_e4\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(x=\\dfrac{\\log_e4}{\\log_e5}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not use the power law correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solution",
+              "note": "Use logarithms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\log_e4}{5}\\)",
+            "\\(x=\\dfrac{4}{\\log_e5}\\)",
+            "\\(x=\\dfrac{\\log_e4}{\\log_e5}\\)",
+            "\\(x=\\log\\left(\\dfrac{4}{5}\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     },

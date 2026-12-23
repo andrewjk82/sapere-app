@@ -32218,6 +32218,61 @@
             "school": "Shore School",
             "number": "Q26"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q27",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If the sum of the first 10 terms of the series \\(\\log_2\\left(\\dfrac{1}{x}\\right)+\\log_2\\left(\\dfrac{1}{x^2}\\right)+\\log_2\\left(\\dfrac{1}{x^3}\\right)+\\ldots\\) is \\(-110\\),\nfind the value of \\(x\\).",
+          "hint": "Use a log law to see what kind of series this is.",
+          "steps": [
+            {
+              "explain": "Log law.",
+              "work": "\\(T_n=-n\\log_2x\\)"
+            },
+            {
+              "explain": "This is arithmetic.",
+              "work": "\\(d=-\\log_2x\\)"
+            },
+            {
+              "explain": "Sum of ten terms.",
+              "work": "\\(-(1+2+\\cdots+10)\\log_2x=-55\\log_2x\\)"
+            },
+            {
+              "explain": "Set equal.",
+              "work": "\\(-55\\log_2x=-110\\Rightarrow\\log_2x=2\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(x=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "These do not give a sum of \\(-110\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first 10 terms",
+              "note": "Arithmetic series."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=4\\)",
+            "\\(x=2\\)",
+            "\\(x=\\dfrac{1}{4}\\)",
+            "\\(x=1024\\)"
+          ],
+          "answer": 0
         }
       ]
     },

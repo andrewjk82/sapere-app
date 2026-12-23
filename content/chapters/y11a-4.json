@@ -8659,6 +8659,65 @@
             "school": "Shore School",
             "number": "Q10"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q22",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the value(s) of \\(k\\) for which the equation \\(y=(k+1)x^2-(2+k)x+3\\) is positive definite.",
+          "hint": "Positive definite needs two conditions.",
+          "steps": [
+            {
+              "explain": "Positive definite means \\(a>0\\) and \\(\\Delta<0\\).",
+              "work": "\\(k+1>0,\\qquad\\Delta<0\\)"
+            },
+            {
+              "explain": "Discriminant.",
+              "work": "\\((2+k)^2-12(k+1)<0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(k^2-8k-8<0\\)"
+            },
+            {
+              "explain": "Roots.",
+              "work": "\\(k=\\dfrac{8\\pm\\sqrt{96}}{2}=4\\pm2\\sqrt6\\)"
+            },
+            {
+              "explain": "Between the roots.",
+              "work": "\\(4-2\\sqrt6<k<4+2\\sqrt6\\)"
+            },
+            {
+              "explain": "Check \\(a>0\\).",
+              "work": "\\(4-2\\sqrt6\\approx-0.9>-1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses the wrong region; C ignores the discriminant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "positive definite",
+              "note": "\\(a>0\\) and \\(\\Delta<0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4-2\\sqrt6<k<4+2\\sqrt6\\)",
+            "\\(k<4-2\\sqrt6\\) or \\(k>4+2\\sqrt6\\)",
+            "\\(k>-1\\)",
+            "\\(-4-2\\sqrt6<k<-4+2\\sqrt6\\)"
+          ],
+          "answer": 0
         }
       ]
     },

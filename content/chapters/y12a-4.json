@@ -9863,6 +9863,49 @@
             "origin": "teacher",
             "part": "a"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate the following with respect to \\(x\\).\n\\(8xe^x\\)",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\(8\\cdot e^x+8x\\cdot e^x\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(8e^x(x+1)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B differentiates the factors and multiplies."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8e^x(x+1)\\)",
+            "\\(8e^x\\)",
+            "\\(8xe^x\\)",
+            "\\(8e^x(x-1)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18385,6 +18428,100 @@
             "school": "Roseville College",
             "number": "Q25"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate \\(\\displaystyle\\int_1^2e^{2x+1}\\,dx\\) .",
+          "hint": "Divide by the coefficient of x in the exponent.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int e^{2x+1}\\,dx=\\dfrac{1}{2}e^{2x+1}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac{1}{2}\\left(e^5-e^3\\right)\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(\\dfrac{1}{2}e^3\\left(e^2-1\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, C and D subtract the exponents as if \\(e^5-e^3\\) were \\(e^2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Upper minus lower."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}e^2\\)",
+            "\\(\\dfrac{1}{2}e^3(e^2-1)\\)",
+            "\\(e^2\\)",
+            "\\(e^2+1\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sydneyboys2020-adv-q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the following:\n\\(\\displaystyle\\int\\left(4e^{2x}+\\dfrac{3}{x}\\right)dx\\)",
+          "hint": "Treat the two terms separately.",
+          "steps": [
+            {
+              "explain": "Exponential term.",
+              "work": "\\(\\int4e^{2x}\\,dx=2e^{2x}\\)"
+            },
+            {
+              "explain": "Reciprocal term.",
+              "work": "\\(\\int\\dfrac{3}{x}\\,dx=3\\ln|x|\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(2e^{2x}+3\\ln|x|+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B differentiates; C forgets to divide by \\(2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Two standard integrals."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2e^{2x}+3\\ln|x|+C\\)",
+            "\\(8e^{2x}-\\dfrac{3}{x^2}+C\\)",
+            "\\(4e^{2x}+3\\ln|x|+C\\)",
+            "\\(2e^{2x}-\\dfrac{3}{x^2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

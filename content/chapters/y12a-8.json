@@ -21900,6 +21900,128 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q34",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Michael borrows \\(\\$650\\,000\\) to buy a unit at 6% per annum with interest compounded monthly.\nThe loan is to be repaid with equal monthly repayments of \\(\\$4200\\).\nLet \\(\\$A_n\\) be the amount owing after \\(n\\) months.",
+          "parts": [
+            {
+              "id": "sydneyboys2020-adv-q34a",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(a) Show that \\(A_n=840\\,000-190\\,000\\times1.005^n\\)",
+              "hint": "Write the first few months and find the pattern.",
+              "steps": [
+                {
+                  "explain": "Monthly rate.",
+                  "work": "\\(r=0.005\\)"
+                },
+                {
+                  "explain": "First month.",
+                  "work": "\\(A_1=650\\,000\\times1.005-4200\\)"
+                },
+                {
+                  "explain": "Second month.",
+                  "work": "\\(A_2=650\\,000\\times1.005^2-4200(1+1.005)\\)"
+                },
+                {
+                  "explain": "Pattern.",
+                  "work": "\\(A_n=650\\,000\\times1.005^n-4200(1+1.005+\\cdots+1.005^{n-1})\\)"
+                },
+                {
+                  "explain": "Geometric series.",
+                  "work": "\\(4200\\times\\dfrac{1.005^n-1}{0.005}=840\\,000(1.005^n-1)\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(A_n=840\\,000-190\\,000\\times1.005^n\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "34a",
+                "origin": "teacher"
+              },
+              "answer": "Recurrence, then a geometric series.",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2020-adv-q34b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) After 15 years, the amount owing is \\(\\$373\\,722\\) to the nearest dollar.\nAt this time Michael borrows a further \\(\\$200\\,000\\) to build an extension.\nHe adds this onto his previous mortgage. If the monthly repayments remain the same, what is the minimum remaining number of months it will take him to pay off the balance of the loan?",
+              "hint": "Restart the formula with the new balance as the starting amount.",
+              "steps": [
+                {
+                  "explain": "New balance.",
+                  "work": "\\(373\\,722+200\\,000=573\\,722\\)"
+                },
+                {
+                  "explain": "Same pattern with the new start.",
+                  "work": "\\(B_n=840\\,000-266\\,278\\times1.005^n\\)"
+                },
+                {
+                  "explain": "Paid off when:",
+                  "work": "\\(1.005^n\\ge\\dfrac{840\\,000}{266\\,278}\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(n\\ge230.35\\)"
+                },
+                {
+                  "explain": "Round up.",
+                  "work": "\\(231\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(230\\) still leaves a balance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum remaining number of months",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "34b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(231\\)",
+                "\\(230\\)",
+                "\\(137\\)",
+                "\\(180\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -18027,6 +18027,53 @@
             "school": "Roseville College",
             "number": "Q1"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise \\(8x^3+125\\)",
+          "hint": "This is a sum of two cubes.",
+          "steps": [
+            {
+              "explain": "Write as cubes.",
+              "work": "\\((2x)^3+5^3\\)"
+            },
+            {
+              "explain": "Sum of cubes.",
+              "work": "\\(a^3+b^3=(a+b)(a^2-ab+b^2)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\((2x+5)(4x^2-10x+25)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B doubles the middle term; C is a difference of cubes; D adds extra terms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Sum of cubes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((2x+5)(4x^2-10x+25)\\)",
+            "\\((2x+5)(4x^2-20x+25)\\)",
+            "\\((2x-5)(4x^2+10x+25)\\)",
+            "\\((2x+5)^3\\)"
+          ],
+          "answer": 0
         }
       ]
     },

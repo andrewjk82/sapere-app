@@ -8291,6 +8291,57 @@
             "school": "St George Girls High School",
             "number": "Q31"
           }
+        },
+        {
+          "id": "sydneyboys2020-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A raffle consists of 20 tickets in which there are two prizes.\nDavid buys 5 tickets.\nFirst prize is two movie vouchers and second prize is one movie voucher.\nWhat is the probability that David wins at least one movie voucher?",
+          "hint": "Find the probability of winning nothing first.",
+          "steps": [
+            {
+              "explain": "Winning a voucher means winning either prize. Use the complement.",
+              "work": "\\(P(\\text{at least one})=1-P(\\text{no prize})\\)"
+            },
+            {
+              "explain": "First prize goes to a ticket David does not hold.",
+              "work": "\\(\\dfrac{15}{20}\\)"
+            },
+            {
+              "explain": "Then second prize also goes to someone else.",
+              "work": "\\(\\dfrac{14}{19}\\)"
+            },
+            {
+              "explain": "Multiply and subtract.",
+              "work": "\\(1-\\dfrac{15}{20}\\times\\dfrac{14}{19}=1-\\dfrac{21}{38}=\\dfrac{17}{38}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A counts one draw only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one",
+              "note": "Use the complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{5}{20}\\)",
+            "\\(\\dfrac{27}{76}\\)",
+            "\\(\\dfrac{7}{16}\\)",
+            "\\(\\dfrac{17}{38}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -13429,6 +13480,116 @@
             "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
             "school": "Shore School",
             "number": "Q24"
+          }
+        },
+        {
+          "id": "sydneyboys2020-adv-q28",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The probability that a certain girl wakes up late in the morning is 0.6.\nWhen she wakes up late, the probability that she is late to work is 0.85.\nWhen she wakes up on time, the probability that she is late to work is 0.4.",
+          "parts": [
+            {
+              "id": "sydneyboys2020-adv-q28a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) What is the probability that she is late to work on any morning?",
+              "hint": "Set out the two stages as a tree and add the two ways of being late.",
+              "steps": [
+                {
+                  "explain": "Set out the branches.",
+                  "work": "\\(P(\\text{up late})=0.6,\\quad P(\\text{on time})=0.4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 215\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"110.0\" x2=\"150.0\" y2=\"55.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"150.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"55.0\" x2=\"300.0\" y2=\"25.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"251.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"308.0\" y=\"29.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">late</text><line x1=\"202.0\" y1=\"55.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"251.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"308.0\" y=\"89.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">not late</text><line x1=\"202.0\" y1=\"165.0\" x2=\"300.0\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"251.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"308.0\" y=\"139.0\" text-anchor=\"start\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">late</text><line x1=\"202.0\" y1=\"165.0\" x2=\"300.0\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"251.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.6</text><text x=\"308.0\" y=\"199.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">not late</text><text x=\"176.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">up late</text><text x=\"176.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">on time</text><text x=\"80.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.6</text><text x=\"80.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Two paths end in late.",
+                  "work": "\\(0.6\\times0.85+0.4\\times0.4\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(0.51+0.16=0.67\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(0.51\\) counts one path only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "late to work",
+                  "note": "Add both paths."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "28a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.67\\)",
+                "\\(0.51\\)",
+                "\\(0.625\\)",
+                "\\(0.76\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-adv-q28b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Upon seeing the girl arriving late, her boss asks her if she overslept.\nWhat is the probability that the truthful answer is ‘yes’?",
+              "hint": "You are told she is late, so this is conditional.",
+              "steps": [
+                {
+                  "explain": "Conditional probability.",
+                  "work": "\\(P(\\text{overslept}\\mid\\text{late})=\\dfrac{P(\\text{overslept and late})}{P(\\text{late})}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{0.51}{0.67}=\\dfrac{51}{67}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B ignores the information; \\(\\dfrac{16}{67}\\) is the on time case."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "truthful answer",
+                  "note": "Condition on being late."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "28b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{51}{67}\\)",
+                "\\(\\dfrac{3}{5}\\)",
+                "\\(\\dfrac{51}{100}\\)",
+                "\\(\\dfrac{16}{67}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
           }
         }
       ]
