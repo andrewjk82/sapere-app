@@ -2068,6 +2068,9 @@ const StudentDetail = ({ studentId, onBack }) => {
         return (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <HomeworkTab
+              student={student}
+              studentId={activeStudentId}
+              allSessions={progressSessions}
               sessions={homeworkSessions}
               loading={homeworkLoading}
               error={homeworkError}

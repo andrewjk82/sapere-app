@@ -1,5 +1,6 @@
 import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { deriveTopicStates, topicStatuses } from './topicProgress';
+import { lessonsOnly } from './extraHomework';
 
 /**
  * Real progress from the lessons' "Today covered" records: per chapter, how many topics have been
@@ -18,7 +19,7 @@ Object.entries(CURRICULUM_DATA).forEach(([year, data]) => {
   });
 });
 
-const taughtLessons = (sessions, today) => (sessions || [])
+const taughtLessons = (sessions, today) => lessonsOnly(sessions)
   .filter((s) => s?.date && s.date <= today && s.attendance !== 'cancelled');
 
 /** The profile widened with the years/chapters actually taught, so their lanes are never missing. */

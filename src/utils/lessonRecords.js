@@ -1,4 +1,6 @@
 // Past lessons with nothing written down (no topics, papers, homework or notes). Pure, so scripts/testLessonRecords.mjs can run it.
+import { lessonsOnly } from './extraHomework.js';
+
 export const RECORD_WINDOW_DAYS = 28;
 
 const minutes = (value = '') => {
@@ -36,7 +38,7 @@ export const missingRecords = (sessions, now = new Date()) => {
   const from = new Date(now); from.setDate(from.getDate() - RECORD_WINDOW_DAYS);
   const fromKey = localKey(from);
   const units = new Map();
-  (sessions || []).forEach((s) => {
+  lessonsOnly(sessions).forEach((s) => {
     if (!s?.date || !s.studentId || s.date < fromKey || !isOver(s, now)) return;
     if (NOT_HELD.has(s.attendance) || s.recordSkipped === true || hasRecord(s)) return;
     const key = s.groupId ? `${s.groupId}|${s.date}|${s.startTime}|${s.endTime}` : s.id;

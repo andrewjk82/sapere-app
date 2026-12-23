@@ -10,6 +10,7 @@ import HomeworkRedo from './HomeworkRedo';
 import { wrongQuestions } from '../../utils/homeworkRedo';
 import { lessonPapers } from '../../utils/pastPapers';
 import HubItem from '../challenge/HubItem';
+import { paperOnlyExtras } from '../../utils/extraHomework';
 
 export const OPEN_HOMEWORK_FLAG = 'sapere:openHomework:v1';
 import { OPEN_REDO_FLAG } from '../../utils/homeworkRedo';
@@ -130,6 +131,7 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
   // Past papers are done on paper and marked by the teacher in class: listed here, nothing to open or hand in.
   const papers = (sessions || []).filter((s) => ['todo', 'submitted'].includes(getHomeworkStatus(s)) && !isAssignedLongAgo(s.date))
     .flatMap((s) => lessonPapers(s).filter((p) => !s.paperMarks?.[p.id]).map((p) => ({ ...p, key: `${s.id}:${p.id}`, date: s.date || '', due: s.homeworkDueDate || '' })))
+    .concat(paperOnlyExtras(sessions).filter((s) => !lessonPapers(s).length).map((s) => ({ key: s.id, kind: 'Homework', title: s.homework, date: s.date || '', due: s.homeworkDueDate || '' })))
     .sort((a, b) => b.date.localeCompare(a.date));
 
   if (items.length === 0 && papers.length === 0) return null;
@@ -152,7 +154,7 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
         sub={statusLabel}
         tone={todoCount + papers.length > 0 ? 'plain' : 'done'}
         done={todoCount + papers.length === 0}
-        text={papers.length > 0 && todoCount === 0 ? 'Do the past paper by hand and bring it to your lesson.' : todoCount > 0 ? 'You have homework to hand in.' : allChecked ? 'Everything is checked.' : 'Handed in. Waiting for your teacher to check it.'}
+        text={papers.length > 0 && todoCount === 0 ? 'Do it on paper and bring it to your lesson.' : todoCount > 0 ? 'You have homework to hand in.' : allChecked ? 'Everything is checked.' : 'Handed in. Waiting for your teacher to check it.'}
         actions={[
           ...(latest ? [{ label: latest.status === 'todo' ? 'Start homework' : 'View homework', onClick: () => setOpenItem(latest) }] : []),
           { label: 'Homework history', onClick: () => setShowHistory(true), secondary: Boolean(latest) },
@@ -161,8 +163,8 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
         <div className="hub-view__extra">
           {papers.map((p) => (
             <div key={p.key} style={{ textAlign: 'left', padding: '12px 14px', borderRadius: 14, border: '1px solid #eef2f7', background: '#fff' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#64748b' }}>Past paper{p.due ? ` · due ${p.due}` : ''}</div>
-              <div style={{ fontWeight: 700, color: '#1e1b4b' }}>{p.title}</div>
+              <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#64748b' }}>{p.kind || 'Past paper'}{p.due ? ` · due ${p.due}` : ''}</div>
+              <div style={{ fontWeight: 700, color: '#1e1b4b', whiteSpace: 'pre-line' }}>{p.title}</div>
             </div>
           ))}
           <p style={{ textAlign: 'center', maxWidth: 'none' }}><History size={14} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {history}</p>

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { doc, writeBatch } from 'firebase/firestore';
+import { collection, doc, serverTimestamp, writeBatch } from 'firebase/firestore';
 import { lessonChanged } from '../utils/lessonChanged';
 import { db } from '../firebase/config';
 import LessonTopicPicker from './schedule/LessonTopicPicker';
@@ -11,6 +11,7 @@ import TopicExamQuestions from './class/TopicExamQuestions';
 import { lessonPapers, papersGiven, withPaperLines, withoutPaperLines } from '../utils/pastPapers';
 import { useToast } from '../context/ToastContext';
 import { notifyHomework } from '../utils/notifyHomework';
+import { lessonsOnly } from '../utils/extraHomework';
 import './class-page.css';
 
 // "Assign homework" from the Class page: the same "Today covered" topic picker the Schedule lesson editor uses.
@@ -22,14 +23,17 @@ import './class-page.css';
 //
 // From a student's Weak points it opens with `focus` = { topic, kind, baseline }: the topic is already picked, or, for a topic that
 // is weak in exams, exam questions on it are offered first. `lessonPicker` chooses the lesson; `soloNote` warns for a group.
+//
+// `extra`: homework set from the student's page without a lesson (utils/extraHomework.js). The unit then holds one homeworkOnly
+// record; without an id it is new and is created on save, dated the day it is set. The teacher picks the due date.
 
 const esc = (v = '') => String(v).replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
 const todayKey = () => new Date().toLocaleDateString('en-CA');
-const nextLessonDate = (sessions, studentId, after) => (sessions || [])
+const nextLessonDate = (sessions, studentId, after) => lessonsOnly(sessions)
   .filter((s) => s.studentId === studentId && (s.date || '') > (after || ''))
   .map((s) => s.date).sort()[0] || '';
 
-export default function ClassHomeworkModal({ unit, student, sessions, onSaved, onClose, focus = null, lessonPicker = null, soloNote = '' }) {
+export default function ClassHomeworkModal({ unit, student, sessions, onSaved, onClose, focus = null, lessonPicker = null, soloNote = '', extra: isExtra = false }) {
   const { showToast } = useToast();
   const lesson = unit.sessions[0];
   const studentId = lesson.studentId || lesson.groupStudents?.[0]?.studentId || '';
@@ -44,6 +48,7 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
     const note = withoutPaperLines(splitHomeworkExtra(lesson.homework, Array.isArray(lesson.learnedTopics) ? lesson.learnedTopics : []), lessonPapers(lesson));
     return focus?.kind === 'forgotten' ? [note, `${focus.topic.code || focus.topic.title}: a short review, about 10 questions`].filter(Boolean).join('\n') : note;
   });
+  const [due, setDue] = useState(() => (lesson.id ? lesson.homeworkDueDate || '' : nextLessonDate(sessions, studentId, lesson.date)));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
 
@@ -68,23 +73,29 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
   const togglePaper = (paper) => setPapers((cur) => (cur.some((p) => p.id === paper.id) ? cur.filter((p) => p.id !== paper.id) : [...cur, paper]));
 
   const save = async () => {
+    const homework = composeHomework(selected, withPaperLines(extra, papers));
+    if (isExtra && !homework) { setError('Pick a topic or a past paper, or write a note.'); return; }
     setBusy(true); setError('');
     try {
-      const homework = composeHomework(selected, withPaperLines(extra, papers));
       const stamp = new Date().toISOString();
       const patches = new Map();
       // What the weak topic was at when its homework was set, so Weak points can tell later whether it worked.
       const focusKept = focus?.baseline && (selected.some((t) => t.id === focus.topic.id) || papers.some((p) => p.topicId === focus.topic.id));
       const batch = writeBatch(db);
+      const newRef = isExtra && !lesson.id ? doc(collection(db, 'sessions')) : null;
       unit.sessions.forEach((s) => {
         const sid = s.studentId || studentId;
         const fields = {
           learnedTopics: selected, homeworkPapers: papers, homework, reminderSent: false, updatedAt: stamp,
-          homeworkDueDate: homework ? nextLessonDate(sessions, sid, lesson.date) : '',
+          homeworkDueDate: isExtra ? due : homework ? nextLessonDate(sessions, sid, lesson.date) : '',
           // Setting homework on a lesson whose homework was withdrawn (or that was only recorded late) gives it out again.
           ...(homework && s.homeworkStatus === 'deleted' ? { homeworkStatus: '' } : {}),
           ...(focusKept ? { homeworkFocus: [...(s.homeworkFocus || []).filter((f) => f.topicId !== focus.topic.id), { topicId: focus.topic.id, kind: focus.kind || '', before: focus.baseline.before, setOn: todayKey() }] } : {}),
         };
+        if (!s.id) {
+          batch.set(newRef, { ...s, ...fields, createdAt: serverTimestamp(), ...lessonChanged() });
+          return;
+        }
         patches.set(s.id, fields);
         batch.update(doc(db, 'sessions', s.id), { ...fields, ...lessonChanged() });
       });
@@ -97,14 +108,16 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
       if (homework && changed) {
         const title = hadHomework ? 'Homework updated' : 'New homework assigned';
         const subject = lesson.subject || 'lesson';
+        const intro = isExtra ? `${title}.` : `${title} for your ${subject} session.`;
+        const when = isExtra ? `Assigned: ${lesson.date}${due ? `\nDue: ${due}` : ''}` : `Date: ${lesson.date}\nTime: ${lesson.startTime} - ${lesson.endTime}`;
         // Not awaited: email can take seconds, and the toast outlives this modal.
         notifyHomework(unit.sessions.map((s) => ({
           name: s.studentName || 'Student',
           payload: {
             studentId: s.studentId, email: s.studentEmail || '', subject: title,
-            text: `${title} for your ${subject} session.\n\nDate: ${lesson.date}\nTime: ${lesson.startTime} - ${lesson.endTime}\n\nHomework:\n${homework}`,
-            html: `<p>${esc(title)} for your <strong>${esc(subject)}</strong> session.</p><p>${esc(lesson.date)} · ${esc(lesson.startTime)} - ${esc(lesson.endTime)}</p><h3 style="margin:18px 0 8px; color:#1e1b4b;">Homework</h3><p style="white-space:pre-wrap; margin:0;">${esc(homework)}</p>`,
-            metadata: { type: hadHomework ? 'homework_updated' : 'homework_assigned', sessionId: s.id, date: lesson.date, learnedTopics: selected, homework },
+            text: `${intro}\n\n${when}\n\nHomework:\n${homework}`,
+            html: `<p>${isExtra ? esc(intro) : `${esc(title)} for your <strong>${esc(subject)}</strong> session.`}</p><p>${isExtra ? esc(when).replace('\n', '<br>') : `${esc(lesson.date)} · ${esc(lesson.startTime)} - ${esc(lesson.endTime)}`}</p><h3 style="margin:18px 0 8px; color:#1e1b4b;">Homework</h3><p style="white-space:pre-wrap; margin:0;">${esc(homework)}</p>`,
+            metadata: { type: hadHomework ? 'homework_updated' : 'homework_assigned', sessionId: s.id || newRef?.id || '', date: lesson.date, learnedTopics: selected, homework },
           },
         })), showToast);
       }
@@ -118,13 +131,13 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
 
   return (
     <div className="cls-modal-back" onMouseDown={(e) => { if (e.target === e.currentTarget && !busy) onClose(); }}>
-      <div className="cls-modal cls-modal--wide" role="dialog" aria-modal="true" aria-label="Assign homework">
+      <div className="cls-modal cls-modal--wide" role="dialog" aria-modal="true" aria-label={isExtra ? 'Extra homework' : 'Assign homework'}>
         <div className="cls-modal-head">
-          <h3>Assign homework</h3>
+          <h3>{isExtra ? 'Extra homework' : 'Assign homework'}</h3>
           <button type="button" className="cls-x" aria-label="Close" onClick={onClose}>×</button>
         </div>
         <p className="cls-muted cls-modal-for">
-          {unit.sessions.length > 1 ? `Group · ${unit.sessions.length} students` : (lesson.studentName || student?.name || 'Student')} · {lesson.date} {lesson.startTime}
+          {unit.sessions.length > 1 ? `Group · ${unit.sessions.length} students` : (lesson.studentName || student?.name || 'Student')} · {isExtra ? `assigned ${lesson.date}` : `${lesson.date} ${lesson.startTime}`}
         </p>
         {lessonPicker}
         {soloNote && <p className="cls-muted cls-modal-for">{soloNote}</p>}
@@ -134,7 +147,7 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
         </div>
         {tab === 'topics' ? (
           <>
-            <p className="cls-modal-label">Today covered — these become the homework</p>
+            <p className="cls-modal-label">{isExtra ? 'Topics to do' : 'Today covered — these become the homework'}</p>
             <LessonTopicPicker
               key={`${lesson.id}:${options.length > 0}`}
               options={options}
@@ -153,6 +166,11 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
         )}
         <p className="cls-modal-label">Extra note (optional)</p>
         <textarea className="cls-modal-text" rows={2} value={extra} onChange={(e) => setExtra(e.target.value)} placeholder="e.g. Exercise 5C Q1–10" />
+        {isExtra && (
+          <label className="cls-modal-label cls-hw-due">Due date
+            <input type="date" value={due} min={lesson.date} onChange={(e) => setDue(e.target.value)} />
+          </label>
+        )}
         {error && <p className="cls-flag" role="alert">{error}</p>}
         <div className="cls-edit-actions cls-modal-actions">
           <button type="button" className="cls-link" onClick={onClose} disabled={busy}>Cancel</button>

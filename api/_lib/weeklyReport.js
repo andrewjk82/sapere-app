@@ -316,11 +316,12 @@ export function renderWeeklyReportBody({ name, label, days, dailyByDate, calcByD
   };
 
   // ── Lessons / classes & attendance ──
+  const lessons = sessions.filter((ses) => !ses.homeworkOnly); // extra homework only shows under Homework
   let lessonsHtml;
-  if (sessions.length > 0) {
+  if (lessons.length > 0) {
     lessonsHtml = `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">` +
-      sessions.map((ses, idx) => `
-        <tr><td style="padding:15px 0;${idx < sessions.length - 1 ? `border-bottom:1px solid ${C.lineSoft};` : ''}">
+      lessons.map((ses, idx) => `
+        <tr><td style="padding:15px 0;${idx < lessons.length - 1 ? `border-bottom:1px solid ${C.lineSoft};` : ''}">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
             <td style="font-size:15px;font-weight:700;color:${C.ink};">${esc(ses.subject || 'Lesson')}</td>
             <td align="right">${attendanceBadge(ses.attendance)}</td>

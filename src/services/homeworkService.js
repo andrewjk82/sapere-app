@@ -4,6 +4,7 @@ import { clearHomeworkTopicHistoryCache } from './homeworkTopicHistoryService';
 import {
   collection, doc, getDoc, getDocs, query, updateDoc, where, writeBatch, serverTimestamp, deleteField,
 } from 'firebase/firestore';
+import { isExtraHomework } from '../utils/extraHomework';
 import { lessonChanged } from '../utils/lessonChanged';
 import { loadSessionsSince } from './recentSessions';
 import { db, ADMIN_UID, ADMIN_EMAIL } from '../firebase/config';
@@ -257,7 +258,7 @@ async function loadHomeworkAssignments() {
     ))
     .map((assignment) => {
       const next = sessions
-        .filter((session) => session.studentId === assignment.studentId && (session.date || '') > (assignment.date || ''))
+        .filter((session) => !isExtraHomework(session) && session.studentId === assignment.studentId && (session.date || '') > (assignment.date || ''))
         .sort((a, b) => (a.date || '').localeCompare(b.date || ''))[0];
       return {
         ...assignment,

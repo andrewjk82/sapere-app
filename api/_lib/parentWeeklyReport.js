@@ -111,7 +111,9 @@ export function buildParentReport({ lang = 'en', name, subtitle = '', days, dail
   const range = L.rangeFmt(utc(days[0]), utc(days[6]));
   // A lesson later than today, or today with nothing recorded yet, has not been taught.
   const isUpcoming = (s) => s.date > today || (s.date === today && !(s.learnedTopics || []).length);
-  const live = sessions.filter((s) => !isCancelled(s) && !isUpcoming(s));
+  // Extra homework (homeworkOnly) is reported as homework, never as a lesson or a covered topic.
+  const lessonsEver = allSessions.filter((s) => !s.homeworkOnly);
+  const live = sessions.filter((s) => !s.homeworkOnly && !isCancelled(s) && !isUpcoming(s));
 
   // ── lessons ──
   const lessonHtml = live.length ? live.map((s, i) => {
@@ -145,7 +147,7 @@ export function buildParentReport({ lang = 'en', name, subtitle = '', days, dail
   };
   const hwItems = [];
   const hwSessions = [...new Map([...allSessions, ...sessions].map((s) => [s.id || s, s])).values()]
-    .filter((s) => !isCancelled(s) && s.date <= days[6] && !isUpcoming(s))
+    .filter((s) => !isCancelled(s) && s.date <= days[6] && (s.homeworkOnly || !isUpcoming(s)))
     .sort((a, b) => String(a.date).localeCompare(String(b.date)));
   for (const s of hwSessions) {
     const lines = String(s.homework || '').split('\n').map((x) => x.trim()).filter(Boolean);
@@ -211,9 +213,9 @@ ${topTopics.length ? `<div style="margin-top:20px;font-size:12px;font-weight:800
 
   // ── textbook progress ──
   const weekIds = new Set(live.flatMap((s) => (s.learnedTopics || []).map((t) => t.id)));
-  const before = new Set(allSessions.filter((s) => s.date < days[0]).flatMap((s) => (s.learnedTopics || []).map((t) => t.id)));
+  const before = new Set(lessonsEver.filter((s) => s.date < days[0]).flatMap((s) => (s.learnedTopics || []).map((t) => t.id)));
   const everByBook = new Map();
-  for (const s of allSessions) for (const t of s.learnedTopics || []) {
+  for (const s of lessonsEver) for (const t of s.learnedTopics || []) {
     if (!t.groupKey) continue;
     if (!everByBook.has(t.groupKey)) everByBook.set(t.groupKey, new Set());
     everByBook.get(t.groupKey).add(t.id);
@@ -252,7 +254,7 @@ ${topTopics.length ? `<div style="margin-top:20px;font-size:12px;font-weight:800
   const codesOf = (list) => `<b>${esc(list.flatMap((h) => h.lines.map((l) => l.split('·')[0].trim())).join(', '))}</b>`;
   const open = hwItems.filter((h) => h.status === 'todo' && !h.late);
   const late = hwItems.filter((h) => h.late);
-  const nextLesson = [...allSessions, ...sessions].filter((s) => s.date && !isCancelled(s) && isUpcoming(s))
+  const nextLesson = [...allSessions, ...sessions].filter((s) => s.date && !s.homeworkOnly && !isCancelled(s) && isUpcoming(s))
     .sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
   const next = [];
   if (nextLesson) next.push(L.nLesson(esc(L.dateFmt(utc(nextLesson.date))), nextLesson.startTime ? esc(L.time(nextLesson.startTime)) : ''));

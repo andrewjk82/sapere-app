@@ -1,5 +1,6 @@
 import { CURRICULUM_DATA } from '../constants/curriculumData';
 import { mistakeItemFromSession, MISTAKES_REVIEWED_FIELD } from './lessonMistakes';
+import { isExtraHomework, lessonsOnly } from './extraHomework';
 
 // One student's progress through their course, worked out from the lessons themselves (no extra reads, no writes):
 //   taught in a lesson (the picked topics ARE the homework) → submitted → teacher checked it → wrong questions gone
@@ -23,7 +24,7 @@ COURSES.forEach((c) => flatten(c.chapters).forEach((t) => {
 
 // The course the latest taught lesson was mostly in (students may work ahead of their school year).
 const taughtCourse = (sessions, today, preferred) => {
-  const taught = (Array.isArray(sessions) ? sessions : [])
+  const taught = lessonsOnly(sessions)
     .filter((s) => s?.date && s.date <= today && s.attendance !== 'cancelled'
       && (s.learnedTopics || []).some((t) => COURSES_OF_TOPIC.has(t?.id)))
     .sort((a, b) => b.date.localeCompare(a.date));
@@ -77,7 +78,7 @@ const sessionTopicState = (s) => {
 export const deriveTopicStates = (sessions = [], today = '9999-99-99') => {
   const latest = new Map();
   (Array.isArray(sessions) ? sessions : []).forEach((s) => {
-    if (!s?.date || s.date > today || s.attendance === 'cancelled') return;
+    if (isExtraHomework(s) || !s?.date || s.date > today || s.attendance === 'cancelled') return;
     (Array.isArray(s.learnedTopics) ? s.learnedTopics : []).forEach((t) => {
       if (!t?.id) return;
       const prev = latest.get(t.id);

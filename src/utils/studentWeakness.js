@@ -1,3 +1,4 @@
+import { lessonsOnly } from './extraHomework.js';
 import { CURRICULUM_DATA } from '../constants/curriculumData.js';
 import { gotMarks, lessonPapers, limitPaper } from './pastPapers.js';
 
@@ -270,7 +271,7 @@ const OPEN_HOMEWORK_DAYS = 56;      // the student's own homework list drops it 
  * due next time), then the next two lessons. [{ session, due }], due = the lesson after it, '' when none is booked.
  */
 export const homeworkLessons = (sessions, today = new Date().toLocaleDateString('en-CA')) => {
-  const list = (sessions || []).filter((s) => s?.id && s.date && s.attendance !== 'cancelled')
+  const list = lessonsOnly(sessions).filter((s) => s?.id && s.date && s.attendance !== 'cancelled')
     .sort((a, b) => a.date.localeCompare(b.date) || String(a.startTime || '').localeCompare(String(b.startTime || '')));
   const oldest = new Date(new Date(`${today}T12:00:00`).getTime() - LAST_LESSON_DAYS * DAY).toLocaleDateString('en-CA');
   const last = list.filter((s) => s.date <= today).at(-1);
