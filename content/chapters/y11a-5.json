@@ -11409,6 +11409,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q22a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the function \\(f(x)=\\dfrac{x}{1+x^2}\\).\n(a) Determine algebraically whether the function is even, odd, or neither.",
+          "hint": "Replace x with −x.",
+          "steps": [
+            {
+              "explain": "Replace \\(x\\) with \\(-x\\).",
+              "work": "\\(f(-x)=\\dfrac{-x}{1+(-x)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(f(-x)=-\\dfrac{x}{1+x^2}=-f(x)\\)"
+            },
+            {
+              "explain": "So the function is odd.",
+              "work": "\\(f(-x)=-f(x)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Even would need \\(f(-x)=f(x)\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "even, odd, or neither",
+              "note": "Compare \\(f(-x)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "22a",
+            "origin": "teacher"
+          },
+          "options": [
+            "Odd",
+            "Even",
+            "Neither",
+            "Both even and odd"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -20584,6 +20631,103 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which one of the following is NOT true about the function \\(f(x)=|6-2x|\\)?",
+          "hint": "Think about the shape of an absolute value graph.",
+          "steps": [
+            {
+              "explain": "The graph is a V with vertex at:",
+              "work": "\\(6-2x=0\\Rightarrow x=3\\)"
+            },
+            {
+              "explain": "It is never negative, unbroken, and lowest at the vertex.",
+              "work": "\\(f(3)=0\\)"
+            },
+            {
+              "explain": "At the vertex there is a sharp corner.",
+              "work": "\\(\\text{gradient }-2\\text{ then }2\\)"
+            },
+            {
+              "explain": "So it is not differentiable at \\(x=3\\).",
+              "work": "\\(\\text{D is not true}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A, B and C are all true."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT true",
+              "note": "Find the false statement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)\\ge0\\) for all \\(x\\)",
+            "The graph of \\(f\\) is continuous everywhere",
+            "There is a local minimum at \\(x=3\\)",
+            "The graph of \\(f\\) is differentiable everywhere"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sgs2020-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(|2x-1|>5\\).",
+          "hint": "Greater than gives two separate parts.",
+          "steps": [
+            {
+              "explain": "Two cases.",
+              "work": "\\(2x-1>5\\quad\\text{or}\\quad2x-1<-5\\)"
+            },
+            {
+              "explain": "Solve each.",
+              "work": "\\(x>3\\quad\\text{or}\\quad x<-2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 82\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"210.0\" y1=\"45.0\" x2=\"15.6\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"10.0,45.0 17.0,42.2 17.0,47.8\" fill=\"#1e293b\"/><line x1=\"210.0\" y1=\"45.0\" x2=\"404.4\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"410.0,45.0 403.0,47.8 403.0,42.2\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"45.0\" x2=\"128.2\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"291.8\" y1=\"45.0\" x2=\"390.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"128.2\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"128.2\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><circle cx=\"291.8\" cy=\"45\" r=\"6\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><text x=\"291.8\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the solution of the opposite inequality."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(|2x-1|>5\\)",
+              "note": "Two branches."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x<-2\\) or \\(x>3\\)",
+            "\\(-2<x<3\\)",
+            "\\(x>3\\) only",
+            "\\(x<-3\\) or \\(x>2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -27843,6 +27987,53 @@
             "school": "St George Girls High School",
             "number": "Q21"
           }
+        },
+        {
+          "id": "sgs2020-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph \\(y=x^2+4x+7\\) is reflected in the \\(y\\)-axis, followed by a translation 2 units to the right. What is the equation of the new graph?",
+          "hint": "Do the two changes to x in the order given.",
+          "steps": [
+            {
+              "explain": "Reflect in the \\(y\\)-axis: replace \\(x\\) with \\(-x\\).",
+              "work": "\\(y=(-x)^2+4(-x)+7\\)"
+            },
+            {
+              "explain": "Translate 2 right: replace \\(x\\) with \\(x-2\\).",
+              "work": "\\(y=(-(x-2))^2+4(-(x-2))+7\\)"
+            },
+            {
+              "explain": "Simplify the bracket.",
+              "work": "\\(y=(-x+2)^2+4(-x+2)+7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A translates before reflecting; C and D reflect in the \\(x\\)-axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reflected in the \\(y\\)-axis",
+              "note": "\\(x\\to-x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=(-x-2)^2+4(-x-2)+7\\)",
+            "\\(y=(-x+2)^2+4(-x+2)+7\\)",
+            "\\(-y=(x+2)^2+4(x+2)+7\\)",
+            "\\(-y=(x-2)^2+4(x-2)+7\\)"
+          ],
+          "answer": 1
         }
       ]
     },

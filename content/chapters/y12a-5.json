@@ -12084,6 +12084,57 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the tangent to \\(y=\\ln(2x-5)\\) at \\(x=3\\).",
+          "hint": "You need the point and the gradient at \\(x=3\\).",
+          "steps": [
+            {
+              "explain": "The point.",
+              "work": "\\(y=\\ln(6-5)=\\ln1=0\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=\\dfrac{2}{2x-5}\\)"
+            },
+            {
+              "explain": "Gradient at \\(x=3\\).",
+              "work": "\\(m=2\\)"
+            },
+            {
+              "explain": "Point-gradient form.",
+              "work": "\\(y-0=2(x-3)\\Rightarrow y=2x-6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "C and D use the wrong gradient; B the wrong point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Point and gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2x-6\\)",
+            "\\(y=2x-3\\)",
+            "\\(y=x-3\\)",
+            "\\(y=\\dfrac{1}{2}x-\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16233,6 +16284,53 @@
             "\\(\\ln|2x^2+5x|+C\\)",
             "\\(\\dfrac{1}{2}\\ln|2x^2+5x|+C\\)",
             "\\(4\\ln|2x^2+5x|+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2020-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{2x+3}{x^2}\\,dx\\).",
+          "hint": "Split the fraction into two terms first.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\dfrac{2x}{x^2}+\\dfrac{3}{x^2}=\\dfrac{2}{x}+3x^{-2}\\)"
+            },
+            {
+              "explain": "Integrate each.",
+              "work": "\\(2\\ln|x|+3\\times\\dfrac{x^{-1}}{-1}+c\\)"
+            },
+            {
+              "explain": "Tidy.",
+              "work": "\\(2\\ln|x|-\\dfrac{3}{x}+c\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the wrong sign; C and D integrate the second term wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Split the fraction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\ln|x|-\\dfrac{3}{x}+c\\)",
+            "\\(2\\ln|x|+\\dfrac{3}{x}+c\\)",
+            "\\(\\ln(x^2)+3x+c\\)",
+            "\\(2\\ln|x|-\\dfrac{1}{x^3}+c\\)"
           ],
           "answer": 0
         }

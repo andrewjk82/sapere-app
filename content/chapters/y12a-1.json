@@ -23394,6 +23394,117 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "On his 1st birthday, Timmy was given \\(\\$5\\) by his Aunty Ruth. On each subsequent birthday, Aunty Ruth gave Timmy \\(\\$2\\) more than the previous year.",
+          "parts": [
+            {
+              "id": "sgs2020-adv-q18a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) How much did Aunty Ruth give Timmy on his 20th birthday?",
+              "hint": "The gifts form an arithmetic sequence.",
+              "steps": [
+                {
+                  "explain": "First term and difference.",
+                  "work": "\\(a=5,\\qquad d=2\\)"
+                },
+                {
+                  "explain": "20th term.",
+                  "work": "\\(T_{20}=a+19d=5+38=43\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "45 uses 20 steps; 480 is the total of 20 gifts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "20th birthday",
+                  "note": "\\(T_{20}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$43\\)",
+                "\\(\\$45\\)",
+                "\\(\\$40\\)",
+                "\\(\\$480\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2020-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) If Timmy saves the money every year, how old will he be when he has received over \\(\\$100\\) in total?",
+              "hint": "Use the sum of an arithmetic series.",
+              "steps": [
+                {
+                  "explain": "Sum of \\(n\\) gifts.",
+                  "work": "\\(S_n=\\dfrac{n}{2}\\left(10+2(n-1)\\right)=n(n+4)\\)"
+                },
+                {
+                  "explain": "Need more than 100.",
+                  "work": "\\(n(n+4)>100\\)"
+                },
+                {
+                  "explain": "Test values.",
+                  "work": "\\(n=8:\\ 96,\\qquad n=9:\\ 117\\)"
+                },
+                {
+                  "explain": "So on his 9th birthday.",
+                  "work": "\\(n=9\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "At 8 the total is only 96; 49 is when one gift passes 100."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in total",
+                  "note": "Use \\(S_n\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(9\\)",
+                "\\(8\\)",
+                "\\(10\\)",
+                "\\(49\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },

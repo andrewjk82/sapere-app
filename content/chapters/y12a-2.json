@@ -6846,6 +6846,57 @@
             "\\(x=7.2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sgs2020-adv-q22c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=\\dfrac{x}{1+x^2}\\).\n(c) Determine the coordinates of the stationary points of \\(y=f(x)\\) and verify their nature.",
+          "hint": "Solve f′(x) = 0 and check the sign on each side.",
+          "steps": [
+            {
+              "explain": "Stationary when the numerator is zero.",
+              "work": "\\(1-x^2=0\\Rightarrow x=\\pm1\\)"
+            },
+            {
+              "explain": "Find \\(y\\).",
+              "work": "\\(f(1)=\\dfrac{1}{2},\\qquad f(-1)=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Sign of \\(f'\\).",
+              "work": "\\(f'(-2)<0,\\quad f'(0)>0,\\quad f'(2)<0\\)"
+            },
+            {
+              "explain": "Falling–rising at \\(-1\\) is a minimum; rising–falling at 1 is a maximum.",
+              "work": "\\(\\text{max }\\left(1,\\dfrac{1}{2}\\right),\\ \\text{min }\\left(-1,-\\dfrac{1}{2}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B swaps them; C inverts the \\(y\\) values; \\((0,0)\\) is not stationary."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "nature",
+              "note": "Sign table."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "22c",
+            "origin": "teacher"
+          },
+          "options": [
+            "Maximum \\(\\left(1,\\dfrac{1}{2}\\right)\\), minimum \\(\\left(-1,-\\dfrac{1}{2}\\right)\\)",
+            "Minimum \\(\\left(1,\\dfrac{1}{2}\\right)\\), maximum \\(\\left(-1,-\\dfrac{1}{2}\\right)\\)",
+            "Maximum \\((1,2)\\), minimum \\((-1,-2)\\)",
+            "Maximum \\((0,0)\\) only"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18128,6 +18179,57 @@
             "school": "St George Girls High School",
             "number": "Q4"
           }
+        },
+        {
+          "id": "sgs2020-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The function \\(y=f(x)\\) has second derivative \\(y''=2(x-1)^2(x-3)\\). A pupil is asked to find the \\(x\\)-coordinate(s) of any point(s) of inflection. What should his final answer be?",
+          "hint": "An inflection needs the second derivative to change sign.",
+          "steps": [
+            {
+              "explain": "Zeros of \\(y''\\).",
+              "work": "\\(x=1,\\qquad x=3\\)"
+            },
+            {
+              "explain": "The factor \\((x-1)^2\\) never changes sign.",
+              "work": "\\(y''(0)<0,\\quad y''(2)<0\\)"
+            },
+            {
+              "explain": "At \\(x=3\\) the sign changes.",
+              "work": "\\(y''(2)<0,\\quad y''(4)>0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "At \\(x=1\\) there is no change in concavity."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "inflection",
+              "note": "Sign change."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=1\\)",
+            "\\(x=2\\)",
+            "\\(x=3\\)",
+            "\\(x=1\\) or \\(x=3\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -21562,6 +21664,51 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q22d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=\\dfrac{x}{1+x^2}\\).\n(d) Sketch the graph of \\(y=f(x)\\), showing the information found in parts (a) and (c). You need not show points of inflection, but any asymptotes should be clear.",
+          "hint": "Think about very large x.",
+          "steps": [
+            {
+              "explain": "The curve is odd and passes through the origin.",
+              "work": "\\(f(0)=0\\)"
+            },
+            {
+              "explain": "Turning points from (c).",
+              "work": "\\(\\left(1,\\dfrac{1}{2}\\right),\\qquad\\left(-1,-\\dfrac{1}{2}\\right)\\)"
+            },
+            {
+              "explain": "Behaviour for large \\(x\\).",
+              "work": "\\(f(x)\\to0\\ \\text{as}\\ x\\to\\pm\\infty\\)"
+            },
+            {
+              "explain": "Draw.",
+              "work": "The curve approaches the x-axis on both sides.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 240\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.8\" y1=\"120.0\" x2=\"429.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"435.2,120.0 428.2,122.8 428.2,117.2\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"219.0\" x2=\"230.0\" y2=\"21.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,15.5 232.8,22.5 227.2,22.5\" fill=\"#1e293b\"/><text x=\"445.2\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.0\" y=\"23.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"32.4,140.4 33.7,140.5 35.0,140.7 36.4,140.8 37.7,140.9 39.0,141.1 40.3,141.2 41.6,141.3 42.9,141.5 44.3,141.6 45.6,141.7 46.9,141.9 48.2,142.0 49.5,142.2 50.8,142.3 52.2,142.5 53.5,142.6 54.8,142.8 56.1,142.9 57.4,143.1 58.7,143.3 60.1,143.4 61.4,143.6 62.7,143.8 64.0,143.9 65.3,144.1 66.7,144.3 68.0,144.5 69.3,144.6 70.6,144.8 71.9,145.0 73.2,145.2 74.6,145.4 75.9,145.6 77.2,145.8 78.5,146.0 79.8,146.2 81.1,146.4 82.5,146.6 83.8,146.8 85.1,147.0 86.4,147.2 87.7,147.4 89.0,147.6 90.4,147.9 91.7,148.1 93.0,148.3 94.3,148.6 95.6,148.8 96.9,149.0 98.3,149.3 99.6,149.5 100.9,149.8 102.2,150.1 103.5,150.3 104.9,150.6 106.2,150.9 107.5,151.1 108.8,151.4 110.1,151.7 111.4,152.0 112.8,152.3 114.1,152.6 115.4,152.9 116.7,153.2 118.0,153.5 119.3,153.8 120.7,154.1 122.0,154.4 123.3,154.8 124.6,155.1 125.9,155.4 127.2,155.8 128.6,156.1 129.9,156.5 131.2,156.9 132.5,157.2 133.8,157.6 135.2,158.0 136.5,158.4 137.8,158.7 139.1,159.1 140.4,159.5 141.7,160.0 143.1,160.4 144.4,160.8 145.7,161.2 147.0,161.6 148.3,162.1 149.6,162.5 151.0,163.0 152.3,163.4 153.6,163.9 154.9,164.3 156.2,164.8 157.5,165.2 158.9,165.7 160.2,166.2 161.5,166.7 162.8,167.1 164.1,167.6 165.5,168.1 166.8,168.6 168.1,169.0 169.4,169.5 170.7,170.0 172.0,170.4 173.4,170.9 174.7,171.3 176.0,171.8 177.3,172.2 178.6,172.6 179.9,173.0 181.3,173.3 182.6,173.7 183.9,174.0 185.2,174.3 186.5,174.5 187.8,174.7 189.2,174.9 190.5,175.0 191.8,175.0 193.1,175.0 194.4,174.9 195.7,174.7 197.1,174.4 198.4,174.1 199.7,173.6 201.0,173.0 202.3,172.3 203.7,171.5 205.0,170.5 206.3,169.4 207.6,168.1 208.9,166.7 210.2,165.0 211.6,163.2 212.9,161.2 214.2,159.0 215.5,156.6 216.8,154.0 218.1,151.3 219.5,148.3 220.8,145.2 222.1,141.9 223.4,138.5 224.7,135.0 226.0,131.3 227.4,127.6 228.7,123.8 230.0,120.0 231.3,116.2 232.6,112.4 234.0,108.7 235.3,105.0 236.6,101.5 237.9,98.1 239.2,94.8 240.5,91.7 241.9,88.7 243.2,86.0 244.5,83.4 245.8,81.0 247.1,78.8 248.4,76.8 249.8,75.0 251.1,73.3 252.4,71.9 253.7,70.6 255.0,69.5 256.3,68.5 257.7,67.7 259.0,67.0 260.3,66.4 261.6,65.9 262.9,65.6 264.3,65.3 265.6,65.1 266.9,65.0 268.2,65.0 269.5,65.0 270.8,65.1 272.2,65.3 273.5,65.5 274.8,65.7 276.1,66.0 277.4,66.3 278.7,66.7 280.1,67.0 281.4,67.4 282.7,67.8 284.0,68.2 285.3,68.7 286.6,69.1 288.0,69.6 289.3,70.0 290.6,70.5 291.9,71.0 293.2,71.4 294.5,71.9 295.9,72.4 297.2,72.9 298.5,73.3 299.8,73.8 301.1,74.3 302.5,74.8 303.8,75.2 305.1,75.7 306.4,76.1 307.7,76.6 309.0,77.0 310.4,77.5 311.7,77.9 313.0,78.4 314.3,78.8 315.6,79.2 316.9,79.6 318.3,80.0 319.6,80.5 320.9,80.9 322.2,81.3 323.5,81.6 324.8,82.0 326.2,82.4 327.5,82.8 328.8,83.1 330.1,83.5 331.4,83.9 332.8,84.2 334.1,84.6 335.4,84.9 336.7,85.2 338.0,85.6 339.3,85.9 340.7,86.2 342.0,86.5 343.3,86.8 344.6,87.1 345.9,87.4 347.2,87.7 348.6,88.0 349.9,88.3 351.2,88.6 352.5,88.9 353.8,89.1 355.1,89.4 356.5,89.7 357.8,89.9 359.1,90.2 360.4,90.5 361.7,90.7 363.1,91.0 364.4,91.2 365.7,91.4 367.0,91.7 368.3,91.9 369.6,92.1 371.0,92.4 372.3,92.6 373.6,92.8 374.9,93.0 376.2,93.2 377.5,93.4 378.9,93.6 380.2,93.8 381.5,94.0 382.8,94.2 384.1,94.4 385.4,94.6 386.8,94.8 388.1,95.0 389.4,95.2 390.7,95.4 392.0,95.5 393.3,95.7 394.7,95.9 396.0,96.1 397.3,96.2 398.6,96.4 399.9,96.6 401.3,96.7 402.6,96.9 403.9,97.1 405.2,97.2 406.5,97.4 407.8,97.5 409.2,97.7 410.5,97.8 411.8,98.0 413.1,98.1 414.4,98.3 415.7,98.4 417.1,98.5 418.4,98.7 419.7,98.8 421.0,98.9 422.3,99.1 423.6,99.2 425.0,99.3 426.3,99.5 427.6,99.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"268.0\" y1=\"120.0\" x2=\"268.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"230.0\" y1=\"65.0\" x2=\"268.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"268.0\" cy=\"65.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"268.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"218.0\" y=\"45.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"214.6\" y1=\"48.4\" x2=\"221.4\" y2=\"48.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"60.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"192.0\" y1=\"120.0\" x2=\"192.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"230.0\" y1=\"175.0\" x2=\"192.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"192.0\" cy=\"175.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"192.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"237.6\" y=\"162.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"244.0\" y=\"155.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"240.6\" y1=\"158.4\" x2=\"247.4\" y2=\"158.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"244.0\" y=\"170.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"366.8\" y=\"70.5\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 0 is an asymptote</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "asymptotes",
+              "note": "\\(y=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "22d",
+            "origin": "teacher"
+          },
+          "answer": "Odd curve through the origin, maximum \\(\\left(1,\\dfrac{1}{2}\\right)\\), minimum \\(\\left(-1,-\\dfrac{1}{2}\\right)\\), horizontal asymptote \\(y=0\\).",
+          "manual": true
         }
       ]
     },
@@ -31077,6 +31224,129 @@
             "number": "36",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A company is manufacturing barrels with a constant volume specified by the customer. The barrels are open cylinders with a circular base but no top. Each barrel has height \\(h\\) metres, radius \\(r\\) metres and volume \\(V\\) cubic metres.\nIn the manufacturing process, the circular base and the material for the curved side are cut from flat sheets of metal, which are then folded to form the open cylinder. The metal used to construct a barrel is shown by the total area in the diagram below. After the circular base is removed, the remaining metal is wasted.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"110\" height=\"110\" fill=\"#b0b0b0\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"75\" cy=\"85\" r=\"55\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"75.0\" cy=\"85.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"75.0\" y1=\"85.0\" x2=\"114.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><rect x=\"160\" y=\"10\" width=\"72\" height=\"150\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"250.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2πr</text><text x=\"196.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "sgs2020-adv-q31a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the area of the sheet metal required to construct a barrel is given by \\(A=\\dfrac{2V}{r}+4r^2\\)",
+              "hint": "The base is cut from a square.",
+              "steps": [
+                {
+                  "explain": "The base is cut from a square of side \\(2r\\).",
+                  "work": "\\((2r)^2=4r^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"110\" height=\"110\" fill=\"#b0b0b0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"75\" cy=\"85\" r=\"55\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"75.0\" cy=\"85.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"75.0\" y1=\"85.0\" x2=\"114.0\" y2=\"124.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><rect x=\"160\" y=\"10\" width=\"72\" height=\"150\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"250.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2πr</text><text x=\"196.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"75.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2r by 2r</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The side is a rectangle.",
+                  "work": "\\(2\\pi r\\times h\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"30\" width=\"110\" height=\"110\" fill=\"#b0b0b0\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"75\" cy=\"85\" r=\"55\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"75.0\" cy=\"85.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"75.0\" y1=\"85.0\" x2=\"114.0\" y2=\"124.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><rect x=\"160\" y=\"10\" width=\"72\" height=\"150\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"250.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2πr</text><text x=\"196.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the volume to remove \\(h\\).",
+                  "work": "\\(V=\\pi r^2h\\Rightarrow h=\\dfrac{V}{\\pi r^2}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(A=4r^2+2\\pi r\\times\\dfrac{V}{\\pi r^2}=\\dfrac{2V}{r}+4r^2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Square plus rectangle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(A=(2r)^2+2\\pi rh\\) with \\(h=\\dfrac{V}{\\pi r^2}\\) gives \\(A=4r^2+\\dfrac{2V}{r}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2020-adv-q31b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Find the minimum area of metal \\(A\\) required to make a barrel. Your result will depend on \\(V\\).",
+              "hint": "Differentiate A with respect to r.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dA}{dr}=-\\dfrac{2V}{r^2}+8r\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(8r^3=2V\\Rightarrow r^3=\\dfrac{V}{4}\\)"
+                },
+                {
+                  "explain": "Minimum check.",
+                  "work": "\\(\\dfrac{d^2A}{dr^2}=\\dfrac{4V}{r^3}+8=24>0\\)"
+                },
+                {
+                  "explain": "Use \\(2V=8r^3\\) in \\(A\\).",
+                  "work": "\\(A=\\dfrac{8r^3}{r}+4r^2=12r^2\\)"
+                },
+                {
+                  "explain": "Substitute \\(r\\).",
+                  "work": "\\(A=12\\left(\\dfrac{V}{4}\\right)^{\\frac{2}{3}}=3\\sqrt[3]{4V^2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B is a quarter of the value; C doubles it; D has the wrong power of \\(V\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum area",
+                  "note": "Stationary point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\sqrt[3]{4V^2}\\)",
+                "\\(3\\sqrt[3]{\\dfrac{V^2}{4}}\\)",
+                "\\(6\\sqrt[3]{4V^2}\\)",
+                "\\(3\\sqrt[3]{4V}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -37319,6 +37589,53 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(f'(x)=6x^2+3\\) and \\(f(2)=8\\), find \\(f(x)\\).",
+          "hint": "Integrate, then use the point to find the constant.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(f(x)=2x^3+3x+c\\)"
+            },
+            {
+              "explain": "Use \\(f(2)=8\\).",
+              "work": "\\(16+6+c=8\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(c=-14\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C have the wrong constant; D differentiates instead."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(f(2)=8\\)",
+              "note": "Finds \\(c\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=2x^3+3x-14\\)",
+            "\\(f(x)=2x^3+3x+8\\)",
+            "\\(f(x)=2x^3+3x+14\\)",
+            "\\(f(x)=12x-16\\)"
+          ],
+          "answer": 0
         }
       ]
     },

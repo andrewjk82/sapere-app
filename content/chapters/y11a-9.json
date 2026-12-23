@@ -7471,6 +7471,44 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-adv-q22b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=\\dfrac{x}{1+x^2}\\).\n(b) Show that \\(f'(x)=\\dfrac{1-x^2}{\\left(1+x^2\\right)^2}\\).",
+          "hint": "Use the quotient rule.",
+          "steps": [
+            {
+              "explain": "Let \\(u=x\\) and \\(v=1+x^2\\).",
+              "work": "\\(u'=1,\\qquad v'=2x\\)"
+            },
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(f'(x)=\\dfrac{1\\times(1+x^2)-x\\times2x}{(1+x^2)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(f'(x)=\\dfrac{1-x^2}{(1+x^2)^2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial Examination Form VI Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "22b",
+            "origin": "teacher"
+          },
+          "answer": "Quotient rule gives \\(\\dfrac{(1+x^2)-x(2x)}{(1+x^2)^2}=\\dfrac{1-x^2}{(1+x^2)^2}\\).",
+          "manual": true
         }
       ]
     },
