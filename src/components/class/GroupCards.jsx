@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Users } from 'lucide-react';
 import { doc, serverTimestamp, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from '../../utils/lessonChanged';
 import { db } from '../../firebase/config';
 import { subscribeScheduleSessions, subscribeSessionHistory } from '../../services/teacherSessions';
 import MeetLinkField from '../MeetLinkField';
@@ -78,7 +79,7 @@ function PaperLibrary({ past, years, members }) {
     setState('saving');
     try {
       const batch = writeBatch(db);
-      next.forEach((papersCovered, sessionId) => batch.update(doc(db, 'sessions', sessionId), { papersCovered, classUpdatedAt: serverTimestamp() }));
+      next.forEach((papersCovered, sessionId) => batch.update(doc(db, 'sessions', sessionId), { papersCovered, classUpdatedAt: serverTimestamp(), ...lessonChanged() }));
       await Promise.race([batch.commit(), new Promise((r) => { setTimeout(r, 8000); })]);   // offline: queued, the live list already shows it
       setState('saved');
     } catch { setState('error'); }

@@ -1,4 +1,5 @@
 import { collection, doc, getDoc, getDocs, query, serverTimestamp, where, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from './lessonChanged';
 import { db } from '../firebase/config';
 import { meetLinkOf } from './meetLink';
 
@@ -18,7 +19,7 @@ export const setLessonOnline = async (unit, on, teacherUid) => {
     : '')));
   if (on && links.some((l) => !l)) throw new Error('no-link');
   const batch = writeBatch(db);
-  unit.sessions.forEach((s, i) => batch.update(doc(db, 'sessions', s.id), { online: on, meetLink: links[i], classUpdatedAt: serverTimestamp() }));
+  unit.sessions.forEach((s, i) => batch.update(doc(db, 'sessions', s.id), { online: on, meetLink: links[i], classUpdatedAt: serverTimestamp(), ...lessonChanged() }));
   await batch.commit();
 };
 
@@ -48,7 +49,7 @@ export const refreshOnlineLinks = async (teacherUid) => {
     if (!own.has(uid)) own.set(uid, await linkOfUser(uid));
     const link = own.get(uid) || fallback;
     if (link !== (s.meetLink || '')) {
-      batch.update(d.ref, { meetLink: link, classUpdatedAt: serverTimestamp() });
+      batch.update(d.ref, { meetLink: link, classUpdatedAt: serverTimestamp(), ...lessonChanged() });
       changed += 1;
     }
   }

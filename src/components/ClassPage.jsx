@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { doc, getDoc, writeBatch, updateDoc, serverTimestamp } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
 import { db } from '../firebase/config';
 import useLiveDoc from '../hooks/useLiveDoc';
 import SmsModal from './class/SmsModal';
@@ -118,7 +119,7 @@ const dailyState = (item, calcEnabled) => {
 // eslint-disable-next-line react-refresh/only-export-components
 export const writeToUnit = (unit, fields) => {
   const batch = writeBatch(db);
-  unit.sessions.forEach((s) => batch.update(doc(db, 'sessions', s.id), { ...fields, classUpdatedAt: serverTimestamp() }));
+  unit.sessions.forEach((s) => batch.update(doc(db, 'sessions', s.id), { ...fields, classUpdatedAt: serverTimestamp(), ...lessonChanged() }));
   return batch.commit();
 };
 
@@ -558,7 +559,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
   const markMistakesDone = async ({ item }) => {
     try {
       const at = new Date().toISOString();
-      await updateDoc(doc(db, 'sessions', item.sessionId), { [MISTAKES_REVIEWED_FIELD]: at });
+      await updateDoc(doc(db, 'sessions', item.sessionId), { [MISTAKES_REVIEWED_FIELD]: at, ...lessonChanged() });
       patchSessions((list) => list.map((x) => (x.id === item.sessionId ? { ...x, [MISTAKES_REVIEWED_FIELD]: at } : x)));
       setMistakeReview(null);
     } catch (err) {
@@ -575,7 +576,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
       const commits = [];
       for (let i = 0; i < ids.length; i += 400) {
         const batch = writeBatch(db);
-        ids.slice(i, i + 400).forEach((id) => batch.update(doc(db, 'sessions', id), { groupType: type }));
+        ids.slice(i, i + 400).forEach((id) => batch.update(doc(db, 'sessions', id), { groupType: type, ...lessonChanged() }));
         commits.push(batch.commit());
       }
       // The live listeners show the change at once; nothing to patch by hand.
@@ -1048,7 +1049,7 @@ function MemberCard({ member, unit, sessions, patchSessions, week, mistakes, onC
     const fields = { isHomeworkCompleted: true, homeworkCompletedAt: new Date().toISOString() };
     patchOne(s.id, fields);
     try {
-      await updateDoc(doc(db, 'sessions', s.id), fields);
+      await updateDoc(doc(db, 'sessions', s.id), { ...fields, ...lessonChanged() });
       showToast(`${firstName(name)}: homework marked as completed.`, 'success');
     } catch (err) {
       console.error(err);

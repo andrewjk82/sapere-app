@@ -42,6 +42,7 @@ import {
   deleteField,
   increment,
 } from "firebase/firestore";
+import { lessonChanged } from '../utils/lessonChanged';
 
 // Stat docs are date-keyed (YYYY-MM-DD) and grow by 1-2/day per student, so an
 // unbounded subscription costs more reads every week. 60 recent docs ≈ 2 months
@@ -1228,7 +1229,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       } else {
         await updateDoc(doc(db, 'sessions', session.id), {
           isHomeworkCompleted: next,
-          homeworkCompletedAt: next ? new Date().toISOString() : null,
+          homeworkCompletedAt: next ? new Date().toISOString() : null, ...lessonChanged(),
         });
       }
       showToast(next ? 'Homework marked as completed.' : 'Homework set back to pending.', 'success');
@@ -1434,7 +1435,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       }
 
       await Promise.all(
-        sessionsToCreate.map((s) => addDoc(collection(db, "sessions"), s)),
+        sessionsToCreate.map((s) => addDoc(collection(db, "sessions"), { ...s, ...lessonChanged() })),
       );
 
       const firstSession = sessionsToCreate[0];

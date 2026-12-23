@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { arrayUnion, doc, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from '../../utils/lessonChanged';
 import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { paperAssignments, papersToReview, resultText, reviewItems } from '../../utils/pastPapers';
@@ -44,7 +45,7 @@ export default function PaperMarkList({ sessions, patchSessions, showWho = false
     setReviewed(item, true);
     try {
       const batch = writeBatch(db);
-      item.who.forEach((w) => batch.update(doc(db, 'sessions', w.id), { [`paperMarks.${review.paper.id}.reviewed`]: arrayUnion(item.id) }));
+      item.who.forEach((w) => batch.update(doc(db, 'sessions', w.id), { [`paperMarks.${review.paper.id}.reviewed`]: arrayUnion(item.id), ...lessonChanged() }));
       await batch.commit();
     } catch (err) {
       console.error(err);

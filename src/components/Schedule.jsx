@@ -4,6 +4,7 @@ import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react'
 import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, RotateCcw, X, Save, Check, List, BookOpen, PenLine } from 'lucide-react';
 import { db } from '../firebase/config';
 import { collection, query, where, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
 import { makeupAndNotify } from '../services/makeupService';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
@@ -385,7 +386,7 @@ const Schedule = ({ students = [] }) => {
   // One write, on that homework's own session: the live session listener then hides the button on every device.
   const markMistakesDone = async ({ item }) => {
     try {
-      await updateDoc(doc(db, 'sessions', item.sessionId), { [MISTAKES_REVIEWED_FIELD]: new Date().toISOString() });
+      await updateDoc(doc(db, 'sessions', item.sessionId), { [MISTAKES_REVIEWED_FIELD]: new Date().toISOString(), ...lessonChanged() });
       setMistakeReview(null);
     } catch (err) {
       console.error(err);
@@ -545,7 +546,7 @@ const Schedule = ({ students = [] }) => {
               : '';
             await sendWrite(updateDoc(doc(db, 'sessions', selectedSession.id), {
               ...updatePayload,
-              homeworkDueDate: updatePayload.homework ? nextDate : '',
+              homeworkDueDate: updatePayload.homework ? nextDate : '', ...lessonChanged(),
             }));
           } else {
             const batch = writeBatch(db);
@@ -554,6 +555,7 @@ const Schedule = ({ students = [] }) => {
               homeworkDueDate: updatePayload.homework
                 ? getNextStudentSessionDate(groupSnap.docs, sessionDoc.data().studentId, selectedSession.date)
                 : '',
+              ...lessonChanged(),
             }));
             await sendWrite(batch.commit());
           }
@@ -568,7 +570,7 @@ const Schedule = ({ students = [] }) => {
             : '';
           await sendWrite(updateDoc(doc(db, 'sessions', selectedSession.id), {
             ...updatePayload,
-            homeworkDueDate: updatePayload.homework ? nextDate : '',
+            homeworkDueDate: updatePayload.homework ? nextDate : '', ...lessonChanged(),
           }));
         }
       } else if (choice === 'series' && selectedSession.groupId) {
@@ -598,7 +600,8 @@ const Schedule = ({ students = [] }) => {
             homework: updatePayload.homework,
             isHomeworkCompleted: updatePayload.isHomeworkCompleted,
             reminderSent: false,
-            updatedAt: updatePayload.updatedAt
+            updatedAt: updatePayload.updatedAt,
+            ...lessonChanged(),
           });
         });
         await sendWrite(batch.commit());
@@ -689,7 +692,7 @@ const Schedule = ({ students = [] }) => {
       const ops = [];
       wanted.forEach((x) => {
         const names = Array.isArray(x.groupStudentNames) ? x.groupStudentNames : [];
-        if (!names.includes(name)) ops.push((b) => b.update(doc(db, 'sessions', x.id), { groupStudentNames: [...names, name] }));
+        if (!names.includes(name)) ops.push((b) => b.update(doc(db, 'sessions', x.id), { groupStudentNames: [...names, name], ...lessonChanged() }));
       });
       byDate.forEach((t, date) => {
         if (have.has(date)) return;
@@ -702,7 +705,7 @@ const Schedule = ({ students = [] }) => {
           notes: '', homework: '', learnedTopics: t.learnedTopics || [],
           isHomeworkCompleted: false, reminderSent: false, createdAt: new Date().toISOString(),
         };
-        ops.push((b) => b.set(doc(collection(db, 'sessions')), data));
+        ops.push((b) => b.set(doc(collection(db, 'sessions')), { ...data, ...lessonChanged() }));
       });
       for (let i = 0; i < ops.length; i += 400) {
         const b = writeBatch(db);
@@ -1410,7 +1413,7 @@ const Schedule = ({ students = [] }) => {
                                         const batch = writeBatch(db);
                                         remainingDocs.forEach(rd => {
                                           batch.update(doc(db, 'sessions', rd.id), {
-                                            groupStudentNames: remainingNames
+                                            groupStudentNames: remainingNames, ...lessonChanged(),
                                           });
                                         });
                                         await batch.commit();

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { collection, doc, getDocs, query, where, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
 import { db } from '../firebase/config';
 import { makeupAndNotify } from '../services/makeupService';
 import { useToast } from '../context/ToastContext';
@@ -101,7 +102,7 @@ export default function ClassMonthCalendar({ group = null, studentId, student, s
       }
       const fields = { date: form.date, startTime: form.startTime, endTime: form.endTime, reminderSent: false, updatedAt: new Date().toISOString() };
       const batch = writeBatch(db);
-      docs.forEach((x) => batch.update(doc(db, 'sessions', x.id), fields));
+      docs.forEach((x) => batch.update(doc(db, 'sessions', x.id), { ...fields, ...lessonChanged() }));
       await batch.commit();
       const ids = new Set(docs.map((x) => x.id));
       onChange((list) => list.map((x) => (ids.has(x.id) ? { ...x, ...fields } : x)));
@@ -129,7 +130,7 @@ export default function ClassMonthCalendar({ group = null, studentId, student, s
       }
       const fields = { attendance: 'cancelled', updatedAt: new Date().toISOString() };
       const batch = writeBatch(db);
-      docs.forEach((x) => batch.update(doc(db, 'sessions', x.id), fields));
+      docs.forEach((x) => batch.update(doc(db, 'sessions', x.id), { ...fields, ...lessonChanged() }));
       await batch.commit();
       const ids = new Set(docs.map((x) => x.id));
       onChange((list) => list.map((x) => (ids.has(x.id) ? { ...x, ...fields } : x)));
@@ -161,7 +162,7 @@ export default function ClassMonthCalendar({ group = null, studentId, student, s
       const added = people.map((m) => {
         const data = { ...shared, studentId: m.id, studentName: m.name, studentEmail: String(m.student?.email || '').toLowerCase() };
         const ref = doc(collection(db, 'sessions'));
-        batch.set(ref, data);
+        batch.set(ref, { ...data, ...lessonChanged() });
         return { id: ref.id, ...data };
       });
       await batch.commit();

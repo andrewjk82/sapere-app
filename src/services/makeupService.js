@@ -1,4 +1,5 @@
 import { addDoc, collection, deleteDoc, doc, getDocs, query, serverTimestamp, updateDoc, where, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
 import { db } from '../firebase/config';
 import { notifyHomework } from '../utils/notifyHomework';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
@@ -36,7 +37,7 @@ const moveLessonToMakeup = (session, others = []) => {
   batch.set(doc(db, MAKEUP_COL, session.id), entryFromSession(session), { merge: true });
   batch.delete(doc(db, 'sessions', session.id));
   const names = others.map((o) => o.studentName).filter(Boolean);
-  others.forEach((o) => batch.update(doc(db, 'sessions', o.id), { groupStudentNames: names }));
+  others.forEach((o) => batch.update(doc(db, 'sessions', o.id), { groupStudentNames: names, ...lessonChanged() }));
   return batch.commit();
 };
 
@@ -67,7 +68,7 @@ export const addMakeupLesson = async ({ entryId, student, studentId, studentName
     notes: '', homework: '', recurring: false, isHomeworkCompleted: false, reminderSent: false,
     createdAt: new Date().toISOString(),
   };
-  await addDoc(collection(db, 'sessions'), data);
+  await addDoc(collection(db, 'sessions'), { ...data, ...lessonChanged() });
   fetch('/api/send-notif', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

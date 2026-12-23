@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, Check } from 'lucide-react';
 import { db } from '../firebase/config';
 import { collection, addDoc } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
 import { useToast } from '../context/ToastContext';
 import { TIME_OPTIONS } from '../constants/timeOptions';
 import { normalizeSubjectLabel } from '../utils/subjectLabels';
@@ -75,7 +76,7 @@ const ScheduleLessonModal = ({ isOpen, onClose, students }) => {
       // Add all to Firestore
       await Promise.all(sessionsToCreate.map(s => {
         const { studentIds, ...rest } = s; // Don't save the array of all IDs to individual docs
-        return addDoc(collection(db, 'sessions'), rest);
+        return addDoc(collection(db, 'sessions'), { ...rest, ...lessonChanged() });
       }));
 
       await Promise.all(newSession.studentIds.map(async (studentId) => {

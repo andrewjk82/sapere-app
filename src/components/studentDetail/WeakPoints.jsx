@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { arrayUnion, doc, getDoc, updateDoc } from 'firebase/firestore';
+import { lessonChanged } from '../../utils/lessonChanged';
 import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { sectionName } from '../../utils/pastPapers';
@@ -163,7 +164,7 @@ export default function WeakPoints({ student, accountUid, sessions, practice, ca
   const solved = async (item) => {
     const { sessionId, paperId } = review;
     try {
-      await updateDoc(doc(db, 'sessions', sessionId), { [`paperMarks.${paperId}.reviewed`]: arrayUnion(item.id) });
+      await updateDoc(doc(db, 'sessions', sessionId), { [`paperMarks.${paperId}.reviewed`]: arrayUnion(item.id), ...lessonChanged() });
       setReview((cur) => (cur ? { ...cur, items: cur.items.filter((i) => i.id !== item.id) } : cur));
     } catch (err) {
       console.error(err);

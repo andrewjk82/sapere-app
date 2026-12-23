@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
-import { deleteHomework, excuseHomework, fetchHomeworkAssignments, fetchPendingSubmissions } from '../services/homeworkService';
+import { deleteHomework, excuseHomework, fetchHomeworkAssignments, fetchPendingSubmissions, lastDashboardSessions } from '../services/homeworkService';
 import { useToast } from '../context/ToastContext';
 
 // The teacher Dashboard's homework: submissions waiting for a check, and homework that is set but not checked yet.
 // `items` / `assigned` are null while loading; `failed` says which of the two could not be loaded.
 export default function useHomeworkInbox() {
   const [items, setItems] = useState(null);
-  const [assigned, setAssigned] = useState(null);
+  const [assigned, setAssigned] = useState(() => lastDashboardSessions()?.list || null);
   const [failed, setFailed] = useState({ items: false, assigned: false });
   const [closingId, setClosingId] = useState(null);
   const { showToast } = useToast();

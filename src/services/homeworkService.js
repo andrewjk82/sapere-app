@@ -4,6 +4,8 @@ import { clearHomeworkTopicHistoryCache } from './homeworkTopicHistoryService';
 import {
   collection, doc, getDoc, getDocs, query, updateDoc, where, writeBatch, serverTimestamp, deleteField,
 } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
+import { loadSessionsSince } from './recentSessions';
 import { db, ADMIN_UID, ADMIN_EMAIL } from '../firebase/config';
 import { resizeDataUrlImage } from '../utils/imageResize';
 import { createAnswerKeyCache, idbAnswerKeyAdapter } from '../utils/answerKeyCache';
@@ -217,11 +219,10 @@ export async function fetchPendingSubmissions() {
 
 // Assigned sessions still awaiting completion. Homework can be represented by
 // topic selections on older sessions even when the free-text field is empty.
-// Only the last ASSIGNMENT_WINDOW_DAYS of sessions are read (a range query on
-// `date`), and the result is reused for ASSIGNMENT_CACHE_MS, so reopening the
-// dashboard does not re-read it. The old version read every session ever.
+// Covers lessons from ASSIGNMENT_WINDOW_DAYS ago onwards. After the day's first read only changed lessons are read
+// (recentSessions.js), so it is checked again on every visit; ASSIGNMENT_CACHE_MS only joins calls made together.
 const ASSIGNMENT_WINDOW_DAYS = HOMEWORK_ACTIVE_WINDOW_DAYS;
-const ASSIGNMENT_CACHE_MS = 10 * 60 * 1000;
+const ASSIGNMENT_CACHE_MS = 5000;
 let assignmentsCache = null; // { at, list, sessions }
 let assignmentsInFlight = null; // the inbox asks for the list twice at once; read the sessions once
 
@@ -241,8 +242,7 @@ export async function fetchHomeworkAssignments({ force = false } = {}) {
 }
 
 async function loadHomeworkAssignments() {
-  const snap = await getDocs(query(collection(db, 'sessions'), where('date', '>=', dateKeyDaysAgo(ASSIGNMENT_WINDOW_DAYS))));
-  const sessions = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+  const sessions = await loadSessionsSince(dateKeyDaysAgo(ASSIGNMENT_WINDOW_DAYS));
   const assignments = sessions.filter((session) => (
     Boolean(String(session.homework || '').trim())
     || (Array.isArray(session.learnedTopics) && session.learnedTopics.length > 0)
@@ -270,24 +270,19 @@ async function loadHomeworkAssignments() {
   return list;
 }
 
-/**
- * Every lesson of the window above, from the same read as the homework list. When that list is a few minutes old, only the
- * lessons `recheckIds(list)` names are read again (one just written up in Class must not still be listed as empty).
- */
-export async function fetchDashboardSessions(recheckIds) {
-  const reused = Boolean(assignmentsCache) && Date.now() - assignmentsCache.at < ASSIGNMENT_CACHE_MS;
+/** Every lesson of the window above, from the same read as the homework list. */
+export async function fetchDashboardSessions() {
   await fetchHomeworkAssignments();
-  const sessions = assignmentsCache?.sessions || [];
-  const ids = reused ? recheckIds(sessions) : [];
-  if (!ids.length) return sessions;
-  const now = new Map((await Promise.all(ids.map((id) => getDoc(doc(db, 'sessions', id))))).map((s) => [s.id, s.exists() ? { id: s.id, ...s.data() } : null]));
-  return sessions.map((s) => (now.has(s.id) ? now.get(s.id) : s)).filter(Boolean);
+  return assignmentsCache?.sessions || [];
 }
+
+/** What the last visit showed ({ list, sessions } or null), to paint at once while the check above runs. */
+export const lastDashboardSessions = () => assignmentsCache;
 
 // A late lesson record. patches: Map(sessionId → fields), one per student of the lesson, saved together.
 export async function saveLessonRecord(patches) {
   const batch = writeBatch(db);
-  patches.forEach((fields, id) => batch.update(doc(db, 'sessions', id), { ...fields, classUpdatedAt: serverTimestamp(), updatedAt: new Date().toISOString() }));
+  patches.forEach((fields, id) => batch.update(doc(db, 'sessions', id), { ...fields, classUpdatedAt: serverTimestamp(), updatedAt: new Date().toISOString(), ...lessonChanged() }));
   await withTimeout(batch.commit(), 15000);
   clearHomeworkTopicHistoryCache();
   if (assignmentsCache) assignmentsCache = { ...assignmentsCache, sessions: assignmentsCache.sessions.map((s) => (patches.has(s.id) ? { ...s, ...patches.get(s.id) } : s)) };
@@ -295,7 +290,7 @@ export async function saveLessonRecord(patches) {
 
 // One write each, no reads: the cached list just drops the card, so the dashboard does not re-read every session.
 const closeAssignment = async (sessionId, fields) => {
-  await withTimeout(updateDoc(doc(db, 'sessions', sessionId), fields), 15000);
+  await withTimeout(updateDoc(doc(db, 'sessions', sessionId), { ...fields, ...lessonChanged() }), 15000);
   clearHomeworkTopicHistoryCache();
   if (assignmentsCache) assignmentsCache = { ...assignmentsCache, list: assignmentsCache.list.filter((a) => a.id !== sessionId) };
 };
@@ -328,6 +323,7 @@ export async function markHomeworkChecked(sessionId, grade = null, notify = null
     homeworkCompletedAt: new Date().toISOString(),
     homeworkStatus: 'checked',
     ...gradeFields,
+    ...lessonChanged(),
   });
   await batch.commit();
   assignmentsCache = null;
@@ -350,6 +346,7 @@ export async function reopenHomework(sessionId, { hasSubmission }) {
     isHomeworkCompleted: false,
     homeworkCompletedAt: null,
     homeworkStatus: deleteField(),
+    ...lessonChanged(),
   });
   await batch.commit();
   assignmentsCache = null;

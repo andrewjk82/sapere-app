@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { doc, updateDoc } from 'firebase/firestore';
+import { lessonChanged } from '../../utils/lessonChanged';
 import { db } from '../../firebase/config';
 import { getPastPaper } from '../../services/contentLoader';
 import { buildPaperResult, gotMarks, inBank, limitPaper, nextGot, nextMark, paperScoreProblem, papersFinishHomework, sectionName, weakTopics } from '../../utils/pastPapers';
@@ -48,7 +49,7 @@ export default function PaperMarkModal({ session, paper, result, onSaved, onClos
     const paperMarks = { ...(session.paperMarks || {}), [paper.id]: buildPaperResult(data.qs, marks, { score, total, paperTotal, markedAt: now, reviewed: result?.reviewed }) };
     const finish = !session.isHomeworkCompleted && papersFinishHomework(session, paperMarks) ? { isHomeworkCompleted: true, homeworkCompletedAt: now } : {};
     try {
-      await updateDoc(doc(db, 'sessions', session.id), { [`paperMarks.${paper.id}`]: paperMarks[paper.id], ...finish });
+      await updateDoc(doc(db, 'sessions', session.id), { [`paperMarks.${paper.id}`]: paperMarks[paper.id], ...finish, ...lessonChanged() });
       onSaved({ paperMarks, ...finish });
       showToast('Marks saved.', 'success');
       onClose();

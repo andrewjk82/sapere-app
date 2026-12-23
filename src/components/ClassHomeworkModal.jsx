@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { doc, writeBatch } from 'firebase/firestore';
+import { lessonChanged } from '../utils/lessonChanged';
 import { db } from '../firebase/config';
 import LessonTopicPicker from './schedule/LessonTopicPicker';
 import { getAssignedCurriculumTopics, getStudentDisplayYear } from '../utils/curriculumTopicOptions';
@@ -85,7 +86,7 @@ export default function ClassHomeworkModal({ unit, student, sessions, onSaved, o
           ...(focusKept ? { homeworkFocus: [...(s.homeworkFocus || []).filter((f) => f.topicId !== focus.topic.id), { topicId: focus.topic.id, kind: focus.kind || '', before: focus.baseline.before, setOn: todayKey() }] } : {}),
         };
         patches.set(s.id, fields);
-        batch.update(doc(db, 'sessions', s.id), fields);
+        batch.update(doc(db, 'sessions', s.id), { ...fields, ...lessonChanged() });
       });
       // A slow server ack must not leave the button on "Saving…": the write stays queued on the device.
       const queued = await Promise.race([batch.commit().then(() => false), new Promise((r) => { window.setTimeout(() => r(true), 10000); })]);
