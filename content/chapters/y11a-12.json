@@ -11980,6 +11980,148 @@
             "number": "20",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A bag contains 4 maroon coloured marbles and 6 white coloured marbles. Three marbles are selected at random without replacement. What is the probability that at least one of the marbles selected is maroon?",
+          "hint": "Use the complement.",
+          "steps": [
+            {
+              "explain": "No maroon.",
+              "work": "\\(\\dfrac{6}{10}\\times\\dfrac{5}{9}\\times\\dfrac{4}{8}=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Complement.",
+              "work": "\\(\\dfrac{5}{6}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "One choice is the chance of no maroon."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one",
+              "note": "Complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{29}{30}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "gosford2022-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Greg lives in Gosford and is starting a new job in Sydney. He needs to catch a train to get to work and will be late if the trains do not run to schedule. The probability that, on any given day, his train will run to schedule is 0.96.",
+          "parts": [
+            {
+              "id": "gosford2022-adv-q24i",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) What is the probability that Greg's train is late on the first day?",
+              "hint": "Complement.",
+              "steps": [
+                {
+                  "explain": "Complement.",
+                  "work": "\\(1-0.96=0.04\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.96 is on time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "late",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "24i",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.04",
+                "0.96",
+                "0.4",
+                "0.0016"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-adv-q24ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) What is the probability that Greg arrives late on exactly one of the first three days of his new job?",
+              "hint": "Choose which day is late.",
+              "steps": [
+                {
+                  "explain": "One late, two on time.",
+                  "work": "\\(0.04\\times0.96^2\\)"
+                },
+                {
+                  "explain": "Three possible days.",
+                  "work": "\\(3\\times0.04\\times0.96^2=0.111\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.037 counts only one order; 0.115 is at least one."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exactly one",
+                  "note": "Three orders."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "24ii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.111",
+                "0.037",
+                "0.115",
+                "0.885"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     },

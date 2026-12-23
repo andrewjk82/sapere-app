@@ -10205,6 +10205,49 @@
             "\\(\\dfrac{e^{2x}(x-1)}{(x+1)^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-adv-q18iii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate with respect to \\(x\\): \\(\\dfrac{x}{e^x}\\)",
+          "hint": "Quotient rule or product with a negative power.",
+          "steps": [
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{e^x-xe^x}{e^{2x}}\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{1-x}{e^x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the order or sign wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "18iii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1-x}{e^x}\\)",
+            "\\(\\dfrac{x-1}{e^x}\\)",
+            "\\(\\dfrac{1}{e^x}\\)",
+            "\\(\\dfrac{1+x}{e^x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14785,6 +14828,57 @@
             "number": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^e 1-e^x\\,dx\\)",
+          "hint": "Integrate both terms.",
+          "steps": [
+            {
+              "explain": "Primitive.",
+              "work": "\\(\\left[x-e^x\\right]_0^e\\)"
+            },
+            {
+              "explain": "Upper value.",
+              "work": "\\(e-e^e\\)"
+            },
+            {
+              "explain": "Lower value.",
+              "work": "\\(0-1=-1\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(e-e^e+1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Forgetting e to the 0 equals 1 gives the second option."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Substitute both limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e-e^e+1\\)",
+            "\\(e-e^e\\)",
+            "\\(e^e-e-1\\)",
+            "\\(1-e^e\\)"
+          ],
+          "answer": 0
         }
       ]
     },

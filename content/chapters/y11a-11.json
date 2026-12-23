@@ -7116,6 +7116,49 @@
             "\\(x=\\dfrac{3\\pi}{4}\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What are the solutions of \\(\\sqrt3\\tan x=-1\\) for \\(0\\le x\\le2\\pi\\)?",
+          "hint": "Tangent is negative in two quadrants.",
+          "steps": [
+            {
+              "explain": "Isolate.",
+              "work": "\\(\\tan x=-\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Second and fourth quadrants.",
+              "work": "\\(x=\\dfrac{5\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong angle or quadrants."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solutions",
+              "note": "All in the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\pi}{3}\\) or \\(x=\\dfrac{2\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{6}\\) or \\(x=\\dfrac{11\\pi}{6}\\)",
+            "\\(x=\\dfrac{2\\pi}{3}\\) or \\(x=\\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\dfrac{5\\pi}{6}\\) or \\(x=\\dfrac{11\\pi}{6}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -11746,6 +11789,118 @@
             "school": "Glenwood High School",
             "grade": "12",
             "number": "29",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2022-adv-q11",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the diagram, triangle \\(ABC\\) is right angled at \\(B\\). \\(AB=8\\) cm and \\(\\angle BAC=\\dfrac{\\pi}{3}\\). The circular arc \\(BD\\) has centre \\(A\\) with radius \\(AB\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 355\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(35 0)\"><polygon points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4 220.0,52.9\" fill=\"#94a3b8\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"330.0\" x2=\"220.0\" y2=\"330.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"330.0\" x2=\"220.0\" y2=\"52.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"330.0\" x2=\"220.0\" y2=\"52.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"88.0,330.0 87.8,327.1 87.4,324.2 86.6,321.3 85.6,318.6 84.2,316.0 82.7,313.5 80.8,311.3 78.7,309.2 76.5,307.3 74.0,305.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"330.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"330.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"52.9\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"140.0\" cy=\"191.4\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"46.0\" y=\"335.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"232.0\" y=\"335.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"232.0\" y=\"56.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"127.0\" y=\"191.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"104.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"96.0\" y1=\"308.0\" x2=\"112.0\" y2=\"308.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"320.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"140.0\" y=\"348.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text></g></svg>"
+          },
+          "parts": [
+            {
+              "id": "gosford2022-adv-q11i",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the exact area of sector \\(ABD\\).",
+              "hint": "Half r squared theta.",
+              "steps": [
+                {
+                  "explain": "Sector (yellow).",
+                  "work": "\\(\\dfrac{1}{2}(8^2)\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac{32\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 355\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(35 0)\"><polygon points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4 220.0,52.9\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"60.0,330.0 220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"330.0\" x2=\"220.0\" y2=\"330.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"330.0\" x2=\"220.0\" y2=\"52.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"330.0\" x2=\"220.0\" y2=\"52.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"88.0,330.0 87.8,327.1 87.4,324.2 86.6,321.3 85.6,318.6 84.2,316.0 82.7,313.5 80.8,311.3 78.7,309.2 76.5,307.3 74.0,305.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"330.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"330.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"52.9\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"140.0\" cy=\"191.4\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"46.0\" y=\"335.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"232.0\" y=\"335.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"232.0\" y=\"56.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"127.0\" y=\"191.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"104.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"96.0\" y1=\"308.0\" x2=\"112.0\" y2=\"308.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"320.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"140.0\" y=\"348.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text></g></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others drop the half or use the arc length."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sector",
+                  "note": "\\(\\dfrac12r^2\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "11i",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{32\\pi}{3}\\) cm\\(^2\\)",
+                "\\(\\dfrac{64\\pi}{3}\\) cm\\(^2\\)",
+                "\\(\\dfrac{8\\pi}{3}\\) cm\\(^2\\)",
+                "\\(32\\pi\\) cm\\(^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-adv-q11ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find the exact area of the shaded region \\(BCD\\).",
+              "hint": "Triangle minus sector.",
+              "steps": [
+                {
+                  "explain": "Side BC.",
+                  "work": "\\(BC=8\\tan\\dfrac{\\pi}{3}=8\\sqrt3\\)"
+                },
+                {
+                  "explain": "Triangle (red outline).",
+                  "work": "\\(\\dfrac{1}{2}(8)(8\\sqrt3)=32\\sqrt3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 355\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(35 0)\"><polygon points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4 220.0,52.9\" fill=\"#94a3b8\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"60.0,330.0 220.0,330.0 220.0,52.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4 220.0,52.9\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"330.0\" x2=\"220.0\" y2=\"330.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"330.0\" x2=\"220.0\" y2=\"52.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"330.0\" x2=\"220.0\" y2=\"52.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"220.0,330.0 219.9,324.4 219.6,318.8 219.1,313.3 218.4,307.7 217.6,302.2 216.5,296.7 215.2,291.3 213.8,285.9 212.2,280.6 210.4,275.3 208.3,270.1 206.2,264.9 203.8,259.9 201.3,254.9 198.6,250.0 195.7,245.2 192.6,240.5 189.4,236.0 186.1,231.5 182.6,227.2 178.9,222.9 175.1,218.9 171.1,214.9 167.1,211.1 162.8,207.4 158.5,203.9 154.0,200.6 149.5,197.4 144.8,194.3 140.0,191.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"88.0,330.0 87.8,327.1 87.4,324.2 86.6,321.3 85.6,318.6 84.2,316.0 82.7,313.5 80.8,311.3 78.7,309.2 76.5,307.3 74.0,305.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"330.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"330.0\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"220.0\" cy=\"52.9\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"140.0\" cy=\"191.4\" r=\"3.2\" fill=\"#1e293b\"/><text x=\"46.0\" y=\"335.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"232.0\" y=\"335.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"232.0\" y=\"56.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"127.0\" y=\"191.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"104.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"96.0\" y1=\"308.0\" x2=\"112.0\" y2=\"308.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"320.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"140.0\" y=\"348.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text></g></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the sector.",
+                  "work": "\\(32\\sqrt3-\\dfrac{32\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use a wrong triangle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "11ii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(32\\sqrt3-\\dfrac{32\\pi}{3}\\) cm\\(^2\\)",
+                "\\(64\\sqrt3-\\dfrac{32\\pi}{3}\\) cm\\(^2\\)",
+                "\\(16\\sqrt3-\\dfrac{32\\pi}{3}\\) cm\\(^2\\)",
+                "\\(32-\\dfrac{32\\pi}{3}\\) cm\\(^2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "11",
             "origin": "teacher"
           }
         }

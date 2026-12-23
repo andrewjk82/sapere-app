@@ -7380,6 +7380,49 @@
             "0.879"
           ],
           "answer": 2
+        },
+        {
+          "id": "gosford2022-adv-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(\\log_a2=x\\) and \\(\\log_a3=y\\). Find an expression for \\(\\log_a12\\) in terms of \\(x\\) and \\(y\\).",
+          "hint": "Write 12 using 2 and 3.",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\(12=2^2\\times3\\)"
+            },
+            {
+              "explain": "Log laws.",
+              "work": "\\(2\\log_a2+\\log_a3=2x+y\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Logs add; they do not multiply."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of",
+              "note": "Prime factors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x+y\\)",
+            "\\(x^2y\\)",
+            "\\(x+2y\\)",
+            "\\(2xy\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10063,6 +10106,100 @@
             "\\(x=6\\) or \\(x=-2\\)",
             "\\(x=4\\)",
             "\\(x=3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gosford2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Loudness, in decibels, is given by the formula \\(L=\\log_e\\left(\\dfrac{I}{I_0}\\right)\\), where \\(I\\) is the intensity level and \\(I_0\\) is the threshold sound (or sound that can barely be heard). Sounds louder than 85 dB can damage hearing. The intensity of a vacuum cleaner is estimated to be 10 000 000 times the threshold level \\(I_0\\). Would using a vacuum cleaner damage your hearing based on this estimate? Justify your answer with appropriate working.",
+          "hint": "Substitute the ratio into the formula as given.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(\\dfrac{I}{I_0}=10^7\\)"
+            },
+            {
+              "explain": "Use the given formula.",
+              "work": "\\(L=\\ln10^7=16.1\\)"
+            },
+            {
+              "explain": "Compare.",
+              "work": "\\(16.1<85\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "7 uses base 10; the ratio itself is not the loudness."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Justify your answer",
+              "note": "Compare with 85 dB."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "No, because L is about 16.1, which is below 85",
+            "Yes, because L is about 161",
+            "Yes, because 10 000 000 is greater than 85",
+            "No, because L is about 7, which is below 85"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gosford2022-adv-q25",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\log_ex-\\dfrac{3}{\\log_ex}=2\\) giving your answers in exact form.",
+          "hint": "Let u be the logarithm.",
+          "steps": [
+            {
+              "explain": "Let u be ln x and multiply by u.",
+              "work": "\\(u^2-2u-3=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((u-3)(u+1)=0\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(x=e^3,\\ e^{-1}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "u may be negative; x is still positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact form",
+              "note": "Keep \\(e\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=e^3\\) or \\(x=\\dfrac{1}{e}\\)",
+            "\\(x=e^3\\) only",
+            "\\(x=3\\) or \\(x=-1\\)",
+            "\\(x=\\dfrac{1}{e^3}\\) or \\(x=e\\)"
           ],
           "answer": 0
         }

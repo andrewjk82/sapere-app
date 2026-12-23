@@ -17908,6 +17908,49 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the range of \\(f(x)=1-x^2\\)?",
+          "hint": "Think about the largest possible value.",
+          "steps": [
+            {
+              "explain": "A square is never negative.",
+              "work": "\\(x^2\\ge0\\)"
+            },
+            {
+              "explain": "So.",
+              "work": "\\(1-x^2\\le1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others point the wrong way or stop at 0."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Outputs, not inputs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([0,\\infty)\\)",
+            "\\([1,\\infty)\\)",
+            "\\((-\\infty,0]\\)",
+            "\\((-\\infty,1]\\)"
+          ],
+          "answer": 3
         }
       ]
     },

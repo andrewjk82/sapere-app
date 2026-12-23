@@ -1891,6 +1891,57 @@
             "\\(\\dfrac{25}{3}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "gosford2022-adv-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A student was asked to differentiate \\(f(x)=x^2-2x\\) from first principles. The student began the solution as shown below. Complete the solution. \\(f'(x)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\)",
+          "hint": "Expand f(x + h) before subtracting.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{(x+h)^2-2(x+h)-x^2+2x}{h}\\)"
+            },
+            {
+              "explain": "Expand and cancel.",
+              "work": "\\(\\dfrac{2xh+h^2-2h}{h}\\)"
+            },
+            {
+              "explain": "Divide by h.",
+              "work": "\\(2x+h-2\\)"
+            },
+            {
+              "explain": "Let h tend to zero.",
+              "work": "\\(2x-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The third option stops before taking the limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "from first principles",
+              "note": "Use the limit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x-2\\)",
+            "\\(2x\\)",
+            "\\(2x+h-2\\)",
+            "\\(x-2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

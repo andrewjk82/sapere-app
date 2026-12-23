@@ -3230,6 +3230,122 @@
             "\\(2832\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-adv-q14",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A horizontal bridge is built between points \\(A\\) and \\(B\\). The bridge is supported by cables \\(SP\\) and \\(SR\\), which are attached to the top of a vertical pylon \\(ST\\). The section of the pylon, \\(SQ\\), above the bridge is 8 metres long and \\(\\angle SRQ=52^\\circ\\). The distance \\(AQ\\) is 22 metres, and \\(P\\) is the midpoint of \\(AQ\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 165\" width=\"100%\" height=\"auto\" style=\"max-width:394px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"110.0\" x2=\"359.3\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"334.3\" y1=\"110.0\" x2=\"334.3\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"238.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"139.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"294.3\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"80.0\" x2=\"121.0\" y2=\"42.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"121.0,38.0 123.4,44.0 118.6,44.0\" fill=\"#1e293b\"/><line x1=\"121.0\" y1=\"66.0\" x2=\"121.0\" y2=\"105.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"121.0,110.0 118.6,104.0 123.4,104.0\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><line x1=\"120.0\" y1=\"150.0\" x2=\"44.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"40.0,150.0 46.0,147.6 46.0,152.4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"231.2\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"236.0,150.0 230.0,152.4 230.0,147.6\" fill=\"#1e293b\"/><text x=\"145.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">22 m</text><polyline points=\"272.3,110.0 272.3,108.0 272.6,106.0 273.1,104.1 273.7,102.2 274.5,100.4 275.4,98.6 276.5,96.9 277.8,95.4 279.2,94.0 280.7,92.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"282.3\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"260.3\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><circle cx=\"139.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"294.3\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"334.3\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"139.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"226.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"294.3\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"248.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"248.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"344.3\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "gosford2022-adv-q14i",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the length of the cable \\(SR\\).",
+              "hint": "SQ is opposite the 52° angle.",
+              "steps": [
+                {
+                  "explain": "Sine ratio (red cable).",
+                  "work": "\\(\\sin52^\\circ=\\dfrac{8}{SR}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 165\" width=\"100%\" height=\"auto\" style=\"max-width:394px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"110.0\" x2=\"359.3\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"334.3\" y1=\"110.0\" x2=\"334.3\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"238.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"139.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"294.3\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"80.0\" x2=\"121.0\" y2=\"42.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"121.0,38.0 123.4,44.0 118.6,44.0\" fill=\"#1e293b\"/><line x1=\"121.0\" y1=\"66.0\" x2=\"121.0\" y2=\"105.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"121.0,110.0 118.6,104.0 123.4,104.0\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><line x1=\"120.0\" y1=\"150.0\" x2=\"44.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"40.0,150.0 46.0,147.6 46.0,152.4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"231.2\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"236.0,150.0 230.0,152.4 230.0,147.6\" fill=\"#1e293b\"/><text x=\"145.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">22 m</text><polyline points=\"272.3,110.0 272.3,108.0 272.6,106.0 273.1,104.1 273.7,102.2 274.5,100.4 275.4,98.6 276.5,96.9 277.8,95.4 279.2,94.0 280.7,92.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"282.3\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"260.3\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><circle cx=\"139.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"294.3\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"334.3\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"139.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"226.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"294.3\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"248.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"248.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"344.3\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(SR=10.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use cos or tan."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "length of the cable",
+                  "note": "Right triangle SQR."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "14i",
+                "origin": "teacher"
+              },
+              "options": [
+                "10.2 m",
+                "6.3 m",
+                "13.0 m",
+                "4.9 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-adv-q14ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the size of \\(\\angle SPQ\\) to the nearest degree.",
+              "hint": "Use PQ and SQ.",
+              "steps": [
+                {
+                  "explain": "P is the midpoint (blue).",
+                  "work": "\\(PQ=11\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 165\" width=\"100%\" height=\"auto\" style=\"max-width:394px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"110.0\" x2=\"359.3\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"334.3\" y1=\"110.0\" x2=\"334.3\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"238.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"139.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"38.0\" x2=\"294.3\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"139.0\" y1=\"110.0\" x2=\"238.0\" y2=\"110.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"80.0\" x2=\"121.0\" y2=\"42.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"121.0,38.0 123.4,44.0 118.6,44.0\" fill=\"#1e293b\"/><line x1=\"121.0\" y1=\"66.0\" x2=\"121.0\" y2=\"105.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"121.0,110.0 118.6,104.0 123.4,104.0\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><line x1=\"120.0\" y1=\"150.0\" x2=\"44.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"40.0,150.0 46.0,147.6 46.0,152.4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"231.2\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"236.0,150.0 230.0,152.4 230.0,147.6\" fill=\"#1e293b\"/><text x=\"145.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">22 m</text><polyline points=\"272.3,110.0 272.3,108.0 272.6,106.0 273.1,104.1 273.7,102.2 274.5,100.4 275.4,98.6 276.5,96.9 277.8,95.4 279.2,94.0 280.7,92.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"282.3\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"260.3\" y=\"97.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">52°</text><circle cx=\"139.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"294.3\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"40.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"334.3\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"139.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"226.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"294.3\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"248.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"248.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"344.3\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Tangent ratio.",
+                  "work": "\\(\\tan\\angle SPQ=\\dfrac{8}{11}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(36^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "20° uses the whole of AQ; 54° is the other angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest degree",
+                  "note": "Use \\(PQ=11\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "14ii",
+                "origin": "teacher"
+              },
+              "options": [
+                "36°",
+                "20°",
+                "54°",
+                "47°"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22611,6 +22727,44 @@
             "origin": "teacher"
           },
           "answer": "\\(\\cos x\\cot x=\\dfrac{\\cos^2x}{\\sin x}\\), so the left side is \\(\\dfrac{\\sin^2x+\\cos^2x-1}{\\sin x}+1=1\\).",
+          "manual": true
+        },
+        {
+          "id": "gosford2022-adv-q26",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Show that \\(\\dfrac{\\sec^2x}{\\tan^2x}=\\operatorname{cosec}^2x\\)",
+          "hint": "Write in sine and cosine.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac{1}{\\cos^2x}\\div\\dfrac{\\sin^2x}{\\cos^2x}\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{1}{\\sin^2x}\\)"
+            },
+            {
+              "explain": "Definition.",
+              "work": "\\(\\operatorname{cosec}^2x\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Left side to right side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{1/\\cos^2x}{\\sin^2x/\\cos^2x}=\\dfrac{1}{\\sin^2x}\\).",
           "manual": true
         }
       ]
