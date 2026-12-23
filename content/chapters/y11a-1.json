@@ -28931,6 +28931,49 @@
             "\\(\\sqrt{8+4\\sqrt{14}}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\dfrac{1}{\\sqrt5-2}\\)?",
+          "hint": "Multiply by the conjugate.",
+          "steps": [
+            {
+              "explain": "Conjugate.",
+              "work": "\\(\\dfrac{\\sqrt5+2}{5-4}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\sqrt5+2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not clear the surd correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Rationalise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt5-2}{5}\\)",
+            "\\(\\sqrt5+2\\)",
+            "\\(\\dfrac{\\sqrt5-2}{3}\\)",
+            "\\(\\sqrt5-2\\)"
+          ],
+          "answer": 1
         }
       ]
     },

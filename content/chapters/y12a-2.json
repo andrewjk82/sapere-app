@@ -3960,6 +3960,53 @@
             "\\(f'(8)\\), \\(f''(-2)\\), \\(f(-2)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "killara2021-adv-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Let \\(f(x)=x^3-(m^2-4)x+1\\). For which of the values of \\(m\\) below is \\(f(x)\\) many-to-one?",
+          "hint": "It needs two turning points.",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(3x^2=m^2-4\\)"
+            },
+            {
+              "explain": "Two solutions when.",
+              "work": "\\(m^2>4\\)"
+            },
+            {
+              "explain": "Only one option.",
+              "work": "\\(m=-4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others give an always increasing curve."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "many-to-one",
+              "note": "Turning points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=-4\\)",
+            "\\(m=-2\\)",
+            "\\(m=1\\)",
+            "\\(m=2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -24927,6 +24974,189 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-adv-q22",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the function \\(y=2xe^{\\frac{x}{2}}\\).",
+          "parts": [
+            {
+              "id": "killara2021-adv-q22a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the coordinates of any stationary points and determine their nature.",
+              "hint": "Product rule.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\((2+x)e^{\\frac{x}{2}}=0\\)"
+                },
+                {
+                  "explain": "Point.",
+                  "work": "\\(\\left(-2,-\\dfrac{4}{e}\\right)\\)"
+                },
+                {
+                  "explain": "Gradient goes negative to positive.",
+                  "work": "\\(\\text{minimum}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are not stationary or have the wrong nature."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary points",
+                  "note": "y' = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Minimum at \\(\\left(-2,-\\dfrac{4}{e}\\right)\\)",
+                "Maximum at \\(\\left(-2,-\\dfrac{4}{e}\\right)\\)",
+                "Minimum at \\((0,0)\\)",
+                "Minimum at \\(\\left(-4,-\\dfrac{8}{e^2}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find coordinates of any points of inflection.",
+              "hint": "Second derivative.",
+              "steps": [
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(\\left(2+\\dfrac{x}{2}\\right)e^{\\frac{x}{2}}=0\\)"
+                },
+                {
+                  "explain": "Point, concavity changes.",
+                  "work": "\\(\\left(-4,-\\dfrac{8}{e^2}\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others give a non-zero second derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inflection",
+                  "note": "y'' changes sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(-4,-\\dfrac{8}{e^2}\\right)\\)",
+                "\\(\\left(-2,-\\dfrac{4}{e}\\right)\\)",
+                "\\(\\left(4,8e^2\\right)\\)",
+                "\\((0,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-adv-q22c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) For what values of \\(x\\) is the curve concave down?",
+              "hint": "Sign of the second derivative.",
+              "steps": [
+                {
+                  "explain": "Negative when.",
+                  "work": "\\(x<-4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others mix up concavity and slope."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "concave down",
+                  "note": "y'' < 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x<-4\\)",
+                "\\(x>-4\\)",
+                "\\(x<-2\\)",
+                "\\(x<0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-adv-q22d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Draw a sketch of the curve, showing all critical points.",
+              "hint": "Plot the key points.",
+              "steps": [
+                {
+                  "explain": "Asymptote and points.",
+                  "work": "\\(y\\to0\\ \\text{as}\\ x\\to-\\infty\\)"
+                },
+                {
+                  "explain": "Sketch.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"8.0\" y1=\"150.0\" x2=\"365.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"372.0,150.0 364.0,153.2 364.0,146.8\" fill=\"#1e293b\"/><line x1=\"260.0\" y1=\"222.8\" x2=\"260.0\" y2=\"27.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"260.0,21.2 263.2,29.2 256.8,29.2\" fill=\"#1e293b\"/><text x=\"380.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"248.0\" y=\"29.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"13.6,156.1 14.6,156.1 15.5,156.2 16.5,156.3 17.4,156.4 18.4,156.5 19.4,156.5 20.3,156.6 21.3,156.7 22.3,156.8 23.2,156.9 24.2,157.0 25.1,157.1 26.1,157.2 27.1,157.3 28.0,157.4 29.0,157.5 29.9,157.6 30.9,157.7 31.9,157.8 32.8,157.9 33.8,158.0 34.7,158.1 35.7,158.2 36.7,158.3 37.6,158.4 38.6,158.5 39.6,158.6 40.5,158.7 41.5,158.8 42.4,158.9 43.4,159.1 44.4,159.2 45.3,159.3 46.3,159.4 47.2,159.5 48.2,159.6 49.2,159.8 50.1,159.9 51.1,160.0 52.1,160.1 53.0,160.3 54.0,160.4 54.9,160.5 55.9,160.7 56.9,160.8 57.8,160.9 58.8,161.1 59.7,161.2 60.7,161.3 61.7,161.5 62.6,161.6 63.6,161.8 64.6,161.9 65.5,162.1 66.5,162.2 67.4,162.4 68.4,162.5 69.4,162.7 70.3,162.8 71.3,163.0 72.2,163.1 73.2,163.3 74.2,163.5 75.1,163.6 76.1,163.8 77.0,163.9 78.0,164.1 79.0,164.3 79.9,164.5 80.9,164.6 81.9,164.8 82.8,165.0 83.8,165.2 84.7,165.3 85.7,165.5 86.7,165.7 87.6,165.9 88.6,166.1 89.5,166.2 90.5,166.4 91.5,166.6 92.4,166.8 93.4,167.0 94.4,167.2 95.3,167.4 96.3,167.6 97.2,167.8 98.2,168.0 99.2,168.2 100.1,168.4 101.1,168.6 102.0,168.8 103.0,169.0 104.0,169.2 104.9,169.5 105.9,169.7 106.8,169.9 107.8,170.1 108.8,170.3 109.7,170.5 110.7,170.8 111.7,171.0 112.6,171.2 113.6,171.4 114.5,171.7 115.5,171.9 116.5,172.1 117.4,172.4 118.4,172.6 119.3,172.8 120.3,173.1 121.3,173.3 122.2,173.5 123.2,173.8 124.2,174.0 125.1,174.3 126.1,174.5 127.0,174.8 128.0,175.0 129.0,175.2 129.9,175.5 130.9,175.7 131.8,176.0 132.8,176.2 133.8,176.5 134.7,176.8 135.7,177.0 136.7,177.3 137.6,177.5 138.6,177.8 139.5,178.0 140.5,178.3 141.5,178.5 142.4,178.8 143.4,179.1 144.3,179.3 145.3,179.6 146.3,179.8 147.2,180.1 148.2,180.4 149.1,180.6 150.1,180.9 151.1,181.1 152.0,181.4 153.0,181.7 154.0,181.9 154.9,182.2 155.9,182.4 156.8,182.7 157.8,183.0 158.8,183.2 159.7,183.5 160.7,183.7 161.6,184.0 162.6,184.2 163.6,184.5 164.5,184.7 165.5,185.0 166.5,185.2 167.4,185.4 168.4,185.7 169.3,185.9 170.3,186.2 171.3,186.4 172.2,186.6 173.2,186.8 174.1,187.1 175.1,187.3 176.1,187.5 177.0,187.7 178.0,187.9 178.9,188.1 179.9,188.3 180.9,188.5 181.8,188.7 182.8,188.9 183.8,189.1 184.7,189.3 185.7,189.4 186.6,189.6 187.6,189.7 188.6,189.9 189.5,190.0 190.5,190.2 191.4,190.3 192.4,190.4 193.4,190.5 194.3,190.7 195.3,190.8 196.3,190.8 197.2,190.9 198.2,191.0 199.1,191.1 200.1,191.1 201.1,191.1 202.0,191.2 203.0,191.2 203.9,191.2 204.9,191.2 205.9,191.2 206.8,191.1 207.8,191.1 208.8,191.0 209.7,191.0 210.7,190.9 211.6,190.8 212.6,190.7 213.6,190.5 214.5,190.4 215.5,190.2 216.4,190.0 217.4,189.8 218.4,189.6 219.3,189.3 220.3,189.1 221.2,188.8 222.2,188.5 223.2,188.2 224.1,187.8 225.1,187.4 226.1,187.0 227.0,186.6 228.0,186.2 228.9,185.7 229.9,185.2 230.9,184.6 231.8,184.1 232.8,183.5 233.7,182.9 234.7,182.2 235.7,181.5 236.6,180.8 237.6,180.0 238.6,179.2 239.5,178.4 240.5,177.6 241.4,176.7 242.4,175.7 243.4,174.7 244.3,173.7 245.3,172.6 246.2,171.5 247.2,170.4 248.2,169.2 249.1,167.9 250.1,166.6 251.0,165.3 252.0,163.9 253.0,162.4 253.9,160.9 254.9,159.3 255.9,157.7 256.8,156.0 257.8,154.3 258.7,152.5 259.7,150.6 260.7,148.7 261.6,146.7 262.6,144.6 263.5,142.4 264.5,140.2 265.5,137.9 266.4,135.6 267.4,133.1 268.4,130.6 269.3,128.0 270.3,125.3 271.2,122.5 272.2,119.7 273.2,116.7 274.1,113.7 275.1,110.5 276.0,107.3 277.0,103.9 278.0,100.5 278.9,96.9 279.9,93.3 280.9,89.5 281.8,85.6 282.8,81.6 283.7,77.5 284.7,73.2 285.7,68.9 286.6,64.4 287.6,59.7 288.5,55.0 289.5,50.1 290.5,45.0 291.4,39.8 292.4,34.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"204.0\" cy=\"191.2\" r=\"4\" fill=\"#dc2626\"/><text x=\"214.0\" y=\"209.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, −4/e)</text><circle cx=\"148.0\" cy=\"180.3\" r=\"4\" fill=\"#dc2626\"/><text x=\"128.0\" y=\"200.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−4, −8/e²)</text><circle cx=\"260.0\" cy=\"150.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"286.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "critical points",
+                  "note": "Label them."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "22d",
+                "origin": "teacher"
+              },
+              "answer": "Through \\((0,0)\\); minimum \\(\\left(-2,-\\dfrac4e\\right)\\); inflection \\(\\left(-4,-\\dfrac{8}{e^2}\\right)\\); \\(y\\to0^-\\) as \\(x\\to-\\infty\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -36702,6 +36932,110 @@
             "school": "James Ruse Agricultural High School",
             "grade": "12",
             "number": "38",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2021-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A tin can with a closed lid is made in the shape of a cylinder as shown below. The lid has a radius of \\(r\\) cm and a height of \\(h\\) cm. The volume of the can is \\(192\\pi\\) cm\\(^3\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90 40 L90 190 A70 18 0 0 0 230 190 L230 40\" fill=\"#e0e7ff\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"1.8\"/><ellipse cx=\"160\" cy=\"40\" rx=\"70\" ry=\"18\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\"/><path d=\"M90 190 A70 18 0 0 1 230 190\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"160.0\" y1=\"40.0\" x2=\"230.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"196.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r cm</text><text x=\"258.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h cm</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "killara2021-adv-q25a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the total surface area of the can, \\(A\\) cm\\(^2\\), is given by: \\(A=2\\pi\\left(r^2+\\dfrac{192}{r}\\right)\\)",
+              "hint": "Remove h using the volume.",
+              "steps": [
+                {
+                  "explain": "Height (blue).",
+                  "work": "\\(h=\\dfrac{192}{r^2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90 40 L90 190 A70 18 0 0 0 230 190 L230 40\" fill=\"#e0e7ff\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"1.8\"/><ellipse cx=\"160\" cy=\"40\" rx=\"70\" ry=\"18\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\"/><path d=\"M90 190 A70 18 0 0 1 230 190\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"160.0\" y1=\"40.0\" x2=\"230.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"196.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r cm</text><text x=\"258.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h cm</text><line x1=\"230.0\" y1=\"40.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(A=2\\pi r^2+2\\pi r\\times\\dfrac{192}{r^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Volume gives h."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "answer": "\\(h=\\dfrac{192}{r^2}\\) and \\(A=2\\pi r^2+2\\pi rh\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-adv-q25b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the value of \\(r\\) for which the tin has a minimum surface area.",
+              "hint": "Differentiate A.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(2r-\\dfrac{192}{r^2}=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(r^3=96\\)"
+                },
+                {
+                  "explain": "Second derivative positive.",
+                  "work": "\\(\\text{minimum}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others do not make the derivative zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum surface area",
+                  "note": "A' = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(r=\\sqrt[3]{96}\\)",
+                "\\(r=\\sqrt[3]{192}\\)",
+                "\\(r=\\sqrt{96}\\)",
+                "\\(r=4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "25",
             "origin": "teacher"
           }
         }

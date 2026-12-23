@@ -7423,6 +7423,49 @@
             "\\(2xy\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions is equivalent to \\(4+\\log_2x^2\\) ?",
+          "hint": "Write 4 as a logarithm.",
+          "steps": [
+            {
+              "explain": "Write 4 as a log.",
+              "work": "\\(\\log_216+\\log_2x^2\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\log_2(4x)^2=2\\log_2(4x)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Logs of a sum cannot be split."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Log laws."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8+2\\log_2(x)\\)",
+            "\\(\\log_2(16+x^2)\\)",
+            "\\(2\\log_2(4x)\\)",
+            "\\(\\log_2(2x^2)\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -10347,6 +10390,104 @@
             "\\(x=8\\) or \\(x=2\\sqrt2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q29",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about changing the base of a logarithm.",
+          "parts": [
+            {
+              "id": "killara2021-adv-q29a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that \\(\\log_ab=\\dfrac{1}{\\log_ba}\\)",
+              "hint": "Change of base.",
+              "steps": [
+                {
+                  "explain": "Change base.",
+                  "work": "\\(\\dfrac{\\log_bb}{\\log_ba}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{1}{\\log_ba}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Change of base."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "Change to base \\(b\\): \\(\\log_ab=\\dfrac{\\log_bb}{\\log_ba}\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-adv-q29b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence, solve the equation \\(6\\log_x2+\\log_2x-5=0\\)",
+              "hint": "Let u be log base 2 of x.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{6}{u}+u-5=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((u-2)(u-3)=0\\)"
+                },
+                {
+                  "explain": "Back to x.",
+                  "work": "\\(x=4,\\ 8\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "2 and 3 are values of u."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=4\\) or \\(x=8\\)",
+                "\\(x=2\\) or \\(x=3\\)",
+                "\\(x=4\\) only",
+                "\\(x=\\dfrac{1}{4}\\) or \\(x=\\dfrac{1}{8}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },

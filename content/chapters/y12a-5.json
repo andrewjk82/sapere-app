@@ -18475,6 +18475,49 @@
             "number": "39",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate: \\(\\displaystyle\\int_0^3\\dfrac{2x}{x^2+9}\\,dx\\)",
+          "hint": "The top is the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\ln(x^2+9)\\right]_0^3\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\ln18-\\ln9=\\ln2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "ln 18 forgets the lower limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(\\int\\frac{f'}{f}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln2\\)",
+            "\\(\\ln2\\)",
+            "\\(2\\ln2\\)",
+            "\\(\\ln18\\)"
+          ],
+          "answer": 1
         }
       ]
     },

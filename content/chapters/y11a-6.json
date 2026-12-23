@@ -19324,6 +19324,53 @@
             "\\(-\\dfrac{2}{\\sqrt5}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q24",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Given that \\(\\sin\\theta=\\dfrac{6+\\sqrt2}{2\\sqrt{19}}\\) and \\(\\theta\\) is obtuse, find the exact value of \\(\\tan\\theta\\) in simplest form.",
+          "hint": "Find the adjacent side with Pythagoras.",
+          "steps": [
+            {
+              "explain": "Adjacent side.",
+              "work": "\\(76-(6+\\sqrt2)^2=(6-\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Obtuse so tangent is negative.",
+              "work": "\\(-\\dfrac{6+\\sqrt2}{6-\\sqrt2}\\)"
+            },
+            {
+              "explain": "Rationalise.",
+              "work": "\\(-\\dfrac{19+6\\sqrt2}{17}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the wrong sign or conjugate."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "obtuse",
+              "note": "Tangent negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{19+6\\sqrt2}{17}\\)",
+            "\\(\\dfrac{19+6\\sqrt2}{17}\\)",
+            "\\(-\\dfrac{19-6\\sqrt2}{17}\\)",
+            "\\(-\\dfrac{6+\\sqrt2}{2\\sqrt{19}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -35666,6 +35713,113 @@
             "\\(x=\\dfrac{21\\sin40^\\circ}{\\sin79^\\circ}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "killara2021-adv-q17",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A novice hiker is trying to determine whether she should begin her hike up a mountain from point \\(A\\) or point \\(D\\), 3.5 km away. She measures the angle of inclination from point \\(A\\) to the peak of the mountain, \\(C\\), to be \\(36^\\circ\\). Assume points \\(A\\), \\(B\\) and \\(D\\) are on a level plane, where \\(B\\) is the point directly below the peak of the mountain. \\(\\angle DAB\\) is \\(15^\\circ\\) and \\(\\angle BDA\\) is \\(135^\\circ\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 255\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,190.0 90.0,150.0 150.0,130.0 230.0,70.0 300.0,40.0 350.0,110.0 420.0,150.0 440.0,190.0 380.0,225.0 120.0,225.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"200.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M290 190 L290 180 L300 180\" fill=\"none\" stroke=\"#1e293b\"/><text x=\"26.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"306.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"92.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15°</text><text x=\"194.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135°</text><text x=\"108.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5 km</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "killara2021-adv-q17a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(AB=\\dfrac{3.5\\sin135^\\circ}{\\sin30^\\circ}\\)",
+              "hint": "Third angle, then sine rule.",
+              "steps": [
+                {
+                  "explain": "Third angle.",
+                  "work": "\\(180^\\circ-15^\\circ-135^\\circ=30^\\circ\\)"
+                },
+                {
+                  "explain": "Sine rule (red and blue).",
+                  "work": "\\(\\dfrac{AB}{\\sin135^\\circ}=\\dfrac{3.5}{\\sin30^\\circ}\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 255\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,190.0 90.0,150.0 150.0,130.0 230.0,70.0 300.0,40.0 350.0,110.0 420.0,150.0 440.0,190.0 380.0,225.0 120.0,225.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"200.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"200.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AB</text><path d=\"M290 190 L290 180 L300 180\" fill=\"none\" stroke=\"#1e293b\"/><text x=\"26.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"306.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"92.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15°</text><text x=\"194.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135°</text><text x=\"108.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5 km</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Sine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\angle ABD=30^\\circ\\), then the sine rule.",
+              "manual": true
+            },
+            {
+              "id": "killara2021-adv-q17b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Hence, or otherwise, find the angle of inclination from point \\(D\\) to the peak of the mountain. Give your answer to the nearest minute.",
+              "hint": "Find the height, then BD.",
+              "steps": [
+                {
+                  "explain": "Height (green).",
+                  "work": "\\(CB=AB\\tan36^\\circ=3.596\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 255\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,190.0 90.0,150.0 150.0,130.0 230.0,70.0 300.0,40.0 350.0,110.0 420.0,150.0 440.0,190.0 380.0,225.0 120.0,225.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"200.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"230.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M290 190 L290 180 L300 180\" fill=\"none\" stroke=\"#1e293b\"/><text x=\"26.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"306.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"92.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15°</text><text x=\"194.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135°</text><text x=\"108.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5 km</text></svg>"
+                  }
+                },
+                {
+                  "explain": "BD (blue).",
+                  "work": "\\(BD=\\dfrac{3.5\\sin15^\\circ}{\\sin30^\\circ}=1.812\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\tan^{-1}\\dfrac{3.596}{1.812}=63^\\circ16'\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong sides."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle of inclination",
+                  "note": "Right triangle at B."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(63^\\circ16'\\)",
+                "\\(36^\\circ0'\\)",
+                "\\(26^\\circ44'\\)",
+                "\\(60^\\circ6'\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },

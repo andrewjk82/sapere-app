@@ -12218,6 +12218,185 @@
             "\\(\\dfrac{6}{25}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In a music class of 28, 17 students play the violin (\\(V\\)) and 13 students play the clarinet (\\(C\\)). Five students play neither of these musical instruments.",
+          "parts": [
+            {
+              "id": "killara2021-adv-q16a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Draw a Venn diagram to represent these events using the labels \\(V\\) and \\(C\\).",
+              "hint": "Find the overlap first.",
+              "steps": [
+                {
+                  "explain": "Overlap.",
+                  "work": "\\(17+13-(28-5)=7\\)"
+                },
+                {
+                  "explain": "Draw.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"20\" width=\"270\" height=\"150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"120\" cy=\"95\" r=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"190\" cy=\"95\" r=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><text x=\"218.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"92.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"155.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"218.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"268.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Venn diagram",
+                  "note": "Overlap first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "answer": "V only 10, both 7, C only 6, neither 5.",
+              "manual": true
+            },
+            {
+              "id": "killara2021-adv-q16bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) A student is chosen at random from the class. Find the probability that the student plays: (i) Both the violin and the clarinet",
+              "hint": "Overlap over the class.",
+              "steps": [
+                {
+                  "explain": "Count.",
+                  "work": "\\(\\dfrac{7}{28}=\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "7 over 23 ignores those who play neither."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Both",
+                  "note": "The overlap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{4}\\)",
+                "\\(\\dfrac{7}{23}\\)",
+                "\\(\\dfrac{13}{28}\\)",
+                "\\(\\dfrac{15}{14}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-adv-q16bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) (ii) Either the violin or the clarinet",
+              "hint": "Remove those who play neither.",
+              "steps": [
+                {
+                  "explain": "Count.",
+                  "work": "\\(\\dfrac{28-5}{28}=\\dfrac{23}{28}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Adding 17 and 13 counts the overlap twice."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Either",
+                  "note": "At least one."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{23}{28}\\)",
+                "\\(\\dfrac{15}{14}\\)",
+                "\\(\\dfrac{4}{7}\\)",
+                "\\(\\dfrac{5}{28}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-adv-q16c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) A duet is a performance of two students, one playing the violin and the other playing the clarinet. If two students are chosen at random from the class, what is the probability that they can play a duet together?",
+              "hint": "Count pairs that can cover both parts.",
+              "steps": [
+                {
+                  "explain": "Pairs: only V with only C, with a both player, or two both players.",
+                  "work": "\\(60+70+42+21=193\\)"
+                },
+                {
+                  "explain": "All pairs.",
+                  "work": "\\(\\dfrac{28\\times27}{2}=378\\)"
+                },
+                {
+                  "explain": "Probability.",
+                  "work": "\\(\\dfrac{193}{378}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others double count or miss pairs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "duet",
+                  "note": "One on each instrument."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "16c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{193}{378}\\)",
+                "\\(\\dfrac{221}{756}\\)",
+                "\\(\\dfrac{221}{378}\\)",
+                "\\(\\dfrac{30}{189}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          }
         }
       ]
     },

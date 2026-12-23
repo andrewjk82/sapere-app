@@ -2032,6 +2032,96 @@
             "\\(2x+1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "At a point \\(P(k-2,y)\\) on \\(f(x)=kx^2-kx-k^2\\) the gradient of the tangent is \\(3k-8\\). What is the value of \\(k\\)?",
+          "hint": "Differentiate, then substitute.",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(2kx-k\\)"
+            },
+            {
+              "explain": "At the point.",
+              "work": "\\(2k(k-2)-k=3k-8\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(2(k-2)^2=0\\Rightarrow k=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not satisfy the equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient",
+              "note": "\\(f'(k-2)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "2",
+            "1",
+            "0",
+            "−1"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f(x)=\\dfrac{3x}{x^2-2}\\), find \\(f'(x)\\).",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{3(x^2-2)-3x(2x)}{(x^2-2)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{-3x^2-6}{(x^2-2)^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have a sign slip or differentiate top and bottom separately."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-3x^2-6}{(x^2-2)^2}\\)",
+            "\\(\\dfrac{9x^2-6}{(x^2-2)^2}\\)",
+            "\\(\\dfrac{3x^2+6}{(x^2-2)^2}\\)",
+            "\\(\\dfrac{3}{2x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

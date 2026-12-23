@@ -12102,6 +12102,55 @@
             "1048 m³"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The sector \\(ABC\\) is shown in the diagram below. The length of arc \\(AB\\) is \\(\\dfrac{6\\pi}{5}\\) units and the length of \\(BC\\) is 4 units. The area of the sector is closest to which of the following?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 235\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"250.0,40.0 50.8,57.4 51.4,63.7 52.2,69.9 53.3,76.1 54.5,82.3 55.9,88.4 57.6,94.5 59.4,100.5 61.4,106.4 63.5,112.3 65.9,118.1 68.4,123.9 71.2,129.6 74.1,135.1 77.1,140.6 80.4,146.0 83.8,151.3 87.4,156.4 91.1,161.5 95.0,166.4 99.1,171.2 103.3,175.9 107.6,180.4 112.1,184.8 116.7,189.1 121.4,193.2 126.3,197.2 131.3,201.0 136.4,204.6 141.7,208.1 147.0,211.4\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"147.0\" cy=\"211.4\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"50.8\" cy=\"57.4\" r=\"3\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"151.0\" y=\"227.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"38.8\" y=\"59.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text></svg>"
+          },
+          "hint": "Use half radius times arc.",
+          "steps": [
+            {
+              "explain": "Radius (blue) and arc (red).",
+              "work": "\\(r=4,\\ l=\\dfrac{6\\pi}{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 235\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"250.0,40.0 50.8,57.4 51.4,63.7 52.2,69.9 53.3,76.1 54.5,82.3 55.9,88.4 57.6,94.5 59.4,100.5 61.4,106.4 63.5,112.3 65.9,118.1 68.4,123.9 71.2,129.6 74.1,135.1 77.1,140.6 80.4,146.0 83.8,151.3 87.4,156.4 91.1,161.5 95.0,166.4 99.1,171.2 103.3,175.9 107.6,180.4 112.1,184.8 116.7,189.1 121.4,193.2 126.3,197.2 131.3,201.0 136.4,204.6 141.7,208.1 147.0,211.4\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"50.8,57.4 51.4,63.7 52.2,69.9 53.3,76.1 54.5,82.3 55.9,88.4 57.6,94.5 59.4,100.5 61.4,106.4 63.5,112.3 65.9,118.1 68.4,123.9 71.2,129.6 74.1,135.1 77.1,140.6 80.4,146.0 83.8,151.3 87.4,156.4 91.1,161.5 95.0,166.4 99.1,171.2 103.3,175.9 107.6,180.4 112.1,184.8 116.7,189.1 121.4,193.2 126.3,197.2 131.3,201.0 136.4,204.6 141.7,208.1 147.0,211.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"40.0\" x2=\"147.0\" y2=\"211.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"58.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arc</text><circle cx=\"250.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"147.0\" cy=\"211.4\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"50.8\" cy=\"57.4\" r=\"3\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"151.0\" y=\"227.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"38.8\" y=\"59.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text></svg>"
+              }
+            },
+            {
+              "explain": "Area.",
+              "work": "\\(\\dfrac{1}{2}(4)\\dfrac{6\\pi}{5}=7.540\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "15.080 forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the sector",
+              "note": "\\(\\frac12rl\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.942 units\\(^2\\)",
+            "6.472 units\\(^2\\)",
+            "7.540 units\\(^2\\)",
+            "15.080 units\\(^2\\)"
+          ],
+          "answer": 2
         }
       ]
     },
