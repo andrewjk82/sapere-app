@@ -5644,6 +5644,131 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "tgs2020-adv-q33",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The Bay of Fundy in Canada has the largest tides in the world. The difference between low and high water levels is 15 metres. At a particular point, the depth of water, \\(y\\), in metres is given as a function of time, \\(t\\), in hours since midnight by \\(y=k\\cos\\left(a(t-b)\\right)+c\\), where \\(k\\), \\(a\\), \\(b\\) and \\(c\\) are constants.",
+          "parts": [
+            {
+              "id": "tgs2020-adv-q33a",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(a) Low tide at the Bay of Fundy results in a depth of 1.5 metres of water. High tide was first noted at 4 am, and the time difference between subsequent high tides is 12 hours. With the aid of a diagram, write the equation of \\(y\\) to model the Bay of Fundy tides.",
+              "hint": "Find amplitude, centre line, period and the time of the first maximum.",
+              "steps": [
+                {
+                  "explain": "Amplitude.",
+                  "work": "\\(k=\\dfrac{15}{2}=7.5\\)"
+                },
+                {
+                  "explain": "Centre line.",
+                  "work": "\\(c=1.5+7.5=9\\)"
+                },
+                {
+                  "explain": "Period 12 hours.",
+                  "work": "\\(a=\\dfrac{2\\pi}{12}=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "First high tide at 4 am.",
+                  "work": "\\(b=4\\)"
+                },
+                {
+                  "explain": "Diagram and equation.",
+                  "work": "\\(y=7.5\\cos\\left(\\dfrac{\\pi}{6}(t-4)\\right)+9\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 258\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"230.0\" x2=\"440.4\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"446.0,230.0 439.0,232.8 439.0,227.2\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"230.0\" x2=\"50.0\" y2=\"12.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,6.8 52.8,13.8 47.2,13.8\" fill=\"#1e293b\"/><text x=\"455.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"12.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"138.0\" y1=\"226.0\" x2=\"138.0\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"270.0\" y1=\"226.0\" x2=\"270.0\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"402.0\" y1=\"226.0\" x2=\"402.0\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"46.0\" y1=\"212.0\" x2=\"54.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text><line x1=\"46.0\" y1=\"122.0\" x2=\"54.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"46.0\" y1=\"32.0\" x2=\"54.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16.5</text><line x1=\"50.0\" y1=\"122.0\" x2=\"432.8\" y2=\"122.0\" stroke=\"#7c3aed\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polyline points=\"138.0,32.0 138.9,32.0 139.8,32.1 140.6,32.2 141.5,32.3 142.4,32.5 143.3,32.7 144.2,33.0 145.0,33.3 145.9,33.6 146.8,34.0 147.7,34.4 148.6,34.8 149.4,35.3 150.3,35.8 151.2,36.4 152.1,37.0 153.0,37.6 153.8,38.3 154.7,39.0 155.6,39.8 156.5,40.6 157.4,41.4 158.2,42.2 159.1,43.1 160.0,44.1 160.9,45.0 161.8,46.0 162.6,47.0 163.5,48.1 164.4,49.2 165.3,50.3 166.2,51.5 167.0,52.7 167.9,53.9 168.8,55.1 169.7,56.4 170.6,57.7 171.4,59.0 172.3,60.4 173.2,61.8 174.1,63.2 175.0,64.6 175.8,66.1 176.7,67.6 177.6,69.1 178.5,70.6 179.4,72.2 180.2,73.8 181.1,75.4 182.0,77.0 182.9,78.6 183.8,80.3 184.6,82.0 185.5,83.7 186.4,85.4 187.3,87.1 188.2,88.9 189.0,90.6 189.9,92.4 190.8,94.2 191.7,96.0 192.6,97.8 193.4,99.6 194.3,101.4 195.2,103.3 196.1,105.1 197.0,107.0 197.8,108.9 198.7,110.7 199.6,112.6 200.5,114.5 201.4,116.3 202.2,118.2 203.1,120.1 204.0,122.0 204.9,123.9 205.8,125.8 206.6,127.7 207.5,129.5 208.4,131.4 209.3,133.3 210.2,135.1 211.0,137.0 211.9,138.9 212.8,140.7 213.7,142.6 214.6,144.4 215.4,146.2 216.3,148.0 217.2,149.8 218.1,151.6 219.0,153.4 219.8,155.1 220.7,156.9 221.6,158.6 222.5,160.3 223.4,162.0 224.2,163.7 225.1,165.4 226.0,167.0 226.9,168.6 227.8,170.2 228.6,171.8 229.5,173.4 230.4,174.9 231.3,176.4 232.2,177.9 233.0,179.4 233.9,180.8 234.8,182.2 235.7,183.6 236.6,185.0 237.4,186.3 238.3,187.6 239.2,188.9 240.1,190.1 241.0,191.3 241.8,192.5 242.7,193.7 243.6,194.8 244.5,195.9 245.4,197.0 246.2,198.0 247.1,199.0 248.0,199.9 248.9,200.9 249.8,201.8 250.6,202.6 251.5,203.4 252.4,204.2 253.3,205.0 254.2,205.7 255.0,206.4 255.9,207.0 256.8,207.6 257.7,208.2 258.6,208.7 259.4,209.2 260.3,209.6 261.2,210.0 262.1,210.4 263.0,210.7 263.8,211.0 264.7,211.3 265.6,211.5 266.5,211.7 267.4,211.8 268.2,211.9 269.1,212.0 270.0,212.0 270.9,212.0 271.8,211.9 272.6,211.8 273.5,211.7 274.4,211.5 275.3,211.3 276.2,211.0 277.0,210.7 277.9,210.4 278.8,210.0 279.7,209.6 280.6,209.2 281.4,208.7 282.3,208.2 283.2,207.6 284.1,207.0 285.0,206.4 285.8,205.7 286.7,205.0 287.6,204.2 288.5,203.4 289.4,202.6 290.2,201.8 291.1,200.9 292.0,199.9 292.9,199.0 293.8,198.0 294.6,197.0 295.5,195.9 296.4,194.8 297.3,193.7 298.2,192.5 299.0,191.3 299.9,190.1 300.8,188.9 301.7,187.6 302.6,186.3 303.4,185.0 304.3,183.6 305.2,182.2 306.1,180.8 307.0,179.4 307.8,177.9 308.7,176.4 309.6,174.9 310.5,173.4 311.4,171.8 312.2,170.2 313.1,168.6 314.0,167.0 314.9,165.4 315.8,163.7 316.6,162.0 317.5,160.3 318.4,158.6 319.3,156.9 320.2,155.1 321.0,153.4 321.9,151.6 322.8,149.8 323.7,148.0 324.6,146.2 325.4,144.4 326.3,142.6 327.2,140.7 328.1,138.9 329.0,137.0 329.8,135.1 330.7,133.3 331.6,131.4 332.5,129.5 333.4,127.7 334.2,125.8 335.1,123.9 336.0,122.0 336.9,120.1 337.8,118.2 338.6,116.3 339.5,114.5 340.4,112.6 341.3,110.7 342.2,108.9 343.0,107.0 343.9,105.1 344.8,103.3 345.7,101.4 346.6,99.6 347.4,97.8 348.3,96.0 349.2,94.2 350.1,92.4 351.0,90.6 351.8,88.9 352.7,87.1 353.6,85.4 354.5,83.7 355.4,82.0 356.2,80.3 357.1,78.6 358.0,77.0 358.9,75.4 359.8,73.8 360.6,72.2 361.5,70.6 362.4,69.1 363.3,67.6 364.2,66.1 365.0,64.6 365.9,63.2 366.8,61.8 367.7,60.4 368.6,59.0 369.4,57.7 370.3,56.4 371.2,55.1 372.1,53.9 373.0,52.7 373.8,51.5 374.7,50.3 375.6,49.2 376.5,48.1 377.4,47.0 378.2,46.0 379.1,45.0 380.0,44.1 380.9,43.1 381.8,42.2 382.6,41.4 383.5,40.6 384.4,39.8 385.3,39.0 386.2,38.3 387.0,37.6 387.9,37.0 388.8,36.4 389.7,35.8 390.6,35.3 391.4,34.8 392.3,34.4 393.2,34.0 394.1,33.6 395.0,33.3 395.8,33.0 396.7,32.7 397.6,32.5 398.5,32.3 399.4,32.2 400.2,32.1 401.1,32.0 402.0,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138.0\" cy=\"32.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"402.0\" cy=\"32.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"270.0\" cy=\"212.0\" r=\"4.5\" fill=\"#16a34a\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B uses the full range; C has period 24; D shifts the wrong way."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "High tide was first noted at 4 am",
+                  "note": "A cosine starts at a maximum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "33a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=7.5\\cos\\left(\\dfrac{\\pi}{6}(t-4)\\right)+9\\)",
+                "\\(y=15\\cos\\left(\\dfrac{\\pi}{6}(t-4)\\right)+1.5\\)",
+                "\\(y=7.5\\cos\\left(\\dfrac{\\pi}{12}(t-4)\\right)+9\\)",
+                "\\(y=7.5\\cos\\left(\\dfrac{\\pi}{6}(t+4)\\right)+9\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q33b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) What is the depth of the water 2 hours after high tide?",
+              "hint": "Substitute \\(t=6\\).",
+              "steps": [
+                {
+                  "explain": "2 hours after 4 am.",
+                  "work": "\\(t=6\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(y=7.5\\cos\\dfrac{\\pi}{3}+9\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(y=7.5\\times\\dfrac{1}{2}+9=12.75\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 258\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"230.0\" x2=\"440.4\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"446.0,230.0 439.0,232.8 439.0,227.2\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"230.0\" x2=\"50.0\" y2=\"12.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,6.8 52.8,13.8 47.2,13.8\" fill=\"#1e293b\"/><text x=\"455.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"12.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"138.0\" y1=\"226.0\" x2=\"138.0\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"270.0\" y1=\"226.0\" x2=\"270.0\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"402.0\" y1=\"226.0\" x2=\"402.0\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><line x1=\"46.0\" y1=\"212.0\" x2=\"54.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text><line x1=\"46.0\" y1=\"122.0\" x2=\"54.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"46.0\" y1=\"32.0\" x2=\"54.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16.5</text><line x1=\"50.0\" y1=\"122.0\" x2=\"432.8\" y2=\"122.0\" stroke=\"#7c3aed\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polyline points=\"138.0,32.0 138.9,32.0 139.8,32.1 140.6,32.2 141.5,32.3 142.4,32.5 143.3,32.7 144.2,33.0 145.0,33.3 145.9,33.6 146.8,34.0 147.7,34.4 148.6,34.8 149.4,35.3 150.3,35.8 151.2,36.4 152.1,37.0 153.0,37.6 153.8,38.3 154.7,39.0 155.6,39.8 156.5,40.6 157.4,41.4 158.2,42.2 159.1,43.1 160.0,44.1 160.9,45.0 161.8,46.0 162.6,47.0 163.5,48.1 164.4,49.2 165.3,50.3 166.2,51.5 167.0,52.7 167.9,53.9 168.8,55.1 169.7,56.4 170.6,57.7 171.4,59.0 172.3,60.4 173.2,61.8 174.1,63.2 175.0,64.6 175.8,66.1 176.7,67.6 177.6,69.1 178.5,70.6 179.4,72.2 180.2,73.8 181.1,75.4 182.0,77.0 182.9,78.6 183.8,80.3 184.6,82.0 185.5,83.7 186.4,85.4 187.3,87.1 188.2,88.9 189.0,90.6 189.9,92.4 190.8,94.2 191.7,96.0 192.6,97.8 193.4,99.6 194.3,101.4 195.2,103.3 196.1,105.1 197.0,107.0 197.8,108.9 198.7,110.7 199.6,112.6 200.5,114.5 201.4,116.3 202.2,118.2 203.1,120.1 204.0,122.0 204.9,123.9 205.8,125.8 206.6,127.7 207.5,129.5 208.4,131.4 209.3,133.3 210.2,135.1 211.0,137.0 211.9,138.9 212.8,140.7 213.7,142.6 214.6,144.4 215.4,146.2 216.3,148.0 217.2,149.8 218.1,151.6 219.0,153.4 219.8,155.1 220.7,156.9 221.6,158.6 222.5,160.3 223.4,162.0 224.2,163.7 225.1,165.4 226.0,167.0 226.9,168.6 227.8,170.2 228.6,171.8 229.5,173.4 230.4,174.9 231.3,176.4 232.2,177.9 233.0,179.4 233.9,180.8 234.8,182.2 235.7,183.6 236.6,185.0 237.4,186.3 238.3,187.6 239.2,188.9 240.1,190.1 241.0,191.3 241.8,192.5 242.7,193.7 243.6,194.8 244.5,195.9 245.4,197.0 246.2,198.0 247.1,199.0 248.0,199.9 248.9,200.9 249.8,201.8 250.6,202.6 251.5,203.4 252.4,204.2 253.3,205.0 254.2,205.7 255.0,206.4 255.9,207.0 256.8,207.6 257.7,208.2 258.6,208.7 259.4,209.2 260.3,209.6 261.2,210.0 262.1,210.4 263.0,210.7 263.8,211.0 264.7,211.3 265.6,211.5 266.5,211.7 267.4,211.8 268.2,211.9 269.1,212.0 270.0,212.0 270.9,212.0 271.8,211.9 272.6,211.8 273.5,211.7 274.4,211.5 275.3,211.3 276.2,211.0 277.0,210.7 277.9,210.4 278.8,210.0 279.7,209.6 280.6,209.2 281.4,208.7 282.3,208.2 283.2,207.6 284.1,207.0 285.0,206.4 285.8,205.7 286.7,205.0 287.6,204.2 288.5,203.4 289.4,202.6 290.2,201.8 291.1,200.9 292.0,199.9 292.9,199.0 293.8,198.0 294.6,197.0 295.5,195.9 296.4,194.8 297.3,193.7 298.2,192.5 299.0,191.3 299.9,190.1 300.8,188.9 301.7,187.6 302.6,186.3 303.4,185.0 304.3,183.6 305.2,182.2 306.1,180.8 307.0,179.4 307.8,177.9 308.7,176.4 309.6,174.9 310.5,173.4 311.4,171.8 312.2,170.2 313.1,168.6 314.0,167.0 314.9,165.4 315.8,163.7 316.6,162.0 317.5,160.3 318.4,158.6 319.3,156.9 320.2,155.1 321.0,153.4 321.9,151.6 322.8,149.8 323.7,148.0 324.6,146.2 325.4,144.4 326.3,142.6 327.2,140.7 328.1,138.9 329.0,137.0 329.8,135.1 330.7,133.3 331.6,131.4 332.5,129.5 333.4,127.7 334.2,125.8 335.1,123.9 336.0,122.0 336.9,120.1 337.8,118.2 338.6,116.3 339.5,114.5 340.4,112.6 341.3,110.7 342.2,108.9 343.0,107.0 343.9,105.1 344.8,103.3 345.7,101.4 346.6,99.6 347.4,97.8 348.3,96.0 349.2,94.2 350.1,92.4 351.0,90.6 351.8,88.9 352.7,87.1 353.6,85.4 354.5,83.7 355.4,82.0 356.2,80.3 357.1,78.6 358.0,77.0 358.9,75.4 359.8,73.8 360.6,72.2 361.5,70.6 362.4,69.1 363.3,67.6 364.2,66.1 365.0,64.6 365.9,63.2 366.8,61.8 367.7,60.4 368.6,59.0 369.4,57.7 370.3,56.4 371.2,55.1 372.1,53.9 373.0,52.7 373.8,51.5 374.7,50.3 375.6,49.2 376.5,48.1 377.4,47.0 378.2,46.0 379.1,45.0 380.0,44.1 380.9,43.1 381.8,42.2 382.6,41.4 383.5,40.6 384.4,39.8 385.3,39.0 386.2,38.3 387.0,37.6 387.9,37.0 388.8,36.4 389.7,35.8 390.6,35.3 391.4,34.8 392.3,34.4 393.2,34.0 394.1,33.6 395.0,33.3 395.8,33.0 396.7,32.7 397.6,32.5 398.5,32.3 399.4,32.2 400.2,32.1 401.1,32.0 402.0,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138.0\" cy=\"32.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"402.0\" cy=\"32.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"270.0\" cy=\"212.0\" r=\"4.5\" fill=\"#16a34a\"/><line x1=\"182.0\" y1=\"230.0\" x2=\"182.0\" y2=\"77.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"182.0\" cy=\"77.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"224.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(6, 12.75)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "5.25 is 2 hours after low tide; 9 is 3 hours after."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "2 hours after high tide",
+                  "note": "\\(t=6\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "33b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(12.75\\) m",
+                "\\(5.25\\) m",
+                "\\(9\\) m",
+                "\\(15.5\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13248,6 +13373,53 @@
             "\\(\\sec^27x\\)",
             "\\(7\\tan7x\\sec7x\\)",
             "\\(\\dfrac{1}{7}\\sec^27x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q20c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the derivatives of the following expressions:\n(c) \\(\\dfrac{3x}{\\sin x}\\)",
+          "hint": "Use the quotient rule.",
+          "steps": [
+            {
+              "explain": "Let \\(u=3x\\), \\(v=\\sin x\\).",
+              "work": "\\(u'=3,\\qquad v'=\\cos x\\)"
+            },
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{u'v-uv'}{v^2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{3\\sin x-3x\\cos x}{\\sin^2x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the order reversed; C divides derivatives; D uses a plus."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivatives",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "20c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3\\sin x-3x\\cos x}{\\sin^2x}\\)",
+            "\\(\\dfrac{3x\\cos x-3\\sin x}{\\sin^2x}\\)",
+            "\\(\\dfrac{3}{\\cos x}\\)",
+            "\\(\\dfrac{3\\sin x+3x\\cos x}{\\sin^2x}\\)"
           ],
           "answer": 0
         }
@@ -21245,6 +21417,57 @@
             "\\(\\dfrac{\\pi}{3}-\\dfrac{1}{2\\sqrt{3}}\\)",
             "\\(\\dfrac{\\pi}{3}-2\\sqrt{3}\\)",
             "\\(\\dfrac{\\pi}{3}+\\dfrac{2}{\\sqrt{3}}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q27b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate the following integrals. Give all answers in exact values.\n(b) \\(\\displaystyle\\int_{\\frac{\\pi}{2}}^{\\pi}\\sin2x\\,dx\\)",
+          "hint": "The primitive of \\(\\sin2x\\) has a factor of one half.",
+          "steps": [
+            {
+              "explain": "Primitive.",
+              "work": "\\(\\left[-\\dfrac{1}{2}\\cos2x\\right]_{\\frac{\\pi}{2}}^{\\pi}\\)"
+            },
+            {
+              "explain": "Upper.",
+              "work": "\\(-\\dfrac{1}{2}\\cos2\\pi=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Lower.",
+              "work": "\\(-\\dfrac{1}{2}\\cos\\pi=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(-\\dfrac{1}{2}-\\dfrac{1}{2}=-1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B subtracts the wrong way; C misses the sign; D forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact values",
+              "note": "No decimals."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "27b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-1\\)",
+            "\\(1\\)",
+            "\\(0\\)",
+            "\\(-2\\)"
           ],
           "answer": 0
         }

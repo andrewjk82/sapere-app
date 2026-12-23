@@ -17044,6 +17044,53 @@
             "Domain: \\([-3,3]\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "tgs2020-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which interval below shows the domain of the function \\(y=\\dfrac{1}{\\sqrt{x+2}}\\) ?",
+          "hint": "The square root is in the denominator.",
+          "steps": [
+            {
+              "explain": "The inside must be positive, not zero.",
+              "work": "\\(x+2>0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x>-2\\)"
+            },
+            {
+              "explain": "Interval.",
+              "work": "\\((-2,\\infty)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A includes values with no square root; C and D include \\(-2\\), which divides by zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Allowed \\(x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\infty,\\infty)\\)",
+            "\\((-2,\\infty)\\)",
+            "\\([-2,\\infty]\\)",
+            "\\([-2,\\infty)\\)"
+          ],
+          "answer": 1
         }
       ]
     },

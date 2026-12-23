@@ -13305,6 +13305,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "tgs2020-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the common difference \\(d\\) of the arithmetic series \\(\\ln8+\\ln16+\\ln32+\\dots\\)?",
+          "hint": "Write each term as a multiple of the same logarithm.",
+          "steps": [
+            {
+              "explain": "Each number is a power of 2.",
+              "work": "\\(\\ln2^3,\\ \\ln2^4,\\ \\ln2^5\\)"
+            },
+            {
+              "explain": "Power law.",
+              "work": "\\(3\\ln2,\\ 4\\ln2,\\ 5\\ln2\\)"
+            },
+            {
+              "explain": "Difference.",
+              "work": "\\(d=\\ln2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1 and 2 ignore the logarithm; ln 8 is the first term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "common difference",
+              "note": "\\(T_2-T_1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(\\ln2\\)",
+            "\\(\\ln8\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -47758,6 +47805,95 @@
             "school": "Roseville College",
             "number": "Q10"
           }
+        },
+        {
+          "id": "tgs2020-adv-q32a",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Consider the geometric series \\(1+\\left(2\\sqrt3-3\\right)+\\left(2\\sqrt3-3\\right)^2+\\cdots\\)\n(a) Show that this series has a limiting sum.",
+          "hint": "Find the common ratio and compare its size with 1.",
+          "steps": [
+            {
+              "explain": "Common ratio.",
+              "work": "\\(r=2\\sqrt3-3\\)"
+            },
+            {
+              "explain": "Approximate.",
+              "work": "\\(r\\approx0.464\\)"
+            },
+            {
+              "explain": "Condition.",
+              "work": "\\(|r|<1\\)"
+            },
+            {
+              "explain": "So the limiting sum exists.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(|r|<1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "32a",
+            "origin": "teacher"
+          },
+          "answer": "\\(r=2\\sqrt3-3\\approx0.464\\), and \\(|r|<1\\), so a limiting sum exists.",
+          "manual": true
+        },
+        {
+          "id": "tgs2020-adv-q32b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the geometric series \\(1+\\left(2\\sqrt3-3\\right)+\\left(2\\sqrt3-3\\right)^2+\\cdots\\)\n(b) Find the exact value of the limiting sum. Express your answer with a rational denominator.",
+          "hint": "Use a over 1 minus r, then the conjugate.",
+          "steps": [
+            {
+              "explain": "Formula.",
+              "work": "\\(S=\\dfrac{1}{1-(2\\sqrt3-3)}=\\dfrac{1}{4-2\\sqrt3}\\)"
+            },
+            {
+              "explain": "Multiply by the conjugate.",
+              "work": "\\(\\dfrac{4+2\\sqrt3}{16-12}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{2+\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the sign wrong; C is the denominator; D adds the squares."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "32b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2+\\sqrt3}{2}\\)",
+            "\\(\\dfrac{2-\\sqrt3}{2}\\)",
+            "\\(4-2\\sqrt3\\)",
+            "\\(\\dfrac{4+2\\sqrt3}{28}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

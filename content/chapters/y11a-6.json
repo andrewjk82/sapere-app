@@ -22162,6 +22162,57 @@
           },
           "answer": "\\(\\dfrac{\\cos\\theta}{1+\\sin\\theta}+\\dfrac{\\sin\\theta}{\\cos\\theta}=\\dfrac{\\cos^2\\theta+\\sin\\theta+\\sin^2\\theta}{(1+\\sin\\theta)\\cos\\theta}=\\dfrac{1}{\\cos\\theta}=\\sec\\theta\\)",
           "manual": true
+        },
+        {
+          "id": "tgs2020-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equivalent to \\(\\tan\\theta+\\cot\\theta\\)?",
+          "hint": "Write both terms with sine and cosine.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac{\\sin\\theta}{\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{\\sin^2\\theta+\\cos^2\\theta}{\\sin\\theta\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Pythagorean identity.",
+              "work": "\\(\\dfrac{1}{\\sin\\theta\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Reciprocals.",
+              "work": "\\(\\sec\\theta\\operatorname{cosec}\\theta\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A adds reciprocals separately; C and D are not true for general angles."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Simplify."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\operatorname{cosec}\\theta+\\sec\\theta\\)",
+            "\\(\\sec\\theta\\operatorname{cosec}\\theta\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -40939,6 +40990,137 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "20",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "tgs2020-adv-q23",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A control tower spots Ship A 100 km away at a bearing of \\(285^\\circ\\)T and Ship B 46 km away at a bearing of \\(073^\\circ\\)T. Ship B calls for Ship A to send a rescue team.",
+          "parts": [
+            {
+              "id": "tgs2020-adv-q23a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) How far will the rescue team need to travel from Ship A to reach Ship B?\nGive your answer correct to the nearest kilometre.",
+              "hint": "Find the angle between the two bearings.",
+              "steps": [
+                {
+                  "explain": "Angle at the tower.",
+                  "work": "\\((360^\\circ-285^\\circ)+73^\\circ=148^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"215.0\" x2=\"35.8\" y2=\"171.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"35.8\" y1=\"171.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"200.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,115.0 202.8,122.0 197.2,122.0\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"35.8\" y1=\"171.0\" x2=\"35.8\" y2=\"101.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.8,96.0 38.6,103.0 33.0,103.0\" fill=\"#1e293b\"/><text x=\"35.8\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"174.9,208.3 175.4,206.7 176.0,205.1 176.7,203.6 177.4,202.1 178.3,200.6 179.3,199.3 180.3,198.0 181.5,196.7 182.7,195.6 184.0,194.5 185.3,193.5 186.8,192.6 188.2,191.8 189.8,191.1 191.3,190.5 192.9,190.0 194.5,189.6 196.2,189.3 197.9,189.1 199.5,189.0 201.2,189.0 202.9,189.2 204.6,189.4 206.2,189.8 207.8,190.2 209.4,190.8 210.9,191.4 212.4,192.2 213.9,193.0 215.3,194.0 216.6,195.0 217.9,196.1 219.0,197.3 220.1,198.6 221.2,199.9 222.1,201.3 222.9,202.8 223.7,204.3 224.3,205.8 224.9,207.4\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">148°</text><text x=\"113.9\" y=\"211.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 km</text><text x=\"259.4\" y=\"217.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">46 km</text><text x=\"22.8\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"287.8\" y=\"196.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"233.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Tower</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Cosine rule.",
+                  "work": "\\(c^2=100^2+46^2-2\\times100\\times46\\cos148^\\circ\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(c^2\\approx19\\,918\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(c\\approx141\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"215.0\" x2=\"35.8\" y2=\"171.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"35.8\" y1=\"171.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"200.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,115.0 202.8,122.0 197.2,122.0\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"35.8\" y1=\"171.0\" x2=\"35.8\" y2=\"101.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.8,96.0 38.6,103.0 33.0,103.0\" fill=\"#1e293b\"/><text x=\"35.8\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"174.9,208.3 175.4,206.7 176.0,205.1 176.7,203.6 177.4,202.1 178.3,200.6 179.3,199.3 180.3,198.0 181.5,196.7 182.7,195.6 184.0,194.5 185.3,193.5 186.8,192.6 188.2,191.8 189.8,191.1 191.3,190.5 192.9,190.0 194.5,189.6 196.2,189.3 197.9,189.1 199.5,189.0 201.2,189.0 202.9,189.2 204.6,189.4 206.2,189.8 207.8,190.2 209.4,190.8 210.9,191.4 212.4,192.2 213.9,193.0 215.3,194.0 216.6,195.0 217.9,196.1 219.0,197.3 220.1,198.6 221.2,199.9 222.1,201.3 222.9,202.8 223.7,204.3 224.3,205.8 224.9,207.4\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">148°</text><text x=\"113.9\" y=\"211.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 km</text><text x=\"259.4\" y=\"217.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">46 km</text><text x=\"22.8\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"287.8\" y=\"196.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"233.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Tower</text><text x=\"125.3\" y=\"169.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">141 km</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "110 assumes a right angle; 62 uses 32 degrees; 146 adds the sides."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "How far",
+                  "note": "Cosine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(141\\) km",
+                "\\(110\\) km",
+                "\\(62\\) km",
+                "\\(146\\) km"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q23b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) At what bearing will the rescue team from Ship A need to travel to reach Ship B? Round your answer to the nearest minute.",
+              "hint": "Find the angle at A with the sine rule, then use the back bearing.",
+              "steps": [
+                {
+                  "explain": "Sine rule.",
+                  "work": "\\(\\dfrac{\\sin A}{46}=\\dfrac{\\sin148^\\circ}{141.13}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"215.0\" x2=\"35.8\" y2=\"171.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"35.8\" y1=\"171.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"200.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,115.0 202.8,122.0 197.2,122.0\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"35.8\" y1=\"171.0\" x2=\"35.8\" y2=\"101.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.8,96.0 38.6,103.0 33.0,103.0\" fill=\"#1e293b\"/><text x=\"35.8\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"174.9,208.3 175.4,206.7 176.0,205.1 176.7,203.6 177.4,202.1 178.3,200.6 179.3,199.3 180.3,198.0 181.5,196.7 182.7,195.6 184.0,194.5 185.3,193.5 186.8,192.6 188.2,191.8 189.8,191.1 191.3,190.5 192.9,190.0 194.5,189.6 196.2,189.3 197.9,189.1 199.5,189.0 201.2,189.0 202.9,189.2 204.6,189.4 206.2,189.8 207.8,190.2 209.4,190.8 210.9,191.4 212.4,192.2 213.9,193.0 215.3,194.0 216.6,195.0 217.9,196.1 219.0,197.3 220.1,198.6 221.2,199.9 222.1,201.3 222.9,202.8 223.7,204.3 224.3,205.8 224.9,207.4\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">148°</text><text x=\"113.9\" y=\"211.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 km</text><text x=\"259.4\" y=\"217.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">46 km</text><text x=\"22.8\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"287.8\" y=\"196.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"233.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Tower</text><text x=\"125.3\" y=\"169.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">141 km</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Angle at A.",
+                  "work": "\\(A\\approx9^\\circ57'\\)"
+                },
+                {
+                  "explain": "Bearing of the tower from A is the back bearing of 285.",
+                  "work": "\\(285^\\circ-180^\\circ=105^\\circ\\)"
+                },
+                {
+                  "explain": "Ship B is anticlockwise from the tower direction.",
+                  "work": "\\(105^\\circ-9^\\circ57'=095^\\circ03'\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"215.0\" x2=\"35.8\" y2=\"171.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"35.8\" y1=\"171.0\" x2=\"274.8\" y2=\"192.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"200.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,115.0 202.8,122.0 197.2,122.0\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"35.8\" y1=\"171.0\" x2=\"35.8\" y2=\"101.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.8,96.0 38.6,103.0 33.0,103.0\" fill=\"#1e293b\"/><text x=\"35.8\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"174.9,208.3 175.4,206.7 176.0,205.1 176.7,203.6 177.4,202.1 178.3,200.6 179.3,199.3 180.3,198.0 181.5,196.7 182.7,195.6 184.0,194.5 185.3,193.5 186.8,192.6 188.2,191.8 189.8,191.1 191.3,190.5 192.9,190.0 194.5,189.6 196.2,189.3 197.9,189.1 199.5,189.0 201.2,189.0 202.9,189.2 204.6,189.4 206.2,189.8 207.8,190.2 209.4,190.8 210.9,191.4 212.4,192.2 213.9,193.0 215.3,194.0 216.6,195.0 217.9,196.1 219.0,197.3 220.1,198.6 221.2,199.9 222.1,201.3 222.9,202.8 223.7,204.3 224.3,205.8 224.9,207.4\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"217.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">148°</text><text x=\"113.9\" y=\"211.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 km</text><text x=\"259.4\" y=\"217.6\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">46 km</text><text x=\"22.8\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"287.8\" y=\"196.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"200.0\" y=\"233.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Tower</text><text x=\"125.3\" y=\"169.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">141 km</text><polyline points=\"35.8,141.0 37.0,141.0 38.3,141.1 39.5,141.2 40.7,141.4 42.0,141.6 43.2,141.9 44.4,142.3 45.6,142.6 46.7,143.1 47.9,143.5 49.0,144.1 50.1,144.6 51.2,145.3 52.2,145.9 53.3,146.6 54.3,147.4 55.2,148.2 56.2,149.0 57.1,149.8 57.9,150.7 58.7,151.7 59.5,152.6 60.3,153.6 61.0,154.7 61.6,155.7 62.2,156.8 62.8,157.9 63.3,159.1 63.8,160.2 64.2,161.4 64.6,162.6 64.9,163.8 65.2,165.0 65.4,166.2 65.6,167.4 65.7,168.7 65.8,169.9 65.8,171.2 65.8,172.4 65.7,173.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"75.8\" y=\"141.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">95°03′</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "084 subtracts from 095 the wrong way; 114 adds the angle; 105 points at the tower."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "bearing",
+                  "note": "Clockwise from north."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(095^\\circ03'\\)",
+                "\\(084^\\circ57'\\)",
+                "\\(114^\\circ57'\\)",
+                "\\(105^\\circ00'\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "23",
             "origin": "teacher"
           }
         }

@@ -9102,6 +9102,53 @@
             "origin": "teacher",
             "part": "a(iii)"
           }
+        },
+        {
+          "id": "tgs2020-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(m(k)=k^2\\), simplify the expression for \\(m(k+1)-m(k)\\).",
+          "hint": "Replace k with k + 1 and expand.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\((k+1)^2-k^2\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(k^2+2k+1-k^2\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2k+1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1 assumes the function is linear; C loses the 1; D adds."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "simplify",
+              "note": "Expand first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2k+1\\)",
+            "\\(1\\)",
+            "\\(2k\\)",
+            "\\(2k^2+2k+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },

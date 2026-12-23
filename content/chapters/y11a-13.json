@@ -2328,6 +2328,118 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "tgs2020-adv-q14",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The pareto chart below summarises the data collected by an airport, identifying popular destinations for travellers.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 256\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"62.0\" y1=\"230.0\" x2=\"376.0\" y2=\"230.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"62.0\" y1=\"210.0\" x2=\"376.0\" y2=\"210.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"62.0\" y1=\"190.0\" x2=\"376.0\" y2=\"190.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"62.0\" y1=\"170.0\" x2=\"376.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"62.0\" y1=\"150.0\" x2=\"376.0\" y2=\"150.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"62.0\" y1=\"130.0\" x2=\"376.0\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"62.0\" y1=\"110.0\" x2=\"376.0\" y2=\"110.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120</text><line x1=\"62.0\" y1=\"90.0\" x2=\"376.0\" y2=\"90.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><line x1=\"62.0\" y1=\"70.0\" x2=\"376.0\" y2=\"70.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">160</text><line x1=\"62.0\" y1=\"50.0\" x2=\"376.0\" y2=\"50.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180</text><line x1=\"62.0\" y1=\"30.0\" x2=\"376.0\" y2=\"30.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><text x=\"396.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"396.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"396.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><text x=\"396.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><text x=\"396.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><text x=\"396.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><text x=\"392.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">%</text><rect x=\"72\" y=\"46\" width=\"34\" height=\"184\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"89.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bali</text><rect x=\"134\" y=\"126\" width=\"34\" height=\"104\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"151.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Fiji</text><rect x=\"196\" y=\"130\" width=\"34\" height=\"100\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"213.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">New Zealand</text><rect x=\"258\" y=\"166\" width=\"34\" height=\"64\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"275.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">USA</text><rect x=\"320\" y=\"206\" width=\"34\" height=\"24\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"337.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Europe</text><polyline points=\"89.0,152.6 151.0,109.0 213.0,67.0 275.0,40.0 337.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89.0\" cy=\"152.6\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"151.0\" cy=\"109.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"213.0\" cy=\"67.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"275.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"337.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"62.0\" y1=\"230.0\" x2=\"376.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"230.0\" x2=\"62.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"230.0\" x2=\"376.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g transform=\"rotate(-90 14 130)\"><text x=\"14.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No. of Travellers</text></g></svg>"
+          },
+          "parts": [
+            {
+              "id": "tgs2020-adv-q14a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Using the chart, how many travellers were surveyed?",
+              "hint": "Add the heights of the columns.",
+              "steps": [
+                {
+                  "explain": "Read each column.",
+                  "work": "\\(184,\\ 104,\\ 100,\\ 64,\\ 24\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 256\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"62.0\" y1=\"230.0\" x2=\"376.0\" y2=\"230.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"62.0\" y1=\"210.0\" x2=\"376.0\" y2=\"210.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"62.0\" y1=\"190.0\" x2=\"376.0\" y2=\"190.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"62.0\" y1=\"170.0\" x2=\"376.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"62.0\" y1=\"150.0\" x2=\"376.0\" y2=\"150.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"62.0\" y1=\"130.0\" x2=\"376.0\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"62.0\" y1=\"110.0\" x2=\"376.0\" y2=\"110.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120</text><line x1=\"62.0\" y1=\"90.0\" x2=\"376.0\" y2=\"90.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><line x1=\"62.0\" y1=\"70.0\" x2=\"376.0\" y2=\"70.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">160</text><line x1=\"62.0\" y1=\"50.0\" x2=\"376.0\" y2=\"50.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180</text><line x1=\"62.0\" y1=\"30.0\" x2=\"376.0\" y2=\"30.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><text x=\"396.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"396.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"396.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><text x=\"396.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><text x=\"396.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><text x=\"396.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><text x=\"392.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">%</text><rect x=\"72\" y=\"46\" width=\"34\" height=\"184\" fill=\"#fde68a\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"89.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bali</text><text x=\"89.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">184</text><rect x=\"134\" y=\"126\" width=\"34\" height=\"104\" fill=\"#fde68a\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"151.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Fiji</text><text x=\"151.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104</text><rect x=\"196\" y=\"130\" width=\"34\" height=\"100\" fill=\"#fde68a\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"213.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">New Zealand</text><text x=\"213.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><rect x=\"258\" y=\"166\" width=\"34\" height=\"64\" fill=\"#fde68a\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"275.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">USA</text><text x=\"275.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64</text><rect x=\"320\" y=\"206\" width=\"34\" height=\"24\" fill=\"#fde68a\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"337.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Europe</text><text x=\"337.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><polyline points=\"89.0,152.6 151.0,109.0 213.0,67.0 275.0,40.0 337.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89.0\" cy=\"152.6\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"151.0\" cy=\"109.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"213.0\" cy=\"67.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"275.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"337.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"62.0\" y1=\"230.0\" x2=\"376.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"230.0\" x2=\"62.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"230.0\" x2=\"376.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g transform=\"rotate(-90 14 130)\"><text x=\"14.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No. of Travellers</text></g></svg>"
+                  }
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(184+104+100+64+24=476\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "200 is the top of the scale; 100 is the percentage scale; 452 leaves out Europe."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "how many travellers",
+                  "note": "Sum of columns."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "14a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(476\\)",
+                "\\(200\\)",
+                "\\(100\\)",
+                "\\(452\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q14b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) What percentage difference is there between the number of travellers to Fiji compared to America?",
+              "hint": "Compare each destination as a percentage of all travellers.",
+              "steps": [
+                {
+                  "explain": "Read the two columns.",
+                  "work": "\\(\\text{Fiji }104,\\qquad\\text{USA }64\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 256\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"62.0\" y1=\"230.0\" x2=\"376.0\" y2=\"230.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"62.0\" y1=\"210.0\" x2=\"376.0\" y2=\"210.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"62.0\" y1=\"190.0\" x2=\"376.0\" y2=\"190.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"62.0\" y1=\"170.0\" x2=\"376.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"62.0\" y1=\"150.0\" x2=\"376.0\" y2=\"150.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"62.0\" y1=\"130.0\" x2=\"376.0\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"62.0\" y1=\"110.0\" x2=\"376.0\" y2=\"110.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120</text><line x1=\"62.0\" y1=\"90.0\" x2=\"376.0\" y2=\"90.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><line x1=\"62.0\" y1=\"70.0\" x2=\"376.0\" y2=\"70.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">160</text><line x1=\"62.0\" y1=\"50.0\" x2=\"376.0\" y2=\"50.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180</text><line x1=\"62.0\" y1=\"30.0\" x2=\"376.0\" y2=\"30.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><text x=\"396.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"396.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"396.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><text x=\"396.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><text x=\"396.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><text x=\"396.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><text x=\"392.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">%</text><rect x=\"72\" y=\"46\" width=\"34\" height=\"184\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"89.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Bali</text><rect x=\"134\" y=\"126\" width=\"34\" height=\"104\" fill=\"#f59e0b\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"151.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Fiji</text><text x=\"151.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104</text><rect x=\"196\" y=\"130\" width=\"34\" height=\"100\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"213.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">New Zealand</text><rect x=\"258\" y=\"166\" width=\"34\" height=\"64\" fill=\"#93c5fd\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"275.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">USA</text><text x=\"275.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64</text><rect x=\"320\" y=\"206\" width=\"34\" height=\"24\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"337.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Europe</text><polyline points=\"89.0,152.6 151.0,109.0 213.0,67.0 275.0,40.0 337.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89.0\" cy=\"152.6\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"151.0\" cy=\"109.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"213.0\" cy=\"67.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"275.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"337.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"62.0\" y1=\"230.0\" x2=\"376.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"230.0\" x2=\"62.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"230.0\" x2=\"376.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g transform=\"rotate(-90 14 130)\"><text x=\"14.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">No. of Travellers</text></g></svg>"
+                  }
+                },
+                {
+                  "explain": "Difference as a share of all travellers.",
+                  "work": "\\(\\dfrac{104-64}{476}\\times100\\approx8.4\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "40 is the number of people; 13.4 is the share of America; 21.8 is the share of Fiji."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "percentage difference",
+                  "note": "Out of the total."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "14b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(8.4\\%\\)",
+                "\\(40\\%\\)",
+                "\\(13.4\\%\\)",
+                "\\(21.8\\%\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6769,6 +6881,198 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "32",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "tgs2020-adv-q28",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Ten high school students have their height and the length of their left foot measured. The results are recorded in the table below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 504 72\" width=\"100%\" height=\"auto\" style=\"max-width:504px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"92\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"52.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Height (cm)</text><rect x=\"98\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"118.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><rect x=\"138\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"158.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">164</text><rect x=\"178\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"198.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">182</text><rect x=\"218\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"238.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">173</text><rect x=\"258\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"278.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">154</text><rect x=\"298\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"318.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">158</text><rect x=\"338\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"358.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">149</text><rect x=\"378\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"398.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">181</text><rect x=\"418\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"438.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">174</text><rect x=\"458\" y=\"6\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"478.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">177</text><rect x=\"6\" y=\"36\" width=\"92\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"52.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Foot (cm)</text><rect x=\"98\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"118.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><rect x=\"138\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"158.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><rect x=\"178\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"198.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">28</text><rect x=\"218\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"238.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><rect x=\"258\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"278.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">22</text><rect x=\"298\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"318.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">23</text><rect x=\"338\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"358.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><rect x=\"378\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"398.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><rect x=\"418\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"438.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">27</text><rect x=\"458\" y=\"36\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"478.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">27</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "tgs2020-adv-q28a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Using technology, calculate Pearson’s correlation coefficient for the data. Give your answer to 3 decimal places.",
+              "hint": "Use the statistics mode of your calculator.",
+              "steps": [
+                {
+                  "explain": "Enter the ten pairs.",
+                  "work": "\\((140,20),\\ (164,24),\\ \\ldots,\\ (177,27)\\)"
+                },
+                {
+                  "explain": "Read r.",
+                  "work": "\\(r\\approx0.935\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.874 is r squared; 0.196 is the gradient."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "correlation coefficient",
+                  "note": "\\(r\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "28a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.935\\)",
+                "\\(0.874\\)",
+                "\\(0.196\\)",
+                "\\(0.350\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q28b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Describe the strength of the association between height and the length of the left foot for these students.",
+              "hint": "Look at the size and sign of r.",
+              "steps": [
+                {
+                  "explain": "\\(r\\) is positive and close to 1.",
+                  "work": "\\(r\\approx0.935\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "A strong positive association."
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The foot length clearly increases with height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "strength",
+                  "note": "Size of \\(r\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "28b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Strong positive",
+                "Weak positive",
+                "Strong negative",
+                "No association"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q28c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Using technology, determine the equation of the least-squares regression line that allows left foot length to be predicted from height. Give all values correct to one decimal place.",
+              "hint": "Height is x and foot length is y.",
+              "steps": [
+                {
+                  "explain": "Regression values.",
+                  "work": "\\(B\\approx0.196,\\qquad A\\approx-7.298\\)"
+                },
+                {
+                  "explain": "Round to one decimal place.",
+                  "work": "\\(y=0.2x-7.3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B has the wrong sign; C predicts height from foot; D swaps the numbers."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "predicted from height",
+                  "note": "Height is \\(x\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "28c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=0.2x-7.3\\)",
+                "\\(y=0.2x+7.3\\)",
+                "\\(y=4.5x+53.6\\)",
+                "\\(y=7.3x-0.2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q28d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(d) Using the least-squares regression equation, estimate the height of a student with a left foot length of 25 cm.",
+              "hint": "Put 25 for y and solve for x.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(y=25\\).",
+                  "work": "\\(25=0.2x-7.3\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=\\dfrac{32.3}{0.2}=161.5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "88.5 subtracts 7.3; 125 ignores the intercept."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "foot length of 25 cm",
+                  "note": "\\(y=25\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "28d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(161.5\\) cm",
+                "\\(165.0\\) cm",
+                "\\(88.5\\) cm",
+                "\\(125.0\\) cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "28",
             "origin": "teacher"
           }
         }

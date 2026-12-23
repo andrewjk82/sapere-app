@@ -8146,6 +8146,57 @@
             "\\(2x\\ln(x^2+2)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) given that \\(y=\\log_e\\left(\\dfrac{2x+1}{3x-7}\\right)\\).",
+          "hint": "Use a log law before differentiating.",
+          "steps": [
+            {
+              "explain": "Log law.",
+              "work": "\\(y=\\ln(2x+1)-\\ln(3x-7)\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(\\dfrac{2}{2x+1}-\\dfrac{3}{3x-7}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{2(3x-7)-3(2x+1)}{(2x+1)(3x-7)}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{-17}{(2x+1)(3x-7)}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has a sign error; C is the reciprocal of the inside; D divides derivatives."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Split the log first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-17}{(2x+1)(3x-7)}\\)",
+            "\\(\\dfrac{-11}{(2x+1)(3x-7)}\\)",
+            "\\(\\dfrac{3x-7}{2x+1}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16529,6 +16580,53 @@
             "number": "38",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "tgs2020-adv-q27c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate the following integrals. Give all answers in exact values.\n(c) \\(\\displaystyle\\int_1^3\\dfrac{12}{4x-1}\\,dx\\)",
+          "hint": "Make the top the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(3\\int_1^3\\dfrac{4}{4x-1}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(3\\left[\\ln(4x-1)\\right]_1^3\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(3(\\ln11-\\ln3)=3\\ln\\dfrac{11}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets to divide by 4; C subtracts inside the log; D loses the 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact values",
+              "note": "Leave as logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "27c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\ln\\dfrac{11}{3}\\)",
+            "\\(12\\ln\\dfrac{11}{3}\\)",
+            "\\(3\\ln8\\)",
+            "\\(\\ln\\dfrac{11}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

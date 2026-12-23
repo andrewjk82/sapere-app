@@ -6897,6 +6897,64 @@
             "Maximum \\((0,0)\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q26",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the stationary points of \\(f(x)=x^3-6x^2+9x-4\\) and determine their nature.",
+          "hint": "Solve the derivative equal to zero.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(f'(x)=3x^2-12x+9\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(3(x-1)(x-3)=0\\)"
+            },
+            {
+              "explain": "Second derivative.",
+              "work": "\\(f''(x)=6x-12\\)"
+            },
+            {
+              "explain": "Test.",
+              "work": "\\(f''(1)=-6<0,\\qquad f''(3)=6>0\\)"
+            },
+            {
+              "explain": "Heights.",
+              "work": "\\(f(1)=0,\\qquad f(3)=-4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 225\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"36.0\" y1=\"90.0\" x2=\"330.4\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"336.0,90.0 329.0,92.8 329.0,87.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"29.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,24.0 62.8,31.0 57.2,31.0\" fill=\"#1e293b\"/><text x=\"344.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"63.0,168.4 63.8,165.9 64.7,163.4 65.5,161.0 66.3,158.6 67.2,156.2 68.0,153.9 68.8,151.7 69.6,149.5 70.5,147.4 71.3,145.2 72.1,143.2 73.0,141.2 73.8,139.2 74.6,137.3 75.5,135.4 76.3,133.6 77.1,131.8 77.9,130.0 78.8,128.3 79.6,126.6 80.4,125.0 81.3,123.4 82.1,121.9 82.9,120.4 83.8,118.9 84.6,117.5 85.4,116.2 86.2,114.8 87.1,113.5 87.9,112.3 88.7,111.0 89.6,109.9 90.4,108.7 91.2,107.6 92.0,106.5 92.9,105.5 93.7,104.5 94.5,103.6 95.4,102.6 96.2,101.8 97.0,100.9 97.9,100.1 98.7,99.3 99.5,98.6 100.4,97.9 101.2,97.2 102.0,96.5 102.8,95.9 103.7,95.3 104.5,94.8 105.3,94.3 106.2,93.8 107.0,93.3 107.8,92.9 108.7,92.5 109.5,92.1 110.3,91.8 111.1,91.5 112.0,91.2 112.8,91.0 113.6,90.8 114.5,90.6 115.3,90.4 116.1,90.3 117.0,90.2 117.8,90.1 118.6,90.0 119.4,90.0 120.3,90.0 121.1,90.0 121.9,90.1 122.8,90.1 123.6,90.2 124.4,90.3 125.3,90.5 126.1,90.7 126.9,90.8 127.7,91.1 128.6,91.3 129.4,91.5 130.2,91.8 131.1,92.1 131.9,92.4 132.7,92.8 133.6,93.1 134.4,93.5 135.2,93.9 136.0,94.3 136.9,94.7 137.7,95.2 138.5,95.6 139.4,96.1 140.2,96.6 141.0,97.2 141.9,97.7 142.7,98.2 143.5,98.8 144.3,99.4 145.2,100.0 146.0,100.6 146.8,101.2 147.7,101.9 148.5,102.5 149.3,103.2 150.2,103.9 151.0,104.6 151.8,105.3 152.6,106.0 153.5,106.7 154.3,107.5 155.1,108.2 156.0,109.0 156.8,109.7 157.6,110.5 158.5,111.3 159.3,112.1 160.1,112.9 160.9,113.7 161.8,114.6 162.6,115.4 163.4,116.2 164.3,117.1 165.1,117.9 165.9,118.8 166.8,119.7 167.6,120.5 168.4,121.4 169.2,122.3 170.1,123.2 170.9,124.1 171.7,125.0 172.6,125.9 173.4,126.8 174.2,127.7 175.1,128.6 175.9,129.5 176.7,130.4 177.5,131.3 178.4,132.2 179.2,133.1 180.0,134.0 180.9,134.9 181.7,135.9 182.5,136.8 183.3,137.7 184.2,138.6 185.0,139.5 185.8,140.4 186.7,141.3 187.5,142.2 188.3,143.1 189.2,144.0 190.0,144.9 190.8,145.8 191.6,146.7 192.5,147.5 193.3,148.4 194.1,149.3 195.0,150.1 195.8,151.0 196.6,151.8 197.5,152.7 198.3,153.5 199.1,154.3 199.9,155.1 200.8,155.9 201.6,156.7 202.4,157.5 203.3,158.3 204.1,159.1 204.9,159.8 205.8,160.6 206.6,161.3 207.4,162.1 208.3,162.8 209.1,163.5 209.9,164.2 210.7,164.9 211.6,165.5 212.4,166.2 213.2,166.8 214.1,167.4 214.9,168.1 215.7,168.7 216.6,169.2 217.4,169.8 218.2,170.3 219.0,170.9 219.9,171.4 220.7,171.9 221.5,172.4 222.4,172.9 223.2,173.3 224.0,173.7 224.8,174.1 225.7,174.5 226.5,174.9 227.3,175.3 228.2,175.6 229.0,175.9 229.8,176.2 230.7,176.5 231.5,176.7 232.3,177.0 233.2,177.2 234.0,177.4 234.8,177.5 235.6,177.7 236.5,177.8 237.3,177.9 238.1,177.9 239.0,178.0 239.8,178.0 240.6,178.0 241.5,178.0 242.3,177.9 243.1,177.8 243.9,177.7 244.8,177.6 245.6,177.4 246.4,177.2 247.3,177.0 248.1,176.7 248.9,176.5 249.8,176.2 250.6,175.8 251.4,175.5 252.2,175.1 253.1,174.6 253.9,174.2 254.7,173.7 255.6,173.2 256.4,172.6 257.2,172.0 258.1,171.4 258.9,170.8 259.7,170.1 260.5,169.4 261.4,168.6 262.2,167.9 263.0,167.0 263.9,166.2 264.7,165.3 265.5,164.4 266.4,163.4 267.2,162.4 268.0,161.4 268.8,160.3 269.7,159.2 270.5,158.1 271.3,156.9 272.2,155.7 273.0,154.4 273.8,153.1 274.6,151.8 275.5,150.4 276.3,149.0 277.1,147.5 278.0,146.0 278.8,144.5 279.6,142.9 280.5,141.2 281.3,139.6 282.1,137.9 282.9,136.1 283.8,134.3 284.6,132.5 285.4,130.6 286.3,128.7 287.1,126.7 287.9,124.7 288.8,122.6 289.6,120.5 290.4,118.3 291.2,116.1 292.1,113.9 292.9,111.6 293.7,109.2 294.6,106.9 295.4,104.4 296.2,101.9 297.1,99.4 297.9,96.8 298.7,94.2 299.5,91.5 300.4,88.7 301.2,86.0 302.0,83.1 302.9,80.2 303.7,77.3 304.5,74.3 305.4,71.2 306.2,68.1 307.0,65.0 307.9,61.8 308.7,58.5 309.5,55.2 310.3,51.8 311.2,48.4 312.0,44.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"90.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"240.0\" cy=\"178.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"120.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 0)</text><text x=\"240.0\" y=\"198.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B swaps the nature; C has the signs of x wrong; (2, −2) is the inflexion."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "determine their nature",
+              "note": "Use \\(f''\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          },
+          "options": [
+            "Maximum \\((1,0)\\), minimum \\((3,-4)\\)",
+            "Minimum \\((1,0)\\), maximum \\((3,-4)\\)",
+            "Maximum \\((-1,-20)\\), minimum \\((-3,-112)\\)",
+            "Maximum \\((2,-2)\\) only"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18230,6 +18288,59 @@
             "\\(x=1\\) or \\(x=3\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "tgs2020-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which point below satisfies the conditions \\(y<0\\), \\(\\dfrac{dy}{dx}>0\\) and \\(\\dfrac{d^2y}{dx^2}<0\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 205\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"150.0\" x2=\"289.4\" y2=\"150.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"295.0,150.0 288.0,152.8 288.0,147.2\" fill=\"#64748b\"/><line x1=\"130.0\" y1=\"198.0\" x2=\"130.0\" y2=\"47.6\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,42.0 132.8,49.0 127.2,49.0\" fill=\"#64748b\"/><text x=\"303.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"118.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><path d=\"M54,192 C66,130 88,42 128,42 C166,42 196,108 232,150 C250,172 262,182 276,182 C300,182 318,120 336,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"62.0\" cy=\"161.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"72.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"178.0\" cy=\"76.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"232.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"305.0\" cy=\"157.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "hint": "Below the axis, rising, and curving downwards.",
+          "steps": [
+            {
+              "explain": "\\(y<0\\): below the x-axis.",
+              "work": "\\(A,\\ C,\\ D\\)"
+            },
+            {
+              "explain": "Gradient positive: rising.",
+              "work": "\\(A,\\ D\\)"
+            },
+            {
+              "explain": "Second derivative negative: concave down.",
+              "work": "\\(A\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 205\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"150.0\" x2=\"289.4\" y2=\"150.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"295.0,150.0 288.0,152.8 288.0,147.2\" fill=\"#64748b\"/><line x1=\"130.0\" y1=\"198.0\" x2=\"130.0\" y2=\"47.6\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,42.0 132.8,49.0 127.2,49.0\" fill=\"#64748b\"/><text x=\"303.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"118.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><path d=\"M54,192 C66,130 88,42 128,42 C166,42 196,108 232,150 C250,172 262,182 276,182 C300,182 318,120 336,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"62.0\" cy=\"161.0\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"72.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"178.0\" cy=\"76.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"232.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"305.0\" cy=\"157.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"50.0\" y1=\"196.0\" x2=\"76.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is above the axis; C is falling; D is concave up."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "conditions",
+              "note": "Check one at a time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "Point \\(A\\)",
+            "Point \\(B\\)",
+            "Point \\(C\\)",
+            "Point \\(D\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -38057,6 +38168,53 @@
             "\\(y=3x^3+2x^2-13x-2\\)",
             "\\(y=3x^3+2x^2+13x-20\\)",
             "\\(y=9x^3+4x^2-35x+20\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A curve has a gradient function \\(\\dfrac{dy}{dx}=e^{\\frac{x}{2}}+\\sin2x\\) and passes through the point \\((0,0)\\). Find the equation of the curve.",
+          "hint": "Integrate, then use the point.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(y=2e^{\\frac{x}{2}}-\\dfrac{1}{2}\\cos2x+C\\)"
+            },
+            {
+              "explain": "Use \\((0,0)\\).",
+              "work": "\\(0=2-\\dfrac{1}{2}+C\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(C=-\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the cosine sign wrong; C multiplies instead of dividing; D forgets the constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "passes through the point",
+              "note": "Finds \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2e^{\\frac{x}{2}}-\\dfrac{1}{2}\\cos2x-\\dfrac{3}{2}\\)",
+            "\\(y=2e^{\\frac{x}{2}}+\\dfrac{1}{2}\\cos2x-\\dfrac{5}{2}\\)",
+            "\\(y=\\dfrac{1}{2}e^{\\frac{x}{2}}-2\\cos2x+\\dfrac{3}{2}\\)",
+            "\\(y=2e^{\\frac{x}{2}}-\\dfrac{1}{2}\\cos2x\\)"
           ],
           "answer": 0
         }

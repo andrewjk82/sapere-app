@@ -8923,6 +8923,57 @@
             "\\(-4-2\\sqrt6<k<-4+2\\sqrt6\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values of k does the quadratic \\(x^2-(k+2)x+4=0\\) have real roots?",
+          "hint": "Real roots need the discriminant to be at least zero.",
+          "steps": [
+            {
+              "explain": "Discriminant.",
+              "work": "\\(\\Delta=(k+2)^2-16\\)"
+            },
+            {
+              "explain": "Condition.",
+              "work": "\\((k+2)^2-16\\ge0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((k+6)(k-2)\\ge0\\)"
+            },
+            {
+              "explain": "Outside the roots.",
+              "work": "\\(k\\le-6\\quad\\text{or}\\quad k\\ge2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B are between the roots; D excludes the equal-root cases."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "real roots",
+              "note": "\\(\\Delta\\ge0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-6\\le k\\le2\\)",
+            "\\(-6<k<2\\)",
+            "\\(k\\le-6,\\ k\\ge2\\)",
+            "\\(k<-6,\\ k>2\\)"
+          ],
+          "answer": 2
         }
       ]
     },

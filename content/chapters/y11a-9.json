@@ -3582,6 +3582,49 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "tgs2020-adv-q20a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the derivatives of the following expressions:\n(a) \\(x^5-3x^2+9\\)",
+          "hint": "Differentiate term by term.",
+          "steps": [
+            {
+              "explain": "Power rule on each term.",
+              "work": "\\(5x^4-6x+0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(5x^4-6x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B keeps the constant; C does not multiply by the power; D integrates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivatives",
+              "note": "Power rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "20a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5x^4-6x\\)",
+            "\\(5x^4-6x+9\\)",
+            "\\(x^4-3x\\)",
+            "\\(\\dfrac{x^6}{6}-x^3+9x\\)"
+          ],
+          "answer": 0
         }
       ]
     },

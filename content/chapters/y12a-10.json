@@ -13784,6 +13784,53 @@
             "school": "Roseville College",
             "number": "Q5"
           }
+        },
+        {
+          "id": "tgs2020-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A machine produces cylindrical pipes. The mean diameter of the pipes is 7.5 cm and the standard deviation is 0.02 cm. Pipes with a diameter less than 7.46 cm or greater than 7.54 cm must be discarded. Assuming a normal distribution, what percentage of pipes are discarded?",
+          "hint": "How many standard deviations from the mean are the limits?",
+          "steps": [
+            {
+              "explain": "z-scores of the limits.",
+              "work": "\\(\\dfrac{7.46-7.5}{0.02}=-2,\\qquad\\dfrac{7.54-7.5}{0.02}=2\\)"
+            },
+            {
+              "explain": "Empirical rule: within 2 standard deviations is about 95%.",
+              "work": "\\(95\\%\\)"
+            },
+            {
+              "explain": "Discarded.",
+              "work": "\\(100\\%-95\\%=5\\%\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "0.3% is outside 3 standard deviations; 2.5% is one tail only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "less than 7.46 cm or greater than 7.54 cm",
+              "note": "Both tails."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.15\\%\\)",
+            "\\(0.3\\%\\)",
+            "\\(2.5\\%\\)",
+            "\\(5\\%\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -17027,6 +17074,160 @@
             "school": "Sydney Girls High School",
             "grade": "12",
             "number": "27",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "tgs2020-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In a scientific study, men in various stages of their career were evaluated and their ages followed a normal distribution. The age of a man 3 standard deviations below the mean age was 25. The age of a man 3 standard deviations above the mean age was 55.",
+          "parts": [
+            {
+              "id": "tgs2020-adv-q17a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) What is the mean age of the men in the study and what was the standard deviation?",
+              "hint": "The mean is half way between the two ages.",
+              "steps": [
+                {
+                  "explain": "Mean.",
+                  "work": "\\(\\mu=\\dfrac{25+55}{2}=40\\)"
+                },
+                {
+                  "explain": "Three standard deviations from the mean.",
+                  "work": "\\(3\\sigma=55-40=15\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(\\sigma=5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "15 is three standard deviations; 10 uses the wrong divisor; 30 is the range."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "standard deviation",
+                  "note": "\\(\\mu\\pm3\\sigma\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Mean \\(40\\), standard deviation \\(5\\)",
+                "Mean \\(40\\), standard deviation \\(15\\)",
+                "Mean \\(40\\), standard deviation \\(10\\)",
+                "Mean \\(30\\), standard deviation \\(5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q17b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) A random person was selected from the data and it is noted that he was 48. What \\(z\\)-score correlates to the man’s age?",
+              "hint": "Subtract the mean, then divide by the standard deviation.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{48-40}{5}=1.6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The negative is for an age of 32; 8 is not divided; 0.625 is upside down."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(z\\)-score",
+                  "note": "\\(\\dfrac{x-\\mu}{\\sigma}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.6\\)",
+                "\\(-1.6\\)",
+                "\\(8\\)",
+                "\\(0.625\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q17c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) What is the probability that a man chosen at random from this group is less than 35 years old?",
+              "hint": "35 is one standard deviation below the mean.",
+              "steps": [
+                {
+                  "explain": "z-score.",
+                  "work": "\\(z=\\dfrac{35-40}{5}=-1\\)"
+                },
+                {
+                  "explain": "68% lies within one standard deviation, so 34% lies between 35 and 40.",
+                  "work": "\\(34\\%\\)"
+                },
+                {
+                  "explain": "Below 35.",
+                  "work": "\\(50\\%-34\\%=16\\%\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "34 is between 35 and 40; 32 is both tails; 2.5 is beyond two."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "less than 35",
+                  "note": "One tail."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "17c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(16\\%\\)",
+                "\\(34\\%\\)",
+                "\\(32\\%\\)",
+                "\\(2.5\\%\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "17",
             "origin": "teacher"
           }
         }

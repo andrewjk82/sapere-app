@@ -22344,6 +22344,162 @@
             "number": "34",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "tgs2020-adv-q34",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A prize fund of \\(\\$300\\,000\\) is established by the council of a school to provide scholarships. The fund is in an account that earns interest at the rate of 6% p.a. compounded monthly. At the end of each year, a prize of \\(\\$25\\,000\\) is withdrawn from the fund. Let \\(A_n\\) denote the amount remaining in the fund after the \\(n^{th}\\) year, just after the prize has been awarded for the year.",
+          "parts": [
+            {
+              "id": "tgs2020-adv-q34a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(A_3=300\\,000(1.005)^{36}-25000(1.005)^{24}-25000(1.005)^{12}-25000\\).",
+              "hint": "Build A1, A2, A3 one year at a time.",
+              "steps": [
+                {
+                  "explain": "Monthly rate, 12 months a year.",
+                  "work": "\\(r=\\dfrac{0.06}{12}=0.005\\)"
+                },
+                {
+                  "explain": "Year 1.",
+                  "work": "\\(A_1=300000(1.005)^{12}-25000\\)"
+                },
+                {
+                  "explain": "Year 2.",
+                  "work": "\\(A_2=300000(1.005)^{24}-25000(1.005)^{12}-25000\\)"
+                },
+                {
+                  "explain": "Year 3.",
+                  "work": "\\(A_3=A_2(1.005)^{12}-25000\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(A_3=300000(1.005)^{36}-25000(1.005)^{24}-25000(1.005)^{12}-25000\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Show each year."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "34a",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_1=300000(1.005)^{12}-25000\\); \\(A_2=A_1(1.005)^{12}-25000\\); \\(A_3=A_2(1.005)^{12}-25000\\), which expands to the result.",
+              "manual": true
+            },
+            {
+              "id": "tgs2020-adv-q34b",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(b) Show that \\(A_n=300000(1.005)^{12n}-405332.15(1.005^{12n}-1)\\).",
+              "hint": "The withdrawals form a geometric series.",
+              "steps": [
+                {
+                  "explain": "Pattern.",
+                  "work": "\\(A_n=300000(1.005)^{12n}-25000\\left(1+1.005^{12}+\\cdots+1.005^{12(n-1)}\\right)\\)"
+                },
+                {
+                  "explain": "Geometric series with \\(a=1\\), \\(r=1.005^{12}\\).",
+                  "work": "\\(S_n=\\dfrac{1.005^{12n}-1}{1.005^{12}-1}\\)"
+                },
+                {
+                  "explain": "Constant.",
+                  "work": "\\(\\dfrac{25000}{1.005^{12}-1}\\approx405332.15\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(A_n=300000(1.005)^{12n}-405332.15(1.005^{12n}-1)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "34b",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_n=300000(1.005)^{12n}-25000\\left(1+1.005^{12}+\\cdots+1.005^{12(n-1)}\\right)=300000(1.005)^{12n}-\\dfrac{25000(1.005^{12n}-1)}{1.005^{12}-1}\\).",
+              "manual": true
+            },
+            {
+              "id": "tgs2020-adv-q34c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) For how many years can the council provide the full amount of the scholarship?",
+              "hint": "Find when the fund reaches zero.",
+              "steps": [
+                {
+                  "explain": "Set \\(A_n=0\\).",
+                  "work": "\\(300000x=405332.15(x-1),\\quad x=1.005^{12n}\\)"
+                },
+                {
+                  "explain": "Solve for \\(x\\).",
+                  "work": "\\(x=\\dfrac{405332.15}{105332.15}\\approx3.848\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(n=\\dfrac{\\ln3.848}{12\\ln1.005}\\approx22.5\\)"
+                },
+                {
+                  "explain": "Only complete prizes count.",
+                  "work": "\\(22\\ \\text{years}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "23 rounds up to a year with not enough money; 12 is 300000 divided by 25000."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "full amount",
+                  "note": "Round down."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "34c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(22\\) years",
+                "\\(23\\) years",
+                "\\(12\\) years",
+                "\\(17\\) years"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          }
         }
       ]
     },

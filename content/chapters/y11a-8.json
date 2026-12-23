@@ -9263,6 +9263,155 @@
             "\\(x=\\log\\left(\\dfrac{4}{5}\\right)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "tgs2020-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the exact value of \\(x\\) if \\(17^x=2\\).",
+          "hint": "Take logarithms of both sides.",
+          "steps": [
+            {
+              "explain": "Take logs.",
+              "work": "\\(\\ln17^x=\\ln2\\)"
+            },
+            {
+              "explain": "Power law.",
+              "work": "\\(x\\ln17=\\ln2\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(x=\\dfrac{\\ln2}{\\ln17}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is upside down; C subtracts the logs; D divides the numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Leave as logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\ln2}{\\ln17}\\)",
+            "\\(x=\\dfrac{\\ln17}{\\ln2}\\)",
+            "\\(x=\\ln\\dfrac{2}{17}\\)",
+            "\\(x=\\dfrac{2}{17}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(4(4^x)-5(2^x)+1=0\\).",
+          "hint": "Write 4 to the x as the square of 2 to the x.",
+          "steps": [
+            {
+              "explain": "Let \\(u=2^x\\), so \\(4^x=u^2\\).",
+              "work": "\\(4u^2-5u+1=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((4u-1)(u-1)=0\\)"
+            },
+            {
+              "explain": "Solve for \\(u\\).",
+              "work": "\\(u=\\dfrac{1}{4}\\quad\\text{or}\\quad u=1\\)"
+            },
+            {
+              "explain": "Go back to \\(x\\).",
+              "work": "\\(2^x=\\dfrac{1}{4}\\Rightarrow x=-2,\\qquad2^x=1\\Rightarrow x=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the sign wrong; C gives \\(u\\), not \\(x\\); D loses a solution."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Hidden quadratic."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-2\\) or \\(x=0\\)",
+            "\\(x=2\\) or \\(x=0\\)",
+            "\\(x=\\dfrac{1}{4}\\) or \\(x=1\\)",
+            "\\(x=-2\\) only"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\log_2x+\\log_2(x-3)=2\\).",
+          "hint": "Combine the logs, then check the domain.",
+          "steps": [
+            {
+              "explain": "Add logs: multiply inside.",
+              "work": "\\(\\log_2\\left(x(x-3)\\right)=2\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(x^2-3x=4\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-4)(x+1)=0\\)"
+            },
+            {
+              "explain": "Both logs need positive inputs, so \\(x>3\\).",
+              "work": "\\(x=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and D include a value outside the domain; C adds instead of multiplying."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=4\\)",
+            "\\(x=4\\) or \\(x=-1\\)",
+            "\\(x=\\dfrac{7}{2}\\)",
+            "\\(x=-1\\)"
+          ],
+          "answer": 0
         }
       ]
     },

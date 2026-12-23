@@ -6783,6 +6783,57 @@
             "\\(x=\\dfrac{2\\pi}{3},\\dfrac{5\\pi}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "tgs2020-adv-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the exact values of \\(x\\) that satisfy the equation \\(2\\cos2x-\\sqrt3=0\\) over the domain \\([0,3\\pi]\\).",
+          "hint": "Widen the domain for 2x.",
+          "steps": [
+            {
+              "explain": "Isolate the cosine.",
+              "work": "\\(\\cos2x=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Domain for \\(2x\\).",
+              "work": "\\(0\\le2x\\le6\\pi\\)"
+            },
+            {
+              "explain": "All solutions for \\(2x\\).",
+              "work": "\\(2x=\\dfrac{\\pi}{6},\\dfrac{11\\pi}{6},\\dfrac{13\\pi}{6},\\dfrac{23\\pi}{6},\\dfrac{25\\pi}{6},\\dfrac{35\\pi}{6}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(x=\\dfrac{\\pi}{12},\\dfrac{11\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{23\\pi}{12},\\dfrac{25\\pi}{12},\\dfrac{35\\pi}{12}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B stops at \\(2\\pi\\); C forgets to halve; D uses one quadrant only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\([0,3\\pi]\\)",
+              "note": "Domain of \\(2x\\) is up to \\(6\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\pi}{12},\\dfrac{11\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{23\\pi}{12},\\dfrac{25\\pi}{12},\\dfrac{35\\pi}{12}\\)",
+            "\\(x=\\dfrac{\\pi}{12},\\dfrac{11\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{23\\pi}{12}\\)",
+            "\\(x=\\dfrac{\\pi}{6},\\dfrac{11\\pi}{6},\\dfrac{13\\pi}{6}\\)",
+            "\\(x=\\dfrac{\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{25\\pi}{12}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10901,6 +10952,175 @@
             "source": "St George Girls High School 2020 Trial HSC Examination Mathematics Advanced",
             "school": "St George Girls High School",
             "number": "Q12"
+          }
+        },
+        {
+          "id": "tgs2020-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The diagram shows a circle with centre \\(O\\) and radius 4 centimetres. The points \\(A\\) and \\(B\\) lie on the circumference of the circle and \\(\\angle AOB=\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"235.4\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"235.4\" y1=\"78.4\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"165.0,136.1 165.7,135.4 166.3,134.8 166.9,134.1 167.5,133.3 168.1,132.6 168.6,131.8 169.1,131.0 169.5,130.2 169.9,129.3 170.3,128.5 170.6,127.6 170.9,126.7 171.2,125.8 171.4,124.9 171.6,124.0 171.8,123.1 171.9,122.2 172.0,121.2 172.0,120.3 172.0,119.4 171.9,118.4 171.9,117.5 171.7,116.6 171.6,115.7 171.4,114.7 171.1,113.8 170.8,112.9 170.5,112.1 170.2,111.2 169.8,110.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"144.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"184.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"248.4\" y=\"78.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"222.8\" y=\"206.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"325.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"325.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "tgs2020-adv-q16a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) There are two possible values of \\(\\theta\\) for which the area of \\(\\Delta AOB\\) is \\(4\\sqrt3\\) cm\\(^2\\). One value of \\(\\theta\\) is \\(\\dfrac{\\pi}{3}\\). Find the other value.",
+              "hint": "Use the area formula with sine.",
+              "steps": [
+                {
+                  "explain": "Area formula.",
+                  "work": "\\(\\dfrac{1}{2}\\times4\\times4\\times\\sin\\theta=4\\sqrt3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,120.0 235.4,78.4 214.8,189.5\" fill=\"#93c5fd\" fill-opacity=\"0.6\" stroke=\"none\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"235.4\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"235.4\" y1=\"78.4\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"165.0,136.1 165.7,135.4 166.3,134.8 166.9,134.1 167.5,133.3 168.1,132.6 168.6,131.8 169.1,131.0 169.5,130.2 169.9,129.3 170.3,128.5 170.6,127.6 170.9,126.7 171.2,125.8 171.4,124.9 171.6,124.0 171.8,123.1 171.9,122.2 172.0,121.2 172.0,120.3 172.0,119.4 171.9,118.4 171.9,117.5 171.7,116.6 171.6,115.7 171.4,114.7 171.1,113.8 170.8,112.9 170.5,112.1 170.2,111.2 169.8,110.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"144.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"184.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"248.4\" y=\"78.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"222.8\" y=\"206.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"325.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"325.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for sine.",
+                  "work": "\\(\\sin\\theta=\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "Second angle in the second quadrant.",
+                  "work": "\\(\\theta=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The other values do not have sine equal to root 3 over 2 inside a triangle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "other value",
+                  "note": "Sine is also positive in quadrant 2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2\\pi}{3}\\)",
+                "\\(\\dfrac{5\\pi}{6}\\)",
+                "\\(\\dfrac{4\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q16bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Suppose that \\(\\theta=\\dfrac{\\pi}{3}\\).\n(i) Find the area of the sector \\(AOB\\).",
+              "hint": "Use half r squared times the angle.",
+              "steps": [
+                {
+                  "explain": "Sector area.",
+                  "work": "\\(A=\\dfrac{1}{2}r^2\\theta\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,120.0 214.8,189.5 217.0,187.4 219.1,185.2 221.1,183.0 223.1,180.7 225.0,178.3 226.8,175.9 228.5,173.4 230.2,170.9 231.8,168.3 233.3,165.7 234.7,163.0 236.0,160.3 237.3,157.5 238.4,154.7 239.5,151.9 240.5,149.0 241.3,146.1 242.1,143.2 242.8,140.3 243.4,137.3 243.9,134.3 244.3,131.3 244.6,128.3 244.9,125.3 245.0,122.3 245.0,119.3 244.9,116.2 244.8,113.2 244.5,110.2 244.1,107.2 243.7,104.2 243.1,101.2 242.5,98.3 241.7,95.3 240.9,92.4 240.0,89.5 239.0,86.7 237.9,83.9 236.7,81.1 235.4,78.4\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"235.4\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"235.4\" y1=\"78.4\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"165.0,136.1 165.7,135.4 166.3,134.8 166.9,134.1 167.5,133.3 168.1,132.6 168.6,131.8 169.1,131.0 169.5,130.2 169.9,129.3 170.3,128.5 170.6,127.6 170.9,126.7 171.2,125.8 171.4,124.9 171.6,124.0 171.8,123.1 171.9,122.2 172.0,121.2 172.0,120.3 172.0,119.4 171.9,118.4 171.9,117.5 171.7,116.6 171.6,115.7 171.4,114.7 171.1,113.8 170.8,112.9 170.5,112.1 170.2,111.2 169.8,110.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"144.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"184.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"248.4\" y=\"78.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"222.8\" y=\"206.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"325.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"325.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{1}{2}\\times16\\times\\dfrac{\\pi}{3}=\\dfrac{8\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "4 pi over 3 is the arc length; 16 pi over 3 forgets the half; 4 root 3 is the triangle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sector",
+                  "note": "\\(\\dfrac{1}{2}r^2\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{8\\pi}{3}\\) cm\\(^2\\)",
+                "\\(\\dfrac{4\\pi}{3}\\) cm\\(^2\\)",
+                "\\(\\dfrac{16\\pi}{3}\\) cm\\(^2\\)",
+                "\\(4\\sqrt3\\) cm\\(^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "tgs2020-adv-q16bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the exact length of the perimeter of the minor segment bounded by the chord \\(AB\\) and the arc \\(AB\\).",
+              "hint": "Arc plus chord.",
+              "steps": [
+                {
+                  "explain": "Arc length.",
+                  "work": "\\(l=r\\theta=\\dfrac{4\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"214.8,189.5 217.0,187.4 219.1,185.2 221.1,183.0 223.1,180.7 225.0,178.3 226.8,175.9 228.5,173.4 230.2,170.9 231.8,168.3 233.3,165.7 234.7,163.0 236.0,160.3 237.3,157.5 238.4,154.7 239.5,151.9 240.5,149.0 241.3,146.1 242.1,143.2 242.8,140.3 243.4,137.3 243.9,134.3 244.3,131.3 244.6,128.3 244.9,125.3 245.0,122.3 245.0,119.3 244.9,116.2 244.8,113.2 244.5,110.2 244.1,107.2 243.7,104.2 243.1,101.2 242.5,98.3 241.7,95.3 240.9,92.4 240.0,89.5 239.0,86.7 237.9,83.9 236.7,81.1 235.4,78.4\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"235.4\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"235.4\" y1=\"78.4\" x2=\"214.8\" y2=\"189.5\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"214.8,189.5 217.0,187.4 219.1,185.2 221.1,183.0 223.1,180.7 225.0,178.3 226.8,175.9 228.5,173.4 230.2,170.9 231.8,168.3 233.3,165.7 234.7,163.0 236.0,160.3 237.3,157.5 238.4,154.7 239.5,151.9 240.5,149.0 241.3,146.1 242.1,143.2 242.8,140.3 243.4,137.3 243.9,134.3 244.3,131.3 244.6,128.3 244.9,125.3 245.0,122.3 245.0,119.3 244.9,116.2 244.8,113.2 244.5,110.2 244.1,107.2 243.7,104.2 243.1,101.2 242.5,98.3 241.7,95.3 240.9,92.4 240.0,89.5 239.0,86.7 237.9,83.9 236.7,81.1 235.4,78.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"165.0,136.1 165.7,135.4 166.3,134.8 166.9,134.1 167.5,133.3 168.1,132.6 168.6,131.8 169.1,131.0 169.5,130.2 169.9,129.3 170.3,128.5 170.6,127.6 170.9,126.7 171.2,125.8 171.4,124.9 171.6,124.0 171.8,123.1 171.9,122.2 172.0,121.2 172.0,120.3 172.0,119.4 171.9,118.4 171.9,117.5 171.7,116.6 171.6,115.7 171.4,114.7 171.1,113.8 170.8,112.9 170.5,112.1 170.2,111.2 169.8,110.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"144.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"184.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"248.4\" y=\"78.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"222.8\" y=\"206.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"325.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"325.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Chord: the triangle has two sides 4 and an angle of 60°, so it is equilateral.",
+                  "work": "\\(AB=4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"214.8,189.5 217.0,187.4 219.1,185.2 221.1,183.0 223.1,180.7 225.0,178.3 226.8,175.9 228.5,173.4 230.2,170.9 231.8,168.3 233.3,165.7 234.7,163.0 236.0,160.3 237.3,157.5 238.4,154.7 239.5,151.9 240.5,149.0 241.3,146.1 242.1,143.2 242.8,140.3 243.4,137.3 243.9,134.3 244.3,131.3 244.6,128.3 244.9,125.3 245.0,122.3 245.0,119.3 244.9,116.2 244.8,113.2 244.5,110.2 244.1,107.2 243.7,104.2 243.1,101.2 242.5,98.3 241.7,95.3 240.9,92.4 240.0,89.5 239.0,86.7 237.9,83.9 236.7,81.1 235.4,78.4\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"235.4\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"214.8\" y2=\"189.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"235.4\" y1=\"78.4\" x2=\"214.8\" y2=\"189.5\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"214.8,189.5 217.0,187.4 219.1,185.2 221.1,183.0 223.1,180.7 225.0,178.3 226.8,175.9 228.5,173.4 230.2,170.9 231.8,168.3 233.3,165.7 234.7,163.0 236.0,160.3 237.3,157.5 238.4,154.7 239.5,151.9 240.5,149.0 241.3,146.1 242.1,143.2 242.8,140.3 243.4,137.3 243.9,134.3 244.3,131.3 244.6,128.3 244.9,125.3 245.0,122.3 245.0,119.3 244.9,116.2 244.8,113.2 244.5,110.2 244.1,107.2 243.7,104.2 243.1,101.2 242.5,98.3 241.7,95.3 240.9,92.4 240.0,89.5 239.0,86.7 237.9,83.9 236.7,81.1 235.4,78.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"165.0,136.1 165.7,135.4 166.3,134.8 166.9,134.1 167.5,133.3 168.1,132.6 168.6,131.8 169.1,131.0 169.5,130.2 169.9,129.3 170.3,128.5 170.6,127.6 170.9,126.7 171.2,125.8 171.4,124.9 171.6,124.0 171.8,123.1 171.9,122.2 172.0,121.2 172.0,120.3 172.0,119.4 171.9,118.4 171.9,117.5 171.7,116.6 171.6,115.7 171.4,114.7 171.1,113.8 170.8,112.9 170.5,112.1 170.2,111.2 169.8,110.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"144.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"184.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"248.4\" y=\"78.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"222.8\" y=\"206.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"325.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"325.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(P=4+\\dfrac{4\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B is the sector perimeter; D is the segment area."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perimeter",
+                  "note": "Chord plus arc."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4+\\dfrac{4\\pi}{3}\\) cm",
+                "\\(8+\\dfrac{4\\pi}{3}\\) cm",
+                "\\(4\\sqrt3+\\dfrac{4\\pi}{3}\\) cm",
+                "\\(\\dfrac{8\\pi}{3}-4\\sqrt3\\) cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
           }
         }
       ]
