@@ -6361,6 +6361,56 @@
           },
           "answer": "From \\((0,1)\\) down to \\((\\pi,-1)\\) and back to \\((2\\pi,1)\\); \\(x\\)-intercepts \\(\\dfrac{\\pi}{3}\\) and \\(\\dfrac{5\\pi}{3}\\).",
           "manual": true
+        },
+        {
+          "id": "caringbah2021-adv-q16",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Sketch the graph of \\(y=3\\sin2x+1\\) for \\(0\\le x\\le2\\pi\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"259.0\" x2=\"50.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"259.0\" x2=\"94.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"259.0\" x2=\"138.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"181.9\" y1=\"259.0\" x2=\"181.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"259.0\" x2=\"225.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.9\" y1=\"259.0\" x2=\"269.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"313.9\" y1=\"259.0\" x2=\"313.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"357.9\" y1=\"259.0\" x2=\"357.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"401.9\" y1=\"259.0\" x2=\"401.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"259.0\" x2=\"401.9\" y2=\"259.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"226.0\" x2=\"401.9\" y2=\"226.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"193.0\" x2=\"401.9\" y2=\"193.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"401.9\" y2=\"160.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"94.0\" x2=\"401.9\" y2=\"94.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"61.0\" x2=\"401.9\" y2=\"61.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"28.0\" x2=\"401.9\" y2=\"28.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"423.5\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"429.9,160.0 421.9,163.2 421.9,156.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"268.9\" x2=\"50.0\" y2=\"14.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.2 53.2,16.2 46.8,16.2\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"134.6\" y1=\"164.4\" x2=\"141.3\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"313.9\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"307.2\" y1=\"164.4\" x2=\"320.6\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"313.9\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"225.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"401.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"435.9\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"38.0\" y=\"16.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "Find amplitude, period and centre line first.",
+          "steps": [
+            {
+              "explain": "Amplitude, period and shift.",
+              "work": "\\(\\text{amplitude}=3\\)\n\\(\\text{period}=\\dfrac{2\\pi}{2}=\\pi\\)\n\\(\\text{centre }y=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"259.0\" x2=\"50.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"259.0\" x2=\"94.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"259.0\" x2=\"138.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"181.9\" y1=\"259.0\" x2=\"181.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"259.0\" x2=\"225.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.9\" y1=\"259.0\" x2=\"269.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"313.9\" y1=\"259.0\" x2=\"313.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"357.9\" y1=\"259.0\" x2=\"357.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"401.9\" y1=\"259.0\" x2=\"401.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"259.0\" x2=\"401.9\" y2=\"259.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"226.0\" x2=\"401.9\" y2=\"226.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"193.0\" x2=\"401.9\" y2=\"193.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"401.9\" y2=\"160.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"94.0\" x2=\"401.9\" y2=\"94.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"61.0\" x2=\"401.9\" y2=\"61.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"28.0\" x2=\"401.9\" y2=\"28.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"423.5\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"429.9,160.0 421.9,163.2 421.9,156.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"268.9\" x2=\"50.0\" y2=\"14.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.2 53.2,16.2 46.8,16.2\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"134.6\" y1=\"164.4\" x2=\"141.3\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"313.9\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"307.2\" y1=\"164.4\" x2=\"320.6\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"313.9\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"225.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"401.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"435.9\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"38.0\" y=\"16.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"34.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"34.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"50.0\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Plot points every quarter period.",
+              "work": "\\((0,1),\\ \\left(\\dfrac{\\pi}{4},4\\right),\\ \\left(\\dfrac{\\pi}{2},1\\right),\\ \\left(\\dfrac{3\\pi}{4},-2\\right),\\ (\\pi,1)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"259.0\" x2=\"50.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"259.0\" x2=\"94.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"259.0\" x2=\"138.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"181.9\" y1=\"259.0\" x2=\"181.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"259.0\" x2=\"225.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.9\" y1=\"259.0\" x2=\"269.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"313.9\" y1=\"259.0\" x2=\"313.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"357.9\" y1=\"259.0\" x2=\"357.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"401.9\" y1=\"259.0\" x2=\"401.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"259.0\" x2=\"401.9\" y2=\"259.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"226.0\" x2=\"401.9\" y2=\"226.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"193.0\" x2=\"401.9\" y2=\"193.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"401.9\" y2=\"160.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"94.0\" x2=\"401.9\" y2=\"94.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"61.0\" x2=\"401.9\" y2=\"61.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"28.0\" x2=\"401.9\" y2=\"28.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"423.5\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"429.9,160.0 421.9,163.2 421.9,156.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"268.9\" x2=\"50.0\" y2=\"14.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.2 53.2,16.2 46.8,16.2\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"134.6\" y1=\"164.4\" x2=\"141.3\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"313.9\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"307.2\" y1=\"164.4\" x2=\"320.6\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"313.9\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"225.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"401.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"435.9\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"38.0\" y=\"16.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"34.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"34.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"50.0\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"50.0\" cy=\"127.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"94.0\" cy=\"28.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"138.0\" cy=\"127.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"181.9\" cy=\"226.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"225.9\" cy=\"127.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"269.9\" cy=\"28.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"313.9\" cy=\"127.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"357.9\" cy=\"226.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"401.9\" cy=\"127.0\" r=\"4.5\" fill=\"#2563eb\"/></svg>"
+              }
+            },
+            {
+              "explain": "Join with a smooth curve for two cycles.",
+              "work": "\\(\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"259.0\" x2=\"50.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"259.0\" x2=\"94.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"259.0\" x2=\"138.0\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"181.9\" y1=\"259.0\" x2=\"181.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"259.0\" x2=\"225.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.9\" y1=\"259.0\" x2=\"269.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"313.9\" y1=\"259.0\" x2=\"313.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"357.9\" y1=\"259.0\" x2=\"357.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"401.9\" y1=\"259.0\" x2=\"401.9\" y2=\"14.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"259.0\" x2=\"401.9\" y2=\"259.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"226.0\" x2=\"401.9\" y2=\"226.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"193.0\" x2=\"401.9\" y2=\"193.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"401.9\" y2=\"160.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"94.0\" x2=\"401.9\" y2=\"94.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"61.0\" x2=\"401.9\" y2=\"61.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"28.0\" x2=\"401.9\" y2=\"28.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"33.2\" y1=\"160.0\" x2=\"423.5\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"429.9,160.0 421.9,163.2 421.9,156.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"268.9\" x2=\"50.0\" y2=\"14.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"50.0,8.2 53.2,16.2 46.8,16.2\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"134.6\" y1=\"164.4\" x2=\"141.3\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"313.9\" y=\"161.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"307.2\" y1=\"164.4\" x2=\"320.6\" y2=\"164.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"313.9\" y=\"176.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"225.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"401.9\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><text x=\"435.9\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"38.0\" y=\"16.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"34.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"34.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"34.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"50.0\" y1=\"127.0\" x2=\"401.9\" y2=\"127.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polyline points=\"50.0,127.0 51.2,122.9 52.3,118.7 53.5,114.6 54.7,110.5 55.9,106.4 57.0,102.4 58.2,98.4 59.4,94.4 60.6,90.6 61.7,86.7 62.9,83.0 64.1,79.3 65.2,75.7 66.4,72.2 67.6,68.8 68.8,65.5 69.9,62.3 71.1,59.2 72.3,56.3 73.5,53.4 74.6,50.7 75.8,48.1 77.0,45.7 78.1,43.4 79.3,41.3 80.5,39.3 81.7,37.4 82.8,35.7 84.0,34.2 85.2,32.8 86.4,31.6 87.5,30.6 88.7,29.8 89.9,29.1 91.1,28.5 92.2,28.2 93.4,28.0 94.6,28.0 95.7,28.2 96.9,28.5 98.1,29.1 99.3,29.8 100.4,30.6 101.6,31.6 102.8,32.8 104.0,34.2 105.1,35.7 106.3,37.4 107.5,39.3 108.6,41.3 109.8,43.4 111.0,45.7 112.2,48.1 113.3,50.7 114.5,53.4 115.7,56.3 116.9,59.2 118.0,62.3 119.2,65.5 120.4,68.8 121.5,72.2 122.7,75.7 123.9,79.3 125.1,83.0 126.2,86.7 127.4,90.6 128.6,94.4 129.8,98.4 130.9,102.4 132.1,106.4 133.3,110.5 134.4,114.6 135.6,118.7 136.8,122.9 138.0,127.0 139.1,131.1 140.3,135.3 141.5,139.4 142.7,143.5 143.8,147.6 145.0,151.6 146.2,155.6 147.3,159.6 148.5,163.4 149.7,167.3 150.9,171.0 152.0,174.7 153.2,178.3 154.4,181.8 155.6,185.2 156.7,188.5 157.9,191.7 159.1,194.8 160.2,197.7 161.4,200.6 162.6,203.3 163.8,205.9 164.9,208.3 166.1,210.6 167.3,212.7 168.5,214.7 169.6,216.6 170.8,218.3 172.0,219.8 173.2,221.2 174.3,222.4 175.5,223.4 176.7,224.2 177.8,224.9 179.0,225.5 180.2,225.8 181.4,226.0 182.5,226.0 183.7,225.8 184.9,225.5 186.1,224.9 187.2,224.2 188.4,223.4 189.6,222.4 190.7,221.2 191.9,219.8 193.1,218.3 194.3,216.6 195.4,214.7 196.6,212.7 197.8,210.6 199.0,208.3 200.1,205.9 201.3,203.3 202.5,200.6 203.6,197.7 204.8,194.8 206.0,191.7 207.2,188.5 208.3,185.2 209.5,181.8 210.7,178.3 211.9,174.7 213.0,171.0 214.2,167.3 215.4,163.4 216.5,159.6 217.7,155.6 218.9,151.6 220.1,147.6 221.2,143.5 222.4,139.4 223.6,135.3 224.8,131.1 225.9,127.0 227.1,122.9 228.3,118.7 229.4,114.6 230.6,110.5 231.8,106.4 233.0,102.4 234.1,98.4 235.3,94.4 236.5,90.6 237.7,86.7 238.8,83.0 240.0,79.3 241.2,75.7 242.3,72.2 243.5,68.8 244.7,65.5 245.9,62.3 247.0,59.2 248.2,56.3 249.4,53.4 250.6,50.7 251.7,48.1 252.9,45.7 254.1,43.4 255.3,41.3 256.4,39.3 257.6,37.4 258.8,35.7 259.9,34.2 261.1,32.8 262.3,31.6 263.5,30.6 264.6,29.8 265.8,29.1 267.0,28.5 268.2,28.2 269.3,28.0 270.5,28.0 271.7,28.2 272.8,28.5 274.0,29.1 275.2,29.8 276.4,30.6 277.5,31.6 278.7,32.8 279.9,34.2 281.1,35.7 282.2,37.4 283.4,39.3 284.6,41.3 285.7,43.4 286.9,45.7 288.1,48.1 289.3,50.7 290.4,53.4 291.6,56.3 292.8,59.2 294.0,62.3 295.1,65.5 296.3,68.8 297.5,72.2 298.6,75.7 299.8,79.3 301.0,83.0 302.2,86.7 303.3,90.6 304.5,94.4 305.7,98.4 306.9,102.4 308.0,106.4 309.2,110.5 310.4,114.6 311.5,118.7 312.7,122.9 313.9,127.0 315.1,131.1 316.2,135.3 317.4,139.4 318.6,143.5 319.8,147.6 320.9,151.6 322.1,155.6 323.3,159.6 324.4,163.4 325.6,167.3 326.8,171.0 328.0,174.7 329.1,178.3 330.3,181.8 331.5,185.2 332.7,188.5 333.8,191.7 335.0,194.8 336.2,197.7 337.4,200.6 338.5,203.3 339.7,205.9 340.9,208.3 342.0,210.6 343.2,212.7 344.4,214.7 345.6,216.6 346.7,218.3 347.9,219.8 349.1,221.2 350.3,222.4 351.4,223.4 352.6,224.2 353.8,224.9 354.9,225.5 356.1,225.8 357.3,226.0 358.5,226.0 359.6,225.8 360.8,225.5 362.0,224.9 363.2,224.2 364.3,223.4 365.5,222.4 366.7,221.2 367.8,219.8 369.0,218.3 370.2,216.6 371.4,214.7 372.5,212.7 373.7,210.6 374.9,208.3 376.1,205.9 377.2,203.3 378.4,200.6 379.6,197.7 380.7,194.8 381.9,191.7 383.1,188.5 384.3,185.2 385.4,181.8 386.6,178.3 387.8,174.7 389.0,171.0 390.1,167.3 391.3,163.4 392.5,159.6 393.6,155.6 394.8,151.6 396.0,147.6 397.2,143.5 398.3,139.4 399.5,135.3 400.7,131.1 401.9,127.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Sketch",
+              "note": "Amplitude, period, shift."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "answer": "Sine curve with amplitude 3, period \\(\\pi\\), centre line \\(y=1\\), maximum 4 and minimum \\(-2\\); two full cycles.",
+          "manual": true
         }
       ]
     },
@@ -14314,6 +14364,104 @@
             "\\(e^{5x}(5\\cos3x+3\\sin3x)\\)",
             "\\(-15e^{5x}\\sin3x\\)",
             "\\(e^{5x}(\\cos3x-\\sin3x)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\cos(\\ln x)\\), where \\(x>0\\)?",
+          "hint": "Chain rule: differentiate the outside, then the inside.",
+          "steps": [
+            {
+              "explain": "Outside function.",
+              "work": "\\(\\dfrac{d}{du}\\cos u=-\\sin u\\)"
+            },
+            {
+              "explain": "Inside function.",
+              "work": "\\(u=\\ln x,\\quad u'=\\dfrac{1}{x}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(-\\sin(\\ln x)\\times\\dfrac{1}{x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B loses the minus sign; C puts the 1/x inside; D forgets the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\sin(\\ln x)}{x}\\)",
+            "\\(\\dfrac{\\sin(\\ln x)}{x}\\)",
+            "\\(-\\sin\\left(\\dfrac{\\ln x}{x}\\right)\\)",
+            "\\(-\\sin(\\ln x)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q19b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) and leave each answer as a single simplified fraction: \\(y=\\dfrac{\\sin x}{1+\\cos x}\\)",
+          "hint": "Quotient rule, then use \\(\\sin^2x+\\cos^2x=1\\).",
+          "steps": [
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^2}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\dfrac{\\cos x+\\cos^2x+\\sin^2x}{(1+\\cos x)^2}\\)"
+            },
+            {
+              "explain": "Pythagorean identity.",
+              "work": "\\(\\dfrac{\\cos x+1}{(1+\\cos x)^2}\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{1}{1+\\cos x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has a sign slip; C divides derivatives; D forgets to cancel."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single simplified fraction",
+              "note": "Cancel a factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "19b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{1+\\cos x}\\)",
+            "\\(\\dfrac{\\cos x-1}{(1+\\cos x)^2}\\)",
+            "\\(-\\dfrac{\\cos x}{\\sin x}\\)",
+            "\\(\\dfrac{1}{(1+\\cos x)^2}\\)"
           ],
           "answer": 0
         }
@@ -23122,6 +23270,53 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-adv-q18a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\cos x^\\circ\\,dx\\)",
+          "hint": "Change degrees to radians before integrating.",
+          "steps": [
+            {
+              "explain": "Degrees to radians.",
+              "work": "\\(x^\\circ=\\dfrac{\\pi x}{180}\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\cos\\dfrac{\\pi x}{180}\\,dx\\)"
+            },
+            {
+              "explain": "Divide by the coefficient of x.",
+              "work": "\\(\\dfrac{180}{\\pi}\\sin\\dfrac{\\pi x}{180}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B treats degrees as radians; C multiplies by the coefficient; D has a sign slip."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "x^\\circ",
+              "note": "Degrees."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "18a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{180}{\\pi}\\sin x^\\circ+C\\)",
+            "\\(\\sin x^\\circ+C\\)",
+            "\\(\\dfrac{\\pi}{180}\\sin x^\\circ+C\\)",
+            "\\(-\\dfrac{180}{\\pi}\\sin x^\\circ+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -4578,6 +4578,53 @@
             "number": "30",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A particle is moving is moving with velocity \\(v=t^2-10t+21\\), \\(t\\ge0\\). The particle is stationary when:",
+          "hint": "Stationary means the velocity is zero.",
+          "steps": [
+            {
+              "explain": "Set \\(v=0\\).",
+              "work": "\\(t^2-10t+21=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((t-3)(t-7)=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(t=3\\ \\text{or}\\ 7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(t=5\\) is where the velocity is smallest (acceleration zero)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "stationary",
+              "note": "\\(v=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(t=3\\)",
+            "\\(t=5\\)",
+            "\\(t=3\\) or \\(7\\)",
+            "\\(t=5\\) or \\(7\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -7943,6 +7990,155 @@
             "number": "21",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-adv-q40",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The acceleration of a particle is given by \\(\\ddot x=4\\cos2t\\), where \\(x\\) is displacement in metres and \\(t\\) is time in seconds. Initially the particle is at the origin with a velocity of 1 ms\\(^{-1}\\).",
+          "parts": [
+            {
+              "id": "caringbah2021-adv-q40a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "a) Show that the velocity of the particle is given by \\(\\dot x=2\\sin2t+1\\)",
+              "hint": "Integrate and use the initial velocity.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dot x=\\int4\\cos2t\\,dt=2\\sin2t+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\) the velocity is 1.",
+                  "work": "\\(1=0+C\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(\\dot x=2\\sin2t+1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use the initial condition."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "40a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dot x=2\\sin2t+C\\) and \\(\\dot x(0)=1\\) gives \\(C=1\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2021-adv-q40b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) Find the time when the particle first comes to rest.",
+              "hint": "Set the velocity to zero and take the first positive time.",
+              "steps": [
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(\\sin2t=-\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "First positive angle.",
+                  "work": "\\(2t=\\dfrac{7\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(t=\\dfrac{7\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{\\pi}{12}\\) gives \\(\\sin=\\dfrac{1}{2}\\); \\(\\dfrac{7\\pi}{6}\\) forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first comes to rest",
+                  "note": "\\(\\dot x=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "40b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{7\\pi}{12}\\) s",
+                "\\(\\dfrac{\\pi}{12}\\) s",
+                "\\(\\dfrac{7\\pi}{6}\\) s",
+                "\\(\\dfrac{11\\pi}{12}\\) s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q40c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "c) Find the displacement, \\(x\\), of the particle in terms of \\(t\\).",
+              "hint": "Integrate the velocity and use x(0) = 0.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=-\\cos2t+t+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\), \\(x=0\\).",
+                  "work": "\\(0=-1+C\\Rightarrow C=1\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(x=-\\cos2t+t+1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B forgets the constant; C has the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of \\(t\\)",
+                  "note": "Find the constant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "40c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=-\\cos2t+t+1\\)",
+                "\\(x=-\\cos2t+t\\)",
+                "\\(x=\\cos2t+t-1\\)",
+                "\\(x=-4\\cos2t+t+4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "40",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10591,6 +10787,121 @@
             "school": "Blacktown Boys High School",
             "grade": "12",
             "number": "28",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2021-adv-q30",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A drug is used to control a medical condition. It is known that the quantity \\(Q\\) milligrams of drug remaining in the body after \\(t\\) hours satisfies an equation of the form \\(Q=Q_0e^{kt}\\) where \\(Q_0\\) and \\(k\\) are constants. The initial dose is 6 milligrams and after 15 hours the amount remaining in the body is half the initial dose.",
+          "parts": [
+            {
+              "id": "caringbah2021-adv-q30a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) Find the values of \\(Q_0\\) and \\(k\\).",
+              "hint": "Use \\(t=0\\) first, then \\(t=15\\).",
+              "steps": [
+                {
+                  "explain": "At \\(t=0\\).",
+                  "work": "\\(Q_0=6\\)"
+                },
+                {
+                  "explain": "At \\(t=15\\) the amount is 3.",
+                  "work": "\\(3=6e^{15k}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(e^{15k}=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(k=\\dfrac{\\ln\\dfrac{1}{2}}{15}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A decaying quantity needs a negative k."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the values",
+                  "note": "Two unknowns."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(Q_0=6\\), \\(k=\\dfrac{\\ln\\dfrac{1}{2}}{15}\\)",
+                "\\(Q_0=6\\), \\(k=\\dfrac{\\ln2}{15}\\)",
+                "\\(Q_0=3\\), \\(k=\\dfrac{\\ln\\dfrac{1}{2}}{15}\\)",
+                "\\(Q_0=6\\), \\(k=15\\ln\\dfrac{1}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) After how long will one-eighth of the initial dose remain?",
+              "hint": "Think about how many halvings give one eighth.",
+              "steps": [
+                {
+                  "explain": "Set up.",
+                  "work": "\\(e^{kt}=\\dfrac{1}{8}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{\\ln\\dfrac{1}{8}}{k}\\)"
+                },
+                {
+                  "explain": "Since one eighth is three halvings.",
+                  "work": "\\(t=3\\times15=45\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "120 treats it as 8 periods."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "one-eighth",
+                  "note": "Three half-lives."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "45 hours",
+                "30 hours",
+                "60 hours",
+                "120 hours"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "30",
             "origin": "teacher"
           }
         }

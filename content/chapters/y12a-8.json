@@ -23281,6 +23281,121 @@
             "number": "19",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-adv-q39",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Max borrows \\(\\$250\\,000\\) to purchase a house. He repays his loan in equal monthly instalments of \\$M for 25 years. Interest is charged at 3% p.a., compounded monthly.",
+          "parts": [
+            {
+              "id": "caringbah2021-adv-q39a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) By first finding expressions for \\(A_1\\), \\(A_2\\) and \\(A_3\\) (the amount owing after 1 month, 2 months and 3 months), find an expression for \\(A_n\\) (the amount owing after \\(n\\) months).",
+              "hint": "Monthly rate is 3% divided by 12.",
+              "steps": [
+                {
+                  "explain": "Rate per month.",
+                  "work": "\\(r=\\dfrac{0.03}{12}=0.0025\\)"
+                },
+                {
+                  "explain": "First months.",
+                  "work": "\\(A_1=250000(1.0025)-M\\)\n\\(A_2=250000(1.0025)^2-M(1.0025+1)\\)\n\\(A_3=250000(1.0025)^3-M(1.0025^2+1.0025+1)\\)"
+                },
+                {
+                  "explain": "The bracket is a geometric series.",
+                  "work": "\\(A_n=250000(1.0025)^n-M\\left(\\dfrac{1.0025^n-1}{0.0025}\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B uses the yearly rate; C ignores interest on repayments."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amount owing",
+                  "note": "Balance after interest and repayment."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "39a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A_n=250000(1.0025)^n-M\\left(\\dfrac{1.0025^n-1}{0.0025}\\right)\\)",
+                "\\(A_n=250000(1.03)^n-M\\left(\\dfrac{1.03^n-1}{0.03}\\right)\\)",
+                "\\(A_n=250000(1.0025)^n-nM\\)",
+                "\\(A_n=250000(1.0025)^n-M(1.0025)^n\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q39b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "b) Find the amount of each monthly instalment, \\$M, and hence calculate the amount of interest Max pays on the loan.",
+              "hint": "The loan is paid off when A₃₀₀ = 0.",
+              "steps": [
+                {
+                  "explain": "Number of months.",
+                  "work": "\\(n=25\\times12=300\\)"
+                },
+                {
+                  "explain": "Set the balance to zero.",
+                  "work": "\\(M=\\dfrac{250000\\times1.0025^{300}\\times0.0025}{1.0025^{300}-1}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(M=1185.53\\)"
+                },
+                {
+                  "explain": "Total paid minus amount borrowed.",
+                  "work": "\\(300\\times1185.53-250000=105659\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "355 659 is the total paid; 833.33 ignores interest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amount of interest",
+                  "note": "Total paid minus loan."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "39b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(M=\\$1185.53\\), interest \\(\\$105\\,659\\)",
+                "\\(M=\\$833.33\\), interest \\(\\$0\\)",
+                "\\(M=\\$1185.53\\), interest \\(\\$355\\,659\\)",
+                "\\(M=\\$1458.33\\), interest \\(\\$187\\,500\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "39",
+            "origin": "teacher"
+          }
         }
       ]
     },

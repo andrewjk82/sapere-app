@@ -11279,6 +11279,69 @@
             "\\(32\\left(\\dfrac{1}{\\sqrt2}-\\dfrac{\\pi}{4}\\right)\\) cm\\(^2\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "caringbah2021-adv-q25",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Peter ties his dog to a post with a 20 m long rope. On one side, the post is 10 m from a fence. Calculate the area correct to 4 significant figures, that the dog can play.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M52.1,155 A90,90 0 1 1 207.9,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"155.0\" x2=\"235.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"200.9\" y2=\"54.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"130.0,155.0 130.0,147.0 122.0,147.0 122.0,155.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"130.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><text x=\"111.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 m</text><text x=\"300.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+          },
+          "hint": "Take the minor segment beyond the fence away from the whole circle.",
+          "steps": [
+            {
+              "explain": "Triangle with two radii and the fence: half the angle has \\(\\cos=\\dfrac{10}{20}\\).",
+              "work": "\\(\\cos\\dfrac{\\theta}{2}=\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{2\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M52.1,155 A90,90 0 1 1 207.9,155 Z\" fill=\"#fef3c7\" stroke=\"none\"/><path d=\"M52.1,155 A90,90 0 1 1 207.9,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"155.0\" x2=\"235.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"200.9\" y2=\"54.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"130.0,155.0 130.0,147.0 122.0,147.0 122.0,155.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"130.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><polygon points=\"130.0,110.0 52.1,155.0 207.9,155.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"130.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"78.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"144.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"300.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Area of the segment cut off.",
+              "work": "\\(\\dfrac{1}{2}\\times20^2\\left(\\dfrac{2\\pi}{3}-\\sin\\dfrac{2\\pi}{3}\\right)=245.67\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M52.1,155 A90,90 0 1 1 207.9,155 Z\" fill=\"#fef3c7\" stroke=\"none\"/><path d=\"M52.1,155 A90,90 0 1 1 207.9,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"155.0\" x2=\"235.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"200.9\" y2=\"54.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"130.0,155.0 130.0,147.0 122.0,147.0 122.0,155.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"130.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><polygon points=\"130.0,110.0 52.1,155.0 207.9,155.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"130.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"78.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"144.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"300.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Area of the full circle.",
+              "work": "\\(\\pi\\times20^2=1256.64\\)"
+            },
+            {
+              "explain": "Subtract (yellow region).",
+              "work": "\\(1256.64-245.67=1011\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M52.1,155 A90,90 0 1 1 207.9,155 Z\" fill=\"#fef3c7\" stroke=\"none\"/><path d=\"M52.1,155 A90,90 0 1 1 207.9,155\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"155.0\" x2=\"235.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"200.9\" y2=\"54.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"130.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polygon points=\"130.0,155.0 130.0,147.0 122.0,147.0 122.0,155.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"130.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><text x=\"111.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 m</text><text x=\"300.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1257 ignores the fence; 245.7 is the part the dog cannot reach; 1184 uses the triangle instead of the segment."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "10 m from a fence",
+              "note": "Segment is removed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "options": [
+            "1011 m²",
+            "1257 m²",
+            "245.7 m²",
+            "1184 m²"
+          ],
+          "answer": 0
         }
       ]
     },

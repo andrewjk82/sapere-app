@@ -6106,6 +6106,53 @@
             "\\(x<1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(|7x-12|\\ge16\\)",
+          "hint": "An absolute value that is at least 16 gives two inequalities.",
+          "steps": [
+            {
+              "explain": "Split into two cases.",
+              "work": "\\(7x-12\\ge16\\quad\\text{or}\\quad7x-12\\le-16\\)"
+            },
+            {
+              "explain": "First case.",
+              "work": "\\(7x\\ge28\\Rightarrow x\\ge4\\)"
+            },
+            {
+              "explain": "Second case.",
+              "work": "\\(7x\\le-4\\Rightarrow x\\le-\\dfrac{4}{7}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B is the inside region; C misses one case; D has a sign slip."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le-\\dfrac{4}{7}\\) or \\(x\\ge4\\)",
+            "\\(-\\dfrac{4}{7}\\le x\\le4\\)",
+            "\\(x\\ge4\\)",
+            "\\(x\\le\\dfrac{4}{7}\\) or \\(x\\ge4\\)"
+          ],
+          "answer": 0
         }
       ]
     },

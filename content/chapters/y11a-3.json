@@ -17511,6 +17511,104 @@
             "\\((-9,0)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the domain for \\(y=\\dfrac{2x}{\\sqrt{x+2}}\\)",
+          "hint": "A square root in a denominator has two conditions.",
+          "steps": [
+            {
+              "explain": "Inside a square root cannot be negative.",
+              "work": "\\(x+2\\ge0\\)"
+            },
+            {
+              "explain": "The denominator cannot be zero.",
+              "work": "\\(x+2\\ne0\\)"
+            },
+            {
+              "explain": "Put them together.",
+              "work": "\\(x+2>0\\Rightarrow x>-2\\)"
+            },
+            {
+              "explain": "Interval notation.",
+              "work": "\\((-2,\\infty)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A includes −2, which divides by zero; B and D use the wrong side."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Root and denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([-2,\\infty)\\)",
+            "\\((-\\infty,-2]\\)",
+            "\\((-2,\\infty)\\)",
+            "\\((-\\infty,-2)\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "caringbah2021-adv-q34",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "State the natural domain of the function \\(f(x)=\\dfrac{1}{\\sqrt{2-x^2}}\\)",
+          "hint": "The expression under the root must be strictly positive.",
+          "steps": [
+            {
+              "explain": "Condition.",
+              "work": "\\(2-x^2>0\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(x^2<2\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(-\\sqrt2<x<\\sqrt2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B includes points that divide by zero; D is where the root is undefined."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "natural domain",
+              "note": "Strictly positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\sqrt2,\\sqrt2)\\)",
+            "\\([-\\sqrt2,\\sqrt2]\\)",
+            "\\((-2,2)\\)",
+            "\\((-\\infty,-\\sqrt2)\\cup(\\sqrt2,\\infty)\\)"
+          ],
+          "answer": 0
         }
       ]
     },

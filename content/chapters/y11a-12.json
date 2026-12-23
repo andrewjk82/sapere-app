@@ -3258,6 +3258,113 @@
             "\\(\\dfrac{145}{269}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "caringbah2021-adv-q13",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Annabelle takes 2 cans, without replacement, from a refrigerator that contains 8 cans of Pepsi, 4 cans of Coke and 3 cans of Sprite. Find the probability that Annabelle gets:",
+          "parts": [
+            {
+              "id": "caringbah2021-adv-q13a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) 2 of the same drink",
+              "hint": "Add the chances of two Pepsi, two Coke and two Sprite.",
+              "steps": [
+                {
+                  "explain": "15 cans in total; after one is taken there are 14.",
+                  "work": "\\(8+4+3=15\\)"
+                },
+                {
+                  "explain": "Two Pepsi, two Coke, two Sprite.",
+                  "work": "\\(\\dfrac{8}{15}\\times\\dfrac{7}{14}+\\dfrac{4}{15}\\times\\dfrac{3}{14}+\\dfrac{3}{15}\\times\\dfrac{2}{14}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{56+12+6}{210}=\\dfrac{74}{210}=\\dfrac{37}{105}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{89}{225}\\) replaces the first can; \\(\\dfrac{68}{105}\\) is different drinks."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "same drink",
+                  "note": "Three cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{37}{105}\\)",
+                "\\(\\dfrac{89}{225}\\)",
+                "\\(\\dfrac{68}{105}\\)",
+                "\\(\\dfrac{4}{15}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q13b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) At least one Pepsi",
+              "hint": "Subtract the chance of no Pepsi from 1.",
+              "steps": [
+                {
+                  "explain": "No Pepsi: 7 non-Pepsi cans.",
+                  "work": "\\(\\dfrac{7}{15}\\times\\dfrac{6}{14}=\\dfrac{1}{5}\\)"
+                },
+                {
+                  "explain": "Complement.",
+                  "work": "\\(1-\\dfrac{1}{5}=\\dfrac{4}{5}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{1}{5}\\) is no Pepsi; \\(\\dfrac{176}{225}\\) replaces the first can."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "At least one",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{5}\\)",
+                "\\(\\dfrac{1}{5}\\)",
+                "\\(\\dfrac{8}{15}\\)",
+                "\\(\\dfrac{176}{225}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
         }
       ]
     },

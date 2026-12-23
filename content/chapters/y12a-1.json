@@ -6594,6 +6594,53 @@
               "note": "Rewrite each term in base 3, then apply the infinite GP sum formula."
             }
           ]
+        },
+        {
+          "id": "caringbah2021-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\sum_{r=1}^{6}r^r\\)",
+          "hint": "Write out every term: each number is raised to itself.",
+          "steps": [
+            {
+              "explain": "Terms.",
+              "work": "\\(1^1+2^2+3^3+4^4+5^5+6^6\\)"
+            },
+            {
+              "explain": "Evaluate each.",
+              "work": "\\(1+4+27+256+3125+46656\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(50069\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "3413 stops at \\(r=5\\) wrongly; 46656 is only the last term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(r\\) changes in base and power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "50069",
+            "3413",
+            "46656",
+            "50070"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13459,6 +13506,61 @@
             "number": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-adv-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Kloe has taken up golf, each year she plays 30 rounds of golf. In 2011 she totalled 3300 shots, in 2021 she totalled 2760 shots. The number of shots she took each year decreased by the same amount. To make it as a professional golfer she needs to get under 2115 shots in her 30 rounds. If this trend continues, in what year can she become a professional golfer?",
+          "hint": "The yearly totals form an arithmetic sequence.",
+          "steps": [
+            {
+              "explain": "2011 is term 1 and 2021 is term 11.",
+              "work": "\\(3300+10d=2760\\)"
+            },
+            {
+              "explain": "Find d.",
+              "work": "\\(d=-54\\)"
+            },
+            {
+              "explain": "Need a total under 2115.",
+              "work": "\\(3300-54(n-1)<2115\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n>22.94\\Rightarrow n=23\\)"
+            },
+            {
+              "explain": "Term 23 is 22 years after 2011.",
+              "work": "\\(2033\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "In 2032 she takes 2166 shots; 2034 is a year late."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "under 2115",
+              "note": "Strictly less."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          },
+          "options": [
+            "2033",
+            "2032",
+            "2034",
+            "2043"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -19573,6 +19675,204 @@
             "2324522934"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A geometric sequence has a first term of 20 and a common ratio of \\(-1.5\\), find the 5\\(^{\\text{th}}\\) term.",
+          "hint": "Use the nth term of a geometric sequence.",
+          "steps": [
+            {
+              "explain": "Write the nth term rule.",
+              "work": "\\(T_n=ar^{n-1}\\)"
+            },
+            {
+              "explain": "Substitute \\(a=20\\), \\(r=-1.5\\) and \\(n=5\\).",
+              "work": "\\(T_5=20\\times(-1.5)^4\\)"
+            },
+            {
+              "explain": "An even power is positive.",
+              "work": "\\((-1.5)^4=\\dfrac{81}{16}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(20\\times\\dfrac{81}{16}=101\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The negative answer loses the even power; \\(-151\\dfrac{7}{8}\\) is the 6th-power pattern; 12.5 adds instead of multiplying."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "common ratio",
+              "note": "Multiply each time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(12.5\\)",
+            "\\(-151\\dfrac{7}{8}\\)",
+            "\\(101\\dfrac{1}{4}\\)",
+            "\\(-101\\dfrac{1}{4}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "caringbah2021-adv-q36",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Aurelia cuts rectangles of equal height from a strip of paper and arranges them in a row. The first rectangle has a length of 10 cm. The second rectangle has a length of 9.6 cm. The length of each subsequent rectangle is 96% of the length of the previous rectangle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 115\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M20,40 H290 M20,85 H290\" stroke=\"#1e293b\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"290.0\" y1=\"40.0\" x2=\"350.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"290.0\" y1=\"85.0\" x2=\"350.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"20.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"40.0\" x2=\"70.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"118.0\" y1=\"40.0\" x2=\"118.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"164.0\" y1=\"40.0\" x2=\"164.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"45.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm</text><text x=\"400.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"400.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "caringbah2021-adv-q36a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "a) Find the length of the 5\\(^{\\text{th}}\\) rectangular strip, correct to 3 significant figures",
+              "hint": "Geometric sequence with ratio 0.96.",
+              "steps": [
+                {
+                  "explain": "Rule.",
+                  "work": "\\(T_5=10\\times0.96^4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 115\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M20,40 H290 M20,85 H290\" stroke=\"#1e293b\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"290.0\" y1=\"40.0\" x2=\"350.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"290.0\" y1=\"85.0\" x2=\"350.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"20.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"40\" width=\"50\" height=\"45\" fill=\"#fde68a\" stroke=\"#1e293b\"/><rect x=\"70\" y=\"40\" width=\"48\" height=\"45\" fill=\"#bfdbfe\" stroke=\"#1e293b\"/><rect x=\"118\" y=\"40\" width=\"46\" height=\"45\" fill=\"#bbf7d0\" stroke=\"#1e293b\"/><text x=\"94.0\" y=\"67.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.6</text><text x=\"141.0\" y=\"67.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.216</text><text x=\"45.0\" y=\"67.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"70.0\" y1=\"40.0\" x2=\"70.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"118.0\" y1=\"40.0\" x2=\"118.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"164.0\" y1=\"40.0\" x2=\"164.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"45.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm</text><text x=\"400.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"400.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(8.49\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "8.15 uses power 5; 8.40 subtracts 0.4 each time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "5\\(^{\\text{th}}\\)",
+                  "note": "Power 4."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "36a",
+                "origin": "teacher"
+              },
+              "options": [
+                "8.49 cm",
+                "8.15 cm",
+                "8.40 cm",
+                "8.85 cm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q36b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) Find the length required to make the first 10 rectangles, correct to 3 significant figures",
+              "hint": "Sum of 10 terms.",
+              "steps": [
+                {
+                  "explain": "Sum formula.",
+                  "work": "\\(S_{10}=\\dfrac{10(1-0.96^{10})}{1-0.96}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(83.8\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "250 is the limiting sum; 66.5 is the 10th term times 10."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first 10",
+                  "note": "Series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "36b",
+                "origin": "teacher"
+              },
+              "options": [
+                "83.8 cm",
+                "82.0 cm",
+                "250 cm",
+                "66.5 cm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q36c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "c) If Aurelia had a strip of paper 2.4 m in length, explain with working, if this is sufficient to make an unlimited number of rectangles.",
+              "hint": "Find the limiting sum.",
+              "steps": [
+                {
+                  "explain": "Limiting sum exists because the ratio is less than 1.",
+                  "work": "\\(S_\\infty=\\dfrac{10}{1-0.96}=250\\text{ cm}\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(250\\text{ cm}=2.5\\text{ m}>2.4\\text{ m}\\)"
+                },
+                {
+                  "explain": "So 2.4 m is not enough for an unlimited number.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "unlimited",
+                  "note": "Limiting sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "36c",
+                "origin": "teacher"
+              },
+              "answer": "\\(S_\\infty=250\\) cm \\(=2.5\\) m \\(>2.4\\) m, so the strip is not sufficient.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "36",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -33202,6 +33502,172 @@
             "school": "Blacktown Boys High School",
             "grade": "12",
             "number": "24",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2021-adv-q22",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Jasmine's salary in her job increases by the same amount every year. In the 4\\(^{\\text{th}}\\) year at her job she earned \\(\\$81\\,000\\). In the 9\\(^{\\text{th}}\\) year of her job she earned \\(\\$98\\,500\\).",
+          "parts": [
+            {
+              "id": "caringbah2021-adv-q22a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "a) Find how much Jasmine earned in the first year of her job and by how much her pay increases each year.",
+              "hint": "Write two equations using the nth term of an arithmetic sequence.",
+              "steps": [
+                {
+                  "explain": "Two terms.",
+                  "work": "\\(a+3d=81000\\)\n\\(a+8d=98500\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(5d=17500\\Rightarrow d=3500\\)"
+                },
+                {
+                  "explain": "Substitute back.",
+                  "work": "\\(a=81000-10500=70500\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use 4 or 6 gaps wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "increases each year",
+                  "note": "Arithmetic."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "First year \\(\\$70\\,500\\), increase \\(\\$3500\\)",
+                "First year \\(\\$67\\,000\\), increase \\(\\$3500\\)",
+                "First year \\(\\$70\\,500\\), increase \\(\\$2917\\)",
+                "First year \\(\\$74\\,000\\), increase \\(\\$3500\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "b) How much will Jasmine have earned in total after working at her job for 15 years?",
+              "hint": "Sum of an arithmetic series.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_n=\\dfrac{n}{2}\\left(2a+(n-1)d\\right)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(S_{15}=\\dfrac{15}{2}(141000+14\\times3500)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(7.5\\times190000=1425000\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "119 500 is only the 15th year; 2 850 000 forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in total",
+                  "note": "Series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$1\\,425\\,000\\)",
+                "\\(\\$119\\,500\\)",
+                "\\(\\$2\\,850\\,000\\)",
+                "\\(\\$1\\,477\\,500\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-adv-q22c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "c) Bree started a job at the same time, and with the same starting salary as Jasmine. Bree's salary, however, increased by 2% per annum. With the use of logarithms, show in which year will her income first be greater than \\(\\$100\\,000\\)?",
+              "hint": "Geometric sequence: solve the inequality with logs.",
+              "steps": [
+                {
+                  "explain": "Year n salary.",
+                  "work": "\\(70500\\times1.02^{n-1}>100000\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(1.02^{n-1}>1.41844\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(n-1>\\dfrac{\\ln1.41844}{\\ln1.02}=17.65\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(n>18.65\\)"
+                },
+                {
+                  "explain": "Next whole year.",
+                  "work": "\\(n=19\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "18 is still below; 20 is a year late."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first be greater",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "options": [
+                "19th year",
+                "18th year",
+                "20th year",
+                "16th year"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "22",
             "origin": "teacher"
           }
         }

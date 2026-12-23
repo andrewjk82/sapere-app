@@ -10771,6 +10771,57 @@
             "\\(\\dfrac{30x^2-6x+10}{(x^2+1)^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q19a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) and leave each answer as a single simplified fraction: \\(y=(3x-4)\\sqrt{5-2x}\\)",
+          "hint": "Product rule, then use a common denominator.",
+          "steps": [
+            {
+              "explain": "Derivatives of the parts.",
+              "work": "\\(u'=3,\\quad v'=-\\dfrac{1}{\\sqrt{5-2x}}\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(3\\sqrt{5-2x}-\\dfrac{3x-4}{\\sqrt{5-2x}}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{3(5-2x)-(3x-4)}{\\sqrt{5-2x}}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{19-9x}{\\sqrt{5-2x}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose a sign or a factor when combining."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single simplified fraction",
+              "note": "Combine at the end."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "19a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{19-9x}{\\sqrt{5-2x}}\\)",
+            "\\(\\dfrac{11-3x}{\\sqrt{5-2x}}\\)",
+            "\\(\\dfrac{-3}{\\sqrt{5-2x}}\\)",
+            "\\(\\dfrac{19-3x}{\\sqrt{5-2x}}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

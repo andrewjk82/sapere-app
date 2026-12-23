@@ -22490,6 +22490,48 @@
           },
           "answer": "Expanding gives \\(\\tan\\theta-\\cot\\theta+\\cot\\theta-\\tan\\theta=0\\).",
           "manual": true
+        },
+        {
+          "id": "caringbah2021-adv-q23",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\dfrac{\\cos\\theta}{1-\\sin\\theta}-\\tan\\theta=\\sec\\theta\\)",
+          "hint": "Use a common denominator, then \\(\\sin^2\\theta+\\cos^2\\theta=1\\).",
+          "steps": [
+            {
+              "explain": "Write tan as sine over cosine and use a common denominator.",
+              "work": "\\(\\dfrac{\\cos^2\\theta-\\sin\\theta(1-\\sin\\theta)}{\\cos\\theta(1-\\sin\\theta)}\\)"
+            },
+            {
+              "explain": "Expand the top.",
+              "work": "\\(\\dfrac{\\cos^2\\theta+\\sin^2\\theta-\\sin\\theta}{\\cos\\theta(1-\\sin\\theta)}\\)"
+            },
+            {
+              "explain": "Pythagorean identity.",
+              "work": "\\(\\dfrac{1-\\sin\\theta}{\\cos\\theta(1-\\sin\\theta)}\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{1}{\\cos\\theta}=\\sec\\theta\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Work on the left side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "answer": "Multiply the first fraction by \\(\\dfrac{1+\\sin\\theta}{1+\\sin\\theta}\\) to get \\(\\sec\\theta+\\tan\\theta\\), then subtract \\(\\tan\\theta\\).",
+          "manual": true
         }
       ]
     },

@@ -14443,6 +14443,57 @@
             "\\(\\dfrac{1}{2}\\ln|x|+e^{2x}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int_2^3 e^{5-2x}\\,dx\\), expressing your answer as a single simplified fraction",
+          "hint": "Divide by the coefficient of x, which is negative.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac{1}{2}\\left[e^{5-2x}\\right]_2^3\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-\\dfrac{1}{2}\\left(e^{-1}-e^{1}\\right)\\)"
+            },
+            {
+              "explain": "Tidy.",
+              "work": "\\(\\dfrac{1}{2}\\left(e-\\dfrac{1}{e}\\right)\\)"
+            },
+            {
+              "explain": "Single fraction.",
+              "work": "\\(\\dfrac{e^2-1}{2e}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B loses the negative sign; C forgets the half; D adds."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single simplified fraction",
+              "note": "Common denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{e^2-1}{2e}\\)",
+            "\\(\\dfrac{1-e^2}{2e}\\)",
+            "\\(\\dfrac{e^2-1}{e}\\)",
+            "\\(\\dfrac{e^2+1}{2e}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
