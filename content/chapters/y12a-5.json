@@ -8809,6 +8809,156 @@
             "number": "3a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\ln(\\sin x)\\)?",
+          "hint": "Derivative of ln f is f′ over f.",
+          "steps": [
+            {
+              "explain": "Rule.",
+              "work": "\\(\\dfrac{\\cos x}{\\sin x}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\cot x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others are not f′ over f."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Log chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan x\\)",
+            "\\(\\operatorname{cosec}x\\)",
+            "\\(\\cot x\\)",
+            "\\(\\ln(\\cos x)\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "girr2021-adv-q19ab",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about the function \\(\\sqrt{5x^2+1}\\).",
+          "parts": [
+            {
+              "id": "girr2021-adv-q19a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find \\(\\dfrac{d}{dx}\\sqrt{5x^2+1}\\).",
+              "hint": "Chain rule with a half power.",
+              "steps": [
+                {
+                  "explain": "Power form.",
+                  "work": "\\((5x^2+1)^{\\frac{1}{2}}\\)"
+                },
+                {
+                  "explain": "Chain rule.",
+                  "work": "\\(\\dfrac{1}{2}(5x^2+1)^{-\\frac{1}{2}}\\times10x\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{5x}{\\sqrt{5x^2+1}}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others miss a half or the inner derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5x}{\\sqrt{5x^2+1}}\\)",
+                "\\(\\dfrac{10x}{\\sqrt{5x^2+1}}\\)",
+                "\\(\\dfrac{1}{2\\sqrt{5x^2+1}}\\)",
+                "\\(5x\\sqrt{5x^2+1}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q19b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence find \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{5x^2+1}}\\,dx\\).",
+              "hint": "Reverse part (a).",
+              "steps": [
+                {
+                  "explain": "From part (a).",
+                  "work": "\\(\\int\\dfrac{5x}{\\sqrt{5x^2+1}}\\,dx=\\sqrt{5x^2+1}\\)"
+                },
+                {
+                  "explain": "Divide by 5.",
+                  "work": "\\(\\dfrac{1}{5}\\sqrt{5x^2+1}+C\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others mishandle the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{5}\\sqrt{5x^2+1}+C\\)",
+                "\\(5\\sqrt{5x^2+1}+C\\)",
+                "\\(\\sqrt{5x^2+1}+C\\)",
+                "\\(\\dfrac{1}{10}\\sqrt{5x^2+1}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "19ab",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -15575,6 +15575,109 @@
             "\\(\\dfrac{177}{367}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "girr2021-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Two boxes each contain four stones that differ only in colour. Box 1 contains four black stones. Box 2 contains two black stones and two white stones. A box is chosen randomly, and one stone is drawn randomly from it. Each box is equally likely to be chosen, as is each stone.",
+          "parts": [
+            {
+              "id": "girr2021-adv-q21a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) What is the probability that the randomly drawn stone is black?",
+              "hint": "Add the two branches.",
+              "steps": [
+                {
+                  "explain": "Branches.",
+                  "work": "\\(\\dfrac{1}{2}\\times1+\\dfrac{1}{2}\\times\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Total.",
+                  "work": "\\(\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "One choice is the answer to part (b)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "black",
+                  "note": "Tree diagram."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{3}{4}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{2}{3}\\)",
+                "\\(\\dfrac{1}{4}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) It is not known from which box the stone has been drawn. Given that the stone that is drawn is black, what is the probability that it was drawn from Box 1?",
+              "hint": "Box 1 and black over black.",
+              "steps": [
+                {
+                  "explain": "Box 1 and black.",
+                  "work": "\\(\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Divide by P(black).",
+                  "work": "\\(\\dfrac{\\dfrac{1}{2}}{\\dfrac{3}{4}}=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "One choice ignores the information given."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Given that",
+                  "note": "Conditional."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{3}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{3}{4}\\)",
+                "\\(\\dfrac{1}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     }

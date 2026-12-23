@@ -23209,6 +23209,88 @@
             "\\(g[f(x)]\\) is an odd function."
           ],
           "answer": 2
+        },
+        {
+          "id": "girr2021-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is NOT an even function?",
+          "hint": "Even means f(−x) = f(x).",
+          "steps": [
+            {
+              "explain": "Test the first.",
+              "work": "\\(f(-x)=(x+2)^2\\ne(x-2)^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others satisfy f(−x) = f(x)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT an even function",
+              "note": "Replace x with −x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=(x-2)^2\\)",
+            "\\(f(x)=|x|\\)",
+            "\\(f(x)=\\cos x\\)",
+            "\\(f(x)=e^x+e^{-x}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "girr2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(f(x)=\\log_e(x-3)\\) and \\(g(x)=x+4\\), the domain of \\(f(g(x))\\) is",
+          "hint": "Form the composite first.",
+          "steps": [
+            {
+              "explain": "Composite.",
+              "work": "\\(f(g(x))=\\ln(x+1)\\)"
+            },
+            {
+              "explain": "The log needs a positive input.",
+              "work": "\\(x+1>0\\Rightarrow x>-1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "x > 3 is the domain of f alone."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Positive argument."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\ge-4\\)",
+            "\\(x>-1\\)",
+            "\\(x>3\\)",
+            "\\(x\\ge3\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -29104,6 +29186,53 @@
           },
           "answer": "Turning point \\(\\left(\\dfrac{1}{2},2\\right)\\), intercepts \\((0,0)\\) and \\((1,0)\\), asymptote \\(y=-4\\) as \\(x\\to-\\infty\\); the curve falls steeply for \\(x>1\\).",
           "manual": true
+        },
+        {
+          "id": "girr2021-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph \\(y=x^2+4x+7\\) is reflected in the \\(y\\)-axis, followed by a translation of 2 units to the right. What is the equation of the new graph?",
+          "hint": "Do the reflection first, then replace x with x − 2.",
+          "steps": [
+            {
+              "explain": "Reflect in the y-axis.",
+              "work": "\\(y=(-x)^2+4(-x)+7\\)"
+            },
+            {
+              "explain": "Translate right: replace x with x − 2.",
+              "work": "\\(y=(-(x-2))^2+4(-(x-2))+7\\)"
+            },
+            {
+              "explain": "Simplify inside.",
+              "work": "\\(y=(-x+2)^2+4(-x+2)+7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A does the translation before the reflection; C and D reflect in the x-axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "followed by",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=(-x-2)^2+4(-x-2)+7\\)",
+            "\\(y=(-x+2)^2+4(-x+2)+7\\)",
+            "\\(-y=(x+2)^2+4(x+2)+7\\)",
+            "\\(-y=(x-2)^2+4(x-2)+7\\)"
+          ],
+          "answer": 1
         }
       ]
     },

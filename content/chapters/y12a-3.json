@@ -260,6 +260,49 @@
             "\\(20\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girr2021-adv-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{2x+5}{x^2}\\,dx\\).",
+          "hint": "Split into two fractions.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int\\left(\\dfrac{2}{x}+5x^{-2}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\ln|x|-5x^{-1}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have sign or power slips."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Split first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\ln|x|-\\dfrac{5}{x}+C\\)",
+            "\\(2\\ln|x|+\\dfrac{5}{x}+C\\)",
+            "\\(\\ln(x^2)-\\dfrac{5}{x^3}+C\\)",
+            "\\(2\\ln|x|-\\dfrac{10}{x^3}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -2723,6 +2766,55 @@
             "8"
           ],
           "answer": 1
+        },
+        {
+          "id": "girr2021-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of the function \\(y=f(x)\\) is shown below. Given that \\(\\displaystyle\\int_0^{x_2}f(x)\\,dx=-3\\), \\(\\displaystyle\\int_0^{x_3}f(x)\\,dx=-1\\), and \\(\\displaystyle\\int_0^{x_4}f(x)\\,dx=-4\\), what is the value of \\(\\displaystyle\\int_{x_2}^{x_4}f(x)\\,dx\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.8\" y1=\"110.0\" x2=\"350.8\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"357.2,110.0 349.2,113.2 349.2,106.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"168.8\" x2=\"50.0\" y2=\"40.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"50.0,34.4 53.2,42.4 46.8,42.4\" fill=\"#1e293b\"/><polyline points=\"50.0,78.5 50.3,78.4 50.5,78.2 50.8,77.9 51.1,77.6 51.4,77.2 51.7,76.8 52.0,76.4 52.4,75.9 52.8,75.5 53.2,75.0 53.6,74.6 54.0,74.2 54.5,73.8 55.0,73.4 55.6,73.1 56.1,72.9 56.7,72.7 57.4,72.6 58.0,72.6 58.8,72.7 59.5,72.9 60.3,73.3 61.1,73.7 62.0,74.3 62.9,75.0 63.9,75.9 64.9,76.8 66.0,77.9 67.0,79.0 68.2,80.3 69.3,81.6 70.5,83.0 71.8,84.5 73.0,86.0 74.3,87.6 75.7,89.3 77.0,90.9 78.4,92.7 79.8,94.4 81.2,96.2 82.6,97.9 84.1,99.7 85.6,101.5 87.1,103.2 88.6,105.0 90.1,106.7 91.7,108.4 93.2,110.0 94.8,111.7 96.3,113.5 97.9,115.5 99.6,117.6 101.2,119.8 102.9,122.0 104.6,124.3 106.3,126.6 108.0,129.0 109.7,131.3 111.5,133.6 113.3,135.9 115.1,138.0 116.9,140.1 118.8,142.1 120.7,144.0 122.6,145.7 124.5,147.3 126.4,148.6 128.4,149.8 130.3,150.7 132.3,151.4 134.4,151.9 136.4,152.0 138.5,151.8 140.7,151.3 142.9,150.6 145.2,149.5 147.6,148.2 150.0,146.7 152.5,144.9 155.0,143.1 157.5,141.0 160.0,138.9 162.5,136.6 165.1,134.3 167.6,131.9 170.0,129.5 172.5,127.1 174.9,124.8 177.2,122.5 179.5,120.3 181.8,118.1 183.9,116.1 186.0,114.3 188.0,112.7 189.8,111.2 191.6,110.0 193.2,108.9 194.8,108.0 196.3,107.0 197.6,106.2 198.9,105.4 200.2,104.7 201.3,104.0 202.4,103.4 203.5,102.8 204.5,102.3 205.5,101.9 206.4,101.5 207.4,101.1 208.3,100.8 209.2,100.5 210.1,100.3 211.0,100.1 211.9,99.9 212.8,99.8 213.8,99.7 214.8,99.6 215.8,99.5 216.9,99.5 218.0,99.5 219.2,99.5 220.3,99.6 221.5,99.8 222.6,99.9 223.8,100.2 225.0,100.5 226.2,100.8 227.3,101.1 228.5,101.5 229.7,102.0 230.9,102.4 232.1,102.9 233.3,103.4 234.5,104.0 235.7,104.5 236.9,105.1 238.2,105.7 239.4,106.3 240.6,106.9 241.8,107.5 243.1,108.1 244.3,108.8 245.6,109.4 246.8,110.0 248.1,110.7 249.3,111.4 250.6,112.2 251.9,113.1 253.2,114.0 254.5,115.0 255.9,116.0 257.2,117.1 258.5,118.1 259.9,119.2 261.2,120.2 262.5,121.3 263.9,122.3 265.2,123.3 266.5,124.2 267.9,125.1 269.2,125.9 270.5,126.6 271.8,127.3 273.0,127.8 274.3,128.3 275.6,128.6 276.8,128.8 278.0,128.9 279.2,128.9 280.4,128.7 281.6,128.5 282.7,128.2 283.9,127.8 285.1,127.3 286.2,126.7 287.3,126.1 288.5,125.4 289.6,124.7 290.7,123.9 291.8,123.0 292.9,122.1 294.0,121.1 295.1,120.1 296.1,119.1 297.2,118.0 298.2,116.9 299.3,115.8 300.3,114.7 301.4,113.5 302.4,112.4 303.4,111.2 304.4,110.0 305.4,108.8 306.4,107.5 307.4,106.1 308.4,104.7 309.4,103.2 310.4,101.6 311.3,100.0 312.3,98.4 313.3,96.7 314.2,95.1 315.2,93.3 316.1,91.6 317.0,89.9 317.9,88.2 318.8,86.4 319.7,84.7 320.5,83.0 321.4,81.4 322.2,79.7 323.0,78.1 323.8,76.6 324.6,75.0 325.3,73.6 326.0,72.2 326.7,70.8 327.4,69.5 328.0,68.1 328.7,66.7 329.3,65.4 330.0,64.0 330.6,62.6 331.2,61.3 331.7,60.0 332.3,58.7 332.8,57.4 333.4,56.2 333.9,55.0 334.3,53.8 334.8,52.7 335.2,51.6 335.7,50.5 336.1,49.6 336.4,48.6 336.8,47.7 337.1,46.9 337.5,46.2 337.7,45.5 338.0,44.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"84.2\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₁</text><text x=\"200.6\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₂</text><text x=\"238.8\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₃</text><text x=\"315.4\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₄</text><text x=\"38.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"363.2\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"40.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"296.8\" y=\"44.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text></svg>"
+          },
+          "hint": "Subtract the two integrals that start at zero.",
+          "steps": [
+            {
+              "explain": "Split the integral.",
+              "work": "\\(\\int_{x_2}^{x_4}=\\int_0^{x_4}-\\int_0^{x_2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"191.6,110.0 191.6,110.0 193.2,108.9 194.8,108.0 196.3,107.0 197.6,106.2 198.9,105.4 200.2,104.7 201.3,104.0 202.4,103.4 203.5,102.8 204.5,102.3 205.5,101.9 206.4,101.5 207.4,101.1 208.3,100.8 209.2,100.5 210.1,100.3 211.0,100.1 211.9,99.9 212.8,99.8 213.8,99.7 214.8,99.6 215.8,99.5 216.9,99.5 218.0,99.5 219.2,99.5 220.3,99.6 221.5,99.8 222.6,99.9 223.8,100.2 225.0,100.5 226.2,100.8 227.3,101.1 228.5,101.5 229.7,102.0 230.9,102.4 232.1,102.9 233.3,103.4 234.5,104.0 235.7,104.5 236.9,105.1 238.2,105.7 239.4,106.3 240.6,106.9 241.8,107.5 243.1,108.1 244.3,108.8 245.6,109.4 246.8,110.0 248.1,110.7 249.3,111.4 250.6,112.2 251.9,113.1 253.2,114.0 254.5,115.0 255.9,116.0 257.2,117.1 258.5,118.1 259.9,119.2 261.2,120.2 262.5,121.3 263.9,122.3 265.2,123.3 266.5,124.2 267.9,125.1 269.2,125.9 270.5,126.6 271.8,127.3 273.0,127.8 274.3,128.3 275.6,128.6 276.8,128.8 278.0,128.9 279.2,128.9 280.4,128.7 281.6,128.5 282.7,128.2 283.9,127.8 285.1,127.3 286.2,126.7 287.3,126.1 288.5,125.4 289.6,124.7 290.7,123.9 291.8,123.0 292.9,122.1 294.0,121.1 295.1,120.1 296.1,119.1 297.2,118.0 298.2,116.9 299.3,115.8 300.3,114.7 301.4,113.5 302.4,112.4 303.4,111.2 304.4,110.0 304.4,110.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"30.8\" y1=\"110.0\" x2=\"350.8\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"357.2,110.0 349.2,113.2 349.2,106.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"168.8\" x2=\"50.0\" y2=\"40.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"50.0,34.4 53.2,42.4 46.8,42.4\" fill=\"#1e293b\"/><polyline points=\"50.0,78.5 50.3,78.4 50.5,78.2 50.8,77.9 51.1,77.6 51.4,77.2 51.7,76.8 52.0,76.4 52.4,75.9 52.8,75.5 53.2,75.0 53.6,74.6 54.0,74.2 54.5,73.8 55.0,73.4 55.6,73.1 56.1,72.9 56.7,72.7 57.4,72.6 58.0,72.6 58.8,72.7 59.5,72.9 60.3,73.3 61.1,73.7 62.0,74.3 62.9,75.0 63.9,75.9 64.9,76.8 66.0,77.9 67.0,79.0 68.2,80.3 69.3,81.6 70.5,83.0 71.8,84.5 73.0,86.0 74.3,87.6 75.7,89.3 77.0,90.9 78.4,92.7 79.8,94.4 81.2,96.2 82.6,97.9 84.1,99.7 85.6,101.5 87.1,103.2 88.6,105.0 90.1,106.7 91.7,108.4 93.2,110.0 94.8,111.7 96.3,113.5 97.9,115.5 99.6,117.6 101.2,119.8 102.9,122.0 104.6,124.3 106.3,126.6 108.0,129.0 109.7,131.3 111.5,133.6 113.3,135.9 115.1,138.0 116.9,140.1 118.8,142.1 120.7,144.0 122.6,145.7 124.5,147.3 126.4,148.6 128.4,149.8 130.3,150.7 132.3,151.4 134.4,151.9 136.4,152.0 138.5,151.8 140.7,151.3 142.9,150.6 145.2,149.5 147.6,148.2 150.0,146.7 152.5,144.9 155.0,143.1 157.5,141.0 160.0,138.9 162.5,136.6 165.1,134.3 167.6,131.9 170.0,129.5 172.5,127.1 174.9,124.8 177.2,122.5 179.5,120.3 181.8,118.1 183.9,116.1 186.0,114.3 188.0,112.7 189.8,111.2 191.6,110.0 193.2,108.9 194.8,108.0 196.3,107.0 197.6,106.2 198.9,105.4 200.2,104.7 201.3,104.0 202.4,103.4 203.5,102.8 204.5,102.3 205.5,101.9 206.4,101.5 207.4,101.1 208.3,100.8 209.2,100.5 210.1,100.3 211.0,100.1 211.9,99.9 212.8,99.8 213.8,99.7 214.8,99.6 215.8,99.5 216.9,99.5 218.0,99.5 219.2,99.5 220.3,99.6 221.5,99.8 222.6,99.9 223.8,100.2 225.0,100.5 226.2,100.8 227.3,101.1 228.5,101.5 229.7,102.0 230.9,102.4 232.1,102.9 233.3,103.4 234.5,104.0 235.7,104.5 236.9,105.1 238.2,105.7 239.4,106.3 240.6,106.9 241.8,107.5 243.1,108.1 244.3,108.8 245.6,109.4 246.8,110.0 248.1,110.7 249.3,111.4 250.6,112.2 251.9,113.1 253.2,114.0 254.5,115.0 255.9,116.0 257.2,117.1 258.5,118.1 259.9,119.2 261.2,120.2 262.5,121.3 263.9,122.3 265.2,123.3 266.5,124.2 267.9,125.1 269.2,125.9 270.5,126.6 271.8,127.3 273.0,127.8 274.3,128.3 275.6,128.6 276.8,128.8 278.0,128.9 279.2,128.9 280.4,128.7 281.6,128.5 282.7,128.2 283.9,127.8 285.1,127.3 286.2,126.7 287.3,126.1 288.5,125.4 289.6,124.7 290.7,123.9 291.8,123.0 292.9,122.1 294.0,121.1 295.1,120.1 296.1,119.1 297.2,118.0 298.2,116.9 299.3,115.8 300.3,114.7 301.4,113.5 302.4,112.4 303.4,111.2 304.4,110.0 305.4,108.8 306.4,107.5 307.4,106.1 308.4,104.7 309.4,103.2 310.4,101.6 311.3,100.0 312.3,98.4 313.3,96.7 314.2,95.1 315.2,93.3 316.1,91.6 317.0,89.9 317.9,88.2 318.8,86.4 319.7,84.7 320.5,83.0 321.4,81.4 322.2,79.7 323.0,78.1 323.8,76.6 324.6,75.0 325.3,73.6 326.0,72.2 326.7,70.8 327.4,69.5 328.0,68.1 328.7,66.7 329.3,65.4 330.0,64.0 330.6,62.6 331.2,61.3 331.7,60.0 332.3,58.7 332.8,57.4 333.4,56.2 333.9,55.0 334.3,53.8 334.8,52.7 335.2,51.6 335.7,50.5 336.1,49.6 336.4,48.6 336.8,47.7 337.1,46.9 337.5,46.2 337.7,45.5 338.0,44.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"84.2\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₁</text><text x=\"200.6\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₂</text><text x=\"238.8\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₃</text><text x=\"315.4\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₄</text><text x=\"38.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"363.2\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"40.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"296.8\" y=\"44.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-4-(-3)=-1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong pair."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of",
+              "note": "Additivity of integrals."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "−1",
+            "−2",
+            "−3",
+            "−4"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15325,6 +15417,48 @@
             "number": "5a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2021-adv-q15b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the trapezoidal rule with four subintervals, together with appropriate log laws, to show that \\(\\displaystyle\\int_1^5\\ln x\\,dx\\approx\\ln54\\).",
+          "hint": "The width of each strip is 1.",
+          "steps": [
+            {
+              "explain": "Trapezoidal rule.",
+              "work": "\\(\\dfrac{1}{2}\\left[\\ln1+\\ln5+2(\\ln2+\\ln3+\\ln4)\\right]\\)"
+            },
+            {
+              "explain": "Combine the middle logs.",
+              "work": "\\(2\\ln24=\\ln576\\)"
+            },
+            {
+              "explain": "Add the ends.",
+              "work": "\\(\\dfrac{1}{2}\\ln(5\\times576)=\\dfrac{1}{2}\\ln2880\\)"
+            },
+            {
+              "explain": "Power law.",
+              "work": "\\(\\ln\\sqrt{2880}=\\ln53.7\\approx\\ln54\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "log laws",
+              "note": "Combine into one log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac12\\left[0+\\ln5+2(\\ln2+\\ln3+\\ln4)\\right]=\\dfrac12\\ln2880=\\ln\\sqrt{2880}\\approx\\ln54\\).",
+          "manual": true
         }
       ]
     },

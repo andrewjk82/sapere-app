@@ -28712,6 +28712,49 @@
             "\\(t-1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girr2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of \\(8e^{-2}\\) correct to 2 significant figures?",
+          "hint": "Use a calculator, then count two significant figures.",
+          "steps": [
+            {
+              "explain": "Evaluate.",
+              "work": "\\(8e^{-2}=1.0827\\ldots\\)"
+            },
+            {
+              "explain": "Two significant figures.",
+              "work": "\\(1.1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others keep more than two figures."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "2 significant figures",
+              "note": "Count from the first non-zero digit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "1.08",
+            "1.083",
+            "1.082",
+            "1.1"
+          ],
+          "answer": 3
         }
       ]
     },

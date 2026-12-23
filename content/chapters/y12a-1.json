@@ -20069,6 +20069,57 @@
             "number": "4a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2021-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many terms are there in the series \\(486+162+54+\\dots+\\dfrac{2}{3}\\)?",
+          "hint": "Find the ratio, then solve for n in the nth term.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(r=\\dfrac{162}{486}=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Last term.",
+              "work": "\\(486\\left(\\dfrac{1}{3}\\right)^{n-1}=\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(3^{n-1}=729=3^6\\)"
+            },
+            {
+              "explain": "So n is.",
+              "work": "\\(n=7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others stop too early or go too far."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How many terms",
+              "note": "Solve for \\(n\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -50011,6 +50062,45 @@
             "1.25+2.5+5..."
           ],
           "answer": 2
+        },
+        {
+          "id": "girr2021-adv-q16a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the sum to infinity of the series \\(32+16+8+4+\\dots\\)",
+          "hint": "Limiting sum formula.",
+          "steps": [
+            {
+              "explain": "Ratio one half.",
+              "work": "\\(S=\\dfrac{32}{1-\\dfrac{1}{2}}=64\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "60 is only four terms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum to infinity",
+              "note": "\\(\\dfrac{a}{1-r}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "64",
+            "60",
+            "48",
+            "128"
+          ],
+          "answer": 0
         }
       ]
     },

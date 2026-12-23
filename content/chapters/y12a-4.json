@@ -14592,6 +14592,199 @@
             "\\(y=-x+1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girr2021-adv-q12",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about the tangent to the curve \\(y=e^{2x}\\) at the point where \\(x=3\\).",
+          "parts": [
+            {
+              "id": "girr2021-adv-q12i",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the equation of the tangent to the curve \\(y=e^{2x}\\) at the point where \\(x=3\\). Leave your answer in terms of \\(e\\).",
+              "hint": "Gradient from the derivative, point from the curve.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(y'=2e^{2x}\\)"
+                },
+                {
+                  "explain": "At 3.",
+                  "work": "\\(m=2e^6,\\quad y=e^6\\)"
+                },
+                {
+                  "explain": "Point-gradient.",
+                  "work": "\\(y-e^6=2e^6(x-3)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y=2e^6x-5e^6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have a wrong gradient or constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "tangent",
+                  "note": "\\(m=y'(3)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12i",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=2e^6x-5e^6\\)",
+                "\\(y=2e^6x+e^6\\)",
+                "\\(y=e^6x-2e^6\\)",
+                "\\(y=2e^6x-6e^6\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q12ii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find the coordinates of the point where the tangent meets the x-axis.",
+              "hint": "Put \\(y=0\\).",
+              "steps": [
+                {
+                  "explain": "Set y to zero.",
+                  "work": "\\(2e^6x=5e^6\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=\\dfrac{5}{2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others invert or change the sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "x-axis",
+                  "note": "\\(y=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12ii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac{5}{2},0\\right)\\)",
+                "\\(\\left(\\dfrac{2}{5},0\\right)\\)",
+                "\\(\\left(-\\dfrac{5}{2},0\\right)\\)",
+                "\\((5,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q12iii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Find the coordinates of the point where the tangent meets the y-axis.",
+              "hint": "Put \\(x=0\\).",
+              "steps": [
+                {
+                  "explain": "Set x to zero.",
+                  "work": "\\(y=-5e^6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others do not satisfy the line."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "y-axis",
+                  "note": "\\(x=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12iii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((0,-5e^6)\\)",
+                "\\((0,5e^6)\\)",
+                "\\((0,e^6)\\)",
+                "\\((0,-2e^6)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q12iv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Find the exact area of the triangle formed by this tangent and the axes.",
+              "hint": "Half base times height.",
+              "steps": [
+                {
+                  "explain": "Base and height.",
+                  "work": "\\(\\dfrac{5}{2},\\quad5e^6\\)"
+                },
+                {
+                  "explain": "Area.",
+                  "work": "\\(\\dfrac{1}{2}\\times\\dfrac{5}{2}\\times5e^6=\\dfrac{25e^6}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others drop the half or a factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "triangle",
+                  "note": "Intercepts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12iv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{25e^6}{4}\\) units\\(^2\\)",
+                "\\(\\dfrac{25e^6}{2}\\) units\\(^2\\)",
+                "\\(\\dfrac{5e^6}{4}\\) units\\(^2\\)",
+                "\\(\\dfrac{25e^{12}}{4}\\) units\\(^2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -6979,6 +6979,53 @@
             "\\(x=\\dfrac{5\\pi}{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girr2021-adv-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sqrt2\\sin x+1=0\\) for the domain \\(0\\le x\\le2\\pi\\).",
+          "hint": "Sine is negative in the third and fourth quadrants.",
+          "steps": [
+            {
+              "explain": "Isolate.",
+              "work": "\\(\\sin x=-\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Related angle.",
+              "work": "\\(\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Third and fourth quadrants.",
+              "work": "\\(\\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong quadrants or angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Two quadrants."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\)",
+            "\\(x=\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4}\\)",
+            "\\(x=\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

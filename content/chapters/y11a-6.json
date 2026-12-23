@@ -34984,6 +34984,165 @@
             "858 \\(cm^2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "girr2021-adv-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about the angle \\(150^\\circ\\) and the triangle \\(PQR\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"287.5,83.7 47.0,140.0 190.0,140.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"35.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"194.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"299.5\" y=\"83.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"118.5\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11 cm</text><text x=\"268.8\" y=\"119.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5√3 cm</text><text x=\"188.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150°</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "girr2021-adv-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Give exact value of \\(\\cos150^\\circ\\).",
+              "hint": "150° is in the second quadrant.",
+              "steps": [
+                {
+                  "explain": "Related angle 30°, cosine negative.",
+                  "work": "\\(-\\cos30^\\circ=-\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have the wrong sign or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Related angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{\\sqrt3}{2}\\)",
+                "\\(\\dfrac{\\sqrt3}{2}\\)",
+                "\\(-\\dfrac{1}{2}\\)",
+                "\\(-\\dfrac{1}{\\sqrt2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) In \\(\\triangle PQR\\), \\(PR=5\\sqrt3\\) cm, \\(QR=11\\) cm and \\(\\angle PRQ=150^\\circ\\). Find the length of side \\(PQ\\).",
+              "hint": "Cosine rule with the included angle.",
+              "steps": [
+                {
+                  "explain": "Cosine rule (red side).",
+                  "work": "\\(PQ^2=(5\\sqrt3)^2+11^2-2(5\\sqrt3)(11)\\cos150^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"287.5,83.7 47.0,140.0 190.0,140.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"287.5\" y1=\"83.7\" x2=\"47.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"140.0\" x2=\"47.0\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"140.0\" x2=\"287.5\" y2=\"83.7\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"35.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"194.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"299.5\" y=\"83.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"118.5\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11 cm</text><text x=\"268.8\" y=\"119.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5√3 cm</text><text x=\"188.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150°</text><text x=\"153.2\" y=\"89.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">19 cm</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(75+121+165=361\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(PQ=19\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "361 is PQ squared."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "length of side",
+                  "note": "Cosine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "19 cm",
+                "14 cm",
+                "17 cm",
+                "361 cm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q13biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find \\(\\cos P\\).",
+              "hint": "Use the three sides in the cosine rule.",
+              "steps": [
+                {
+                  "explain": "Cosine rule at P.",
+                  "work": "\\(\\cos P=\\dfrac{19^2+(5\\sqrt3)^2-11^2}{2\\times19\\times5\\sqrt3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"287.5,83.7 47.0,140.0 190.0,140.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"190.0\" y1=\"140.0\" x2=\"47.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"287.5\" y1=\"83.7\" x2=\"47.0\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"140.0\" x2=\"287.5\" y2=\"83.7\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"35.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"194.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"299.5\" y=\"83.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"118.5\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11 cm</text><text x=\"268.8\" y=\"119.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5√3 cm</text><text x=\"188.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{315}{190\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Rationalise.",
+                  "work": "\\(\\dfrac{21\\sqrt3}{38}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are algebra slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Cosine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{21\\sqrt3}{38}\\)",
+                "\\(\\dfrac{21}{38}\\)",
+                "\\(\\dfrac{11}{38}\\)",
+                "\\(\\dfrac{\\sqrt3}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },

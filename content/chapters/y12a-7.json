@@ -5237,6 +5237,181 @@
             "number": "6b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girr2021-adv-q24",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle moves on the \\(x\\) axis with velocity, \\(v\\) m/s, given at any time, \\(t\\) seconds, \\(t\\ge0\\), by \\(v=\\dfrac{1}{\\sqrt{2t+1}}\\). Initially the particle is at the origin.",
+          "parts": [
+            {
+              "id": "girr2021-adv-q24i",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the initial velocity and the velocity after 12 seconds.",
+              "hint": "Substitute \\(t=0\\) and \\(t=12\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(v(0)=1,\\quad v(12)=\\dfrac{1}{\\sqrt{25}}=\\dfrac{1}{5}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others forget the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial velocity",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "24i",
+                "origin": "teacher"
+              },
+              "options": [
+                "1 m/s and \\(\\dfrac{1}{5}\\) m/s",
+                "1 m/s and \\(\\dfrac{1}{25}\\) m/s",
+                "0 m/s and \\(\\dfrac{1}{5}\\) m/s",
+                "1 m/s and 5 m/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q24ii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Sketch the velocity-time graph.",
+              "hint": "Plot the two values from part (i).",
+              "steps": [
+                {
+                  "explain": "Start at (0, 1) and fall towards zero.",
+                  "work": "\\(v\\to0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 215\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"36.0\" y1=\"190.0\" x2=\"424.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.8,190.0 422.8,193.2 422.8,186.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"202.0\" x2=\"50.0\" y2=\"19.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"50.0,13.0 53.2,21.0 46.8,21.0\" fill=\"#1e293b\"/><polyline points=\"50.0,40.0 51.2,46.1 52.4,51.5 53.6,56.4 54.9,60.7 56.1,64.7 57.3,68.3 58.5,71.7 59.7,74.7 60.9,77.6 62.1,80.2 63.3,82.7 64.6,85.0 65.8,87.1 67.0,89.2 68.2,91.1 69.4,92.9 70.6,94.6 71.8,96.2 73.1,97.8 74.3,99.3 75.5,100.7 76.7,102.0 77.9,103.3 79.1,104.5 80.3,105.7 81.5,106.8 82.8,107.9 84.0,109.0 85.2,110.0 86.4,110.9 87.6,111.9 88.8,112.8 90.0,113.7 91.3,114.5 92.5,115.3 93.7,116.1 94.9,116.9 96.1,117.6 97.3,118.3 98.5,119.0 99.7,119.7 101.0,120.4 102.2,121.0 103.4,121.6 104.6,122.2 105.8,122.8 107.0,123.4 108.2,124.0 109.5,124.5 110.7,125.0 111.9,125.6 113.1,126.1 114.3,126.6 115.5,127.1 116.7,127.5 117.9,128.0 119.2,128.5 120.4,128.9 121.6,129.3 122.8,129.8 124.0,130.2 125.2,130.6 126.4,131.0 127.7,131.4 128.9,131.8 130.1,132.1 131.3,132.5 132.5,132.9 133.7,133.2 134.9,133.6 136.1,133.9 137.4,134.3 138.6,134.6 139.8,134.9 141.0,135.2 142.2,135.5 143.4,135.8 144.6,136.2 145.9,136.5 147.1,136.7 148.3,137.0 149.5,137.3 150.7,137.6 151.9,137.9 153.1,138.1 154.3,138.4 155.6,138.7 156.8,138.9 158.0,139.2 159.2,139.4 160.4,139.7 161.6,139.9 162.8,140.2 164.1,140.4 165.3,140.6 166.5,140.9 167.7,141.1 168.9,141.3 170.1,141.5 171.3,141.8 172.5,142.0 173.8,142.2 175.0,142.4 176.2,142.6 177.4,142.8 178.6,143.0 179.8,143.2 181.0,143.4 182.3,143.6 183.5,143.8 184.7,144.0 185.9,144.2 187.1,144.3 188.3,144.5 189.5,144.7 190.7,144.9 192.0,145.1 193.2,145.2 194.4,145.4 195.6,145.6 196.8,145.7 198.0,145.9 199.2,146.1 200.5,146.2 201.7,146.4 202.9,146.6 204.1,146.7 205.3,146.9 206.5,147.0 207.7,147.2 208.9,147.3 210.2,147.5 211.4,147.6 212.6,147.8 213.8,147.9 215.0,148.1 216.2,148.2 217.4,148.3 218.7,148.5 219.9,148.6 221.1,148.7 222.3,148.9 223.5,149.0 224.7,149.1 225.9,149.3 227.1,149.4 228.4,149.5 229.6,149.7 230.8,149.8 232.0,149.9 233.2,150.0 234.4,150.2 235.6,150.3 236.9,150.4 238.1,150.5 239.3,150.6 240.5,150.8 241.7,150.9 242.9,151.0 244.1,151.1 245.3,151.2 246.6,151.3 247.8,151.4 249.0,151.5 250.2,151.7 251.4,151.8 252.6,151.9 253.8,152.0 255.1,152.1 256.3,152.2 257.5,152.3 258.7,152.4 259.9,152.5 261.1,152.6 262.3,152.7 263.5,152.8 264.8,152.9 266.0,153.0 267.2,153.1 268.4,153.2 269.6,153.3 270.8,153.4 272.0,153.5 273.3,153.6 274.5,153.7 275.7,153.7 276.9,153.8 278.1,153.9 279.3,154.0 280.5,154.1 281.7,154.2 283.0,154.3 284.2,154.4 285.4,154.5 286.6,154.5 287.8,154.6 289.0,154.7 290.2,154.8 291.5,154.9 292.7,155.0 293.9,155.1 295.1,155.1 296.3,155.2 297.5,155.3 298.7,155.4 299.9,155.5 301.2,155.5 302.4,155.6 303.6,155.7 304.8,155.8 306.0,155.8 307.2,155.9 308.4,156.0 309.7,156.1 310.9,156.1 312.1,156.2 313.3,156.3 314.5,156.4 315.7,156.4 316.9,156.5 318.1,156.6 319.4,156.7 320.6,156.7 321.8,156.8 323.0,156.9 324.2,156.9 325.4,157.0 326.6,157.1 327.9,157.1 329.1,157.2 330.3,157.3 331.5,157.4 332.7,157.4 333.9,157.5 335.1,157.5 336.3,157.6 337.6,157.7 338.8,157.7 340.0,157.8 341.2,157.9 342.4,157.9 343.6,158.0 344.8,158.1 346.1,158.1 347.3,158.2 348.5,158.2 349.7,158.3 350.9,158.4 352.1,158.4 353.3,158.5 354.5,158.6 355.8,158.6 357.0,158.7 358.2,158.7 359.4,158.8 360.6,158.8 361.8,158.9 363.0,159.0 364.3,159.0 365.5,159.1 366.7,159.1 367.9,159.2 369.1,159.2 370.3,159.3 371.5,159.4 372.7,159.4 374.0,159.5 375.2,159.5 376.4,159.6 377.6,159.6 378.8,159.7 380.0,159.7 381.2,159.8 382.5,159.8 383.7,159.9 384.9,160.0 386.1,160.0 387.3,160.1 388.5,160.1 389.7,160.2 390.9,160.2 392.2,160.3 393.4,160.3 394.6,160.4 395.8,160.4 397.0,160.5 398.2,160.5 399.4,160.6 400.7,160.6 401.9,160.7 403.1,160.7 404.3,160.8 405.5,160.8 406.7,160.9 407.9,160.9 409.1,160.9 410.4,161.0 411.6,161.0 412.8,161.1 414.0,161.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"386.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"386.0\" y1=\"190.0\" x2=\"386.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"38.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"386.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"390.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(12, 0.2)</text><text x=\"436.8\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"64.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Asymptote \\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "24ii",
+                "origin": "teacher"
+              },
+              "answer": "A decreasing curve from \\((0,1)\\) through \\((12,0.2)\\), approaching \\(v=0\\).",
+              "manual": true
+            },
+            {
+              "id": "girr2021-adv-q24iii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the acceleration of the particle after 12 seconds.",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=-(2t+1)^{-\\frac{3}{2}}\\)"
+                },
+                {
+                  "explain": "At 12.",
+                  "work": "\\(-\\dfrac{1}{125}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others lose the sign or a factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(a=v'\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "24iii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{1}{125}\\) m/s\\(^2\\)",
+                "\\(\\dfrac{1}{125}\\) m/s\\(^2\\)",
+                "\\(-\\dfrac{1}{5}\\) m/s\\(^2\\)",
+                "\\(-\\dfrac{2}{125}\\) m/s\\(^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q24iv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Find the displacement of the particle as a function of time.",
+              "hint": "Integrate and use \\(x=0\\) at the start.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=\\sqrt{2t+1}+C\\)"
+                },
+                {
+                  "explain": "Start at the origin.",
+                  "work": "\\(C=-1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others fail the start or the derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "Integrate velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "24iv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\sqrt{2t+1}-1\\)",
+                "\\(x=\\sqrt{2t+1}\\)",
+                "\\(x=2\\sqrt{2t+1}-2\\)",
+                "\\(x=\\dfrac{1}{2}\\sqrt{2t+1}-\\dfrac{1}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11633,6 +11808,113 @@
             "school": "Danebank",
             "grade": "12",
             "number": "27",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girr2021-adv-q16b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A quantity \\(Q\\) of radium at time \\(t\\) years is given by \\(Q=Q_0e^{-kt}\\), where \\(k\\) is a positive constant and \\(Q_0\\) is the amount of radium at time \\(t=0\\).",
+          "parts": [
+            {
+              "id": "girr2021-adv-q16bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Given that \\(Q=\\dfrac{1}{2}Q_0\\) when \\(t=1690\\) years, calculate the value of \\(k\\).",
+              "hint": "Halving gives ln 2.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{1}{2}=e^{-1690k}\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(k=\\dfrac{\\ln2}{1690}=0.000410\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "k is positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "calculate the value",
+                  "note": "Take logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.000410",
+                "0.000296",
+                "0.00118",
+                "−0.000410"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girr2021-adv-q16bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) After how many years does only 20% of the initial amount of radium remains? Give your answer correct to the nearest year.",
+              "hint": "Set the ratio to 0.2.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(0.2=e^{-kt}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{\\ln5}{k}=1690\\times\\dfrac{\\ln5}{\\ln2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx3924\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong ratio or a rounding slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "20%",
+                  "note": "\\(Q=0.2Q_0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "3924 years",
+                "3831 years",
+                "1352 years",
+                "5409 years"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Year 12 Practice Trial Examination Mathematics Advanced",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "16b",
             "origin": "teacher"
           }
         }
