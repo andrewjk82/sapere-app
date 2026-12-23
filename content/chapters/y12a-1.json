@@ -19317,6 +19317,57 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "amity2021-ma-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is a term of the geometric series \\(2x-6x^3+18x^5-\\ldots\\)?",
+          "hint": "Find the common ratio, then the general term.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(r=\\dfrac{-6x^3}{2x}=-3x^2\\)"
+            },
+            {
+              "explain": "General term.",
+              "work": "\\(T_n=2x(-3x^2)^{n-1}\\)"
+            },
+            {
+              "explain": "The size 1458 gives the term number.",
+              "work": "\\(2\\times3^{n-1}=1458\\)\n\\(3^{n-1}=729\\)\n\\(n=7\\)"
+            },
+            {
+              "explain": "The seventh term.",
+              "work": "\\(T_7=2x(-3x^2)^6=1458x^{13}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The sign is positive for an even power of the ratio, and the power of x is 13."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is a term",
+              "note": "Check sign and power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-1458x^{13}\\)",
+            "\\(1458x^{13}\\)",
+            "\\(-1458x^{15}\\)",
+            "\\(1458x^{15}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -48150,6 +48201,69 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "amity2021-ma-q22",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve \\(1+\\left(\\dfrac{x+1}{x-1}\\right)+\\left(\\dfrac{x+1}{x-1}\\right)^2+\\left(\\dfrac{x+1}{x-1}\\right)^3+\\ldots=\\dfrac{x^2}{2}\\). Leave your answer in exact form.",
+          "hint": "Use the limiting sum, then check the ratio.",
+          "steps": [
+            {
+              "explain": "Common ratio.",
+              "work": "\\(r=\\dfrac{x+1}{x-1}\\)"
+            },
+            {
+              "explain": "Limiting sum.",
+              "work": "\\(\\dfrac{1}{1-r}=\\dfrac{x-1}{-2}\\)"
+            },
+            {
+              "explain": "Equation.",
+              "work": "\\(\\dfrac{1-x}{2}=\\dfrac{x^2}{2}\\)"
+            },
+            {
+              "explain": "Quadratic.",
+              "work": "\\(x^2+x-1=0\\)"
+            },
+            {
+              "explain": "Roots.",
+              "work": "\\(x=\\dfrac{-1\\pm\\sqrt5}{2}\\)"
+            },
+            {
+              "explain": "A limiting sum needs the ratio to be less than 1 in size, which means x is negative.",
+              "work": "\\(\\left|\\dfrac{x+1}{x-1}\\right|<1\\iff x<0\\)"
+            },
+            {
+              "explain": "Keep the negative root.",
+              "work": "\\(x=\\dfrac{-1-\\sqrt5}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has a ratio larger than 1; C keeps both; D has a sign slip."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check \\(|r|<1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{-1-\\sqrt5}{2}\\)",
+            "\\(x=\\dfrac{-1+\\sqrt5}{2}\\)",
+            "\\(x=\\dfrac{-1\\pm\\sqrt5}{2}\\)",
+            "\\(x=\\dfrac{1-\\sqrt5}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

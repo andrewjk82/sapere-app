@@ -5970,6 +5970,53 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "amity2021-ma-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which interval gives the range of the function \\(y=6\\sin x-10\\)?",
+          "hint": "Start with the range of sine.",
+          "steps": [
+            {
+              "explain": "Range of sine.",
+              "work": "\\(-1\\le\\sin x\\le1\\)"
+            },
+            {
+              "explain": "Multiply by 6.",
+              "work": "\\(-6\\le6\\sin x\\le6\\)"
+            },
+            {
+              "explain": "Subtract 10.",
+              "work": "\\(-16\\le y\\le-4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others forget the shift or change its sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Smallest to largest y."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([6,-10]\\)",
+            "\\([4,16]\\)",
+            "\\([-16,-4]\\)",
+            "\\([-4,16]\\)"
+          ],
+          "answer": 2
         }
       ]
     },

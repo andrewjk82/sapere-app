@@ -7243,6 +7243,53 @@
             "\\(6\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "amity2021-ma-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given that \\(\\log_a b=3.75\\) and \\(\\log_a c=0.25\\), find \\(\\log_a(bc)^2\\).",
+          "hint": "Use the power law, then the product law.",
+          "steps": [
+            {
+              "explain": "Power law.",
+              "work": "\\(\\log_a(bc)^2=2\\log_a(bc)\\)"
+            },
+            {
+              "explain": "Product law.",
+              "work": "\\(2(\\log_ab+\\log_ac)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2(3.75+0.25)=8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others multiply or subtract the logs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Use log laws."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.879\\)",
+            "\\(0.9375\\)",
+            "\\(3.5\\)",
+            "\\(8\\)"
+          ],
+          "answer": 3
         }
       ]
     },

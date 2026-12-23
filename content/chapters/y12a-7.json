@@ -7061,6 +7061,120 @@
             "\\(6\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "amity2021-ma-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An object is moving in a straight line with acceleration function: \\(\\ddot x(t)=-4te^{-t^2}\\) m/s\\(^2\\). It is initially at the origin with a velocity of 1m/s.",
+          "parts": [
+            {
+              "id": "amity2021-ma-q20a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that as \\(t\\) increases the object approaches a limiting velocity and state what the limiting velocity is.",
+              "hint": "Integrate the acceleration.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dot x=2\\int-2te^{-t^2}\\,dt=2e^{-t^2}+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\) the velocity is 1.",
+                  "work": "\\(1=2+C\\)\n\\(C=-1\\)"
+                },
+                {
+                  "explain": "Velocity.",
+                  "work": "\\(\\dot x=2e^{-t^2}-1\\)"
+                },
+                {
+                  "explain": "Let t grow large.",
+                  "work": "\\(e^{-t^2}\\to0\\)"
+                },
+                {
+                  "explain": "Limiting velocity.",
+                  "work": "\\(\\dot x\\to-1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting velocity",
+                  "note": "Let \\(t\\to\\infty\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dot x=2e^{-t^2}-1\\). As \\(t\\to\\infty\\), \\(e^{-t^2}\\to0\\), so \\(\\dot x\\to-1\\) m/s.",
+              "manual": true
+            },
+            {
+              "id": "amity2021-ma-q20b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Determine the time when the particle is stationary.",
+              "hint": "Stationary means the velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Set the velocity to zero.",
+                  "work": "\\(2e^{-t^2}=1\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(e^{t^2}=2\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(t^2=\\ln2\\)"
+                },
+                {
+                  "explain": "Time is positive.",
+                  "work": "\\(t=\\sqrt{\\ln2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others forget the square root or the logarithm."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary",
+                  "note": "\\(\\dot x=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\sqrt{\\ln2}\\)",
+                "\\(t=\\ln2\\)",
+                "\\(t=\\sqrt2\\)",
+                "\\(t=\\dfrac{1}{2}\\ln2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },

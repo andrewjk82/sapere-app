@@ -2402,6 +2402,57 @@
             "\\(16\\pi\\) units\\(^2\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "amity2021-ma-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_{-1}^4\\left(x-3f(x)\\right)dx\\) given that \\(\\displaystyle\\int_{-1}^4f(x)\\,dx=8\\).",
+          "hint": "Split the integral into two parts.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int_{-1}^4x\\,dx-3\\int_{-1}^4f(x)\\,dx\\)"
+            },
+            {
+              "explain": "First part.",
+              "work": "\\(\\left[\\dfrac{x^2}{2}\\right]_{-1}^4=8-\\dfrac{1}{2}=\\dfrac{15}{2}\\)"
+            },
+            {
+              "explain": "Second part.",
+              "work": "\\(3\\times8=24\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{15}{2}-24=-\\dfrac{33}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have a sign slip in the limits or forget the factor 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that",
+              "note": "Use the given value."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{33}{2}\\)",
+            "\\(-\\dfrac{31}{2}\\)",
+            "\\(\\dfrac{63}{2}\\)",
+            "\\(-19\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -22854,6 +22854,53 @@
             "\\(7\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "amity2021-ma-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f(x)=\\sqrt x\\) and \\(g(x)=4-x^2\\), what is the domain of the function \\(f\\left(g(x)\\right)\\)?",
+          "hint": "The inside of a square root cannot be negative.",
+          "steps": [
+            {
+              "explain": "Composite.",
+              "work": "\\(f(g(x))=\\sqrt{4-x^2}\\)"
+            },
+            {
+              "explain": "Condition.",
+              "work": "\\(4-x^2\\ge0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(-2\\le x\\le2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others include values that make the inside negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Inside at least zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([-2,2]\\)",
+            "\\((0,\\infty)\\)",
+            "\\((-\\infty,2]\\cup[2,\\infty)\\)",
+            "\\((-\\infty,\\infty)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -28321,6 +28368,104 @@
             "Horizontal dilation by factor 4, then right 1 unit, then up 3 units",
             "Vertical dilation by factor 4, then left 1 unit, then up 3 units",
             "Up 3 units, then vertical dilation by factor 4, then right 1 unit"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "amity2021-ma-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The equation of the tangent to the curve \\(y=f(x)\\) at the point \\((2,7)\\) is \\(y=5x-3\\).\nWhat is the equation of the tangent to the curve \\(f(x+2)+1\\) at the point \\((0,8)\\)?",
+          "hint": "A shift does not change the gradient.",
+          "steps": [
+            {
+              "explain": "The new curve is the old one moved 2 left and 1 up.",
+              "work": "\\((2,7)\\to(0,8)\\)"
+            },
+            {
+              "explain": "Gradient is unchanged.",
+              "work": "\\(m=5\\)"
+            },
+            {
+              "explain": "Line through (0, 8).",
+              "work": "\\(y=5x+8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A changes the gradient; B and C do not pass through (0, 8)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at the point",
+              "note": "Use the new point."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=3x-4\\)",
+            "\\(y=5x-13\\)",
+            "\\(y=5x-12\\)",
+            "\\(y=5x+8\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "amity2021-ma-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\sqrt x\\) undergoes the following sequence of transformations:\n• Translation 3 units right\n• Dilation horizontally by a factor of \\(\\dfrac{1}{2}\\)\n• Translation 1 unit down\n• Dilation vertically by a factor of 4\nFind the rule of the resulting graph.",
+          "hint": "Apply the changes one at a time, in order.",
+          "steps": [
+            {
+              "explain": "Right 3.",
+              "work": "\\(y=\\sqrt{x-3}\\)"
+            },
+            {
+              "explain": "Horizontal dilation by one half: replace x with 2x.",
+              "work": "\\(y=\\sqrt{2x-3}\\)"
+            },
+            {
+              "explain": "Down 1.",
+              "work": "\\(y=\\sqrt{2x-3}-1\\)"
+            },
+            {
+              "explain": "Vertical dilation by 4 multiplies everything.",
+              "work": "\\(y=4\\sqrt{2x-3}-4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B applies the order wrongly; C does not multiply the −1; D stretches the wrong way."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sequence",
+              "note": "Keep the order."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=4\\sqrt{2x-3}-4\\)",
+            "\\(y=4\\sqrt{2x-6}-4\\)",
+            "\\(y=4\\sqrt{2x-3}-1\\)",
+            "\\(y=4\\sqrt{\\dfrac{x}{2}-3}-4\\)"
           ],
           "answer": 0
         }

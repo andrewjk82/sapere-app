@@ -17139,6 +17139,65 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "amity2021-ma-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Boris makes yearly contributions of \\(\\$2000\\) into an investment fund. His investment earns 6% interest compounded annually.\nAfter how many years will the total investment exceed \\(\\$45\\,000\\)?",
+          "hint": "Write the total as a geometric series.",
+          "steps": [
+            {
+              "explain": "Each contribution earns 6% for each year it is in the fund.",
+              "work": "\\(A_n=2000(1.06)+2000(1.06)^2+\\cdots+2000(1.06)^n\\)"
+            },
+            {
+              "explain": "Sum the series.",
+              "work": "\\(A_n=\\dfrac{2000(1.06)(1.06^n-1)}{0.06}\\)"
+            },
+            {
+              "explain": "Set it greater than 45 000.",
+              "work": "\\(1.06^n-1>\\dfrac{45000\\times0.06}{2120}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(1.06^n>2.2736\\)"
+            },
+            {
+              "explain": "Logs.",
+              "work": "\\(n>\\dfrac{\\ln2.2736}{\\ln1.06}\\approx14.09\\)"
+            },
+            {
+              "explain": "Whole years.",
+              "work": "\\(n=15\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "14 is not yet enough; 23 is about simple addition; 12 is too early."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exceed",
+              "note": "Round up."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(15\\) years",
+            "\\(14\\) years",
+            "\\(23\\) years",
+            "\\(12\\) years"
+          ],
+          "answer": 0
         }
       ]
     },
