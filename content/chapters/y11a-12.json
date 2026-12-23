@@ -3160,6 +3160,53 @@
             "\\(0.7\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "barker2021-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "4 red socks and 4 blue socks are in a drawer. If 2 socks are selected at random at the same time what is the probability that both are the same colour?",
+          "hint": "Once one sock is in your hand, count the socks that match it.",
+          "steps": [
+            {
+              "explain": "Picking two at once is the same as picking one and then another without putting it back.",
+              "work": "\\(8\\text{ socks, then }7\\)"
+            },
+            {
+              "explain": "The first sock can be any colour.",
+              "work": "\\(1\\)"
+            },
+            {
+              "explain": "Of the 7 left, 3 match the first.",
+              "work": "\\(\\dfrac{3}{7}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A assumes replacement is fair; C is different colours; D counts only one colour."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "same colour",
+              "note": "Either red or blue."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{3}{7}\\)",
+            "\\(\\dfrac{4}{7}\\)",
+            "\\(\\dfrac{3}{14}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -14689,6 +14736,115 @@
             "school": "Ascham School",
             "grade": "12",
             "number": "32",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "barker2021-adv-q29",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A soccer coach notices that her team has a probability of 0.6 of winning their game if it is raining but a probability of 0.3 if it is dry. The probability that it will rain when they play is 0.25.",
+          "parts": [
+            {
+              "id": "barker2021-adv-q29a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the probability that they will win the game.",
+              "hint": "Add the two winning paths of a tree.",
+              "steps": [
+                {
+                  "explain": "Tree diagram: the two winning paths are red.",
+                  "work": "\\(0.25\\times0.6+0.75\\times0.3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"105.0\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"105.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"50.0\" x2=\"265.0\" y2=\"25.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"29.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.6</text><text x=\"290.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Win</text><line x1=\"160.0\" y1=\"50.0\" x2=\"265.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"78.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"290.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Lose</text><line x1=\"160.0\" y1=\"150.0\" x2=\"265.0\" y2=\"125.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"129.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><text x=\"290.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Win</text><line x1=\"160.0\" y1=\"150.0\" x2=\"265.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"178.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.7</text><text x=\"290.0\" y=\"179.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Lose</text><text x=\"133.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Rain</text><text x=\"133.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Dry</text><text x=\"52.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.25</text><text x=\"52.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.75</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(0.15+0.225=0.375\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.45 averages the two; 0.9 adds them; 0.15 is only rain and win."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "will win",
+                  "note": "Rain or dry."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.375\\)",
+                "\\(0.45\\)",
+                "\\(0.9\\)",
+                "\\(0.15\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-adv-q29b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Given that the team has won the game, calculate the probability that it rained on the day of the match.",
+              "hint": "Divide the rain-and-win path by all winning paths.",
+              "steps": [
+                {
+                  "explain": "Rain and win.",
+                  "work": "\\(0.25\\times0.6=0.15\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"105.0\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"105.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"50.0\" x2=\"265.0\" y2=\"25.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"29.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.6</text><text x=\"290.0\" y=\"29.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Win</text><line x1=\"160.0\" y1=\"50.0\" x2=\"265.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"78.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"290.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Lose</text><line x1=\"160.0\" y1=\"150.0\" x2=\"265.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"129.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><text x=\"290.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Win</text><line x1=\"160.0\" y1=\"150.0\" x2=\"265.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"178.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.7</text><text x=\"290.0\" y=\"179.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Lose</text><text x=\"133.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Rain</text><text x=\"133.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Dry</text><text x=\"52.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.25</text><text x=\"52.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.75</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide by the probability of winning.",
+                  "work": "\\(\\dfrac{0.15}{0.375}=0.4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.15 is the joint probability; 0.6 is win given rain; 0.25 ignores the result."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Given that",
+                  "note": "Conditional."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.4\\)",
+                "\\(0.15\\)",
+                "\\(0.6\\)",
+                "\\(0.25\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "29",
             "origin": "teacher"
           }
         }

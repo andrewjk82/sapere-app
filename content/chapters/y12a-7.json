@@ -4028,6 +4028,53 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is travelling to the left with a positive acceleration. Which of the following statements must be true?",
+          "hint": "Compare the signs of velocity and acceleration.",
+          "steps": [
+            {
+              "explain": "Travelling to the left means the velocity is negative.",
+              "work": "\\(v<0\\)"
+            },
+            {
+              "explain": "The acceleration is positive.",
+              "work": "\\(a>0\\)"
+            },
+            {
+              "explain": "Opposite signs mean the speed is decreasing.",
+              "work": "The particle is slowing down."
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "It need not stop, because the acceleration may change; speeding up needs the same signs; position is unknown."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "must be true",
+              "note": "Only what is certain now."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "The particle will eventually become stationary.",
+            "The particle is slowing down.",
+            "The particle is speeding up.",
+            "The particle will never go through the origin."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -7173,6 +7220,224 @@
             "school": "Amity College",
             "grade": "12",
             "number": "20",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "barker2021-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves such that its velocity (m/s) at a given time \\(t\\) is: \\(\\dot x=8-16\\sin t\\)",
+          "parts": [
+            {
+              "id": "barker2021-adv-q21a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) What is the initial acceleration of the particle?",
+              "hint": "Acceleration is the derivative of velocity.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\ddot x=-16\\cos t\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\).",
+                  "work": "\\(-16\\cos0=-16\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "8 is the initial velocity; the others have sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial acceleration",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-16\\) m/s\\(^2\\)",
+                "\\(8\\) m/s\\(^2\\)",
+                "\\(16\\) m/s\\(^2\\)",
+                "\\(-8\\) m/s\\(^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-adv-q21b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) When is the particle first at rest?",
+              "hint": "At rest means the velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Set velocity to zero.",
+                  "work": "\\(8-16\\sin t=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\sin t=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "First positive solution.",
+                  "work": "\\(t=\\dfrac{\\pi}{6}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 170\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"120.0\" x2=\"339.4\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"345.0,120.0 338.0,122.8 338.0,117.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"45.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,19.2 47.8,26.2 42.2,26.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"45.0\" y2=\"157.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,163.2 42.2,156.2 47.8,156.2\" fill=\"#1e293b\"/><text x=\"355.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"57.0\" y=\"25.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"45.0,91.2 45.9,91.9 46.8,92.6 47.7,93.3 48.6,94.0 49.5,94.7 50.4,95.3 51.3,96.0 52.2,96.7 53.1,97.4 54.0,98.1 54.9,98.8 55.8,99.5 56.7,100.1 57.6,100.8 58.5,101.5 59.4,102.2 60.3,102.9 61.2,103.5 62.1,104.2 63.0,104.9 63.9,105.6 64.8,106.2 65.7,106.9 66.6,107.6 67.5,108.2 68.4,108.9 69.3,109.5 70.2,110.2 71.1,110.8 72.0,111.5 72.9,112.1 73.8,112.8 74.7,113.4 75.6,114.1 76.5,114.7 77.4,115.3 78.3,115.9 79.2,116.6 80.1,117.2 81.0,117.8 81.9,118.4 82.8,119.0 83.7,119.6 84.6,120.2 85.5,120.8 86.4,121.4 87.3,122.0 88.2,122.6 89.1,123.2 90.0,123.7 90.9,124.3 91.8,124.9 92.7,125.4 93.6,126.0 94.5,126.5 95.4,127.1 96.3,127.6 97.2,128.1 98.1,128.7 99.0,129.2 99.9,129.7 100.8,130.2 101.7,130.7 102.6,131.2 103.5,131.7 104.4,132.2 105.3,132.7 106.2,133.2 107.1,133.6 108.0,134.1 108.9,134.5 109.8,135.0 110.7,135.4 111.6,135.9 112.5,136.3 113.4,136.7 114.3,137.2 115.2,137.6 116.1,138.0 117.0,138.4 117.9,138.8 118.8,139.2 119.7,139.5 120.6,139.9 121.5,140.3 122.4,140.6 123.3,141.0 124.2,141.3 125.1,141.7 126.0,142.0 126.9,142.3 127.8,142.6 128.7,142.9 129.6,143.2 130.5,143.5 131.4,143.8 132.3,144.1 133.2,144.4 134.1,144.6 135.0,144.9 135.9,145.1 136.8,145.4 137.7,145.6 138.6,145.8 139.5,146.0 140.4,146.2 141.3,146.4 142.2,146.6 143.1,146.8 144.0,147.0 144.9,147.2 145.8,147.3 146.7,147.5 147.6,147.6 148.5,147.8 149.4,147.9 150.3,148.0 151.2,148.1 152.1,148.2 153.0,148.3 153.9,148.4 154.8,148.5 155.7,148.5 156.6,148.6 157.5,148.7 158.4,148.7 159.3,148.7 160.2,148.8 161.1,148.8 162.0,148.8 162.9,148.8 163.8,148.8 164.7,148.8 165.6,148.8 166.5,148.7 167.4,148.7 168.3,148.6 169.2,148.6 170.1,148.5 171.0,148.5 171.9,148.4 172.8,148.3 173.7,148.2 174.6,148.1 175.5,148.0 176.4,147.9 177.3,147.7 178.2,147.6 179.1,147.4 180.0,147.3 180.9,147.1 181.8,147.0 182.7,146.8 183.6,146.6 184.5,146.4 185.4,146.2 186.3,146.0 187.2,145.8 188.1,145.6 189.0,145.3 189.9,145.1 190.8,144.8 191.7,144.6 192.6,144.3 193.5,144.0 194.4,143.8 195.3,143.5 196.2,143.2 197.1,142.9 198.0,142.6 198.9,142.3 199.8,141.9 200.7,141.6 201.6,141.3 202.5,140.9 203.4,140.6 204.3,140.2 205.2,139.8 206.1,139.5 207.0,139.1 207.9,138.7 208.8,138.3 209.7,137.9 210.6,137.5 211.5,137.1 212.4,136.7 213.3,136.2 214.2,135.8 215.1,135.4 216.0,134.9 216.9,134.5 217.8,134.0 218.7,133.5 219.6,133.1 220.5,132.6 221.4,132.1 222.3,131.6 223.2,131.1 224.1,130.6 225.0,130.1 225.9,129.6 226.8,129.1 227.7,128.6 228.6,128.0 229.5,127.5 230.4,127.0 231.3,126.4 232.2,125.9 233.1,125.3 234.0,124.7 234.9,124.2 235.8,123.6 236.7,123.0 237.6,122.5 238.5,121.9 239.4,121.3 240.3,120.7 241.2,120.1 242.1,119.5 243.0,118.9 243.9,118.3 244.8,117.7 245.7,117.1 246.6,116.4 247.5,115.8 248.4,115.2 249.3,114.6 250.2,113.9 251.1,113.3 252.0,112.7 252.9,112.0 253.8,111.4 254.7,110.7 255.6,110.1 256.5,109.4 257.4,108.7 258.3,108.1 259.2,107.4 260.1,106.8 261.0,106.1 261.9,105.4 262.8,104.8 263.7,104.1 264.6,103.4 265.5,102.7 266.4,102.1 267.3,101.4 268.2,100.7 269.1,100.0 270.0,99.3 270.9,98.6 271.8,98.0 272.7,97.3 273.6,96.6 274.5,95.9 275.4,95.2 276.3,94.5 277.2,93.8 278.1,93.1 279.0,92.4 279.9,91.8 280.8,91.1 281.7,90.4 282.6,89.7 283.5,89.0 284.4,88.3 285.3,87.6 286.2,86.9 287.1,86.2 288.0,85.5 288.9,84.9 289.8,84.2 290.7,83.5 291.6,82.8 292.5,82.1 293.4,81.4 294.3,80.8 295.2,80.1 296.1,79.4 297.0,78.7 297.9,78.0 298.8,77.4 299.7,76.7 300.6,76.0 301.5,75.4 302.4,74.7 303.3,74.0 304.2,73.4 305.1,72.7 306.0,72.1 306.9,71.4 307.8,70.8 308.7,70.1 309.6,69.5 310.5,68.9 311.4,68.2 312.3,67.6 313.2,67.0 314.1,66.3 315.0,65.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"95.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"30.0\" y=\"152.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><circle cx=\"84.3\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"71.3\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"68.2\" y1=\"84.7\" x2=\"74.3\" y2=\"84.7\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"71.3\" y=\"95.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"241.3\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"256.3\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"250.2\" y1=\"84.7\" x2=\"262.5\" y2=\"84.7\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"256.3\" y=\"95.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{5\\pi}{6}\\) is the second time; the others do not solve the equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first at rest",
+                  "note": "Smallest time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{\\pi}{6}\\) s",
+                "\\(t=\\dfrac{\\pi}{3}\\) s",
+                "\\(t=\\dfrac{5\\pi}{6}\\) s",
+                "\\(t=\\dfrac{\\pi}{2}\\) s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-adv-q21c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Given that the particle is initially at the origin, find an equation for the displacement \\((x)\\) at a given time \\(t\\).",
+              "hint": "Integrate the velocity and use the starting position.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=8t+16\\cos t+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\), \\(x=0\\).",
+                  "work": "\\(0=0+16+C\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(x=8t+16\\cos t-16\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B has the wrong sign; C forgets the constant; D is not the integral."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially at the origin",
+                  "note": "\\(x(0)=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "21c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=8t+16\\cos t-16\\)",
+                "\\(x=8t-16\\cos t+16\\)",
+                "\\(x=8t+16\\cos t\\)",
+                "\\(x=-16\\cos t\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-adv-q21d",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(d) Find, correct to 2 decimal places, the distance travelled between the first two times when the particle is at rest.",
+              "hint": "Find the position at both times.",
+              "steps": [
+                {
+                  "explain": "The rest times.",
+                  "work": "\\(t=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 170\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"120.0\" x2=\"339.4\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"345.0,120.0 338.0,122.8 338.0,117.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"45.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,19.2 47.8,26.2 42.2,26.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"45.0\" y2=\"157.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,163.2 42.2,156.2 47.8,156.2\" fill=\"#1e293b\"/><text x=\"355.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"57.0\" y=\"25.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"45.0,91.2 45.9,91.9 46.8,92.6 47.7,93.3 48.6,94.0 49.5,94.7 50.4,95.3 51.3,96.0 52.2,96.7 53.1,97.4 54.0,98.1 54.9,98.8 55.8,99.5 56.7,100.1 57.6,100.8 58.5,101.5 59.4,102.2 60.3,102.9 61.2,103.5 62.1,104.2 63.0,104.9 63.9,105.6 64.8,106.2 65.7,106.9 66.6,107.6 67.5,108.2 68.4,108.9 69.3,109.5 70.2,110.2 71.1,110.8 72.0,111.5 72.9,112.1 73.8,112.8 74.7,113.4 75.6,114.1 76.5,114.7 77.4,115.3 78.3,115.9 79.2,116.6 80.1,117.2 81.0,117.8 81.9,118.4 82.8,119.0 83.7,119.6 84.6,120.2 85.5,120.8 86.4,121.4 87.3,122.0 88.2,122.6 89.1,123.2 90.0,123.7 90.9,124.3 91.8,124.9 92.7,125.4 93.6,126.0 94.5,126.5 95.4,127.1 96.3,127.6 97.2,128.1 98.1,128.7 99.0,129.2 99.9,129.7 100.8,130.2 101.7,130.7 102.6,131.2 103.5,131.7 104.4,132.2 105.3,132.7 106.2,133.2 107.1,133.6 108.0,134.1 108.9,134.5 109.8,135.0 110.7,135.4 111.6,135.9 112.5,136.3 113.4,136.7 114.3,137.2 115.2,137.6 116.1,138.0 117.0,138.4 117.9,138.8 118.8,139.2 119.7,139.5 120.6,139.9 121.5,140.3 122.4,140.6 123.3,141.0 124.2,141.3 125.1,141.7 126.0,142.0 126.9,142.3 127.8,142.6 128.7,142.9 129.6,143.2 130.5,143.5 131.4,143.8 132.3,144.1 133.2,144.4 134.1,144.6 135.0,144.9 135.9,145.1 136.8,145.4 137.7,145.6 138.6,145.8 139.5,146.0 140.4,146.2 141.3,146.4 142.2,146.6 143.1,146.8 144.0,147.0 144.9,147.2 145.8,147.3 146.7,147.5 147.6,147.6 148.5,147.8 149.4,147.9 150.3,148.0 151.2,148.1 152.1,148.2 153.0,148.3 153.9,148.4 154.8,148.5 155.7,148.5 156.6,148.6 157.5,148.7 158.4,148.7 159.3,148.7 160.2,148.8 161.1,148.8 162.0,148.8 162.9,148.8 163.8,148.8 164.7,148.8 165.6,148.8 166.5,148.7 167.4,148.7 168.3,148.6 169.2,148.6 170.1,148.5 171.0,148.5 171.9,148.4 172.8,148.3 173.7,148.2 174.6,148.1 175.5,148.0 176.4,147.9 177.3,147.7 178.2,147.6 179.1,147.4 180.0,147.3 180.9,147.1 181.8,147.0 182.7,146.8 183.6,146.6 184.5,146.4 185.4,146.2 186.3,146.0 187.2,145.8 188.1,145.6 189.0,145.3 189.9,145.1 190.8,144.8 191.7,144.6 192.6,144.3 193.5,144.0 194.4,143.8 195.3,143.5 196.2,143.2 197.1,142.9 198.0,142.6 198.9,142.3 199.8,141.9 200.7,141.6 201.6,141.3 202.5,140.9 203.4,140.6 204.3,140.2 205.2,139.8 206.1,139.5 207.0,139.1 207.9,138.7 208.8,138.3 209.7,137.9 210.6,137.5 211.5,137.1 212.4,136.7 213.3,136.2 214.2,135.8 215.1,135.4 216.0,134.9 216.9,134.5 217.8,134.0 218.7,133.5 219.6,133.1 220.5,132.6 221.4,132.1 222.3,131.6 223.2,131.1 224.1,130.6 225.0,130.1 225.9,129.6 226.8,129.1 227.7,128.6 228.6,128.0 229.5,127.5 230.4,127.0 231.3,126.4 232.2,125.9 233.1,125.3 234.0,124.7 234.9,124.2 235.8,123.6 236.7,123.0 237.6,122.5 238.5,121.9 239.4,121.3 240.3,120.7 241.2,120.1 242.1,119.5 243.0,118.9 243.9,118.3 244.8,117.7 245.7,117.1 246.6,116.4 247.5,115.8 248.4,115.2 249.3,114.6 250.2,113.9 251.1,113.3 252.0,112.7 252.9,112.0 253.8,111.4 254.7,110.7 255.6,110.1 256.5,109.4 257.4,108.7 258.3,108.1 259.2,107.4 260.1,106.8 261.0,106.1 261.9,105.4 262.8,104.8 263.7,104.1 264.6,103.4 265.5,102.7 266.4,102.1 267.3,101.4 268.2,100.7 269.1,100.0 270.0,99.3 270.9,98.6 271.8,98.0 272.7,97.3 273.6,96.6 274.5,95.9 275.4,95.2 276.3,94.5 277.2,93.8 278.1,93.1 279.0,92.4 279.9,91.8 280.8,91.1 281.7,90.4 282.6,89.7 283.5,89.0 284.4,88.3 285.3,87.6 286.2,86.9 287.1,86.2 288.0,85.5 288.9,84.9 289.8,84.2 290.7,83.5 291.6,82.8 292.5,82.1 293.4,81.4 294.3,80.8 295.2,80.1 296.1,79.4 297.0,78.7 297.9,78.0 298.8,77.4 299.7,76.7 300.6,76.0 301.5,75.4 302.4,74.7 303.3,74.0 304.2,73.4 305.1,72.7 306.0,72.1 306.9,71.4 307.8,70.8 308.7,70.1 309.6,69.5 310.5,68.9 311.4,68.2 312.3,67.6 313.2,67.0 314.1,66.3 315.0,65.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"95.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"30.0\" y=\"152.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><circle cx=\"84.3\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"71.3\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"68.2\" y1=\"84.7\" x2=\"74.3\" y2=\"84.7\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"71.3\" y=\"95.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"241.3\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"256.3\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"250.2\" y1=\"84.7\" x2=\"262.5\" y2=\"84.7\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"256.3\" y=\"95.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The velocity is negative between them (shaded), so there is no turning back inside.",
+                  "work": "\\(\\text{distance}=\\left|x_2-x_1\\right|\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 170\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"84.3,120.0 84.3,120.0 86.9,121.7 89.5,123.4 92.1,125.1 94.7,126.7 97.4,128.2 100.0,129.7 102.6,131.2 105.2,132.6 107.8,134.0 110.4,135.3 113.1,136.6 115.7,137.8 118.3,139.0 120.9,140.0 123.5,141.1 126.2,142.1 128.8,143.0 131.4,143.8 134.0,144.6 136.6,145.3 139.2,146.0 141.9,146.6 144.5,147.1 147.1,147.5 149.7,147.9 152.3,148.2 155.0,148.5 157.6,148.7 160.2,148.8 162.8,148.8 165.4,148.8 168.0,148.7 170.7,148.5 173.3,148.2 175.9,147.9 178.5,147.5 181.1,147.1 183.8,146.6 186.4,146.0 189.0,145.3 191.6,144.6 194.2,143.8 196.8,143.0 199.5,142.1 202.1,141.1 204.7,140.0 207.3,139.0 209.9,137.8 212.6,136.6 215.2,135.3 217.8,134.0 220.4,132.6 223.0,131.2 225.6,129.7 228.3,128.2 230.9,126.7 233.5,125.1 236.1,123.4 238.7,121.7 241.3,120.0 241.3,120.0\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"339.4\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"345.0,120.0 338.0,122.8 338.0,117.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"45.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,19.2 47.8,26.2 42.2,26.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"45.0\" y2=\"157.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,163.2 42.2,156.2 47.8,156.2\" fill=\"#1e293b\"/><text x=\"355.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"57.0\" y=\"25.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"45.0,91.2 45.9,91.9 46.8,92.6 47.7,93.3 48.6,94.0 49.5,94.7 50.4,95.3 51.3,96.0 52.2,96.7 53.1,97.4 54.0,98.1 54.9,98.8 55.8,99.5 56.7,100.1 57.6,100.8 58.5,101.5 59.4,102.2 60.3,102.9 61.2,103.5 62.1,104.2 63.0,104.9 63.9,105.6 64.8,106.2 65.7,106.9 66.6,107.6 67.5,108.2 68.4,108.9 69.3,109.5 70.2,110.2 71.1,110.8 72.0,111.5 72.9,112.1 73.8,112.8 74.7,113.4 75.6,114.1 76.5,114.7 77.4,115.3 78.3,115.9 79.2,116.6 80.1,117.2 81.0,117.8 81.9,118.4 82.8,119.0 83.7,119.6 84.6,120.2 85.5,120.8 86.4,121.4 87.3,122.0 88.2,122.6 89.1,123.2 90.0,123.7 90.9,124.3 91.8,124.9 92.7,125.4 93.6,126.0 94.5,126.5 95.4,127.1 96.3,127.6 97.2,128.1 98.1,128.7 99.0,129.2 99.9,129.7 100.8,130.2 101.7,130.7 102.6,131.2 103.5,131.7 104.4,132.2 105.3,132.7 106.2,133.2 107.1,133.6 108.0,134.1 108.9,134.5 109.8,135.0 110.7,135.4 111.6,135.9 112.5,136.3 113.4,136.7 114.3,137.2 115.2,137.6 116.1,138.0 117.0,138.4 117.9,138.8 118.8,139.2 119.7,139.5 120.6,139.9 121.5,140.3 122.4,140.6 123.3,141.0 124.2,141.3 125.1,141.7 126.0,142.0 126.9,142.3 127.8,142.6 128.7,142.9 129.6,143.2 130.5,143.5 131.4,143.8 132.3,144.1 133.2,144.4 134.1,144.6 135.0,144.9 135.9,145.1 136.8,145.4 137.7,145.6 138.6,145.8 139.5,146.0 140.4,146.2 141.3,146.4 142.2,146.6 143.1,146.8 144.0,147.0 144.9,147.2 145.8,147.3 146.7,147.5 147.6,147.6 148.5,147.8 149.4,147.9 150.3,148.0 151.2,148.1 152.1,148.2 153.0,148.3 153.9,148.4 154.8,148.5 155.7,148.5 156.6,148.6 157.5,148.7 158.4,148.7 159.3,148.7 160.2,148.8 161.1,148.8 162.0,148.8 162.9,148.8 163.8,148.8 164.7,148.8 165.6,148.8 166.5,148.7 167.4,148.7 168.3,148.6 169.2,148.6 170.1,148.5 171.0,148.5 171.9,148.4 172.8,148.3 173.7,148.2 174.6,148.1 175.5,148.0 176.4,147.9 177.3,147.7 178.2,147.6 179.1,147.4 180.0,147.3 180.9,147.1 181.8,147.0 182.7,146.8 183.6,146.6 184.5,146.4 185.4,146.2 186.3,146.0 187.2,145.8 188.1,145.6 189.0,145.3 189.9,145.1 190.8,144.8 191.7,144.6 192.6,144.3 193.5,144.0 194.4,143.8 195.3,143.5 196.2,143.2 197.1,142.9 198.0,142.6 198.9,142.3 199.8,141.9 200.7,141.6 201.6,141.3 202.5,140.9 203.4,140.6 204.3,140.2 205.2,139.8 206.1,139.5 207.0,139.1 207.9,138.7 208.8,138.3 209.7,137.9 210.6,137.5 211.5,137.1 212.4,136.7 213.3,136.2 214.2,135.8 215.1,135.4 216.0,134.9 216.9,134.5 217.8,134.0 218.7,133.5 219.6,133.1 220.5,132.6 221.4,132.1 222.3,131.6 223.2,131.1 224.1,130.6 225.0,130.1 225.9,129.6 226.8,129.1 227.7,128.6 228.6,128.0 229.5,127.5 230.4,127.0 231.3,126.4 232.2,125.9 233.1,125.3 234.0,124.7 234.9,124.2 235.8,123.6 236.7,123.0 237.6,122.5 238.5,121.9 239.4,121.3 240.3,120.7 241.2,120.1 242.1,119.5 243.0,118.9 243.9,118.3 244.8,117.7 245.7,117.1 246.6,116.4 247.5,115.8 248.4,115.2 249.3,114.6 250.2,113.9 251.1,113.3 252.0,112.7 252.9,112.0 253.8,111.4 254.7,110.7 255.6,110.1 256.5,109.4 257.4,108.7 258.3,108.1 259.2,107.4 260.1,106.8 261.0,106.1 261.9,105.4 262.8,104.8 263.7,104.1 264.6,103.4 265.5,102.7 266.4,102.1 267.3,101.4 268.2,100.7 269.1,100.0 270.0,99.3 270.9,98.6 271.8,98.0 272.7,97.3 273.6,96.6 274.5,95.9 275.4,95.2 276.3,94.5 277.2,93.8 278.1,93.1 279.0,92.4 279.9,91.8 280.8,91.1 281.7,90.4 282.6,89.7 283.5,89.0 284.4,88.3 285.3,87.6 286.2,86.9 287.1,86.2 288.0,85.5 288.9,84.9 289.8,84.2 290.7,83.5 291.6,82.8 292.5,82.1 293.4,81.4 294.3,80.8 295.2,80.1 296.1,79.4 297.0,78.7 297.9,78.0 298.8,77.4 299.7,76.7 300.6,76.0 301.5,75.4 302.4,74.7 303.3,74.0 304.2,73.4 305.1,72.7 306.0,72.1 306.9,71.4 307.8,70.8 308.7,70.1 309.6,69.5 310.5,68.9 311.4,68.2 312.3,67.6 313.2,67.0 314.1,66.3 315.0,65.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"95.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"30.0\" y=\"152.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><circle cx=\"84.3\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"71.3\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"68.2\" y1=\"84.7\" x2=\"74.3\" y2=\"84.7\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"71.3\" y=\"95.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"241.3\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"256.3\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"250.2\" y1=\"84.7\" x2=\"262.5\" y2=\"84.7\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"256.3\" y=\"95.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text></svg>"
+                  }
+                },
+                {
+                  "explain": "First position.",
+                  "work": "\\(x_1=\\dfrac{4\\pi}{3}+8\\sqrt3-16\\approx2.045\\)"
+                },
+                {
+                  "explain": "Second position.",
+                  "work": "\\(x_2=\\dfrac{20\\pi}{3}-8\\sqrt3-16\\approx-8.912\\)"
+                },
+                {
+                  "explain": "Distance.",
+                  "work": "\\(2.045+8.912\\approx10.96\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "6.87 adds the signed positions; 2.05 and 8.91 are single positions."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance travelled",
+                  "note": "Position difference."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "21d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10.96\\) m",
+                "\\(6.87\\) m",
+                "\\(2.05\\) m",
+                "\\(8.91\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "21",
             "origin": "teacher"
           }
         }

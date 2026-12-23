@@ -6270,6 +6270,97 @@
             "number": "34",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the amplitude and period for the function \\(f(x)=4\\sin\\left(\\dfrac{x+\\pi}{3}\\right)\\)?",
+          "hint": "The number in front gives the amplitude; the number multiplying x gives the period.",
+          "steps": [
+            {
+              "explain": "The amplitude is the number in front of sine.",
+              "work": "\\(4\\)"
+            },
+            {
+              "explain": "Find the number multiplying x.",
+              "work": "\\(\\dfrac{x+\\pi}{3}=\\dfrac{1}{3}x+\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Divide \\(2\\pi\\) by it.",
+              "work": "\\(2\\pi\\div\\dfrac{1}{3}=6\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use 3 as the amplitude; C has the wrong period."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "amplitude and period",
+              "note": "Read both from the formula."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "Amplitude 3 and period \\(\\dfrac{\\pi}{2}\\)",
+            "Amplitude 3 and period \\(6\\pi\\)",
+            "Amplitude 4 and period \\(\\dfrac{\\pi}{2}\\)",
+            "Amplitude 4 and period \\(6\\pi\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "barker2021-adv-q25",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Sketch the curve of \\(y=1-2\\sin\\dfrac{x}{2}\\) for \\(0\\le x\\le2\\pi\\).\nEnsure you indicate any \\(x\\)-intercepts.",
+          "hint": "Solve \\(y=0\\), then plot the start, middle and end.",
+          "steps": [
+            {
+              "explain": "x-intercepts.",
+              "work": "\\(\\sin\\dfrac{x}{2}=\\dfrac{1}{2}\\)\n\\(\\dfrac{x}{2}=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)\n\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 160\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"100.0\" x2=\"424.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,100.0 423.0,102.8 423.0,97.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"100.0\" x2=\"45.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,11.6 47.8,18.6 42.2,18.6\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"100.0\" x2=\"45.0\" y2=\"141.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,146.8 42.2,139.8 47.8,139.8\" fill=\"#1e293b\"/><text x=\"440.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"57.0\" y=\"17.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"41.0\" y1=\"126.0\" x2=\"49.0\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"41.0\" y1=\"74.0\" x2=\"49.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"41.0\" y1=\"22.0\" x2=\"49.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"217.8\" y1=\"96.0\" x2=\"217.8\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"390.6\" y1=\"96.0\" x2=\"390.6\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"390.6\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><circle cx=\"102.6\" cy=\"100.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"116.6\" y=\"62.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"113.5\" y1=\"64.7\" x2=\"119.7\" y2=\"64.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.6\" y=\"75.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"333.0\" cy=\"100.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"317.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"310.8\" y1=\"64.7\" x2=\"323.1\" y2=\"64.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"317.0\" y=\"75.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Key points.",
+              "work": "\\((0,1),\\ (\\pi,-1),\\ (2\\pi,1)\\)"
+            },
+            {
+              "explain": "Join them with a smooth curve.",
+              "work": "\\(\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 160\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"100.0\" x2=\"424.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,100.0 423.0,102.8 423.0,97.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"100.0\" x2=\"45.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,11.6 47.8,18.6 42.2,18.6\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"100.0\" x2=\"45.0\" y2=\"141.2\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,146.8 42.2,139.8 47.8,139.8\" fill=\"#1e293b\"/><text x=\"440.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"57.0\" y=\"17.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"45.0,74.0 46.2,74.5 47.3,75.1 48.5,75.6 49.6,76.2 50.8,76.7 51.9,77.3 53.1,77.8 54.2,78.4 55.4,78.9 56.5,79.4 57.7,80.0 58.8,80.5 60.0,81.1 61.1,81.6 62.3,82.1 63.4,82.7 64.6,83.2 65.7,83.7 66.9,84.3 68.0,84.8 69.2,85.3 70.3,85.9 71.5,86.4 72.6,86.9 73.8,87.5 74.9,88.0 76.1,88.5 77.3,89.0 78.4,89.6 79.6,90.1 80.7,90.6 81.9,91.1 83.0,91.6 84.2,92.1 85.3,92.6 86.5,93.1 87.6,93.6 88.8,94.2 89.9,94.7 91.1,95.2 92.2,95.6 93.4,96.1 94.5,96.6 95.7,97.1 96.8,97.6 98.0,98.1 99.1,98.6 100.3,99.1 101.4,99.5 102.6,100.0 103.7,100.5 104.9,100.9 106.1,101.4 107.2,101.9 108.4,102.3 109.5,102.8 110.7,103.2 111.8,103.7 113.0,104.1 114.1,104.6 115.3,105.0 116.4,105.4 117.6,105.9 118.7,106.3 119.9,106.7 121.0,107.1 122.2,107.6 123.3,108.0 124.5,108.4 125.6,108.8 126.8,109.2 127.9,109.6 129.1,110.0 130.2,110.4 131.4,110.8 132.5,111.2 133.7,111.5 134.8,111.9 136.0,112.3 137.2,112.6 138.3,113.0 139.5,113.4 140.6,113.7 141.8,114.1 142.9,114.4 144.1,114.8 145.2,115.1 146.4,115.4 147.5,115.7 148.7,116.1 149.8,116.4 151.0,116.7 152.1,117.0 153.3,117.3 154.4,117.6 155.6,117.9 156.7,118.2 157.9,118.5 159.0,118.8 160.2,119.0 161.3,119.3 162.5,119.6 163.6,119.8 164.8,120.1 166.0,120.3 167.1,120.6 168.3,120.8 169.4,121.1 170.6,121.3 171.7,121.5 172.9,121.7 174.0,121.9 175.2,122.1 176.3,122.3 177.5,122.5 178.6,122.7 179.8,122.9 180.9,123.1 182.1,123.3 183.2,123.5 184.4,123.6 185.5,123.8 186.7,123.9 187.8,124.1 189.0,124.2 190.1,124.4 191.3,124.5 192.4,124.6 193.6,124.7 194.7,124.9 195.9,125.0 197.1,125.1 198.2,125.2 199.4,125.3 200.5,125.4 201.7,125.4 202.8,125.5 204.0,125.6 205.1,125.7 206.3,125.7 207.4,125.8 208.6,125.8 209.7,125.9 210.9,125.9 212.0,125.9 213.2,126.0 214.3,126.0 215.5,126.0 216.6,126.0 217.8,126.0 218.9,126.0 220.1,126.0 221.2,126.0 222.4,126.0 223.5,125.9 224.7,125.9 225.9,125.9 227.0,125.8 228.2,125.8 229.3,125.7 230.5,125.7 231.6,125.6 232.8,125.5 233.9,125.4 235.1,125.4 236.2,125.3 237.4,125.2 238.5,125.1 239.7,125.0 240.8,124.9 242.0,124.7 243.1,124.6 244.3,124.5 245.4,124.4 246.6,124.2 247.7,124.1 248.9,123.9 250.0,123.8 251.2,123.6 252.3,123.5 253.5,123.3 254.6,123.1 255.8,122.9 257.0,122.7 258.1,122.5 259.3,122.3 260.4,122.1 261.6,121.9 262.7,121.7 263.9,121.5 265.0,121.3 266.2,121.1 267.3,120.8 268.5,120.6 269.6,120.3 270.8,120.1 271.9,119.8 273.1,119.6 274.2,119.3 275.4,119.0 276.5,118.8 277.7,118.5 278.8,118.2 280.0,117.9 281.1,117.6 282.3,117.3 283.4,117.0 284.6,116.7 285.8,116.4 286.9,116.1 288.1,115.7 289.2,115.4 290.4,115.1 291.5,114.8 292.7,114.4 293.8,114.1 295.0,113.7 296.1,113.4 297.3,113.0 298.4,112.6 299.6,112.3 300.7,111.9 301.9,111.5 303.0,111.2 304.2,110.8 305.3,110.4 306.5,110.0 307.6,109.6 308.8,109.2 309.9,108.8 311.1,108.4 312.2,108.0 313.4,107.6 314.5,107.1 315.7,106.7 316.9,106.3 318.0,105.9 319.2,105.4 320.3,105.0 321.5,104.6 322.6,104.1 323.8,103.7 324.9,103.2 326.1,102.8 327.2,102.3 328.4,101.9 329.5,101.4 330.7,100.9 331.8,100.5 333.0,100.0 334.1,99.5 335.3,99.1 336.4,98.6 337.6,98.1 338.7,97.6 339.9,97.1 341.0,96.6 342.2,96.1 343.3,95.6 344.5,95.2 345.7,94.7 346.8,94.2 348.0,93.6 349.1,93.1 350.3,92.6 351.4,92.1 352.6,91.6 353.7,91.1 354.9,90.6 356.0,90.1 357.2,89.6 358.3,89.0 359.5,88.5 360.6,88.0 361.8,87.5 362.9,86.9 364.1,86.4 365.2,85.9 366.4,85.3 367.5,84.8 368.7,84.3 369.8,83.7 371.0,83.2 372.1,82.7 373.3,82.1 374.4,81.6 375.6,81.1 376.8,80.5 377.9,80.0 379.1,79.4 380.2,78.9 381.4,78.4 382.5,77.8 383.7,77.3 384.8,76.7 386.0,76.2 387.1,75.6 388.3,75.1 389.4,74.5 390.6,74.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"41.0\" y1=\"126.0\" x2=\"49.0\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"41.0\" y1=\"74.0\" x2=\"49.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"41.0\" y1=\"22.0\" x2=\"49.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"217.8\" y1=\"96.0\" x2=\"217.8\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"390.6\" y1=\"96.0\" x2=\"390.6\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"390.6\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><circle cx=\"102.6\" cy=\"100.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"116.6\" y=\"62.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"113.5\" y1=\"64.7\" x2=\"119.7\" y2=\"64.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"116.6\" y=\"75.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"333.0\" cy=\"100.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"317.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"310.8\" y1=\"64.7\" x2=\"323.1\" y2=\"64.7\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"317.0\" y=\"75.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"45.0\" cy=\"74.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"217.8\" cy=\"126.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"390.6\" cy=\"74.0\" r=\"4\" fill=\"#1e293b\"/></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "indicate any",
+              "note": "Label the intercepts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "answer": "From \\((0,1)\\) down to \\((\\pi,-1)\\) and back to \\((2\\pi,1)\\); \\(x\\)-intercepts \\(\\dfrac{\\pi}{3}\\) and \\(\\dfrac{5\\pi}{3}\\).",
+          "manual": true
         }
       ]
     },
@@ -14029,6 +14120,104 @@
             "\\(6x\\cos x^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\cos^23x\\) with respect to \\(x\\)?",
+          "hint": "Treat it as a bracket squared and use the chain rule twice.",
+          "steps": [
+            {
+              "explain": "Write it as a power of a bracket.",
+              "work": "\\(\\cos^23x=(\\cos3x)^2\\)"
+            },
+            {
+              "explain": "Differentiate the square first.",
+              "work": "\\(2\\cos3x\\)"
+            },
+            {
+              "explain": "Differentiate the inside.",
+              "work": "\\(\\dfrac{d}{dx}\\cos3x=-3\\sin3x\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(2\\cos3x\\times(-3\\sin3x)=-6\\sin3x\\cos3x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B misses the 3; C and D have the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-6\\sin3x\\cos3x\\)",
+            "\\(-2\\sin3x\\cos3x\\)",
+            "\\(2\\sin3x\\cos3x\\)",
+            "\\(6\\sin3x\\cos3x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(x\\tan x\\).",
+          "hint": "It is a product.",
+          "steps": [
+            {
+              "explain": "Name the parts.",
+              "work": "\\(u=x,\\ v=\\tan x\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(u'=1,\\ v'=\\sec^2x\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(u'v+uv'=\\tan x+x\\sec^2x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B differentiates each factor and multiplies; C has a minus; D misses a term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan x+x\\sec^2x\\)",
+            "\\(\\sec^2x\\)",
+            "\\(\\tan x-x\\sec^2x\\)",
+            "\\(x\\sec^2x\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17315,6 +17504,121 @@
             "school": "Sydney Girls High School",
             "grade": "12",
             "number": "35",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "barker2021-adv-q28",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the curve \\(y=\\dfrac{\\sin x}{1+\\cos x}\\).",
+          "parts": [
+            {
+              "id": "barker2021-adv-q28a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find \\(\\dfrac{dy}{dx}\\) in simplest form.",
+              "hint": "Quotient rule, then use the Pythagorean identity.",
+              "steps": [
+                {
+                  "explain": "Quotient rule.",
+                  "work": "\\(\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^2}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\dfrac{\\cos x+\\cos^2x+\\sin^2x}{(1+\\cos x)^2}\\)"
+                },
+                {
+                  "explain": "Identity.",
+                  "work": "\\(\\dfrac{\\cos x+1}{(1+\\cos x)^2}\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(\\dfrac{1}{1+\\cos x}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B has a sign error; C differentiates top and bottom separately; D does not cancel correctly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplest form",
+                  "note": "Cancel the factor."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "28a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{1+\\cos x}\\)",
+                "\\(\\dfrac{\\cos x+\\cos^2x-\\sin^2x}{(1+\\cos x)^2}\\)",
+                "\\(-\\dfrac{\\cos x}{\\sin x}\\)",
+                "\\(\\dfrac{1}{(1+\\cos x)^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-adv-q28b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the equation of the tangent to the curve at the point on the curve where \\(x=\\dfrac{\\pi}{3}\\).",
+              "hint": "You need a point and a gradient.",
+              "steps": [
+                {
+                  "explain": "Point.",
+                  "work": "\\(y=\\dfrac{\\sqrt3}{2}\\div\\dfrac{3}{2}=\\dfrac{\\sqrt3}{3}\\)"
+                },
+                {
+                  "explain": "Gradient from part (a).",
+                  "work": "\\(m=1\\div\\left(1+\\dfrac{1}{2}\\right)=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Point-gradient form.",
+                  "work": "\\(y-\\dfrac{\\sqrt3}{3}=\\dfrac{2}{3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B and D use the wrong gradient; C uses sine for the height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "equation of the tangent",
+                  "note": "Point and gradient."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "28b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y-\\dfrac{\\sqrt3}{3}=\\dfrac{2}{3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(y-\\dfrac{\\sqrt3}{3}=\\dfrac{3}{2}\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(y-\\dfrac{\\sqrt3}{2}=\\dfrac{2}{3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(y-\\dfrac{\\sqrt3}{3}=-\\dfrac{3}{2}\\left(x-\\dfrac{\\pi}{3}\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "28",
             "origin": "teacher"
           }
         }
@@ -22122,6 +22426,104 @@
             "\\(6\\)",
             "\\(3\\)",
             "\\(-6\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the value of \\(\\displaystyle\\int\\tan^2x\\,dx\\)?",
+          "hint": "Use an identity that links tan squared with sec squared.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(\\tan^2x=\\sec^2x-1\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int(\\sec^2x-1)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate term by term.",
+              "work": "\\(\\tan x-x+c\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C integrate tan x; D treats tan x like a single variable."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Use \\(\\sec^2x-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan x-x+c\\)",
+            "\\(-\\ln(\\cos^2x)+c\\)",
+            "\\(\\ln(\\cos^2x)+c\\)",
+            "\\(\\dfrac{\\tan^3x}{3}+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin\\dfrac{x}{2}\\,dx\\).",
+          "hint": "Integrate sine of a multiple of x, then substitute both limits.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int\\sin\\dfrac{x}{2}\\,dx=-2\\cos\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(-2\\cos\\dfrac{\\pi}{4}=-\\sqrt2\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(-2\\cos0=-2\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(-\\sqrt2-(-2)=2-\\sqrt2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B subtracts the wrong way; C divides by 2 instead of multiplying."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Exact value."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2-\\sqrt2\\)",
+            "\\(\\sqrt2-2\\)",
+            "\\(1-\\dfrac{\\sqrt2}{2}\\)",
+            "\\(\\dfrac{\\sqrt2}{4}\\)"
           ],
           "answer": 0
         }

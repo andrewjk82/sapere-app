@@ -22346,6 +22346,52 @@
             "\\(\\cos^2x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q15",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\sec\\theta-\\cos\\theta=\\sin\\theta\\tan\\theta\\).",
+          "hint": "Write the left side over one denominator.",
+          "steps": [
+            {
+              "explain": "Write sec in terms of cos.",
+              "work": "\\(\\text{LHS}=\\dfrac{1}{\\cos\\theta}-\\cos\\theta\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(=\\dfrac{1-\\cos^2\\theta}{\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Pythagorean identity.",
+              "work": "\\(=\\dfrac{\\sin^2\\theta}{\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Split the square.",
+              "work": "\\(=\\sin\\theta\\times\\dfrac{\\sin\\theta}{\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Recognise tan.",
+              "work": "\\(=\\sin\\theta\\tan\\theta=\\text{RHS}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Work on one side only."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\sec\\theta-\\cos\\theta=\\dfrac{1-\\cos^2\\theta}{\\cos\\theta}=\\dfrac{\\sin^2\\theta}{\\cos\\theta}=\\sin\\theta\\tan\\theta\\).",
+          "manual": true
         }
       ]
     },

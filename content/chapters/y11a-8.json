@@ -9561,6 +9561,57 @@
             "\\(x=21\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(4^{2x+1}=\\dfrac{1}{8}\\).",
+          "hint": "Write both sides as powers of 2.",
+          "steps": [
+            {
+              "explain": "Same base.",
+              "work": "\\((2^2)^{2x+1}=2^{-3}\\)"
+            },
+            {
+              "explain": "Multiply the powers.",
+              "work": "\\(2^{4x+2}=2^{-3}\\)"
+            },
+            {
+              "explain": "Equate indices.",
+              "work": "\\(4x+2=-3\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x=-\\dfrac{5}{4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others come from errors with the negative index or expanding the power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Base 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-\\dfrac{5}{4}\\)",
+            "\\(x=-2\\)",
+            "\\(x=\\dfrac{1}{4}\\)",
+            "\\(x=-\\dfrac{1}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

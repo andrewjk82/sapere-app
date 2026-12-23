@@ -22738,6 +22738,204 @@
             "\\(\\$19\\,000\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2021-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A company borrows \\(\\$800\\,000\\) to update its car fleet. The interest rate is 12% p.a. compounded monthly. It pays off the loan by 24 equal monthly instalments. The first instalment is paid one month after the loan is taken out.\nLet \\(A_n\\) be the amount owing after \\(n\\) instalments are paid. Let \\(M\\) be the amount of each instalment.",
+          "parts": [
+            {
+              "id": "barker2021-adv-q30a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the amount owing after two months is \\(A_2=816080-M(2.01)\\).",
+              "hint": "Add one month of interest, then subtract the instalment, twice.",
+              "steps": [
+                {
+                  "explain": "Monthly rate.",
+                  "work": "\\(12\\%\\div12=1\\%\\)"
+                },
+                {
+                  "explain": "After one month.",
+                  "work": "\\(A_1=800000(1.01)-M\\)"
+                },
+                {
+                  "explain": "After two months.",
+                  "work": "\\(A_2=A_1(1.01)-M\\)"
+                },
+                {
+                  "explain": "Substitute and expand.",
+                  "work": "\\(A_2=800000(1.01)^2-M(1.01)-M\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(A_2=816080-M(2.01)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Month by month."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_2=800000(1.01)^2-M(1.01+1)=816080-2.01M\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-adv-q30b",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(b) Show that \\(M=\\dfrac{8000\\times1.01^{24}}{1.01^{24}-1}\\).",
+              "hint": "Extend the pattern to 24 months, where nothing is owing.",
+              "steps": [
+                {
+                  "explain": "Pattern after 24 instalments.",
+                  "work": "\\(A_{24}=800000(1.01)^{24}-M(1+1.01+\\dots+1.01^{23})\\)"
+                },
+                {
+                  "explain": "Sum the geometric series.",
+                  "work": "\\(1+1.01+\\dots+1.01^{23}=\\dfrac{1.01^{24}-1}{0.01}\\)"
+                },
+                {
+                  "explain": "The loan is paid off.",
+                  "work": "\\(A_{24}=0\\)"
+                },
+                {
+                  "explain": "Make M the subject.",
+                  "work": "\\(M=\\dfrac{800000\\times0.01\\times1.01^{24}}{1.01^{24}-1}=\\dfrac{8000\\times1.01^{24}}{1.01^{24}-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Set \\(A_{24}=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_{24}=800000(1.01)^{24}-M\\dfrac{1.01^{24}-1}{0.01}=0\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-adv-q30c",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(c) Show that after paying two instalments the balance owing is \\(\\$740\\,386\\) to the nearest dollar.",
+              "hint": "Calculate M first and keep all the decimals.",
+              "steps": [
+                {
+                  "explain": "Instalment.",
+                  "work": "\\(M=\\dfrac{8000\\times1.01^{24}}{1.01^{24}-1}\\approx37658.78\\)"
+                },
+                {
+                  "explain": "Use part (a).",
+                  "work": "\\(A_2=816080-2.01\\times37658.78\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(A_2\\approx740386\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest dollar",
+                  "note": "Do not round early."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "answer": "\\(M\\approx37658.78\\), \\(A_2=816080-2.01M\\approx740386\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-adv-q30d",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(d) After paying two instalments, the company decides to increase its repayments to \\(\\$50\\,000\\) each month. Find the reduction in the number of months it takes the company to pay off its debt, remembering that the original loan was for 24 months. Express your answer to the nearest month.",
+              "hint": "Find how many $50 000 payments are needed, then count the first two as well.",
+              "steps": [
+                {
+                  "explain": "Balance after n more payments is zero.",
+                  "work": "\\(740385.85(1.01)^n=50000\\times\\dfrac{1.01^n-1}{0.01}\\)"
+                },
+                {
+                  "explain": "Collect the power.",
+                  "work": "\\(1.01^n(5000000-740385.85)=5000000\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(1.01^n\\approx1.17382\\)\n\\(n=\\dfrac{\\ln1.17382}{\\ln1.01}\\approx16.1\\)"
+                },
+                {
+                  "explain": "16.1 means 16 full payments and one smaller one, so 17 more months.",
+                  "work": "With the first 2 payments, the debt takes 19 months."
+                },
+                {
+                  "explain": "Reduction.",
+                  "work": "\\(24-19=5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "17 and 19 are month counts, not the reduction; 7 forgets the first two payments."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "reduction",
+                  "note": "Compare with 24."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "30d",
+                "origin": "teacher"
+              },
+              "options": [
+                "5 months",
+                "17 months",
+                "7 months",
+                "19 months"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },

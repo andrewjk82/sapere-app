@@ -9547,6 +9547,113 @@
             "school": "St George Girls High School",
             "number": "Q26"
           }
+        },
+        {
+          "id": "barker2021-adv-q22",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "barker2021-adv-q22a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find \\(\\dfrac{d}{dx}(7x-2)^7\\).",
+              "hint": "Chain rule.",
+              "steps": [
+                {
+                  "explain": "Bring the power down and reduce it by 1.",
+                  "work": "\\(7(7x-2)^6\\)"
+                },
+                {
+                  "explain": "Multiply by the derivative of the inside.",
+                  "work": "\\(7(7x-2)^6\\times7=49(7x-2)^6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B misses the inside; D does not reduce the power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(49(7x-2)^6\\)",
+                "\\(7(7x-2)^6\\)",
+                "\\((7x-2)^6\\)",
+                "\\(49(7x-2)^7\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-adv-q22b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Hence or otherwise find \\(\\displaystyle\\int7(7x-2)^6\\,dx\\).",
+              "hint": "Compare with the derivative in part (a).",
+              "steps": [
+                {
+                  "explain": "Part (a) says:",
+                  "work": "\\(\\dfrac{d}{dx}(7x-2)^7=49(7x-2)^6\\)"
+                },
+                {
+                  "explain": "Our integrand is one seventh of that.",
+                  "work": "\\(7(7x-2)^6=\\dfrac{1}{7}\\times49(7x-2)^6\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(\\dfrac{(7x-2)^7}{7}+C\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have the wrong constant factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{(7x-2)^7}{7}+C\\)",
+                "\\((7x-2)^7+C\\)",
+                "\\(\\dfrac{(7x-2)^7}{49}+C\\)",
+                "\\(7(7x-2)^7+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },

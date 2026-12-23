@@ -5996,6 +5996,53 @@
             "number": "20",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(\\left|2x-1\\right|=5\\).",
+          "hint": "An absolute value equal to 5 means the inside is 5 or −5.",
+          "steps": [
+            {
+              "explain": "Two cases.",
+              "work": "\\(2x-1=5\\quad\\text{or}\\quad2x-1=-5\\)"
+            },
+            {
+              "explain": "Solve the first.",
+              "work": "\\(2x=6\\)\n\\(x=3\\)"
+            },
+            {
+              "explain": "Solve the second.",
+              "work": "\\(2x=-4\\)\n\\(x=-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets the negative case; C and D have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=3\\) or \\(x=-2\\)",
+            "\\(x=3\\) only",
+            "\\(x=2\\) or \\(x=-3\\)",
+            "\\(x=3\\) or \\(x=-3\\)"
+          ],
+          "answer": 0
         }
       ]
     },
