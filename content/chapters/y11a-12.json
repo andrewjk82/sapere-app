@@ -3676,6 +3676,55 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The wheel below displays numbers 1-20 exactly once for each number. If the wheel is spun 160 times, how many times would you expect a number greater than 15 to be obtained?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,95.0 150.0,30.0 168.9,30.8 187.1,35.9 167.0,97.7 158.6,95.7\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"166.2\" y=\"52.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polygon points=\"167.0,97.7 187.1,35.9 204.8,42.5 220.5,52.9 182.3,105.5 175.0,101.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"197.0\" y=\"62.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><polygon points=\"182.3,105.5 220.5,52.9 235.3,64.7 247.1,79.5 194.5,117.7 188.9,111.1\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"223.2\" y=\"81.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polygon points=\"194.5,117.7 247.1,79.5 257.5,95.2 264.1,112.9 202.3,133.0 199.0,125.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"242.2\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><polygon points=\"202.3,133.0 264.1,112.9 269.2,131.1 270.0,150.0 205.0,150.0 204.3,141.4\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"252.2\" y=\"138.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><polygon points=\"205.0,150.0 270.0,150.0 269.2,168.9 264.1,187.1 202.3,167.0 204.3,158.6\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"252.2\" y=\"171.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polygon points=\"202.3,167.0 264.1,187.1 257.5,204.8 247.1,220.5 194.5,182.3 199.0,175.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"242.2\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><polygon points=\"194.5,182.3 247.1,220.5 235.3,235.3 220.5,247.1 182.3,194.5 188.9,188.9\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"223.2\" y=\"228.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><polygon points=\"182.3,194.5 220.5,247.1 204.8,257.5 187.1,264.1 167.0,202.3 175.0,199.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"197.0\" y=\"247.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">14</text><polygon points=\"167.0,202.3 187.1,264.1 168.9,269.2 150.0,270.0 150.0,205.0 158.6,204.3\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"166.2\" y=\"257.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><polygon points=\"150.0,205.0 150.0,270.0 131.1,269.2 112.9,264.1 133.0,202.3 141.4,204.3\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"133.8\" y=\"257.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polygon points=\"133.0,202.3 112.9,264.1 95.2,257.5 79.5,247.1 117.7,194.5 125.0,199.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"103.0\" y=\"247.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><polygon points=\"117.7,194.5 79.5,247.1 64.7,235.3 52.9,220.5 105.5,182.3 111.1,188.9\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"76.8\" y=\"228.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polygon points=\"105.5,182.3 52.9,220.5 42.5,204.8 35.9,187.1 97.7,167.0 101.0,175.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"57.8\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><polygon points=\"97.7,167.0 35.9,187.1 30.8,168.9 30.0,150.0 95.0,150.0 95.7,158.6\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"47.8\" y=\"171.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">19</text><polygon points=\"95.0,150.0 30.0,150.0 30.8,131.1 35.9,112.9 97.7,133.0 95.7,141.4\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"47.8\" y=\"138.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><polygon points=\"97.7,133.0 35.9,112.9 42.5,95.2 52.9,79.5 105.5,117.7 101.0,125.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"57.8\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><polygon points=\"105.5,117.7 52.9,79.5 64.7,64.7 79.5,52.9 117.7,105.5 111.1,111.1\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"76.8\" y=\"81.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"117.7,105.5 79.5,52.9 95.2,42.5 112.9,35.9 133.0,97.7 125.0,101.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"103.0\" y=\"62.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17</text><polygon points=\"133.0,97.7 112.9,35.9 131.1,30.8 150.0,30.0 150.0,95.0 141.4,95.7\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"133.8\" y=\"52.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"146\" y=\"14\" width=\"8\" height=\"24\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "Find the probability first.",
+          "steps": [
+            {
+              "explain": "Numbers 16 to 20 (yellow).",
+              "work": "\\(P=\\dfrac{5}{20}=\\dfrac{1}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,95.0 150.0,30.0 168.9,30.8 187.1,35.9 167.0,97.7 158.6,95.7\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"166.2\" y=\"52.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polygon points=\"167.0,97.7 187.1,35.9 204.8,42.5 220.5,52.9 182.3,105.5 175.0,101.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"197.0\" y=\"62.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><polygon points=\"182.3,105.5 220.5,52.9 235.3,64.7 247.1,79.5 194.5,117.7 188.9,111.1\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"223.2\" y=\"81.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polygon points=\"194.5,117.7 247.1,79.5 257.5,95.2 264.1,112.9 202.3,133.0 199.0,125.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"242.2\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><polygon points=\"202.3,133.0 264.1,112.9 269.2,131.1 270.0,150.0 205.0,150.0 204.3,141.4\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"252.2\" y=\"138.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><polygon points=\"205.0,150.0 270.0,150.0 269.2,168.9 264.1,187.1 202.3,167.0 204.3,158.6\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"252.2\" y=\"171.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polygon points=\"202.3,167.0 264.1,187.1 257.5,204.8 247.1,220.5 194.5,182.3 199.0,175.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"242.2\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><polygon points=\"194.5,182.3 247.1,220.5 235.3,235.3 220.5,247.1 182.3,194.5 188.9,188.9\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"223.2\" y=\"228.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><polygon points=\"182.3,194.5 220.5,247.1 204.8,257.5 187.1,264.1 167.0,202.3 175.0,199.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"197.0\" y=\"247.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">14</text><polygon points=\"167.0,202.3 187.1,264.1 168.9,269.2 150.0,270.0 150.0,205.0 158.6,204.3\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"166.2\" y=\"257.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><polygon points=\"150.0,205.0 150.0,270.0 131.1,269.2 112.9,264.1 133.0,202.3 141.4,204.3\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"133.8\" y=\"257.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polygon points=\"133.0,202.3 112.9,264.1 95.2,257.5 79.5,247.1 117.7,194.5 125.0,199.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"103.0\" y=\"247.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><polygon points=\"117.7,194.5 79.5,247.1 64.7,235.3 52.9,220.5 105.5,182.3 111.1,188.9\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"76.8\" y=\"228.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polygon points=\"105.5,182.3 52.9,220.5 42.5,204.8 35.9,187.1 97.7,167.0 101.0,175.0\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"57.8\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><polygon points=\"97.7,167.0 35.9,187.1 30.8,168.9 30.0,150.0 95.0,150.0 95.7,158.6\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"47.8\" y=\"171.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">19</text><polygon points=\"95.0,150.0 30.0,150.0 30.8,131.1 35.9,112.9 97.7,133.0 95.7,141.4\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"47.8\" y=\"138.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><polygon points=\"97.7,133.0 35.9,112.9 42.5,95.2 52.9,79.5 105.5,117.7 101.0,125.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"57.8\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><polygon points=\"105.5,117.7 52.9,79.5 64.7,64.7 79.5,52.9 117.7,105.5 111.1,111.1\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"76.8\" y=\"81.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"117.7,105.5 79.5,52.9 95.2,42.5 112.9,35.9 133.0,97.7 125.0,101.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"103.0\" y=\"62.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17</text><polygon points=\"133.0,97.7 112.9,35.9 131.1,30.8 150.0,30.0 150.0,95.0 141.4,95.7\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"133.8\" y=\"52.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"146\" y=\"14\" width=\"8\" height=\"24\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Expected number.",
+              "work": "\\(\\dfrac{1}{4}\\times160=40\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others count the wrong sectors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expect",
+              "note": "\\(n\\times p\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "24",
+            "32",
+            "40",
+            "48"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -12122,6 +12171,53 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "At the start of the week Susie has three yellow shirts and two green shirts. She wears one clean shirt each day. On Monday, Tuesday and Wednesday of that week, she randomly selects one shirt to wear. In this three day period, what is the probability that Susie does not wear a shirt of the same colour on any two successive days?",
+          "hint": "Colours must alternate, without replacement.",
+          "steps": [
+            {
+              "explain": "Yellow, green, yellow.",
+              "work": "\\(\\dfrac{3}{5}\\times\\dfrac{2}{4}\\times\\dfrac{2}{3}=\\dfrac{1}{5}\\)"
+            },
+            {
+              "explain": "Green, yellow, green.",
+              "work": "\\(\\dfrac{2}{5}\\times\\dfrac{3}{4}\\times\\dfrac{1}{3}=\\dfrac{1}{10}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\dfrac{3}{10}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "One fifth counts only one pattern; 6 over 25 uses replacement."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "successive days",
+              "note": "Alternate colours."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{10}\\)",
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{6}{25}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

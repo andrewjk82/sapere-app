@@ -3907,6 +3907,59 @@
             "\\(f'(b)>\\dfrac{f(b)-f(a)}{b-a}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "jamesruse2022-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The following diagram of \\(y=f(x)\\), has a local maximum at \\(A\\), where \\(x=-2\\), and a local minimum at \\(B\\), where \\(x=8\\). What is the order of \\(f(-2)\\), \\(f'(8)\\), \\(f''(-2)\\) in ascending order?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 205\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"442.6\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"449.0,100.0 441.0,103.2 441.0,96.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"188.0\" x2=\"130.0\" y2=\"34.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,28.0 133.2,36.0 126.8,36.0\" fill=\"#1e293b\"/><text x=\"457.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"118.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"20.0,118.3 21.3,117.2 22.7,116.0 24.0,114.9 25.3,113.8 26.7,112.8 28.0,111.8 29.3,110.8 30.7,109.8 32.0,108.9 33.3,107.9 34.7,107.1 36.0,106.2 37.4,105.4 38.7,104.6 40.0,103.8 41.4,103.0 42.7,102.3 44.0,101.6 45.4,100.9 46.7,100.3 48.0,99.6 49.4,99.0 50.7,98.5 52.0,97.9 53.4,97.4 54.7,96.9 56.0,96.4 57.4,95.9 58.7,95.5 60.0,95.1 61.4,94.7 62.7,94.3 64.0,94.0 65.4,93.7 66.7,93.4 68.0,93.1 69.4,92.8 70.7,92.6 72.1,92.4 73.4,92.2 74.7,92.0 76.1,91.9 77.4,91.7 78.7,91.6 80.1,91.5 81.4,91.4 82.7,91.4 84.1,91.4 85.4,91.3 86.7,91.3 88.1,91.4 89.4,91.4 90.7,91.4 92.1,91.5 93.4,91.6 94.7,91.7 96.1,91.8 97.4,92.0 98.7,92.1 100.1,92.3 101.4,92.5 102.7,92.7 104.1,92.9 105.4,93.2 106.8,93.4 108.1,93.7 109.4,94.0 110.8,94.3 112.1,94.6 113.4,94.9 114.8,95.2 116.1,95.6 117.4,96.0 118.8,96.3 120.1,96.7 121.4,97.1 122.8,97.5 124.1,98.0 125.4,98.4 126.8,98.9 128.1,99.3 129.4,99.8 130.8,100.3 132.1,100.8 133.4,101.3 134.8,101.8 136.1,102.3 137.5,102.9 138.8,103.4 140.1,104.0 141.5,104.5 142.8,105.1 144.1,105.7 145.5,106.3 146.8,106.9 148.1,107.5 149.5,108.1 150.8,108.8 152.1,109.4 153.5,110.0 154.8,110.7 156.1,111.3 157.5,112.0 158.8,112.7 160.1,113.3 161.5,114.0 162.8,114.7 164.1,115.4 165.5,116.1 166.8,116.8 168.1,117.5 169.5,118.2 170.8,118.9 172.2,119.7 173.5,120.4 174.8,121.1 176.2,121.8 177.5,122.6 178.8,123.3 180.2,124.1 181.5,124.8 182.8,125.6 184.2,126.3 185.5,127.1 186.8,127.8 188.2,128.6 189.5,129.3 190.8,130.1 192.2,130.8 193.5,131.6 194.8,132.3 196.2,133.1 197.5,133.9 198.8,134.6 200.2,135.4 201.5,136.1 202.8,136.9 204.2,137.6 205.5,138.4 206.9,139.1 208.2,139.9 209.5,140.6 210.9,141.4 212.2,142.1 213.5,142.9 214.9,143.6 216.2,144.3 217.5,145.1 218.9,145.8 220.2,146.5 221.5,147.2 222.9,148.0 224.2,148.7 225.5,149.4 226.9,150.1 228.2,150.8 229.5,151.5 230.9,152.2 232.2,152.8 233.5,153.5 234.9,154.2 236.2,154.8 237.6,155.5 238.9,156.1 240.2,156.8 241.6,157.4 242.9,158.0 244.2,158.6 245.6,159.3 246.9,159.9 248.2,160.4 249.6,161.0 250.9,161.6 252.2,162.2 253.6,162.7 254.9,163.3 256.2,163.8 257.6,164.3 258.9,164.8 260.2,165.4 261.6,165.8 262.9,166.3 264.2,166.8 265.6,167.3 266.9,167.7 268.2,168.1 269.6,168.6 270.9,169.0 272.3,169.4 273.6,169.8 274.9,170.1 276.3,170.5 277.6,170.9 278.9,171.2 280.3,171.5 281.6,171.8 282.9,172.1 284.3,172.4 285.6,172.6 286.9,172.9 288.3,173.1 289.6,173.3 290.9,173.5 292.3,173.7 293.6,173.9 294.9,174.1 296.3,174.2 297.6,174.3 298.9,174.4 300.3,174.5 301.6,174.6 302.9,174.6 304.3,174.7 305.6,174.7 307.0,174.7 308.3,174.6 309.6,174.6 311.0,174.5 312.3,174.5 313.6,174.4 315.0,174.2 316.3,174.1 317.6,173.9 319.0,173.8 320.3,173.6 321.6,173.3 323.0,173.1 324.3,172.8 325.6,172.6 327.0,172.3 328.3,171.9 329.6,171.6 331.0,171.2 332.3,170.8 333.6,170.4 335.0,169.9 336.3,169.5 337.7,169.0 339.0,168.5 340.3,167.9 341.7,167.4 343.0,166.8 344.3,166.2 345.7,165.6 347.0,164.9 348.3,164.2 349.7,163.5 351.0,162.8 352.3,162.0 353.7,161.2 355.0,160.4 356.3,159.6 357.7,158.7 359.0,157.8 360.3,156.9 361.7,156.0 363.0,155.0 364.3,154.0 365.7,152.9 367.0,151.9 368.3,150.8 369.7,149.7 371.0,148.5 372.4,147.4 373.7,146.1 375.0,144.9 376.4,143.6 377.7,142.4 379.0,141.0 380.4,139.7 381.7,138.3 383.0,136.9 384.4,135.4 385.7,133.9 387.0,132.4 388.4,130.9 389.7,129.3 391.0,127.7 392.4,126.0 393.7,124.4 395.0,122.7 396.4,120.9 397.7,119.1 399.0,117.3 400.4,115.5 401.7,113.6 403.0,111.7 404.4,109.8 405.7,107.8 407.1,105.8 408.4,103.7 409.7,101.6 411.1,99.5 412.4,97.3 413.7,95.2 415.1,92.9 416.4,90.7 417.7,88.4 419.1,86.0 420.4,83.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"86.0\" cy=\"91.3\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"82.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"306.0\" cy=\"174.7\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"194.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"86.0\" y1=\"97.0\" x2=\"86.0\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"306.0\" y1=\"97.0\" x2=\"306.0\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+          },
+          "hint": "Find the sign of each.",
+          "steps": [
+            {
+              "explain": "A is above the axis.",
+              "work": "\\(f(-2)>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 205\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"442.6\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"449.0,100.0 441.0,103.2 441.0,96.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"188.0\" x2=\"130.0\" y2=\"34.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,28.0 133.2,36.0 126.8,36.0\" fill=\"#1e293b\"/><text x=\"457.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"118.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"20.0,118.3 21.3,117.2 22.7,116.0 24.0,114.9 25.3,113.8 26.7,112.8 28.0,111.8 29.3,110.8 30.7,109.8 32.0,108.9 33.3,107.9 34.7,107.1 36.0,106.2 37.4,105.4 38.7,104.6 40.0,103.8 41.4,103.0 42.7,102.3 44.0,101.6 45.4,100.9 46.7,100.3 48.0,99.6 49.4,99.0 50.7,98.5 52.0,97.9 53.4,97.4 54.7,96.9 56.0,96.4 57.4,95.9 58.7,95.5 60.0,95.1 61.4,94.7 62.7,94.3 64.0,94.0 65.4,93.7 66.7,93.4 68.0,93.1 69.4,92.8 70.7,92.6 72.1,92.4 73.4,92.2 74.7,92.0 76.1,91.9 77.4,91.7 78.7,91.6 80.1,91.5 81.4,91.4 82.7,91.4 84.1,91.4 85.4,91.3 86.7,91.3 88.1,91.4 89.4,91.4 90.7,91.4 92.1,91.5 93.4,91.6 94.7,91.7 96.1,91.8 97.4,92.0 98.7,92.1 100.1,92.3 101.4,92.5 102.7,92.7 104.1,92.9 105.4,93.2 106.8,93.4 108.1,93.7 109.4,94.0 110.8,94.3 112.1,94.6 113.4,94.9 114.8,95.2 116.1,95.6 117.4,96.0 118.8,96.3 120.1,96.7 121.4,97.1 122.8,97.5 124.1,98.0 125.4,98.4 126.8,98.9 128.1,99.3 129.4,99.8 130.8,100.3 132.1,100.8 133.4,101.3 134.8,101.8 136.1,102.3 137.5,102.9 138.8,103.4 140.1,104.0 141.5,104.5 142.8,105.1 144.1,105.7 145.5,106.3 146.8,106.9 148.1,107.5 149.5,108.1 150.8,108.8 152.1,109.4 153.5,110.0 154.8,110.7 156.1,111.3 157.5,112.0 158.8,112.7 160.1,113.3 161.5,114.0 162.8,114.7 164.1,115.4 165.5,116.1 166.8,116.8 168.1,117.5 169.5,118.2 170.8,118.9 172.2,119.7 173.5,120.4 174.8,121.1 176.2,121.8 177.5,122.6 178.8,123.3 180.2,124.1 181.5,124.8 182.8,125.6 184.2,126.3 185.5,127.1 186.8,127.8 188.2,128.6 189.5,129.3 190.8,130.1 192.2,130.8 193.5,131.6 194.8,132.3 196.2,133.1 197.5,133.9 198.8,134.6 200.2,135.4 201.5,136.1 202.8,136.9 204.2,137.6 205.5,138.4 206.9,139.1 208.2,139.9 209.5,140.6 210.9,141.4 212.2,142.1 213.5,142.9 214.9,143.6 216.2,144.3 217.5,145.1 218.9,145.8 220.2,146.5 221.5,147.2 222.9,148.0 224.2,148.7 225.5,149.4 226.9,150.1 228.2,150.8 229.5,151.5 230.9,152.2 232.2,152.8 233.5,153.5 234.9,154.2 236.2,154.8 237.6,155.5 238.9,156.1 240.2,156.8 241.6,157.4 242.9,158.0 244.2,158.6 245.6,159.3 246.9,159.9 248.2,160.4 249.6,161.0 250.9,161.6 252.2,162.2 253.6,162.7 254.9,163.3 256.2,163.8 257.6,164.3 258.9,164.8 260.2,165.4 261.6,165.8 262.9,166.3 264.2,166.8 265.6,167.3 266.9,167.7 268.2,168.1 269.6,168.6 270.9,169.0 272.3,169.4 273.6,169.8 274.9,170.1 276.3,170.5 277.6,170.9 278.9,171.2 280.3,171.5 281.6,171.8 282.9,172.1 284.3,172.4 285.6,172.6 286.9,172.9 288.3,173.1 289.6,173.3 290.9,173.5 292.3,173.7 293.6,173.9 294.9,174.1 296.3,174.2 297.6,174.3 298.9,174.4 300.3,174.5 301.6,174.6 302.9,174.6 304.3,174.7 305.6,174.7 307.0,174.7 308.3,174.6 309.6,174.6 311.0,174.5 312.3,174.5 313.6,174.4 315.0,174.2 316.3,174.1 317.6,173.9 319.0,173.8 320.3,173.6 321.6,173.3 323.0,173.1 324.3,172.8 325.6,172.6 327.0,172.3 328.3,171.9 329.6,171.6 331.0,171.2 332.3,170.8 333.6,170.4 335.0,169.9 336.3,169.5 337.7,169.0 339.0,168.5 340.3,167.9 341.7,167.4 343.0,166.8 344.3,166.2 345.7,165.6 347.0,164.9 348.3,164.2 349.7,163.5 351.0,162.8 352.3,162.0 353.7,161.2 355.0,160.4 356.3,159.6 357.7,158.7 359.0,157.8 360.3,156.9 361.7,156.0 363.0,155.0 364.3,154.0 365.7,152.9 367.0,151.9 368.3,150.8 369.7,149.7 371.0,148.5 372.4,147.4 373.7,146.1 375.0,144.9 376.4,143.6 377.7,142.4 379.0,141.0 380.4,139.7 381.7,138.3 383.0,136.9 384.4,135.4 385.7,133.9 387.0,132.4 388.4,130.9 389.7,129.3 391.0,127.7 392.4,126.0 393.7,124.4 395.0,122.7 396.4,120.9 397.7,119.1 399.0,117.3 400.4,115.5 401.7,113.6 403.0,111.7 404.4,109.8 405.7,107.8 407.1,105.8 408.4,103.7 409.7,101.6 411.1,99.5 412.4,97.3 413.7,95.2 415.1,92.9 416.4,90.7 417.7,88.4 419.1,86.0 420.4,83.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"86.0\" cy=\"91.3\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"86.0\" y=\"82.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"306.0\" cy=\"174.7\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"306.0\" y=\"194.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"86.0\" y1=\"97.0\" x2=\"86.0\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"306.0\" y1=\"97.0\" x2=\"306.0\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "B is a turning point.",
+              "work": "\\(f'(8)=0\\)"
+            },
+            {
+              "explain": "A is a maximum.",
+              "work": "\\(f''(-2)<0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not run from negative to positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Signs first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(-2)\\), \\(f'(8)\\), \\(f''(-2)\\)",
+            "\\(f''(-2)\\), \\(f'(8)\\), \\(f(-2)\\)",
+            "\\(f(-2)\\), \\(f''(-2)\\), \\(f'(8)\\)",
+            "\\(f'(8)\\), \\(f''(-2)\\), \\(f(-2)\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -24692,6 +24745,188 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the curve \\(y=x(x-2)(x+1)\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q31a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the coordinates of any stationary point, to 1 decimal place, and determine their nature.",
+              "hint": "Expand, then differentiate.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(3x^2-2x-2=0\\)"
+                },
+                {
+                  "explain": "Roots.",
+                  "work": "\\(x=\\dfrac{1\\pm\\sqrt7}{3}\\)"
+                },
+                {
+                  "explain": "Second derivative gives the nature.",
+                  "work": "\\(6x-2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap the nature or the points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary point",
+                  "note": "y' = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Maximum \\((-0.5,0.6)\\), minimum \\((1.2,-2.1)\\)",
+                "Minimum \\((-0.5,0.6)\\), maximum \\((1.2,-2.1)\\)",
+                "Maximum \\((-1.2,0.5)\\), minimum \\((0.5,-2.1)\\)",
+                "Maximum \\((0.5,-0.9)\\), minimum \\((-1.2,0.6)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the coordinates of any points of inflection.",
+              "hint": "Second derivative is zero.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(6x-2=0\\Rightarrow x=\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "Concavity changes, height.",
+                  "work": "\\(-\\dfrac{20}{27}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have a sign slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inflection",
+                  "note": "Check the change."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac{1}{3},-\\dfrac{20}{27}\\right)\\)",
+                "\\(\\left(\\dfrac{1}{3},\\dfrac{20}{27}\\right)\\)",
+                "\\(\\left(-\\dfrac{1}{3},\\dfrac{14}{27}\\right)\\)",
+                "\\((0,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q31c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(c) Sketch the curve showing all important features.",
+              "hint": "Intercepts, turning points, inflection.",
+              "steps": [
+                {
+                  "explain": "Plot and join.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 255\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"130.0\" x2=\"423.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,130.0 422.0,133.2 422.0,126.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"242.0\" x2=\"190.0\" y2=\"32.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,26.0 193.2,34.0 186.8,34.0\" fill=\"#1e293b\"/><text x=\"438.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"178.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"74.0,220.0 75.1,216.3 76.1,212.6 77.2,209.0 78.2,205.4 79.3,202.0 80.3,198.6 81.4,195.3 82.4,192.0 83.5,188.8 84.5,185.7 85.6,182.7 86.6,179.7 87.7,176.8 88.7,173.9 89.8,171.1 90.9,168.4 91.9,165.8 93.0,163.2 94.0,160.7 95.1,158.2 96.1,155.8 97.2,153.5 98.2,151.3 99.3,149.0 100.3,146.9 101.4,144.8 102.4,142.8 103.5,140.8 104.5,138.9 105.6,137.1 106.7,135.3 107.7,133.6 108.8,131.9 109.8,130.3 110.9,128.7 111.9,127.2 113.0,125.8 114.0,124.4 115.1,123.0 116.1,121.7 117.2,120.5 118.2,119.3 119.3,118.2 120.3,117.1 121.4,116.0 122.5,115.0 123.5,114.1 124.6,113.2 125.6,112.4 126.7,111.6 127.7,110.8 128.8,110.1 129.8,109.5 130.9,108.9 131.9,108.3 133.0,107.8 134.0,107.3 135.1,106.9 136.1,106.5 137.2,106.1 138.3,105.8 139.3,105.5 140.4,105.3 141.4,105.1 142.5,105.0 143.5,104.9 144.6,104.8 145.6,104.8 146.7,104.8 147.7,104.8 148.8,104.9 149.8,105.0 150.9,105.1 151.9,105.3 153.0,105.5 154.1,105.8 155.1,106.0 156.2,106.3 157.2,106.7 158.3,107.1 159.3,107.5 160.4,107.9 161.4,108.4 162.5,108.8 163.5,109.4 164.6,109.9 165.6,110.5 166.7,111.1 167.7,111.7 168.8,112.4 169.9,113.0 170.9,113.7 172.0,114.5 173.0,115.2 174.1,116.0 175.1,116.8 176.2,117.6 177.2,118.4 178.3,119.3 179.3,120.1 180.4,121.0 181.4,121.9 182.5,122.9 183.5,123.8 184.6,124.8 185.7,125.8 186.7,126.8 187.8,127.8 188.8,128.8 189.9,129.9 190.9,130.9 192.0,132.0 193.0,133.1 194.1,134.2 195.1,135.3 196.2,136.4 197.2,137.5 198.3,138.7 199.3,139.8 200.4,141.0 201.5,142.2 202.5,143.3 203.6,144.5 204.6,145.7 205.7,146.9 206.7,148.1 207.8,149.3 208.8,150.5 209.9,151.7 210.9,153.0 212.0,154.2 213.0,155.4 214.1,156.6 215.1,157.9 216.2,159.1 217.3,160.3 218.3,161.5 219.4,162.8 220.4,164.0 221.5,165.2 222.5,166.4 223.6,167.7 224.6,168.9 225.7,170.1 226.7,171.3 227.8,172.5 228.8,173.7 229.9,174.9 230.9,176.1 232.0,177.2 233.1,178.4 234.1,179.6 235.2,180.7 236.2,181.9 237.3,183.0 238.3,184.1 239.4,185.2 240.4,186.3 241.5,187.4 242.5,188.5 243.6,189.5 244.6,190.6 245.7,191.6 246.7,192.6 247.8,193.6 248.9,194.6 249.9,195.5 251.0,196.5 252.0,197.4 253.1,198.3 254.1,199.2 255.2,200.1 256.2,200.9 257.3,201.8 258.3,202.6 259.4,203.4 260.4,204.1 261.5,204.9 262.5,205.6 263.6,206.3 264.7,207.0 265.7,207.6 266.8,208.3 267.8,208.8 268.9,209.4 269.9,210.0 271.0,210.5 272.0,211.0 273.1,211.4 274.1,211.8 275.2,212.2 276.2,212.6 277.3,213.0 278.3,213.3 279.4,213.5 280.5,213.8 281.5,214.0 282.6,214.2 283.6,214.3 284.7,214.4 285.7,214.5 286.8,214.5 287.8,214.5 288.9,214.5 289.9,214.4 291.0,214.3 292.0,214.1 293.1,213.9 294.1,213.7 295.2,213.4 296.3,213.1 297.3,212.7 298.4,212.3 299.4,211.9 300.5,211.4 301.5,210.9 302.6,210.3 303.6,209.7 304.7,209.0 305.7,208.3 306.8,207.6 307.8,206.8 308.9,205.9 309.9,205.0 311.0,204.1 312.1,203.1 313.1,202.1 314.2,201.0 315.2,199.8 316.3,198.6 317.3,197.4 318.4,196.1 319.4,194.7 320.5,193.3 321.5,191.9 322.6,190.4 323.6,188.8 324.7,187.2 325.7,185.5 326.8,183.8 327.9,182.0 328.9,180.1 330.0,178.2 331.0,176.2 332.1,174.2 333.1,172.1 334.2,170.0 335.2,167.8 336.3,165.5 337.3,163.1 338.4,160.7 339.4,158.3 340.5,155.8 341.5,153.2 342.6,150.5 343.7,147.8 344.7,145.0 345.8,142.2 346.8,139.2 347.9,136.3 348.9,133.2 350.0,130.1 351.0,126.9 352.1,123.6 353.1,120.3 354.2,116.9 355.2,113.4 356.3,109.9 357.3,106.2 358.4,102.5 359.5,98.8 360.5,94.9 361.6,91.0 362.6,87.0 363.7,83.0 364.7,78.8 365.8,74.6 366.8,70.3 367.9,65.9 368.9,61.5 370.0,56.9 371.0,52.3 372.1,47.6 373.1,42.8 374.2,38.0 375.3,33.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"98.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><circle cx=\"350.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"190.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"146.1\" cy=\"104.8\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"146.1\" y=\"94.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−0.5, 0.6)</text><circle cx=\"287.2\" cy=\"214.5\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"287.2\" y=\"232.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1.2, −2.1)</text><circle cx=\"216.7\" cy=\"159.6\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"268.7\" y=\"159.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1/3, −20/27)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "important features",
+                  "note": "Label them."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "answer": "Intercepts \\(-1,0,2\\); maximum \\((-0.5,0.6)\\); inflection \\(\\left(\\dfrac13,-\\dfrac{20}{27}\\right)\\); minimum \\((1.2,-2.1)\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-adv-q31d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(d) For what values of \\(c\\) will \\(x(x-2)(x+1)=c\\) have exactly 1 solution? Give your answer correct to 1 decimal place.",
+              "hint": "Move a horizontal line.",
+              "steps": [
+                {
+                  "explain": "Lines beyond the turning points meet once (orange).",
+                  "work": "\\(c>0.6\\ \\text{or}\\ c<-2.1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 255\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"130.0\" x2=\"423.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"430.0,130.0 422.0,133.2 422.0,126.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"242.0\" x2=\"190.0\" y2=\"32.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,26.0 193.2,34.0 186.8,34.0\" fill=\"#1e293b\"/><text x=\"438.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"178.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"74.0,220.0 75.1,216.3 76.1,212.6 77.2,209.0 78.2,205.4 79.3,202.0 80.3,198.6 81.4,195.3 82.4,192.0 83.5,188.8 84.5,185.7 85.6,182.7 86.6,179.7 87.7,176.8 88.7,173.9 89.8,171.1 90.9,168.4 91.9,165.8 93.0,163.2 94.0,160.7 95.1,158.2 96.1,155.8 97.2,153.5 98.2,151.3 99.3,149.0 100.3,146.9 101.4,144.8 102.4,142.8 103.5,140.8 104.5,138.9 105.6,137.1 106.7,135.3 107.7,133.6 108.8,131.9 109.8,130.3 110.9,128.7 111.9,127.2 113.0,125.8 114.0,124.4 115.1,123.0 116.1,121.7 117.2,120.5 118.2,119.3 119.3,118.2 120.3,117.1 121.4,116.0 122.5,115.0 123.5,114.1 124.6,113.2 125.6,112.4 126.7,111.6 127.7,110.8 128.8,110.1 129.8,109.5 130.9,108.9 131.9,108.3 133.0,107.8 134.0,107.3 135.1,106.9 136.1,106.5 137.2,106.1 138.3,105.8 139.3,105.5 140.4,105.3 141.4,105.1 142.5,105.0 143.5,104.9 144.6,104.8 145.6,104.8 146.7,104.8 147.7,104.8 148.8,104.9 149.8,105.0 150.9,105.1 151.9,105.3 153.0,105.5 154.1,105.8 155.1,106.0 156.2,106.3 157.2,106.7 158.3,107.1 159.3,107.5 160.4,107.9 161.4,108.4 162.5,108.8 163.5,109.4 164.6,109.9 165.6,110.5 166.7,111.1 167.7,111.7 168.8,112.4 169.9,113.0 170.9,113.7 172.0,114.5 173.0,115.2 174.1,116.0 175.1,116.8 176.2,117.6 177.2,118.4 178.3,119.3 179.3,120.1 180.4,121.0 181.4,121.9 182.5,122.9 183.5,123.8 184.6,124.8 185.7,125.8 186.7,126.8 187.8,127.8 188.8,128.8 189.9,129.9 190.9,130.9 192.0,132.0 193.0,133.1 194.1,134.2 195.1,135.3 196.2,136.4 197.2,137.5 198.3,138.7 199.3,139.8 200.4,141.0 201.5,142.2 202.5,143.3 203.6,144.5 204.6,145.7 205.7,146.9 206.7,148.1 207.8,149.3 208.8,150.5 209.9,151.7 210.9,153.0 212.0,154.2 213.0,155.4 214.1,156.6 215.1,157.9 216.2,159.1 217.3,160.3 218.3,161.5 219.4,162.8 220.4,164.0 221.5,165.2 222.5,166.4 223.6,167.7 224.6,168.9 225.7,170.1 226.7,171.3 227.8,172.5 228.8,173.7 229.9,174.9 230.9,176.1 232.0,177.2 233.1,178.4 234.1,179.6 235.2,180.7 236.2,181.9 237.3,183.0 238.3,184.1 239.4,185.2 240.4,186.3 241.5,187.4 242.5,188.5 243.6,189.5 244.6,190.6 245.7,191.6 246.7,192.6 247.8,193.6 248.9,194.6 249.9,195.5 251.0,196.5 252.0,197.4 253.1,198.3 254.1,199.2 255.2,200.1 256.2,200.9 257.3,201.8 258.3,202.6 259.4,203.4 260.4,204.1 261.5,204.9 262.5,205.6 263.6,206.3 264.7,207.0 265.7,207.6 266.8,208.3 267.8,208.8 268.9,209.4 269.9,210.0 271.0,210.5 272.0,211.0 273.1,211.4 274.1,211.8 275.2,212.2 276.2,212.6 277.3,213.0 278.3,213.3 279.4,213.5 280.5,213.8 281.5,214.0 282.6,214.2 283.6,214.3 284.7,214.4 285.7,214.5 286.8,214.5 287.8,214.5 288.9,214.5 289.9,214.4 291.0,214.3 292.0,214.1 293.1,213.9 294.1,213.7 295.2,213.4 296.3,213.1 297.3,212.7 298.4,212.3 299.4,211.9 300.5,211.4 301.5,210.9 302.6,210.3 303.6,209.7 304.7,209.0 305.7,208.3 306.8,207.6 307.8,206.8 308.9,205.9 309.9,205.0 311.0,204.1 312.1,203.1 313.1,202.1 314.2,201.0 315.2,199.8 316.3,198.6 317.3,197.4 318.4,196.1 319.4,194.7 320.5,193.3 321.5,191.9 322.6,190.4 323.6,188.8 324.7,187.2 325.7,185.5 326.8,183.8 327.9,182.0 328.9,180.1 330.0,178.2 331.0,176.2 332.1,174.2 333.1,172.1 334.2,170.0 335.2,167.8 336.3,165.5 337.3,163.1 338.4,160.7 339.4,158.3 340.5,155.8 341.5,153.2 342.6,150.5 343.7,147.8 344.7,145.0 345.8,142.2 346.8,139.2 347.9,136.3 348.9,133.2 350.0,130.1 351.0,126.9 352.1,123.6 353.1,120.3 354.2,116.9 355.2,113.4 356.3,109.9 357.3,106.2 358.4,102.5 359.5,98.8 360.5,94.9 361.6,91.0 362.6,87.0 363.7,83.0 364.7,78.8 365.8,74.6 366.8,70.3 367.9,65.9 368.9,61.5 370.0,56.9 371.0,52.3 372.1,47.6 373.1,42.8 374.2,38.0 375.3,33.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"98.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><circle cx=\"350.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"190.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"146.1\" cy=\"104.8\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"146.1\" y=\"94.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−0.5, 0.6)</text><circle cx=\"287.2\" cy=\"214.5\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"287.2\" y=\"232.5\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1.2, −2.1)</text><circle cx=\"216.7\" cy=\"159.6\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"268.7\" y=\"159.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1/3, −20/27)</text><line x1=\"30.0\" y1=\"104.8\" x2=\"414.0\" y2=\"104.8\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"30.0\" y1=\"214.4\" x2=\"414.0\" y2=\"214.4\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Between them there are three solutions."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exactly 1",
+                  "note": "Outside the turning values."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "31d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(c>0.6\\) or \\(c<-2.1\\)",
+                "\\(-2.1<c<0.6\\)",
+                "\\(c=0.6\\) or \\(c=-2.1\\)",
+                "\\(c>2.1\\) or \\(c<-0.6\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -36365,6 +36600,108 @@
             "school": "Hunters Hill High School",
             "grade": "12",
             "number": "29",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2022-adv-q38",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A barrel maker charges \\(\\$50\\) per hour for the time spent on each job, as well as the cost to cover the power used on machinery. Depending on the setting chosen, the machine uses power at a rate of \\(20+\\dfrac{v^2}{10}\\) MW per hour, where \\(v\\) barrels/hour is the speed of which the machine makes barrels. (That is, \\(v=3\\) means the machine can make 3 barrels in an hour). Power costs \\(\\$1\\).25 per MW used. A job is given to make 1200 barrels.",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q38a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the cost (\\$\\(C\\)) to pay for this job is given by \\(C=\\dfrac{90000}{v}+150v\\).",
+              "hint": "Find the time first.",
+              "steps": [
+                {
+                  "explain": "Time.",
+                  "work": "\\(T=\\dfrac{1200}{v}\\)"
+                },
+                {
+                  "explain": "Charge and power.",
+                  "work": "\\(C=50T+1.25\\left(20+\\dfrac{v^2}{10}\\right)T\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{90000}{v}+150v\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Cost = labour + power."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "38a",
+                "origin": "teacher"
+              },
+              "answer": "\\(T=\\dfrac{1200}{v}\\), \\(C=50T+1.25\\left(20+\\dfrac{v^2}{10}\\right)T\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-adv-q38b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Assuming that \\(v\\) can take any non-negative values, find the speed \\(v\\), that minimizes the cost and determine this cost.",
+              "hint": "Differentiate C.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(-\\dfrac{90000}{v^2}+150=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(v^2=600\\)"
+                },
+                {
+                  "explain": "Second derivative positive, so a minimum.",
+                  "work": "\\(C\\approx7348\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others solve wrongly or halve the cost."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimizes",
+                  "note": "C' = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "38b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(v=10\\sqrt6\\approx24.5\\), cost about \\(\\$7348\\)",
+                "\\(v=600\\), cost about \\(\\$90\\,150\\)",
+                "\\(v=10\\sqrt6\\approx24.5\\), cost about \\(\\$3674\\)",
+                "\\(v=60\\), cost \\(\\$10\\,500\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "38",
             "origin": "teacher"
           }
         }

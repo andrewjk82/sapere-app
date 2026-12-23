@@ -6249,6 +6249,95 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q34",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A probability distribution is said to have a memoryless property if the probability of some future event occurring is not affected by the occurrence of past events. In formal statistic terms, a random variable \\(X\\) is said to follow a probability distribution with a memoryless property if for any \\(a,x\\ge0\\) it is true that \\(P(X>x+a\\mid X>a)=P(X>x)\\). You are given that \\(X\\) is modelled by a continuous random variable with probability density function of the form \\(f(x)=\\lambda e^{-\\lambda x}\\), for some constant \\(\\lambda\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q34a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the corresponding cumulative distribution function is given by \\(F(x)=1-e^{-\\lambda x}\\).",
+              "hint": "Integrate the density from 0.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[-e^{-\\lambda t}\\right]_0^x\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(1-e^{-\\lambda x}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cumulative",
+                  "note": "Integrate from 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "34a",
+                "origin": "teacher"
+              },
+              "answer": "\\(F(x)=\\int_0^x\\lambda e^{-\\lambda t}\\,dt=1-e^{-\\lambda x}\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-adv-q34b",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(b) Hence, prove the memoryless property for the distribution of \\(X\\): \\(P(X>x+a\\mid X>a)=P(X>x)\\)",
+              "hint": "Conditional probability.",
+              "steps": [
+                {
+                  "explain": "Definition.",
+                  "work": "\\(\\dfrac{P(X>x+a)}{P(X>a)}\\)"
+                },
+                {
+                  "explain": "Tail probabilities.",
+                  "work": "\\(\\dfrac{e^{-\\lambda(x+a)}}{e^{-\\lambda a}}\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(e^{-\\lambda x}=P(X>x)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Use 1 − F."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "34b",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{e^{-\\lambda(x+a)}}{e^{-\\lambda a}}=e^{-\\lambda x}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15865,6 +15954,105 @@
             "school": "Hunters Hill High School",
             "grade": "12",
             "number": "15",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2022-adv-q32",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "On average, Silvester takes 15 mins to walk to the train station, and from there it takes an average of 45mins to get to the city by train once he is at the station. The standard deviations for the walk and the train trip are 2mins and 5 mins, respectively.",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q32a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Silvester went to meet his friends today. It took him 18mins to walk to the station, and 52mins to get to the city from the station. Calculate the z-scores for the walk and the train trip respectively.",
+              "hint": "Use z formula twice.",
+              "steps": [
+                {
+                  "explain": "Walk.",
+                  "work": "\\(\\dfrac{18-15}{2}=1.5\\)"
+                },
+                {
+                  "explain": "Train.",
+                  "work": "\\(\\dfrac{52-45}{5}=1.4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap or invert."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "respectively",
+                  "note": "Walk first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.5 and 1.4",
+                "1.4 and 1.5",
+                "3 and 7",
+                "0.67 and 0.71"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q32b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Assume that the walking time from home to the station is normally distributed. Using the empirical rule, find the number of minutes Silvester should allow himself so that he will arrive at the station faster than the allowed time 97.5% of the time?",
+              "hint": "97.5% of values lie below \\(z=2\\).",
+              "steps": [
+                {
+                  "explain": "z is 2.",
+                  "work": "\\(15+2(2)=19\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "11 is the lower side."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "empirical rule",
+                  "note": "95% within 2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "19 minutes",
+                "17 minutes",
+                "21 minutes",
+                "11 minutes"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "32",
             "origin": "teacher"
           }
         }

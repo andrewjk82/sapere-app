@@ -28841,6 +28841,96 @@
             "\\(x=13.5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise \\(2x^2+3x-2xy-3y\\).",
+          "hint": "Group in pairs.",
+          "steps": [
+            {
+              "explain": "Group.",
+              "work": "\\(x(2x+3)-y(2x+3)\\)"
+            },
+            {
+              "explain": "Factor.",
+              "work": "\\((2x+3)(x-y)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others expand to different terms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Common bracket."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((2x+3)(x-y)\\)",
+            "\\((2x-3)(x+y)\\)",
+            "\\((2x+3)(x+y)\\)",
+            "\\((x+3)(2x-y)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q15",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Rewrite \\(\\sqrt7+\\sqrt8\\) in the form \\(\\sqrt{a+b\\sqrt c}\\) using the smallest integer values possible for \\(c\\).",
+          "hint": "Square the sum.",
+          "steps": [
+            {
+              "explain": "Square.",
+              "work": "\\(15+2\\sqrt{56}\\)"
+            },
+            {
+              "explain": "Simplify the surd.",
+              "work": "\\(\\sqrt{56}=2\\sqrt{14}\\)"
+            },
+            {
+              "explain": "So.",
+              "work": "\\(\\sqrt{15+4\\sqrt{14}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose a factor of 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest integer",
+              "note": "Simplify the surd."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt{15+4\\sqrt{14}}\\)",
+            "\\(\\sqrt{15+2\\sqrt{14}}\\)",
+            "\\(\\sqrt{15+\\sqrt{56}}\\)",
+            "\\(\\sqrt{8+4\\sqrt{14}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -6355,6 +6355,49 @@
             "\\(-6<x<2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is not equivalent to \\(\\sqrt{(x-1)^2}\\)?",
+          "hint": "A square root is never negative.",
+          "steps": [
+            {
+              "explain": "The root equals the absolute value.",
+              "work": "\\(\\sqrt{(x-1)^2}=|x-1|\\)"
+            },
+            {
+              "explain": "x − 1 can be negative.",
+              "work": "\\(x=0\\Rightarrow x-1=-1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first three are the absolute value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "not equivalent",
+              "note": "\\(\\sqrt{a^2}=|a|\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(|1-x|\\)",
+            "Distance from \\(x\\) to \\(1\\) on the number line",
+            "\\(x-1\\) when \\(x\\ge1\\), and \\(1-x\\) when \\(x<1\\)",
+            "\\(x-1\\)"
+          ],
+          "answer": 3
         }
       ]
     },

@@ -13604,6 +13604,208 @@
             "3"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q16",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "An arithmetic sequence is given by \\(4,13,22,31\\ldots\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q16a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the \\(25^{\\text{th}}\\) term of the sequence.",
+              "hint": "\\(a=4\\), \\(d=9\\).",
+              "steps": [
+                {
+                  "explain": "Term.",
+                  "work": "\\(4+24\\times9=220\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "229 uses 25 steps."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "term",
+                  "note": "n − 1 steps."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "options": [
+                "220",
+                "229",
+                "211",
+                "225"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q16b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the sum to the \\(25^{\\text{th}}\\) term of the sequence.",
+              "hint": "Use first and last terms.",
+              "steps": [
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{25}{2}(4+220)=2800\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "5600 forgets the half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sum",
+                  "note": "\\(\\frac n2(a+l)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "2800",
+                "2912",
+                "5600",
+                "2700"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2022-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Georgina is training for the Tokyo Olympics. She swims 1.5km on the first day, and on each day after that she swims 200 metres more than the previous day. That is, she swims 1.7km on the second day and 1.9km on the third day and so on.",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q25a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) How many days of training will she require to have swum a combined total of over 100km?",
+              "hint": "Sum of an AP greater than 100.",
+              "steps": [
+                {
+                  "explain": "Inequality.",
+                  "work": "\\(\\dfrac{n}{2}\\left(3+0.2(n-1)\\right)>100\\)"
+                },
+                {
+                  "explain": "Quadratic.",
+                  "work": "\\(n^2+14n-1000>0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(n>25.39\\Rightarrow n=26\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "After 25 days the total is under 100."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "combined total",
+                  "note": "Use the sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "options": [
+                "26",
+                "25",
+                "28",
+                "39"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q25b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Georgina wants to have swum over 200 km in total over 20 days. If on the first day she still swims 1.5 km but increases her swim by a distance of \\(x\\) km per day. Find the value of \\(x\\) so that she can reach her goal.",
+              "hint": "Twenty terms.",
+              "steps": [
+                {
+                  "explain": "Sum.",
+                  "work": "\\(10(3+19x)=200\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=\\dfrac{17}{19}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use 20 gaps or slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "reach her goal",
+                  "note": "\\(n=20\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{17}{19}\\)",
+                "\\(\\dfrac{17}{20}\\)",
+                "\\(\\dfrac{7}{19}\\)",
+                "\\(\\dfrac{37}{19}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20204,6 +20406,49 @@
             "67.5",
             "−67.5",
             "151.875"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(4,x,y,\\dfrac{32}{27}\\) are four consecutive terms of a geometric series. Solve for \\(x\\) and \\(y\\).",
+          "hint": "Three ratio steps from first to fourth.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(4r^3=\\dfrac{32}{27}\\Rightarrow r=\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Terms.",
+              "work": "\\(x=\\dfrac{8}{3},\\ y=\\dfrac{16}{9}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong ratio or order."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "consecutive terms",
+              "note": "\\(T_4=ar^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{8}{3}\\), \\(y=\\dfrac{16}{9}\\)",
+            "\\(x=\\dfrac{4}{3}\\), \\(y=\\dfrac{4}{9}\\)",
+            "\\(x=\\dfrac{16}{9}\\), \\(y=\\dfrac{8}{3}\\)",
+            "\\(x=\\dfrac{8}{9}\\), \\(y=\\dfrac{16}{27}\\)"
           ],
           "answer": 0
         }
@@ -50377,6 +50622,143 @@
             "6"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q26",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "By writing \\(0.\\dot7\\dot6\\) as a geometric series, use the limiting sum formula to show that \\(0.\\dot7\\dot6=\\dfrac{76}{99}\\).",
+          "hint": "Find the first term and ratio.",
+          "steps": [
+            {
+              "explain": "Series.",
+              "work": "\\(0.76+0.0076+0.000076+\\cdots\\)"
+            },
+            {
+              "explain": "Ratio.",
+              "work": "\\(r=0.01\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(\\dfrac{0.76}{1-0.01}=\\dfrac{76}{99}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(\\frac{a}{1-r}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          },
+          "answer": "\\(a=0.76\\), \\(r=0.01\\), \\(S=\\dfrac{0.76}{0.99}=\\dfrac{76}{99}\\).",
+          "manual": true
+        },
+        {
+          "id": "jamesruse2022-adv-q37",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the series \\(1-\\tan^2\\theta+\\tan^4\\theta-\\tan^6\\theta\\ldots\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q37a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) For what values of \\(\\theta\\) in the interval \\(-\\dfrac{\\pi}{2}\\le\\theta\\le\\dfrac{\\pi}{2}\\) does a limiting sum exist for the series?",
+              "hint": "The ratio must be between −1 and 1.",
+              "steps": [
+                {
+                  "explain": "Ratio.",
+                  "work": "\\(r=-\\tan^2\\theta\\)"
+                },
+                {
+                  "explain": "Condition.",
+                  "work": "\\(-1<\\tan\\theta<1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "At the ends the ratio has size 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting sum",
+                  "note": "|r| < 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "37a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{\\pi}{4}<\\theta<\\dfrac{\\pi}{4}\\)",
+                "\\(-\\dfrac{\\pi}{4}\\le\\theta\\le\\dfrac{\\pi}{4}\\)",
+                "\\(0<\\theta<\\dfrac{\\pi}{4}\\)",
+                "\\(-1<\\theta<1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q37b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the expression for this limiting sum in its simplest form.",
+              "hint": "Use the sum formula.",
+              "steps": [
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{1}{1+\\tan^2\\theta}=\\cos^2\\theta\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "sec squared is the denominator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplest form",
+                  "note": "Pythagorean identity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "37b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos^2\\theta\\)",
+                "\\(\\sec^2\\theta\\)",
+                "\\(\\cot^2\\theta\\)",
+                "\\(\\sin^2\\theta\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "37",
+            "origin": "teacher"
+          }
         }
       ]
     },

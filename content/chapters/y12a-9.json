@@ -4949,6 +4949,191 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The following back-to-back stem and leaf plot displays the test results of a class of 24 students. What is the median and the mode for the class?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342 180\" width=\"100%\" height=\"auto\" style=\"max-width:342px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Boys</text><rect x=\"136\" y=\"6\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"186\" y=\"6\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Girls</text><rect x=\"6\" y=\"34\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"136\" y=\"34\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"186\" y=\"34\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1  2  4</text><rect x=\"6\" y=\"62\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"136\" y=\"62\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"186\" y=\"62\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0  2  3  5</text><rect x=\"6\" y=\"90\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9  7  4</text><rect x=\"136\" y=\"90\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"186\" y=\"90\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4  5  5  9  9</text><rect x=\"6\" y=\"118\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4  6  2  2</text><rect x=\"136\" y=\"118\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"186\" y=\"118\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"146\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"136\" y=\"146\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"186\" y=\"146\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1  9</text></svg>"
+          },
+          "hint": "Join both sides and count to the middle.",
+          "steps": [
+            {
+              "explain": "Below 40 there are 9 scores. In the forties (yellow):",
+              "work": "\\(44,44,45,45,47,49,49,49\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342 180\" width=\"100%\" height=\"auto\" style=\"max-width:342px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Boys</text><rect x=\"136\" y=\"6\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"186\" y=\"6\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Girls</text><rect x=\"6\" y=\"34\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"136\" y=\"34\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"186\" y=\"34\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1  2  4</text><rect x=\"6\" y=\"62\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"136\" y=\"62\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"186\" y=\"62\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0  2  3  5</text><rect x=\"6\" y=\"90\" width=\"130\" height=\"28\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9  7  4</text><rect x=\"136\" y=\"90\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"186\" y=\"90\" width=\"150\" height=\"28\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4  5  5  9  9</text><rect x=\"6\" y=\"118\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4  6  2  2</text><rect x=\"136\" y=\"118\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"186\" y=\"118\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"146\" width=\"130\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"136\" y=\"146\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"186\" y=\"146\" width=\"150\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1  9</text></svg>"
+              }
+            },
+            {
+              "explain": "The 12th and 13th scores are both 45.",
+              "work": "\\(\\text{median}=45\\)"
+            },
+            {
+              "explain": "Most frequent.",
+              "work": "\\(\\text{mode}=49\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miscount the middle or the repeats."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "median and the mode",
+              "note": "Both groups together."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "Median is 45 and Mode is 49",
+            "Median is 46 and Mode is 44",
+            "Median is 46 and Mode is 49",
+            "Median is 45 and Mode is 44"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q22",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "The data from a weather balloon measuring the air temperature every kilometre as it rises through the atmosphere are shown below:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 72\" width=\"100%\" height=\"auto\" style=\"max-width:510px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"130\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Altitude (km)</text><rect x=\"136\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"159.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"182\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"228\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"251.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"274\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"297.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"320\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"343.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"366\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"389.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"412\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"435.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"458\" y=\"6\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"481.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"6\" y=\"36\" width=\"130\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Temperature (°C)</text><rect x=\"136\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"159.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15.0</text><rect x=\"182\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.0</text><rect x=\"228\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"251.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.0</text><rect x=\"274\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"297.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4.5</text><rect x=\"320\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"343.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−10.0</text><rect x=\"366\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"389.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−18.0</text><rect x=\"412\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"435.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−24.0</text><rect x=\"458\" y=\"36\" width=\"46\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"481.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−31.0</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q22a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Write down Pearson’s correlation coefficient correct to 3 decimal places.",
+              "hint": "Statistics mode.",
+              "steps": [
+                {
+                  "explain": "Calculator.",
+                  "work": "\\(r=-0.99952\\ldots=-1.000\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "−0.999 cuts off instead of rounding; −6.518 is the slope."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "correlation coefficient",
+                  "note": "Round carefully."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "−1.000",
+                "0.999",
+                "−0.999",
+                "−6.518"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Write down the equation of the least squares regression line in the form of \\(y=mx+b\\) where \\(m\\) and \\(b\\) are real numbers correct to 2 decimal places.",
+              "hint": "Altitude is x.",
+              "steps": [
+                {
+                  "explain": "Regression.",
+                  "work": "\\(m=-6.52,\\ b=15.00\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap or change signs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "regression line",
+                  "note": "y = mx + b."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=-6.52x+15.00\\)",
+                "\\(y=15.00x-6.52\\)",
+                "\\(y=-6.52x-15.00\\)",
+                "\\(y=-0.15x+2.30\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q22c",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(c) Using the results above, describe the correlation between altitude and temperature.",
+              "hint": "Sign and size of r.",
+              "steps": [
+                {
+                  "explain": "Negative.",
+                  "work": "\\(\\text{temperature falls as altitude rises}\\)"
+                },
+                {
+                  "explain": "Size close to 1.",
+                  "work": "\\(\\text{very strong, linear}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "describe",
+                  "note": "Strength and direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "answer": "A very strong negative linear correlation.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8686,6 +8871,56 @@
             "number": "19",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The following table represents a probability distribution. Solve for \\(k\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 72\" width=\"100%\" height=\"auto\" style=\"max-width:392px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"86\" y=\"6\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"116.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₁</text><rect x=\"146\" y=\"6\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"176.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₂</text><rect x=\"206\" y=\"6\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"236.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₃</text><rect x=\"266\" y=\"6\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"296.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₄</text><rect x=\"326\" y=\"6\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"356.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x₅</text><rect x=\"6\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"86\" y=\"36\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"116.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><rect x=\"146\" y=\"36\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"176.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><rect x=\"206\" y=\"36\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"236.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"266\" y=\"36\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"296.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k²</text><rect x=\"326\" y=\"36\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"356.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k/2</text></svg>"
+          },
+          "hint": "Probabilities add to 1.",
+          "steps": [
+            {
+              "explain": "Sum.",
+              "work": "\\(0.5+k^2+\\dfrac{k}{2}=1\\)"
+            },
+            {
+              "explain": "Quadratic.",
+              "work": "\\((2k-1)(k+1)=0\\)"
+            },
+            {
+              "explain": "A probability cannot be negative.",
+              "work": "\\(k=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "−1 gives a negative probability."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve for",
+              "note": "Total 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=\\dfrac{1}{2}\\)",
+            "\\(k=-1\\)",
+            "\\(k=\\dfrac{1}{4}\\)",
+            "\\(k=1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11053,6 +11288,100 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A data set of thirteen scores has a mean and median of 25. The scores 21, 16, 16, 26, 30, 30 are added to this data set. What of the following MUST BE TRUE?",
+          "hint": "Compare the mean of the new scores with 25.",
+          "steps": [
+            {
+              "explain": "New scores total.",
+              "work": "\\(139\\)"
+            },
+            {
+              "explain": "Their mean.",
+              "work": "\\(\\dfrac{139}{6}=23.2<25\\)"
+            },
+            {
+              "explain": "So the overall mean falls.",
+              "work": "\\(\\dfrac{325+139}{19}=24.4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Three new scores lie on each side of 25, so the median need not change."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "MUST BE TRUE",
+              "note": "Added mean."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "The mean increases",
+            "The mean decreases",
+            "The median increases",
+            "The median decreases"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "jamesruse2022-adv-q33",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The height of 10 people in centimetres are 170, 180, 185, 188, 192, 193, 193, 194, 196, 202. Use the interquartile range criteria to determine if there are any outliers in this set of data.",
+          "hint": "Find the fences.",
+          "steps": [
+            {
+              "explain": "Quartiles.",
+              "work": "\\(Q_1=185,\\ Q_3=194\\)"
+            },
+            {
+              "explain": "Fences.",
+              "work": "\\(171.5,\\ 207.5\\)"
+            },
+            {
+              "explain": "Only one value is outside.",
+              "work": "\\(170<171.5\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "202 is inside the upper fence."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "interquartile range",
+              "note": "\\(1.5\\times IQR\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          },
+          "options": [
+            "170 is the only outlier",
+            "202 is the only outlier",
+            "170 and 202 are outliers",
+            "There are no outliers"
+          ],
+          "answer": 0
         }
       ]
     }

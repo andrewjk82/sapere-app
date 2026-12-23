@@ -1985,6 +1985,53 @@
             "\\(1+6x(x^2+1)^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the derivative of \\(x^2-1\\) using first principles.",
+          "hint": "Use the limit definition.",
+          "steps": [
+            {
+              "explain": "Definition.",
+              "work": "\\(\\lim_{h\\to0}\\dfrac{(x+h)^2-1-(x^2-1)}{h}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\lim_{h\\to0}\\dfrac{2xh+h^2}{h}\\)"
+            },
+            {
+              "explain": "Cancel and take the limit.",
+              "work": "\\(2x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The constant differentiates to zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first principles",
+              "note": "\\(\\lim\\frac{f(x+h)-f(x)}{h}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x\\)",
+            "\\(2x-1\\)",
+            "\\(x\\)",
+            "\\(2x+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },

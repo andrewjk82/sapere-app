@@ -23378,6 +23378,109 @@
             "343"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q13",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(f(x)=-x^2+x+4\\) and \\(g(x)=x^2-2\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-adv-q13a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find \\(f(3)\\).",
+              "hint": "Substitute 3.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(-9+3+4=-2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "16 treats the square as positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Square before the minus."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "options": [
+                "−2",
+                "16",
+                "−8",
+                "4"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-adv-q13b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Express \\(f(g(x))\\) in the form \\(ax^4+bx^2+c\\), where \\(a\\), \\(b\\) and \\(c\\) are non-zero integers.",
+              "hint": "Put g(x) into f.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(-(x^2-2)^2+(x^2-2)+4\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(-x^4+4x^2-4+x^2+2\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(-x^4+5x^2-2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have sign slips in the square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Bracket the whole of g."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-x^4+5x^2-2\\)",
+                "\\(-x^4-3x^2+6\\)",
+                "\\(x^4-3x^2-2\\)",
+                "\\(-x^4+5x^2+2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -29594,6 +29697,49 @@
             "(D)"
           ],
           "answer": 3
+        },
+        {
+          "id": "jamesruse2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\dfrac{3}{x+1}\\) is translated 4 units right and dilated vertically by a factor of \\(\\dfrac{1}{2}\\). Which of the following gives the equation of the new function?",
+          "hint": "Apply one step at a time.",
+          "steps": [
+            {
+              "explain": "Shift right.",
+              "work": "\\(y=\\dfrac{3}{x-3}\\)"
+            },
+            {
+              "explain": "Halve the heights.",
+              "work": "\\(2y=\\dfrac{3}{x-3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others stretch instead of shrink, or shift wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "new function",
+              "note": "Replace x by x − 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{y}{2}=\\dfrac{3}{x-3}\\)",
+            "\\(2y=\\dfrac{3}{x-4}\\)",
+            "\\(2y=\\dfrac{3}{x-3}\\)",
+            "\\(\\dfrac{y}{2}=\\dfrac{3}{x-4}\\)"
+          ],
+          "answer": 2
         }
       ]
     },

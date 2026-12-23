@@ -14926,6 +14926,53 @@
             "\\(y=2ex-2e\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-adv-q27",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve for \\(k\\) such that \\(y=e^{kx}\\) satisfies the equation \\(\\dfrac{d^2y}{dx^2}=\\dfrac{dy}{dx}+y\\).",
+          "hint": "Differentiate twice.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(k^2e^{kx}=ke^{kx}+e^{kx}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(k^2-k-1=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(k=\\dfrac{1\\pm\\sqrt5}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others solve a different quadratic."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "satisfies",
+              "note": "Cancel the exponential."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=\\dfrac{1\\pm\\sqrt5}{2}\\)",
+            "\\(k=\\dfrac{-1\\pm\\sqrt5}{2}\\)",
+            "\\(k=1\\) or \\(k=0\\)",
+            "\\(k=2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -10300,6 +10300,53 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-adv-q35",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve \\(2\\log_2x-9\\log_x2=3\\).",
+          "hint": "Let u be log base 2 of x.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(2u-\\dfrac{9}{u}=3\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((2u+3)(u-3)=0\\)"
+            },
+            {
+              "explain": "Back to x.",
+              "work": "\\(x=8,\\ 2^{-\\frac{3}{2}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Those two values belong to \\(u\\), not to \\(x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "\\(\\log_x2=\\frac1u\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "35",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=8\\) or \\(x=\\dfrac{1}{2\\sqrt2}\\)",
+            "\\(x=8\\) only",
+            "\\(x=3\\) or \\(x=-\\dfrac{3}{2}\\)",
+            "\\(x=8\\) or \\(x=2\\sqrt2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
