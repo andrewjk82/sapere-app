@@ -22823,6 +22823,57 @@
             "school": "Roseville College",
             "number": "Q11"
           }
+        },
+        {
+          "id": "sth2020-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{x}{x^2-4}-\\dfrac{4}{x-2}\\)",
+          "hint": "Factorise the first denominator to find the common denominator.",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\(x^2-4=(x-2)(x+2)\\)"
+            },
+            {
+              "explain": "Same denominator.",
+              "work": "\\(\\dfrac{x-4(x+2)}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Expand carefully.",
+              "work": "\\(\\dfrac{x-4x-8}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{-3x-8}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has a sign error; C subtracts the tops without a common denominator; D forgets to multiply 2 by 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Common denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-3x-8}{(x-2)(x+2)}\\)",
+            "\\(\\dfrac{-3x+8}{(x-2)(x+2)}\\)",
+            "\\(\\dfrac{x-4}{x^2-4}\\)",
+            "\\(\\dfrac{-3x-2}{(x-2)(x+2)}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

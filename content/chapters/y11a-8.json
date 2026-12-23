@@ -7149,6 +7149,100 @@
           },
           "answer": "\\(a=\\log_{\\frac{1}{x}}\\dfrac{1}{N}\\) means \\(\\left(\\dfrac{1}{x}\\right)^a=\\dfrac{1}{N}\\), so \\(x^a=N\\) and \\(a=\\log_xN\\).",
           "manual": true
+        },
+        {
+          "id": "sth2020-adv-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(a=e^x\\). Which expression is equal to \\(\\log_e(a^2)\\)?",
+          "hint": "Bring the power down, then use what \\(a\\) is.",
+          "steps": [
+            {
+              "explain": "Index law for logs.",
+              "work": "\\(\\log_e(a^2)=2\\log_e a\\)"
+            },
+            {
+              "explain": "Substitute \\(a=e^x\\).",
+              "work": "\\(2\\log_e e^x\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is \\(a\\) squared itself; B and D square \\(x\\) instead of doubling."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(a=e^x\\)",
+              "note": "Log undoes exp."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^{2x}\\)",
+            "\\(e^{x^2}\\)",
+            "\\(2x\\)",
+            "\\(x^2\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sth2020-adv-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{\\log(a^3b^2)-\\log(ab^2)}{\\log\\sqrt{a}}\\)",
+          "hint": "Subtracting logs means dividing inside.",
+          "steps": [
+            {
+              "explain": "Combine the top.",
+              "work": "\\(\\log\\dfrac{a^3b^2}{ab^2}=\\log a^2=2\\log a\\)"
+            },
+            {
+              "explain": "Rewrite the bottom.",
+              "work": "\\(\\log\\sqrt{a}=\\dfrac{1}{2}\\log a\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(2\\log a\\div\\left(\\dfrac{1}{2}\\log a\\right)=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1 treats root a as a squared; 2 stops at the top; 6 does not subtract."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Log laws."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(6\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -16997,6 +16997,53 @@
             "\\([7,\\infty)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2020-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of the function \\(y=\\dfrac{1}{\\sqrt{x-9}}\\)?",
+          "hint": "The expression under the root is in the denominator.",
+          "steps": [
+            {
+              "explain": "Inside the root must be positive, and cannot be zero.",
+              "work": "\\(x-9>0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x>9\\)"
+            },
+            {
+              "explain": "Interval notation.",
+              "work": "\\((9,\\infty)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A includes 9, which divides by zero; C and D include values where the root does not exist."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Allowed \\(x\\) values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "Domain: \\([9,\\infty)\\)",
+            "Domain: \\((9,\\infty)\\)",
+            "Domain: \\((-\\infty,\\infty)\\)",
+            "Domain: \\([-3,3]\\)"
+          ],
+          "answer": 1
         }
       ]
     },

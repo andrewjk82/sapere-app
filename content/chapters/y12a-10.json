@@ -11162,6 +11162,156 @@
             "school": "Shore School",
             "number": "Q17"
           }
+        },
+        {
+          "id": "sth2020-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For the following continuous probability distribution\n\\(f(x)=\\begin{cases}\\dfrac{3x^2}{511} & \\text{for }1\\le x\\le8\\\\ 0 & \\text{otherwise}\\end{cases}\\)",
+          "parts": [
+            {
+              "id": "sth2020-adv-q19a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find \\(P(X=5)\\)",
+              "hint": "For a continuous variable, probability is an area.",
+              "steps": [
+                {
+                  "explain": "A single value has no width.",
+                  "work": "\\(\\int_5^5 f(x)\\,dx=0\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(P(X=5)=0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "75 over 511 is the height of the curve, not a probability."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(P(X=5)\\)",
+                  "note": "Exact value."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\)",
+                "\\(\\dfrac{75}{511}\\)",
+                "\\(\\dfrac{124}{511}\\)",
+                "\\(1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2020-adv-q19b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find \\(P(X\\le5)\\)",
+              "hint": "Integrate from the start of the domain to 5.",
+              "steps": [
+                {
+                  "explain": "Set up.",
+                  "work": "\\(P(X\\le5)=\\int_1^5\\dfrac{3x^2}{511}\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{x^3}{511}\\right]_1^5\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{125-1}{511}=\\dfrac{124}{511}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "125 starts at 0; 387 is the other side; 75 is the height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(P(X\\le5)\\)",
+                  "note": "Lower limit 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{124}{511}\\)",
+                "\\(\\dfrac{125}{511}\\)",
+                "\\(\\dfrac{387}{511}\\)",
+                "\\(\\dfrac{75}{511}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2020-adv-q19c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) Find \\(P(X>5)\\)",
+              "hint": "Use the complement.",
+              "steps": [
+                {
+                  "explain": "Complement of part (b).",
+                  "work": "\\(P(X>5)=1-\\dfrac{124}{511}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{387}{511}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "124 is the part up to 5."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(P(X>5)\\)",
+                  "note": "\\(1-P(X\\le5)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "19c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{387}{511}\\)",
+                "\\(\\dfrac{124}{511}\\)",
+                "\\(\\dfrac{386}{511}\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          }
         }
       ]
     },

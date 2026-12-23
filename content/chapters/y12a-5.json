@@ -8099,6 +8099,53 @@
             "\\(\\dfrac{-7}{(x-3)^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2020-adv-q14b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate the following with respect to \\(x\\)\n(b) \\(f(x)=\\ln(x^2+2)\\)",
+          "hint": "Derivative of the inside over the inside.",
+          "steps": [
+            {
+              "explain": "Rule for logs.",
+              "work": "\\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\)"
+            },
+            {
+              "explain": "Here \\(u=x^2+2\\).",
+              "work": "\\(u'=2x\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(f'(x)=\\dfrac{2x}{x^2+2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets the derivative of the inside; C drops the 2; D is not the log rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(f(x)=\\ln(x^2+2)\\)",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2x}{x^2+2}\\)",
+            "\\(\\dfrac{1}{x^2+2}\\)",
+            "\\(\\dfrac{2x}{x^2}\\)",
+            "\\(2x\\ln(x^2+2)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16333,6 +16380,155 @@
             "\\(2\\ln|x|-\\dfrac{1}{x^3}+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2020-adv-q29",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(\\displaystyle\\int\\dfrac{x}{x^2-5}\\,dx\\)",
+          "hint": "The top is almost the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Derivative of the bottom.",
+              "work": "\\(\\dfrac{d}{dx}(x^2-5)=2x\\)"
+            },
+            {
+              "explain": "Adjust the constant.",
+              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{2x}{x^2-5}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\ln|x^2-5|+c\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and C have the wrong constant; D integrates top and bottom separately."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\displaystyle\\int\\dfrac{x}{x^2-5}\\,dx\\)",
+              "note": "Log form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln|x^2-5|+c\\)",
+            "\\(\\ln|x^2-5|+c\\)",
+            "\\(2\\ln|x^2-5|+c\\)",
+            "\\(\\dfrac{x^2}{2}\\ln|x^2-5|+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2020-adv-q38",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the fractions \\(\\dfrac{1}{2x-5}\\) and \\(\\dfrac{1}{2x+5}\\).",
+          "parts": [
+            {
+              "id": "sth2020-adv-q38a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that \\(\\dfrac{1}{2x-5}-\\dfrac{1}{2x+5}=\\dfrac{10}{4x^2-25}\\)",
+              "hint": "Use a common denominator.",
+              "steps": [
+                {
+                  "explain": "Common denominator.",
+                  "work": "\\(\\dfrac{(2x+5)-(2x-5)}{(2x-5)(2x+5)}\\)"
+                },
+                {
+                  "explain": "Simplify the top.",
+                  "work": "\\(2x+5-2x+5=10\\)"
+                },
+                {
+                  "explain": "Expand the bottom.",
+                  "work": "\\(\\dfrac{10}{4x^2-25}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "One denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "38a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{(2x+5)-(2x-5)}{(2x-5)(2x+5)}=\\dfrac{10}{4x^2-25}\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2020-adv-q38b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Hence find \\(\\displaystyle\\int\\dfrac{dx}{4x^2-25}\\) Leave your answer in simplest form.",
+              "hint": "Use part (a) divided by 10.",
+              "steps": [
+                {
+                  "explain": "From (a).",
+                  "work": "\\(\\dfrac{1}{4x^2-25}=\\dfrac{1}{10}\\left(\\dfrac{1}{2x-5}-\\dfrac{1}{2x+5}\\right)\\)"
+                },
+                {
+                  "explain": "Integrate each term, dividing by 2.",
+                  "work": "\\(\\dfrac{1}{10}\\left(\\dfrac{1}{2}\\ln|2x-5|-\\dfrac{1}{2}\\ln|2x+5|\\right)+c\\)"
+                },
+                {
+                  "explain": "Combine the logs.",
+                  "work": "\\(\\dfrac{1}{20}\\ln\\left|\\dfrac{2x-5}{2x+5}\\right|+c\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B forgets the half; C forgets the tenth; D is not the log of a quotient."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "38b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{20}\\ln\\left|\\dfrac{2x-5}{2x+5}\\right|+c\\)",
+                "\\(\\dfrac{1}{10}\\ln\\left|\\dfrac{2x-5}{2x+5}\\right|+c\\)",
+                "\\(\\dfrac{1}{2}\\ln\\left|\\dfrac{2x-5}{2x+5}\\right|+c\\)",
+                "\\(\\dfrac{1}{20}\\ln\\left|4x^2-25\\right|+c\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "38",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20132,6 +20328,53 @@
             "school": "Shore School",
             "number": "Q8"
           }
+        },
+        {
+          "id": "sth2020-adv-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(\\log_3x^3\\)",
+          "hint": "Change to base e or bring the power down first.",
+          "steps": [
+            {
+              "explain": "Bring the power down.",
+              "work": "\\(\\log_3x^3=3\\log_3x\\)"
+            },
+            {
+              "explain": "Change of base.",
+              "work": "\\(=\\dfrac{3\\log_ex}{\\log_e3}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{3}{x\\log_e3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B forgets the base; C forgets the derivative of the inside; D multiplies by the constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Base 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{x\\log_e3}\\)",
+            "\\(\\dfrac{3}{x}\\)",
+            "\\(\\dfrac{1}{x^3\\log_e3}\\)",
+            "\\(\\dfrac{3\\log_e3}{x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -9126,6 +9126,53 @@
             "origin": "teacher",
             "part": "f"
           }
+        },
+        {
+          "id": "sth2020-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Rationalise the denominator of \\(\\dfrac{7}{\\sqrt{5}-2}\\)",
+          "hint": "Multiply top and bottom by the conjugate.",
+          "steps": [
+            {
+              "explain": "Multiply by the conjugate.",
+              "work": "\\(\\dfrac{7}{\\sqrt{5}-2}\\times\\dfrac{\\sqrt{5}+2}{\\sqrt{5}+2}\\)"
+            },
+            {
+              "explain": "Difference of two squares in the denominator.",
+              "work": "\\((\\sqrt5)^2-2^2=1\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(7\\sqrt{5}+14\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses the wrong conjugate; C adds the squares; D loses the 7."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Rationalise",
+              "note": "Conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(7\\sqrt{5}+14\\)",
+            "\\(7\\sqrt{5}-14\\)",
+            "\\(\\dfrac{7\\sqrt{5}+14}{9}\\)",
+            "\\(\\sqrt{5}+2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

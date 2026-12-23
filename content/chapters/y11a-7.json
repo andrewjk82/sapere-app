@@ -6993,6 +6993,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2020-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the line that passes through the point \\((0,-3)\\) and has an angle of inclination of \\(30^\\circ\\). Leave your answer in gradient-intercept form.",
+          "hint": "The gradient is the tangent of the angle of inclination.",
+          "steps": [
+            {
+              "explain": "Gradient.",
+              "work": "\\(m=\\tan30^\\circ=\\dfrac{1}{\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "The point \\((0,-3)\\) is the y-intercept.",
+              "work": "\\(c=-3\\)"
+            },
+            {
+              "explain": "Write \\(y=mx+c\\).",
+              "work": "\\(y=\\dfrac{1}{\\sqrt{3}}x-3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B uses \\(\\tan60^\\circ\\); C uses \\(\\sin30^\\circ\\); D has the wrong intercept sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle of inclination",
+              "note": "\\(m=\\tan\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\dfrac{1}{\\sqrt{3}}x-3\\)",
+            "\\(y=\\sqrt{3}x-3\\)",
+            "\\(y=\\dfrac{1}{2}x-3\\)",
+            "\\(y=\\dfrac{1}{\\sqrt{3}}x+3\\)"
+          ],
+          "answer": 0
         }
       ]
     },

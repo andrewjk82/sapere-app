@@ -6732,6 +6732,57 @@
             "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{7\\pi}{6},\\ \\dfrac{13\\pi}{6}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2020-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\tan^2x=3\\) for \\(0\\le x\\le2\\pi\\)",
+          "hint": "Remember both square roots.",
+          "steps": [
+            {
+              "explain": "Take both square roots.",
+              "work": "\\(\\tan x=\\pm\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Related angle.",
+              "work": "\\(\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Both signs, so one answer in every quadrant.",
+              "work": "\\(x=\\dfrac{\\pi}{3},\\ \\pi-\\dfrac{\\pi}{3},\\ \\pi+\\dfrac{\\pi}{3},\\ 2\\pi-\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(x=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3},\\dfrac{5\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B and D use one sign only; C uses the wrong related angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\tan^2x=3\\)",
+              "note": "Two signs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3},\\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{3},\\dfrac{4\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6},\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}\\)",
+            "\\(x=\\dfrac{2\\pi}{3},\\dfrac{5\\pi}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

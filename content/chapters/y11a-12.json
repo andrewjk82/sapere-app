@@ -8389,6 +8389,113 @@
             "\\(\\dfrac{17}{38}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sth2020-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "There are fifteen marbles in a jar. Five of the marbles are red, five are blue and five are yellow.\nRon randomly selects two marbles and puts them in his pocket.",
+          "parts": [
+            {
+              "id": "sth2020-adv-q18a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) What is the probability that the two marbles are red?",
+              "hint": "The first marble is not put back.",
+              "steps": [
+                {
+                  "explain": "First red.",
+                  "work": "\\(\\dfrac{5}{15}\\)"
+                },
+                {
+                  "explain": "Second red, with 14 left.",
+                  "work": "\\(\\dfrac{4}{14}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\dfrac{5}{15}\\times\\dfrac{4}{14}=\\dfrac{2}{21}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "1 over 9 assumes replacement; 1 over 3 is one marble only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two marbles are red",
+                  "note": "Without replacement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{21}\\)",
+                "\\(\\dfrac{1}{9}\\)",
+                "\\(\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{4}{45}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2020-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) What is the probability that the two marbles are the same colour?",
+              "hint": "There are three colours.",
+              "steps": [
+                {
+                  "explain": "Each colour has the same probability as red.",
+                  "work": "\\(P(RR)=P(BB)=P(YY)=\\dfrac{2}{21}\\)"
+                },
+                {
+                  "explain": "Add them.",
+                  "work": "\\(3\\times\\dfrac{2}{21}=\\dfrac{2}{7}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "1 over 3 assumes replacement; 2 over 21 is one colour; 5 over 7 is different colours."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "same colour",
+                  "note": "RR or BB or YY."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{7}\\)",
+                "\\(\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{2}{21}\\)",
+                "\\(\\dfrac{5}{7}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13956,6 +14063,126 @@
             "school": "Sydney Grammar School",
             "grade": "12",
             "number": "28",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2020-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In a class of 23 students, on Sunday night 12 watched The Office, 13 watched Stranger Things while 7 watched both.",
+          "parts": [
+            {
+              "id": "sth2020-adv-q21a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the probability that a student chosen at random watched neither",
+              "hint": "Count the overlap first, then each group on its own.",
+              "steps": [
+                {
+                  "explain": "Only The Office and only Stranger Things.",
+                  "work": "\\(12-7=5,\\qquad13-7=6\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"190\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"135\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"none\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"none\"/><circle cx=\"135\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"105.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">The Office</text><text x=\"262.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Stranger Things</text><text x=\"105.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"180.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"255.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"328.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Watched at least one.",
+                  "work": "\\(5+7+6=18\\)"
+                },
+                {
+                  "explain": "Neither.",
+                  "work": "\\(23-18=5\\Rightarrow\\dfrac{5}{23}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"190\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"135\" cy=\"112\" r=\"70\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"135\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"105.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">The Office</text><text x=\"262.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Stranger Things</text><text x=\"105.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"180.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"255.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"328.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "7 is both; 18 is at least one."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "neither",
+                  "note": "Outside both circles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5}{23}\\)",
+                "\\(\\dfrac{7}{23}\\)",
+                "\\(\\dfrac{18}{23}\\)",
+                "\\(\\dfrac{2}{23}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2020-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the probability that they watched The Office, given that they watched Stranger Things",
+              "hint": "Given: only look at the Stranger Things group.",
+              "steps": [
+                {
+                  "explain": "Restrict to the 13 who watched Stranger Things.",
+                  "work": "\\(n(S)=13\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"190\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"135\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"none\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"none\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"#93c5fd\" fill-opacity=\".6\" stroke=\"none\"/><circle cx=\"135\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"225\" cy=\"112\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"105.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">The Office</text><text x=\"262.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Stranger Things</text><text x=\"105.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"180.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"255.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"328.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Those who also watched The Office.",
+                  "work": "\\(n(O\\cap S)=7\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(P(O\\mid S)=\\dfrac{7}{13}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "7 over 12 is the reverse condition; 7 over 23 ignores the condition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "given that",
+                  "note": "Smaller sample space."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{7}{13}\\)",
+                "\\(\\dfrac{7}{12}\\)",
+                "\\(\\dfrac{7}{23}\\)",
+                "\\(\\dfrac{12}{23}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "21",
             "origin": "teacher"
           }
         }

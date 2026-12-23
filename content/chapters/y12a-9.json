@@ -2510,6 +2510,57 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2020-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The probability density function for a continuous random variable \\(X\\) is:\n\\(f(x)=\\begin{cases}\\sin x & 0<x<k\\\\ 0 & \\text{otherwise}\\end{cases}\\)\nWhat is the value of \\(k\\)?",
+          "hint": "The total area under a probability density function is 1.",
+          "steps": [
+            {
+              "explain": "Set the total area to 1.",
+              "work": "\\(\\int_0^k\\sin x\\,dx=1\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\cos x\\right]_0^k=1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-\\cos k+1=1\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\cos k=0\\Rightarrow k=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "At pi the area is 2; 1 and 2 do not give area 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "probability density function",
+              "note": "Total area 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial Higher School Certificate Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\pi\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
