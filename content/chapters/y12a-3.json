@@ -2256,26 +2256,34 @@
         },
         {
           "id": "tgs2020-adv-q27a",
-          "type": "review",
+          "type": "mc",
           "difficulty": "hard",
           "stem": "Evaluate the following integrals. Give all answers in exact values.\n(a) \\(\\displaystyle\\int_{-2}^{3}\\dfrac{1}{x^3}\\,dx\\)",
           "hint": "Check whether the function is defined everywhere between the limits.",
           "steps": [
             {
-              "explain": "Primitive.",
-              "work": "\\(\\int x^{-3}\\,dx=-\\dfrac{1}{2x^2}\\)"
+              "explain": "Before integrating, check that the function is defined everywhere between the limits.",
+              "work": "\\(\\dfrac{1}{x^3}\\text{ is undefined at }x=0\\)"
             },
             {
-              "explain": "Substituting the limits gives the school answer.",
-              "work": "\\(-\\dfrac{1}{18}+\\dfrac{1}{8}=\\dfrac{5}{72}\\)"
+              "explain": "That point lies inside the interval, so the curve has a vertical asymptote there.",
+              "work": "\\(-2<0<3\\)"
             },
             {
-              "explain": "But the function has a vertical asymptote inside the interval.",
-              "work": "\\(x=0\\in[-2,3]\\)"
+              "explain": "Split the integral at the asymptote and look at one side.",
+              "work": "\\(\\displaystyle\\int_h^3x^{-3}\\,dx=\\left[-\\dfrac{1}{2x^2}\\right]_h^3=\\dfrac{1}{2h^2}-\\dfrac{1}{18}\\)"
             },
             {
-              "explain": "Each side is infinite, so the integral is not defined.",
-              "work": "\\(\\int_0^3x^{-3}\\,dx\\ \\text{diverges}\\)"
+              "explain": "As the lower limit approaches zero from above, this grows without bound.",
+              "work": "\\(\\dfrac{1}{2h^2}-\\dfrac{1}{18}\\to\\infty\\text{ as }h\\to0^+\\)"
+            },
+            {
+              "explain": "So the integral does not exist. There is no value to find.",
+              "work": "\\(\\text{Undefined}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Putting the limits straight into the primitive gives \\(\\dfrac{5}{72}\\) (the school's marking answer), but the Fundamental Theorem of Calculus cannot be used across a discontinuity. The other two values are sign or addition slips of the same invalid method."
             }
           ],
           "keyPoints": [
@@ -2293,8 +2301,13 @@
             "number": "27a",
             "origin": "teacher"
           },
-          "answer": "Note: \\(\\dfrac{1}{x^3}\\) is undefined at \\(x=0\\), which lies inside the interval, so strictly the integral does not exist. The school's marking answer substitutes the limits into the primitive and gives \\(\\dfrac{5}{72}\\).",
-          "manual": true
+          "answer": 0,
+          "options": [
+            "The integral does not exist (undefined)",
+            "\\(\\dfrac{5}{72}\\)",
+            "\\(-\\dfrac{5}{72}\\)",
+            "\\(\\dfrac{13}{72}\\)"
+          ]
         }
       ]
     },
