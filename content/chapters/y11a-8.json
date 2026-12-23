@@ -9826,6 +9826,57 @@
             "D"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2021-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\log_{10}(x-21)=2-\\log_{10}x\\).",
+          "hint": "Bring the logs to one side.",
+          "steps": [
+            {
+              "explain": "Combine.",
+              "work": "\\(\\log_{10}(x(x-21))=2\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(x^2-21x=100\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-25)(x+4)=0\\)"
+            },
+            {
+              "explain": "x must exceed 21.",
+              "work": "\\(x=25\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "−4 is outside the domain."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=25\\)",
+            "\\(x=25\\) or \\(x=-4\\)",
+            "\\(x=4\\)",
+            "\\(x=121\\)"
+          ],
+          "answer": 0
         }
       ]
     },

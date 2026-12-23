@@ -8668,6 +8668,49 @@
             "number": "32",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2021-adv-q15a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(y=\\dfrac{1}{2}\\ln(x^2)\\) with respect to \\(x\\).",
+          "hint": "Simplify with a log law first.",
+          "steps": [
+            {
+              "explain": "Log law.",
+              "work": "\\(\\dfrac{1}{2}\\times2\\ln x=\\ln x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{1}{x}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miss a factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Simplify first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{x}\\)",
+            "\\(\\dfrac{1}{2x^2}\\)",
+            "\\(\\dfrac{2}{x}\\)",
+            "\\(\\dfrac{1}{2x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

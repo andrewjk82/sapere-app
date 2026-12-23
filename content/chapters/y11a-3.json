@@ -20948,6 +20948,150 @@
             "\\(120^\\circ\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2021-adv-q13",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A tennis arena has a maximum capacity of 15 000 spectators. The number of spectators, \\(N\\), and the ticket price in dollars, \\(P\\), are modelled using the linear relationship \\(N=m\\times P+c\\), where \\(m\\) and \\(c\\) are constants. According to the arena's records, the following is known. When the price of a ticket is \\(\\$50\\), the attendance averages 12 500 spectators. When the price of a ticket is \\(\\$35\\), the attendance averages 14 000 spectators.",
+          "parts": [
+            {
+              "id": "dane2021-adv-q13a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) By developing and solving a pair of simultaneous equations, show that the number of spectators as a function of ticket price can be expressed as \\(N=-100P+17500\\).",
+              "hint": "Write one equation for each price.",
+              "steps": [
+                {
+                  "explain": "Two equations.",
+                  "work": "\\(12500=50m+c,\\quad14000=35m+c\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(-1500=15m\\Rightarrow m=-100\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(c=12500+5000=17500\\)"
+                },
+                {
+                  "explain": "Result.",
+                  "work": "\\(N=-100P+17500\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simultaneous equations",
+                  "note": "Two data points."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "answer": "\\(12500=50m+c\\) and \\(14000=35m+c\\) give \\(m=-100\\), \\(c=17500\\).",
+              "manual": true
+            },
+            {
+              "id": "dane2021-adv-q13b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) The revenue generated from an event, \\(R\\), is calculated using \\(R=N\\times P\\). What is the maximum revenue generated from this event?",
+              "hint": "Revenue is a quadratic in P.",
+              "steps": [
+                {
+                  "explain": "Revenue.",
+                  "work": "\\(R=-100P^2+17500P\\)"
+                },
+                {
+                  "explain": "Vertex.",
+                  "work": "\\(P=\\dfrac{17500}{200}=87.5\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(R=87.5\\times8750=765625\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use a different price."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum revenue",
+                  "note": "Vertex of a parabola."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$765\\,625\\)",
+                "\\(\\$750\\,000\\)",
+                "\\(\\$625\\,000\\)",
+                "\\(\\$1\\,531\\,250\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2021-adv-q13c",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(c) The manager of this event wants the tennis arena to be limited to 15 000 spectators. Show that this will result in a revenue loss of \\(\\$390\\,625\\).",
+              "hint": "Find the price that gives 15 000 spectators.",
+              "steps": [
+                {
+                  "explain": "Price for 15 000.",
+                  "work": "\\(P=\\dfrac{17500-15000}{100}=25\\)"
+                },
+                {
+                  "explain": "Revenue.",
+                  "work": "\\(15000\\times25=375000\\)"
+                },
+                {
+                  "explain": "Loss compared with the maximum.",
+                  "work": "\\(765625-375000=390625\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "revenue loss",
+                  "note": "Compare with part (b)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "13c",
+                "origin": "teacher"
+              },
+              "answer": "\\(15000=-100P+17500\\) gives \\(P=25\\), \\(R=375000\\); loss \\(765625-375000=390625\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -28953,6 +29097,49 @@
             "Centre \\((3,-1)\\), radius \\(\\sqrt{6}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2021-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the domain and range of a circle with the equation \\(x^2+4x+y^2=5\\)?",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\((x+2)^2+y^2=9\\)"
+            },
+            {
+              "explain": "Centre (−2, 0), radius 3.",
+              "work": "\\(-5\\le x\\le1,\\ -3\\le y\\le3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use the wrong radius; C has the wrong centre."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Centre and radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "domain \\(=[-2-\\sqrt5,\\,-2+\\sqrt5]\\); range \\(=[-\\sqrt5,\\,\\sqrt5]\\)",
+            "domain \\(=[2-\\sqrt5,\\,2+\\sqrt5]\\); range \\(=[-\\sqrt5,\\,\\sqrt5]\\)",
+            "domain \\(=[-1,5]\\); range \\(=[-3,3]\\)",
+            "domain \\(=[-5,1]\\); range \\(=[-3,3]\\)"
+          ],
+          "answer": 3
         }
       ]
     },

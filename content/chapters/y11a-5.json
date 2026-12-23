@@ -23162,6 +23162,53 @@
             "number": "19",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2021-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(f(x)\\) is an even function and \\(g(x)\\) is an odd function, which of the following statements is true?",
+          "hint": "Replace x with −x.",
+          "steps": [
+            {
+              "explain": "Use g(−x) = −g(x).",
+              "work": "\\(f(g(-x))=f(-g(x))\\)"
+            },
+            {
+              "explain": "f is even.",
+              "work": "\\(f(-g(x))=f(g(x))\\)"
+            },
+            {
+              "explain": "So it is even.",
+              "work": "\\(\\text{C}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The product is odd, the sum is neither, and g(f(x)) is even."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "even function and",
+              "note": "Test with −x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)\\times g(x)\\) is an even function.",
+            "\\(f(x)+g(x)\\) is an odd function.",
+            "\\(f[g(x)]\\) is an even function.",
+            "\\(g[f(x)]\\) is an odd function."
+          ],
+          "answer": 2
         }
       ]
     },

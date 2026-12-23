@@ -3515,6 +3515,167 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2021-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A teacher surveyed his class of 24 students about the subjects that they have chosen to study in the following year. The results indicate that: 8 students chose to study neither Physics nor Chemistry, 8 students chose to study Chemistry, 12 students chose to study Physics.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"15\" width=\"320\" height=\"170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "dane2021-adv-q25a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Draw a Venn diagram showing this information.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"15\" width=\"320\" height=\"170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/></svg>"
+              },
+              "hint": "Find how many chose at least one.",
+              "steps": [
+                {
+                  "explain": "At least one subject.",
+                  "work": "\\(24-8=16\\)"
+                },
+                {
+                  "explain": "Both.",
+                  "work": "\\(8+12-16=4\\)"
+                },
+                {
+                  "explain": "Fill in the diagram.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"15\" width=\"320\" height=\"170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"140\" cy=\"100\" r=\"62\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"215\" cy=\"100\" r=\"62\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"105.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chemistry</text><text x=\"252.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics</text><text x=\"110.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"177.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"246.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"318.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Venn diagram",
+                  "note": "Start with the overlap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "answer": "Chemistry only 4, both 4, Physics only 8, neither 8.",
+              "manual": true
+            },
+            {
+              "id": "dane2021-adv-q25b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) A student choosing to study Chemistry is event 1. A student choosing to study Physics is event 2. If a student is chosen at random, determine whether these events are independent of each other.",
+              "hint": "Compare the product with the overlap.",
+              "steps": [
+                {
+                  "explain": "Probabilities.",
+                  "work": "\\(P(C)=\\dfrac{1}{3},\\ P(P)=\\dfrac{1}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"15\" width=\"320\" height=\"170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"140\" cy=\"100\" r=\"62\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"215\" cy=\"100\" r=\"62\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"105.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Chemistry</text><text x=\"252.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics</text><text x=\"110.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"177.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"246.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"318.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Overlap.",
+                  "work": "\\(P(C\\cap P)=\\dfrac{4}{24}=\\dfrac{1}{6}\\)"
+                },
+                {
+                  "explain": "Product matches.",
+                  "work": "\\(\\dfrac{1}{3}\\times\\dfrac{1}{2}=\\dfrac{1}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The other reasons do not test independence."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "independent",
+                  "note": "\\(P(C\\cap P)=P(C)P(P)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Independent, since \\(P(C)\\times P(P)=P(C\\cap P)=\\dfrac{1}{6}\\)",
+                "Not independent, since \\(P(C\\cap P)\\ne0\\)",
+                "Not independent, since \\(P(C)\\ne P(P)\\)",
+                "Independent, since \\(P(C)+P(P)<1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2021-adv-q25c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) The entire year group is given the same survey. The results indicate that: the probability that a student chose to study Chemistry is \\(\\dfrac{1}{3}\\), the probability that a student chose to study Physics is \\(\\dfrac{2}{5}\\), given that a student chose to study Chemistry, the probability that they chose to study Physics is \\(\\dfrac{3}{7}\\). Calculate the probability that a student picked at random has chosen to study Chemistry or Physics.",
+              "hint": "Find the overlap from the conditional probability.",
+              "steps": [
+                {
+                  "explain": "Overlap.",
+                  "work": "\\(P(C\\cap P)=\\dfrac{1}{3}\\times\\dfrac{3}{7}=\\dfrac{1}{7}\\)"
+                },
+                {
+                  "explain": "Addition rule.",
+                  "work": "\\(\\dfrac{1}{3}+\\dfrac{2}{5}-\\dfrac{1}{7}\\)"
+                },
+                {
+                  "explain": "Common denominator.",
+                  "work": "\\(\\dfrac{35+42-15}{105}=\\dfrac{62}{105}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "One choice forgets the overlap; another is the overlap itself."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Chemistry or Physics",
+                  "note": "Addition rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "25c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{62}{105}\\)",
+                "\\(\\dfrac{11}{15}\\)",
+                "\\(\\dfrac{3}{5}\\)",
+                "\\(\\dfrac{1}{7}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15361,6 +15522,59 @@
             "\\(\\dfrac{29}{40}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "dane2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The table shows the accidents recorded on a motorway.\nWhat is the probability that an accident is fatal, given that alcohol consumption was NOT the cause?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 422 102\" width=\"100%\" height=\"auto\" style=\"max-width:422px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"86\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"126.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Speeding</text><rect x=\"166\" y=\"6\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"241.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Alcohol consumption</text><rect x=\"316\" y=\"6\" width=\"100\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Driver fatigue</text><rect x=\"6\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Fatal</text><rect x=\"86\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"126.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35</text><rect x=\"166\" y=\"36\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"241.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">41</text><rect x=\"316\" y=\"36\" width=\"100\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><rect x=\"6\" y=\"66\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Non-fatal</text><rect x=\"86\" y=\"66\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"126.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75</text><rect x=\"166\" y=\"66\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"241.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">149</text><rect x=\"316\" y=\"66\" width=\"100\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55</text></svg>"
+          },
+          "hint": "Keep only the speeding and fatigue columns.",
+          "steps": [
+            {
+              "explain": "Accidents not caused by alcohol (yellow).",
+              "work": "\\(35+75+12+55=177\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 422 102\" width=\"100%\" height=\"auto\" style=\"max-width:422px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"86\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"126.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Speeding</text><rect x=\"166\" y=\"6\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"241.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Alcohol consumption</text><rect x=\"316\" y=\"6\" width=\"100\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Driver fatigue</text><rect x=\"6\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Fatal</text><rect x=\"86\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"126.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35</text><rect x=\"166\" y=\"36\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"241.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">41</text><rect x=\"316\" y=\"36\" width=\"100\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><rect x=\"6\" y=\"66\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Non-fatal</text><rect x=\"86\" y=\"66\" width=\"80\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"126.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75</text><rect x=\"166\" y=\"66\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"241.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">149</text><rect x=\"316\" y=\"66\" width=\"100\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"366.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55</text></svg>"
+              }
+            },
+            {
+              "explain": "Fatal ones among them.",
+              "work": "\\(35+12=47\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{47}{177}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "367 is all accidents; 88 is all fatal ones."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT the cause",
+              "note": "Reduced sample space."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{47}{367}\\)",
+            "\\(\\dfrac{47}{177}\\)",
+            "\\(\\dfrac{47}{88}\\)",
+            "\\(\\dfrac{177}{367}\\)"
+          ],
+          "answer": 1
         }
       ]
     }

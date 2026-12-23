@@ -42213,6 +42213,120 @@
             "number": "15",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2021-adv-q11",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Ringo and Greg start at location \\(P\\) and drive in different directions. Ringo drives at a speed of 70 km/h on a bearing of \\(285^\\circ\\), while Greg drives at a speed of 60 km/h on a bearing of \\(030^\\circ\\), as shown in the diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"190.0\" y1=\"150.0\" x2=\"78.9\" y2=\"120.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"257.5\" y2=\"33.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,115.0 192.8,122.0 187.2,122.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"212.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"218.0,150.0 211.0,152.8 211.0,147.2\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"172.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,178.0 187.2,171.0 192.8,171.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"167.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"162.0,150.0 169.0,147.2 169.0,152.8\" fill=\"#1e293b\"/><circle cx=\"78.9\" cy=\"120.2\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"257.5\" cy=\"33.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"72.9\" y=\"111.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"263.5\" y=\"25.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"188.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"330.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "dane2021-adv-q11a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that \\(\\angle GPR=105^\\circ\\).",
+              "hint": "Go through north.",
+              "steps": [
+                {
+                  "explain": "Angle from PR to north.",
+                  "work": "\\(360^\\circ-285^\\circ=75^\\circ\\)"
+                },
+                {
+                  "explain": "Add the angle from north to PG.",
+                  "work": "\\(75^\\circ+30^\\circ=105^\\circ\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"190.0\" y1=\"150.0\" x2=\"78.9\" y2=\"120.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"257.5\" y2=\"33.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,115.0 192.8,122.0 187.2,122.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"212.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"218.0,150.0 211.0,152.8 211.0,147.2\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"172.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,178.0 187.2,171.0 192.8,171.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"167.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"162.0,150.0 169.0,147.2 169.0,152.8\" fill=\"#1e293b\"/><circle cx=\"78.9\" cy=\"120.2\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"257.5\" cy=\"33.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"72.9\" y=\"111.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"263.5\" y=\"25.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"188.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"330.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><polyline points=\"143.6,137.6 144.3,135.5 145.0,133.4 145.8,131.3 146.7,129.3 147.7,127.4 148.7,125.5 149.9,123.6 151.2,121.8 152.5,120.0 153.9,118.4 155.4,116.7 157.0,115.2 158.6,113.7 160.3,112.3 162.0,111.0 163.9,109.7 165.7,108.6 167.7,107.5 169.6,106.5 171.6,105.7 173.7,104.9 175.8,104.2 177.9,103.6 180.0,103.0 182.2,102.6 184.4,102.3 186.5,102.1 188.7,102.0 190.9,102.0 193.1,102.1 195.3,102.3 197.5,102.6 199.7,103.0 201.8,103.5 203.9,104.1 206.0,104.8 208.1,105.5 210.1,106.4 212.1,107.4 214.0,108.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"98.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">105°</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Split at north."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "11a",
+                "origin": "teacher"
+              },
+              "answer": "From \\(285^\\circ\\) clockwise to \\(360^\\circ\\) is \\(75^\\circ\\), then \\(30^\\circ\\) more: \\(105^\\circ\\).",
+              "manual": true
+            },
+            {
+              "id": "dane2021-adv-q11b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) What will be the distance between Ringo and Greg after travelling for 2 hours? Give your answer correct to the nearest kilometre.",
+              "hint": "Find each distance, then use the cosine rule.",
+              "steps": [
+                {
+                  "explain": "Distances after 2 hours.",
+                  "work": "\\(PR=140,\\quad PG=120\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"190.0,150.0 78.9,120.2 257.5,33.1\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"78.9\" y1=\"120.2\" x2=\"257.5\" y2=\"33.1\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"78.9\" y2=\"120.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"257.5\" y2=\"33.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,115.0 192.8,122.0 187.2,122.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"212.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"218.0,150.0 211.0,152.8 211.0,147.2\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"172.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,178.0 187.2,171.0 192.8,171.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"167.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"162.0,150.0 169.0,147.2 169.0,152.8\" fill=\"#1e293b\"/><circle cx=\"78.9\" cy=\"120.2\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"257.5\" cy=\"33.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"72.9\" y=\"111.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"263.5\" y=\"25.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"188.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"330.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><polyline points=\"143.6,137.6 144.3,135.5 145.0,133.4 145.8,131.3 146.7,129.3 147.7,127.4 148.7,125.5 149.9,123.6 151.2,121.8 152.5,120.0 153.9,118.4 155.4,116.7 157.0,115.2 158.6,113.7 160.3,112.3 162.0,111.0 163.9,109.7 165.7,108.6 167.7,107.5 169.6,106.5 171.6,105.7 173.7,104.9 175.8,104.2 177.9,103.6 180.0,103.0 182.2,102.6 184.4,102.3 186.5,102.1 188.7,102.0 190.9,102.0 193.1,102.1 195.3,102.3 197.5,102.6 199.7,103.0 201.8,103.5 203.9,104.1 206.0,104.8 208.1,105.5 210.1,106.4 212.1,107.4 214.0,108.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"98.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">105°</text><text x=\"124.5\" y=\"155.1\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140 km</text><text x=\"253.8\" y=\"99.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 km</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Cosine rule.",
+                  "work": "\\(RG^2=140^2+120^2-2\\times140\\times120\\cos105^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"190.0,150.0 78.9,120.2 257.5,33.1\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"78.9\" y1=\"120.2\" x2=\"257.5\" y2=\"33.1\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"78.9\" y2=\"120.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"257.5\" y2=\"33.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"120.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,115.0 192.8,122.0 187.2,122.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"212.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"218.0,150.0 211.0,152.8 211.0,147.2\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"190.0\" y2=\"172.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,178.0 187.2,171.0 192.8,171.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"167.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"162.0,150.0 169.0,147.2 169.0,152.8\" fill=\"#1e293b\"/><circle cx=\"78.9\" cy=\"120.2\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"257.5\" cy=\"33.1\" r=\"3\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"72.9\" y=\"111.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"263.5\" y=\"25.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"188.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"330.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><polyline points=\"143.6,137.6 144.3,135.5 145.0,133.4 145.8,131.3 146.7,129.3 147.7,127.4 148.7,125.5 149.9,123.6 151.2,121.8 152.5,120.0 153.9,118.4 155.4,116.7 157.0,115.2 158.6,113.7 160.3,112.3 162.0,111.0 163.9,109.7 165.7,108.6 167.7,107.5 169.6,106.5 171.6,105.7 173.7,104.9 175.8,104.2 177.9,103.6 180.0,103.0 182.2,102.6 184.4,102.3 186.5,102.1 188.7,102.0 190.9,102.0 193.1,102.1 195.3,102.3 197.5,102.6 199.7,103.0 201.8,103.5 203.9,104.1 206.0,104.8 208.1,105.5 210.1,106.4 212.1,107.4 214.0,108.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"98.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">105°</text><text x=\"124.5\" y=\"155.1\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140 km</text><text x=\"253.8\" y=\"99.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120 km</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(RG^2\\approx42696\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(RG\\approx207\\text{ km}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "104 uses one hour; the others mishandle the sign of the cosine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "after travelling for 2 hours",
+                  "note": "Distance is speed times time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "11b",
+                "origin": "teacher"
+              },
+              "options": [
+                "207 km",
+                "184 km",
+                "158 km",
+                "104 km"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -4729,6 +4729,142 @@
             "number": "32",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2021-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving in a straight line with a velocity given by \\(\\dfrac{dx}{dt}=8\\cos\\left(2t-\\dfrac{\\pi}{2}\\right)\\), where \\(x\\) is the displacement from the origin in metres and \\(t\\) is time measured in seconds. The particle is initially at rest 4 m to the right of the origin.",
+          "parts": [
+            {
+              "id": "dane2021-adv-q26a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the displacement of the particle is given by \\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+8\\).",
+              "hint": "Integrate the velocity and use the starting position.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\), \\(x=4\\).",
+                  "work": "\\(4=4(-1)+C\\)"
+                },
+                {
+                  "explain": "So \\(C=8\\).",
+                  "work": "\\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+8\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Integrate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+C\\), \\(x(0)=4\\) gives \\(C=8\\).",
+              "manual": true
+            },
+            {
+              "id": "dane2021-adv-q26b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show that the particle comes to rest again when it is 12 m to the right of the origin and \\(t=\\dfrac{\\pi}{2}\\) s.",
+              "hint": "Set the velocity to zero.",
+              "steps": [
+                {
+                  "explain": "Velocity zero.",
+                  "work": "\\(\\cos\\left(2t-\\dfrac{\\pi}{2}\\right)=0\\)"
+                },
+                {
+                  "explain": "Next solution after \\(t=0\\).",
+                  "work": "\\(2t-\\dfrac{\\pi}{2}=\\dfrac{\\pi}{2}\\Rightarrow t=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Position.",
+                  "work": "\\(x=4\\sin\\dfrac{\\pi}{2}+8=12\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "comes to rest",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "answer": "\\(v=0\\) first after \\(t=0\\) when \\(2t-\\dfrac{\\pi}{2}=\\dfrac{\\pi}{2}\\); \\(x=12\\).",
+              "manual": true
+            },
+            {
+              "id": "dane2021-adv-q26c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) Find the function for acceleration of the particle.",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Chain rule.",
+                  "work": "\\(a=8\\times(-\\sin)\\times2\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(a=-16\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others lose the sign or the factor 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(a=v'\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-16\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)\\)",
+                "\\(16\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)\\)",
+                "\\(-8\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)\\)",
+                "\\(4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+8\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11006,6 +11142,125 @@
             "school": "Caringbah High School",
             "grade": "12",
             "number": "30",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "dane2021-adv-q27",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The mass of two substances, \\(A\\) and \\(B\\), are decaying exponentially according to \\(M_A=200e^{-0.05t}\\) and \\(M_B=400\\times3^{-0.12t}\\), where \\(M\\) is the mass in grams and \\(t\\) is the time in minutes.",
+          "parts": [
+            {
+              "id": "dane2021-adv-q27a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the time taken for substance \\(A\\) to decrease to half of its original value. Give your answer correct to the nearest minute.",
+              "hint": "Set the mass to 100 g.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(100=200e^{-0.05t}\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(-0.05t=\\ln0.5\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=13.86\\approx14\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others do not halve the mass."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "half of its original value",
+                  "note": "\\(e^{-0.05t}=0.5\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "options": [
+                "14 minutes",
+                "7 minutes",
+                "28 minutes",
+                "10 minutes"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2021-adv-q27b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) At what instance do both particles decay at the same rate? Give your answer correct to the nearest second.",
+              "hint": "Differentiate both and set the derivatives equal.",
+              "steps": [
+                {
+                  "explain": "Rates.",
+                  "work": "\\(M_A'=-10e^{-0.05t},\\quad M_B'=-48\\ln3\\times3^{-0.12t}\\)"
+                },
+                {
+                  "explain": "Set equal.",
+                  "work": "\\(10e^{-0.05t}=48\\ln3\\,e^{-0.12t\\ln3}\\)"
+                },
+                {
+                  "explain": "Collect the exponentials.",
+                  "work": "\\(e^{(0.12\\ln3-0.05)t}=4.8\\ln3\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{\\ln(4.8\\ln3)}{0.12\\ln3-0.05}=20.318\\)"
+                },
+                {
+                  "explain": "Convert the decimal part to seconds.",
+                  "work": "\\(0.318\\times60\\approx19\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others do not make the rates equal."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "same rate",
+                  "note": "Equal derivatives."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "20 minutes 19 seconds",
+                "20 minutes 32 seconds",
+                "13 minutes 52 seconds",
+                "8 minutes 33 seconds"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "27",
             "origin": "teacher"
           }
         }

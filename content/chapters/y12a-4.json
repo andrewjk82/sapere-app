@@ -14541,6 +14541,57 @@
             "\\(\\dfrac{e^2+1}{2e}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2021-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the tangent to the curve \\(y=\\dfrac{1}{4x+1}\\) at the point \\((0,1)\\).",
+          "hint": "Differentiate, then substitute \\(x=0\\).",
+          "steps": [
+            {
+              "explain": "Write as a power.",
+              "work": "\\(y=(4x+1)^{-1}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=-\\dfrac{4}{(4x+1)^2}\\)"
+            },
+            {
+              "explain": "Gradient at 0.",
+              "work": "\\(-4\\)"
+            },
+            {
+              "explain": "Line through (0, 1).",
+              "work": "\\(y=-4x+1\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B has the wrong sign; C is the reciprocal; D forgets the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "\\(m=y'(0)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-4x+1\\)",
+            "\\(y=4x+1\\)",
+            "\\(y=-\\dfrac{x}{4}+1\\)",
+            "\\(y=-x+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
