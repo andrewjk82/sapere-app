@@ -3187,6 +3187,49 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of \\(e^3\\tan(1.5)\\) correct to 4 significant figures.",
+          "hint": "Check your calculator is in radians.",
+          "steps": [
+            {
+              "explain": "Use radian mode, because 1.5 has no degree sign.",
+              "work": "\\(e^3\\tan(1.5)=283.2345\\ldots\\)"
+            },
+            {
+              "explain": "Four significant figures.",
+              "work": "\\(283.2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "0.5259 is degree mode; 283.3 rounds wrongly; 2832 misplaces the point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "4 significant figures",
+              "note": "Count from the first digit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(283.2\\)",
+            "\\(0.5259\\)",
+            "\\(283.3\\)",
+            "\\(2832\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15433,6 +15476,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the value \\(\\tan x\\) of given that \\(\\sin x=\\dfrac{2}{5}\\) for \\(\\dfrac{\\pi}{2}<x<\\pi\\).",
+          "hint": "Draw a right-angled triangle, then think about the quadrant.",
+          "steps": [
+            {
+              "explain": "Opposite 2, hypotenuse 5. Pythagoras gives the adjacent side.",
+              "work": "\\(\\sqrt{5^2-2^2}=\\sqrt{21}\\)"
+            },
+            {
+              "explain": "In the second quadrant, tangent is negative.",
+              "work": "\\(\\tan x<0\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(\\tan x=-\\dfrac{2}{\\sqrt{21}}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A is the reciprocal; B is a cosine reciprocal; C is positive and is not tangent."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that",
+              "note": "Second quadrant: tan is negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\sqrt{21}}{2}\\)",
+            "\\(-\\dfrac{5}{\\sqrt{21}}\\)",
+            "\\(\\dfrac{\\sqrt{21}}{5}\\)",
+            "\\(-\\dfrac{2}{\\sqrt{21}}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -22213,6 +22303,49 @@
             "\\(2\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "abbotsleigh2021-adv-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(1+\\tan^2x\\).",
+          "hint": "Divide the Pythagorean identity by cos squared.",
+          "steps": [
+            {
+              "explain": "Start.",
+              "work": "\\(\\sin^2x+\\cos^2x=1\\)"
+            },
+            {
+              "explain": "Divide by the square of cosine.",
+              "work": "\\(\\tan^2x+1=\\sec^2x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "cosec squared goes with cot; the others are not identities."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sec^2x\\)",
+            "\\(\\operatorname{cosec}^2x\\)",
+            "\\(\\cot^2x\\)",
+            "\\(\\cos^2x\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -41121,6 +41254,134 @@
             "school": "Trinity Grammar School",
             "grade": "12",
             "number": "23",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q11g",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A surveyor who is \\(y\\) metres due south of a tower sees the top of it with an angle of elevation \\(8^\\circ\\). A second surveyor is \\(x\\) metres due east of the tower. From her position the angle of elevation is \\(10^\\circ\\) to the top of the tower. The two surveyors are 940 m apart.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"120.0\" y1=\"20.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"205.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"94.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"314.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"34.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"196.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">940 m</text><text x=\"320.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><path d=\"M252.0,85.0 A48,48 0 0 1 254.9,68.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10°</text><path d=\"M57.5,149.0 A40,40 0 0 1 65.0,153.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8°</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q11gi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(y=\\dfrac{h}{\\tan8^\\circ}\\).",
+              "hint": "Use the right-angled triangle with the south surveyor.",
+              "steps": [
+                {
+                  "explain": "The blue triangle has a right angle at the foot of the tower.",
+                  "work": "\\(\\text{opposite}=h,\\ \\text{adjacent}=y\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,20.0 120.0,85.0 40.0,185.0\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"85.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"205.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"94.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"314.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"34.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"196.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">940 m</text><text x=\"320.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><path d=\"M252.0,85.0 A48,48 0 0 1 254.9,68.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10°</text><path d=\"M57.5,149.0 A40,40 0 0 1 65.0,153.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Tangent ratio.",
+                  "work": "\\(\\tan8^\\circ=\\dfrac{h}{y}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,20.0 120.0,85.0 40.0,185.0\" fill=\"#93c5fd\" fill-opacity=\"0.5\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"85.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"205.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"94.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"314.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"34.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"196.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">940 m</text><text x=\"320.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><path d=\"M252.0,85.0 A48,48 0 0 1 254.9,68.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10°</text><path d=\"M57.5,149.0 A40,40 0 0 1 65.0,153.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(y=\\dfrac{h}{\\tan8^\\circ}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "State the triangle used."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "11gi",
+                "origin": "teacher"
+              },
+              "answer": "In the right triangle with the tower, \\(\\tan8^\\circ=\\dfrac{h}{y}\\), so \\(y=\\dfrac{h}{\\tan8^\\circ}\\).",
+              "manual": true
+            },
+            {
+              "id": "abbotsleigh2021-adv-q11gii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Find the height (\\(h\\)) of the tower to the nearest metre.",
+              "hint": "South and east are at right angles on the ground.",
+              "steps": [
+                {
+                  "explain": "Second surveyor (yellow triangle).",
+                  "work": "\\(x=\\dfrac{h}{\\tan10^\\circ}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"120.0,20.0 120.0,85.0 300.0,85.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"85.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"205.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"94.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"314.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"34.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"196.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">940 m</text><text x=\"320.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><path d=\"M252.0,85.0 A48,48 0 0 1 254.9,68.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10°</text><path d=\"M57.5,149.0 A40,40 0 0 1 65.0,153.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "On the ground the angle between south and east is 90° (green triangle).",
+                  "work": "\\(x^2+y^2=940^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,185.0 120.0,85.0 300.0,85.0\" fill=\"#86efac\" fill-opacity=\"0.55\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"120.0,85.0 131.0,85.0 124.1,93.6 113.1,93.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"85.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"205.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"94.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"314.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"34.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"196.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">940 m</text><text x=\"320.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><path d=\"M252.0,85.0 A48,48 0 0 1 254.9,68.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10°</text><path d=\"M57.5,149.0 A40,40 0 0 1 65.0,153.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(h^2\\left(\\dfrac{1}{\\tan^28^\\circ}+\\dfrac{1}{\\tan^210^\\circ}\\right)=940^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,185.0 120.0,85.0 300.0,85.0\" fill=\"#86efac\" fill-opacity=\"0.55\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"120.0,85.0 131.0,85.0 124.1,93.6 113.1,93.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><line x1=\"40.0\" y1=\"185.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"85.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"85.0\" x2=\"40.0\" y2=\"185.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"205.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"94.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"314.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"34.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"196.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">940 m</text><text x=\"320.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><path d=\"M252.0,85.0 A48,48 0 0 1 254.9,68.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10°</text><path d=\"M57.5,149.0 A40,40 0 0 1 65.0,153.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"77.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(h=\\dfrac{940}{\\sqrt{50.628+32.163}}\\approx103.3\\)"
+                },
+                {
+                  "explain": "Nearest metre.",
+                  "work": "\\(h\\approx103\\text{ m}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use only one surveyor or treat the angle on the ground wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest metre",
+                  "note": "Round only at the end."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "11gii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(103\\) m",
+                "\\(149\\) m",
+                "\\(74\\) m",
+                "\\(146\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11g",
             "origin": "teacher"
           }
         }

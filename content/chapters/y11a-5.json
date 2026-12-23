@@ -20781,6 +20781,49 @@
             "\\(x<-3\\) or \\(x>2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2021-adv-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following statements is true for the function \\(f(x)=e^{|x|}-1\\).",
+          "hint": "Test f(−x).",
+          "steps": [
+            {
+              "explain": "Replace x with −x.",
+              "work": "\\(f(-x)=e^{|-x|}-1=e^{|x|}-1=f(x)\\)"
+            },
+            {
+              "explain": "So f is even.",
+              "work": "\\(\\text{even}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "It is continuous at 0; there is a sharp corner, not a stationary point; it grows without an asymptote."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is true",
+              "note": "Test each statement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "The function is an even function.",
+            "The function is not continuous at \\(x = 0\\).",
+            "The function has a stationary point at \\(x = 0\\).",
+            "The function has an asymptote at \\(y = -1\\)."
+          ],
+          "answer": 0
         }
       ]
     },
@@ -28186,6 +28229,100 @@
             "D"
           ],
           "answer": 3
+        },
+        {
+          "id": "abbotsleigh2021-adv-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the change in amplitude and period when the function \\(f(x)=\\dfrac{1}{2}\\sin6x\\) is transformed into \\(g(x)=\\sin3x\\).",
+          "hint": "Compare the number in front and the number multiplying x.",
+          "steps": [
+            {
+              "explain": "Amplitude.",
+              "work": "\\(\\dfrac{1}{2}\\to1\\quad(\\text{doubled})\\)"
+            },
+            {
+              "explain": "Period of f.",
+              "work": "\\(\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Period of g.",
+              "work": "\\(\\dfrac{2\\pi}{3}\\quad(\\text{doubled})\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B halve the amplitude; D halves the period."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "amplitude and period",
+              "note": "Check each separately."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "The amplitude is halved and the period is halved.",
+            "The amplitude is halved and the period is doubled.",
+            "The amplitude is doubled and the period is doubled.",
+            "The amplitude is doubled and the period is halved."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "abbotsleigh2021-adv-q12f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Describe the three transformation which, when applied in succession, change the graph of \\(y=\\sqrt x\\) to the graph with the equation \\(y=4\\sqrt{x-1}+3\\).",
+          "hint": "Look at what multiplies, what is inside the root and what is added.",
+          "steps": [
+            {
+              "explain": "The 4 outside stretches vertically.",
+              "work": "\\(y=4\\sqrt x\\)"
+            },
+            {
+              "explain": "x − 1 inside shifts right 1.",
+              "work": "\\(y=4\\sqrt{x-1}\\)"
+            },
+            {
+              "explain": "+3 outside shifts up 3.",
+              "work": "\\(y=4\\sqrt{x-1}+3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B stretches the wrong way; C shifts left; D would also multiply the 3 by 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in succession",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12f",
+            "origin": "teacher"
+          },
+          "options": [
+            "Vertical dilation by factor 4, then right 1 unit, then up 3 units",
+            "Horizontal dilation by factor 4, then right 1 unit, then up 3 units",
+            "Vertical dilation by factor 4, then left 1 unit, then up 3 units",
+            "Up 3 units, then vertical dilation by factor 4, then right 1 unit"
+          ],
+          "answer": 0
         }
       ]
     },

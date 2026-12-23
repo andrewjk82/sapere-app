@@ -3755,6 +3755,279 @@
             "number": "34",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The displacement of an object measured in metres after \\(t\\) seconds is given by \\(x=e^{t^2}-2t^2\\).",
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q15ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Given that the velocity is the rate of change of the displacement, find an expression for the velocity.",
+              "hint": "Use the chain rule on the exponential.",
+              "steps": [
+                {
+                  "explain": "Chain rule.",
+                  "work": "\\(\\dfrac{d}{dt}e^{t^2}=2te^{t^2}\\)"
+                },
+                {
+                  "explain": "Second term.",
+                  "work": "\\(\\dfrac{d}{dt}2t^2=4t\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(v=2te^{t^2}-4t\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B and C apply the chain rule wrongly; D differentiates the second term wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate of change",
+                  "note": "Differentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(v=2te^{t^2}-4t\\)",
+                "\\(v=e^{t^2}-4t\\)",
+                "\\(v=t^2e^{t^2}-4t\\)",
+                "\\(v=2te^{t^2}-2t\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q15aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Find the two times when the object is stationary.",
+              "hint": "Stationary means \\(v=0\\). Factorise.",
+              "steps": [
+                {
+                  "explain": "Set \\(v=0\\) and factorise.",
+                  "work": "\\(2t\\left(e^{t^2}-2\\right)=0\\)"
+                },
+                {
+                  "explain": "First factor.",
+                  "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "Second factor.",
+                  "work": "\\(e^{t^2}=2\\Rightarrow t^2=\\ln2\\)"
+                },
+                {
+                  "explain": "Time is not negative.",
+                  "work": "\\(t=\\sqrt{\\ln2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B forgets the square root; C includes a negative time; D forgets the log."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two times",
+                  "note": "Do not cancel t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=0\\) and \\(t=\\sqrt{\\ln2}\\)",
+                "\\(t=0\\) and \\(t=\\ln2\\)",
+                "\\(t=\\pm\\sqrt{\\ln2}\\)",
+                "\\(t=0\\) and \\(t=\\sqrt2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q15aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find an expression for the acceleration of the object.",
+              "hint": "Differentiate v using the product rule.",
+              "steps": [
+                {
+                  "explain": "Product rule on the first term.",
+                  "work": "\\(\\dfrac{d}{dt}\\left(2te^{t^2}\\right)=2e^{t^2}+2t\\times2te^{t^2}\\)"
+                },
+                {
+                  "explain": "Second term.",
+                  "work": "\\(\\dfrac{d}{dt}4t=4\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(a=2e^{t^2}+4t^2e^{t^2}-4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B and C miss one part of the product rule; D misses the chain rule."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "Derivative of velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=2e^{t^2}+4t^2e^{t^2}-4\\)",
+                "\\(a=2e^{t^2}-4\\)",
+                "\\(a=4t^2e^{t^2}-4\\)",
+                "\\(a=2e^{t^2}+2te^{t^2}-4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A block of ice in the form of a cube melts in such a way that the block remains cubic. After a time \\(t\\) hours the volume of the block is \\(V\\) m\\(^3\\). Initially the cube has edge length of 4 metres and after 9 hours the cube has edge length of 1 metre.",
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q16ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) If the rate of change of volume, \\(R\\) m\\(^3\\) per hour, is given by \\(R=-k\\) for some constant \\(k>0\\), show that \\(V=64-7t\\).",
+              "hint": "Integrate the rate, then use both times.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{dV}{dt}=-k\\Rightarrow V=-kt+c\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\) the volume is \\(4^3\\).",
+                  "work": "\\(c=64\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,34.0 53.6,0.4 149.6,0.4 116.0,34.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"116.0,34.0 149.6,0.4 149.6,96.4 116.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"20.0,34.0 116.0,34.0 116.0,130.0 20.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"68.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"68.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 m³</text><text x=\"68.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 0</text><polygon points=\"170.0,82.0 186.8,65.2 234.8,65.2 218.0,82.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"218.0,82.0 234.8,65.2 234.8,113.2 218.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"170.0,82.0 218.0,82.0 218.0,130.0 170.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"194.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><text x=\"194.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m³</text><text x=\"194.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = ?</text><polygon points=\"270.0,106.0 278.4,97.6 302.4,97.6 294.0,106.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,106.0 302.4,97.6 302.4,121.6 294.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"270.0,106.0 294.0,106.0 294.0,130.0 270.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"282.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text><text x=\"282.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m³</text><text x=\"282.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "At \\(t=9\\) the volume is 1.",
+                  "work": "\\(1=64-9k\\Rightarrow k=7\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,34.0 53.6,0.4 149.6,0.4 116.0,34.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"116.0,34.0 149.6,0.4 149.6,96.4 116.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"20.0,34.0 116.0,34.0 116.0,130.0 20.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"68.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"68.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 m³</text><text x=\"68.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 0</text><polygon points=\"170.0,82.0 186.8,65.2 234.8,65.2 218.0,82.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"218.0,82.0 234.8,65.2 234.8,113.2 218.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"170.0,82.0 218.0,82.0 218.0,130.0 170.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"194.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><text x=\"194.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m³</text><text x=\"194.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = ?</text><polygon points=\"270.0,106.0 278.4,97.6 302.4,97.6 294.0,106.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,106.0 302.4,97.6 302.4,121.6 294.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"270.0,106.0 294.0,106.0 294.0,130.0 270.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"282.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text><text x=\"282.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m³</text><text x=\"282.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(V=64-7t\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Use both conditions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(V=-kt+c\\). \\(t=0\\), \\(V=64\\) gives \\(c=64\\). \\(t=9\\), \\(V=1\\) gives \\(k=7\\).",
+              "manual": true
+            },
+            {
+              "id": "abbotsleigh2021-adv-q16cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find when the cube has edge length 2 metres.",
+              "hint": "Change the edge length to a volume.",
+              "steps": [
+                {
+                  "explain": "Volume.",
+                  "work": "\\(V=2^3=8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.0,34.0 53.6,0.4 149.6,0.4 116.0,34.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"116.0,34.0 149.6,0.4 149.6,96.4 116.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"20.0,34.0 116.0,34.0 116.0,130.0 20.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"68.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"68.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">64 m³</text><text x=\"68.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 0</text><polygon points=\"170.0,82.0 186.8,65.2 234.8,65.2 218.0,82.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"218.0,82.0 234.8,65.2 234.8,113.2 218.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"170.0,82.0 218.0,82.0 218.0,130.0 170.0,130.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"194.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><text x=\"194.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m³</text><text x=\"194.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = ?</text><polygon points=\"270.0,106.0 278.4,97.6 302.4,97.6 294.0,106.0\" fill=\"#e0f2fe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"294.0,106.0 302.4,97.6 302.4,121.6 294.0,130.0\" fill=\"#bae6fd\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><polygon points=\"270.0,106.0 294.0,106.0 294.0,130.0 270.0,130.0\" fill=\"#f0f9ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"282.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m</text><text x=\"282.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 m³</text><text x=\"282.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 9</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(8=64-7t\\Rightarrow t=8\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others treat the edge length as changing evenly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "edge length 2 metres",
+                  "note": "\\(V=8\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "After 8 hours",
+                "After 4.5 hours",
+                "After 6 hours",
+                "After 7 hours"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6725,6 +6998,69 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle moves along a straight line. Its velocity \\(v\\) at time \\(t\\) is shown in the graph below.\nFor what value of \\(t\\) is the displacement of the particle a maximum?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 235\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"120.0\" x2=\"403.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"410.0,120.0 402.0,123.2 402.0,116.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,15.6 53.2,23.6 46.8,23.6\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"220.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polyline points=\"50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 159.8,115.2 161.6,110.4 163.4,105.7 165.2,101.1 167.0,96.6 168.8,92.2 170.6,88.0 172.4,84.0 174.2,80.3 176.0,76.7 177.8,73.5 179.6,70.5 181.4,67.8 183.2,65.5 185.0,63.5 186.8,61.8 188.6,60.5 190.4,59.6 192.2,59.0 194.0,58.8 195.8,59.0 197.6,59.6 199.4,60.5 201.2,61.8 203.0,63.5 204.8,65.5 206.6,67.8 208.4,70.5 210.2,73.5 212.0,76.7 213.8,80.3 215.6,84.0 217.4,88.0 219.2,92.2 221.0,96.6 222.8,101.1 224.6,105.7 226.4,110.4 228.2,115.2 230.0,120.0 231.8,122.7 233.6,125.4 235.4,128.0 237.2,130.7 239.0,133.3 240.8,136.0 242.6,138.6 244.4,141.1 246.2,143.7 248.0,146.2 249.8,148.6 251.6,151.1 253.4,153.4 255.2,155.7 257.0,158.0 258.8,160.2 260.6,162.3 262.4,164.4 264.2,166.4 266.0,168.4 267.8,170.2 269.6,172.0 271.4,173.7 273.2,175.3 275.0,176.9 276.8,178.3 278.6,179.7 280.4,180.9 282.2,182.1 284.0,183.2 285.8,184.2 287.6,185.1 289.4,185.8 291.2,186.5 293.0,187.1 294.8,187.6 296.6,187.9 298.4,188.2 300.2,188.3 302.0,188.4 303.8,188.3 305.6,188.2 307.4,187.9 309.2,187.6 311.0,187.1 312.8,186.5 314.6,185.8 316.4,185.1 318.2,184.2 320.0,183.2 321.8,182.1 323.6,180.9 325.4,179.7 327.2,178.3 329.0,176.9 330.8,175.3 332.6,173.7 334.4,172.0 336.2,170.2 338.0,168.4 339.8,166.4 341.6,164.4 343.4,162.3 345.2,160.2 347.0,158.0 348.8,155.7 350.6,153.4 352.4,151.1 354.2,148.6 356.0,146.2 357.8,143.7 359.6,141.1 361.4,138.6 363.2,136.0 365.0,133.3 366.8,130.7 368.6,128.0 370.4,125.4 372.2,122.7 374.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"222.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"382.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"38.0\" y=\"21.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"420.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+          },
+          "hint": "Displacement is the signed area under the velocity graph.",
+          "steps": [
+            {
+              "explain": "From 0 to 6 the velocity is negative, so displacement falls.",
+              "work": "\\(x(6)\\text{ is a minimum}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 235\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,120.0 50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 158.0,120.0\" fill=\"#fca5a5\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"158.0,120.0 158.0,120.0 159.2,116.8 160.4,113.6 161.6,110.4 162.8,107.3 164.0,104.2 165.2,101.1 166.4,98.1 167.6,95.1 168.8,92.2 170.0,89.4 171.2,86.7 172.4,84.0 173.6,81.5 174.8,79.0 176.0,76.7 177.2,74.5 178.4,72.4 179.6,70.5 180.8,68.7 182.0,67.0 183.2,65.5 184.4,64.1 185.6,62.9 186.8,61.8 188.0,60.9 189.2,60.1 190.4,59.6 191.6,59.1 192.8,58.9 194.0,58.8 195.2,58.9 196.4,59.1 197.6,59.6 198.8,60.1 200.0,60.9 201.2,61.8 202.4,62.9 203.6,64.1 204.8,65.5 206.0,67.0 207.2,68.7 208.4,70.5 209.6,72.4 210.8,74.5 212.0,76.7 213.2,79.0 214.4,81.5 215.6,84.0 216.8,86.7 218.0,89.4 219.2,92.2 220.4,95.1 221.6,98.1 222.8,101.1 224.0,104.2 225.2,107.3 226.4,110.4 227.6,113.6 228.8,116.8 230.0,120.0 230.0,120.0\" fill=\"#86efac\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"403.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"410.0,120.0 402.0,123.2 402.0,116.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,15.6 53.2,23.6 46.8,23.6\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"220.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polyline points=\"50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 159.8,115.2 161.6,110.4 163.4,105.7 165.2,101.1 167.0,96.6 168.8,92.2 170.6,88.0 172.4,84.0 174.2,80.3 176.0,76.7 177.8,73.5 179.6,70.5 181.4,67.8 183.2,65.5 185.0,63.5 186.8,61.8 188.6,60.5 190.4,59.6 192.2,59.0 194.0,58.8 195.8,59.0 197.6,59.6 199.4,60.5 201.2,61.8 203.0,63.5 204.8,65.5 206.6,67.8 208.4,70.5 210.2,73.5 212.0,76.7 213.8,80.3 215.6,84.0 217.4,88.0 219.2,92.2 221.0,96.6 222.8,101.1 224.6,105.7 226.4,110.4 228.2,115.2 230.0,120.0 231.8,122.7 233.6,125.4 235.4,128.0 237.2,130.7 239.0,133.3 240.8,136.0 242.6,138.6 244.4,141.1 246.2,143.7 248.0,146.2 249.8,148.6 251.6,151.1 253.4,153.4 255.2,155.7 257.0,158.0 258.8,160.2 260.6,162.3 262.4,164.4 264.2,166.4 266.0,168.4 267.8,170.2 269.6,172.0 271.4,173.7 273.2,175.3 275.0,176.9 276.8,178.3 278.6,179.7 280.4,180.9 282.2,182.1 284.0,183.2 285.8,184.2 287.6,185.1 289.4,185.8 291.2,186.5 293.0,187.1 294.8,187.6 296.6,187.9 298.4,188.2 300.2,188.3 302.0,188.4 303.8,188.3 305.6,188.2 307.4,187.9 309.2,187.6 311.0,187.1 312.8,186.5 314.6,185.8 316.4,185.1 318.2,184.2 320.0,183.2 321.8,182.1 323.6,180.9 325.4,179.7 327.2,178.3 329.0,176.9 330.8,175.3 332.6,173.7 334.4,172.0 336.2,170.2 338.0,168.4 339.8,166.4 341.6,164.4 343.4,162.3 345.2,160.2 347.0,158.0 348.8,155.7 350.6,153.4 352.4,151.1 354.2,148.6 356.0,146.2 357.8,143.7 359.6,141.1 361.4,138.6 363.2,136.0 365.0,133.3 366.8,130.7 368.6,128.0 370.4,125.4 372.2,122.7 374.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"222.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"382.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"38.0\" y=\"21.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"420.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+              }
+            },
+            {
+              "explain": "From 6 to 10 it is positive, so displacement rises until the velocity returns to zero.",
+              "work": "\\(v\\text{ changes from}+\\text{ to}-\\text{ at }t=10\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 235\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,120.0 50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 158.0,120.0\" fill=\"#fca5a5\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"158.0,120.0 158.0,120.0 159.2,116.8 160.4,113.6 161.6,110.4 162.8,107.3 164.0,104.2 165.2,101.1 166.4,98.1 167.6,95.1 168.8,92.2 170.0,89.4 171.2,86.7 172.4,84.0 173.6,81.5 174.8,79.0 176.0,76.7 177.2,74.5 178.4,72.4 179.6,70.5 180.8,68.7 182.0,67.0 183.2,65.5 184.4,64.1 185.6,62.9 186.8,61.8 188.0,60.9 189.2,60.1 190.4,59.6 191.6,59.1 192.8,58.9 194.0,58.8 195.2,58.9 196.4,59.1 197.6,59.6 198.8,60.1 200.0,60.9 201.2,61.8 202.4,62.9 203.6,64.1 204.8,65.5 206.0,67.0 207.2,68.7 208.4,70.5 209.6,72.4 210.8,74.5 212.0,76.7 213.2,79.0 214.4,81.5 215.6,84.0 216.8,86.7 218.0,89.4 219.2,92.2 220.4,95.1 221.6,98.1 222.8,101.1 224.0,104.2 225.2,107.3 226.4,110.4 227.6,113.6 228.8,116.8 230.0,120.0 230.0,120.0\" fill=\"#86efac\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"403.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"410.0,120.0 402.0,123.2 402.0,116.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,15.6 53.2,23.6 46.8,23.6\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"220.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polyline points=\"50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 159.8,115.2 161.6,110.4 163.4,105.7 165.2,101.1 167.0,96.6 168.8,92.2 170.6,88.0 172.4,84.0 174.2,80.3 176.0,76.7 177.8,73.5 179.6,70.5 181.4,67.8 183.2,65.5 185.0,63.5 186.8,61.8 188.6,60.5 190.4,59.6 192.2,59.0 194.0,58.8 195.8,59.0 197.6,59.6 199.4,60.5 201.2,61.8 203.0,63.5 204.8,65.5 206.6,67.8 208.4,70.5 210.2,73.5 212.0,76.7 213.8,80.3 215.6,84.0 217.4,88.0 219.2,92.2 221.0,96.6 222.8,101.1 224.6,105.7 226.4,110.4 228.2,115.2 230.0,120.0 231.8,122.7 233.6,125.4 235.4,128.0 237.2,130.7 239.0,133.3 240.8,136.0 242.6,138.6 244.4,141.1 246.2,143.7 248.0,146.2 249.8,148.6 251.6,151.1 253.4,153.4 255.2,155.7 257.0,158.0 258.8,160.2 260.6,162.3 262.4,164.4 264.2,166.4 266.0,168.4 267.8,170.2 269.6,172.0 271.4,173.7 273.2,175.3 275.0,176.9 276.8,178.3 278.6,179.7 280.4,180.9 282.2,182.1 284.0,183.2 285.8,184.2 287.6,185.1 289.4,185.8 291.2,186.5 293.0,187.1 294.8,187.6 296.6,187.9 298.4,188.2 300.2,188.3 302.0,188.4 303.8,188.3 305.6,188.2 307.4,187.9 309.2,187.6 311.0,187.1 312.8,186.5 314.6,185.8 316.4,185.1 318.2,184.2 320.0,183.2 321.8,182.1 323.6,180.9 325.4,179.7 327.2,178.3 329.0,176.9 330.8,175.3 332.6,173.7 334.4,172.0 336.2,170.2 338.0,168.4 339.8,166.4 341.6,164.4 343.4,162.3 345.2,160.2 347.0,158.0 348.8,155.7 350.6,153.4 352.4,151.1 354.2,148.6 356.0,146.2 357.8,143.7 359.6,141.1 361.4,138.6 363.2,136.0 365.0,133.3 366.8,130.7 368.6,128.0 370.4,125.4 372.2,122.7 374.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"222.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"382.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"38.0\" y=\"21.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"420.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+              }
+            },
+            {
+              "explain": "After 10 it falls again.",
+              "work": "\\(x(18)<x(10)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 235\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,120.0 50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 158.0,120.0\" fill=\"#fca5a5\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"158.0,120.0 158.0,120.0 159.2,116.8 160.4,113.6 161.6,110.4 162.8,107.3 164.0,104.2 165.2,101.1 166.4,98.1 167.6,95.1 168.8,92.2 170.0,89.4 171.2,86.7 172.4,84.0 173.6,81.5 174.8,79.0 176.0,76.7 177.2,74.5 178.4,72.4 179.6,70.5 180.8,68.7 182.0,67.0 183.2,65.5 184.4,64.1 185.6,62.9 186.8,61.8 188.0,60.9 189.2,60.1 190.4,59.6 191.6,59.1 192.8,58.9 194.0,58.8 195.2,58.9 196.4,59.1 197.6,59.6 198.8,60.1 200.0,60.9 201.2,61.8 202.4,62.9 203.6,64.1 204.8,65.5 206.0,67.0 207.2,68.7 208.4,70.5 209.6,72.4 210.8,74.5 212.0,76.7 213.2,79.0 214.4,81.5 215.6,84.0 216.8,86.7 218.0,89.4 219.2,92.2 220.4,95.1 221.6,98.1 222.8,101.1 224.0,104.2 225.2,107.3 226.4,110.4 227.6,113.6 228.8,116.8 230.0,120.0 230.0,120.0\" fill=\"#86efac\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"230.0,120.0 230.0,120.0 232.4,123.6 234.8,127.1 237.2,130.7 239.6,134.2 242.0,137.7 244.4,141.1 246.8,144.5 249.2,147.8 251.6,151.1 254.0,154.2 256.4,157.3 258.8,160.2 261.2,163.0 263.6,165.8 266.0,168.4 268.4,170.8 270.8,173.2 273.2,175.3 275.6,177.4 278.0,179.2 280.4,180.9 282.8,182.5 285.2,183.9 287.6,185.1 290.0,186.1 292.4,186.9 294.8,187.6 297.2,188.0 299.6,188.3 302.0,188.4 304.4,188.3 306.8,188.0 309.2,187.6 311.6,186.9 314.0,186.1 316.4,185.1 318.8,183.9 321.2,182.5 323.6,180.9 326.0,179.2 328.4,177.4 330.8,175.3 333.2,173.2 335.6,170.8 338.0,168.4 340.4,165.8 342.8,163.0 345.2,160.2 347.6,157.3 350.0,154.2 352.4,151.1 354.8,147.8 357.2,144.5 359.6,141.1 362.0,137.7 364.4,134.2 366.8,130.7 369.2,127.1 371.6,123.6 374.0,120.0 374.0,120.0\" fill=\"#fca5a5\" fill-opacity=\"0.75\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"403.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"410.0,120.0 402.0,123.2 402.0,116.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,15.6 53.2,23.6 46.8,23.6\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"50.0\" y2=\"220.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polyline points=\"50.0,120.0 51.8,124.7 53.6,129.4 55.4,134.1 57.2,138.7 59.0,143.3 60.8,147.8 62.6,152.3 64.4,156.6 66.2,160.9 68.0,165.0 69.8,169.0 71.6,172.9 73.4,176.6 75.2,180.2 77.0,183.6 78.8,186.9 80.6,189.9 82.4,192.8 84.2,195.5 86.0,197.9 87.8,200.2 89.6,202.2 91.4,204.0 93.2,205.6 95.0,206.9 96.8,208.0 98.6,208.9 100.4,209.5 102.2,209.9 104.0,210.0 105.8,209.9 107.6,209.5 109.4,208.9 111.2,208.0 113.0,206.9 114.8,205.6 116.6,204.0 118.4,202.2 120.2,200.2 122.0,197.9 123.8,195.5 125.6,192.8 127.4,189.9 129.2,186.9 131.0,183.6 132.8,180.2 134.6,176.6 136.4,172.9 138.2,169.0 140.0,165.0 141.8,160.9 143.6,156.6 145.4,152.3 147.2,147.8 149.0,143.3 150.8,138.7 152.6,134.1 154.4,129.4 156.2,124.7 158.0,120.0 159.8,115.2 161.6,110.4 163.4,105.7 165.2,101.1 167.0,96.6 168.8,92.2 170.6,88.0 172.4,84.0 174.2,80.3 176.0,76.7 177.8,73.5 179.6,70.5 181.4,67.8 183.2,65.5 185.0,63.5 186.8,61.8 188.6,60.5 190.4,59.6 192.2,59.0 194.0,58.8 195.8,59.0 197.6,59.6 199.4,60.5 201.2,61.8 203.0,63.5 204.8,65.5 206.6,67.8 208.4,70.5 210.2,73.5 212.0,76.7 213.8,80.3 215.6,84.0 217.4,88.0 219.2,92.2 221.0,96.6 222.8,101.1 224.6,105.7 226.4,110.4 228.2,115.2 230.0,120.0 231.8,122.7 233.6,125.4 235.4,128.0 237.2,130.7 239.0,133.3 240.8,136.0 242.6,138.6 244.4,141.1 246.2,143.7 248.0,146.2 249.8,148.6 251.6,151.1 253.4,153.4 255.2,155.7 257.0,158.0 258.8,160.2 260.6,162.3 262.4,164.4 264.2,166.4 266.0,168.4 267.8,170.2 269.6,172.0 271.4,173.7 273.2,175.3 275.0,176.9 276.8,178.3 278.6,179.7 280.4,180.9 282.2,182.1 284.0,183.2 285.8,184.2 287.6,185.1 289.4,185.8 291.2,186.5 293.0,187.1 294.8,187.6 296.6,187.9 298.4,188.2 300.2,188.3 302.0,188.4 303.8,188.3 305.6,188.2 307.4,187.9 309.2,187.6 311.0,187.1 312.8,186.5 314.6,185.8 316.4,185.1 318.2,184.2 320.0,183.2 321.8,182.1 323.6,180.9 325.4,179.7 327.2,178.3 329.0,176.9 330.8,175.3 332.6,173.7 334.4,172.0 336.2,170.2 338.0,168.4 339.8,166.4 341.6,164.4 343.4,162.3 345.2,160.2 347.0,158.0 348.8,155.7 350.6,153.4 352.4,151.1 354.2,148.6 356.0,146.2 357.8,143.7 359.6,141.1 361.4,138.6 363.2,136.0 365.0,133.3 366.8,130.7 368.6,128.0 370.4,125.4 372.2,122.7 374.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"222.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"382.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><text x=\"38.0\" y=\"21.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"420.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+              }
+            },
+            {
+              "explain": "So among the choices:",
+              "work": "\\(t=10\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "At 6 it is the minimum; 8 is the fastest moment, not the furthest; 18 is lower than 10. (At \\(t=0\\) the particle is even further, but 0 is not offered.)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "displacement",
+              "note": "Area under \\(v\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(18\\)",
+            "\\(10\\)",
+            "\\(8\\)",
+            "\\(6\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -9003,6 +9339,151 @@
             "school": "Trinity Grammar School",
             "grade": "12",
             "number": "30",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q15c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The population of an ant colony is modelled by the equation \\(P=1000e^{kt}\\), where \\(t\\) is measured in weeks.",
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q15ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the initial population.",
+              "hint": "Initial means \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(P=1000e^0=1000\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others forget that e to the zero is 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1000\\)",
+                "\\(1\\)",
+                "\\(2718\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q15cii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) After 10 weeks the population is 25 000. Show that \\(k=0.3219\\), correct to 4 decimal places.",
+              "hint": "Substitute \\(t=10\\) and take logs.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(25000=1000e^{10k}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(25=e^{10k}\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(10k=\\ln25\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(k=\\dfrac{\\ln25}{10}\\approx0.3219\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Show the log step."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(25000=1000e^{10k}\\), so \\(e^{10k}=25\\) and \\(k=\\dfrac{\\ln25}{10}\\approx0.3219\\).",
+              "manual": true
+            },
+            {
+              "id": "abbotsleigh2021-adv-q15ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) During which week will the population exceed 80 000 for the first time?",
+              "hint": "Solve for t, then decide which week it falls in.",
+              "steps": [
+                {
+                  "explain": "Set up.",
+                  "work": "\\(80000=1000e^{0.3219t}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{\\ln80}{0.3219}\\approx13.6\\)"
+                },
+                {
+                  "explain": "13.6 weeks is inside the 14th week.",
+                  "work": "The 14th week runs from \\(t=13\\) to \\(t=14\\)."
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The 13th week ends at \\(t=13\\), before the population gets there."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "During which week",
+                  "note": "13.6 is in week 14."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "The 14th week",
+                "The 13th week",
+                "The 15th week",
+                "The 12th week"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "15c",
             "origin": "teacher"
           }
         }

@@ -17091,6 +17091,57 @@
             "\\([-2,\\infty)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "abbotsleigh2021-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the domain and range of a circle with the equation \\(x^2+4x+y^2=5\\)?",
+          "hint": "Complete the square to find the centre and radius.",
+          "steps": [
+            {
+              "explain": "Add 4 to both sides.",
+              "work": "\\(x^2+4x+4+y^2=9\\)"
+            },
+            {
+              "explain": "Circle form.",
+              "work": "\\((x+2)^2+y^2=3^2\\)"
+            },
+            {
+              "explain": "Centre (−2, 0), radius 3. Domain:",
+              "work": "\\([-2-3,\\,-2+3]=[-5,1]\\)"
+            },
+            {
+              "explain": "Range:",
+              "work": "\\([-3,3]\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A and B use radius root 5; C has the centre on the wrong side."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Centre and radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "domain \\(\\left[-2-\\sqrt5,-2+\\sqrt5\\right]\\); range \\(\\left[-\\sqrt5,\\sqrt5\\right]\\)",
+            "domain \\(\\left[2-\\sqrt5,2+\\sqrt5\\right]\\); range \\(\\left[-\\sqrt5,\\sqrt5\\right]\\)",
+            "domain \\(\\left[-1,5\\right]\\); range \\(\\left[-3,3\\right]\\)",
+            "domain \\(\\left[-5,1\\right]\\); range \\(\\left[-3,3\\right]\\)"
+          ],
+          "answer": 3
         }
       ]
     },

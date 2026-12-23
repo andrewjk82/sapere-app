@@ -9412,6 +9412,108 @@
             "\\(x=-1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of \\(x\\) for which \\(9^{3-5x}=27^{2x}\\)?",
+          "hint": "Write both sides as powers of 3.",
+          "steps": [
+            {
+              "explain": "9 and 27 are both powers of 3.",
+              "work": "\\(9=3^2,\\qquad27=3^3\\)"
+            },
+            {
+              "explain": "Rewrite both sides.",
+              "work": "\\(3^{2(3-5x)}=3^{3(2x)}\\)"
+            },
+            {
+              "explain": "Same base, so the powers are equal.",
+              "work": "\\(6-10x=6x\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(16x=6\\)\n\\(x=\\dfrac{3}{8}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others come from sign errors or from not multiplying the whole power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Same base first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(-\\dfrac{3}{7}\\)",
+            "\\(\\dfrac{3}{8}\\)",
+            "\\(-\\dfrac{3}{8}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "abbotsleigh2021-adv-q14c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(e^{2\\ln x}=4x+21\\)",
+          "hint": "Simplify the left side with a log law, and remember x > 0.",
+          "steps": [
+            {
+              "explain": "Log law.",
+              "work": "\\(e^{2\\ln x}=e^{\\ln x^2}=x^2\\)"
+            },
+            {
+              "explain": "Equation.",
+              "work": "\\(x^2-4x-21=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-7)(x+3)=0\\)"
+            },
+            {
+              "explain": "ln x needs x > 0.",
+              "work": "\\(x=7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "−3 is not allowed; 3 and 21 do not satisfy the equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=7\\)",
+            "\\(x=7\\) or \\(x=-3\\)",
+            "\\(x=3\\)",
+            "\\(x=21\\)"
+          ],
+          "answer": 0
         }
       ]
     },

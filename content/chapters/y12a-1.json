@@ -19214,6 +19214,109 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q16a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An artist posted a song online. Each day there were \\(2^n+3n\\) downloads, where \\(n\\) is the number of days after the song was posted.",
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q16ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the number of downloads on the third day after the song was posted.",
+              "hint": "Substitute \\(n=3\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(2^3+3(3)=8+9=17\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use a wrong power or add the first three days."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "third day",
+                  "note": "\\(n=3\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(17\\)",
+                "\\(14\\)",
+                "\\(15\\)",
+                "\\(31\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q16aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) What is the total number of times the song was downloaded in the first 20 days after it was posted?",
+              "hint": "Split into a geometric series and an arithmetic series.",
+              "steps": [
+                {
+                  "explain": "Geometric part.",
+                  "work": "\\(2+4+\\cdots+2^{20}=\\dfrac{2(2^{20}-1)}{2-1}=2\\,097\\,150\\)"
+                },
+                {
+                  "explain": "Arithmetic part.",
+                  "work": "\\(3+6+\\cdots+60=\\dfrac{20}{2}(3+60)=630\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(2\\,097\\,150+630=2\\,097\\,780\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "B leaves out the arithmetic part; C is only day 20; D is ten times too large."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total number",
+                  "note": "Sum two series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\,097\\,780\\)",
+                "\\(2\\,097\\,150\\)",
+                "\\(1\\,048\\,636\\)",
+                "\\(20\\,971\\,780\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -47894,6 +47997,159 @@
             "\\(\\dfrac{4+2\\sqrt3}{28}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2021-adv-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A city is suffering through a drought and adopts a plan to import water from another city. It is given that the volume of water imported in the 1\\(^{st}\\) year since the start of the plan is \\(1.8\\times10^9\\) m\\(^3\\). In subsequent years, the volume of water imported each year is 90% of the volume of water imported in the previous year",
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q14bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find how much water was imported in the 4\\(^{th}\\) year. Give your answer correct 1 decimal place.",
+              "hint": "Geometric sequence with ratio 0.9.",
+              "steps": [
+                {
+                  "explain": "First term and ratio.",
+                  "work": "\\(a=1.8\\times10^9,\\ r=0.9\\)"
+                },
+                {
+                  "explain": "Fourth term.",
+                  "work": "\\(T_4=ar^3=1.3122\\times10^9\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(1.3\\times10^9\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "1.2 uses the fourth power; 1.5 uses the square; 6.5 is a sum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "4\\(^{th}\\) year",
+                  "note": "Power is 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.3\\times10^9\\) m\\(^3\\)",
+                "\\(1.2\\times10^9\\) m\\(^3\\)",
+                "\\(1.5\\times10^9\\) m\\(^3\\)",
+                "\\(6.5\\times10^9\\) m\\(^3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the total volume of water imported in the first 10 years. Give your answer correct 1 decimal place.",
+              "hint": "Use the sum of a geometric series.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_{10}=\\dfrac{a(1-r^{10})}{1-r}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{1.8\\times10^9(1-0.9^{10})}{0.1}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(1.1724\\times10^{10}\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(1.2\\times10^{10}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "1.8 is the limiting sum; 7.0 is only the tenth-term scale; 1.6 is for 20 years."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total volume",
+                  "note": "Sum, not one term."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.2\\times10^{10}\\) m\\(^3\\)",
+                "\\(1.8\\times10^{10}\\) m\\(^3\\)",
+                "\\(7.0\\times10^{9}\\) m\\(^3\\)",
+                "\\(1.6\\times10^{10}\\) m\\(^3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q14biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Explain why the total volume of water imported since the start of the plan will never exceed \\(1.9\\times10^{10}\\) m\\(^3\\).",
+              "hint": "Think about adding the volumes forever.",
+              "steps": [
+                {
+                  "explain": "The ratio is less than 1, so a limiting sum exists.",
+                  "work": "\\(|r|=0.9<1\\)"
+                },
+                {
+                  "explain": "Limiting sum.",
+                  "work": "\\(S_\\infty=\\dfrac{1.8\\times10^9}{1-0.9}=1.8\\times10^{10}\\)"
+                },
+                {
+                  "explain": "Every total is below this.",
+                  "work": "\\(S_n<1.8\\times10^{10}<1.9\\times10^{10}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "never exceed",
+                  "note": "Limiting sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(|r|=0.9<1\\), so the limiting sum is \\(\\dfrac{1.8\\times10^9}{1-0.9}=1.8\\times10^{10}<1.9\\times10^{10}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },

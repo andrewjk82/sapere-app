@@ -213,6 +213,53 @@
             "course": "Advanced",
             "sourceQuestion": "Q27, 2021 HSC"
           }
+        },
+        {
+          "id": "abbotsleigh2021-adv-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If \\(\\displaystyle\\int_0^3f(x)\\,dx=8\\), find \\(\\displaystyle\\int_0^3f(x+4)\\,dx\\).",
+          "hint": "Which x-values of f does the new integral use?",
+          "steps": [
+            {
+              "explain": "Let u = x + 4.",
+              "work": "\\(\\int_0^3f(x+4)\\,dx=\\int_4^7f(u)\\,du\\)"
+            },
+            {
+              "explain": "The information only describes f between 0 and 3.",
+              "work": "\\([4,7]\\ne[0,3]\\)"
+            },
+            {
+              "explain": "So the value cannot be found.",
+              "work": "\\(\\text{not enough information}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "8 would be the integral from −4 to −1 of f(x + 4); 12 and 20 wrongly add 4 to the function."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Check the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "It cannot be determined from the information given",
+            "\\(8\\)",
+            "\\(12\\)",
+            "\\(20\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -2308,6 +2355,53 @@
             "\\(-\\dfrac{5}{72}\\)",
             "\\(\\dfrac{13}{72}\\)"
           ]
+        },
+        {
+          "id": "abbotsleigh2021-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\displaystyle\\int_0^8\\sqrt{64-x^2}\\,dx\\)",
+          "hint": "What shape is under this curve?",
+          "steps": [
+            {
+              "explain": "Square both sides of the curve.",
+              "work": "\\(y=\\sqrt{64-x^2}\\ \\Rightarrow\\ x^2+y^2=64,\\ y\\ge0\\)"
+            },
+            {
+              "explain": "From 0 to 8 this is a quarter of a circle of radius 8.",
+              "work": "\\(A=\\dfrac{1}{4}\\pi(8)^2\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(A=16\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The value \\(32\\pi\\) is the semicircle; the others leave out \\(\\pi\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Use geometry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(32\\) units\\(^2\\)",
+            "\\(32\\pi\\) units\\(^2\\)",
+            "\\(16\\) units\\(^2\\)",
+            "\\(16\\pi\\) units\\(^2\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -13633,6 +13727,128 @@
             "\\(23\\) m\\(^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2021-adv-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Whilst performing some experiments, researchers have found that the rate of change of the distance (in cm/s) travelled by a particle is given by \\(A(t)=40\\ln(1+5t)\\), where \\(t\\) is the number of seconds elapsed since the start of the research. Let \\(D\\) cm be the distance travelled by the particle from \\(t=0.1\\) to \\(t=0.5\\).",
+          "parts": [
+            {
+              "id": "abbotsleigh2021-adv-q13ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Estimate \\(D\\) by using the trapezoidal rule with 4 sub-intervals.",
+              "hint": "Each sub-interval is 0.1 wide.",
+              "steps": [
+                {
+                  "explain": "Width.",
+                  "work": "\\(h=\\dfrac{0.5-0.1}{4}=0.1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"124.0,200.0 124.0,148.1 188.0,111.3 188.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"188.0,200.0 188.0,111.3 252.0,82.7 252.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"252.0,200.0 252.0,82.7 316.0,59.4 316.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"316.0,200.0 316.0,59.4 380.0,39.6 380.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"424.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"431.2,200.0 423.2,203.2 423.2,196.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"20.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,14.4 63.2,22.4 56.8,22.4\" fill=\"#1e293b\"/><polyline points=\"60.0,200.0 63.0,197.1 66.0,194.2 68.9,191.4 71.9,188.6 74.9,185.9 77.9,183.3 80.8,180.7 83.8,178.2 86.8,175.7 89.8,173.2 92.7,170.9 95.7,168.5 98.7,166.2 101.7,163.9 104.6,161.7 107.6,159.5 110.6,157.4 113.6,155.3 116.5,153.2 119.5,151.1 122.5,149.1 125.5,147.1 128.4,145.2 131.4,143.2 134.4,141.3 137.4,139.5 140.4,137.6 143.3,135.8 146.3,134.0 149.3,132.3 152.3,130.5 155.2,128.8 158.2,127.1 161.2,125.4 164.2,123.8 167.1,122.2 170.1,120.5 173.1,119.0 176.1,117.4 179.0,115.8 182.0,114.3 185.0,112.8 188.0,111.3 190.9,109.8 193.9,108.4 196.9,106.9 199.9,105.5 202.8,104.1 205.8,102.7 208.8,101.3 211.8,99.9 214.8,98.6 217.7,97.2 220.7,95.9 223.7,94.6 226.7,93.3 229.6,92.0 232.6,90.7 235.6,89.5 238.6,88.2 241.5,87.0 244.5,85.7 247.5,84.5 250.5,83.3 253.4,82.1 256.4,81.0 259.4,79.8 262.4,78.6 265.3,77.5 268.3,76.3 271.3,75.2 274.3,74.1 277.2,73.0 280.2,71.9 283.2,70.8 286.2,69.7 289.2,68.7 292.1,67.6 295.1,66.5 298.1,65.5 301.1,64.5 304.0,63.4 307.0,62.4 310.0,61.4 313.0,60.4 315.9,59.4 318.9,58.4 321.9,57.4 324.9,56.5 327.8,55.5 330.8,54.5 333.8,53.6 336.8,52.6 339.7,51.7 342.7,50.8 345.7,49.8 348.7,48.9 351.6,48.0 354.6,47.1 357.6,46.2 360.6,45.3 363.6,44.4 366.5,43.6 369.5,42.7 372.5,41.8 375.5,41.0 378.4,40.1 381.4,39.2 384.4,38.4 387.4,37.6 390.3,36.7 393.3,35.9 396.3,35.1 399.3,34.3 402.2,33.4 405.2,32.6 408.2,31.8 411.2,31.0 414.1,30.2 417.1,29.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><text x=\"188.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><text x=\"252.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><text x=\"316.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"380.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"441.2\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"46.0\" y=\"20.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"33.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A = 40 ln(1 + 5t)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Heights.",
+                  "work": "\\(40\\ln1.5,\\ 40\\ln2,\\ 40\\ln2.5,\\ 40\\ln3,\\ 40\\ln3.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"124.0,200.0 124.0,148.1 188.0,111.3 188.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"188.0,200.0 188.0,111.3 252.0,82.7 252.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"252.0,200.0 252.0,82.7 316.0,59.4 316.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"316.0,200.0 316.0,59.4 380.0,39.6 380.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"424.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"431.2,200.0 423.2,203.2 423.2,196.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"20.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,14.4 63.2,22.4 56.8,22.4\" fill=\"#1e293b\"/><polyline points=\"60.0,200.0 63.0,197.1 66.0,194.2 68.9,191.4 71.9,188.6 74.9,185.9 77.9,183.3 80.8,180.7 83.8,178.2 86.8,175.7 89.8,173.2 92.7,170.9 95.7,168.5 98.7,166.2 101.7,163.9 104.6,161.7 107.6,159.5 110.6,157.4 113.6,155.3 116.5,153.2 119.5,151.1 122.5,149.1 125.5,147.1 128.4,145.2 131.4,143.2 134.4,141.3 137.4,139.5 140.4,137.6 143.3,135.8 146.3,134.0 149.3,132.3 152.3,130.5 155.2,128.8 158.2,127.1 161.2,125.4 164.2,123.8 167.1,122.2 170.1,120.5 173.1,119.0 176.1,117.4 179.0,115.8 182.0,114.3 185.0,112.8 188.0,111.3 190.9,109.8 193.9,108.4 196.9,106.9 199.9,105.5 202.8,104.1 205.8,102.7 208.8,101.3 211.8,99.9 214.8,98.6 217.7,97.2 220.7,95.9 223.7,94.6 226.7,93.3 229.6,92.0 232.6,90.7 235.6,89.5 238.6,88.2 241.5,87.0 244.5,85.7 247.5,84.5 250.5,83.3 253.4,82.1 256.4,81.0 259.4,79.8 262.4,78.6 265.3,77.5 268.3,76.3 271.3,75.2 274.3,74.1 277.2,73.0 280.2,71.9 283.2,70.8 286.2,69.7 289.2,68.7 292.1,67.6 295.1,66.5 298.1,65.5 301.1,64.5 304.0,63.4 307.0,62.4 310.0,61.4 313.0,60.4 315.9,59.4 318.9,58.4 321.9,57.4 324.9,56.5 327.8,55.5 330.8,54.5 333.8,53.6 336.8,52.6 339.7,51.7 342.7,50.8 345.7,49.8 348.7,48.9 351.6,48.0 354.6,47.1 357.6,46.2 360.6,45.3 363.6,44.4 366.5,43.6 369.5,42.7 372.5,41.8 375.5,41.0 378.4,40.1 381.4,39.2 384.4,38.4 387.4,37.6 390.3,36.7 393.3,35.9 396.3,35.1 399.3,34.3 402.2,33.4 405.2,32.6 408.2,31.8 411.2,31.0 414.1,30.2 417.1,29.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><text x=\"188.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><text x=\"252.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><text x=\"316.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"380.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"441.2\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"46.0\" y=\"20.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"33.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A = 40 ln(1 + 5t)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Rule.",
+                  "work": "\\(D\\approx\\dfrac{0.1}{2}\\times40\\left[\\ln1.5+\\ln3.5+2(\\ln2+\\ln2.5+\\ln3)\\right]\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"124.0,200.0 124.0,148.1 188.0,111.3 188.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"188.0,200.0 188.0,111.3 252.0,82.7 252.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"252.0,200.0 252.0,82.7 316.0,59.4 316.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"316.0,200.0 316.0,59.4 380.0,39.6 380.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"424.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"431.2,200.0 423.2,203.2 423.2,196.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"20.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,14.4 63.2,22.4 56.8,22.4\" fill=\"#1e293b\"/><polyline points=\"60.0,200.0 63.0,197.1 66.0,194.2 68.9,191.4 71.9,188.6 74.9,185.9 77.9,183.3 80.8,180.7 83.8,178.2 86.8,175.7 89.8,173.2 92.7,170.9 95.7,168.5 98.7,166.2 101.7,163.9 104.6,161.7 107.6,159.5 110.6,157.4 113.6,155.3 116.5,153.2 119.5,151.1 122.5,149.1 125.5,147.1 128.4,145.2 131.4,143.2 134.4,141.3 137.4,139.5 140.4,137.6 143.3,135.8 146.3,134.0 149.3,132.3 152.3,130.5 155.2,128.8 158.2,127.1 161.2,125.4 164.2,123.8 167.1,122.2 170.1,120.5 173.1,119.0 176.1,117.4 179.0,115.8 182.0,114.3 185.0,112.8 188.0,111.3 190.9,109.8 193.9,108.4 196.9,106.9 199.9,105.5 202.8,104.1 205.8,102.7 208.8,101.3 211.8,99.9 214.8,98.6 217.7,97.2 220.7,95.9 223.7,94.6 226.7,93.3 229.6,92.0 232.6,90.7 235.6,89.5 238.6,88.2 241.5,87.0 244.5,85.7 247.5,84.5 250.5,83.3 253.4,82.1 256.4,81.0 259.4,79.8 262.4,78.6 265.3,77.5 268.3,76.3 271.3,75.2 274.3,74.1 277.2,73.0 280.2,71.9 283.2,70.8 286.2,69.7 289.2,68.7 292.1,67.6 295.1,66.5 298.1,65.5 301.1,64.5 304.0,63.4 307.0,62.4 310.0,61.4 313.0,60.4 315.9,59.4 318.9,58.4 321.9,57.4 324.9,56.5 327.8,55.5 330.8,54.5 333.8,53.6 336.8,52.6 339.7,51.7 342.7,50.8 345.7,49.8 348.7,48.9 351.6,48.0 354.6,47.1 357.6,46.2 360.6,45.3 363.6,44.4 366.5,43.6 369.5,42.7 372.5,41.8 375.5,41.0 378.4,40.1 381.4,39.2 384.4,38.4 387.4,37.6 390.3,36.7 393.3,35.9 396.3,35.1 399.3,34.3 402.2,33.4 405.2,32.6 408.2,31.8 411.2,31.0 414.1,30.2 417.1,29.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><text x=\"188.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><text x=\"252.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><text x=\"316.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"380.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"441.2\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"46.0\" y=\"20.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"33.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A = 40 ln(1 + 5t)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(D\\approx14.15\\)"
+                },
+                {
+                  "explain": "Note.",
+                  "work": "The school key gives about 53 cm because it used the limits \\(t=1\\) to \\(t=5\\), not 0.1 to 0.5."
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "28.30 forgets to halve; 11.79 uses the wrong width."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "4 sub-intervals",
+                  "note": "5 heights."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(14.15\\) cm",
+                "\\(53.43\\) cm",
+                "\\(28.30\\) cm",
+                "\\(11.79\\) cm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2021-adv-q13cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Is \\(D\\) an over-estimate or an under-estimate? Justify your answer.",
+              "hint": "Check the concavity.",
+              "steps": [
+                {
+                  "explain": "First derivative.",
+                  "work": "\\(A'(t)=\\dfrac{200}{1+5t}\\)"
+                },
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(A''(t)=-\\dfrac{1000}{(1+5t)^2}<0\\)"
+                },
+                {
+                  "explain": "Concave down, so the straight tops of the trapezia sit under the curve.",
+                  "work": "\\(\\text{under-estimate}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"124.0,200.0 124.0,148.1 188.0,111.3 188.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"188.0,200.0 188.0,111.3 252.0,82.7 252.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"252.0,200.0 252.0,82.7 316.0,59.4 316.0,200.0\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"316.0,200.0 316.0,59.4 380.0,39.6 380.0,200.0\" fill=\"#93c5fd\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"424.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"431.2,200.0 423.2,203.2 423.2,196.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"20.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,14.4 63.2,22.4 56.8,22.4\" fill=\"#1e293b\"/><polyline points=\"60.0,200.0 63.0,197.1 66.0,194.2 68.9,191.4 71.9,188.6 74.9,185.9 77.9,183.3 80.8,180.7 83.8,178.2 86.8,175.7 89.8,173.2 92.7,170.9 95.7,168.5 98.7,166.2 101.7,163.9 104.6,161.7 107.6,159.5 110.6,157.4 113.6,155.3 116.5,153.2 119.5,151.1 122.5,149.1 125.5,147.1 128.4,145.2 131.4,143.2 134.4,141.3 137.4,139.5 140.4,137.6 143.3,135.8 146.3,134.0 149.3,132.3 152.3,130.5 155.2,128.8 158.2,127.1 161.2,125.4 164.2,123.8 167.1,122.2 170.1,120.5 173.1,119.0 176.1,117.4 179.0,115.8 182.0,114.3 185.0,112.8 188.0,111.3 190.9,109.8 193.9,108.4 196.9,106.9 199.9,105.5 202.8,104.1 205.8,102.7 208.8,101.3 211.8,99.9 214.8,98.6 217.7,97.2 220.7,95.9 223.7,94.6 226.7,93.3 229.6,92.0 232.6,90.7 235.6,89.5 238.6,88.2 241.5,87.0 244.5,85.7 247.5,84.5 250.5,83.3 253.4,82.1 256.4,81.0 259.4,79.8 262.4,78.6 265.3,77.5 268.3,76.3 271.3,75.2 274.3,74.1 277.2,73.0 280.2,71.9 283.2,70.8 286.2,69.7 289.2,68.7 292.1,67.6 295.1,66.5 298.1,65.5 301.1,64.5 304.0,63.4 307.0,62.4 310.0,61.4 313.0,60.4 315.9,59.4 318.9,58.4 321.9,57.4 324.9,56.5 327.8,55.5 330.8,54.5 333.8,53.6 336.8,52.6 339.7,51.7 342.7,50.8 345.7,49.8 348.7,48.9 351.6,48.0 354.6,47.1 357.6,46.2 360.6,45.3 363.6,44.4 366.5,43.6 369.5,42.7 372.5,41.8 375.5,41.0 378.4,40.1 381.4,39.2 384.4,38.4 387.4,37.6 390.3,36.7 393.3,35.9 396.3,35.1 399.3,34.3 402.2,33.4 405.2,32.6 408.2,31.8 411.2,31.0 414.1,30.2 417.1,29.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><text x=\"188.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><text x=\"252.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><text x=\"316.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><text x=\"380.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"441.2\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"46.0\" y=\"20.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"33.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A = 40 ln(1 + 5t)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Justify",
+                  "note": "Use the second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "answer": "Under-estimate: \\(A''(t)=-\\dfrac{1000}{(1+5t)^2}<0\\), so the curve is concave down and each chord lies below it.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },

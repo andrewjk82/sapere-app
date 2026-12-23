@@ -8197,6 +8197,57 @@
             "\\(\\dfrac{2}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2021-adv-q12g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A function is defined by \\(f(x)=\\dfrac{2x-1}{3x+2}\\).\nFind the gradient of the normal at the point where \\(x=-1\\).",
+          "hint": "Differentiate, then take the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(f'(x)=\\dfrac{2(3x+2)-3(2x-1)}{(3x+2)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(f'(x)=\\dfrac{7}{(3x+2)^2}\\)"
+            },
+            {
+              "explain": "Tangent gradient at −1.",
+              "work": "\\(f'(-1)=7\\)"
+            },
+            {
+              "explain": "Normal gradient.",
+              "work": "\\(m=-\\dfrac{1}{7}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "7 is the tangent; the others have a sign or reciprocal error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Perpendicular to the tangent."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{7}\\)",
+            "\\(7\\)",
+            "\\(\\dfrac{1}{7}\\)",
+            "\\(-7\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16625,6 +16676,53 @@
             "\\(12\\ln\\dfrac{11}{3}\\)",
             "\\(3\\ln8\\)",
             "\\(\\ln\\dfrac{11}{3}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "abbotsleigh2021-adv-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\displaystyle\\int_0^4\\dfrac{2x}{x^2+8}\\,dx\\).",
+          "hint": "The top is the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Log form.",
+              "work": "\\(\\left[\\ln(x^2+8)\\right]_0^4\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\ln24-\\ln8\\)"
+            },
+            {
+              "explain": "Log law.",
+              "work": "\\(\\ln3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "ln 16 subtracts inside; ln 24 forgets the lower limit; 2 ln 3 doubles."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Leave as a log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2021 HSC Assessment Task 4 Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln3\\)",
+            "\\(\\ln16\\)",
+            "\\(\\ln24\\)",
+            "\\(2\\ln3\\)"
           ],
           "answer": 0
         }
