@@ -11102,6 +11102,53 @@
             "\\(y=\\dfrac{14}{9}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The solutions to \\(e^{6x}-5e^{3x}+6=0\\) are \\(x=\\)",
+          "hint": "Let u be the exponential with 3x.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u^2-5u+6=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(u=2,\\ 3\\)"
+            },
+            {
+              "explain": "Solve for x.",
+              "work": "\\(x=\\dfrac{1}{3}\\ln2,\\ \\dfrac{1}{3}\\ln3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets the three."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solutions",
+              "note": "Hidden quadratic."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2,\\ 3\\)",
+            "\\(\\log_e2,\\ \\log_e3\\)",
+            "\\(e^{2x},\\ e^{3x}\\)",
+            "\\(\\dfrac{1}{3}\\log_e3,\\ \\dfrac{1}{3}\\log_e2\\)"
+          ],
+          "answer": 3
         }
       ]
     },

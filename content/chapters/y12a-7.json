@@ -6788,6 +6788,195 @@
             "number": "30",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2022-adv-q11",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A rainwater tank which is full, is drained so that at time \\(t\\) minutes the volume of water \\(V\\) in litres is given by \\(V=500\\left(1-\\dfrac{t}{60}\\right)^2\\) for \\(0\\le t\\le60\\).",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q11a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) How much water was initially in the tank?",
+              "hint": "Put t equal to zero.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(V=500\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "250 is half full."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11a",
+                "origin": "teacher"
+              },
+              "options": [
+                "500 L",
+                "250 L",
+                "0 L",
+                "60 L"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q11b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) After how many minutes was the tank half full? (correct to 2 decimal places)",
+              "hint": "Set V to half.",
+              "steps": [
+                {
+                  "explain": "Set up.",
+                  "work": "\\(\\left(1-\\dfrac{t}{60}\\right)^2=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Root.",
+                  "work": "\\(1-\\dfrac{t}{60}=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t\\approx17.57\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "102.43 is outside the domain."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "half full",
+                  "note": "Take the positive root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11b",
+                "origin": "teacher"
+              },
+              "options": [
+                "17.57",
+                "30.00",
+                "102.43",
+                "42.43"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q11c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) At what rate was the water draining when the time is 58 minutes.",
+              "hint": "Differentiate the volume.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(\\dfrac{dV}{dt}=-\\dfrac{50}{3}\\left(1-\\dfrac{t}{60}\\right)\\)"
+                },
+                {
+                  "explain": "At 58.",
+                  "work": "\\(-\\dfrac{50}{3}\\times\\dfrac{1}{30}=-\\dfrac{5}{9}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others miss part of the chain rule."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "Derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5}{9}\\) L/min",
+                "\\(\\dfrac{5}{3}\\) L/min",
+                "\\(\\dfrac{50}{3}\\) L/min",
+                "\\(\\dfrac{5}{18}\\) L/min"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2022-adv-q21b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(b) The volume \\(V\\) cm\\(^3\\) of a balloon is increasing such that the volume at any time \\(t\\) seconds is given by \\(V=\\dfrac{\\pi t^3}{3}-\\dfrac{\\pi t^2}{6}+\\dfrac{1}{2}\\). Find the rate at which the volume is increasing when \\(t=2\\) (write your answer in exact form)",
+          "hint": "Differentiate with respect to t.",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(\\pi t^2-\\dfrac{\\pi t}{3}\\)"
+            },
+            {
+              "explain": "At 2.",
+              "work": "\\(4\\pi-\\dfrac{2\\pi}{3}=\\dfrac{10\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others differentiate incompletely."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rate",
+              "note": "Derivative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "21b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{10\\pi}{3}\\) cm\\(^3\\)/s",
+            "\\(2\\pi+\\dfrac{1}{2}\\) cm\\(^3\\)/s",
+            "\\(\\dfrac{11\\pi}{3}\\) cm\\(^3\\)/s",
+            "\\(4\\pi\\) cm\\(^3\\)/s"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -23308,6 +23308,49 @@
           },
           "answer": "Numerator \\(\\sec x(\\tan x+\\sec x)\\), denominator \\(2\\sec x(\\tan x+\\sec x)\\).",
           "manual": true
+        },
+        {
+          "id": "riverview2022-adv-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Expand and simplify \\((\\operatorname{cosec}A+1)(\\operatorname{cosec}A-1)\\).",
+          "hint": "Difference of two squares.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(\\operatorname{cosec}^2A-1\\)"
+            },
+            {
+              "explain": "Identity.",
+              "work": "\\(\\cot^2A\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong identity."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Expand and simplify",
+              "note": "Pythagorean identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cot^2A\\)",
+            "\\(\\tan^2A\\)",
+            "\\(\\operatorname{cosec}^2A+1\\)",
+            "\\(-\\cot^2A\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -44414,6 +44457,160 @@
             "\\(144^\\circ\\)T"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q15",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A ship sails 150 km from Appleville (A) to Brooktown (B) on a bearing of \\(050^\\circ\\) T. It then sails on a bearing of \\(130^\\circ\\) T to Cook (C) which is 300 km from Brooktown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 265\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"165.0\" x2=\"185.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"285.0\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"70.0\" y2=\"106.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"70.0,101.0 72.8,108.0 67.2,108.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"70.0\" y2=\"217.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"70.0,223.0 67.2,216.0 72.8,216.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"108.4\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"114.0,165.0 107.0,167.8 107.0,162.2\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"31.6\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"26.0,165.0 33.0,162.2 33.0,167.8\" fill=\"#1e293b\"/><text x=\"56.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"56.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"185.0\" y1=\"65.0\" x2=\"185.0\" y2=\"6.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"185.0,1.0 187.8,8.0 182.2,8.0\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"185.0\" y2=\"117.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"185.0,123.0 182.2,116.0 187.8,116.0\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"223.4\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"229.0,65.0 222.0,67.8 222.0,62.2\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"146.6\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"141.0,65.0 148.0,62.2 148.0,67.8\" fill=\"#1e293b\"/><text x=\"172.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"171.0\" y=\"7.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"285.0\" y1=\"195.0\" x2=\"285.0\" y2=\"136.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,131.0 287.8,138.0 282.2,138.0\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"285.0\" y2=\"247.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,253.0 282.2,246.0 287.8,246.0\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"323.4\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"329.0,195.0 322.0,197.8 322.0,192.2\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"246.6\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"241.0,195.0 248.0,192.2 248.0,197.8\" fill=\"#1e293b\"/><text x=\"273.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"271.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "riverview2022-adv-q15i",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Label the diagram above showing all the essential features",
+              "hint": "Mark distances and the angle at B.",
+              "steps": [
+                {
+                  "explain": "Distances.",
+                  "work": "\\(AB=150,\\ BC=300\\)"
+                },
+                {
+                  "explain": "Angle at B.",
+                  "work": "\\(230^\\circ-130^\\circ=100^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 265\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"165.0\" x2=\"185.0\" y2=\"65.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"285.0\" y2=\"195.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"285.0\" y2=\"195.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><polyline points=\"170.2,83.9 171.1,84.5 172.0,85.1 172.9,85.7 173.8,86.2 174.7,86.7 175.7,87.1 176.7,87.5 177.7,87.9 178.7,88.2 179.7,88.4 180.8,88.6 181.8,88.8 182.9,88.9 183.9,89.0 185.0,89.0 186.1,89.0 187.1,88.9 188.2,88.8 189.2,88.6 190.3,88.4 191.3,88.2 192.3,87.9 193.3,87.5 194.3,87.1 195.3,86.7 196.2,86.2 197.1,85.7 198.0,85.1 198.9,84.5 199.8,83.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100°</text><text x=\"105.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150 km</text><text x=\"262.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300 km</text><line x1=\"70.0\" y1=\"165.0\" x2=\"70.0\" y2=\"106.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"70.0,101.0 72.8,108.0 67.2,108.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"70.0\" y2=\"217.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"70.0,223.0 67.2,216.0 72.8,216.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"108.4\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"114.0,165.0 107.0,167.8 107.0,162.2\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"31.6\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"26.0,165.0 33.0,162.2 33.0,167.8\" fill=\"#1e293b\"/><text x=\"56.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"56.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"185.0\" y1=\"65.0\" x2=\"185.0\" y2=\"6.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"185.0,1.0 187.8,8.0 182.2,8.0\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"185.0\" y2=\"117.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"185.0,123.0 182.2,116.0 187.8,116.0\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"223.4\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"229.0,65.0 222.0,67.8 222.0,62.2\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"146.6\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"141.0,65.0 148.0,62.2 148.0,67.8\" fill=\"#1e293b\"/><text x=\"172.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"171.0\" y=\"7.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"285.0\" y1=\"195.0\" x2=\"285.0\" y2=\"136.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,131.0 287.8,138.0 282.2,138.0\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"285.0\" y2=\"247.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,253.0 282.2,246.0 287.8,246.0\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"323.4\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"329.0,195.0 322.0,197.8 322.0,192.2\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"246.6\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"241.0,195.0 248.0,192.2 248.0,197.8\" fill=\"#1e293b\"/><text x=\"273.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"271.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "essential features",
+                  "note": "Sides and angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "15i",
+                "origin": "teacher"
+              },
+              "answer": "AB = 150 km, BC = 300 km, angle ABC = \\(100^\\circ\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2022-adv-q15a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the distance from Appleville (A) to Cook (C) (Give your answer correct to two decimal places)",
+              "hint": "Cosine rule with the angle at B.",
+              "steps": [
+                {
+                  "explain": "Cosine rule.",
+                  "work": "\\(AC^2=150^2+300^2-2(150)(300)\\cos100^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 265\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"165.0\" x2=\"185.0\" y2=\"65.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"285.0\" y2=\"195.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"285.0\" y2=\"195.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><polyline points=\"170.2,83.9 171.1,84.5 172.0,85.1 172.9,85.7 173.8,86.2 174.7,86.7 175.7,87.1 176.7,87.5 177.7,87.9 178.7,88.2 179.7,88.4 180.8,88.6 181.8,88.8 182.9,88.9 183.9,89.0 185.0,89.0 186.1,89.0 187.1,88.9 188.2,88.8 189.2,88.6 190.3,88.4 191.3,88.2 192.3,87.9 193.3,87.5 194.3,87.1 195.3,86.7 196.2,86.2 197.1,85.7 198.0,85.1 198.9,84.5 199.8,83.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100°</text><text x=\"105.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150 km</text><text x=\"262.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300 km</text><line x1=\"70.0\" y1=\"165.0\" x2=\"70.0\" y2=\"106.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"70.0,101.0 72.8,108.0 67.2,108.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"70.0\" y2=\"217.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"70.0,223.0 67.2,216.0 72.8,216.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"108.4\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"114.0,165.0 107.0,167.8 107.0,162.2\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"165.0\" x2=\"31.6\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"26.0,165.0 33.0,162.2 33.0,167.8\" fill=\"#1e293b\"/><text x=\"56.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"56.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"185.0\" y1=\"65.0\" x2=\"185.0\" y2=\"6.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"185.0,1.0 187.8,8.0 182.2,8.0\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"185.0\" y2=\"117.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"185.0,123.0 182.2,116.0 187.8,116.0\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"223.4\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"229.0,65.0 222.0,67.8 222.0,62.2\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"65.0\" x2=\"146.6\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"141.0,65.0 148.0,62.2 148.0,67.8\" fill=\"#1e293b\"/><text x=\"172.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"171.0\" y=\"7.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"285.0\" y1=\"195.0\" x2=\"285.0\" y2=\"136.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,131.0 287.8,138.0 282.2,138.0\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"285.0\" y2=\"247.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,253.0 282.2,246.0 287.8,246.0\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"323.4\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"329.0,195.0 322.0,197.8 322.0,192.2\" fill=\"#1e293b\"/><line x1=\"285.0\" y1=\"195.0\" x2=\"246.6\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"241.0,195.0 248.0,192.2 248.0,197.8\" fill=\"#1e293b\"/><text x=\"273.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"271.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(AC\\approx357.95\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "335.41 treats the angle as ninety degrees."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance",
+                  "note": "Cosine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "options": [
+                "357.95 km",
+                "335.41 km",
+                "312.86 km",
+                "450.00 km"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q15b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) What is the bearing of Appleville (A) from Cook (C)? (Give your answer to the nearest minute)",
+              "hint": "Find angle C, then use the bearing from C to B.",
+              "steps": [
+                {
+                  "explain": "Sine rule.",
+                  "work": "\\(\\sin C=\\dfrac{150\\sin100^\\circ}{357.95}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(C\\approx24^\\circ22'\\)"
+                },
+                {
+                  "explain": "Bearing from C to B.",
+                  "work": "\\(310^\\circ\\)"
+                },
+                {
+                  "explain": "Turn back towards A.",
+                  "work": "\\(310^\\circ-24^\\circ22'=285^\\circ38'\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "105 is the reverse bearing."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "bearing",
+                  "note": "Measured clockwise from north."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(285^\\circ38'\\)",
+                "\\(334^\\circ22'\\)",
+                "\\(254^\\circ22'\\)",
+                "\\(105^\\circ38'\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          }
         }
       ]
     },

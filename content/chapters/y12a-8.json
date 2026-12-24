@@ -24083,6 +24083,176 @@
             "\\(\\$290\\,570\\).40"
           ],
           "answer": 1
+        },
+        {
+          "id": "riverview2022-adv-q25",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Jason deposits an amount of \\(\\$100\\,000\\) into an account which pays compound interest of 2% per annum, added to the account at the end of each year. Immediately after the interest is added, Jason makes a withdrawal for expenses for the coming year. The first withdrawal is \\$M. Each subsequent withdrawal is 10% greater than the previous one. Let \\$\\(A_n\\) be the amount of money in the account after the \\(n\\)th withdrawal.",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q25a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(A_2=100000(1.02)^2-M(1.02+1.10)\\)",
+              "hint": "Build one year at a time.",
+              "steps": [
+                {
+                  "explain": "First year.",
+                  "work": "\\(A_1=100000(1.02)-M\\)"
+                },
+                {
+                  "explain": "Second year.",
+                  "work": "\\(A_2=1.02A_1-1.1M\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(100000(1.02)^2-M(1.02+1.1)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Recurrence."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_1=100000(1.02)-M\\); \\(A_2=1.02A_1-1.1M\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2022-adv-q25b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show that \\(A_3=100000(1.02)^3-M[(1.02)^2+(1.02)(1.10)+(1.10)^2]\\)",
+              "hint": "Use the previous result.",
+              "steps": [
+                {
+                  "explain": "Third year.",
+                  "work": "\\(A_3=1.02A_2-(1.1)^2M\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Recurrence."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_3=1.02A_2-1.1^2M\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2022-adv-q25c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Hence, write an expression for \\(A_n\\)",
+              "hint": "Follow the pattern of the powers.",
+              "steps": [
+                {
+                  "explain": "The powers of 1.02 fall while those of 1.1 rise.",
+                  "work": "\\(A_n=100000(1.02)^n-M\\sum1.02^{n-1-k}1.1^k\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others break the pattern."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Spot the pattern."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "25c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(100000(1.02)^n-M\\left[1.02^{n-1}+1.02^{n-2}(1.1)+\\ldots+1.1^{n-1}\\right]\\)",
+                "\\(100000(1.02)^n-M\\left[1.02^{n}+1.1^{n}\\right]\\)",
+                "\\(100000(1.02)^n-nM(1.1)^{n}\\)",
+                "\\(100000(1.1)^n-M\\left[1.02^{n-1}+\\ldots+1.02+1\\right]\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q25d",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(d) Show there will be NO money in the account when \\(M=\\dfrac{8000}{\\left(\\dfrac{1.10}{1.02}\\right)^n-1}\\)",
+              "hint": "Sum the series in the bracket.",
+              "steps": [
+                {
+                  "explain": "Geometric series.",
+                  "work": "\\(a=1.02^{n-1},\\ r=\\dfrac{1.1}{1.02}\\)"
+                },
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{1.02^{n}\\left(r^n-1\\right)}{0.08}\\)"
+                },
+                {
+                  "explain": "Set the balance to zero.",
+                  "work": "\\(100000(1.02)^n=M\\dfrac{1.02^n(r^n-1)}{0.08}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(M=\\dfrac{8000}{r^n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "NO money",
+                  "note": "\\(A_n=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "25d",
+                "origin": "teacher"
+              },
+              "answer": "Sum the geometric series with ratio \\(\\dfrac{1.1}{1.02}\\), set \\(A_n=0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },

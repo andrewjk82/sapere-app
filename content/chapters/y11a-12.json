@@ -12720,6 +12720,101 @@
             "\\(\\dfrac{5}{6}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "riverview2022-adv-q14",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "The ratio of boys to girls at Rivendale High School is 3:5. The ratio of boys to girls in South Park High school is 2:3. A student is chosen at random from Rivendale High School and then another student is chosen from South Park High School. Find the probability that:",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q14a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) two boys are chosen.",
+              "hint": "Change ratios into probabilities.",
+              "steps": [
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\dfrac{3}{8}\\times\\dfrac{2}{5}=\\dfrac{3}{20}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use one school only or add."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two boys",
+                  "note": "Independent events."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "14a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{3}{20}\\)",
+                "\\(\\dfrac{2}{5}\\)",
+                "\\(\\dfrac{3}{8}\\)",
+                "\\(\\dfrac{31}{40}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q14b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) at least one girl is chosen.",
+              "hint": "Use the complement of two boys.",
+              "steps": [
+                {
+                  "explain": "Complement.",
+                  "work": "\\(1-\\dfrac{3}{20}=\\dfrac{17}{20}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Three eighths is both girls."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "14b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{17}{20}\\)",
+                "\\(\\dfrac{3}{8}\\)",
+                "\\(\\dfrac{3}{20}\\)",
+                "\\(\\dfrac{5}{8}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },

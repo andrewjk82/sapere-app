@@ -15055,6 +15055,53 @@
             "\\(k=2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q32",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\dfrac{d^2y}{dx^2}+4\\dfrac{dy}{dx}+4y\\), given that \\(y=xe^{-2x}\\).",
+          "hint": "Differentiate twice with the product rule.",
+          "steps": [
+            {
+              "explain": "First derivative.",
+              "work": "\\((1-2x)e^{-2x}\\)"
+            },
+            {
+              "explain": "Second derivative.",
+              "work": "\\((4x-4)e^{-2x}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(e^{-2x}(4x-4+4-8x+4x)=0\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "All terms cancel."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that",
+              "note": "Product rule twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          },
+          "options": [
+            "0",
+            "\\(e^{-2x}\\)",
+            "\\(-4e^{-2x}\\)",
+            "\\(8xe^{-2x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -19777,6 +19824,49 @@
             "\\(e^{12}+9\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(\\displaystyle\\int_0^1e^{3x}\\,dx\\)",
+          "hint": "Divide by the coefficient of x.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{3}e^{3x}\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(\\dfrac{e^3-1}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets the third."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\int_0^1e^{3x}",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1-e^3\\)",
+            "\\(e^3-1\\)",
+            "\\(\\dfrac{e^3-1}{3}\\)",
+            "\\(\\dfrac{1-e^3}{3}\\)"
+          ],
+          "answer": 2
         }
       ]
     },

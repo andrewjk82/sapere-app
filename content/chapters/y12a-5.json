@@ -9287,6 +9287,49 @@
             "\\(\\dfrac{-1}{3-x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(y=\\log_ax\\), then \\(\\dfrac{dy}{dx}=\\)",
+          "hint": "Change to base e first.",
+          "steps": [
+            {
+              "explain": "Change of base.",
+              "work": "\\(y=\\dfrac{\\ln x}{\\ln a}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{1}{x\\ln a}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first is only for base e."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\log_ax",
+              "note": "Change of base."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{x}\\)",
+            "\\(\\dfrac{1}{x\\log_ea}\\)",
+            "\\(\\dfrac{1}{a}\\)",
+            "\\(\\dfrac{1}{\\log_ex}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -18858,6 +18901,112 @@
             "\\(\\dfrac{x^2}{2}-\\dfrac{1}{x^2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A psychologist proposes that the ability of a child to memorise during the first five years can be modelled by the function \\(f(x)=1+x\\log_ex\\), \\(0<x\\le5\\) (i.e the ability to memorise at age \\(x\\) years is \\(f(x)\\))",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q31a",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(a) During which month is the ability at a minimum in the first five years",
+              "hint": "Find the stationary point, then change years to months.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(\\ln x+1=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=\\dfrac{1}{e}\\approx0.368\\ \\text{years}\\)"
+                },
+                {
+                  "explain": "Months.",
+                  "work": "\\(0.368\\times12\\approx4.4\\)"
+                },
+                {
+                  "explain": "4.4 months lies in the fifth month.",
+                  "work": "\\(\\text{5th}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The fourth month ends at 4.0."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "month",
+                  "note": "Convert years to months."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "5th month",
+                "4th month",
+                "13th month",
+                "37th month"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q31b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) When is it a maximum during this period. Give a reason for your answer.",
+              "hint": "Check the end of the interval.",
+              "steps": [
+                {
+                  "explain": "Increasing after the minimum.",
+                  "work": "\\(f'(x)>0\\ \\text{for}\\ x>\\dfrac{1}{e}\\)"
+                },
+                {
+                  "explain": "Compare ends.",
+                  "work": "\\(f(x)\\to1,\\ f(5)\\approx9.05\\)"
+                },
+                {
+                  "explain": "Maximum at five years.",
+                  "work": "\\(x=5\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum",
+                  "note": "End point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "answer": "At \\(x=5\\) (end point): \\(f(5)\\approx9.05\\), and \\(f\\) is increasing for \\(x>\\dfrac{1}{e}\\) while \\(f(x)\\to1\\) as \\(x\\to0^+\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21659,6 +21808,49 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2022-adv-q17a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "(a) Evaluate \\(\\displaystyle\\int_2^3\\dfrac{x}{x^2-1}\\,dx\\). (Write your answer as an exact value)",
+          "hint": "The top is half the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\ln(x^2-1)\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(\\dfrac{1}{2}(\\ln8-\\ln3)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Log integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "17a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{8}{3}\\)",
+            "\\(\\ln\\dfrac{8}{3}\\)",
+            "\\(2\\ln\\dfrac{8}{3}\\)",
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

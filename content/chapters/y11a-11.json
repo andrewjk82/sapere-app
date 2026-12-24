@@ -12957,6 +12957,115 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2022-adv-q22",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The diagram is a circle centre O and radius 15 cm. The triangle AOB is an equilateral triangle. AB is a chord of the circle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 230\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"200\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"152.5,37.7 149.7,39.4 146.9,41.2 144.2,43.1 141.5,45.1 138.9,47.2 136.4,49.4 134.0,51.7 131.7,54.0 129.4,56.4 127.2,58.9 125.1,61.5 123.1,64.2 121.2,66.9 119.4,69.7 117.7,72.5 116.1,75.4 114.6,78.4 113.2,81.4 111.9,84.4 110.7,87.5 109.6,90.6 108.7,93.8 107.8,97.0 107.1,100.2 106.4,103.5 105.9,106.8 105.5,110.1 105.2,113.4 105.1,116.7 105.0,120.0\" fill=\"#94a3b8\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"120.0\" x2=\"105.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"120.0\" x2=\"152.5\" y2=\"37.7\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"214.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"91.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"144.5\" y=\"29.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"194.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15 cm</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "riverview2022-adv-q22a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) State in radians the size of angle AOB.",
+              "hint": "Each angle of an equilateral triangle.",
+              "steps": [
+                {
+                  "explain": "Sixty degrees in radians.",
+                  "work": "\\(\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "60 is in degrees."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "radians",
+                  "note": "Not degrees."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{6}\\)",
+                "\\(\\dfrac{2\\pi}{3}\\)",
+                "\\(60\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Calculate the area of the shaded region. (Write your answer as an exact value)",
+              "hint": "Sector minus triangle.",
+              "steps": [
+                {
+                  "explain": "Sector.",
+                  "work": "\\(\\dfrac{1}{2}(225)\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Triangle (blue).",
+                  "work": "\\(\\dfrac{1}{2}(225)\\sin\\dfrac{\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 230\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"200\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"152.5,37.7 149.7,39.4 146.9,41.2 144.2,43.1 141.5,45.1 138.9,47.2 136.4,49.4 134.0,51.7 131.7,54.0 129.4,56.4 127.2,58.9 125.1,61.5 123.1,64.2 121.2,66.9 119.4,69.7 117.7,72.5 116.1,75.4 114.6,78.4 113.2,81.4 111.9,84.4 110.7,87.5 109.6,90.6 108.7,93.8 107.8,97.0 107.1,100.2 106.4,103.5 105.9,106.8 105.5,110.1 105.2,113.4 105.1,116.7 105.0,120.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><polygon points=\"200.0,120.0 105.0,120.0 152.5,37.7\" fill=\"#bfdbfe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"189.0,100.9 188.3,101.3 187.7,101.8 187.1,102.2 186.5,102.7 185.9,103.1 185.3,103.7 184.7,104.2 184.2,104.7 183.7,105.3 183.1,105.9 182.7,106.5 182.2,107.1 181.8,107.7 181.3,108.3 180.9,109.0 180.6,109.7 180.2,110.4 179.9,111.1 179.6,111.8 179.3,112.5 179.1,113.2 178.9,113.9 178.7,114.7 178.5,115.4 178.3,116.2 178.2,116.9 178.1,117.7 178.1,118.5 178.0,119.2 178.0,120.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"120.0\" x2=\"105.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"120.0\" x2=\"152.5\" y2=\"37.7\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"120.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"214.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"91.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"144.5\" y=\"29.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"194.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15 cm</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\dfrac{75\\pi}{2}-\\dfrac{225\\sqrt3}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others miss a half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "shaded region",
+                  "note": "Segment."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{75\\pi}{2}-\\dfrac{225\\sqrt3}{4}\\)",
+                "\\(\\dfrac{75\\pi}{2}-\\dfrac{225\\sqrt3}{2}\\)",
+                "\\(75\\pi-\\dfrac{225\\sqrt3}{4}\\)",
+                "\\(\\dfrac{75\\pi}{2}-\\dfrac{225}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13924,6 +14033,49 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2022-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Compared with the graph of \\(y=\\cos x\\), the graph of \\(y=\\cos\\dfrac{x}{2}\\) has:",
+          "hint": "Compare the number multiplying x.",
+          "steps": [
+            {
+              "explain": "Amplitude is still one.",
+              "work": "\\(a=1\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(2\\pi\\div\\dfrac{1}{2}=4\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Only the period changes."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Compared with",
+              "note": "Amplitude and period."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "half the amplitude but the same period",
+            "the same amplitude and half the same period",
+            "double the amplitude and the same period",
+            "the same amplitude and double the period"
+          ],
+          "answer": 3
         }
       ]
     }

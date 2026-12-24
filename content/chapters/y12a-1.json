@@ -35526,6 +35526,53 @@
             "\\(\\$37\\,500\\).00"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the sum of the series \\(8+14+20+26+\\ldots+152\\).",
+          "hint": "Find the number of terms.",
+          "steps": [
+            {
+              "explain": "Common difference.",
+              "work": "\\(d=6\\)"
+            },
+            {
+              "explain": "Terms.",
+              "work": "\\(8+6(n-1)=152\\Rightarrow n=25\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(\\dfrac{25}{2}(8+152)=2000\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong number of terms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum of the series",
+              "note": "Arithmetic."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "2000",
+            "1920",
+            "2080",
+            "4000"
+          ],
+          "answer": 0
         }
       ]
     },

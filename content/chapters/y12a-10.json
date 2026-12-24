@@ -13735,6 +13735,216 @@
             "number": "28",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2022-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A uniform continuous random variable with probability density function is shown below. \\(f(x)=ax^2\\) for \\(0\\le x\\le6\\), and \\(f(x)=0\\) otherwise.",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q23a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the value of \\(a\\).",
+              "hint": "Total area is one.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(a\\left[\\dfrac{x^3}{3}\\right]_0^6=72a\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(a=\\dfrac{1}{72}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others integrate wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of",
+                  "note": "Area one."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{72}\\)",
+                "\\(\\dfrac{1}{36}\\)",
+                "\\(\\dfrac{1}{216}\\)",
+                "\\(72\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q23b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find \\(P(3\\le X\\le5)\\)",
+              "hint": "Integrate between 3 and 5.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{x^3}{216}\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(\\dfrac{125-27}{216}=\\dfrac{49}{108}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second forgets the lower limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Integrate the density."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{49}{108}\\)",
+                "\\(\\dfrac{125}{216}\\)",
+                "\\(\\dfrac{2}{9}\\)",
+                "\\(\\dfrac{49}{72}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A continuous probability distribution is given by \\(f(x)=\\dfrac{3x^2}{279}\\) defined in the domain \\([4,7]\\)",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q27a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the cumulative distribution function.",
+              "hint": "Integrate from the lower end.",
+              "steps": [
+                {
+                  "explain": "Integrate from 4.",
+                  "work": "\\(\\int_4^x\\dfrac{3t^2}{279}dt\\)"
+                },
+                {
+                  "explain": "Result.",
+                  "work": "\\(\\dfrac{x^3-64}{279}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "F must be zero at 4."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cumulative",
+                  "note": "Start at 4."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(F(x)=\\dfrac{x^3-64}{279}\\)",
+                "\\(F(x)=\\dfrac{x^3}{279}\\)",
+                "\\(F(x)=\\dfrac{x^3-64}{93}\\)",
+                "\\(F(x)=\\dfrac{6x}{279}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the median of the continuous probability distribution.",
+              "hint": "Set F equal to a half.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\dfrac{x^3-64}{279}=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x^3=203.5\\)"
+                },
+                {
+                  "explain": "Cube root.",
+                  "work": "\\(x\\approx5.88\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "5.50 is only the middle of the domain."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "median",
+                  "note": "\\(F(x)\\) equals a half."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "5.88",
+                "5.50",
+                "5.19",
+                "6.53"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17084,6 +17294,101 @@
             "\\(z_1=-2,\\ z_2=3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q30",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "A class of students sat a test worth 30 marks. The marks were normally distributed. The mean was 18 and the standard deviation was 1.6.",
+          "parts": [
+            {
+              "id": "riverview2022-adv-q30a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Calculate Julie’s z-score if her mark was 22.",
+              "hint": "Subtract the mean, divide by the standard deviation.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(\\dfrac{22-18}{1.6}=2.5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "4 is only the difference."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "z-score",
+                  "note": "Standardise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "2.5",
+                "−2.5",
+                "4",
+                "6.4"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2022-adv-q30b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) If Dan’s z-score was 1.25, calculate his actual mark.",
+              "hint": "Reverse the formula.",
+              "steps": [
+                {
+                  "explain": "Reverse.",
+                  "work": "\\(18+1.25\\times1.6=20\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "19.25 forgets to multiply."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "actual mark",
+                  "note": "\\(x=\\mu+z\\sigma\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "20",
+                "19.25",
+                "16",
+                "22"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22035,6 +22340,49 @@
             "154.5"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2022-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A set of data is normally distributed with a mean of 8.6 and a standard deviation of 0.7. The percentage of scores that lie between 8.6 and 9.3 is",
+          "hint": "Count standard deviations from the mean.",
+          "steps": [
+            {
+              "explain": "9.3 is one standard deviation above.",
+              "work": "\\(8.6+0.7=9.3\\)"
+            },
+            {
+              "explain": "Half of 68 per cent.",
+              "work": "\\(34\\%\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "68 per cent is both sides."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "between",
+              "note": "One side of the mean."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "17.5%",
+            "34%",
+            "68%",
+            "95%"
+          ],
+          "answer": 1
         }
       ]
     },

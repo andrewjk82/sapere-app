@@ -18735,6 +18735,49 @@
             "\\(x\\in[1,2]\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "riverview2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The domain of \\(y=\\log_e(x+2)\\) is:",
+          "hint": "The inside of a log must be positive.",
+          "steps": [
+            {
+              "explain": "Inside positive.",
+              "work": "\\(x+2>0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x>-2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others shift the boundary."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Argument of log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x>0\\)",
+            "\\(x>1\\)",
+            "\\(x>-3\\)",
+            "\\(x>-2\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -30992,6 +31035,47 @@
             "number": "15",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2022-adv-q24",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The circle \\(x^2+6x+y^2-4y-3=0\\) is reflected in the \\(x\\)-axis. Sketch on the next page the reflected circle, showing the coordinates of the centre and the radius.",
+          "hint": "Complete the square first.",
+          "steps": [
+            {
+              "explain": "Complete the squares.",
+              "work": "\\((x+3)^2+(y-2)^2=16\\)"
+            },
+            {
+              "explain": "Reflect the centre.",
+              "work": "\\((-3,2)\\to(-3,-2)\\)"
+            },
+            {
+              "explain": "Sketch.",
+              "work": "\\(r=4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 232\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"222.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"222.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"222.0\" x2=\"72.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"222.0\" x2=\"88.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"222.0\" x2=\"104.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"222.0\" x2=\"120.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"222.0\" x2=\"136.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"222.0\" x2=\"152.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"168.0\" y1=\"222.0\" x2=\"168.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"222.0\" x2=\"184.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"222.0\" x2=\"200.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"222.0\" x2=\"216.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"222.0\" x2=\"232.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"248.0\" y1=\"222.0\" x2=\"248.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"222.0\" x2=\"264.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"222.0\" x2=\"280.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"222.0\" x2=\"296.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"312.0\" y1=\"222.0\" x2=\"312.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"222.0\" x2=\"312.0\" y2=\"222.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"206.0\" x2=\"312.0\" y2=\"206.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"312.0\" y2=\"190.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"174.0\" x2=\"312.0\" y2=\"174.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"158.0\" x2=\"312.0\" y2=\"158.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"142.0\" x2=\"312.0\" y2=\"142.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"126.0\" x2=\"312.0\" y2=\"126.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"312.0\" y2=\"110.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"94.0\" x2=\"312.0\" y2=\"94.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"78.0\" x2=\"312.0\" y2=\"78.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"62.0\" x2=\"312.0\" y2=\"62.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"46.0\" x2=\"312.0\" y2=\"46.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"312.0\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"14.0\" x2=\"312.0\" y2=\"14.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"33.6\" y1=\"110.0\" x2=\"312.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"318.4,110.0 310.4,113.2 310.4,106.8\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"228.4\" x2=\"200.0\" y2=\"12.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"200.0,6.0 203.2,14.0 196.8,14.0\" fill=\"#1e293b\"/><text x=\"326.4\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"188.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"152\" cy=\"142\" r=\"64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"152.0\" cy=\"142.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"152.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −2)</text><line x1=\"152.0\" y1=\"142.0\" x2=\"216.0\" y2=\"142.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"184.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reflected",
+              "note": "Change the sign of the y-coordinate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Saint Ignatius College Riverview 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "answer": "Centre \\((-3,-2)\\), radius 4.",
+          "manual": true
         }
       ]
     },
