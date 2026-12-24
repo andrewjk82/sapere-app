@@ -15275,6 +15275,49 @@
             "Undefined"
           ],
           "answer": 2
+        },
+        {
+          "id": "knox2022-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(f'(\\pi)\\) given that \\(f(x)=\\dfrac{x^2}{\\cos x}\\).",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(\\dfrac{2x\\cos x+x^2\\sin x}{\\cos^2x}\\)"
+            },
+            {
+              "explain": "At pi.",
+              "work": "\\(\\dfrac{-2\\pi+0}{1}=-2\\pi\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong value of \\(\\cos\\pi\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Differentiate first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\pi\\)",
+            "\\(2\\pi\\)",
+            "\\(-\\pi^2\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -19792,6 +19835,149 @@
             "1.26 m"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "On a given day, the height of the water in a river is modelled by the function \\(h(t)=5+3\\sin\\left(\\dfrac{\\pi t}{4}\\right)\\), where \\(h\\) is the height of the water, in metres, and \\(t\\) is the time, in hours, after 12 am.",
+          "parts": [
+            {
+              "id": "knox2022-adv-q24a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) What is the height of the water at 12 am?",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(h(0)=5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "8 and 2 are the extremes."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at 12 am",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "options": [
+                "5 m",
+                "8 m",
+                "2 m",
+                "3 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-adv-q24b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Sketch the graph of \\(h(t)=5+3\\sin\\left(\\dfrac{\\pi t}{4}\\right)\\) in the domain \\([0,24]\\).",
+              "hint": "Find the period.",
+              "steps": [
+                {
+                  "explain": "Features.",
+                  "work": "\\(\\text{period }8,\\ 2\\le h\\le8\\)"
+                },
+                {
+                  "explain": "Sketch.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 225\" width=\"100%\" height=\"auto\" style=\"max-width:490px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"200.0\" x2=\"454.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"461.0,200.0 453.0,203.2 453.0,196.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"210.0\" x2=\"45.0\" y2=\"22.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,16.0 48.2,24.0 41.8,24.0\" fill=\"#1e293b\"/><text x=\"469.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"45.0,100.0 46.3,96.2 47.6,92.5 48.8,88.8 50.1,85.1 51.4,81.5 52.7,77.9 54.0,74.5 55.2,71.1 56.5,67.9 57.8,64.7 59.1,61.8 60.4,58.9 61.6,56.3 62.9,53.8 64.2,51.5 65.5,49.3 66.8,47.4 68.0,45.7 69.3,44.2 70.6,42.9 71.9,41.9 73.2,41.1 74.4,40.5 75.7,40.1 77.0,40.0 78.3,40.1 79.6,40.5 80.8,41.1 82.1,41.9 83.4,42.9 84.7,44.2 86.0,45.7 87.2,47.4 88.5,49.3 89.8,51.5 91.1,53.8 92.4,56.3 93.6,58.9 94.9,61.8 96.2,64.7 97.5,67.9 98.8,71.1 100.0,74.5 101.3,77.9 102.6,81.5 103.9,85.1 105.2,88.8 106.4,92.5 107.7,96.2 109.0,100.0 110.3,103.8 111.6,107.5 112.8,111.2 114.1,114.9 115.4,118.5 116.7,122.1 118.0,125.5 119.2,128.9 120.5,132.1 121.8,135.3 123.1,138.2 124.4,141.1 125.6,143.7 126.9,146.2 128.2,148.5 129.5,150.7 130.8,152.6 132.0,154.3 133.3,155.8 134.6,157.1 135.9,158.1 137.2,158.9 138.4,159.5 139.7,159.9 141.0,160.0 142.3,159.9 143.6,159.5 144.8,158.9 146.1,158.1 147.4,157.1 148.7,155.8 150.0,154.3 151.2,152.6 152.5,150.7 153.8,148.5 155.1,146.2 156.4,143.7 157.6,141.1 158.9,138.2 160.2,135.3 161.5,132.1 162.8,128.9 164.0,125.5 165.3,122.1 166.6,118.5 167.9,114.9 169.2,111.2 170.4,107.5 171.7,103.8 173.0,100.0 174.3,96.2 175.6,92.5 176.8,88.8 178.1,85.1 179.4,81.5 180.7,77.9 182.0,74.5 183.2,71.1 184.5,67.9 185.8,64.7 187.1,61.8 188.4,58.9 189.6,56.3 190.9,53.8 192.2,51.5 193.5,49.3 194.8,47.4 196.0,45.7 197.3,44.2 198.6,42.9 199.9,41.9 201.2,41.1 202.4,40.5 203.7,40.1 205.0,40.0 206.3,40.1 207.6,40.5 208.8,41.1 210.1,41.9 211.4,42.9 212.7,44.2 214.0,45.7 215.2,47.4 216.5,49.3 217.8,51.5 219.1,53.8 220.4,56.3 221.6,58.9 222.9,61.8 224.2,64.7 225.5,67.9 226.8,71.1 228.0,74.5 229.3,77.9 230.6,81.5 231.9,85.1 233.2,88.8 234.4,92.5 235.7,96.2 237.0,100.0 238.3,103.8 239.6,107.5 240.8,111.2 242.1,114.9 243.4,118.5 244.7,122.1 246.0,125.5 247.2,128.9 248.5,132.1 249.8,135.3 251.1,138.2 252.4,141.1 253.6,143.7 254.9,146.2 256.2,148.5 257.5,150.7 258.8,152.6 260.0,154.3 261.3,155.8 262.6,157.1 263.9,158.1 265.2,158.9 266.4,159.5 267.7,159.9 269.0,160.0 270.3,159.9 271.6,159.5 272.8,158.9 274.1,158.1 275.4,157.1 276.7,155.8 278.0,154.3 279.2,152.6 280.5,150.7 281.8,148.5 283.1,146.2 284.4,143.7 285.6,141.1 286.9,138.2 288.2,135.3 289.5,132.1 290.8,128.9 292.0,125.5 293.3,122.1 294.6,118.5 295.9,114.9 297.2,111.2 298.4,107.5 299.7,103.8 301.0,100.0 302.3,96.2 303.6,92.5 304.8,88.8 306.1,85.1 307.4,81.5 308.7,77.9 310.0,74.5 311.2,71.1 312.5,67.9 313.8,64.7 315.1,61.8 316.4,58.9 317.6,56.3 318.9,53.8 320.2,51.5 321.5,49.3 322.8,47.4 324.0,45.7 325.3,44.2 326.6,42.9 327.9,41.9 329.2,41.1 330.4,40.5 331.7,40.1 333.0,40.0 334.3,40.1 335.6,40.5 336.8,41.1 338.1,41.9 339.4,42.9 340.7,44.2 342.0,45.7 343.2,47.4 344.5,49.3 345.8,51.5 347.1,53.8 348.4,56.3 349.6,58.9 350.9,61.8 352.2,64.7 353.5,67.9 354.8,71.1 356.0,74.5 357.3,77.9 358.6,81.5 359.9,85.1 361.2,88.8 362.4,92.5 363.7,96.2 365.0,100.0 366.3,103.8 367.6,107.5 368.8,111.2 370.1,114.9 371.4,118.5 372.7,122.1 374.0,125.5 375.2,128.9 376.5,132.1 377.8,135.3 379.1,138.2 380.4,141.1 381.6,143.7 382.9,146.2 384.2,148.5 385.5,150.7 386.8,152.6 388.0,154.3 389.3,155.8 390.6,157.1 391.9,158.1 393.2,158.9 394.4,159.5 395.7,159.9 397.0,160.0 398.3,159.9 399.6,159.5 400.8,158.9 402.1,158.1 403.4,157.1 404.7,155.8 406.0,154.3 407.2,152.6 408.5,150.7 409.8,148.5 411.1,146.2 412.4,143.7 413.6,141.1 414.9,138.2 416.2,135.3 417.5,132.1 418.8,128.9 420.0,125.5 421.3,122.1 422.6,118.5 423.9,114.9 425.2,111.2 426.4,107.5 427.7,103.8 429.0,100.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"45.0\" y1=\"160.0\" x2=\"429.0\" y2=\"160.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"30.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"45.0\" y1=\"100.0\" x2=\"429.0\" y2=\"100.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"30.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"45.0\" y1=\"40.0\" x2=\"429.0\" y2=\"40.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"109.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"173.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"237.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"301.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><text x=\"365.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"429.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Three cycles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "answer": "Centre 5, amplitude 3, period 8: three cycles.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-adv-q24c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) A family decides to go on a picnic by the river from 12 pm to 2 pm. It is only safe to swim in the river if the height of the water is less than 4 metres. When is the earliest time the family can swim in the river after 12 pm? Give your answer correct to the nearest minute.",
+              "hint": "Solve \\(h=4\\) just after \\(t=12\\).",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\sin\\dfrac{\\pi t}{4}=-\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "First after 12.",
+                  "work": "\\(\\dfrac{\\pi t}{4}=3\\pi+0.3398\\)"
+                },
+                {
+                  "explain": "Time (red).",
+                  "work": "\\(t=12.43\\Rightarrow12{:}26\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 225\" width=\"100%\" height=\"auto\" style=\"max-width:490px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"200.0\" x2=\"454.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"461.0,200.0 453.0,203.2 453.0,196.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"210.0\" x2=\"45.0\" y2=\"22.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,16.0 48.2,24.0 41.8,24.0\" fill=\"#1e293b\"/><text x=\"469.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"45.0,100.0 46.3,96.2 47.6,92.5 48.8,88.8 50.1,85.1 51.4,81.5 52.7,77.9 54.0,74.5 55.2,71.1 56.5,67.9 57.8,64.7 59.1,61.8 60.4,58.9 61.6,56.3 62.9,53.8 64.2,51.5 65.5,49.3 66.8,47.4 68.0,45.7 69.3,44.2 70.6,42.9 71.9,41.9 73.2,41.1 74.4,40.5 75.7,40.1 77.0,40.0 78.3,40.1 79.6,40.5 80.8,41.1 82.1,41.9 83.4,42.9 84.7,44.2 86.0,45.7 87.2,47.4 88.5,49.3 89.8,51.5 91.1,53.8 92.4,56.3 93.6,58.9 94.9,61.8 96.2,64.7 97.5,67.9 98.8,71.1 100.0,74.5 101.3,77.9 102.6,81.5 103.9,85.1 105.2,88.8 106.4,92.5 107.7,96.2 109.0,100.0 110.3,103.8 111.6,107.5 112.8,111.2 114.1,114.9 115.4,118.5 116.7,122.1 118.0,125.5 119.2,128.9 120.5,132.1 121.8,135.3 123.1,138.2 124.4,141.1 125.6,143.7 126.9,146.2 128.2,148.5 129.5,150.7 130.8,152.6 132.0,154.3 133.3,155.8 134.6,157.1 135.9,158.1 137.2,158.9 138.4,159.5 139.7,159.9 141.0,160.0 142.3,159.9 143.6,159.5 144.8,158.9 146.1,158.1 147.4,157.1 148.7,155.8 150.0,154.3 151.2,152.6 152.5,150.7 153.8,148.5 155.1,146.2 156.4,143.7 157.6,141.1 158.9,138.2 160.2,135.3 161.5,132.1 162.8,128.9 164.0,125.5 165.3,122.1 166.6,118.5 167.9,114.9 169.2,111.2 170.4,107.5 171.7,103.8 173.0,100.0 174.3,96.2 175.6,92.5 176.8,88.8 178.1,85.1 179.4,81.5 180.7,77.9 182.0,74.5 183.2,71.1 184.5,67.9 185.8,64.7 187.1,61.8 188.4,58.9 189.6,56.3 190.9,53.8 192.2,51.5 193.5,49.3 194.8,47.4 196.0,45.7 197.3,44.2 198.6,42.9 199.9,41.9 201.2,41.1 202.4,40.5 203.7,40.1 205.0,40.0 206.3,40.1 207.6,40.5 208.8,41.1 210.1,41.9 211.4,42.9 212.7,44.2 214.0,45.7 215.2,47.4 216.5,49.3 217.8,51.5 219.1,53.8 220.4,56.3 221.6,58.9 222.9,61.8 224.2,64.7 225.5,67.9 226.8,71.1 228.0,74.5 229.3,77.9 230.6,81.5 231.9,85.1 233.2,88.8 234.4,92.5 235.7,96.2 237.0,100.0 238.3,103.8 239.6,107.5 240.8,111.2 242.1,114.9 243.4,118.5 244.7,122.1 246.0,125.5 247.2,128.9 248.5,132.1 249.8,135.3 251.1,138.2 252.4,141.1 253.6,143.7 254.9,146.2 256.2,148.5 257.5,150.7 258.8,152.6 260.0,154.3 261.3,155.8 262.6,157.1 263.9,158.1 265.2,158.9 266.4,159.5 267.7,159.9 269.0,160.0 270.3,159.9 271.6,159.5 272.8,158.9 274.1,158.1 275.4,157.1 276.7,155.8 278.0,154.3 279.2,152.6 280.5,150.7 281.8,148.5 283.1,146.2 284.4,143.7 285.6,141.1 286.9,138.2 288.2,135.3 289.5,132.1 290.8,128.9 292.0,125.5 293.3,122.1 294.6,118.5 295.9,114.9 297.2,111.2 298.4,107.5 299.7,103.8 301.0,100.0 302.3,96.2 303.6,92.5 304.8,88.8 306.1,85.1 307.4,81.5 308.7,77.9 310.0,74.5 311.2,71.1 312.5,67.9 313.8,64.7 315.1,61.8 316.4,58.9 317.6,56.3 318.9,53.8 320.2,51.5 321.5,49.3 322.8,47.4 324.0,45.7 325.3,44.2 326.6,42.9 327.9,41.9 329.2,41.1 330.4,40.5 331.7,40.1 333.0,40.0 334.3,40.1 335.6,40.5 336.8,41.1 338.1,41.9 339.4,42.9 340.7,44.2 342.0,45.7 343.2,47.4 344.5,49.3 345.8,51.5 347.1,53.8 348.4,56.3 349.6,58.9 350.9,61.8 352.2,64.7 353.5,67.9 354.8,71.1 356.0,74.5 357.3,77.9 358.6,81.5 359.9,85.1 361.2,88.8 362.4,92.5 363.7,96.2 365.0,100.0 366.3,103.8 367.6,107.5 368.8,111.2 370.1,114.9 371.4,118.5 372.7,122.1 374.0,125.5 375.2,128.9 376.5,132.1 377.8,135.3 379.1,138.2 380.4,141.1 381.6,143.7 382.9,146.2 384.2,148.5 385.5,150.7 386.8,152.6 388.0,154.3 389.3,155.8 390.6,157.1 391.9,158.1 393.2,158.9 394.4,159.5 395.7,159.9 397.0,160.0 398.3,159.9 399.6,159.5 400.8,158.9 402.1,158.1 403.4,157.1 404.7,155.8 406.0,154.3 407.2,152.6 408.5,150.7 409.8,148.5 411.1,146.2 412.4,143.7 413.6,141.1 414.9,138.2 416.2,135.3 417.5,132.1 418.8,128.9 420.0,125.5 421.3,122.1 422.6,118.5 423.9,114.9 425.2,111.2 426.4,107.5 427.7,103.8 429.0,100.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"45.0\" y1=\"160.0\" x2=\"429.0\" y2=\"160.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"30.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"45.0\" y1=\"100.0\" x2=\"429.0\" y2=\"100.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"30.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"45.0\" y1=\"40.0\" x2=\"429.0\" y2=\"40.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"109.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"173.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"237.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"301.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><text x=\"365.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"429.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24</text><line x1=\"45.0\" y1=\"120.0\" x2=\"429.0\" y2=\"120.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><circle cx=\"243.9\" cy=\"120.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"247.9\" y=\"140.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.43</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others misconvert or pick a later root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "less than 4",
+                  "note": "First crossing."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "24c",
+                "origin": "teacher"
+              },
+              "options": [
+                "12:26 pm",
+                "12:00 pm",
+                "12:43 pm",
+                "1:34 pm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25801,6 +25987,49 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-adv-q18a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\displaystyle\\int_{\\frac{1}{3}}^{\\frac{1}{2}}\\sec^2\\left(\\dfrac{\\pi x}{2}\\right)dx\\).",
+          "hint": "Primitive of sec squared is tan.",
+          "steps": [
+            {
+              "explain": "Primitive.",
+              "work": "\\(\\dfrac{2}{\\pi}\\tan\\dfrac{\\pi x}{2}\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(\\dfrac{2}{\\pi}\\left(\\tan\\dfrac{\\pi}{4}-\\tan\\dfrac{\\pi}{6}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others mishandle the factor or the angles."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Divide by the inner derivative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "18a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{\\pi}\\left(1-\\dfrac{1}{\\sqrt3}\\right)\\)",
+            "\\(\\dfrac{\\pi}{2}\\left(1-\\dfrac{1}{\\sqrt3}\\right)\\)",
+            "\\(1-\\dfrac{1}{\\sqrt3}\\)",
+            "\\(\\dfrac{2}{\\pi}\\left(\\sqrt3-1\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     },

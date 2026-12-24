@@ -25157,6 +25157,176 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-adv-q26",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the function \\(y=\\dfrac{2x}{e^x}\\). It is known that as \\(x\\to\\infty\\), \\(y\\to0\\) and as \\(x\\to-\\infty\\), \\(y\\to-\\infty\\).",
+          "parts": [
+            {
+              "id": "knox2022-adv-q26a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the \\(x\\)- and \\(y\\)-intercepts.",
+              "hint": "Set each variable to zero.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(x=0\\iff y=0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The exponential is never zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intercepts",
+                  "note": "Zero each variable."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Both are at the origin",
+                "\\(x=2\\) and \\(y=0\\)",
+                "\\(x=0\\) and \\(y=2\\)",
+                "There are no intercepts"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find and classify any turning points on \\(y=\\dfrac{2x}{e^x}\\).",
+              "hint": "Product rule.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(2e^{-x}(1-x)=0\\)"
+                },
+                {
+                  "explain": "Sign changes plus to minus.",
+                  "work": "\\(\\left(1,\\dfrac{2}{e}\\right)\\ \\text{max}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are not stationary or misclassify."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "classify",
+                  "note": "Test the sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Maximum at \\(\\left(1,\\dfrac{2}{e}\\right)\\)",
+                "Minimum at \\(\\left(1,\\dfrac{2}{e}\\right)\\)",
+                "Maximum at \\(\\left(2,\\dfrac{4}{e^2}\\right)\\)",
+                "Minimum at \\((0,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-adv-q26c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(c) Show that a point of inflection occurs at \\(\\left(2,\\dfrac{4}{e^2}\\right)\\).",
+              "hint": "Second derivative.",
+              "steps": [
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(2e^{-x}(x-2)\\)"
+                },
+                {
+                  "explain": "Sign change at 2.",
+                  "work": "\\(\\text{inflection}\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(\\dfrac{4}{e^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Check the sign change."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "answer": "\\(y''=2e^{-x}(x-2)\\) changes sign at \\(x=2\\).",
+              "manual": true
+            },
+            {
+              "id": "knox2022-adv-q26d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Sketch the graph of \\(y=\\dfrac{2x}{e^x}\\), labelling all important features.",
+              "hint": "Use (a) to (c).",
+              "steps": [
+                {
+                  "explain": "Sketch.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"120.0\" x2=\"413.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"420.0,120.0 412.0,123.2 412.0,116.8\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"220.0\" x2=\"90.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"90.0,15.0 93.2,23.0 86.8,23.0\" fill=\"#1e293b\"/><text x=\"428.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.0\" y=\"23.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"71.8,211.9 72.9,204.7 74.0,197.7 75.1,191.0 76.2,184.5 77.3,178.2 78.4,172.2 79.5,166.3 80.6,160.7 81.7,155.3 82.7,150.1 83.8,145.1 84.9,140.2 86.0,135.6 87.1,131.1 88.2,126.8 89.3,122.6 90.4,118.6 91.5,114.8 92.6,111.1 93.7,107.6 94.7,104.2 95.8,100.9 96.9,97.8 98.0,94.8 99.1,91.9 100.2,89.2 101.3,86.6 102.4,84.0 103.5,81.6 104.6,79.4 105.7,77.2 106.7,75.1 107.8,73.1 108.9,71.2 110.0,69.4 111.1,67.7 112.2,66.1 113.3,64.5 114.4,63.1 115.5,61.7 116.6,60.4 117.7,59.2 118.7,58.0 119.8,56.9 120.9,55.9 122.0,55.0 123.1,54.1 124.2,53.2 125.3,52.4 126.4,51.7 127.5,51.1 128.6,50.4 129.7,49.9 130.7,49.4 131.8,48.9 132.9,48.5 134.0,48.1 135.1,47.8 136.2,47.5 137.3,47.2 138.4,47.0 139.5,46.8 140.6,46.7 141.7,46.6 142.7,46.5 143.8,46.4 144.9,46.4 146.0,46.4 147.1,46.5 148.2,46.5 149.3,46.6 150.4,46.8 151.5,46.9 152.6,47.1 153.7,47.2 154.7,47.5 155.8,47.7 156.9,47.9 158.0,48.2 159.1,48.5 160.2,48.8 161.3,49.1 162.4,49.4 163.5,49.8 164.6,50.1 165.7,50.5 166.7,50.9 167.8,51.3 168.9,51.7 170.0,52.1 171.1,52.5 172.2,52.9 173.3,53.4 174.4,53.8 175.5,54.3 176.6,54.8 177.7,55.2 178.7,55.7 179.8,56.2 180.9,56.7 182.0,57.2 183.1,57.7 184.2,58.2 185.3,58.7 186.4,59.2 187.5,59.8 188.6,60.3 189.7,60.8 190.7,61.3 191.8,61.9 192.9,62.4 194.0,62.9 195.1,63.5 196.2,64.0 197.3,64.5 198.4,65.1 199.5,65.6 200.6,66.1 201.6,66.7 202.7,67.2 203.8,67.8 204.9,68.3 206.0,68.8 207.1,69.4 208.2,69.9 209.3,70.4 210.4,70.9 211.5,71.5 212.6,72.0 213.6,72.5 214.7,73.0 215.8,73.6 216.9,74.1 218.0,74.6 219.1,75.1 220.2,75.6 221.3,76.1 222.4,76.6 223.5,77.1 224.6,77.6 225.6,78.1 226.7,78.6 227.8,79.1 228.9,79.6 230.0,80.1 231.1,80.6 232.2,81.0 233.3,81.5 234.4,82.0 235.5,82.4 236.6,82.9 237.6,83.4 238.7,83.8 239.8,84.3 240.9,84.7 242.0,85.1 243.1,85.6 244.2,86.0 245.3,86.5 246.4,86.9 247.5,87.3 248.6,87.7 249.6,88.1 250.7,88.6 251.8,89.0 252.9,89.4 254.0,89.8 255.1,90.2 256.2,90.6 257.3,90.9 258.4,91.3 259.5,91.7 260.6,92.1 261.6,92.5 262.7,92.8 263.8,93.2 264.9,93.6 266.0,93.9 267.1,94.3 268.2,94.6 269.3,95.0 270.4,95.3 271.5,95.6 272.6,96.0 273.6,96.3 274.7,96.6 275.8,97.0 276.9,97.3 278.0,97.6 279.1,97.9 280.2,98.2 281.3,98.5 282.4,98.8 283.5,99.1 284.6,99.4 285.6,99.7 286.7,100.0 287.8,100.3 288.9,100.6 290.0,100.8 291.1,101.1 292.2,101.4 293.3,101.7 294.4,101.9 295.5,102.2 296.6,102.4 297.6,102.7 298.7,102.9 299.8,103.2 300.9,103.4 302.0,103.7 303.1,103.9 304.2,104.1 305.3,104.4 306.4,104.6 307.5,104.8 308.6,105.1 309.6,105.3 310.7,105.5 311.8,105.7 312.9,105.9 314.0,106.1 315.1,106.3 316.2,106.5 317.3,106.7 318.4,106.9 319.5,107.1 320.6,107.3 321.6,107.5 322.7,107.7 323.8,107.9 324.9,108.1 326.0,108.3 327.1,108.4 328.2,108.6 329.3,108.8 330.4,108.9 331.5,109.1 332.5,109.3 333.6,109.4 334.7,109.6 335.8,109.8 336.9,109.9 338.0,110.1 339.1,110.2 340.2,110.4 341.3,110.5 342.4,110.7 343.5,110.8 344.5,111.0 345.6,111.1 346.7,111.2 347.8,111.4 348.9,111.5 350.0,111.6 351.1,111.8 352.2,111.9 353.3,112.0 354.4,112.1 355.5,112.3 356.5,112.4 357.6,112.5 358.7,112.6 359.8,112.7 360.9,112.9 362.0,113.0 363.1,113.1 364.2,113.2 365.3,113.3 366.4,113.4 367.5,113.5 368.5,113.6 369.6,113.7 370.7,113.8 371.8,113.9 372.9,114.0 374.0,114.1 375.1,114.2 376.2,114.3 377.3,114.4 378.4,114.5 379.5,114.5 380.5,114.6 381.6,114.7 382.7,114.8 383.8,114.9 384.9,115.0 386.0,115.0 387.1,115.1 388.2,115.2 389.3,115.3 390.4,115.4 391.5,115.4 392.5,115.5 393.6,115.6 394.7,115.7 395.8,115.7 396.9,115.8 398.0,115.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90.0\" cy=\"120.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"64.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0)</text><circle cx=\"145.0\" cy=\"46.4\" r=\"4\" fill=\"#dc2626\"/><text x=\"149.0\" y=\"34.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 2/e)</text><circle cx=\"200.0\" cy=\"65.9\" r=\"4\" fill=\"#dc2626\"/><text x=\"238.0\" y=\"59.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 4/e²)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "important features",
+                  "note": "Label them."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "26d",
+                "origin": "teacher"
+              },
+              "answer": "Through \\((0,0)\\), maximum \\(\\left(1,\\dfrac2e\\right)\\), inflection \\(\\left(2,\\dfrac4{e^2}\\right)\\), asymptote \\(y=0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -37036,6 +37206,156 @@
             "school": "Killara High School",
             "grade": "12",
             "number": "25",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A new whiteboard is being moved into a classroom. The whiteboard must be taken from the entrance, through the school’s corridors and into the classroom. Two of the corridors are perpendicular to each other. The first corridor is 3 metres wide and the second corridor is 4 metres wide, as shown in the diagram. The length of the whiteboard is shown using \\(L\\). The whiteboard makes an angle \\(\\theta\\) to the horizontal on the corner of the corridors such that \\(0^\\circ<\\theta<90^\\circ\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"20.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"200.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"125.0\" x2=\"147.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"52.0\" x2=\"175.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"175.0,20.0 177.4,26.0 172.6,26.0\" fill=\"#1e293b\"/><line x1=\"175.0\" y1=\"52.0\" x2=\"175.0\" y2=\"80.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"175.0,85.0 172.6,79.0 177.4,79.0\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><line x1=\"80.0\" y1=\"140.0\" x2=\"64.8\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"60.0,140.0 66.0,137.6 66.0,142.4\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"140.0\" x2=\"95.2\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,140.0 94.0,142.4 94.0,137.6\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><polyline points=\"118.0,85.0 117.9,83.4 117.7,81.9 117.4,80.3 116.9,78.8 116.3,77.4 115.6,76.0 114.7,74.7 113.8,73.4 112.7,72.3 111.6,71.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"100.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><line x1=\"188.0\" y1=\"48.0\" x2=\"226.4\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"232.0,48.0 225.0,50.8 225.0,45.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">classroom</text><line x1=\"80.0\" y1=\"185.0\" x2=\"80.0\" y2=\"173.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"80.0,168.0 82.8,175.0 77.2,175.0\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">entrance</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "knox2022-adv-q31a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the length of the whiteboard, \\(L\\), is \\(\\dfrac{3}{\\cos\\theta}+\\dfrac{4}{\\sin\\theta}\\).",
+              "hint": "Two right triangles.",
+              "steps": [
+                {
+                  "explain": "Part across the first corridor (red line).",
+                  "work": "\\(\\dfrac{3}{\\cos\\theta}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"20.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"200.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"125.0\" x2=\"147.0\" y2=\"20.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"52.0\" x2=\"175.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"175.0,20.0 177.4,26.0 172.6,26.0\" fill=\"#1e293b\"/><line x1=\"175.0\" y1=\"52.0\" x2=\"175.0\" y2=\"80.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"175.0,85.0 172.6,79.0 177.4,79.0\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><line x1=\"80.0\" y1=\"140.0\" x2=\"64.8\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"60.0,140.0 66.0,137.6 66.0,142.4\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"140.0\" x2=\"95.2\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,140.0 94.0,142.4 94.0,137.6\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><polyline points=\"118.0,85.0 117.9,83.4 117.7,81.9 117.4,80.3 116.9,78.8 116.3,77.4 115.6,76.0 114.7,74.7 113.8,73.4 112.7,72.3 111.6,71.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"100.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><line x1=\"188.0\" y1=\"48.0\" x2=\"226.4\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"232.0,48.0 225.0,50.8 225.0,45.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">classroom</text><line x1=\"80.0\" y1=\"185.0\" x2=\"80.0\" y2=\"173.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"80.0,168.0 82.8,175.0 77.2,175.0\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">entrance</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Part across the second.",
+                  "work": "\\(\\dfrac{4}{\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(L\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Split at the corner."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "Split L at the inside corner.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Find the value of \\(\\theta\\) that minimises the function of \\(L\\).",
+              "hint": "Differentiate and set to zero.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(\\dfrac{3\\sin\\theta}{\\cos^2\\theta}-\\dfrac{4\\cos\\theta}{\\sin^2\\theta}=0\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\tan^3\\theta=\\dfrac{4}{3}\\)"
+                },
+                {
+                  "explain": "Angle, and the derivative goes negative to positive.",
+                  "work": "\\(47.7^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The other angle comes from \\(\\tan\\theta=\\dfrac{4}{3}\\) without the cube."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimises",
+                  "note": "L' = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\theta\\approx47.7^\\circ\\)",
+                "\\(\\theta\\approx53.1^\\circ\\)",
+                "\\(\\theta=45^\\circ\\)",
+                "\\(\\theta\\approx36.9^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-adv-q31c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Hence, deduce the longest possible length of the whiteboard that can be carried around the corner. Justify your answer.",
+              "hint": "The tightest position limits the length.",
+              "steps": [
+                {
+                  "explain": "The smallest L over all angles is the limit.",
+                  "work": "\\(L(47.7^\\circ)\\approx9.87\\ \\text{m}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"20.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"200.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"125.0\" x2=\"147.0\" y2=\"20.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"52.0\" x2=\"175.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"175.0,20.0 177.4,26.0 172.6,26.0\" fill=\"#1e293b\"/><line x1=\"175.0\" y1=\"52.0\" x2=\"175.0\" y2=\"80.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"175.0,85.0 172.6,79.0 177.4,79.0\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><line x1=\"80.0\" y1=\"140.0\" x2=\"64.8\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"60.0,140.0 66.0,137.6 66.0,142.4\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"140.0\" x2=\"95.2\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,140.0 94.0,142.4 94.0,137.6\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><polyline points=\"118.0,85.0 117.9,83.4 117.7,81.9 117.4,80.3 116.9,78.8 116.3,77.4 115.6,76.0 114.7,74.7 113.8,73.4 112.7,72.3 111.6,71.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"100.0\" y=\"65.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><line x1=\"188.0\" y1=\"48.0\" x2=\"226.4\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"232.0,48.0 225.0,50.8 225.0,45.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">classroom</text><line x1=\"80.0\" y1=\"185.0\" x2=\"80.0\" y2=\"173.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"80.0,168.0 82.8,175.0 77.2,175.0\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">entrance</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A longer board would jam at that angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "longest possible",
+                  "note": "Minimum of L."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "About 9.87 m, the minimum value of L",
+                "About 7.00 m, the sum of the widths",
+                "About 9.90 m or more, since L has no minimum",
+                "About 5.00 m, the diagonal of the widths"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "31",
             "origin": "teacher"
           }
         }

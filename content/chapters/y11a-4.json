@@ -6398,6 +6398,49 @@
             "\\(x-1\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "knox2022-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(|2x-3|=6\\)",
+          "hint": "Two cases.",
+          "steps": [
+            {
+              "explain": "Positive case.",
+              "work": "\\(2x-3=6\\Rightarrow x=\\dfrac{9}{2}\\)"
+            },
+            {
+              "explain": "Negative case.",
+              "work": "\\(2x-3=-6\\Rightarrow x=-\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose or mis-sign a case."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Plus and minus."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{9}{2}\\) or \\(x=-\\dfrac{3}{2}\\)",
+            "\\(x=\\dfrac{9}{2}\\) only",
+            "\\(x=\\dfrac{3}{2}\\) or \\(x=-\\dfrac{9}{2}\\)",
+            "\\(x=\\dfrac{9}{2}\\) or \\(x=\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

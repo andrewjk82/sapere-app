@@ -18123,6 +18123,151 @@
             "\\(x\\le\\dfrac{3}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows a curve. Which type of relationship best describes the curve?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"48.0\" y1=\"110.0\" x2=\"265.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"272.0,110.0 264.0,113.2 264.0,106.8\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"174.0\" x2=\"160.0\" y2=\"32.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"160.0,26.0 163.2,34.0 156.8,34.0\" fill=\"#1e293b\"/><text x=\"280.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"148.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"224.0,110.0 223.8,107.8 223.2,105.6 222.2,103.5 220.9,101.3 219.1,99.3 217.0,97.3 214.6,95.4 211.8,93.5 208.7,91.8 205.3,90.2 201.6,88.7 197.6,87.3 193.4,86.1 189.1,85.1 184.5,84.1 179.8,83.4 174.9,82.8 170.0,82.3 165.0,82.1 160.0,82.0 155.0,82.1 150.0,82.3 145.1,82.8 140.2,83.4 135.5,84.1 130.9,85.1 126.6,86.1 122.4,87.3 118.4,88.7 114.7,90.2 111.3,91.8 108.2,93.5 105.4,95.4 103.0,97.3 100.9,99.3 99.1,101.3 97.8,103.5 96.8,105.6 96.2,107.8 96.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+          },
+          "hint": "Use the vertical and horizontal line tests.",
+          "steps": [
+            {
+              "explain": "A horizontal line meets it twice (red).",
+              "work": "\\(\\text{two inputs share an output}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"48.0\" y1=\"110.0\" x2=\"265.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"272.0,110.0 264.0,113.2 264.0,106.8\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"174.0\" x2=\"160.0\" y2=\"32.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"160.0,26.0 163.2,34.0 156.8,34.0\" fill=\"#1e293b\"/><text x=\"280.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"148.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"224.0,110.0 223.8,107.8 223.2,105.6 222.2,103.5 220.9,101.3 219.1,99.3 217.0,97.3 214.6,95.4 211.8,93.5 208.7,91.8 205.3,90.2 201.6,88.7 197.6,87.3 193.4,86.1 189.1,85.1 184.5,84.1 179.8,83.4 174.9,82.8 170.0,82.3 165.0,82.1 160.0,82.0 155.0,82.1 150.0,82.3 145.1,82.8 140.2,83.4 135.5,84.1 130.9,85.1 126.6,86.1 122.4,87.3 118.4,88.7 114.7,90.2 111.3,91.8 108.2,93.5 105.4,95.4 103.0,97.3 100.9,99.3 99.1,101.3 97.8,103.5 96.8,105.6 96.2,107.8 96.0,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"56.0\" y1=\"90.0\" x2=\"264.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><circle cx=\"114.4\" cy=\"90.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"205.6\" cy=\"90.0\" r=\"4\" fill=\"#dc2626\"/></svg>"
+              }
+            },
+            {
+              "explain": "A vertical line meets it once.",
+              "work": "\\(\\text{many-to-one}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others fail one of the line tests."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "type of relationship",
+              "note": "Line tests."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "one-to-one",
+            "one-to-many",
+            "many-to-one",
+            "many-to-many"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "knox2022-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The function \\(y=f(x)\\) is defined as \\(f(x)=1\\) for \\(-2\\le x\\le0\\), and \\(f(x)=-x^2+1\\) for \\(x\\ge0\\). By sketching \\(y=f(x)\\) or otherwise, write the domain and range of \\(y=f(x)\\) using interval notation.",
+          "hint": "Join the flat piece and the parabola.",
+          "steps": [
+            {
+              "explain": "Inputs start at −2.",
+              "work": "\\([-2,\\infty)\\)"
+            },
+            {
+              "explain": "Highest value is 1, then it falls.",
+              "work": "\\((-\\infty,1]\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miss a piece."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Both pieces."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "Domain \\([-2,\\infty)\\), range \\((-\\infty,1]\\)",
+            "Domain \\([-2,\\infty)\\), range \\([1,\\infty)\\)",
+            "Domain \\((-\\infty,\\infty)\\), range \\((-\\infty,1]\\)",
+            "Domain \\([-2,0]\\), range \\([-\\infty,1]\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "knox2022-adv-q20",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A basketball player shoots a ball from a height of 2 metres into a hoop 14 metres away. The hoop 3 metres from the ground. After moving 5 metres horizontally, the ball reaches a height of 4 metres from the ground. This information is shown in the diagram. The path of the ball can be modelled by the quadratic function \\(y=ax^2+bx+c\\), where \\(y\\) represents the height of the ball from the ground, \\(x\\) is the horizontal displacement from the basketball player, and \\(a\\), \\(b\\) and \\(c\\) are constants. Find the values of \\(a\\), \\(b\\) and \\(c\\) that best model the path of the ball.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 240\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"200.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M70 120 C105 25 210 25 266 80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><circle cx=\"70.0\" cy=\"120.0\" r=\"7\" fill=\"#d97706\"/><line x1=\"70.0\" y1=\"160.0\" x2=\"70.0\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,120.0 72.4,126.0 67.6,126.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"160.0\" x2=\"70.0\" y2=\"195.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,200.0 67.6,194.0 72.4,194.0\" fill=\"#1e293b\"/><text x=\"71.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"140.0\" y1=\"120.0\" x2=\"140.0\" y2=\"44.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,40.0 142.4,46.0 137.6,46.0\" fill=\"#1e293b\"/><line x1=\"140.0\" y1=\"120.0\" x2=\"140.0\" y2=\"195.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,200.0 137.6,194.0 142.4,194.0\" fill=\"#1e293b\"/><text x=\"141.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><line x1=\"266.0\" y1=\"140.0\" x2=\"266.0\" y2=\"84.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"266.0,80.0 268.4,86.0 263.6,86.0\" fill=\"#1e293b\"/><line x1=\"266.0\" y1=\"140.0\" x2=\"266.0\" y2=\"195.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"266.0,200.0 263.6,194.0 268.4,194.0\" fill=\"#1e293b\"/><text x=\"267.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><rect x=\"290\" y=\"80\" width=\"8\" height=\"120\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"268\" y=\"76\" width=\"38\" height=\"6\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"284.0\" y1=\"76.0\" x2=\"284.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"175.0\" x2=\"74.8\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,175.0 76.0,172.6 76.0,177.4\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"175.0\" x2=\"135.2\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,175.0 134.0,177.4 134.0,172.6\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 m</text><line x1=\"168.0\" y1=\"216.0\" x2=\"74.8\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,216.0 76.0,213.6 76.0,218.4\" fill=\"#1e293b\"/><line x1=\"168.0\" y1=\"216.0\" x2=\"261.2\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"266.0,216.0 260.0,218.4 260.0,213.6\" fill=\"#1e293b\"/><text x=\"168.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">14 m</text><text x=\"350.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"350.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "hint": "Three points give three equations.",
+          "steps": [
+            {
+              "explain": "Start.",
+              "work": "\\(c=2\\)"
+            },
+            {
+              "explain": "At 5 and 14.",
+              "work": "\\(25a+5b=2\\)\n\\(196a+14b=1\\)"
+            },
+            {
+              "explain": "Solve (red path).",
+              "work": "\\(a=-\\dfrac{23}{630},\\ b=\\dfrac{367}{630}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 240\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"200.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"70.0,120.0 73.3,114.6 76.5,109.4 79.8,104.4 83.1,99.5 86.3,94.8 89.6,90.2 92.9,85.8 96.1,81.6 99.4,77.5 102.7,73.6 105.9,69.8 109.2,66.2 112.5,62.8 115.7,59.5 119.0,56.3 122.3,53.4 125.5,50.5 128.8,47.9 132.1,45.4 135.3,43.1 138.6,40.9 141.9,38.9 145.1,37.0 148.4,35.3 151.7,33.8 154.9,32.4 158.2,31.2 161.5,30.1 164.7,29.2 168.0,28.4 171.3,27.9 174.5,27.4 177.8,27.2 181.1,27.0 184.3,27.1 187.6,27.3 190.9,27.7 194.1,28.2 197.4,28.9 200.7,29.7 203.9,30.7 207.2,31.9 210.5,33.2 213.7,34.7 217.0,36.3 220.3,38.1 223.5,40.1 226.8,42.2 230.1,44.5 233.3,46.9 236.6,49.5 239.9,52.3 243.1,55.2 246.4,58.2 249.7,61.5 252.9,64.9 256.2,68.4 259.5,72.1 262.7,76.0 266.0,80.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"120.0\" r=\"7\" fill=\"#d97706\"/><line x1=\"70.0\" y1=\"160.0\" x2=\"70.0\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,120.0 72.4,126.0 67.6,126.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"160.0\" x2=\"70.0\" y2=\"195.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,200.0 67.6,194.0 72.4,194.0\" fill=\"#1e293b\"/><text x=\"71.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><line x1=\"140.0\" y1=\"120.0\" x2=\"140.0\" y2=\"44.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,40.0 142.4,46.0 137.6,46.0\" fill=\"#1e293b\"/><line x1=\"140.0\" y1=\"120.0\" x2=\"140.0\" y2=\"195.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,200.0 137.6,194.0 142.4,194.0\" fill=\"#1e293b\"/><text x=\"141.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><line x1=\"266.0\" y1=\"140.0\" x2=\"266.0\" y2=\"84.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"266.0,80.0 268.4,86.0 263.6,86.0\" fill=\"#1e293b\"/><line x1=\"266.0\" y1=\"140.0\" x2=\"266.0\" y2=\"195.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"266.0,200.0 263.6,194.0 268.4,194.0\" fill=\"#1e293b\"/><text x=\"267.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 m</text><rect x=\"290\" y=\"80\" width=\"8\" height=\"120\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"268\" y=\"76\" width=\"38\" height=\"6\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"284.0\" y1=\"76.0\" x2=\"284.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"175.0\" x2=\"74.8\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,175.0 76.0,172.6 76.0,177.4\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"175.0\" x2=\"135.2\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,175.0 134.0,177.4 134.0,172.6\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 m</text><line x1=\"168.0\" y1=\"216.0\" x2=\"74.8\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"70.0,216.0 76.0,213.6 76.0,218.4\" fill=\"#1e293b\"/><line x1=\"168.0\" y1=\"216.0\" x2=\"261.2\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"266.0,216.0 260.0,218.4 260.0,213.6\" fill=\"#1e293b\"/><text x=\"168.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">14 m</text><text x=\"350.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"350.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others do not pass through all three points."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "values of",
+              "note": "Use three points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=-\\dfrac{23}{630}\\), \\(b=\\dfrac{367}{630}\\), \\(c=2\\)",
+            "\\(a=\\dfrac{23}{630}\\), \\(b=\\dfrac{137}{630}\\), \\(c=2\\)",
+            "\\(a=-\\dfrac{2}{25}\\), \\(b=\\dfrac{4}{5}\\), \\(c=2\\)",
+            "\\(a=-\\dfrac{23}{630}\\), \\(b=\\dfrac{367}{630}\\), \\(c=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -29720,6 +29865,49 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A circle has the equation \\((x+2)^2+(y+3)^2=d\\). What is the value of \\(d\\) such that the \\(x\\)-axis is a tangent to the circle?",
+          "hint": "The radius must reach the x-axis exactly.",
+          "steps": [
+            {
+              "explain": "Centre.",
+              "work": "\\((-2,-3)\\)"
+            },
+            {
+              "explain": "Radius.",
+              "work": "\\(r=3\\Rightarrow d=9\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "3 is the radius, but d is its square."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Distance to the axis."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "2",
+            "3",
+            "4",
+            "9"
+          ],
+          "answer": 3
         }
       ]
     },

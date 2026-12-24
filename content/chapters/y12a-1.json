@@ -20451,6 +20451,96 @@
             "\\(x=\\dfrac{8}{9}\\), \\(y=\\dfrac{16}{27}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A company made a revenue of \\(\\$200\\,000\\) in 2021. To maintain sustainable growth of the company, the executive team is considering two models to increase its revenue. Model A would increase the yearly revenue by 10% of the previous year’s revenue. Model B would increase the yearly revenue by a fixed amount, \\$\\(M\\).",
+          "parts": [
+            {
+              "id": "knox2022-adv-q21a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) If the company chooses model A, show that the company would make a revenue of \\(\\$292\\,820\\) in 2025.",
+              "hint": "Four increases.",
+              "steps": [
+                {
+                  "explain": "Four years of 10%.",
+                  "work": "\\(200000(1.1)^4=292820\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Count the years."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "answer": "\\(200000\\times1.1^4=292820\\).",
+              "manual": true
+            },
+            {
+              "id": "knox2022-adv-q21b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) If the company chooses model B, find the value of \\(M\\) such that the company’s revenue is \\(\\$292\\,820\\) in 2025.",
+              "hint": "Four equal increases.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(200000+4M=292820\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(M=23205\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "18 564 uses five increases."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of",
+                  "note": "Arithmetic growth."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "23 205",
+                "18 564",
+                "92 820",
+                "20 000"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -50757,6 +50847,102 @@
             "school": "James Ruse Agricultural High School",
             "grade": "12",
             "number": "37",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-adv-q29",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An equilateral triangle has a perimeter of \\(p\\) cm. The midpoints of each side are connected to form another triangle. This pattern can continue for an infinite number of times, as shown in the diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,15.0 40.0,205.0 260.0,205.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><polygon points=\"95.0,110.0 150.0,205.0 205.0,110.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><polygon points=\"122.5,157.5 177.5,157.5 150.0,110.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><polygon points=\"150.0,157.5 163.8,133.8 136.2,133.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><polygon points=\"156.9,145.6 150.0,133.8 143.1,145.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "knox2022-adv-q29a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the perimeter of the \\(n\\)th triangle is \\(\\dfrac{p}{2^{n-1}}\\).",
+              "hint": "Compare one triangle with the next.",
+              "steps": [
+                {
+                  "explain": "Midpoints halve each side (colours).",
+                  "work": "\\(p,\\ \\dfrac{p}{2},\\ \\dfrac{p}{4}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,15.0 40.0,205.0 260.0,205.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"95.0,110.0 150.0,205.0 205.0,110.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"122.5,157.5 177.5,157.5 150.0,110.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"150.0,157.5 163.8,133.8 136.2,133.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><polygon points=\"156.9,145.6 150.0,133.8 143.1,145.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Geometric with ratio one half.",
+                  "work": "\\(T_n=\\dfrac{p}{2^{n-1}}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Ratio one half."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "Each new triangle has sides half as long.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-adv-q29b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find an expression in terms of \\(p\\) that represents the total perimeter of all the triangles.",
+              "hint": "Limiting sum.",
+              "steps": [
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{p}{1-\\dfrac{1}{2}}=2p\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use a wrong ratio or stop early."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total perimeter",
+                  "note": "\\(\\frac{a}{1-r}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2p\\)",
+                "\\(\\dfrac{p}{2}\\)",
+                "\\(\\dfrac{3p}{2}\\)",
+                "\\(4p\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "29",
             "origin": "teacher"
           }
         }

@@ -18518,6 +18518,139 @@
             "\\(\\ln18\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "knox2022-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(y=x\\ln x\\).",
+          "parts": [
+            {
+              "id": "knox2022-adv-q17a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that \\(\\dfrac{dy}{dx}=1+\\ln x\\).",
+              "hint": "Differentiate a product.",
+              "steps": [
+                {
+                  "explain": "Product rule.",
+                  "work": "\\(\\ln x+x\\cdot\\dfrac{1}{x}=1+\\ln x\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "answer": "Product rule.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-adv-q17b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence, or otherwise, evaluate \\(\\displaystyle\\int_1^e\\ln x\\,dx\\).",
+              "hint": "Reverse part (a).",
+              "steps": [
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\int\\ln x\\,dx=x\\ln x-x\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\((e-e)-(0-1)=1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others forget the minus x term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1",
+                "\\(e\\)",
+                "\\(e-1\\)",
+                "0"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-adv-q18b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the primitive function \\(y\\) given that \\(\\dfrac{dy}{dx}=\\dfrac{2x}{3x^2+1}\\).",
+          "hint": "Make the top the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac{1}{3}\\cdot\\dfrac{6x}{3x^2+1}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{3}\\ln(3x^2+1)+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the wrong factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "\\(\\int\\frac{f'}{f}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "18b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\dfrac{1}{3}\\ln(3x^2+1)+C\\)",
+            "\\(y=\\ln(3x^2+1)+C\\)",
+            "\\(y=3\\ln(3x^2+1)+C\\)",
+            "\\(y=\\dfrac{1}{6}\\ln(3x^2+1)+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
