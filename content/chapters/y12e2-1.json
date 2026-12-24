@@ -3544,6 +3544,117 @@
             "\\(\\dfrac{3}{\\sqrt5}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "fortst2021-ext2-q1a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(z=\\dfrac{1+3i}{1-2i}\\).",
+          "parts": [
+            {
+              "id": "fortst2021-ext2-q1ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Evaluate \\((1+3i)(\\overline{1-2i})\\)",
+              "hint": "Take the conjugate first.",
+              "steps": [
+                {
+                  "explain": "The conjugate changes the sign of the imaginary part.",
+                  "work": "\\(\\overline{1-2i}=1+2i\\)"
+                },
+                {
+                  "explain": "Expand the product.",
+                  "work": "\\((1+3i)(1+2i)=1+2i+3i+6i^2\\)"
+                },
+                {
+                  "explain": "Use \\(i^2=-1\\).",
+                  "work": "\\(=1+5i-6=-5+5i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(7+i\\) is \\((1+3i)(1-2i)\\), with no conjugate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\((1+3i)(\\overline{1-2i})\\)",
+                  "note": "The bar covers only the second bracket."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "1ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-5+5i\\)",
+                "\\(7+i\\)",
+                "\\(-5-5i\\)",
+                "\\(7-5i\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-ext2-q1aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Hence or otherwise express \\(z\\) in the form of \\(a+ib\\), where \\(a\\) and \\(b\\) are real numbers.",
+              "hint": "Multiply top and bottom by the conjugate of the denominator.",
+              "steps": [
+                {
+                  "explain": "Multiply by \\(1+2i\\) over \\(1+2i\\).",
+                  "work": "\\(z=\\dfrac{(1+3i)(1+2i)}{(1-2i)(1+2i)}\\)"
+                },
+                {
+                  "explain": "Top from (i), bottom is \\(1+4\\).",
+                  "work": "\\(z=\\dfrac{-5+5i}{5}\\)"
+                },
+                {
+                  "explain": "Divide each term.",
+                  "work": "\\(z=-1+i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Not dividing by 5, or a wrong denominator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence or otherwise",
+                  "note": "Use (i) as the numerator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "1aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-1+i\\)",
+                "\\(-5+5i\\)",
+                "\\(1-i\\)",
+                "\\(\\dfrac{5}{3}-\\dfrac{5}{3}i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "1a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11032,6 +11143,145 @@
             "school": "Cheltenham Girls",
             "grade": "12",
             "number": "14e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2021-ext2-q3c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(w\\) be a non-real cube root of unity.",
+          "parts": [
+            {
+              "id": "fortst2021-ext2-q3ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(1+w+w^2=0\\)",
+              "hint": "Factorise \\(w^3-1\\).",
+              "steps": [
+                {
+                  "explain": "By definition.",
+                  "work": "\\(w^3-1=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((w-1)(w^2+w+1)=0\\)"
+                },
+                {
+                  "explain": "\\(w\\) is non-real, so \\(w\\ne1\\).",
+                  "work": "\\(1+w+w^2=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "w is not 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "3ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(w^3-1=(w-1)(w^2+w+1)=0\\) and \\(w\\ne1\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-ext2-q3cii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Show that \\((1+w)^3=-1\\)",
+              "hint": "Use (i) to replace \\(1+w\\).",
+              "steps": [
+                {
+                  "explain": "From (i).",
+                  "work": "\\(1+w=-w^2\\)"
+                },
+                {
+                  "explain": "Cube.",
+                  "work": "\\((1+w)^3=-w^6\\)"
+                },
+                {
+                  "explain": "\\(w^3=1\\).",
+                  "work": "\\(-w^6=-(w^3)^2=-1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use w³ = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "3cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(1+w=-w^2\\), so \\((1+w)^3=-w^6=-1\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-ext2-q3ciii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence show that \\({}^{3n}C_0-\\dfrac{1}{2}({}^{3n}C_1+{}^{3n}C_2)+{}^{3n}C_3-\\dfrac{1}{2}({}^{3n}C_4+{}^{3n}C_5)+{}^{3n}C_6-\\cdots+{}^{3n}C_{3n}=(-1)^n\\)",
+              "hint": "Expand \\((1+w)^{3n}\\) and look at the real part.",
+              "steps": [
+                {
+                  "explain": "From (ii).",
+                  "work": "\\((1+w)^{3n}=(-1)^n\\)"
+                },
+                {
+                  "explain": "Binomial theorem.",
+                  "work": "\\((1+w)^{3n}=\\sum_{k=0}^{3n}{}^{3n}C_k\\,w^k\\)"
+                },
+                {
+                  "explain": "Powers of \\(w\\) repeat every 3.",
+                  "work": "\\(w^{3m}=1,\\ w^{3m+1}=w,\\ w^{3m+2}=w^2\\)"
+                },
+                {
+                  "explain": "Both \\(w\\) and \\(w^2\\) have real part \\(-\\dfrac12\\).",
+                  "work": "\\(w,\\,w^2=-\\dfrac{1}{2}\\pm\\dfrac{\\sqrt3}{2}i\\)"
+                },
+                {
+                  "explain": "The right side is real, so take real parts of both sides.",
+                  "work": "\\({}^{3n}C_0-\\dfrac{1}{2}({}^{3n}C_1+{}^{3n}C_2)+{}^{3n}C_3-\\cdots+{}^{3n}C_{3n}=(-1)^n\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence show",
+                  "note": "Compare real parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "3ciii",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\((1+w)^{3n}=(-1)^n\\) and take real parts.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "3c",
             "origin": "teacher"
           }
         }

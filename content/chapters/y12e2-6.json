@@ -766,6 +766,65 @@
             "\\(\\dfrac{1}{2}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "fortst2021-ext2-q3a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_4^7\\dfrac{2x-9}{2(x-3)\\sqrt{x-3}}\\,dx\\)",
+          "hint": "Write the top in terms of \\(x-3\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the top.",
+              "work": "\\(2x-9=2(x-3)-3\\)"
+            },
+            {
+              "explain": "Split the fraction.",
+              "work": "\\(\\int_4^7\\left((x-3)^{-\\frac{1}{2}}-\\dfrac{3}{2}(x-3)^{-\\frac{3}{2}}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate each power.",
+              "work": "\\(\\left[2\\sqrt{x-3}+\\dfrac{3}{\\sqrt{x-3}}\\right]_4^7\\)"
+            },
+            {
+              "explain": "Upper limit: \\(x-3=4\\).",
+              "work": "\\(4+\\dfrac{3}{2}=\\dfrac{11}{2}\\)"
+            },
+            {
+              "explain": "Lower limit: \\(x-3=1\\).",
+              "work": "\\(2+3=5\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{11}{2}-5=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A sign slip in the second integral gives the others."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Split before integrating."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "3a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{7}{2}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9286,6 +9345,121 @@
             "\\(\\ln(\\sec^2\\theta+\\tan\\theta)+4\\tan^{-1}(2\\tan\\theta+1)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2021-ext2-q1c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Partial fractions.",
+          "parts": [
+            {
+              "id": "fortst2021-ext2-q1ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find numbers \\(A\\), \\(B\\) and \\(C\\) such that \\(\\dfrac{2x+3}{(x-2)(x^2+3)}=\\dfrac{A}{(x-2)}+\\dfrac{Bx+C}{(x^2+3)}\\) (Show all working out)",
+              "hint": "Clear the denominators, then choose easy values of \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Multiply through.",
+                  "work": "\\(2x+3=A(x^2+3)+(Bx+C)(x-2)\\)"
+                },
+                {
+                  "explain": "Put \\(x=2\\).",
+                  "work": "\\(7=7A\\Rightarrow A=1\\)"
+                },
+                {
+                  "explain": "Compare \\(x^2\\) terms.",
+                  "work": "\\(0=A+B\\Rightarrow B=-1\\)"
+                },
+                {
+                  "explain": "Compare constants.",
+                  "work": "\\(3=3A-2C\\Rightarrow C=0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check by putting \\(x=0\\) into both sides."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "such that",
+                  "note": "Identity: true for every x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "1ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=1,\\ B=-1,\\ C=0\\)",
+                "\\(A=1,\\ B=1,\\ C=0\\)",
+                "\\(A=-1,\\ B=1,\\ C=3\\)",
+                "\\(A=7,\\ B=-7,\\ C=-12\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-ext2-q1cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence evaluate \\(\\displaystyle\\int\\dfrac{2x+3}{(x-2)(x^2+3)}\\,dx\\)",
+              "hint": "Use your fractions from (i).",
+              "steps": [
+                {
+                  "explain": "Rewrite.",
+                  "work": "\\(\\int\\left(\\dfrac{1}{x-2}-\\dfrac{x}{x^2+3}\\right)dx\\)"
+                },
+                {
+                  "explain": "The second top is half the derivative of the bottom.",
+                  "work": "\\(\\int\\dfrac{x}{x^2+3}dx=\\dfrac{1}{2}\\ln(x^2+3)\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\ln|x-2|-\\dfrac{1}{2}\\ln(x^2+3)+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Missing \\(\\dfrac12\\) or wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "1cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ln|x-2|-\\dfrac{1}{2}\\ln(x^2+3)+C\\)",
+                "\\(\\ln|x-2|-\\ln(x^2+3)+C\\)",
+                "\\(\\ln|x-2|+\\dfrac{1}{2}\\ln(x^2+3)+C\\)",
+                "\\(\\ln|x-2|-\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x}{\\sqrt3}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "1c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21537,6 +21711,115 @@
             "school": "Cheltenham Girls",
             "grade": "12",
             "number": "16a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2021-ext2-q2c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Suppose that \\(I_n=\\displaystyle\\int_0^1(x^2-1)^n\\,dx\\) for \\(n=0,1,2,\\ldots\\)",
+          "parts": [
+            {
+              "id": "fortst2021-ext2-q2ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Show that \\(I_n=\\dfrac{-2n}{2n+1}I_{n-1}\\), \\(n=1,2,\\ldots\\)",
+              "hint": "Integrate by parts with \\(v'=1\\).",
+              "steps": [
+                {
+                  "explain": "Parts with \\(u=(x^2-1)^n\\), \\(v'=1\\).",
+                  "work": "\\(I_n=\\left[x(x^2-1)^n\\right]_0^1-2n\\int_0^1x^2(x^2-1)^{n-1}dx\\)"
+                },
+                {
+                  "explain": "The bracket is zero at both ends.",
+                  "work": "\\(I_n=-2n\\int_0^1x^2(x^2-1)^{n-1}dx\\)"
+                },
+                {
+                  "explain": "Write \\(x^2=(x^2-1)+1\\).",
+                  "work": "\\(I_n=-2n\\int_0^1\\left[(x^2-1)^n+(x^2-1)^{n-1}\\right]dx\\)"
+                },
+                {
+                  "explain": "In terms of \\(I\\).",
+                  "work": "\\(I_n=-2nI_n-2nI_{n-1}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(I_n=\\dfrac{-2n}{2n+1}I_{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Add and subtract 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "2ci",
+                "origin": "teacher"
+              },
+              "answer": "By parts, \\(I_n=-2nI_n-2nI_{n-1}\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-ext2-q2cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Use the reduction formula to prove that \\(I_n=\\dfrac{(-1)^n2^{2n}(n!)^2}{(2n+1)!}\\)",
+              "hint": "Apply the formula again and again.",
+              "steps": [
+                {
+                  "explain": "Start value.",
+                  "work": "\\(I_0=\\int_0^11\\,dx=1\\)"
+                },
+                {
+                  "explain": "Apply (i) \\(n\\) times.",
+                  "work": "\\(I_n=\\dfrac{-2n}{2n+1}\\cdot\\dfrac{-2(n-1)}{2n-1}\\cdots\\dfrac{-2}{3}\\cdot I_0\\)"
+                },
+                {
+                  "explain": "Collect the top.",
+                  "work": "\\(I_n=\\dfrac{(-1)^n2^n\\,n!}{(2n+1)(2n-1)\\cdots5\\cdot3}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by \\(2n(2n-2)\\cdots4\\cdot2=2^nn!\\).",
+                  "work": "\\(I_n=\\dfrac{(-1)^n2^n\\,n!\\cdot2^n\\,n!}{(2n+1)!}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I_n=\\dfrac{(-1)^n2^{2n}(n!)^2}{(2n+1)!}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "reduction formula",
+                  "note": "Repeat until I₀."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "2cii",
+                "origin": "teacher"
+              },
+              "answer": "Apply (i) repeatedly down to \\(I_0=1\\), then multiply top and bottom by the even numbers.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "2c",
             "origin": "teacher"
           }
         }

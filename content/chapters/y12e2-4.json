@@ -6400,6 +6400,121 @@
           },
           "answer": "Directions are not multiples; \\(x\\), \\(y\\) give \\(\\lambda=2\\), \\(\\mu=-2\\), but then \\(z\\) is \\(3\\) and \\(-3\\).",
           "manual": true
+        },
+        {
+          "id": "fortst2021-ext2-q2a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Lines in three dimensions.",
+          "parts": [
+            {
+              "id": "fortst2021-ext2-q2ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the equation of the line \\(l\\) though the point \\(\\begin{bmatrix}2\\cr9\\cr13\\end{bmatrix}\\) and parallel to the line passing through the points \\(A(3,-1,2)\\) and \\(B(4,1,5)\\).",
+              "hint": "Find the direction from \\(A\\) to \\(B\\).",
+              "steps": [
+                {
+                  "explain": "Direction.",
+                  "work": "\\(\\overrightarrow{AB}=(4-3,\\ 1+1,\\ 5-2)=(1,2,3)\\)"
+                },
+                {
+                  "explain": "Point plus parameter times direction.",
+                  "work": "\\(\\underset{\\sim}{r}=(2,9,13)+\\lambda(1,2,3)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Point and direction swapped, or a position vector used as direction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "parallel",
+                  "note": "Same direction vector."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "2ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}2\\cr9\\cr13\\end{bmatrix}+\\lambda\\begin{bmatrix}1\\cr2\\cr3\\end{bmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}1\\cr2\\cr3\\end{bmatrix}+\\lambda\\begin{bmatrix}2\\cr9\\cr13\\end{bmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}2\\cr9\\cr13\\end{bmatrix}+\\lambda\\begin{bmatrix}7\\cr0\\cr7\\end{bmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}2\\cr9\\cr13\\end{bmatrix}+\\lambda\\begin{bmatrix}3\\cr-1\\cr2\\end{bmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-ext2-q2aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Hence, find the value of \\(a\\) so that the line \\(l\\) intersects another line \\(m\\). The equation for the line \\(m\\) is given below \\(\\underset{\\sim}{r}=a\\underset{\\sim}{i}+7\\underset{\\sim}{j}-2\\underset{\\sim}{k}+\\mu(-\\underset{\\sim}{i}+2\\underset{\\sim}{j}-3\\underset{\\sim}{k})\\).",
+              "hint": "Equate the two lines and use the two components without \\(a\\) first.",
+              "steps": [
+                {
+                  "explain": "Equate components.",
+                  "work": "\\(2+\\lambda=a-\\mu,\\ \\ 9+2\\lambda=7+2\\mu,\\ \\ 13+3\\lambda=-2-3\\mu\\)"
+                },
+                {
+                  "explain": "From the second.",
+                  "work": "\\(\\lambda-\\mu=-1\\)"
+                },
+                {
+                  "explain": "From the third.",
+                  "work": "\\(\\lambda+\\mu=-5\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\lambda=-3,\\ \\mu=-2\\)"
+                },
+                {
+                  "explain": "Put into the first.",
+                  "work": "\\(2-3=a+2\\Rightarrow a=-3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Sign slip when moving \\(\\mu\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intersects",
+                  "note": "One point satisfies both lines."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "2aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=-3\\)",
+                "\\(a=1\\)",
+                "\\(a=-1\\)",
+                "\\(a=3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "2a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16000,6 +16115,164 @@
             "\\(4\\sqrt2\\)",
             "\\(4\\)",
             "\\(8\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "fortst2021-ext2-q1b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The position vectors of the points \\(P\\), Q and R are given by \\(\\overrightarrow{OP}=2\\underset{\\sim}{i}+\\underset{\\sim}{j}\\), \\(\\overrightarrow{OQ}=-\\underset{\\sim}{i}+2\\underset{\\sim}{k}\\) and \\(\\overrightarrow{OR}=\\underset{\\sim}{i}+\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\) respectively.",
+          "parts": [
+            {
+              "id": "fortst2021-ext2-q1bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\overrightarrow{QP}\\) and \\(\\overrightarrow{QR}\\)",
+              "hint": "End point minus start point.",
+              "steps": [
+                {
+                  "explain": "Subtract \\(\\overrightarrow{OQ}\\) from \\(\\overrightarrow{OP}\\).",
+                  "work": "\\(\\overrightarrow{QP}=(2+1,\\ 1-0,\\ 0-2)=(3,1,-2)\\)"
+                },
+                {
+                  "explain": "Subtract \\(\\overrightarrow{OQ}\\) from \\(\\overrightarrow{OR}\\).",
+                  "work": "\\(\\overrightarrow{QR}=(1+1,\\ 1-0,\\ 3-2)=(2,1,1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Reversed or added vectors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Both vectors start at Q."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "1bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{QP}=3\\underset{\\sim}{i}+\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\), \\(\\overrightarrow{QR}=2\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{QP}=-3\\underset{\\sim}{i}-\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{QR}=-2\\underset{\\sim}{i}-\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{QP}=\\underset{\\sim}{i}+\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{QR}=\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{QP}=3\\underset{\\sim}{i}+\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{QR}=2\\underset{\\sim}{i}+\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-ext2-q1bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find projection of \\(\\overrightarrow{QP}\\) on \\(\\overrightarrow{QR}\\)",
+              "hint": "Divide the dot product by the squared length of the vector you project onto.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(\\overrightarrow{QP}\\cdot\\overrightarrow{QR}=6+1-2=5\\)"
+                },
+                {
+                  "explain": "Squared length of \\(\\overrightarrow{QR}\\).",
+                  "work": "\\(|\\overrightarrow{QR}|^2=4+1+1=6\\)"
+                },
+                {
+                  "explain": "Projection.",
+                  "work": "\\(\\dfrac{5}{6}(2,1,1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Projecting onto the wrong vector, or using the length instead of its square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "on",
+                  "note": "Project onto QR."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "1bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5}{6}(2\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k})\\)",
+                "\\(\\dfrac{5}{14}(3\\underset{\\sim}{i}+\\underset{\\sim}{j}-2\\underset{\\sim}{k})\\)",
+                "\\(\\dfrac{5}{\\sqrt6}(2\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k})\\)",
+                "\\(\\dfrac{9}{6}(2\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k})\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "1b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2021-ext2-q1d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Let \\(\\underset{\\sim}{u}=2x^2\\underset{\\sim}{i}+4x\\underset{\\sim}{j}+\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=7\\underset{\\sim}{i}-2\\underset{\\sim}{j}+x\\underset{\\sim}{k}\\) be given vectors. Find the value of \\(x\\) for which the angle between the vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) is obtuse.",
+          "hint": "What sign does the dot product have for an obtuse angle?",
+          "steps": [
+            {
+              "explain": "Obtuse means a negative dot product.",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}<0\\)"
+            },
+            {
+              "explain": "Multiply matching parts.",
+              "work": "\\(14x^2-8x+x<0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(7x(2x-1)<0\\)"
+            },
+            {
+              "explain": "A parabola opening upwards is negative between its zeros.",
+              "work": "\\(0<x<\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The outside region gives acute angles."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "obtuse",
+              "note": "Dot product below zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 2",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "1d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0<x<\\dfrac{1}{2}\\)",
+            "\\(x<0\\) or \\(x>\\dfrac{1}{2}\\)",
+            "\\(0<x<\\dfrac{9}{14}\\)",
+            "\\(-\\dfrac{1}{2}<x<0\\)"
           ],
           "answer": 0
         }
