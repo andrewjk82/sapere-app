@@ -4138,8 +4138,20 @@
               "hint": "Swap each quantifier and negate the end.",
               "steps": [
                 {
-                  "explain": "\\(\\forall\\to\\exists\\), \\(\\exists\\to\\forall\\), \\(=\\to\\ne\\).",
-                  "work": "\\(\\exists x\\,\\forall y,\\ y\\ne x-1\\)"
+                  "explain": "Negating 'for all' gives 'there exists'.",
+                  "work": "\\(\\forall x\\ \\to\\ \\exists x\\)"
+                },
+                {
+                  "explain": "Negating 'there exists' gives 'for all'.",
+                  "work": "\\(\\exists y\\ \\to\\ \\forall y\\)"
+                },
+                {
+                  "explain": "Negate the condition.",
+                  "work": "\\(y=x-1\\ \\to\\ y\\ne x-1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\exists x\\in\\mathbb{Z}^+,\\ \\forall y\\in\\mathbb{Z}^+,\\ y\\ne x-1\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4177,11 +4189,19 @@
               "hint": "Try the smallest positive integer.",
               "steps": [
                 {
-                  "explain": "Take \\(x=1\\).",
-                  "work": "\\(y=0\\)"
+                  "explain": "We need one \\(x\\) with no suitable \\(y\\).",
+                  "work": "\\(x=1\\)"
                 },
                 {
-                  "explain": "\\(0\\notin\\mathbb{Z}^+\\), so \\(P\\) is false.",
+                  "explain": "Then \\(y\\) would be this.",
+                  "work": "\\(y=1-1=0\\)"
+                },
+                {
+                  "explain": "0 is not a positive integer.",
+                  "work": "\\(0\\notin\\mathbb{Z}^+\\)"
+                },
+                {
+                  "explain": "So \\(P\\) is false.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -9982,16 +10002,24 @@
           "hint": "Write it as “If \\(P\\), then \\(Q\\)” first.",
           "steps": [
             {
-              "explain": "\\(P\\): know the rules and not overconfident. \\(Q\\): win.",
+              "explain": "Name the parts.",
+              "work": "\\(P:\\ \\text{know rules and not overconfident},\\quad Q:\\ \\text{win}\\)"
+            },
+            {
+              "explain": "'You win if P' means P implies Q.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Contrapositive.",
+              "explain": "The contrapositive is this.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "De Morgan.",
+              "explain": "Negate \\(P\\) using De Morgan.",
               "work": "\\(\\neg P:\\ \\text{don't know or overconfident}\\)"
+            },
+            {
+              "explain": "In words.",
+              "work": "\\(\\text{If you lose, then you don't know the rules or you are overconfident.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10035,7 +10063,15 @@
               "hint": "Use the contrapositive.",
               "steps": [
                 {
-                  "explain": "Negate both parts and swap.",
+                  "explain": "The given form is this.",
+                  "work": "\\(x_1\\ne x_2\\implies f(x_1)\\ne f(x_2)\\)"
+                },
+                {
+                  "explain": "An implication is equivalent to its contrapositive.",
+                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(f(x_1)=f(x_2)\\implies x_1=x_2\\)"
                 },
                 {
@@ -10074,15 +10110,19 @@
               "hint": "Start from equal outputs.",
               "steps": [
                 {
-                  "explain": "Suppose",
+                  "explain": "Start by supposing the outputs are equal.",
                   "work": "\\(3x_1+4=3x_2+4\\)"
                 },
                 {
-                  "explain": "Then",
+                  "explain": "Subtract 4.",
+                  "work": "\\(3x_1=3x_2\\)"
+                },
+                {
+                  "explain": "Divide by 3.",
                   "work": "\\(x_1=x_2\\)"
                 },
                 {
-                  "explain": "So \\(f\\) is injective on \\(\\mathbb{R}\\).",
+                  "explain": "So by (i), \\(f\\) is injective on \\(\\mathbb{R}\\).",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -16312,11 +16352,15 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "Square.",
+                  "explain": "A square is not negative.",
                   "work": "\\((\\sqrt x-\\sqrt y)^2\\ge0\\)"
                 },
                 {
                   "explain": "Expand.",
+                  "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
                   "work": "\\(x+y\\ge2\\sqrt{xy}\\ \\blacksquare\\)"
                 }
               ],
@@ -16346,16 +16390,28 @@
               "hint": "Split into two positive terms.",
               "steps": [
                 {
-                  "explain": "Split.",
-                  "work": "\\(f=9x\\sin x+\\dfrac{4}{x\\sin x}\\)"
+                  "explain": "Split the fraction.",
+                  "work": "\\(f(x)=9x\\sin x+\\dfrac{4}{x\\sin x}\\)"
                 },
                 {
-                  "explain": "Use (i).",
-                  "work": "\\(f\\ge2\\sqrt{36}=12\\)"
+                  "explain": "Both terms are positive for \\(0<x<\\pi\\).",
+                  "work": "\\(x\\sin x>0\\)"
                 },
                 {
-                  "explain": "Equality when \\(x\\sin x=\\dfrac23\\), which happens in the domain.",
-                  "work": "\\(\\min=12\\)"
+                  "explain": "Apply (i).",
+                  "work": "\\(f(x)\\ge2\\sqrt{9x\\sin x\\times\\dfrac{4}{x\\sin x}}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(f(x)\\ge12\\)"
+                },
+                {
+                  "explain": "Equality needs the two terms equal.",
+                  "work": "\\(x\\sin x=\\dfrac23\\)"
+                },
+                {
+                  "explain": "\\(x\\sin x\\) takes this value in the domain, so the minimum is reached.",
+                  "work": "\\(\\min f=12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21586,20 +21642,28 @@
           "hint": "Count what one extra vertex adds.",
           "steps": [
             {
-              "explain": "\\(n=4\\): a quadrilateral has 2 diagonals.",
+              "explain": "Check \\(n=4\\): a quadrilateral has 2 diagonals.",
               "work": "\\(\\dfrac12(4)(1)=2\\)"
             },
             {
-              "explain": "Assume",
+              "explain": "Assume it for \\(k\\) vertices.",
               "work": "\\(D_k=\\dfrac12k(k-3)\\)"
             },
             {
-              "explain": "Add a vertex: it joins to \\(k-2\\) non-neighbours, and one old side becomes a diagonal.",
-              "work": "\\(D_{k+1}=D_k+k-1\\)"
+              "explain": "Add a vertex. It joins to the \\(k-2\\) vertices not next to it.",
+              "work": "\\(+(k-2)\\)"
+            },
+            {
+              "explain": "One old side becomes a diagonal.",
+              "work": "\\(+1\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(D_{k+1}=\\dfrac12k(k-3)+k-1\\)"
             },
             {
               "explain": "Simplify.",
-              "work": "\\(\\dfrac{k^2-k-2}{2}=\\dfrac12(k+1)(k-2)\\ \\blacksquare\\)"
+              "work": "\\(\\dfrac12(k^2-k-2)=\\dfrac12(k+1)(k-2)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -24272,12 +24336,28 @@
           "hint": "Look for counterexamples to each direction.",
           "steps": [
             {
-              "explain": "I: \\(f=1\\), \\(g=0\\) have equal derivatives but \\(f>g\\).",
+              "explain": "Test statement I with two constants.",
+              "work": "\\(f=1,\\ g=0\\)"
+            },
+            {
+              "explain": "Their derivatives are equal but \\(f>g\\).",
+              "work": "\\(f'\\le g'\\ \\not\\Rightarrow\\ f\\le g\\)"
+            },
+            {
+              "explain": "So I is false.",
               "work": "\\(\\text{I false}\\)"
             },
             {
-              "explain": "II: on \\([0,1]\\), \\(f=x\\), \\(g=0.6\\) has \\(\\int f<\\int g\\) yet \\(f(1)>g(1)\\).",
-              "work": "\\(\\text{II false}\\)"
+              "explain": "Test II with a line and a constant on \\([0,1]\\).",
+              "work": "\\(f=x,\\ g=0.6\\)"
+            },
+            {
+              "explain": "The integrals satisfy the inequality.",
+              "work": "\\(0.5<0.6\\)"
+            },
+            {
+              "explain": "But at the end point it fails, so II is false.",
+              "work": "\\(f(1)=1>0.6\\)"
             },
             {
               "explain": "Why are the other options wrong?",

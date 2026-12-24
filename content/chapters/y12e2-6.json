@@ -11617,15 +11617,23 @@
           "hint": "Use partial fractions.",
           "steps": [
             {
-              "explain": "Set up.",
+              "explain": "Write partial fractions.",
+              "work": "\\(\\dfrac{x+7}{(1-x)(1+x)}=\\dfrac{A}{1-x}+\\dfrac{B}{1+x}\\)"
+            },
+            {
+              "explain": "Multiply out.",
               "work": "\\(x+7=A(1+x)+B(1-x)\\)"
             },
             {
-              "explain": "\\(x=1\\), \\(x=-1\\).",
-              "work": "\\(A=4,\\ B=3\\)"
+              "explain": "Put \\(x=1\\).",
+              "work": "\\(8=2A\\ \\Rightarrow\\ A=4\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Put \\(x=-1\\).",
+              "work": "\\(6=2B\\ \\Rightarrow\\ B=3\\)"
+            },
+            {
+              "explain": "Integrate; the first term gets a minus.",
               "work": "\\(-4\\ln|1-x|+3\\ln|1+x|+C\\)"
             },
             {
@@ -14685,10 +14693,14 @@
           "steps": [
             {
               "explain": "Complete the square.",
-              "work": "\\(4-(x-1)^2\\)"
+              "work": "\\(3+2x-x^2=4-(x-1)^2\\)"
             },
             {
-              "explain": "Standard form.",
+              "explain": "Match the inverse sine form with \\(a=2\\).",
+              "work": "\\(u=x-1\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\sin^{-1}\\dfrac{x-1}{2}+C\\)"
             },
             {
@@ -17990,11 +18002,19 @@
           "hint": "Integrate by parts with \\(u=x^2\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=x^2\\), \\(v'=\\sin x\\), so \\(v=-\\cos x\\).",
-              "work": "\\(\\int uv'=uv-\\int u'v\\)"
+              "explain": "Use integration by parts with this choice.",
+              "work": "\\(u=x^2,\\quad v'=\\sin x\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Then",
+              "work": "\\(u'=2x,\\quad v=-\\cos x\\)"
+            },
+            {
+              "explain": "Apply \\(\\int uv'=uv-\\int u'v\\).",
+              "work": "\\(-x^2\\cos x-\\int2x(-\\cos x)\\,dx\\)"
+            },
+            {
+              "explain": "Simplify.",
               "work": "\\(-x^2\\cos x+\\int2x\\cos x\\,dx\\)"
             },
             {
@@ -27034,12 +27054,20 @@
               "hint": "\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\).",
               "steps": [
                 {
+                  "explain": "Write tan as sine over cosine.",
+                  "work": "\\(I_1=\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\sin\\theta}{\\cos\\theta}\\,d\\theta\\)"
+                },
+                {
                   "explain": "Integrate.",
-                  "work": "\\(I_1=\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
+                  "work": "\\(\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
                   "explain": "Evaluate.",
-                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}=\\dfrac12\\ln2\\ \\blacksquare\\)"
+                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac12\\ln2\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27068,12 +27096,20 @@
               "hint": "Use \\(1+\\tan^2\\theta=\\sec^2\\theta\\).",
               "steps": [
                 {
-                  "explain": "Add.",
-                  "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta(1+\\tan^2\\theta)\\,d\\theta\\)"
+                  "explain": "Add the integrals.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta\\left(\\tan^2\\theta+1\\right)d\\theta\\)"
                 },
                 {
-                  "explain": "\\(u=\\tan\\theta\\).",
-                  "work": "\\(\\int_0^1u^{n-2}\\,du=\\dfrac{1}{n-1}\\ \\blacksquare\\)"
+                  "explain": "Use the identity.",
+                  "work": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\)"
+                },
+                {
+                  "explain": "Let \\(u=\\tan\\theta\\), limits 0 to 1.",
+                  "work": "\\(\\int_0^1u^{n-2}\\,du\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{1}{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27102,16 +27138,28 @@
               "hint": "Compare the integrands.",
               "steps": [
                 {
-                  "explain": "\\(0<\\tan\\theta<1\\), so higher powers are smaller.",
+                  "explain": "Inside the interval the tangent is between 0 and 1.",
+                  "work": "\\(0<\\tan\\theta<1\\)"
+                },
+                {
+                  "explain": "So higher powers are smaller.",
                   "work": "\\(I_n<I_{n-2}\\)"
                 },
                 {
-                  "explain": "Upper bound.",
+                  "explain": "Use (ii) for the upper bound.",
                   "work": "\\(2I_n<I_n+I_{n-2}=\\dfrac{1}{n-1}\\)"
                 },
                 {
-                  "explain": "Lower bound: \\(I_{n+2}<I_n\\).",
-                  "work": "\\(2I_n>I_n+I_{n+2}=\\dfrac{1}{n+1}\\ \\blacksquare\\)"
+                  "explain": "So",
+                  "work": "\\(I_n<\\dfrac{1}{2(n-1)}\\)"
+                },
+                {
+                  "explain": "Also \\(I_{n+2}<I_n\\).",
+                  "work": "\\(2I_n>I_n+I_{n+2}=\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{1}{2(n+1)}<I_n\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27140,19 +27188,27 @@
               "hint": "Climb from \\(I_1\\).",
               "steps": [
                 {
-                  "explain": "\\(I_3\\).",
-                  "work": "\\(I_3=\\dfrac12-\\dfrac12\\ln2\\)"
+                  "explain": "Use (ii) with \\(n=3\\).",
+                  "work": "\\(I_3=\\dfrac12-I_1=\\dfrac12-\\dfrac12\\ln2\\)"
                 },
                 {
-                  "explain": "\\(I_5\\).",
-                  "work": "\\(I_5=\\dfrac14-I_3=\\dfrac12\\ln2-\\dfrac14\\)"
+                  "explain": "Then with \\(n=5\\).",
+                  "work": "\\(I_5=\\dfrac14-I_3\\)"
                 },
                 {
-                  "explain": "Apply (iii).",
+                  "explain": "Simplify.",
+                  "work": "\\(I_5=\\dfrac12\\ln2-\\dfrac14\\)"
+                },
+                {
+                  "explain": "Apply (iii) with \\(n=5\\).",
                   "work": "\\(\\dfrac1{12}<\\dfrac12\\ln2-\\dfrac14<\\dfrac18\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Add \\(\\dfrac14\\).",
+                  "work": "\\(\\dfrac13<\\dfrac12\\ln2<\\dfrac38\\)"
+                },
+                {
+                  "explain": "Double.",
                   "work": "\\(\\dfrac23<\\ln2<\\dfrac34\\ \\blacksquare\\)"
                 }
               ],
