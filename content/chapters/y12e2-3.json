@@ -5164,16 +5164,20 @@
           "hint": "\\(1-i\\) is also a root.",
           "steps": [
             {
-              "explain": "Third root from the product.",
-              "work": "\\(2r=-6,\\ r=-3\\)"
+              "explain": "Real coefficients make \\(1-i\\) a root too.",
+              "work": "\\(1\\pm i\\)"
             },
             {
-              "explain": "Sum.",
-              "work": "\\(-p=2-3\\Rightarrow p=1\\)"
+              "explain": "Product of roots is \\(-6\\).",
+              "work": "\\(2r=-6\\ \\Rightarrow\\ r=-3\\)"
             },
             {
-              "explain": "Pairs.",
-              "work": "\\(q=2-6=-4\\)"
+              "explain": "Sum of roots is \\(-p\\).",
+              "work": "\\(2-3=-p\\ \\Rightarrow\\ p=1\\)"
+            },
+            {
+              "explain": "Sum of products in pairs is \\(q\\).",
+              "work": "\\(q=2+(2)(-3)=-4\\)"
             },
             {
               "explain": "Why are the other options wrong?",

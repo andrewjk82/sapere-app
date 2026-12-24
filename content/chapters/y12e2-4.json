@@ -5327,15 +5327,23 @@
               "hint": "Subtract \\(AD\\) from \\(AE\\).",
               "steps": [
                 {
-                  "explain": "Points.",
-                  "work": "\\(AD=\\dfrac23c,\\quad AE=b+\\dfrac13(c-b)\\)",
+                  "explain": "Find \\(AD\\).",
+                  "work": "\\(\\overrightarrow{AD}=\\dfrac23\\underset{\\sim}{c}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 265.0,150.0 115.0,45.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"257.8\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"265.0,150.0 256.0,153.6 256.0,146.4\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"111.7\" y2=\"51.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"115.0,45.0 114.0,54.6 107.6,51.3\" fill=\"#16a34a\"/><line x1=\"115.0\" y1=\"45.0\" x2=\"265.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"96.7\" y1=\"80.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"150.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"96.7\" cy=\"80.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"215.0\" cy=\"115.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"51.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"265.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"115.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"84.7\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"221.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"345.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"163.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"163.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"74.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"74.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
                   }
                 },
                 {
+                  "explain": "Find \\(AE\\) by going through \\(B\\).",
+                  "work": "\\(\\overrightarrow{AE}=\\underset{\\sim}{b}+\\dfrac13(\\underset{\\sim}{c}-\\underset{\\sim}{b})\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac23\\underset{\\sim}{b}+\\dfrac13\\underset{\\sim}{c}\\)"
+                },
+                {
                   "explain": "Subtract.",
-                  "work": "\\(DE=\\dfrac23b-\\dfrac13c\\ \\blacksquare\\)"
+                  "work": "\\(\\overrightarrow{DE}=\\dfrac23\\underset{\\sim}{b}-\\dfrac13\\underset{\\sim}{c}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -5364,19 +5372,31 @@
               "hint": "Write \\(DF\\) two ways.",
               "steps": [
                 {
-                  "explain": "\\(AF=kb\\), \\(DF=m\\,DE\\).",
-                  "work": "\\(kb-\\dfrac23c=m\\left(\\dfrac23b-\\dfrac13c\\right)\\)",
+                  "explain": "\\(F\\) is on line \\(AB\\) and on line \\(DE\\).",
+                  "work": "\\(\\overrightarrow{AF}=k\\underset{\\sim}{b},\\quad\\overrightarrow{DF}=m\\overrightarrow{DE}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 265.0,150.0 115.0,45.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"257.8\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"265.0,150.0 256.0,153.6 256.0,146.4\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"111.7\" y2=\"51.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"115.0,45.0 114.0,54.6 107.6,51.3\" fill=\"#16a34a\"/><line x1=\"115.0\" y1=\"45.0\" x2=\"265.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"96.7\" y1=\"80.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"150.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"96.7\" cy=\"80.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"215.0\" cy=\"115.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"51.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"265.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"115.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"84.7\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"221.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"345.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"163.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"163.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"74.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"74.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
                   }
                 },
                 {
-                  "explain": "Compare.",
-                  "work": "\\(m=2,\\ k=\\dfrac43\\)"
+                  "explain": "Go to \\(F\\) through \\(D\\).",
+                  "work": "\\(k\\underset{\\sim}{b}=\\dfrac23\\underset{\\sim}{c}+m\\left(\\dfrac23\\underset{\\sim}{b}-\\dfrac13\\underset{\\sim}{c}\\right)\\)"
+                },
+                {
+                  "explain": "Coefficient of \\(c\\).",
+                  "work": "\\(m=2\\)"
+                },
+                {
+                  "explain": "Coefficient of \\(b\\).",
+                  "work": "\\(k=\\dfrac43\\)"
+                },
+                {
+                  "explain": "Then \\(BF\\) is this.",
+                  "work": "\\(\\dfrac13\\underset{\\sim}{b}\\)"
                 },
                 {
                   "explain": "So",
-                  "work": "\\(AF:BF=\\dfrac43:\\dfrac13=4:1\\ \\blacksquare\\)"
+                  "work": "\\(AF:BF=4:1\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9878,12 +9898,16 @@
               "hint": "Find \\(\\overrightarrow{AB}\\).",
               "steps": [
                 {
-                  "explain": "Direction.",
-                  "work": "\\((-6,6,-4)=2(-3,3,-2)\\)"
+                  "explain": "Find the direction.",
+                  "work": "\\(\\overrightarrow{AB}=(-6,6,-4)\\)"
                 },
                 {
-                  "explain": "Through \\(A\\).",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Take out the factor 2.",
+                  "work": "\\(2(-3,3,-2)\\)"
+                },
+                {
+                  "explain": "Use point \\(A\\).",
+                  "work": "\\(\\underset{\\sim}{r}=(1,-2,3)+\\lambda(-3,3,-2)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9912,12 +9936,28 @@
               "hint": "Solve two equations and test the third.",
               "steps": [
                 {
-                  "explain": "From \\(x\\) and \\(y\\).",
-                  "work": "\\(\\mu=3\\lambda,\\ \\lambda=-\\dfrac23,\\ \\mu=-2\\)"
+                  "explain": "Equate the components.",
+                  "work": "\\(1-3\\lambda=1-\\mu,\\quad-2+3\\lambda=2+3\\mu\\)"
                 },
                 {
-                  "explain": "Test \\(z\\).",
-                  "work": "\\(\\dfrac{13}{3}\\ne-3\\)"
+                  "explain": "From the first.",
+                  "work": "\\(\\mu=3\\lambda\\)"
+                },
+                {
+                  "explain": "Substitute in the second.",
+                  "work": "\\(\\lambda=-\\dfrac23,\\ \\mu=-2\\)"
+                },
+                {
+                  "explain": "Test the third: left side.",
+                  "work": "\\(3-2\\lambda=\\dfrac{13}{3}\\)"
+                },
+                {
+                  "explain": "Right side.",
+                  "work": "\\(-1+\\mu=-3\\)"
+                },
+                {
+                  "explain": "They differ and the lines are not parallel, so skew.",
+                  "work": "\\(\\text{skew}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14870,8 +14910,16 @@
               "hint": "Radius is \\(CA\\).",
               "steps": [
                 {
-                  "explain": "Radius.",
-                  "work": "\\(\\sqrt{36+4+16}=2\\sqrt{14}\\ \\blacksquare\\)"
+                  "explain": "The radius is the distance from \\(C\\) to \\(A\\).",
+                  "work": "\\((6,2,-4)\\)"
+                },
+                {
+                  "explain": "Length.",
+                  "work": "\\(\\sqrt{36+4+16}=\\sqrt{56}=2\\sqrt{14}\\)"
+                },
+                {
+                  "explain": "So the equation is",
+                  "work": "\\(|\\underset{\\sim}{u}-(-3,-5,10)|=2\\sqrt{14}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -14900,8 +14948,12 @@
               "hint": "Square the radius.",
               "steps": [
                 {
-                  "explain": "Equation.",
+                  "explain": "Square the radius.",
                   "work": "\\(r^2=56\\)"
+                },
+                {
+                  "explain": "Write the Cartesian form.",
+                  "work": "\\((x+3)^2+(y+5)^2+(z-10)^2=56\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14939,11 +14991,19 @@
               "hint": "Compare with the sum of radii.",
               "steps": [
                 {
-                  "explain": "Distance.",
-                  "work": "\\(\\sqrt{36+81+9}=3\\sqrt{14}\\)"
+                  "explain": "Find the vector between the centres.",
+                  "work": "\\((-6,9,-3)\\)"
                 },
                 {
-                  "explain": "Equal to \\(2\\sqrt{14}+\\sqrt{14}\\), so they touch externally.",
+                  "explain": "Length.",
+                  "work": "\\(\\sqrt{36+81+9}=\\sqrt{126}=3\\sqrt{14}\\)"
+                },
+                {
+                  "explain": "Add the radii.",
+                  "work": "\\(2\\sqrt{14}+\\sqrt{14}=3\\sqrt{14}\\)"
+                },
+                {
+                  "explain": "Distance equals the sum, so they touch at one point.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -14973,15 +15033,19 @@
               "hint": "Substitute the line into the sphere.",
               "steps": [
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute a point of the line into the sphere.",
                   "work": "\\((2\\lambda-3)^2+(\\lambda+2)^2+(\\lambda+1)^2=56\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(6\\lambda^2-6\\lambda+14=56\\)"
                 },
                 {
                   "explain": "Simplify.",
                   "work": "\\(\\lambda^2-\\lambda-7=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Use the formula.",
                   "work": "\\(\\lambda=\\dfrac{1\\pm\\sqrt{29}}{2}\\)"
                 },
                 {
@@ -21752,12 +21816,20 @@
           "hint": "\\(\\underset{\\sim}{v}\\) is a unit vector.",
           "steps": [
             {
-              "explain": "\\(|v|=1\\), so the components are the direction cosines.",
+              "explain": "Check the length.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\dfrac12\\sqrt{2+1+1}=1\\)"
+            },
+            {
+              "explain": "For a unit vector the components are direction cosines.",
               "work": "\\(\\cos\\alpha=\\dfrac{\\sqrt2}{2},\\ \\cos\\beta=-\\dfrac12,\\ \\cos\\gamma=\\dfrac12\\)"
             },
             {
-              "explain": "Angles.",
-              "work": "\\(45°,\\ 120°,\\ 60°\\)"
+              "explain": "Find the angles.",
+              "work": "\\(45^\\circ,\\ 120^\\circ,\\ 60^\\circ\\)"
+            },
+            {
+              "explain": "The matching statement uses the first two.",
+              "work": "\\(45^\\circ\\ (x),\\ 120^\\circ\\ (y)\\)"
             },
             {
               "explain": "Why are the other options wrong?",

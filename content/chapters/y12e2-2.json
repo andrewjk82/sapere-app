@@ -4449,11 +4449,19 @@
           "hint": "Negate each part and change “or” to “and”.",
           "steps": [
             {
-              "explain": "Negate each part.",
-              "work": "\\(x\\le3,\\quad x\\ge-3\\)"
+              "explain": "The negation of an 'or' is an 'and' of negations.",
+              "work": "\\(\\neg(P\\vee Q)=\\neg P\\wedge\\neg Q\\)"
             },
             {
-              "explain": "Join with “and”.",
+              "explain": "Negate the first part.",
+              "work": "\\(x\\le3\\)"
+            },
+            {
+              "explain": "Negate the second.",
+              "work": "\\(x\\ge-3\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(-3\\le x\\le3\\)"
             },
             {
@@ -4492,8 +4500,20 @@
           "hint": "Can one value of \\(y\\) stand for all \\(y\\)?",
           "steps": [
             {
-              "explain": "D needs every \\(y\\) to equal one number.",
-              "work": "\\(\\text{false}\\)"
+              "explain": "Look at what option D claims.",
+              "work": "\\(\\exists x\\,\\forall y:\\ y=1-2x\\)"
+            },
+            {
+              "explain": "For a fixed \\(x\\) the right side is a single number.",
+              "work": "\\(1-2x\\)"
+            },
+            {
+              "explain": "But \\(y\\) takes every non-negative integer.",
+              "work": "\\(y=0,1,2,\\ldots\\)"
+            },
+            {
+              "explain": "So it is false.",
+              "work": "\\(\\text{FALSE}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7205,16 +7225,24 @@
           "hint": "Which remainder can \\(n\\) have?",
           "steps": [
             {
-              "explain": "Neither \\(n\\) nor \\(n+1\\) is a multiple of 3.",
+              "explain": "Neither is a multiple of 3, so \\(n\\) leaves remainder 1.",
               "work": "\\(n=3k+1\\)"
             },
             {
               "explain": "Factorise the sum of cubes.",
-              "work": "\\((2n+1)(n^2+n+1)\\)"
+              "work": "\\(n^3+(n+1)^3=(2n+1)(n^2+n+1)\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\((6k+3)(9k^2+9k+3)=9(2k+1)(3k^2+3k+1)\\ \\blacksquare\\)"
+              "explain": "Substitute the first factor.",
+              "work": "\\(2n+1=3(2k+1)\\)"
+            },
+            {
+              "explain": "Substitute the second.",
+              "work": "\\(n^2+n+1=3(3k^2+3k+1)\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(9(2k+1)(3k^2+3k+1)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10691,15 +10719,19 @@
               "hint": "Start from \\(p=2m+1\\).",
               "steps": [
                 {
-                  "explain": "Let \\(p\\) be odd, \\(p=2m+1\\).",
+                  "explain": "Prove the contrapositive: if \\(p\\) is odd then \\(p^3\\) is odd.",
+                  "work": "\\(p=2m+1\\)"
+                },
+                {
+                  "explain": "Cube.",
                   "work": "\\(p^3=8m^3+12m^2+6m+1\\)"
                 },
                 {
-                  "explain": "This is odd.",
+                  "explain": "Write as twice an integer plus 1.",
                   "work": "\\(2(4m^3+6m^2+3m)+1\\)"
                 },
                 {
-                  "explain": "By contrapositive the statement holds.",
+                  "explain": "This is odd, so the statement holds.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -10729,15 +10761,27 @@
               "hint": "Assume lowest terms.",
               "steps": [
                 {
-                  "explain": "Assume \\(\\sqrt[3]{2}=\\dfrac pq\\), coprime.",
+                  "explain": "Assume it is rational, in lowest terms.",
+                  "work": "\\(\\sqrt[3]2=\\dfrac pq\\)"
+                },
+                {
+                  "explain": "Cube.",
                   "work": "\\(p^3=2q^3\\)"
                 },
                 {
-                  "explain": "By (i) \\(p\\) is even, \\(p=2k\\).",
+                  "explain": "So \\(p^3\\) is even, and by (i) \\(p\\) is even.",
+                  "work": "\\(p=2k\\)"
+                },
+                {
+                  "explain": "Substitute.",
                   "work": "\\(q^3=4k^3\\)"
                 },
                 {
-                  "explain": "So \\(q\\) is even, a contradiction.",
+                  "explain": "So \\(q\\) is even too.",
+                  "work": "\\(2\\mid q\\)"
+                },
+                {
+                  "explain": "This contradicts lowest terms.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -17058,12 +17102,20 @@
               "hint": "Write as one fraction.",
               "steps": [
                 {
-                  "explain": "\\((a+b)^2\\ge4ab\\).",
+                  "explain": "Start from a square.",
+                  "work": "\\((a-b)^2\\ge0\\ \\Rightarrow\\ (a+b)^2\\ge4ab\\)"
+                },
+                {
+                  "explain": "With \\(a+b=6\\).",
                   "work": "\\(ab\\le9\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac1a+\\dfrac1b=\\dfrac{6}{ab}\\ge\\dfrac23\\ \\blacksquare\\)"
+                  "explain": "Add the fractions.",
+                  "work": "\\(\\dfrac1a+\\dfrac1b=\\dfrac{6}{ab}\\)"
+                },
+                {
+                  "explain": "A smaller bottom gives a larger value.",
+                  "work": "\\(\\dfrac{6}{ab}\\ge\\dfrac23\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -17092,12 +17144,20 @@
               "hint": "Two inequalities.",
               "steps": [
                 {
-                  "explain": "Squares.",
+                  "explain": "From a square.",
                   "work": "\\(\\dfrac{1}{a^2}+\\dfrac{1}{b^2}\\ge\\dfrac{2}{ab}\\)"
                 },
                 {
-                  "explain": "\\(c^2\\ge4ab\\).",
-                  "work": "\\(\\dfrac{2}{ab}\\ge\\dfrac{8}{c^2}\\ \\blacksquare\\)"
+                  "explain": "Also from \\(a+b=c\\).",
+                  "work": "\\(c^2\\ge4ab\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{1}{ab}\\ge\\dfrac{4}{c^2}\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{1}{a^2}+\\dfrac{1}{b^2}\\ge\\dfrac{8}{c^2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -22209,15 +22269,23 @@
               "hint": "Use \\(-\\dfrac13\\alpha^k=\\alpha^{k+1}\\).",
               "steps": [
                 {
-                  "explain": "\\(n=1\\).",
-                  "work": "\\(2\\times\\dfrac{\\dfrac23}{\\dfrac43}\\)"
+                  "explain": "Check \\(n=1\\).",
+                  "work": "\\(2\\times\\dfrac{1-\\dfrac13}{1+\\dfrac13}=1\\)"
                 },
                 {
-                  "explain": "Assume for \\(k\\) and substitute.",
-                  "work": "\\(x_{k+1}=\\dfrac{4(1-\\alpha^k)+2(1+\\alpha^k)}{(1-\\alpha^k)+2(1+\\alpha^k)}=\\dfrac{6-2\\alpha^k}{3+\\alpha^k}\\)"
+                  "explain": "Assume it for \\(n=k\\) and substitute into the rule.",
+                  "work": "\\(x_{k+1}=\\dfrac{4+x_k}{1+x_k}\\)"
                 },
                 {
-                  "explain": "Divide by 3.",
+                  "explain": "Multiply top and bottom by \\(1-\\alpha^k\\).",
+                  "work": "\\(\\dfrac{4(1-\\alpha^k)+2(1+\\alpha^k)}{(1-\\alpha^k)+2(1+\\alpha^k)}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{6-2\\alpha^k}{3+\\alpha^k}\\)"
+                },
+                {
+                  "explain": "Divide top and bottom by 3, using \\(\\alpha=-\\dfrac13\\).",
                   "work": "\\(2\\left(\\dfrac{1+\\alpha^{k+1}}{1-\\alpha^{k+1}}\\right)\\ \\blacksquare\\)"
                 }
               ],
@@ -22247,8 +22315,16 @@
               "hint": "\\(\\alpha^n\\to0\\).",
               "steps": [
                 {
-                  "explain": "Limit.",
-                  "work": "\\(2\\times\\dfrac{1+0}{1-0}=2\\)"
+                  "explain": "Since \\(|\\alpha|<1\\).",
+                  "work": "\\(\\alpha^n\\to0\\)"
+                },
+                {
+                  "explain": "Put this into the formula.",
+                  "work": "\\(2\\times\\dfrac{1+0}{1-0}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(x_n\\to2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

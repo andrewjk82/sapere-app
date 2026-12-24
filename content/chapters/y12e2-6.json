@@ -7058,11 +7058,19 @@
           "hint": "Add the two forms of the integral.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(I=\\int_0^{\\pi}(\\pi-y)\\sin y\\,dy=\\pi\\int_0^{\\pi}\\sin x\\,dx-I\\)"
+              "explain": "Substitute \\(x=\\pi-y\\).",
+              "work": "\\(dx=-dy\\)"
             },
             {
-              "explain": "So",
+              "explain": "The limits swap, which removes the minus.",
+              "work": "\\(I=\\int_0^{\\pi}(\\pi-y)\\sin(\\pi-y)\\,dy\\)"
+            },
+            {
+              "explain": "Use \\(\\sin(\\pi-y)=\\sin y\\).",
+              "work": "\\(I=\\pi\\int_0^{\\pi}\\sin y\\,dy-I\\)"
+            },
+            {
+              "explain": "Solve.",
               "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^{\\pi}\\sin x\\,dx\\)"
             },
             {
@@ -7101,8 +7109,16 @@
           "hint": "Compare the integrands.",
           "steps": [
             {
-              "explain": "On \\(\\left(0,\\dfrac{\\pi}{4}\\right)\\), \\(0<\\tan x<1\\).",
+              "explain": "On the interval the tangent is between 0 and 1.",
+              "work": "\\(0<\\tan x<1\\)"
+            },
+            {
+              "explain": "Higher powers are then smaller.",
               "work": "\\(\\tan^3x<\\tan^2x\\)"
+            },
+            {
+              "explain": "So the integral inequality with tan cubed larger is false.",
+              "work": "\\(\\int\\tan^2x<\\int\\tan^3x\\ \\text{false}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -12167,8 +12183,20 @@
           "hint": "Use \\(\\dfrac{A}{x+2}+\\dfrac{Bx+C}{x^2+1}\\).",
           "steps": [
             {
-              "explain": "Coefficients.",
-              "work": "\\(A=-1,\\ B=1,\\ C=2\\)"
+              "explain": "Set up the form.",
+              "work": "\\(\\dfrac{A}{x+2}+\\dfrac{Bx+C}{x^2+1}\\)"
+            },
+            {
+              "explain": "Multiply out.",
+              "work": "\\(4x+3=A(x^2+1)+(Bx+C)(x+2)\\)"
+            },
+            {
+              "explain": "Put \\(x=-2\\).",
+              "work": "\\(-5=5A\\ \\Rightarrow\\ A=-1\\)"
+            },
+            {
+              "explain": "Compare coefficients.",
+              "work": "\\(B=1,\\ C=2\\)"
             },
             {
               "explain": "Integrate.",
@@ -18443,8 +18471,20 @@
               "hint": "Let \\(u=1-x^2\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
+                  "explain": "Let \\(u=1-x^2\\).",
+                  "work": "\\(du=-2x\\,dx,\\quad x^2=1-u\\)"
+                },
+                {
+                  "explain": "Change limits.",
+                  "work": "\\(0\\to1,\\quad\\dfrac{\\sqrt3}{2}\\to\\dfrac14\\)"
+                },
+                {
+                  "explain": "Rewrite.",
                   "work": "\\(\\dfrac12\\int_{\\frac14}^1\\left(u^{-\\frac12}-u^{\\frac12}\\right)du\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac12\\left[2u^{\\frac12}-\\dfrac23u^{\\frac32}\\right]_{\\frac14}^1\\)"
                 },
                 {
                   "explain": "Evaluate.",
@@ -18486,12 +18526,20 @@
               "hint": "\\(u=\\cos^{-1}x\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(\\left[x^3\\cos^{-1}x\\right]_0^{\\frac{\\sqrt3}{2}}+\\int_0^{\\frac{\\sqrt3}{2}}\\dfrac{x^3}{\\sqrt{1-x^2}}dx\\)"
+                  "explain": "Use parts with \\(u=\\cos^{-1}x\\).",
+                  "work": "\\(du=-\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x^3\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(\\dfrac{3\\sqrt3}{8}\\times\\dfrac{\\pi}{6}+\\dfrac{5}{24}\\)"
+                  "explain": "Apply.",
+                  "work": "\\(\\left[x^3\\cos^{-1}x\\right]_0^{\\frac{\\sqrt3}{2}}+\\int_0^{\\frac{\\sqrt3}{2}}\\dfrac{x^3}{\\sqrt{1-x^2}}\\,dx\\)"
+                },
+                {
+                  "explain": "The bracket.",
+                  "work": "\\(\\dfrac{3\\sqrt3}{8}\\times\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(\\dfrac{\\sqrt3\\,\\pi}{16}+\\dfrac{5}{24}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20625,8 +20673,16 @@
               "hint": "Use the binomial theorem.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\((1+\\tan^2\\theta)^n\\ \\blacksquare\\)"
+                  "explain": "Use the identity.",
+                  "work": "\\(\\sec^2\\theta=1+\\tan^2\\theta\\)"
+                },
+                {
+                  "explain": "Raise to the power \\(n\\).",
+                  "work": "\\(\\sec^{2n}\\theta=(1+\\tan^2\\theta)^n\\)"
+                },
+                {
+                  "explain": "Expand binomially.",
+                  "work": "\\(\\sum_{k=0}^n\\dbinom{n}{k}\\tan^{2k}\\theta\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -20655,12 +20711,24 @@
               "hint": "Let \\(u=\\tan\\theta\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(\\int(1+3u^2+3u^4+u^6)\\,du\\)"
+                  "explain": "Split as suggested.",
+                  "work": "\\(\\sec^8\\theta=\\sec^6\\theta\\sec^2\\theta\\)"
+                },
+                {
+                  "explain": "Use (i) with \\(n=3\\).",
+                  "work": "\\((1+3\\tan^2\\theta+3\\tan^4\\theta+\\tan^6\\theta)\\sec^2\\theta\\)"
+                },
+                {
+                  "explain": "Let \\(u=\\tan\\theta\\).",
+                  "work": "\\(du=\\sec^2\\theta\\,d\\theta\\)"
                 },
                 {
                   "explain": "Integrate.",
                   "work": "\\(u+u^3+\\dfrac35u^5+\\dfrac17u^7+C\\)"
+                },
+                {
+                  "explain": "Replace \\(u\\).",
+                  "work": "\\(\\tan\\theta+\\tan^3\\theta+\\dfrac35\\tan^5\\theta+\\dfrac17\\tan^7\\theta+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27914,8 +27982,16 @@
               "hint": "Integrate by parts.",
               "steps": [
                 {
-                  "explain": "Parts with \\(v=1+x\\).",
+                  "explain": "Use parts with \\(u=\\ln(1+x)\\), \\(v=1+x\\).",
+                  "work": "\\(du=\\dfrac{dx}{1+x}\\)"
+                },
+                {
+                  "explain": "Apply.",
                   "work": "\\((1+x)\\ln(1+x)-\\int1\\,dx\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\((1+x)\\ln(1+x)-x+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27953,15 +28029,23 @@
               "hint": "Use (i).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_n=\\left[x^n((1+x)\\ln(1+x)-x)\\right]_0^1-n\\int_0^1x^{n-1}((1+x)\\ln(1+x)-x)\\,dx\\)"
+                  "explain": "Use parts with \\(dv=\\ln(1+x)\\,dx\\).",
+                  "work": "\\(v=(1+x)\\ln(1+x)-x\\)"
                 },
                 {
-                  "explain": "Split.",
+                  "explain": "Apply.",
+                  "work": "\\(I_n=\\left[x^nv\\right]_0^1-n\\int_0^1x^{n-1}v\\,dx\\)"
+                },
+                {
+                  "explain": "The bracket.",
+                  "work": "\\(2\\ln2-1\\)"
+                },
+                {
+                  "explain": "Expand the integrand.",
                   "work": "\\(I_n=2\\ln2-1-n(I_{n-1}+I_n)+\\dfrac{n}{n+1}\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Collect \\(I_n\\).",
                   "work": "\\((n+1)I_n=2\\ln2-\\dfrac{1}{n+1}-nI_{n-1}\\ \\blacksquare\\)"
                 }
               ],
@@ -27991,16 +28075,20 @@
               "hint": "Substitute repeatedly.",
               "steps": [
                 {
-                  "explain": "Apply twice.",
+                  "explain": "Use (ii) for \\(n\\) and for \\(n-1\\) and subtract.",
                   "work": "\\((n+1)I_n=(n-1)I_{n-2}+\\dfrac1n-\\dfrac{1}{n+1}\\)"
                 },
                 {
-                  "explain": "\\(n=1\\).",
-                  "work": "\\(2I_1=1-\\dfrac12\\)"
+                  "explain": "Start at \\(n=1\\); \\(I_0=2\\ln2-1\\).",
+                  "work": "\\(2I_1=2\\ln2-\\dfrac12-I_0=1-\\dfrac12\\)"
                 },
                 {
-                  "explain": "Build up over odd \\(n\\).",
-                  "work": "\\(1-\\dfrac12+\\cdots+\\dfrac1n-\\dfrac{1}{n+1}\\ \\blacksquare\\)"
+                  "explain": "Apply the step for \\(n=3,5,\\ldots\\).",
+                  "work": "\\(4I_3=1-\\dfrac12+\\dfrac13-\\dfrac14\\)"
+                },
+                {
+                  "explain": "Continuing for odd \\(n\\).",
+                  "work": "\\((n+1)I_n=1-\\dfrac12+\\dfrac13-\\cdots-\\dfrac{1}{n+1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [

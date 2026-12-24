@@ -15163,12 +15163,24 @@
           "hint": "Raise each option to the sixth power.",
           "steps": [
             {
-              "explain": "Sixth roots of \\(i=e^{\frac{\\pi}{2}i}\\).",
-              "work": "\\(\\theta=\\dfrac{\\pi}{12}+\\dfrac{k\\pi}{3}=\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12},\\dfrac{3\\pi}{4},\\ldots\\)"
+              "explain": "Write \\(i\\) with all its arguments.",
+              "work": "\\(i=e^{i\\left(\\frac{\\pi}{2}+2k\\pi\\right)}\\)"
             },
             {
-              "explain": "So two of the options work.",
-              "work": "\\(\\text{C and D}\\)"
+              "explain": "Divide the argument by 6 to get the sixth roots.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{12}+\\dfrac{k\\pi}{3}\\)"
+            },
+            {
+              "explain": "List the first few.",
+              "work": "\\(\\dfrac{\\pi}{12},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4},\\ \\ldots\\)"
+            },
+            {
+              "explain": "Option C appears in the list.",
+              "work": "\\(\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Option D appears too, so two options are correct.",
+              "work": "\\(\\dfrac{\\pi}{12}\\)"
             }
           ],
           "keyPoints": [
@@ -15197,7 +15209,15 @@
           "hint": "Multiply by 7, then bring into \\((-\\pi,\\pi]\\).",
           "steps": [
             {
-              "explain": "Argument.",
+              "explain": "De Moivre multiplies the argument by 7.",
+              "work": "\\(\\arg z^7=\\dfrac{7\\pi}{5}\\)"
+            },
+            {
+              "explain": "This is outside the principal range.",
+              "work": "\\(\\dfrac{7\\pi}{5}>\\pi\\)"
+            },
+            {
+              "explain": "Subtract a full turn.",
               "work": "\\(\\dfrac{7\\pi}{5}-2\\pi=-\\dfrac{3\\pi}{5}\\)"
             },
             {
@@ -15242,12 +15262,24 @@
               "hint": "Use polar form.",
               "steps": [
                 {
-                  "explain": "Polar form.",
+                  "explain": "Write \\(1+i\\) in polar form.",
+                  "work": "\\(1+i=\\sqrt2\\,\\mathrm{cis}\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "And \\(1-i\\).",
+                  "work": "\\(1-i=\\sqrt2\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)"
+                },
+                {
+                  "explain": "Raise both to the power \\(n\\).",
                   "work": "\\((\\sqrt2)^n\\left(\\mathrm{cis}\\dfrac{n\\pi}{4}+\\mathrm{cis}\\left(-\\dfrac{n\\pi}{4}\\right)\\right)\\)"
                 },
                 {
-                  "explain": "Add.",
-                  "work": "\\(2(\\sqrt2)^n\\cos\\dfrac{n\\pi}{4}=(\\sqrt2)^{n+2}\\cos\\dfrac{n\\pi}{4}\\ \\blacksquare\\)"
+                  "explain": "The sine parts cancel.",
+                  "work": "\\(2(\\sqrt2)^n\\cos\\dfrac{n\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Since \\(2=(\\sqrt2)^2\\).",
+                  "work": "\\((\\sqrt2)^{n+2}\\cos\\dfrac{n\\pi}{4}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15276,16 +15308,20 @@
               "hint": "Use the binomial theorem.",
               "steps": [
                 {
-                  "explain": "Add the expansions.",
-                  "work": "\\(2\\left(\\binom n0-\\binom n2+\\cdots+\\binom nn\\right)\\)"
+                  "explain": "Expand both powers binomially and add; odd powers cancel.",
+                  "work": "\\(2\\left(\\dbinom n0-\\dbinom n2+\\dbinom n4-\\cdots+\\dbinom nn\\right)\\)"
                 },
                 {
-                  "explain": "Use (i).",
-                  "work": "\\(=(\\sqrt2)^{n+2}\\cos\\dfrac{n\\pi}{4}\\)"
+                  "explain": "By (i) this equals the following.",
+                  "work": "\\((\\sqrt2)^{n+2}\\cos\\dfrac{n\\pi}{4}\\)"
                 },
                 {
-                  "explain": "\\(\\cos\\dfrac{n\\pi}{4}=(-1)^{\\frac n4}\\), divide by 2.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "For \\(n\\) divisible by 4.",
+                  "work": "\\(\\cos\\dfrac{n\\pi}{4}=(-1)^{\\frac n4}\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
+                  "work": "\\((-1)^{\\frac n4}(\\sqrt2)^n\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15331,8 +15367,16 @@
               "hint": "Sum the series.",
               "steps": [
                 {
-                  "explain": "GP.",
-                  "work": "\\(\\dfrac{\\mu^7-1}{\\mu-1}=0\\ \\blacksquare\\)"
+                  "explain": "\\(\\mu\\) is a seventh root of unity and not 1.",
+                  "work": "\\(\\mu^7=1,\\ \\mu\\ne1\\)"
+                },
+                {
+                  "explain": "The sum is a geometric series.",
+                  "work": "\\(1+\\mu+\\cdots+\\mu^6=\\dfrac{\\mu^7-1}{\\mu-1}\\)"
+                },
+                {
+                  "explain": "The top is zero.",
+                  "work": "\\(0\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15361,11 +15405,15 @@
               "hint": "Conjugate each term.",
               "steps": [
                 {
-                  "explain": "Real coefficients.",
-                  "work": "\\(\\beta=\\overline{\\alpha}\\)"
+                  "explain": "The quadratic has real coefficients, so the other root is the conjugate.",
+                  "work": "\\(\\beta=\\overline\\alpha\\)"
                 },
                 {
-                  "explain": "\\(\\overline{\\mu^k}=\\mu^{7-k}\\).",
+                  "explain": "Conjugate each power.",
+                  "work": "\\(\\overline{\\mu^k}=\\mu^{7-k}\\)"
+                },
+                {
+                  "explain": "Apply to \\(\\mu,\\mu^2,\\mu^4\\).",
                   "work": "\\(\\beta=\\mu^6+\\mu^5+\\mu^3\\ \\blacksquare\\)"
                 }
               ],
@@ -15395,12 +15443,24 @@
               "hint": "Find \\(\\alpha+\\beta\\) and \\(\\alpha\\beta\\).",
               "steps": [
                 {
-                  "explain": "Sum.",
-                  "work": "\\(\\alpha+\\beta=-1\\Rightarrow a=1\\)"
+                  "explain": "Add the roots using (i).",
+                  "work": "\\(\\alpha+\\beta=\\mu+\\mu^2+\\cdots+\\mu^6=-1\\)"
                 },
                 {
-                  "explain": "Product.",
-                  "work": "\\(\\alpha\\beta=3+(-1)=2\\)"
+                  "explain": "So",
+                  "work": "\\(a=1\\)"
+                },
+                {
+                  "explain": "Multiply out the product.",
+                  "work": "\\(\\alpha\\beta=(\\mu+\\mu^2+\\mu^4)(\\mu^3+\\mu^5+\\mu^6)\\)"
+                },
+                {
+                  "explain": "Reduce with \\(\\mu^7=1\\).",
+                  "work": "\\(3+(\\mu+\\mu^2+\\cdots+\\mu^6)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(b=\\alpha\\beta=2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15438,16 +15498,24 @@
               "hint": "Solve the quadratic.",
               "steps": [
                 {
-                  "explain": "Solve \\(x^2+x+2=0\\).",
+                  "explain": "Solve the quadratic.",
                   "work": "\\(x=\\dfrac{-1\\pm i\\sqrt7}{2}\\)"
                 },
                 {
-                  "explain": "Imaginary part of \\(\\alpha\\).",
+                  "explain": "The imaginary part of \\(\\alpha\\) is this.",
                   "work": "\\(\\sin\\dfrac{2\\pi}{7}+\\sin\\dfrac{4\\pi}{7}+\\sin\\dfrac{8\\pi}{7}\\)"
                 },
                 {
-                  "explain": "Rewrite; it is positive.",
-                  "work": "\\(\\sin\\dfrac{2\\pi}{7}+\\sin\\dfrac{3\\pi}{7}-\\sin\\dfrac{\\pi}{7}=\\dfrac{\\sqrt7}{2}\\ \\blacksquare\\)"
+                  "explain": "Rewrite each angle.",
+                  "work": "\\(\\sin\\dfrac{4\\pi}{7}=\\sin\\dfrac{3\\pi}{7},\\quad\\sin\\dfrac{8\\pi}{7}=-\\sin\\dfrac{\\pi}{7}\\)"
+                },
+                {
+                  "explain": "This is positive, so take the plus sign.",
+                  "work": "\\(\\dfrac{\\sqrt7}{2}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(-\\sin\\dfrac{\\pi}{7}+\\sin\\dfrac{2\\pi}{7}+\\sin\\dfrac{3\\pi}{7}=\\dfrac{\\sqrt7}{2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26739,14 +26807,22 @@
           "hint": "Compare the two angles from a point on a ray.",
           "steps": [
             {
-              "explain": "On the parts of the line outside the segment, the vectors from \\(i\\) and from \\(1\\) point the same way.",
-              "work": "\\(\\arg(z-i)=\\arg(z-1)\\)",
+              "explain": "The path is the line through \\(i\\) and 1, outside the segment between them.",
+              "work": "\\(z\\ \\text{outside the segment}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 225\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"130.0\" x2=\"238.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"245.0,130.0 237.0,133.2 237.0,126.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"215.0\" x2=\"130.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"130.0,18.0 133.2,26.0 126.8,26.0\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"90.0\" x2=\"80.1\" y2=\"40.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,35.0 83.9,38.8 78.8,43.9\" fill=\"#dc2626\"/><line x1=\"170.0\" y1=\"130.0\" x2=\"219.9\" y2=\"179.9\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"225.0,185.0 216.1,181.2 221.2,176.1\" fill=\"#2563eb\"/><line x1=\"130.0\" y1=\"90.0\" x2=\"170.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"130\" cy=\"90\" r=\"4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"130\" r=\"4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"117.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text></svg>"
               }
             },
             {
-              "explain": "So",
+              "explain": "From there the vectors from \\(i\\) and from 1 point the same way.",
+              "work": "\\(z-i,\\ z-1\\ \\text{parallel}\\)"
+            },
+            {
+              "explain": "So their arguments are equal.",
+              "work": "\\(\\arg(z-i)=\\arg(z-1)\\)"
+            },
+            {
+              "explain": "Rearrange.",
               "work": "\\(\\arg(z-i)-\\arg(z-1)=0\\)"
             },
             {

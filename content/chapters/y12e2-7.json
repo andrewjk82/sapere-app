@@ -4363,16 +4363,24 @@
           "hint": "Use \\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
           "steps": [
             {
-              "explain": "Integrate the acceleration.",
+              "explain": "Write the acceleration.",
+              "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=\\dfrac{6}{x^3}-\\dfrac{10}{x^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
               "work": "\\(\\dfrac12v^2=-\\dfrac{3}{x^2}+\\dfrac{10}{x}+c\\)"
             },
             {
-              "explain": "\\(v=0\\) at \\(x=1\\).",
+              "explain": "At rest when \\(x=1\\).",
               "work": "\\(c=-7\\)"
             },
             {
-              "explain": "So",
+              "explain": "Put over \\(x^2\\).",
               "work": "\\(v^2=\\dfrac{2}{x^2}(-3+10x-7x^2)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(v=\\pm\\dfrac{\\sqrt2}{x}\\sqrt{-3+10x-7x^2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4419,18 +4427,26 @@
               "hint": "Resolve both directions.",
               "steps": [
                 {
-                  "explain": "Vertical.",
+                  "explain": "Resolve vertically: the force has an upward part.",
                   "work": "\\(N=50-F\\sin\\theta\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 180\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"165.0\" x2=\"320.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"140.0,105.0 200.0,105.0 200.0,165.0 140.0,165.0\" fill=\"#e0e7ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"275.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"240.3\" y2=\"53.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"245.0,48.0 241.9,57.2 236.4,52.5\" fill=\"#dc2626\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"170.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"45.2\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.6,47.0 166.4,47.0\" fill=\"#2563eb\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"110.0\" y1=\"135.0\" x2=\"79.2\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,135.0 81.0,131.4 81.0,138.6\" fill=\"#16a34a\"/><polyline points=\"210.0,135.0 209.9,132.9 209.8,130.8 209.5,128.7 209.1,126.7 208.6,124.6 208.0,122.6 207.3,120.7 206.5,118.7 205.6,116.8 204.6,115.0 203.5,113.2 202.4,111.5 201.1,109.8 199.7,108.2 198.3,106.7 196.8,105.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"255.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"60.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"78.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"300.0\" y1=\"45.0\" x2=\"300.0\" y2=\"92.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,100.0 296.4,91.0 303.6,91.0\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 N</text></svg>"
                   }
                 },
                 {
-                  "explain": "Horizontal.",
-                  "work": "\\(F\\cos\\theta=0.2N\\)"
+                  "explain": "Friction is this.",
+                  "work": "\\(R=0.2N\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "On the point of moving the horizontal forces balance.",
+                  "work": "\\(F\\cos\\theta=0.2(50-F\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Multiply by 5.",
+                  "work": "\\(5F\\cos\\theta+F\\sin\\theta=50\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(F=\\dfrac{50}{5\\cos\\theta+\\sin\\theta}\\ \\blacksquare\\)"
                 }
               ],
@@ -4460,12 +4476,20 @@
               "hint": "Maximise the denominator.",
               "steps": [
                 {
-                  "explain": "Maximum of \\(5\\cos\\theta+\\sin\\theta\\).",
-                  "work": "\\(\\sqrt{26}\\)"
+                  "explain": "\\(F\\) is least when the bottom is greatest.",
+                  "work": "\\(5\\cos\\theta+\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Its greatest value is this.",
+                  "work": "\\(\\sqrt{5^2+1^2}=\\sqrt{26}\\)"
+                },
+                {
+                  "explain": "The angle is in range.",
+                  "work": "\\(\\tan\\theta=\\dfrac15\\)"
                 },
                 {
                   "explain": "So",
-                  "work": "\\(F_{\\min}=\\dfrac{50}{\\sqrt{26}}\\)"
+                  "work": "\\(F_{\\min}=\\dfrac{50}{\\sqrt{26}}\\ \\mathrm{N}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8375,11 +8399,15 @@
           "hint": "Solve \\(\\cos nt=\\dfrac12\\).",
           "steps": [
             {
-              "explain": "Half-way.",
+              "explain": "Halfway towards \\(O\\) means half the amplitude.",
+              "work": "\\(a\\cos nt=\\dfrac a2\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(nt=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "With \\(n=\\dfrac{2\\pi}{T}\\).",
+              "explain": "Use \\(n=\\dfrac{2\\pi}{T}\\).",
               "work": "\\(t=\\dfrac T6\\)"
             },
             {
@@ -8424,8 +8452,16 @@
               "hint": "Differentiate.",
               "steps": [
                 {
-                  "explain": "Differentiate with \\(n=\\dfrac{2\\pi}{T}\\).",
-                  "work": "\\(\\dot x=an\\cos nt\\ \\blacksquare\\)"
+                  "explain": "Write \\(n\\) using the period.",
+                  "work": "\\(n=\\dfrac{2\\pi}{T}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dot x=an\\cos nt\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dot x=\\dfrac{2a\\pi}{T}\\cos\\left(\\dfrac{2\\pi}{T}t\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -8454,16 +8490,24 @@
               "hint": "Divide the two equations.",
               "steps": [
                 {
-                  "explain": "At \\(P\\).",
-                  "work": "\\(D=a\\sin nt,\\ V=an\\cos nt\\)"
+                  "explain": "At \\(P\\) the position is this.",
+                  "work": "\\(D=a\\sin nt\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "The velocity is this.",
+                  "work": "\\(V=an\\cos nt\\)"
+                },
+                {
+                  "explain": "Divide to remove \\(a\\).",
+                  "work": "\\(\\tan nt=\\dfrac{nD}{V}\\)"
+                },
+                {
+                  "explain": "Put in \\(n\\).",
                   "work": "\\(\\tan nt=\\dfrac{2\\pi D}{VT}\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(t=\\dfrac{T}{2\\pi}\\tan^{-1}\\dfrac{2\\pi D}{VT}\\ \\blacksquare\\)"
+                  "explain": "So",
+                  "work": "\\(t=\\dfrac{T}{2\\pi}\\tan^{-1}\\left(\\dfrac{2\\pi D}{VT}\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -8492,12 +8536,16 @@
               "hint": "Use symmetry.",
               "steps": [
                 {
-                  "explain": "Second solution.",
+                  "explain": "The second time at the same position satisfies this.",
                   "work": "\\(nt_2=\\pi-nt_1\\)"
                 },
                 {
-                  "explain": "Tangent.",
-                  "work": "\\(\\tan nt_2=-\\tan nt_1=-\\dfrac{2\\pi D}{VT}\\ \\blacksquare\\)"
+                  "explain": "Take the tangent.",
+                  "work": "\\(\\tan nt_2=-\\tan nt_1\\)"
+                },
+                {
+                  "explain": "Use (ii).",
+                  "work": "\\(\\tan\\left(\\dfrac{2\\pi}{T}t_2\\right)=-\\dfrac{2\\pi D}{VT}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24116,12 +24164,20 @@
               "hint": "Treat components separately.",
               "steps": [
                 {
-                  "explain": "Horizontal.",
-                  "work": "\\(\\dot x=u_0e^{-kt},\\ x=\\dfrac{u_0}{k}(1-e^{-kt})\\)"
+                  "explain": "Resistance opposes motion, giving these equations.",
+                  "work": "\\(\\ddot x=-k\\dot x,\\quad\\ddot y=-g-k\\dot y\\)"
                 },
                 {
-                  "explain": "Vertical velocity.",
-                  "work": "\\(\\dot y=\\left(v_0+\\dfrac{g}{k}\\right)e^{-kt}-\\dfrac{g}{k}\\)"
+                  "explain": "Solve horizontally.",
+                  "work": "\\(\\dot x=u_0e^{-kt}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=\\dfrac{u_0}{k}(1-e^{-kt})\\)"
+                },
+                {
+                  "explain": "Solve the vertical velocity.",
+                  "work": "\\(\\dot y=\\left(v_0+\\dfrac gk\\right)e^{-kt}-\\dfrac gk\\)"
                 },
                 {
                   "explain": "Integrate with \\(y(0)=0\\).",
@@ -24154,12 +24210,20 @@
               "hint": "Make \\(t\\) the subject from \\(x\\).",
               "steps": [
                 {
-                  "explain": "From \\(x\\).",
-                  "work": "\\(1-e^{-kt}=\\dfrac{kx}{u_0},\\ t=-\\dfrac1k\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+                  "explain": "From \\(x\\) find the exponential.",
+                  "work": "\\(1-e^{-kt}=\\dfrac{kx}{u_0}\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(y=\\dfrac{x}{u_0}\\left(v_0+\\dfrac{g}{k}\\right)+\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+                  "explain": "Find \\(t\\).",
+                  "work": "\\(t=-\\dfrac1k\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+                },
+                {
+                  "explain": "Substitute into \\(y\\).",
+                  "work": "\\(y=\\left(\\dfrac{g}{k^2}+\\dfrac{v_0}{k}\\right)\\dfrac{kx}{u_0}+\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y=\\dfrac{x}{u_0}\\left(v_0+\\dfrac gk\\right)+\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
