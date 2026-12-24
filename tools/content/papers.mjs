@@ -304,7 +304,7 @@ export const paperOf = (id) => {
   const m = id.match(AUTO_RE);
   const exam = m && AUTO[m[1]] ? taskTitle(m[1], m[4]) : null;
   if (!exam) return null;
-  return { paper: { id: m[0], school: AUTO[m[1]], year: 2000 + Number(m[2]), grade: Number(m[3]), exam }, rest: id.slice(m[0].length + 1) };
+  return { paper: { id: m[0], school: AUTO[m[1]], year: (Number(m[2]) >= 80 ? 1900 : 2000) + Number(m[2]), grade: Number(m[3]), exam }, rest: id.slice(m[0].length + 1) };
 };
 
 /** "pa-q12iii" → { section: 'pa', label: '12iii' };  "mc3" → { section: '', label: '3' };  "s2-p4q1a" → s2-p4 / 1a */
