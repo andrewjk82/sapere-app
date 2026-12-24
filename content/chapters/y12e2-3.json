@@ -3789,6 +3789,182 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Seventh roots of unity.",
+          "parts": [
+            {
+              "id": "girraween2021-ext2-q16bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) State the solutions to \\(z^7-1=0\\). You may leave your answers in the form cis \\(\\theta\\).",
+              "hint": "Seven equally spaced points on the unit circle.",
+              "steps": [
+                {
+                  "explain": "Arguments differ by \\(\\dfrac{2\\pi}{7}\\).",
+                  "work": "\\(z=\\mathrm{cis}\\dfrac{2k\\pi}{7}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 260\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"130\" cy=\"130\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"244.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"250.0,130.0 243.0,132.8 243.0,127.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"130.0\" x2=\"225.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"225.0\" cy=\"130.0\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"55.7\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"55.7\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"37.4\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"37.4\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"88.8\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"88.8\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"171.2\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"171.2\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"222.6\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"222.6\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"204.3\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"204.3\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "There must be seven, including 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "State",
+                  "note": "Equally spaced."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\mathrm{cis}\\dfrac{2k\\pi}{7}\\), \\(k=0,\\pm1,\\pm2,\\pm3\\)",
+                "\\(\\mathrm{cis}\\dfrac{k\\pi}{7}\\), \\(k=0,\\pm1,\\pm2,\\pm3\\)",
+                "\\(\\mathrm{cis}\\dfrac{2k\\pi}{7}\\), \\(k=1,2,3\\)",
+                "\\(\\mathrm{cis}\\dfrac{2k\\pi}{6}\\), \\(k=0,1,2,3,4,5,6\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-ext2-q16bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence show that \\(z^6+z^5+z^4+z^3+z^2+z+1=\\left(z^2-2z\\cos\\dfrac{2\\pi}{7}+1\\right)\\left(z^2-2z\\cos\\dfrac{4\\pi}{7}+1\\right)\\left(z^2-2z\\cos\\dfrac{6\\pi}{7}+1\\right)\\)",
+              "hint": "Divide out \\(z-1\\) and pair conjugates.",
+              "steps": [
+                {
+                  "explain": "Divide by \\(z-1\\).",
+                  "work": "\\(z^6+\\cdots+1=\\prod_{k\\ne0}\\left(z-\\mathrm{cis}\\dfrac{2k\\pi}{7}\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 260\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"130\" cy=\"130\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"244.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"250.0,130.0 243.0,132.8 243.0,127.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"130.0\" x2=\"225.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"225.0\" cy=\"130.0\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"55.7\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"55.7\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"37.4\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"37.4\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"88.8\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"88.8\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"171.2\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"171.2\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"222.6\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"222.6\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"204.3\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"204.3\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Pair conjugates.",
+                  "work": "\\((z-\\alpha)(z-\\bar\\alpha)=z^2-2z\\cos\\dfrac{2k\\pi}{7}+1\\)"
+                },
+                {
+                  "explain": "\\(k=1,2,3\\) gives the result.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence show",
+                  "note": "Conjugate pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "Pair conjugate roots.",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q16biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) By substituting \\(z=1\\) show that \\(8\\left(1-\\cos\\dfrac{2\\pi}{7}\\right)\\left(1-\\cos\\dfrac{4\\pi}{7}\\right)\\left(1-\\cos\\dfrac{6\\pi}{7}\\right)=7\\)",
+              "hint": "Put \\(z=1\\) into (ii).",
+              "steps": [
+                {
+                  "explain": "Left side.",
+                  "work": "\\(7\\)"
+                },
+                {
+                  "explain": "Each factor.",
+                  "work": "\\(2-2\\cos\\dfrac{2k\\pi}{7}\\)"
+                },
+                {
+                  "explain": "Take out three 2s.",
+                  "work": "\\(8\\left(1-\\cos\\dfrac{2\\pi}{7}\\right)\\left(1-\\cos\\dfrac{4\\pi}{7}\\right)\\left(1-\\cos\\dfrac{6\\pi}{7}\\right)=7\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substituting",
+                  "note": "$z=1$."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "answer": "The left side of (ii) is 7 at \\(z=1\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q16biv",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iv) Hence show that \\(\\sin\\dfrac{\\pi}{7}\\sin\\dfrac{2\\pi}{7}\\sin\\dfrac{3\\pi}{7}=\\dfrac{\\sqrt7}{8}\\) (Hint: \\(\\cos2\\theta=1-2\\sin^2\\theta\\)).",
+              "hint": "Use the hint on each bracket.",
+              "steps": [
+                {
+                  "explain": "Hint.",
+                  "work": "\\(1-\\cos\\dfrac{2k\\pi}{7}=2\\sin^2\\dfrac{k\\pi}{7}\\)"
+                },
+                {
+                  "explain": "Substitute into (iii).",
+                  "work": "\\(64\\sin^2\\dfrac{\\pi}{7}\\sin^2\\dfrac{2\\pi}{7}\\sin^2\\dfrac{3\\pi}{7}=7\\)"
+                },
+                {
+                  "explain": "All sines positive, so take the root.",
+                  "work": "\\(\\sin\\dfrac{\\pi}{7}\\sin\\dfrac{2\\pi}{7}\\sin\\dfrac{3\\pi}{7}=\\dfrac{\\sqrt7}{8}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence show",
+                  "note": "Half angles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "16biv",
+                "origin": "teacher"
+              },
+              "answer": "\\(64\\sin^2\\dfrac\\pi7\\sin^2\\dfrac{2\\pi}7\\sin^2\\dfrac{3\\pi}7=7\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10218,6 +10394,142 @@
           },
           "answer": "\\(\\cos^6\\theta=\\dfrac{1}{32}(\\cos6\\theta+6\\cos4\\theta+15\\cos2\\theta+10)\\)",
           "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Exponential form and powers of sine.",
+          "parts": [
+            {
+              "id": "girraween2021-ext2-q11ei",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(e^{ni\\theta}-e^{-ni\\theta}=2i\\sin n\\theta\\)",
+              "hint": "Use Euler's formula twice.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(e^{ni\\theta}=\\cos n\\theta+i\\sin n\\theta,\\ e^{-ni\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(2i\\sin n\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "cos is even, sin is odd."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "answer": "Subtract the two Euler expansions.",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q11eii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence show that \\(16\\sin^4\\theta=2\\cos4\\theta-8\\cos2\\theta+6\\) (You may assume \\(e^{ni\\theta}+e^{-ni\\theta}=2\\cos n\\theta\\))",
+              "hint": "Raise (i) with \\(n=1\\) to the fourth power.",
+              "steps": [
+                {
+                  "explain": "Left side.",
+                  "work": "\\((2i\\sin\\theta)^4=16\\sin^4\\theta\\)"
+                },
+                {
+                  "explain": "Binomial expansion.",
+                  "work": "\\(e^{4i\\theta}-4e^{2i\\theta}+6-4e^{-2i\\theta}+e^{-4i\\theta}\\)"
+                },
+                {
+                  "explain": "Pair terms.",
+                  "work": "\\(2\\cos4\\theta-8\\cos2\\theta+6\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Fourth power of (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\((e^{i\\theta}-e^{-i\\theta})^4\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q11eiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) HENCE find \\(\\displaystyle\\int\\sin^4\\theta\\,d\\theta\\)",
+              "hint": "Divide by 16 before integrating.",
+              "steps": [
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\sin^4\\theta=\\dfrac{1}{16}(2\\cos4\\theta-8\\cos2\\theta+6)\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{1}{16}\\left(\\dfrac{\\sin4\\theta}{2}-4\\sin2\\theta+6\\theta\\right)+C\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{\\sin4\\theta}{32}-\\dfrac{\\sin2\\theta}{4}+\\dfrac{3\\theta}{8}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The 16 must divide every term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "HENCE find",
+                  "note": "Use (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "11eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sin4\\theta}{32}-\\dfrac{\\sin2\\theta}{4}+\\dfrac{3\\theta}{8}+C\\)",
+                "\\(\\dfrac{\\sin4\\theta}{8}-\\dfrac{\\sin2\\theta}{2}+6\\theta+C\\)",
+                "\\(\\dfrac{\\sin4\\theta}{32}+\\dfrac{\\sin2\\theta}{4}+\\dfrac{3\\theta}{8}+C\\)",
+                "\\(\\dfrac{\\sin4\\theta}{2}-4\\sin2\\theta+6\\theta+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     },

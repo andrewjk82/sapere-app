@@ -5827,6 +5827,108 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A reflection property of integrals.",
+          "parts": [
+            {
+              "id": "girraween2021-ext2-q12di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Prove \\(\\displaystyle\\int_0^af(a-x)\\,dx=\\int_0^af(x)\\,dx\\)",
+              "hint": "Substitute \\(u=a-x\\).",
+              "steps": [
+                {
+                  "explain": "Substitution.",
+                  "work": "\\(u=a-x,\\ du=-dx\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(x:0\\to a\\ \\text{gives}\\ u:a\\to0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\int_a^0f(u)(-du)=\\int_0^af(u)\\,du\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Swap the limits to remove the minus."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "answer": "Substitute \\(u=a-x\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) HENCE find \\(\\displaystyle\\int_0^\\pi x\\sin x\\,dx\\)",
+              "hint": "Replace \\(x\\) by \\(\\pi-x\\) and add.",
+              "steps": [
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(I=\\int_0^\\pi(\\pi-x)\\sin x\\,dx\\)"
+                },
+                {
+                  "explain": "Add to the original.",
+                  "work": "\\(2I=\\pi\\int_0^\\pi\\sin x\\,dx=2\\pi\\)"
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(I=\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The integral of \\(\\sin x\\) is 2, then halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "HENCE",
+                  "note": "Use the property."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pi\\)",
+                "\\(2\\pi\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9460,6 +9562,121 @@
             "number": "1c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Partial fractions.",
+          "parts": [
+            {
+              "id": "girraween2021-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Express \\(\\dfrac{9x-9}{(x-2)^2(x+1)}\\) in the form \\(\\dfrac{A}{(x-2)^2}+\\dfrac{B}{x-2}+\\dfrac{C}{x+1}\\)",
+              "hint": "Clear denominators and choose easy values of \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Identity.",
+                  "work": "\\(9x-9=A(x+1)+B(x-2)(x+1)+C(x-2)^2\\)"
+                },
+                {
+                  "explain": "\\(x=2\\).",
+                  "work": "\\(9=3A\\Rightarrow A=3\\)"
+                },
+                {
+                  "explain": "\\(x=-1\\).",
+                  "work": "\\(-18=9C\\Rightarrow C=-2\\)"
+                },
+                {
+                  "explain": "Compare \\(x^2\\).",
+                  "work": "\\(B+C=0\\Rightarrow B=2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Test with \\(x=0\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in the form",
+                  "note": "Repeated factor needs two terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{3}{(x-2)^2}+\\dfrac{2}{x-2}-\\dfrac{2}{x+1}\\)",
+                "\\(\\dfrac{3}{(x-2)^2}-\\dfrac{2}{x-2}+\\dfrac{2}{x+1}\\)",
+                "\\(\\dfrac{9}{(x-2)^2}+\\dfrac{2}{x-2}-\\dfrac{2}{x+1}\\)",
+                "\\(\\dfrac{3}{(x-2)^2}+\\dfrac{2}{x-2}-\\dfrac{18}{x+1}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Hence find \\(\\displaystyle\\int\\dfrac{9x-9}{(x-2)^2(x+1)}\\,dx\\)",
+              "hint": "Integrate term by term.",
+              "steps": [
+                {
+                  "explain": "Power term.",
+                  "work": "\\(\\int3(x-2)^{-2}dx=-\\dfrac{3}{x-2}\\)"
+                },
+                {
+                  "explain": "Log terms.",
+                  "work": "\\(2\\ln|x-2|-2\\ln|x+1|\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(-\\dfrac{3}{x-2}+2\\ln\\left|\\dfrac{x-2}{x+1}\\right|+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The squared term is not a logarithm."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{3}{x-2}+2\\ln\\left|\\dfrac{x-2}{x+1}\\right|+C\\)",
+                "\\(\\dfrac{3}{x-2}+2\\ln\\left|\\dfrac{x-2}{x+1}\\right|+C\\)",
+                "\\(-\\dfrac{3}{x-2}+2\\ln|(x-2)(x+1)|+C\\)",
+                "\\(3\\ln(x-2)^2+2\\ln\\left|\\dfrac{x-2}{x+1}\\right|+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11670,6 +11887,49 @@
             "\\(\\sin^{-1}\\left(\\dfrac{x+5}{7}\\right)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(\\displaystyle\\int\\dfrac{1}{x^2-4x+7}\\,dx=\\)",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\((x-2)^2+3\\)"
+            },
+            {
+              "explain": "Standard integral.",
+              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x-2}{\\sqrt3}\\right)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The factor \\(\\dfrac{1}{\\sqrt3}\\) is needed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "x^2-4x+7",
+              "note": "No real roots, so inverse tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}\\left(\\dfrac{x-2}{\\sqrt3}\\right)+C\\)",
+            "\\(\\ln\\left(\\dfrac{x-2+\\sqrt3}{x+2+\\sqrt3}\\right)+C\\)",
+            "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x-2}{\\sqrt3}\\right)+C\\)",
+            "\\(\\ln\\left(\\dfrac{x+2+\\sqrt3}{x-2-\\sqrt3}\\right)+C\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -14409,6 +14669,104 @@
             "\\(\\dfrac{x^4}{4}\\log_ex+\\dfrac{x^4}{16}+C\\)",
             "\\(\\dfrac{x^4}{4}\\log_ex-\\dfrac{x^4}{4}+C\\)",
             "\\(3x^2\\log_ex+x^2+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "girraween2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(\\displaystyle\\int x^{2021}\\ln x\\,dx=\\)",
+          "hint": "Integrate by parts with \\(u=\\ln x\\).",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(u=\\ln x,\\ v'=x^{2021}\\)"
+            },
+            {
+              "explain": "Apply.",
+              "work": "\\(\\dfrac{x^{2022}}{2022}\\ln x-\\int\\dfrac{x^{2021}}{2022}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{x^{2022}}{2022}\\left(\\ln x-\\dfrac{1}{2022}\\right)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Check by differentiating."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "x^{2021}\\ln x",
+              "note": "Differentiate the log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x^{2022}\\ln x}{2022}+C\\)",
+            "\\(\\dfrac{x^{2022}}{2022}\\left(\\ln x-\\dfrac{1}{2022}\\right)+C\\)",
+            "\\(\\dfrac{x^{2022}}{2022}(\\ln x-1)+C\\)",
+            "\\(\\dfrac{x^{2022}}{2022}\\left(\\ln x-\\dfrac{1}{2021}\\right)+C\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "girraween2021-ext2-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Use integration by parts to find \\(\\displaystyle\\int_0^\\pi x\\sin x\\,dx\\)",
+          "hint": "Let \\(u=x\\).",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(\\left[-x\\cos x\\right]_0^\\pi+\\int_0^\\pi\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "First term.",
+              "work": "\\(\\pi\\)"
+            },
+            {
+              "explain": "Second term.",
+              "work": "\\(\\left[\\sin x\\right]_0^\\pi=0\\)"
+            },
+            {
+              "explain": "Total.",
+              "work": "\\(\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\cos\\pi=-1\\) makes the first term positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by parts",
+              "note": "Differentiate x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pi\\)",
+            "\\(-\\pi\\)",
+            "\\(0\\)",
+            "\\(2\\pi\\)"
           ],
           "answer": 0
         }
@@ -21820,6 +22178,112 @@
             "school": "Fort St",
             "grade": "12",
             "number": "2c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2021-ext2-q12e",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Reduction formula for powers of sine.",
+          "parts": [
+            {
+              "id": "girraween2021-ext2-q12ei",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) If \\(I_n=\\displaystyle\\int\\sin^nx\\,dx\\), show that \\(I_n=-\\dfrac{\\cos x\\,\\sin^{n-1}x}{n}+\\dfrac{n-1}{n}I_{n-2}\\)",
+              "hint": "Split off one \\(\\sin x\\).",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(u=\\sin^{n-1}x,\\ v'=\\sin x\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_n=-\\cos x\\sin^{n-1}x+(n-1)\\int\\sin^{n-2}x\\cos^2x\\,dx\\)"
+                },
+                {
+                  "explain": "\\(\\cos^2x=1-\\sin^2x\\).",
+                  "work": "\\(I_n=-\\cos x\\sin^{n-1}x+(n-1)(I_{n-2}-I_n)\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(I_n=-\\dfrac{\\cos x\\sin^{n-1}x}{n}+\\dfrac{n-1}{n}I_{n-2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Parts, then Pythagoras."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12ei",
+                "origin": "teacher"
+              },
+              "answer": "By parts with \\(u=\\sin^{n-1}x\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q12eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) HENCE find \\(\\displaystyle\\int\\sin^4x\\,dx\\)",
+              "hint": "Apply (i) twice.",
+              "steps": [
+                {
+                  "explain": "\\(n=4\\).",
+                  "work": "\\(I_4=-\\dfrac{\\cos x\\sin^3x}{4}+\\dfrac{3}{4}I_2\\)"
+                },
+                {
+                  "explain": "\\(n=2\\).",
+                  "work": "\\(I_2=-\\dfrac{\\cos x\\sin x}{2}+\\dfrac{x}{2}\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(-\\dfrac{1}{4}\\cos x\\sin^3x-\\dfrac{3}{8}\\cos x\\sin x+\\dfrac{3x}{8}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(I_0=x\\) and the fraction \\(\\dfrac34\\) multiplies all of \\(I_2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "HENCE find",
+                  "note": "Go down to I₀."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{1}{4}\\cos x\\sin^3x-\\dfrac{3}{8}\\cos x\\sin x+\\dfrac{3x}{8}+C\\)",
+                "\\(-\\dfrac{1}{4}\\cos x\\sin^3x-\\dfrac{3}{4}\\cos x\\sin x+\\dfrac{3x}{4}+C\\)",
+                "\\(\\dfrac{1}{4}\\cos x\\sin^3x+\\dfrac{3}{8}\\cos x\\sin x+\\dfrac{3x}{8}+C\\)",
+                "\\(-\\dfrac{1}{4}\\cos x\\sin^3x+\\dfrac{3x}{4}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "12e",
             "origin": "teacher"
           }
         }

@@ -3645,6 +3645,92 @@
           },
           "answer": "\\(x=-3\\): \\(|2x+1|=5\\le5\\) but \\(|x|=3>2\\).",
           "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A counterexample to the statement \\(3^n-1\\) is divisible by 4, \\(n\\in Z^+\\) is",
+          "hint": "Find a value that is not a multiple of 4.",
+          "steps": [
+            {
+              "explain": "Evaluate.",
+              "work": "\\(8,\\ 26,\\ 80,\\ 728\\)"
+            },
+            {
+              "explain": "Only 26 is not divisible by 4.",
+              "work": "\\(3^3-1=26\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others are multiples of 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "counterexample",
+              "note": "One case that fails."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3^2-1\\)",
+            "\\(3^3-1\\)",
+            "\\(3^4-1\\)",
+            "\\(3^6-1\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "girraween2021-ext2-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The negation of the statement “If n is a positive integer, \\(3^n-1\\) is divisible by 4” is",
+          "hint": "The negation of “if P then Q” keeps P.",
+          "steps": [
+            {
+              "explain": "Rule.",
+              "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "So P is true and Q is false.",
+              "work": "\\(\\text{C}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others change or drop the condition."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "P and not Q."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "“n is a positive integer so \\(3^n-1\\) is divisible by 4”",
+            "“n is NOT a positive integer BUT \\(3^n-1\\) is divisible by 4”",
+            "“n is a positive integer BUT \\(3^n-1\\) is NOT divisible by 4”",
+            "“n is NOT a positive integer and \\(3^n-1\\) is NOT divisible by 4”"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -5635,6 +5721,94 @@
             "origin": "teacher"
           },
           "answer": "If \\(n=2m\\), \\(5n^4+8n=16(5m^4+m)\\).",
+          "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q13a",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "If \\(a\\) is even, prove that \\(a^2+2a\\) is always divisible by 8.",
+          "hint": "Write \\(a=2m\\).",
+          "steps": [
+            {
+              "explain": "Let",
+              "work": "\\(a=2m\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(4m^2+4m=4m(m+1)\\)"
+            },
+            {
+              "explain": "One of two consecutive integers is even.",
+              "work": "\\(m(m+1)=2k\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(a^2+2a=8k\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is even",
+              "note": "Start with $a=2m$."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "\\(a=2m\\): \\(4m(m+1)\\), and \\(m(m+1)\\) is even.",
+          "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by contradiction that \\(\\sqrt5\\) is irrational.",
+          "hint": "Assume it is a fraction in lowest terms.",
+          "steps": [
+            {
+              "explain": "Assume",
+              "work": "\\(\\sqrt5=\\dfrac{p}{q},\\ \\gcd(p,q)=1\\)"
+            },
+            {
+              "explain": "Square.",
+              "work": "\\(p^2=5q^2\\)"
+            },
+            {
+              "explain": "5 is prime and divides \\(p^2\\).",
+              "work": "\\(p=5m\\)"
+            },
+            {
+              "explain": "Then",
+              "work": "\\(q^2=5m^2\\)"
+            },
+            {
+              "explain": "So 5 divides \\(q\\) too: contradiction.",
+              "work": "\\(\\sqrt5\\notin\\mathbb{Q}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Lowest terms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\sqrt5=\\dfrac pq\\) in lowest terms forces 5 to divide both \\(p\\) and \\(q\\).",
           "manual": true
         }
       ]
@@ -8291,6 +8465,48 @@
             "origin": "teacher"
           },
           "answer": "Contrapositive: if \\(p\\) is not a sum of five consecutive integers then \\(p\\) is not divisible by 5. Five consecutive integers sum to \\(5n\\), so no \\(n\\) with \\(p=5n\\) exists.",
+          "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q13c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by contraposition that if \\(n^2-2n\\) is odd, \\(n\\) is odd.",
+          "hint": "Assume \\(n\\) is even.",
+          "steps": [
+            {
+              "explain": "Contrapositive.",
+              "work": "\\(n\\ \\text{even}\\Rightarrow n^2-2n\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Let",
+              "work": "\\(n=2m\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(4m^2-4m=2(2m^2-2m)\\)"
+            },
+            {
+              "explain": "Even, so the original statement is true.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contraposition",
+              "note": "Negate and swap."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "answer": "If \\(n=2m\\) then \\(n^2-2n=4(m^2-m)\\) is even.",
           "manual": true
         }
       ]
@@ -13149,6 +13365,133 @@
           },
           "answer": "Assuming \\(\\le\\) and squaring gives \\(a\\le6\\).",
           "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q13e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Inequalities.",
+          "parts": [
+            {
+              "id": "girraween2021-ext2-q13ei",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Prove \\(a^2+b^2\\ge2ab\\) \\(\\forall a,b\\in R\\)",
+              "hint": "Start from a square.",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\((a-b)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(a^2+b^2\\ge2ab\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "A square is never negative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "13ei",
+                "origin": "teacher"
+              },
+              "answer": "\\((a-b)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q13eii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence prove \\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\), \\(a,b>0\\)",
+              "hint": "Expand the brackets.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(2+\\dfrac{a}{b}+\\dfrac{b}{a}\\)"
+                },
+                {
+                  "explain": "Divide (i) by \\(ab>0\\).",
+                  "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence prove",
+                  "note": "Use (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "13eii",
+                "origin": "teacher"
+              },
+              "answer": "Expand to \\(2+\\dfrac ab+\\dfrac ba\\ge4\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-ext2-q13eiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Hence prove \\(\\mathrm{cosec}^2\\theta+\\sec^2\\theta\\ge4\\) \\(\\forall\\theta\\)",
+              "hint": "Choose \\(a\\) and \\(b\\) so that \\(a+b=1\\).",
+              "steps": [
+                {
+                  "explain": "Let",
+                  "work": "\\(a=\\sin^2\\theta,\\ b=\\cos^2\\theta\\)"
+                },
+                {
+                  "explain": "Then \\(a+b=1\\).",
+                  "work": "\\(\\dfrac{1}{\\sin^2\\theta}+\\dfrac{1}{\\cos^2\\theta}\\ge4\\)"
+                },
+                {
+                  "explain": "So (where both are defined)",
+                  "work": "\\(\\mathrm{cosec}^2\\theta+\\sec^2\\theta\\ge4\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence prove",
+                  "note": "$a+b=1$."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "13eiii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(a=\\sin^2\\theta\\), \\(b=\\cos^2\\theta\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17314,6 +17657,52 @@
             "origin": "teacher"
           },
           "answer": "Check \\(n=1,2\\); assume for \\(k-2\\), \\(k-1\\) and substitute.",
+          "manual": true
+        },
+        {
+          "id": "girraween2021-ext2-q13d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Prove by induction that \\(\\dfrac{1}{1^2}+\\dfrac{1}{2^2}+\\dfrac{1}{3^2}+\\ldots+\\dfrac{1}{n^2}\\ge\\dfrac{3}{2}-\\dfrac{1}{n+1}\\) \\(\\forall n\\ge1,\\ n\\in Z^+\\)",
+          "hint": "Compare what is added with what the right side gains.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(1\\ge\\dfrac{3}{2}-\\dfrac{1}{2}=1\\)"
+            },
+            {
+              "explain": "Assume for \\(n=k\\).",
+              "work": "\\(S_k\\ge\\dfrac{3}{2}-\\dfrac{1}{k+1}\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}\\ge\\dfrac{3}{2}-\\dfrac{1}{k+1}+\\dfrac{1}{(k+1)^2}\\)"
+            },
+            {
+              "explain": "Since \\(k+1<k+2\\).",
+              "work": "\\(\\dfrac{1}{(k+1)^2}\\ge\\dfrac{1}{(k+1)(k+2)}=\\dfrac{1}{k+1}-\\dfrac{1}{k+2}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(S_{k+1}\\ge\\dfrac{3}{2}-\\dfrac{1}{k+2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Split into partial fractions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial Higher School Certificate Examination Mathematics Extension 2",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\); the step needs \\(\\dfrac1{(k+1)^2}\\ge\\dfrac1{(k+1)(k+2)}\\).",
           "manual": true
         }
       ]
