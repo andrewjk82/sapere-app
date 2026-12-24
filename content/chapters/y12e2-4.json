@@ -3798,6 +3798,273 @@
             "\\(4x-3y-1=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which vector represents the unit vector in the direction \\(\\begin{pmatrix}3\\cr-6\\cr2\\end{pmatrix}\\)?",
+          "hint": "Divide by the length.",
+          "steps": [
+            {
+              "explain": "Length.",
+              "work": "\\(\\sqrt{9+36+4}=7\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{1}{7}(3,-6,2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "49 is the squared length."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Length 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\begin{pmatrix}1\\cr1\\cr1\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}1\\cr-1\\cr1\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{7}\\begin{pmatrix}3\\cr-6\\cr2\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{49}\\begin{pmatrix}3\\cr-6\\cr2\\end{pmatrix}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "gosford2022-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(\\overrightarrow{OA}=-\\underset{\\sim}{i}+4\\underset{\\sim}{k}\\) and \\(\\overrightarrow{OB}=4\\underset{\\sim}{i}+\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\).",
+          "parts": [
+            {
+              "id": "gosford2022-ext2-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\overrightarrow{AB}\\).",
+              "hint": "End minus start.",
+              "steps": [
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=(5,1,-1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Do not add the vectors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "B minus A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\underset{\\sim}{i}+\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)",
+                "\\(-5\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)",
+                "\\(3\\underset{\\sim}{i}+\\underset{\\sim}{j}+7\\underset{\\sim}{k}\\)",
+                "\\(3\\underset{\\sim}{i}+\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-ext2-q11dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find \\(|\\overrightarrow{AB}|\\)",
+              "hint": "Use your answer to (i).",
+              "steps": [
+                {
+                  "explain": "Length.",
+                  "work": "\\(\\sqrt{25+1+1}=\\sqrt{27}=3\\sqrt3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "27 is the square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Magnitude."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\sqrt3\\)",
+                "\\(\\sqrt{25}\\)",
+                "\\(27\\)",
+                "\\(\\sqrt{35}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-ext2-q11diii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Find the coordinates of point C such that \\(\\overrightarrow{AC}=-\\underset{\\sim}{i}+\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)",
+              "hint": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}\\).",
+              "steps": [
+                {
+                  "explain": "Add.",
+                  "work": "\\((-1,0,4)+(-1,1,-1)=(-2,1,3)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Start from A."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "coordinates",
+                  "note": "Add to OA."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "11diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(C(-2,1,3)\\)",
+                "\\(C(0,-1,5)\\)",
+                "\\(C(3,2,2)\\)",
+                "\\(C(-2,1,5)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2022-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Determine the vector equation \\(\\underset{\\sim}{r}\\) of the line segment \\(AB\\) where \\(A=(1,2,1)\\) and \\(B=(4,10,-3)\\).",
+          "hint": "A segment needs a restriction on the parameter.",
+          "steps": [
+            {
+              "explain": "Direction.",
+              "work": "\\(\\overrightarrow{AB}=(3,8,-4)\\)"
+            },
+            {
+              "explain": "Segment from \\(A\\) to \\(B\\).",
+              "work": "\\(\\underset{\\sim}{r}=(1,2,1)+\\lambda(3,8,-4),\\ 0\\le\\lambda\\le1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "All real λ gives the whole line."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "line segment",
+              "note": "Restrict λ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{r}=(1,2,1)+\\lambda(3,8,-4)\\), \\(0\\le\\lambda\\le1\\)",
+            "\\(\\underset{\\sim}{r}=(1,2,1)+\\lambda(3,8,-4)\\), \\(\\lambda\\in\\mathbb{R}\\)",
+            "\\(\\underset{\\sim}{r}=(3,8,-4)+\\lambda(1,2,1)\\), \\(0\\le\\lambda\\le1\\)",
+            "\\(\\underset{\\sim}{r}=(1,2,1)+\\lambda(5,12,-2)\\), \\(0\\le\\lambda\\le1\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gosford2022-ext2-q13d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the cartesian equation of the curve given by \\(\\underset{\\sim}{r}(t)=\\sqrt t\\,\\underset{\\sim}{i}+\\dfrac{1}{t+1}\\underset{\\sim}{j}\\) and hence find the maximum value of the function.",
+          "hint": "Make \\(t\\) the subject from \\(x\\).",
+          "steps": [
+            {
+              "explain": "Components.",
+              "work": "\\(x=\\sqrt t,\\ y=\\dfrac{1}{t+1}\\)"
+            },
+            {
+              "explain": "Eliminate \\(t\\).",
+              "work": "\\(y=\\dfrac{1}{x^2+1},\\ x\\ge0\\)"
+            },
+            {
+              "explain": "Largest when the bottom is smallest, \\(x=0\\).",
+              "work": "\\(y_{\\max}=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(t=x^2\\), not \\(x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence",
+              "note": "Then maximise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\dfrac{1}{x^2+1}\\), \\(x\\ge0\\); maximum 1",
+            "\\(y=\\dfrac{1}{x+1}\\), \\(x\\ge0\\); maximum 1",
+            "\\(y=\\dfrac{1}{\\sqrt x+1}\\); maximum 1",
+            "\\(y=\\dfrac{1}{x^2+1}\\), \\(x\\ge0\\); maximum 2"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11067,6 +11334,49 @@
             "\\((15,-4,-13)\\) and \\((-9,8,11)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-ext2-q14d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Determine the Cartesian equation of the sphere with centre \\((9,20,12)\\) and passes through the point \\((25,0,0)\\).",
+          "hint": "The radius is the distance to the point.",
+          "steps": [
+            {
+              "explain": "Radius squared.",
+              "work": "\\(16^2+(-20)^2+(-12)^2=800\\)"
+            },
+            {
+              "explain": "Equation.",
+              "work": "\\((x-9)^2+(y-20)^2+(z-12)^2=800\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Centre signs are subtracted."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "centre",
+              "note": "Find r²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((x-9)^2+(y-20)^2+(z-12)^2=800\\)",
+            "\\((x+9)^2+(y+20)^2+(z+12)^2=800\\)",
+            "\\((x-9)^2+(y-20)^2+(z-12)^2=625\\)",
+            "\\((x-25)^2+y^2+z^2=800\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16801,6 +17111,53 @@
             "\\(14\\)",
             "\\(\\sqrt6\\)",
             "\\(6\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gosford2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The angle between the vectors \\(\\underset{\\sim}{u}=3\\underset{\\sim}{i}+5\\underset{\\sim}{j}+7\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=11\\underset{\\sim}{i}+13\\underset{\\sim}{j}+17\\underset{\\sim}{k}\\) is closest to",
+          "hint": "Use the dot product.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(33+65+119=217\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(|u|=\\sqrt{83},\\ |v|=\\sqrt{579}\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{217}{\\sqrt{83}\\sqrt{579}}\\approx0.990,\\ \\theta\\approx8^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "82° is the complement."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "\\(\\cos\\theta\\) formula."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8^\\circ\\)",
+            "\\(11^\\circ\\)",
+            "\\(79^\\circ\\)",
+            "\\(82^\\circ\\)"
           ],
           "answer": 0
         }

@@ -1753,6 +1753,57 @@
             "\\(\\tan^{-1}\\left(\\dfrac{x}{2}\\right)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-ext2-q16a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By using the substitution \\(t=\\tan\\dfrac{x}{2}\\) or otherwise, find \\(\\displaystyle\\int\\dfrac{1}{2+\\sin x}\\,dx\\)",
+          "hint": "Complete the square after substituting.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\ dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\int\\dfrac{dt}{t^2+t+1}\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(\\int\\dfrac{dt}{\\left(t+\\dfrac{1}{2}\\right)^2+\\dfrac{3}{4}}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{2}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2t+1}{\\sqrt3}\\right)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Keep the factor 2 over root 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 2",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2\\tan\\dfrac{x}{2}+1}{\\sqrt3}\\right)+C\\)",
+            "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2\\tan\\dfrac{x}{2}+1}{\\sqrt3}\\right)+C\\)",
+            "\\(\\dfrac{2}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{\\tan\\dfrac{x}{2}+1}{\\sqrt3}\\right)+C\\)",
+            "\\(\\ln|2+\\sin x|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
