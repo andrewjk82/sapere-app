@@ -1992,6 +1992,53 @@
             "\\(2\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-ext2-q13d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac x2\\) to evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{6}{5\\sin x+4}\\,dx\\).",
+          "hint": "Replace \\(\\sin x\\) and \\(dx\\), then use partial fractions.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int_0^1\\dfrac{6\\,dt}{2t^2+5t+2}\\)"
+            },
+            {
+              "explain": "Partial fractions.",
+              "work": "\\(\\int_0^1\\left(\\dfrac{4}{2t+1}-\\dfrac{2}{t+2}\\right)dt\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[2\\ln(2t+1)-2\\ln(t+2)\\right]_0^1=2\\ln2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The limit \\(\\dfrac{\\pi}{2}\\) becomes \\(t=1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\ln2\\)",
+            "\\(\\ln2\\)",
+            "\\(2\\ln3\\)",
+            "\\(4\\ln2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

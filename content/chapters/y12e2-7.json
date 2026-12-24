@@ -7528,6 +7528,100 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving in simple harmonic motion. The displacement \\(x\\) of the particle is given by \\(x=2\\sin\\left(2t+\\dfrac{\\pi}{3}\\right)+4\\). Which of the following is the first time the velocity of the particle is a minimum?",
+          "hint": "Differentiate, then ask when cosine equals \\(-1\\).",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(v=4\\cos\\left(2t+\\dfrac{\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "The minimum of \\(v\\) is \\(-4\\), when cosine is \\(-1\\).",
+              "work": "\\(2t+\\dfrac{\\pi}{3}=\\pi\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(t=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Minimum velocity means most negative, not zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimum",
+              "note": "\\(v=-4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "knox2022-ext2-q14a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Two particles \\(A\\) and \\(B\\) are moving in a simple harmonic motion along the \\(x\\) axis. The displacements \\(x\\) of the two particles \\(A\\) and \\(B\\) at a time \\(t\\) are respectively given by: \\(x_A=2a\\sin4t+a\\cos4t+9a\\) and \\(x_B=a\\sin4t+2a\\cos4t+a\\), where \\(a\\) is positive real number. Find the maximum distance between these two particles and the time at which it first occurs.",
+          "hint": "Subtract, then use the auxiliary angle.",
+          "steps": [
+            {
+              "explain": "Difference.",
+              "work": "\\(D=a\\sin4t-a\\cos4t+8a\\)"
+            },
+            {
+              "explain": "Auxiliary angle.",
+              "work": "\\(D=a\\sqrt2\\sin\\left(4t-\\dfrac{\\pi}{4}\\right)+8a\\)"
+            },
+            {
+              "explain": "Maximum.",
+              "work": "\\(4t-\\dfrac{\\pi}{4}=\\dfrac{\\pi}{2},\\ t=\\dfrac{3\\pi}{16}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(D\\) is always positive, so it is the distance."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum distance",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((8+\\sqrt2)a\\) at \\(t=\\dfrac{3\\pi}{16}\\)",
+            "\\((8+\\sqrt2)a\\) at \\(t=\\dfrac{\\pi}{16}\\)",
+            "\\(10a\\) at \\(t=\\dfrac{3\\pi}{16}\\)",
+            "\\((8-\\sqrt2)a\\) at \\(t=\\dfrac{3\\pi}{16}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15732,6 +15826,57 @@
           },
           "answer": "\\(c=5\\) and \\(a=\\dfrac{\\ln2}{5}\\).",
           "manual": true
+        },
+        {
+          "id": "knox2022-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle starts at the origin with velocity \\(v=1\\) and acceleration given by \\(a=4v+v^2\\), where \\(v\\) is the velocity of the particle. Find an expression for the velocity \\(v\\) in terms of the displacement \\(x\\).",
+          "hint": "Use \\(a=v\\dfrac{dv}{dx}\\).",
+          "steps": [
+            {
+              "explain": "Write.",
+              "work": "\\(v\\dfrac{dv}{dx}=v(4+v)\\)"
+            },
+            {
+              "explain": "Separate.",
+              "work": "\\(\\int\\dfrac{dv}{4+v}=\\int dx\\)"
+            },
+            {
+              "explain": "Integrate and use \\(v=1\\) at \\(x=0\\).",
+              "work": "\\(\\ln(4+v)=x+\\ln5\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(v=5e^x-4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(v\\) starts positive and stays positive, so it can be cancelled."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "displacement",
+              "note": "v dv/dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=5e^x-4\\)",
+            "\\(v=5e^x+4\\)",
+            "\\(v=e^x\\)",
+            "\\(v=5e^{-x}-4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -20211,6 +20356,99 @@
             "number": "15c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-ext2-q15e",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) kg moves under gravity in a medium in which the resistance to the motion per unit mass is \\(k\\) times the velocity, where \\(k\\) is a positive constant. Take \\(g\\) as the Earth’s gravitational constant. The particle is projected vertically upwards with an initial velocity of \\(\\dfrac gk\\) \\(\\mathrm{m\\,s^{-1}}\\).",
+          "parts": [
+            {
+              "id": "knox2022-ext2-q15ei",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that the velocity \\(v\\) after time \\(t\\) seconds is given by \\(kv=g\\left(2e^{-kt}-1\\right)\\).",
+              "hint": "Separate variables.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\dfrac{dv}{dt}=-g-kv\\)"
+                },
+                {
+                  "explain": "Integrate with \\(v=\\dfrac gk\\) at \\(t=0\\).",
+                  "work": "\\(\\ln\\dfrac{g+kv}{2g}=-kt\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(kv=g(2e^{-kt}-1)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "dv/dt."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "15ei",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dv}{dt}=-(g+kv)\\).",
+              "manual": true
+            },
+            {
+              "id": "knox2022-ext2-q15eii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that the greatest height \\(H\\) the particle can attain is \\(\\dfrac{g}{k^2}(1-\\ln2)\\) metres.",
+              "hint": "\\(v=0\\) at the top.",
+              "steps": [
+                {
+                  "explain": "Time at the top.",
+                  "work": "\\(2e^{-kt}=1,\\ t=\\dfrac{\\ln2}{k}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(H=\\dfrac gk\\int_0^{\\frac{\\ln2}{k}}(2e^{-kt}-1)\\,dt\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(H=\\dfrac{g}{k^2}(1-\\ln2)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "greatest height",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "15eii",
+                "origin": "teacher"
+              },
+              "answer": "Integrate \\(v\\) up to \\(t=\\dfrac{\\ln2}{k}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "15e",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22012,6 +22250,146 @@
             "school": "Kinross Wolaroi",
             "grade": "12",
             "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A projectile is fired from the origin with an initial velocity \\(v\\) m/s at an angle of \\(\\alpha\\) to the positive \\(x\\)-axis. The particle is subject to acceleration due to gravity of \\(g\\) \\(\\mathrm{m\\,s^{-2}}\\). The projectile later passes through a point \\((a,b)\\) as shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 235\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"215.0\" x2=\"313.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"320.0,215.0 312.0,218.2 312.0,211.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"40.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 43.2,26.0 36.8,26.0\" fill=\"#1e293b\"/><text x=\"330.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"40.0,215.0 41.0,213.4 42.0,211.8 43.0,210.3 44.0,208.7 45.0,207.2 46.0,205.6 47.0,204.1 48.0,202.6 49.0,201.1 50.0,199.6 51.0,198.1 52.0,196.7 53.0,195.2 54.0,193.8 55.0,192.4 56.0,191.0 57.0,189.6 58.0,188.2 59.0,186.8 60.0,185.5 61.0,184.1 62.0,182.8 63.0,181.5 64.0,180.1 65.0,178.8 66.0,177.6 67.0,176.3 68.0,175.0 69.0,173.8 70.0,172.5 71.0,171.3 72.0,170.1 73.0,168.9 74.0,167.7 75.0,166.5 76.0,165.4 77.0,164.2 78.0,163.1 79.0,162.0 80.0,160.8 81.0,159.7 82.0,158.7 83.0,157.6 84.0,156.5 85.0,155.5 86.0,154.4 87.0,153.4 88.0,152.4 89.0,151.4 90.0,150.4 91.0,149.4 92.0,148.4 93.0,147.5 94.0,146.5 95.0,145.6 96.0,144.7 97.0,143.8 98.0,142.9 99.0,142.0 100.0,141.2 101.0,140.3 102.0,139.5 103.0,138.6 104.0,137.8 105.0,137.0 106.0,136.2 107.0,135.4 108.0,134.7 109.0,133.9 110.0,133.2 111.0,132.4 112.0,131.7 113.0,131.0 114.0,130.3 115.0,129.6 116.0,128.9 117.0,128.3 118.0,127.6 119.0,127.0 120.0,126.4 121.0,125.8 122.0,125.2 123.0,124.6 124.0,124.0 125.0,123.5 126.0,122.9 127.0,122.4 128.0,121.9 129.0,121.3 130.0,120.8 131.0,120.4 132.0,119.9 133.0,119.4 134.0,119.0 135.0,118.5 136.0,118.1 137.0,117.7 138.0,117.3 139.0,116.9 140.0,116.5 141.0,116.2 142.0,115.8 143.0,115.5 144.0,115.2 145.0,114.8 146.0,114.5 147.0,114.3 148.0,114.0 149.0,113.7 150.0,113.5 151.0,113.2 152.0,113.0 153.0,112.8 154.0,112.6 155.0,112.4 156.0,112.2 157.0,112.0 158.0,111.9 159.0,111.7 160.0,111.6 161.0,111.5 162.0,111.4 163.0,111.3 164.0,111.2 165.0,111.2 166.0,111.1 167.0,111.1 168.0,111.0 169.0,111.0 170.0,111.0 171.0,111.0 172.0,111.0 173.0,111.1 174.0,111.1 175.0,111.2 176.0,111.2 177.0,111.3 178.0,111.4 179.0,111.5 180.0,111.6 181.0,111.7 182.0,111.9 183.0,112.0 184.0,112.2 185.0,112.4 186.0,112.6 187.0,112.8 188.0,113.0 189.0,113.2 190.0,113.5 191.0,113.7 192.0,114.0 193.0,114.3 194.0,114.5 195.0,114.8 196.0,115.2 197.0,115.5 198.0,115.8 199.0,116.2 200.0,116.5 201.0,116.9 202.0,117.3 203.0,117.7 204.0,118.1 205.0,118.5 206.0,119.0 207.0,119.4 208.0,119.9 209.0,120.4 210.0,120.8 211.0,121.3 212.0,121.9 213.0,122.4 214.0,122.9 215.0,123.5 216.0,124.0 217.0,124.6 218.0,125.2 219.0,125.8 220.0,126.4 221.0,127.0 222.0,127.6 223.0,128.3 224.0,128.9 225.0,129.6 226.0,130.3 227.0,131.0 228.0,131.7 229.0,132.4 230.0,133.2 231.0,133.9 232.0,134.7 233.0,135.4 234.0,136.2 235.0,137.0 236.0,137.8 237.0,138.6 238.0,139.5 239.0,140.3 240.0,141.2 241.0,142.0 242.0,142.9 243.0,143.8 244.0,144.7 245.0,145.6 246.0,146.5 247.0,147.5 248.0,148.4 249.0,149.4 250.0,150.4 251.0,151.4 252.0,152.4 253.0,153.4 254.0,154.4 255.0,155.5 256.0,156.5 257.0,157.6 258.0,158.7 259.0,159.7 260.0,160.8 261.0,162.0 262.0,163.1 263.0,164.2 264.0,165.4 265.0,166.5 266.0,167.7 267.0,168.9 268.0,170.1 269.0,171.3 270.0,172.5 271.0,173.8 272.0,175.0 273.0,176.3 274.0,177.6 275.0,178.8 276.0,180.1 277.0,181.5 278.0,182.8 279.0,184.1 280.0,185.5 281.0,186.8 282.0,188.2 283.0,189.6 284.0,191.0 285.0,192.4 286.0,193.8 287.0,195.2 288.0,196.7 289.0,198.1 290.0,199.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"182.8\" x2=\"286.3\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"290.0,199.6 282.8,195.0 288.0,191.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"93.2\" y2=\"104.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"96.0,99.0 95.4,107.6 89.6,104.8\" fill=\"#1e293b\"/><text x=\"68.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"76.0,215.0 75.9,212.5 75.6,210.0 75.2,207.5 74.6,205.1 73.8,202.7 72.9,200.4 71.8,198.1 70.5,195.9 69.1,193.8 67.6,191.9 65.9,190.0 64.1,188.2 62.2,186.6 60.1,185.2 58.0,183.8 55.8,182.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><circle cx=\"230.0\" cy=\"133.2\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"127.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(a, b)</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "knox2022-ext2-q16ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(\\tan^2\\alpha-\\dfrac{2V^2\\tan\\alpha}{ga}+\\dfrac{2bV^2}{ga^2}+1=0\\).",
+              "hint": "Find the Cartesian equation.",
+              "steps": [
+                {
+                  "explain": "Components.",
+                  "work": "\\(x=Vt\\cos\\alpha,\\quad y=Vt\\sin\\alpha-\\dfrac12gt^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 235\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"215.0\" x2=\"313.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"320.0,215.0 312.0,218.2 312.0,211.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"40.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 43.2,26.0 36.8,26.0\" fill=\"#1e293b\"/><text x=\"330.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"40.0,215.0 41.0,213.4 42.0,211.8 43.0,210.3 44.0,208.7 45.0,207.2 46.0,205.6 47.0,204.1 48.0,202.6 49.0,201.1 50.0,199.6 51.0,198.1 52.0,196.7 53.0,195.2 54.0,193.8 55.0,192.4 56.0,191.0 57.0,189.6 58.0,188.2 59.0,186.8 60.0,185.5 61.0,184.1 62.0,182.8 63.0,181.5 64.0,180.1 65.0,178.8 66.0,177.6 67.0,176.3 68.0,175.0 69.0,173.8 70.0,172.5 71.0,171.3 72.0,170.1 73.0,168.9 74.0,167.7 75.0,166.5 76.0,165.4 77.0,164.2 78.0,163.1 79.0,162.0 80.0,160.8 81.0,159.7 82.0,158.7 83.0,157.6 84.0,156.5 85.0,155.5 86.0,154.4 87.0,153.4 88.0,152.4 89.0,151.4 90.0,150.4 91.0,149.4 92.0,148.4 93.0,147.5 94.0,146.5 95.0,145.6 96.0,144.7 97.0,143.8 98.0,142.9 99.0,142.0 100.0,141.2 101.0,140.3 102.0,139.5 103.0,138.6 104.0,137.8 105.0,137.0 106.0,136.2 107.0,135.4 108.0,134.7 109.0,133.9 110.0,133.2 111.0,132.4 112.0,131.7 113.0,131.0 114.0,130.3 115.0,129.6 116.0,128.9 117.0,128.3 118.0,127.6 119.0,127.0 120.0,126.4 121.0,125.8 122.0,125.2 123.0,124.6 124.0,124.0 125.0,123.5 126.0,122.9 127.0,122.4 128.0,121.9 129.0,121.3 130.0,120.8 131.0,120.4 132.0,119.9 133.0,119.4 134.0,119.0 135.0,118.5 136.0,118.1 137.0,117.7 138.0,117.3 139.0,116.9 140.0,116.5 141.0,116.2 142.0,115.8 143.0,115.5 144.0,115.2 145.0,114.8 146.0,114.5 147.0,114.3 148.0,114.0 149.0,113.7 150.0,113.5 151.0,113.2 152.0,113.0 153.0,112.8 154.0,112.6 155.0,112.4 156.0,112.2 157.0,112.0 158.0,111.9 159.0,111.7 160.0,111.6 161.0,111.5 162.0,111.4 163.0,111.3 164.0,111.2 165.0,111.2 166.0,111.1 167.0,111.1 168.0,111.0 169.0,111.0 170.0,111.0 171.0,111.0 172.0,111.0 173.0,111.1 174.0,111.1 175.0,111.2 176.0,111.2 177.0,111.3 178.0,111.4 179.0,111.5 180.0,111.6 181.0,111.7 182.0,111.9 183.0,112.0 184.0,112.2 185.0,112.4 186.0,112.6 187.0,112.8 188.0,113.0 189.0,113.2 190.0,113.5 191.0,113.7 192.0,114.0 193.0,114.3 194.0,114.5 195.0,114.8 196.0,115.2 197.0,115.5 198.0,115.8 199.0,116.2 200.0,116.5 201.0,116.9 202.0,117.3 203.0,117.7 204.0,118.1 205.0,118.5 206.0,119.0 207.0,119.4 208.0,119.9 209.0,120.4 210.0,120.8 211.0,121.3 212.0,121.9 213.0,122.4 214.0,122.9 215.0,123.5 216.0,124.0 217.0,124.6 218.0,125.2 219.0,125.8 220.0,126.4 221.0,127.0 222.0,127.6 223.0,128.3 224.0,128.9 225.0,129.6 226.0,130.3 227.0,131.0 228.0,131.7 229.0,132.4 230.0,133.2 231.0,133.9 232.0,134.7 233.0,135.4 234.0,136.2 235.0,137.0 236.0,137.8 237.0,138.6 238.0,139.5 239.0,140.3 240.0,141.2 241.0,142.0 242.0,142.9 243.0,143.8 244.0,144.7 245.0,145.6 246.0,146.5 247.0,147.5 248.0,148.4 249.0,149.4 250.0,150.4 251.0,151.4 252.0,152.4 253.0,153.4 254.0,154.4 255.0,155.5 256.0,156.5 257.0,157.6 258.0,158.7 259.0,159.7 260.0,160.8 261.0,162.0 262.0,163.1 263.0,164.2 264.0,165.4 265.0,166.5 266.0,167.7 267.0,168.9 268.0,170.1 269.0,171.3 270.0,172.5 271.0,173.8 272.0,175.0 273.0,176.3 274.0,177.6 275.0,178.8 276.0,180.1 277.0,181.5 278.0,182.8 279.0,184.1 280.0,185.5 281.0,186.8 282.0,188.2 283.0,189.6 284.0,191.0 285.0,192.4 286.0,193.8 287.0,195.2 288.0,196.7 289.0,198.1 290.0,199.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"182.8\" x2=\"286.3\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"290.0,199.6 282.8,195.0 288.0,191.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"93.2\" y2=\"104.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"96.0,99.0 95.4,107.6 89.6,104.8\" fill=\"#1e293b\"/><text x=\"68.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"76.0,215.0 75.9,212.5 75.6,210.0 75.2,207.5 74.6,205.1 73.8,202.7 72.9,200.4 71.8,198.1 70.5,195.9 69.1,193.8 67.6,191.9 65.9,190.0 64.1,188.2 62.2,186.6 60.1,185.2 58.0,183.8 55.8,182.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><circle cx=\"230.0\" cy=\"133.2\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"127.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(a, b)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Eliminate \\(t\\).",
+                  "work": "\\(y=x\\tan\\alpha-\\dfrac{gx^2}{2V^2}(1+\\tan^2\\alpha)\\)"
+                },
+                {
+                  "explain": "Put \\((a,b)\\) and rearrange.",
+                  "work": "\\(\\tan^2\\alpha-\\dfrac{2V^2}{ga}\\tan\\alpha+\\dfrac{2bV^2}{ga^2}+1=0\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 235\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"215.0\" x2=\"313.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"320.0,215.0 312.0,218.2 312.0,211.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"40.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 43.2,26.0 36.8,26.0\" fill=\"#1e293b\"/><text x=\"330.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"40.0,215.0 41.0,213.4 42.0,211.8 43.0,210.3 44.0,208.7 45.0,207.2 46.0,205.6 47.0,204.1 48.0,202.6 49.0,201.1 50.0,199.6 51.0,198.1 52.0,196.7 53.0,195.2 54.0,193.8 55.0,192.4 56.0,191.0 57.0,189.6 58.0,188.2 59.0,186.8 60.0,185.5 61.0,184.1 62.0,182.8 63.0,181.5 64.0,180.1 65.0,178.8 66.0,177.6 67.0,176.3 68.0,175.0 69.0,173.8 70.0,172.5 71.0,171.3 72.0,170.1 73.0,168.9 74.0,167.7 75.0,166.5 76.0,165.4 77.0,164.2 78.0,163.1 79.0,162.0 80.0,160.8 81.0,159.7 82.0,158.7 83.0,157.6 84.0,156.5 85.0,155.5 86.0,154.4 87.0,153.4 88.0,152.4 89.0,151.4 90.0,150.4 91.0,149.4 92.0,148.4 93.0,147.5 94.0,146.5 95.0,145.6 96.0,144.7 97.0,143.8 98.0,142.9 99.0,142.0 100.0,141.2 101.0,140.3 102.0,139.5 103.0,138.6 104.0,137.8 105.0,137.0 106.0,136.2 107.0,135.4 108.0,134.7 109.0,133.9 110.0,133.2 111.0,132.4 112.0,131.7 113.0,131.0 114.0,130.3 115.0,129.6 116.0,128.9 117.0,128.3 118.0,127.6 119.0,127.0 120.0,126.4 121.0,125.8 122.0,125.2 123.0,124.6 124.0,124.0 125.0,123.5 126.0,122.9 127.0,122.4 128.0,121.9 129.0,121.3 130.0,120.8 131.0,120.4 132.0,119.9 133.0,119.4 134.0,119.0 135.0,118.5 136.0,118.1 137.0,117.7 138.0,117.3 139.0,116.9 140.0,116.5 141.0,116.2 142.0,115.8 143.0,115.5 144.0,115.2 145.0,114.8 146.0,114.5 147.0,114.3 148.0,114.0 149.0,113.7 150.0,113.5 151.0,113.2 152.0,113.0 153.0,112.8 154.0,112.6 155.0,112.4 156.0,112.2 157.0,112.0 158.0,111.9 159.0,111.7 160.0,111.6 161.0,111.5 162.0,111.4 163.0,111.3 164.0,111.2 165.0,111.2 166.0,111.1 167.0,111.1 168.0,111.0 169.0,111.0 170.0,111.0 171.0,111.0 172.0,111.0 173.0,111.1 174.0,111.1 175.0,111.2 176.0,111.2 177.0,111.3 178.0,111.4 179.0,111.5 180.0,111.6 181.0,111.7 182.0,111.9 183.0,112.0 184.0,112.2 185.0,112.4 186.0,112.6 187.0,112.8 188.0,113.0 189.0,113.2 190.0,113.5 191.0,113.7 192.0,114.0 193.0,114.3 194.0,114.5 195.0,114.8 196.0,115.2 197.0,115.5 198.0,115.8 199.0,116.2 200.0,116.5 201.0,116.9 202.0,117.3 203.0,117.7 204.0,118.1 205.0,118.5 206.0,119.0 207.0,119.4 208.0,119.9 209.0,120.4 210.0,120.8 211.0,121.3 212.0,121.9 213.0,122.4 214.0,122.9 215.0,123.5 216.0,124.0 217.0,124.6 218.0,125.2 219.0,125.8 220.0,126.4 221.0,127.0 222.0,127.6 223.0,128.3 224.0,128.9 225.0,129.6 226.0,130.3 227.0,131.0 228.0,131.7 229.0,132.4 230.0,133.2 231.0,133.9 232.0,134.7 233.0,135.4 234.0,136.2 235.0,137.0 236.0,137.8 237.0,138.6 238.0,139.5 239.0,140.3 240.0,141.2 241.0,142.0 242.0,142.9 243.0,143.8 244.0,144.7 245.0,145.6 246.0,146.5 247.0,147.5 248.0,148.4 249.0,149.4 250.0,150.4 251.0,151.4 252.0,152.4 253.0,153.4 254.0,154.4 255.0,155.5 256.0,156.5 257.0,157.6 258.0,158.7 259.0,159.7 260.0,160.8 261.0,162.0 262.0,163.1 263.0,164.2 264.0,165.4 265.0,166.5 266.0,167.7 267.0,168.9 268.0,170.1 269.0,171.3 270.0,172.5 271.0,173.8 272.0,175.0 273.0,176.3 274.0,177.6 275.0,178.8 276.0,180.1 277.0,181.5 278.0,182.8 279.0,184.1 280.0,185.5 281.0,186.8 282.0,188.2 283.0,189.6 284.0,191.0 285.0,192.4 286.0,193.8 287.0,195.2 288.0,196.7 289.0,198.1 290.0,199.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"182.8\" x2=\"286.3\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"290.0,199.6 282.8,195.0 288.0,191.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"93.2\" y2=\"104.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"96.0,99.0 95.4,107.6 89.6,104.8\" fill=\"#1e293b\"/><text x=\"68.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"76.0,215.0 75.9,212.5 75.6,210.0 75.2,207.5 74.6,205.1 73.8,202.7 72.9,200.4 71.8,198.1 70.5,195.9 69.1,193.8 67.6,191.9 65.9,190.0 64.1,188.2 62.2,186.6 60.1,185.2 58.0,183.8 55.8,182.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><circle cx=\"230.0\" cy=\"133.2\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"127.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(a, b)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Path equation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "Put \\((a,b)\\) in the path equation.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-ext2-q16cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) If there are two different trajectories that will allow the projectile to pass through \\((a,b)\\), show that \\(b<\\dfrac{V^2}{2g}-\\dfrac{ga^2}{2V^2}\\).",
+              "hint": "Two values of \\(\\tan\\alpha\\).",
+              "steps": [
+                {
+                  "explain": "Discriminant.",
+                  "work": "\\(\\dfrac{4V^4}{g^2a^2}-4\\left(\\dfrac{2bV^2}{ga^2}+1\\right)>0\\)"
+                },
+                {
+                  "explain": "Multiply by \\(g^2a^2\\).",
+                  "work": "\\(V^4-2bgV^2-g^2a^2>0\\)"
+                },
+                {
+                  "explain": "Solve for \\(b\\).",
+                  "work": "\\(b<\\dfrac{V^2}{2g}-\\dfrac{ga^2}{2V^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two different trajectories",
+                  "note": "Discriminant > 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "answer": "The discriminant in \\(\\tan\\alpha\\) is positive.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-ext2-q16ciii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) If \\(b=0\\), so that the range of the projectile were \\(a\\), show that the values of \\(\\alpha\\) are complementary.",
+              "hint": "Use the product of roots.",
+              "steps": [
+                {
+                  "explain": "With \\(b=0\\).",
+                  "work": "\\(\\tan^2\\alpha-\\dfrac{2V^2}{ga}\\tan\\alpha+1=0\\)"
+                },
+                {
+                  "explain": "Product of roots.",
+                  "work": "\\(\\tan\\alpha_1\\tan\\alpha_2=1\\)"
+                },
+                {
+                  "explain": "Both acute.",
+                  "work": "\\(\\tan\\alpha_2=\\cot\\alpha_1,\\ \\alpha_1+\\alpha_2=\\dfrac{\\pi}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "complementary",
+                  "note": "Product of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "16ciii",
+                "origin": "teacher"
+              },
+              "answer": "The product of the two values of \\(\\tan\\alpha\\) is 1.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "16c",
             "origin": "teacher"
           }
         }

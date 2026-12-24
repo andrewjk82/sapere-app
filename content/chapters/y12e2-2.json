@@ -4184,6 +4184,49 @@
             "\\(\\{x\\in\\mathbb{R}^+\\text{ and }|x|\\ngtr0\\}\\) and \\(\\{|x|<0\\text{ and }x\\notin\\mathbb{R}\\}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "knox2022-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statement: “For every polynomial, if it has only three real roots, then its degree is three and its coefficients are real.” Which of the following is the negation of the statement?",
+          "hint": "Negating “for every” gives “there exists”.",
+          "steps": [
+            {
+              "explain": "Negate the implication.",
+              "work": "\\(\\neg(P\\Rightarrow(Q\\wedge R))\\equiv P\\wedge(\\neg Q\\vee\\neg R)\\)"
+            },
+            {
+              "explain": "Change the quantifier.",
+              "work": "\\(\\forall\\to\\exists\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "By De Morgan, “and” becomes “or”."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "There exists, P and not Q."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "For every polynomial, if it has only three real roots, then its degree is three and its coefficients are not real.",
+            "For every polynomial, if it has only three real roots, then its degree is not three or its coefficients are not real.",
+            "There exists a polynomial that has three real roots such that its degree is not three and its coefficients are not real.",
+            "There exists a polynomial that has only three real roots such that either its degree is not three or its coefficients are not real."
+          ],
+          "answer": 3
         }
       ]
     },
@@ -6469,6 +6512,252 @@
             "origin": "teacher"
           },
           "answer": "Multiply by the product of the denominators.",
+          "manual": true
+        },
+        {
+          "id": "knox2022-ext2-q12d",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Consider the statement \\(P(n)\\) where \\(n\\in\\mathbb{N}\\). “If \\(n^3+n\\) is even, then \\(n\\) is odd.” Prove that the converse of \\(P\\) is true.",
+          "hint": "Write the converse, then put \\(n=2p+1\\).",
+          "steps": [
+            {
+              "explain": "Converse.",
+              "work": "\\(n\\ \\text{odd}\\Rightarrow n^3+n\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Let \\(n=2p+1\\).",
+              "work": "\\((2p+1)^3+(2p+1)=8p^3+12p^2+8p+2\\)"
+            },
+            {
+              "explain": "Factor 2.",
+              "work": "\\(2(4p^3+6p^2+4p+1)\\ \\text{is even}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "converse",
+              "note": "Swap the parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "If \\(n=2p+1\\) then \\(n^3+n=2(4p^3+6p^2+4p+1)\\).",
+          "manual": true
+        },
+        {
+          "id": "knox2022-ext2-q14d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The Fundamental Theorem of Arithmetic states that every positive integer greater than one can be written as a product of prime numbers. Additionally, the prime factorisation is unique, disregarding the order in which the factors are written. Use this theorem to prove by contradiction that \\(\\log_75\\) is irrational. Explain your reasoning carefully.",
+          "hint": "Assume it is a fraction.",
+          "steps": [
+            {
+              "explain": "Assume \\(\\log_75=\\dfrac pq\\) with positive integers \\(p,q\\).",
+              "work": "\\(7^{\\frac pq}=5\\)"
+            },
+            {
+              "explain": "Raise to power \\(q\\).",
+              "work": "\\(7^p=5^q\\)"
+            },
+            {
+              "explain": "Left side has only the prime 7, right side only the prime 5. This contradicts uniqueness.",
+              "work": "\\(\\log_75\\ \\text{is irrational}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Unique factorisation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\log_75=\\dfrac pq\\) gives \\(5^q=7^p\\), contradicting unique factorisation.",
+          "manual": true
+        },
+        {
+          "id": "knox2022-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A factorisation and divisibility.",
+          "parts": [
+            {
+              "id": "knox2022-ext2-q15ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) If \\(n\\) is an odd counting number, simplify \\(x^{n-1}-x^{n-2}y+x^{n-3}y^2-\\cdots-xy^{n-2}+y^{n-1}\\).",
+              "hint": "A geometric series with ratio \\(-\\dfrac yx\\).",
+              "steps": [
+                {
+                  "explain": "Sum \\(n\\) terms.",
+                  "work": "\\(\\dfrac{x^{n-1}\\left(1-\\left(-\\dfrac yx\\right)^n\\right)}{1+\\dfrac yx}\\)"
+                },
+                {
+                  "explain": "\\(n\\) odd.",
+                  "work": "\\(\\dfrac{x^n+y^n}{x+y}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Test \\(n=3\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplify",
+                  "note": "Alternating GP."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{x^n+y^n}{x+y}\\)",
+                "\\(\\dfrac{x^n-y^n}{x-y}\\)",
+                "\\(\\dfrac{x^n-y^n}{x+y}\\)",
+                "\\(\\dfrac{x^n+y^n}{x-y}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Consider the proposition: “If \\(n\\) is a positive odd integer, then \\(4^n+2^n\\) is divisible by 6.” Using (i) show that this proposition is true. (Do **not** use induction.)",
+              "hint": "Put \\(x=4\\), \\(y=2\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{4^n+2^n}{6}=4^{n-1}-4^{n-2}\\cdot2+\\cdots+2^{n-1}\\)"
+                },
+                {
+                  "explain": "The right side is an integer.",
+                  "work": "\\(6\\mid4^n+2^n\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Using (i)",
+                  "note": "\\(x=4,\\ y=2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(4^n+2^n=6\\times\\) an integer.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-ext2-q15c",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "If \\(\\alpha\\beta\\delta\\) represents a three-digit number and \\(\\alpha+\\beta+\\delta\\) is divisible by three, show that this number is divisible by three.",
+          "hint": "Use place value.",
+          "steps": [
+            {
+              "explain": "Place value.",
+              "work": "\\(N=100\\alpha+10\\beta+\\delta\\)"
+            },
+            {
+              "explain": "Regroup.",
+              "work": "\\(N=3(33\\alpha+3\\beta)+(\\alpha+\\beta+\\delta)\\)"
+            },
+            {
+              "explain": "Both parts divide by 3.",
+              "work": "\\(3\\mid N\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three-digit number",
+              "note": "Place value."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          },
+          "answer": "\\(N=99\\alpha+9\\beta+(\\alpha+\\beta+\\delta)\\).",
+          "manual": true
+        },
+        {
+          "id": "knox2022-ext2-q16d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "For arbitrary pronumerals \\(a,b,c,d,e,f,g\\) and \\(h\\), if \\(ab-gh\\) is a divisor of \\(abef+cdgh\\), show that \\(ab-gh\\) is a divisor of \\(abcd+efgh\\).",
+          "hint": "Subtract the two expressions.",
+          "steps": [
+            {
+              "explain": "Subtract.",
+              "work": "\\((abcd+efgh)-(abef+cdgh)\\)"
+            },
+            {
+              "explain": "Group.",
+              "work": "\\(ab(cd-ef)-gh(cd-ef)=(ab-gh)(cd-ef)\\)"
+            },
+            {
+              "explain": "Both terms on the right of \\(abcd+efgh=(abef+cdgh)+(ab-gh)(cd-ef)\\) divide by \\(ab-gh\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisor",
+              "note": "Subtract."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "16d",
+            "origin": "teacher"
+          },
+          "answer": "The difference of the two expressions is \\((ab-gh)(cd-ef)\\).",
           "manual": true
         }
       ]
@@ -9710,6 +9999,45 @@
             "number": "12a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the statement: “For all quadrilaterals, if the four sides are equal in length, then the quadrilateral is a rhombus.” Which of the following is the contrapositive of the statement?",
+          "hint": "Negate both parts and swap them.",
+          "steps": [
+            {
+              "explain": "The contrapositive of \\(P\\Rightarrow Q\\) is not \\(Q\\Rightarrow\\) not \\(P\\).",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The quantifier “for all” does not change."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap and negate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "For all quadrilaterals, if the four sides are not equal in length, then the quadrilateral is not a rhombus.",
+            "For all quadrilaterals, if the quadrilateral is not a rhombus, then the four sides are not equal in length.",
+            "There exists a quadrilateral such that the four sides are not equal in length and the quadrilateral is not a rhombus.",
+            "There exists a quadrilateral such that the quadrilateral is not a rhombus and the four sides are not equal in length."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -15544,6 +15872,44 @@
             "number": "14d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-ext2-q15d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\(a,b\\) and \\(c\\in\\mathbb{Z}^+\\), prove that \\(\\dfrac{b+c}{a}+\\dfrac{c+a}{b}+\\dfrac{a+b}{c}\\ge6\\).",
+          "hint": "Regroup in pairs.",
+          "steps": [
+            {
+              "explain": "Regroup.",
+              "work": "\\(\\left(\\dfrac ab+\\dfrac ba\\right)+\\left(\\dfrac bc+\\dfrac cb\\right)+\\left(\\dfrac ca+\\dfrac ac\\right)\\)"
+            },
+            {
+              "explain": "Since \\((a-b)^2\\ge0\\) and \\(ab>0\\).",
+              "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\)"
+            },
+            {
+              "explain": "Add three.",
+              "work": "\\(\\ge6\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove that",
+              "note": "Pairs of reciprocals."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "15d",
+            "origin": "teacher"
+          },
+          "answer": "Three pairs \\(\\dfrac ab+\\dfrac ba\\ge2\\).",
+          "manual": true
         }
       ]
     },
@@ -20281,6 +20647,48 @@
             "origin": "teacher"
           },
           "answer": "\\(\\left(1+\\dfrac1k\\right)^k\\ge2\\) gives the step.",
+          "manual": true
+        },
+        {
+          "id": "knox2022-ext2-q16a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\(3^n\\ge n^2+3n-1\\), for any integer \\(n\\ge1\\).",
+          "hint": "Prove \\(n=1\\), then multiply by 3.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(3\\ge3\\)"
+            },
+            {
+              "explain": "Assume for \\(n=k\\), then multiply by 3.",
+              "work": "\\(3^{k+1}\\ge3k^2+9k-3\\)"
+            },
+            {
+              "explain": "Compare with the target \\((k+1)^2+3(k+1)-1=k^2+5k+3\\).",
+              "work": "\\(2k^2+4k-6=2(k+3)(k-1)\\ge0\\)"
+            },
+            {
+              "explain": "So it holds for \\(k+1\\).",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Multiply by 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "answer": "\\(3(k^2+3k-1)-(k^2+5k+3)=2k^2+4k-6\\ge0\\) for \\(k\\ge1\\).",
           "manual": true
         }
       ]

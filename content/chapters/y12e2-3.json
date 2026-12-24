@@ -4759,6 +4759,147 @@
             "\\(a=0\\), \\(d=25\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The roots of the cubic equation \\(P(x)=0\\) are \\(\\alpha,\\beta\\) and \\(\\gamma\\). Which of the following cubic equations has roots \\(\\dfrac{\\alpha+1}{\\alpha},\\dfrac{\\beta+1}{\\beta}\\) and \\(\\dfrac{\\gamma+1}{\\gamma}\\)?",
+          "hint": "Let \\(y=1+\\dfrac{1}{x}\\) and make \\(x\\) the subject.",
+          "steps": [
+            {
+              "explain": "New root.",
+              "work": "\\(y=1+\\dfrac1x\\)"
+            },
+            {
+              "explain": "Make \\(x\\) the subject.",
+              "work": "\\(x=\\dfrac{1}{y-1}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(P\\left(\\dfrac{1}{y-1}\\right)=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Substitute the old root in terms of the new one."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "has roots",
+              "note": "Invert the transformation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(P\\left(\\dfrac{1}{x-1}\\right)=0\\)",
+            "\\(P\\left(\\dfrac1x+1\\right)=0\\)",
+            "\\(P\\left(\\dfrac1x-1\\right)=0\\)",
+            "\\(P\\left(\\dfrac{1}{x+1}\\right)=0\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "knox2022-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "If the equation \\(x^{4n-1}+i=0\\) has roots \\(i,x_1,x_2,x_3,\\cdots,x_{4n-2}\\) with \\(i\\in\\mathbb{C}\\).",
+          "parts": [
+            {
+              "id": "knox2022-ext2-q14ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write down the roots of the equation \\((x-1)^{4n-1}+i=0\\).",
+              "hint": "Replace \\(x\\) by \\(x-1\\).",
+              "steps": [
+                {
+                  "explain": "\\(x-1\\) is a root of the first equation.",
+                  "work": "\\(x=1+i,\\ 1+x_k\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A shift to the right adds 1 to every root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Write down",
+                  "note": "Shift by 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1+i,\\ 1+x_1,\\ 1+x_2,\\ \\ldots,\\ 1+x_{4n-2}\\)",
+                "\\(i-1,\\ x_1-1,\\ x_2-1,\\ \\ldots,\\ x_{4n-2}-1\\)",
+                "\\(i,\\ x_1,\\ x_2,\\ \\ldots,\\ x_{4n-2}\\)",
+                "\\(1-i,\\ 1-x_1,\\ 1-x_2,\\ \\ldots,\\ 1-x_{4n-2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-ext2-q14cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, show that \\((1+x_1)(1+x_2)(1+x_3)\\cdots(1+x_{4n-2})=-i\\).",
+              "hint": "Use the product of roots.",
+              "steps": [
+                {
+                  "explain": "Constant term of \\((x-1)^{4n-1}+i\\).",
+                  "work": "\\((-1)^{4n-1}+i=-1+i\\)"
+                },
+                {
+                  "explain": "Odd degree: product is minus the constant.",
+                  "work": "\\((1+i)(1+x_1)\\cdots(1+x_{4n-2})=1-i\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{1-i}{1+i}=-i\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Product of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "The product of all roots is \\(1-i\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11596,6 +11737,142 @@
             "\\(2\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A sum-to-product identity.",
+          "parts": [
+            {
+              "id": "knox2022-ext2-q13ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)=2\\sin\\alpha\\cos\\beta\\).",
+              "hint": "Use the compound angle formulas.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\((\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta)+(\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta)\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(2\\sin\\alpha\\cos\\beta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compound angles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "Expand both and add.",
+              "manual": true
+            },
+            {
+              "id": "knox2022-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, find all the solutions of: \\(\\sin2x+2\\sin\\dfrac{3x}{2}\\cos\\dfrac x2+\\sin x=0\\) for \\(-\\pi\\le x\\le\\pi\\).",
+              "hint": "Turn the middle term into a sum.",
+              "steps": [
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(2\\sin\\dfrac{3x}{2}\\cos\\dfrac x2=\\sin2x+\\sin x\\)"
+                },
+                {
+                  "explain": "Equation.",
+                  "work": "\\(2\\sin x(2\\cos x+1)=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=0,\\ \\pm\\pi,\\ \\pm\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Do not divide by \\(\\sin x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "all the solutions",
+                  "note": "Factor, do not cancel."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Knox",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=0,\\ \\pm\\dfrac{2\\pi}{3},\\ \\pm\\pi\\)",
+                "\\(x=0,\\ \\pm\\dfrac{\\pi}{3},\\ \\pm\\pi\\)",
+                "\\(x=0,\\ \\pm\\dfrac{2\\pi}{3}\\)",
+                "\\(x=\\pm\\dfrac{2\\pi}{3},\\ \\pm\\pi\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-ext2-q16b",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Given that \\(\\alpha\\) and \\(\\beta\\) are complementary angles, prove that \\(\\tan\\alpha\\tan\\beta=1\\).",
+          "hint": "\\(\\beta=\\dfrac{\\pi}{2}-\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Complementary.",
+              "work": "\\(\\beta=\\dfrac{\\pi}{2}-\\alpha\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\tan\\beta=\\cot\\alpha\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(\\tan\\alpha\\tan\\beta=1\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "complementary",
+              "note": "Cofunctions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Knox",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\tan\\beta=\\cot\\alpha\\).",
+          "manual": true
         }
       ]
     },
