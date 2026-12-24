@@ -4249,6 +4249,53 @@
             "D"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2024-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following functions is differentiable for all real values of \\(x\\)?",
+          "hint": "Check the join: same value and same gradient.",
+          "steps": [
+            {
+              "explain": "Value at zero.",
+              "work": "\\(4(0)+1=1=(1)^2\\)"
+            },
+            {
+              "explain": "Gradient at zero.",
+              "work": "\\(4=4(2\\cdot0+1)\\)"
+            },
+            {
+              "explain": "So it is smooth.",
+              "work": "\\(\\text{differentiable}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The third jumps from 4 to 1; the first has a corner; the second is undefined at 0."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "differentiable",
+              "note": "Continuous and smooth."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=x\\) for \\(x<0\\), \\(-x\\) for \\(x\\ge0\\)",
+            "\\(f(x)=x\\) for \\(x<0\\), \\(-x\\) for \\(x>0\\)",
+            "\\(f(x)=8x+4\\) for \\(x<0\\), \\((2x+1)^2\\) for \\(x\\ge0\\)",
+            "\\(f(x)=4x+1\\) for \\(x<0\\), \\((2x+1)^2\\) for \\(x\\ge0\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -39934,6 +39981,116 @@
             "school": "Roseville College",
             "grade": "12",
             "number": "34",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2024-adv-q24",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A rectangular pool of volume 60 m\\(^3\\) is to be made with length \\(3x\\) metres, width \\(x\\) metres and height \\(h\\) metres. The cost of material to build the four sides of the pool is \\(\\$25\\) per square metre and the cost of material to build the base is \\(\\$20\\) per square metre.",
+          "parts": [
+            {
+              "id": "shore2024-adv-q24a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the total cost \\$\\(C\\) of making the pool is given by \\(C=60x^2+\\dfrac{4000}{x}\\).",
+              "hint": "Use the volume to remove h.",
+              "steps": [
+                {
+                  "explain": "Height.",
+                  "work": "\\(3x^2h=60\\Rightarrow h=\\dfrac{20}{x^2}\\)"
+                },
+                {
+                  "explain": "Sides.",
+                  "work": "\\(25(8xh)=\\dfrac{4000}{x}\\)"
+                },
+                {
+                  "explain": "Base.",
+                  "work": "\\(20(3x^2)=60x^2\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(C=60x^2+\\dfrac{4000}{x}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Eliminate h."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "answer": "\\(h=\\dfrac{20}{x^2}\\); sides \\(8xh\\), base \\(3x^2\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2024-adv-q24b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Hence, find the dimensions of a pool that will minimise the total cost, to the nearest metre.",
+              "hint": "Differentiate the cost.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(120x-\\dfrac{4000}{x^2}=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x^3=\\dfrac{100}{3}\\Rightarrow x\\approx3.22\\)"
+                },
+                {
+                  "explain": "Other sides.",
+                  "work": "\\(3x\\approx9.65,\\ h\\approx1.93\\)"
+                },
+                {
+                  "explain": "Second derivative positive, so minimum.",
+                  "work": "\\(C''>0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are not at the stationary point."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimise",
+                  "note": "\\(C'=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "10 m long, 3 m wide, 2 m high",
+                "9 m long, 3 m wide, 3 m high",
+                "12 m long, 4 m wide, 1 m high",
+                "6 m long, 2 m wide, 5 m high"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "24",
             "origin": "teacher"
           }
         }

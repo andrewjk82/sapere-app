@@ -35684,6 +35684,109 @@
             "4000"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2024-adv-q13",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the construction of a 5 km tunnel a truck delivers materials from a base at the entrance. After depositing each load, the truck returns to the base to collect the next load. The first load is deposited 200 m from the base and each subsequent load is deposited 150 m from the previous one. The last load is deposited 5 km from the base.",
+          "parts": [
+            {
+              "id": "shore2024-adv-q13a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) How many loads are deposited along the total length of the 5 km tunnel?",
+              "hint": "The distances form an arithmetic sequence.",
+              "steps": [
+                {
+                  "explain": "Last term.",
+                  "work": "\\(200+150(n-1)=5000\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(n=33\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "32 is the number of gaps."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "How many loads",
+                  "note": "Term number."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "options": [
+                "33",
+                "32",
+                "34",
+                "25"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2024-adv-q13b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) How many kilometres in total has the truck travelled in order to make all the deposits and return to base?",
+              "hint": "Each trip is there and back.",
+              "steps": [
+                {
+                  "explain": "One way total.",
+                  "work": "\\(\\dfrac{33}{2}(200+5000)=85800\\)"
+                },
+                {
+                  "explain": "Double.",
+                  "work": "\\(171600\\ \\text{m}=171.6\\ \\text{km}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "85.8 ignores the return."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "return to base",
+                  "note": "Double the sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "171.6",
+                "85.8",
+                "165",
+                "343.2"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -52492,6 +52595,193 @@
             "school": "Roseville College",
             "grade": "12",
             "number": "25",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2024-adv-q20",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Noreen and Larry are playing a game. They take turns throwing two dice. The game is won by the first player to throw a double six or double one. Noreen starts the game.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"130.0\" x2=\"130.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"130.0\" x2=\"130.0\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"195.0\" x2=\"265.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"195.0\" x2=\"265.0\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Noreen</text><text x=\"245.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Larry</text><text x=\"140.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"146.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"138.0\" y1=\"188.0\" x2=\"154.0\" y2=\"188.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"278.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"270.0\" y1=\"219.0\" x2=\"286.0\" y2=\"219.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><rect x=\"45\" y=\"48\" width=\"40\" height=\"38\" fill=\"none\" stroke=\"#1e293b\"/><rect x=\"40\" y=\"180\" width=\"40\" height=\"38\" fill=\"none\" stroke=\"#1e293b\"/><rect x=\"190\" y=\"128\" width=\"40\" height=\"38\" fill=\"none\" stroke=\"#1e293b\"/><rect x=\"190\" y=\"232\" width=\"40\" height=\"38\" fill=\"none\" stroke=\"#1e293b\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "shore2024-adv-q20a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the probability that Noreen wins on her first throw.",
+              "hint": "Count the winning outcomes out of 36.",
+              "steps": [
+                {
+                  "explain": "Two outcomes.",
+                  "work": "\\(\\dfrac{2}{36}=\\dfrac{1}{18}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "One thirty-sixth counts only one double."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first throw",
+                  "note": "Two winning outcomes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{18}\\)",
+                "\\(\\dfrac{1}{36}\\)",
+                "\\(\\dfrac{1}{6}\\)",
+                "\\(\\dfrac{1}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2024-adv-q20b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Complete the tree diagram.",
+              "hint": "Every throw is independent.",
+              "steps": [
+                {
+                  "explain": "Fill in the boxes (yellow).",
+                  "work": "\\(\\dfrac{1}{18},\\ \\dfrac{17}{18}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"130.0\" x2=\"130.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"130.0\" x2=\"130.0\" y2=\"195.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"195.0\" x2=\"265.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"195.0\" x2=\"265.0\" y2=\"225.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Noreen</text><text x=\"245.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Larry</text><text x=\"140.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"146.0\" y=\"201.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"138.0\" y1=\"188.0\" x2=\"154.0\" y2=\"188.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"278.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><line x1=\"270.0\" y1=\"219.0\" x2=\"286.0\" y2=\"219.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><rect x=\"45\" y=\"48\" width=\"40\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\"/><text x=\"65.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"56.0\" y1=\"67.0\" x2=\"74.0\" y2=\"67.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"65.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><rect x=\"40\" y=\"180\" width=\"40\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\"/><text x=\"60.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17</text><line x1=\"51.0\" y1=\"199.0\" x2=\"69.0\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><rect x=\"190\" y=\"128\" width=\"40\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\"/><text x=\"210.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"201.0\" y1=\"147.0\" x2=\"219.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><rect x=\"190\" y=\"232\" width=\"40\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\"/><text x=\"210.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17</text><line x1=\"201.0\" y1=\"251.0\" x2=\"219.0\" y2=\"251.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The dice have no memory."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "tree diagram",
+                  "note": "Branches add to 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Noreen: \\(\\dfrac{1}{18}\\), \\(\\dfrac{17}{18}\\); Larry: \\(\\dfrac{1}{18}\\), \\(\\dfrac{17}{18}\\)",
+                "Noreen: \\(\\dfrac{1}{36}\\), \\(\\dfrac{35}{36}\\); Larry: \\(\\dfrac{1}{36}\\), \\(\\dfrac{35}{36}\\)",
+                "Noreen: \\(\\dfrac{1}{18}\\), \\(\\dfrac{17}{18}\\); Larry: \\(\\dfrac{1}{17}\\), \\(\\dfrac{16}{17}\\)",
+                "Noreen: \\(\\dfrac{1}{6}\\), \\(\\dfrac{5}{6}\\); Larry: \\(\\dfrac{1}{6}\\), \\(\\dfrac{5}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2024-adv-q20c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Calculate the probability that Noreen wins the game on her first or her second throw.",
+              "hint": "For the second throw, both must miss first.",
+              "steps": [
+                {
+                  "explain": "Second throw.",
+                  "work": "\\(\\left(\\dfrac{17}{18}\\right)^2\\dfrac{1}{18}=\\dfrac{289}{5832}\\)"
+                },
+                {
+                  "explain": "Add the first.",
+                  "work": "\\(\\dfrac{324+289}{5832}=\\dfrac{613}{5832}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "That value without the first throw is only the second throw."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first or her second",
+                  "note": "Add two paths."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{613}{5832}\\)",
+                "\\(\\dfrac{35}{324}\\)",
+                "\\(\\dfrac{1}{9}\\)",
+                "\\(\\dfrac{289}{5832}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2024-adv-q20d",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(d) Find the probability that Noreen wins eventually.",
+              "hint": "A limiting sum.",
+              "steps": [
+                {
+                  "explain": "Ratio.",
+                  "work": "\\(r=\\left(\\dfrac{17}{18}\\right)^2\\)"
+                },
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{1}{18}\\div\\left(1-\\dfrac{289}{324}\\right)=\\dfrac{18}{35}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second option is the chance that Larry wins."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "eventually",
+                  "note": "Infinite series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "20d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{18}{35}\\)",
+                "\\(\\dfrac{17}{35}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{613}{5832}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "20",
             "origin": "teacher"
           }
         }

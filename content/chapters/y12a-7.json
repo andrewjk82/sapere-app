@@ -7076,6 +7076,151 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2024-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Two particles A and B are moving in a straight line. The positions of the particles, with respect to the origin, are given by \\(x_A=\\dfrac{1}{2}t^2-t+3\\) and \\(x_B=-\\dfrac{1}{4}t^2+t+1\\) at time \\(t\\ge0\\).",
+          "parts": [
+            {
+              "id": "shore2024-adv-q17a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that A and B do not intersect.",
+              "hint": "Subtract the positions.",
+              "steps": [
+                {
+                  "explain": "Difference.",
+                  "work": "\\(\\dfrac{3}{4}t^2-2t+2\\)"
+                },
+                {
+                  "explain": "Discriminant.",
+                  "work": "\\(4-4\\cdot\\dfrac{3}{4}\\cdot2=-2<0\\)"
+                },
+                {
+                  "explain": "Never zero.",
+                  "work": "\\(\\text{no intersection}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "do not intersect",
+                  "note": "\\(x_A=x_B\\) has no solution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "answer": "\\(x_A-x_B=\\dfrac{3}{4}t^2-2t+2\\) has discriminant \\(-2<0\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2024-adv-q17b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the time when particle A is stationary and the time when particle B is stationary.",
+              "hint": "Set each velocity to zero.",
+              "steps": [
+                {
+                  "explain": "Velocities.",
+                  "work": "\\(v_A=t-1,\\ v_B=1-\\dfrac{t}{2}\\)"
+                },
+                {
+                  "explain": "Zeros.",
+                  "work": "\\(t=1,\\ t=2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap or mis-solve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary",
+                  "note": "Velocity zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "A at \\(t=1\\), B at \\(t=2\\)",
+                "A at \\(t=2\\), B at \\(t=1\\)",
+                "A at \\(t=1\\), B at \\(t=1\\)",
+                "A at \\(t=3\\), B at \\(t=2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2024-adv-q17c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) State when the particles are moving in opposite directions.",
+              "hint": "The velocities must have opposite signs.",
+              "steps": [
+                {
+                  "explain": "Signs of A.",
+                  "work": "\\(-\\ \\text{for}\\ t<1,\\ +\\ \\text{for}\\ t>1\\)"
+                },
+                {
+                  "explain": "Signs of B.",
+                  "work": "\\(+\\ \\text{for}\\ t<2,\\ -\\ \\text{for}\\ t>2\\)"
+                },
+                {
+                  "explain": "Opposite.",
+                  "work": "\\(t<1\\ \\text{or}\\ t>2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Between 1 and 2 both are positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "opposite directions",
+                  "note": "Opposite signs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "17c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\le t<1\\) or \\(t>2\\)",
+                "\\(1<t<2\\)",
+                "\\(t>2\\) only",
+                "\\(0\\le t<2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },

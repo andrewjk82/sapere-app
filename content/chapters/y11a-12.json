@@ -3811,6 +3811,49 @@
             "\\(\\dfrac{8}{15}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "shore2024-adv-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Let \\(A\\) and \\(B\\) be two independent events from a sample space. If \\(P(A)=p\\) and \\(P(B)=p^2\\), what is \\(P(A'\\cup B)\\) equal to?",
+          "hint": "Addition rule, using independence.",
+          "steps": [
+            {
+              "explain": "Addition rule.",
+              "work": "\\((1-p)+p^2-(1-p)p^2\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(1-p+p^3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others drop a term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent",
+              "note": "Multiply probabilities."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1-p-p^2\\)",
+            "\\(p^2-p^3\\)",
+            "\\(p-p^3\\)",
+            "\\(1-p+p^3\\)"
+          ],
+          "answer": 3
         }
       ]
     },

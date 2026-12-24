@@ -7397,6 +7397,53 @@
           },
           "answer": "1. Dividing by \\(\\sin x\\) lost the solution \\(x=0^\\circ\\). 2. Only the positive angle was given; \\(x=-53.1^\\circ\\) is also in the domain.",
           "manual": true
+        },
+        {
+          "id": "shore2024-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sqrt3\\tan2x=3\\), in the interval \\(0\\le x\\le\\pi\\).",
+          "hint": "Solve for 2x over the doubled interval.",
+          "steps": [
+            {
+              "explain": "Isolate.",
+              "work": "\\(\\tan2x=\\sqrt3\\)"
+            },
+            {
+              "explain": "Solutions for 2x up to 2 pi.",
+              "work": "\\(\\dfrac{\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(\\dfrac{\\pi}{6},\\ \\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets to halve."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "interval",
+              "note": "Double it for 2x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{2\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{6}\\) only",
+            "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{7\\pi}{12}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

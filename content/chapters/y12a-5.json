@@ -9377,6 +9377,117 @@
             "\\(\\dfrac{2\\log_ex-1}{x^3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2024-adv-q18",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A function is defined as \\(y=x[\\ln(x)]^2\\), \\(x>0\\).",
+          "parts": [
+            {
+              "id": "shore2024-adv-q18a",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(a) Find the co-ordinates of the two stationary points and determine their nature, in exact form.",
+              "hint": "Product rule, then factorise.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(\\ln x(\\ln x+2)=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=1,\\ e^{-2}\\)"
+                },
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(y''=\\dfrac{2\\ln x+2}{x}\\)"
+                },
+                {
+                  "explain": "Signs.",
+                  "work": "\\(y''(1)=2>0,\\ y''(e^{-2})=-2e^2<0\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second reverses the nature."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nature",
+                  "note": "Use the second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Minimum \\((1,0)\\), maximum \\((e^{-2},4e^{-2})\\)",
+                "Maximum \\((1,0)\\), minimum \\((e^{-2},4e^{-2})\\)",
+                "Minimum \\((1,0)\\), maximum \\((e^{-1},e^{-1})\\)",
+                "Minimum \\((e^{-2},-4e^{-2})\\), maximum \\((1,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2024-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the point of inflection of \\(y=f(x)\\).",
+              "hint": "Second derivative zero with a sign change.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(2\\ln x+2=0\\Rightarrow x=e^{-1}\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(e^{-1}(-1)^2=e^{-1}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The squared log is positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "point of inflection",
+                  "note": "\\(y''=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Shore",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(e^{-1},e^{-1}\\right)\\)",
+                "\\(\\left(e^{-1},-e^{-1}\\right)\\)",
+                "\\(\\left(e^{-2},4e^{-2}\\right)\\)",
+                "\\(\\left(e,e\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },

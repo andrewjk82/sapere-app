@@ -18778,6 +18778,53 @@
             "\\(x>-2\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "shore2024-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the following three functional relations. \\(f(x)=f(-x)\\); \\(-f(x)=f(-x)\\); \\(f(x)=-f(x)\\). How many of these does the function \\(f(x)=|3x|\\) satisfy?",
+          "hint": "Test each with a number such as x equals 2.",
+          "steps": [
+            {
+              "explain": "Even.",
+              "work": "\\(|-3x|=|3x|\\ \\text{true}\\)"
+            },
+            {
+              "explain": "Odd.",
+              "work": "\\(-|3x|\\ne|-3x|\\)"
+            },
+            {
+              "explain": "Third.",
+              "work": "\\(|3x|\\ne-|3x|\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Only one holds for all x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How many",
+              "note": "Test every x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Shore",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 1
         }
       ]
     },
