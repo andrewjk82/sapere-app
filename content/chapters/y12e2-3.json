@@ -4724,7 +4724,7 @@
               "steps": [
                 {
                   "explain": "Expand each term with the binomial theorem.",
-                  "work": "\\((1+w^j)^n=\\sum_{k=0}^n\\dbinom nkw^{jk}\\)"
+                  "work": "\\((1+w^j)^n=\\sum_{k=0}^n\\dbinom{n}{k}w^{jk}\\)"
                 },
                 {
                   "explain": "Note \\(2^n\\) is the case \\(j=0\\).",
@@ -4732,7 +4732,7 @@
                 },
                 {
                   "explain": "Add for \\(j=0\\) to 4 and swap the order of the sums.",
-                  "work": "\\(\\sum_{k=0}^n\\dbinom nk\\left(1+w^k+w^{2k}+w^{3k}+w^{4k}\\right)\\)"
+                  "work": "\\(\\sum_{k=0}^n\\dbinom{n}{k}\\left(1+w^k+w^{2k}+w^{3k}+w^{4k}\\right)\\)"
                 },
                 {
                   "explain": "By (iv) only multiples of 5 survive, each with factor 5.",
