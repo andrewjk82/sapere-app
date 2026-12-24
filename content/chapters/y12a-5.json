@@ -18733,6 +18733,49 @@
             "\\(2e^x-x^2+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "moriah2023-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{2x-3}\\,dx\\).",
+          "hint": "Make the top the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{2}{2x-3}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\ln|2x-3|+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have the wrong factor or differentiate."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Divide by 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln|2x-3|+C\\)",
+            "\\(\\ln|2x-3|+C\\)",
+            "\\(2\\ln|2x-3|+C\\)",
+            "\\(-\\dfrac{2}{(2x-3)^2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22694,6 +22737,49 @@
             "\\(\\dfrac{3}{x}\\)",
             "\\(\\dfrac{1}{x^3\\log_e3}\\)",
             "\\(\\dfrac{3\\log_e3}{x}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "moriah2023-adv-q31",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left[\\log_3\\left(x^2\\right)\\right]\\).",
+          "hint": "Use a log law first.",
+          "steps": [
+            {
+              "explain": "Power law.",
+              "work": "\\(2\\log_3x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{2}{x\\ln3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others lose or misplace \\(\\ln3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Change of base."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{x\\ln3}\\)",
+            "\\(\\dfrac{1}{x^2\\ln3}\\)",
+            "\\(\\dfrac{2\\ln3}{x}\\)",
+            "\\(\\dfrac{2}{x}\\)"
           ],
           "answer": 0
         }

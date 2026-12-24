@@ -13316,6 +13316,195 @@
             "number": "34",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "moriah2023-adv-q15",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "It is given that \\(1+2x-3x^2\\ge0\\) in the domain \\([0,1]\\).",
+          "parts": [
+            {
+              "id": "moriah2023-adv-q15a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Prove that \\(f(x)=1+2x-3x^2\\) is a probability density function for \\([0,1]\\).",
+              "hint": "Two conditions.",
+              "steps": [
+                {
+                  "explain": "Non-negative is given.",
+                  "work": "\\(f(x)\\ge0\\)"
+                },
+                {
+                  "explain": "Area.",
+                  "work": "\\(\\left[x+x^2-x^3\\right]_0^1=1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Check both conditions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "answer": "\\(f\\ge0\\) and \\(\\int_0^1f=1+1-1=1\\).",
+              "manual": true
+            },
+            {
+              "id": "moriah2023-adv-q15b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) State the mode of the probability density function.",
+              "hint": "The mode is where the density is greatest.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(2-6x=0\\Rightarrow x=\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{4}{3}\\) is the height there, not the value of x."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mode",
+                  "note": "Maximum of the density."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{4}{3}\\)",
+                "1",
+                "0"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-adv-q33",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The equation \\(f(x)=\\cos\\left(\\dfrac{x}{2}\\right)\\) is a probability density function for \\(\\left[\\dfrac{\\pi}{3},\\pi\\right]\\).",
+          "parts": [
+            {
+              "id": "moriah2023-adv-q33a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the cumulative distribution function in the given domain.",
+              "hint": "Integrate from the left end.",
+              "steps": [
+                {
+                  "explain": "Integral.",
+                  "work": "\\(\\left[2\\sin\\dfrac{t}{2}\\right]_{\\frac{\\pi}{3}}^x=2\\sin\\dfrac{x}{2}-1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others do not start at zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cumulative distribution",
+                  "note": "Start at the lower limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "33a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(F(x)=2\\sin\\dfrac{x}{2}-1\\)",
+                "\\(F(x)=2\\sin\\dfrac{x}{2}\\)",
+                "\\(F(x)=\\dfrac{1}{2}\\sin\\dfrac{x}{2}\\)",
+                "\\(F(x)=\\sin\\dfrac{x}{2}-\\dfrac{1}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2023-adv-q33b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence, or otherwise, find the median of this data to two decimal places.",
+              "hint": "Set the function to a half.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\sin\\dfrac{x}{2}=\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "Solve in radians.",
+                  "work": "\\(x\\approx1.70\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.85 is half of x."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "median",
+                  "note": "\\(F=0.5\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "33b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.70",
+                "2.09",
+                "1.57",
+                "0.85"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16583,6 +16772,88 @@
             "\\(P(z\\le1)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "moriah2023-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Nadav scored 34 in his Science examination. The mean of the scores was 50, and Nadav’s z-score in the Science examination was -2. What is the standard deviation of scores in the science examination?",
+          "hint": "Use the z-score formula.",
+          "steps": [
+            {
+              "explain": "Formula.",
+              "work": "\\(-2=\\dfrac{34-50}{\\sigma}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\sigma=8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "16 is the distance from the mean, not the deviation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "z-score",
+              "note": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "4",
+            "8",
+            "12",
+            "16"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "moriah2023-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A standard normal distribution has a mean of zero and a standard deviation of 1. Given that \\(P(z_1<Z<z_2)=0.815\\), which of the following are possible values of \\(z_1\\) and \\(z_2\\)?",
+          "hint": "Use the 68–95–99.7 rule.",
+          "steps": [
+            {
+              "explain": "Halves.",
+              "work": "\\(34\\%+47.5\\%=81.5\\%\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others give 83.85%, 95% or 97.35%."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "possible values",
+              "note": "Add two halves."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(z_1=-1,\\ z_2=2\\)",
+            "\\(z_1=-1,\\ z_2=3\\)",
+            "\\(z_1=-2,\\ z_2=2\\)",
+            "\\(z_1=-2,\\ z_2=3\\)"
+          ],
+          "answer": 0
         }
       ]
     },

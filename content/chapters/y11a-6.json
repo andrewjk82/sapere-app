@@ -23009,6 +23009,105 @@
           },
           "answer": "Common denominator, then use \\(\\cos^2\\theta+\\sin^2\\theta=1\\).",
           "manual": true
+        },
+        {
+          "id": "moriah2023-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression in the parts below.",
+          "parts": [
+            {
+              "id": "moriah2023-adv-q24a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Simplify \\(\\dfrac{\\cos^2\\theta}{1-\\sin\\theta}-\\dfrac{\\cos^2\\theta}{1+\\sin\\theta}\\).",
+              "hint": "Write cos squared as a difference of squares.",
+              "steps": [
+                {
+                  "explain": "Factor.",
+                  "work": "\\(\\cos^2\\theta=(1-\\sin\\theta)(1+\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\((1+\\sin\\theta)-(1-\\sin\\theta)=2\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "2 is the sum, not the difference."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Simplify",
+                  "note": "Difference of squares."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\sin\\theta\\)",
+                "\\(2\\)",
+                "\\(2\\cos\\theta\\)",
+                "\\(2\\tan\\theta\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2023-adv-q24b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Hence, solve \\(\\dfrac{\\cos^2\\theta}{1-\\sin\\theta}-\\dfrac{\\cos^2\\theta}{1+\\sin\\theta}=1\\) for \\(0\\le\\theta\\le\\dfrac{\\pi}{2}\\).",
+              "hint": "Use part (a).",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\sin\\theta=\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others give a different sine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the result."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{6}\\)",
+                "\\(\\dfrac{\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -43629,6 +43728,165 @@
             "school": "Knox Grammar School",
             "grade": "12",
             "number": "23",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "There are three towns in a rural area. Town \\(B\\) is 37 km from town \\(A\\) at a bearing of \\(040^\\circ\\)T. From Town \\(B\\), Town \\(C\\) is 45 km away and at a bearing of \\(160^\\circ\\)T.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"120.0\" x2=\"150.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"222.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"78.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37 km</text><text x=\"212.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45 km</text><text x=\"280.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"280.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "moriah2023-adv-q21a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the size of \\(\\angle ABC\\).",
+              "hint": "Use the back bearing at B.",
+              "steps": [
+                {
+                  "explain": "Bearing of A from B.",
+                  "work": "\\(220^\\circ\\)"
+                },
+                {
+                  "explain": "Difference (purple).",
+                  "work": "\\(220^\\circ-160^\\circ=60^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"120.0\" x2=\"150.0\" y2=\"15.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"222.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"78.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37 km</text><text x=\"212.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45 km</text><text x=\"280.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"280.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><line x1=\"60.0\" y1=\"120.0\" x2=\"60.0\" y2=\"90.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"60.0,86.0 62.4,92.0 57.6,92.0\" fill=\"#64748b\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"-14.2\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"150.0,-19.0 152.4,-13.0 147.6,-13.0\" fill=\"#64748b\"/><line x1=\"215.0\" y1=\"185.0\" x2=\"215.0\" y2=\"155.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"215.0,151.0 217.4,157.0 212.6,157.0\" fill=\"#64748b\"/><text x=\"150.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "120 is just the difference of the two given bearings."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "size of",
+                  "note": "Back bearing."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(60^\\circ\\)",
+                "\\(120^\\circ\\)",
+                "\\(40^\\circ\\)",
+                "\\(80^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2023-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the distance from town \\(A\\) to town \\(C\\). Answer correct to 1 decimal place.",
+              "hint": "Cosine rule.",
+              "steps": [
+                {
+                  "explain": "Rule (red side).",
+                  "work": "\\(AC^2=37^2+45^2-2(37)(45)\\cos60^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"120.0\" x2=\"150.0\" y2=\"15.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"222.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"78.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">37 km</text><text x=\"212.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45 km</text><text x=\"280.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"280.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><line x1=\"60.0\" y1=\"120.0\" x2=\"60.0\" y2=\"90.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"60.0,86.0 62.4,92.0 57.6,92.0\" fill=\"#64748b\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"-14.2\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"150.0,-19.0 152.4,-13.0 147.6,-13.0\" fill=\"#64748b\"/><line x1=\"215.0\" y1=\"185.0\" x2=\"215.0\" y2=\"155.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"215.0,151.0 217.4,157.0 212.6,157.0\" fill=\"#64748b\"/><text x=\"150.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Value.",
+                  "work": "\\(AC=\\sqrt{1729}\\approx41.6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance",
+                  "note": "Two sides and included angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "41.6 km",
+                "58.2 km",
+                "71.1 km",
+                "25.0 km"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2023-adv-q21c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) Find the bearing of town \\(A\\) from town \\(C\\).",
+              "hint": "Find the angle at C first.",
+              "steps": [
+                {
+                  "explain": "Sine rule.",
+                  "work": "\\(\\sin C=\\dfrac{37\\sin60^\\circ}{41.6}\\Rightarrow C\\approx50.4^\\circ\\)"
+                },
+                {
+                  "explain": "Bearing of B from C.",
+                  "work": "\\(340^\\circ\\)"
+                },
+                {
+                  "explain": "Turn back towards A.",
+                  "work": "\\(340^\\circ-50.4^\\circ\\approx290^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "110 is the bearing of C from A."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "bearing of town",
+                  "note": "Measured at C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Moriah College",
+                "grade": "12",
+                "number": "21c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(290^\\circ\\)T",
+                "\\(110^\\circ\\)T",
+                "\\(340^\\circ\\)T",
+                "\\(250^\\circ\\)T"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "21",
             "origin": "teacher"
           }
         }

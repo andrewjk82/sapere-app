@@ -19558,6 +19558,96 @@
             "\\(2e^{2x}-\\dfrac{3}{x^2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "moriah2023-adv-q13",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate and fully simplify: \\(\\displaystyle\\int_{\\ln2}^{2\\ln2}e^{2x}\\,dx\\).",
+          "hint": "Turn the logs into powers.",
+          "steps": [
+            {
+              "explain": "Primitive.",
+              "work": "\\(\\dfrac{1}{2}e^{2x}\\)"
+            },
+            {
+              "explain": "Upper and lower.",
+              "work": "\\(e^{4\\ln2}=16,\\ e^{2\\ln2}=4\\)"
+            },
+            {
+              "explain": "Value.",
+              "work": "\\(\\dfrac{16-4}{2}=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "12 forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "fully simplify",
+              "note": "\\(e^{k\\ln2}=2^k\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "6",
+            "12",
+            "3",
+            "24"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "moriah2023-adv-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(xe^x\\right)\\) and hence find \\(\\displaystyle\\int xe^x\\,dx\\).",
+          "hint": "Differentiate, then rearrange and integrate.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\(e^x+xe^x\\)"
+            },
+            {
+              "explain": "Rearrange and integrate.",
+              "work": "\\(\\int xe^x\\,dx=xe^x-e^x+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others mis-sign the last term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence",
+              "note": "Use the derivative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^x(x+1)\\); \\(xe^x-e^x+C\\)",
+            "\\(e^x(x+1)\\); \\(xe^x+e^x+C\\)",
+            "\\(xe^x\\); \\(xe^x+C\\)",
+            "\\(e^x\\); \\(\\dfrac{x^2}{2}e^x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

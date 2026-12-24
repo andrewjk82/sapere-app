@@ -7649,6 +7649,88 @@
             "\\(y=5x-13\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "moriah2023-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The graph of the function \\(y=f(x)\\) is moved 3 units to the left. Which of the following is the new function?",
+          "hint": "Horizontal shifts change the input.",
+          "steps": [
+            {
+              "explain": "Left 3 replaces x.",
+              "work": "\\(x\\to x+3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first two move the graph up or down."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "to the left",
+              "note": "Opposite sign inside."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=f(x)+3\\)",
+            "\\(y=f(x)-3\\)",
+            "\\(y=f(x+3)\\)",
+            "\\(y=f(x-3)\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "moriah2023-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The circle \\(x^2+y^2-6x+8y-11=0\\) is transformed by a horizontal translation to the left by 4 units and a vertical translation up 3 units. What is the centre and radius of the new circle?",
+          "hint": "Complete the square first.",
+          "steps": [
+            {
+              "explain": "Original.",
+              "work": "\\((x-3)^2+(y+4)^2=36\\)"
+            },
+            {
+              "explain": "Move the centre.",
+              "work": "\\((3-4,\\ -4+3)=(-1,-1)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "36 is the radius squared."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "centre and radius",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "Centre \\((-1,-1)\\), radius 6",
+            "Centre \\((7,-7)\\), radius 6",
+            "Centre \\((-1,-1)\\), radius 36",
+            "Centre \\((-7,7)\\), radius 6"
+          ],
+          "answer": 0
         }
       ]
     },
