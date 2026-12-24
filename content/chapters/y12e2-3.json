@@ -3804,8 +3804,20 @@
               "hint": "Seven equally spaced points on the unit circle.",
               "steps": [
                 {
-                  "explain": "Arguments differ by \\(\\dfrac{2\\pi}{7}\\).",
-                  "work": "\\(z=\\mathrm{cis}\\dfrac{2k\\pi}{7}\\)",
+                  "explain": "The roots satisfy \\(z^7=1\\). Write 1 in cis form with all its arguments.",
+                  "work": "\\(1=\\mathrm{cis}\\,2k\\pi\\)"
+                },
+                {
+                  "explain": "Let \\(z=\\mathrm{cis}\\,\\theta\\) and use De Moivre.",
+                  "work": "\\(\\mathrm{cis}\\,7\\theta=\\mathrm{cis}\\,2k\\pi\\)"
+                },
+                {
+                  "explain": "Solve for \\(\\theta\\).",
+                  "work": "\\(\\theta=\\dfrac{2k\\pi}{7}\\)"
+                },
+                {
+                  "explain": "Take seven consecutive values of \\(k\\).",
+                  "work": "\\(z=\\mathrm{cis}\\dfrac{2k\\pi}{7},\\quad k=0,\\pm1,\\pm2,\\pm3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 260\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"130\" cy=\"130\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"244.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"250.0,130.0 243.0,132.8 243.0,127.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"130.0\" x2=\"225.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"225.0\" cy=\"130.0\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"55.7\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"55.7\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"37.4\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"37.4\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"88.8\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"88.8\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"171.2\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"171.2\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"222.6\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"222.6\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"204.3\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"204.3\" r=\"4\" fill=\"#dc2626\"/></svg>"
                   }
@@ -3846,19 +3858,27 @@
               "hint": "Divide out \\(z-1\\) and pair conjugates.",
               "steps": [
                 {
-                  "explain": "Divide by \\(z-1\\).",
-                  "work": "\\(z^6+\\cdots+1=\\prod_{k\\ne0}\\left(z-\\mathrm{cis}\\dfrac{2k\\pi}{7}\\right)\\)",
+                  "explain": "Factorise \\(z^7-1\\).",
+                  "work": "\\(z^7-1=(z-1)(z^6+z^5+z^4+z^3+z^2+z+1)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 260\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"130\" cy=\"130\" r=\"95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"244.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"250.0,130.0 243.0,132.8 243.0,127.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,10.0 132.8,17.0 127.2,17.0\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"130.0\" x2=\"225.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"225.0\" cy=\"130.0\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"55.7\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"55.7\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"37.4\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"37.4\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"88.8\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"88.8\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"44.4\" y2=\"171.2\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"44.4\" cy=\"171.2\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"108.9\" y2=\"222.6\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"108.9\" cy=\"222.6\" r=\"4\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"130.0\" x2=\"189.2\" y2=\"204.3\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"189.2\" cy=\"204.3\" r=\"4\" fill=\"#dc2626\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Pair conjugates.",
-                  "work": "\\((z-\\alpha)(z-\\bar\\alpha)=z^2-2z\\cos\\dfrac{2k\\pi}{7}+1\\)"
+                  "explain": "So the sextic has the six roots other than 1.",
+                  "work": "\\(z=\\mathrm{cis}\\left(\\pm\\dfrac{2\\pi}{7}\\right),\\ \\mathrm{cis}\\left(\\pm\\dfrac{4\\pi}{7}\\right),\\ \\mathrm{cis}\\left(\\pm\\dfrac{6\\pi}{7}\\right)\\)"
                 },
                 {
-                  "explain": "\\(k=1,2,3\\) gives the result.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Multiply a conjugate pair of factors.",
+                  "work": "\\((z-\\alpha)(z-\\bar\\alpha)=z^2-(\\alpha+\\bar\\alpha)z+\\alpha\\bar\\alpha\\)"
+                },
+                {
+                  "explain": "Here the sum is twice the cosine and the product is 1.",
+                  "work": "\\(z^2-2z\\cos\\dfrac{2k\\pi}{7}+1\\)"
+                },
+                {
+                  "explain": "Use \\(k=1,2,3\\) and multiply the three quadratics.",
+                  "work": "\\(\\left(z^2-2z\\cos\\dfrac{2\\pi}{7}+1\\right)\\left(z^2-2z\\cos\\dfrac{4\\pi}{7}+1\\right)\\left(z^2-2z\\cos\\dfrac{6\\pi}{7}+1\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3887,15 +3907,19 @@
               "hint": "Put \\(z=1\\) into (ii).",
               "steps": [
                 {
-                  "explain": "Left side.",
-                  "work": "\\(7\\)"
+                  "explain": "Put \\(z=1\\) into the left side of (ii): there are seven terms.",
+                  "work": "\\(1+1+1+1+1+1+1=7\\)"
                 },
                 {
-                  "explain": "Each factor.",
-                  "work": "\\(2-2\\cos\\dfrac{2k\\pi}{7}\\)"
+                  "explain": "Put \\(z=1\\) into one quadratic factor.",
+                  "work": "\\(1-2\\cos\\dfrac{2k\\pi}{7}+1=2\\left(1-\\cos\\dfrac{2k\\pi}{7}\\right)\\)"
                 },
                 {
-                  "explain": "Take out three 2s.",
+                  "explain": "Multiply the three factors; the three 2s give 8.",
+                  "work": "\\(8\\left(1-\\cos\\dfrac{2\\pi}{7}\\right)\\left(1-\\cos\\dfrac{4\\pi}{7}\\right)\\left(1-\\cos\\dfrac{6\\pi}{7}\\right)\\)"
+                },
+                {
+                  "explain": "Equate the two sides.",
                   "work": "\\(8\\left(1-\\cos\\dfrac{2\\pi}{7}\\right)\\left(1-\\cos\\dfrac{4\\pi}{7}\\right)\\left(1-\\cos\\dfrac{6\\pi}{7}\\right)=7\\ \\blacksquare\\)"
                 }
               ],
@@ -3925,15 +3949,23 @@
               "hint": "Use the hint on each bracket.",
               "steps": [
                 {
-                  "explain": "Hint.",
+                  "explain": "Rearrange the hint.",
+                  "work": "\\(1-\\cos2\\theta=2\\sin^2\\theta\\)"
+                },
+                {
+                  "explain": "Apply it to each factor with half the angle.",
                   "work": "\\(1-\\cos\\dfrac{2k\\pi}{7}=2\\sin^2\\dfrac{k\\pi}{7}\\)"
                 },
                 {
                   "explain": "Substitute into (iii).",
-                  "work": "\\(64\\sin^2\\dfrac{\\pi}{7}\\sin^2\\dfrac{2\\pi}{7}\\sin^2\\dfrac{3\\pi}{7}=7\\)"
+                  "work": "\\(8\\times8\\sin^2\\dfrac{\\pi}{7}\\sin^2\\dfrac{2\\pi}{7}\\sin^2\\dfrac{3\\pi}{7}=7\\)"
                 },
                 {
-                  "explain": "All sines positive, so take the root.",
+                  "explain": "Divide by 64.",
+                  "work": "\\(\\sin^2\\dfrac{\\pi}{7}\\sin^2\\dfrac{2\\pi}{7}\\sin^2\\dfrac{3\\pi}{7}=\\dfrac{7}{64}\\)"
+                },
+                {
+                  "explain": "All three angles are acute, so take the positive square root.",
                   "work": "\\(\\sin\\dfrac{\\pi}{7}\\sin\\dfrac{2\\pi}{7}\\sin\\dfrac{3\\pi}{7}=\\dfrac{\\sqrt7}{8}\\ \\blacksquare\\)"
                 }
               ],
@@ -11497,12 +11529,16 @@
               "hint": "Use Euler's formula twice.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\(e^{ni\\theta}=\\cos n\\theta+i\\sin n\\theta,\\ e^{-ni\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
+                  "explain": "Use Euler's formula.",
+                  "work": "\\(e^{ni\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Subtract.",
-                  "work": "\\(2i\\sin n\\theta\\ \\blacksquare\\)"
+                  "explain": "Replace \\(\\theta\\) by \\(-\\theta\\): cosine is even, sine is odd.",
+                  "work": "\\(e^{-ni\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Subtract the second from the first.",
+                  "work": "\\(e^{ni\\theta}-e^{-ni\\theta}=2i\\sin n\\theta\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -11531,16 +11567,24 @@
               "hint": "Raise (i) with \\(n=1\\) to the fourth power.",
               "steps": [
                 {
-                  "explain": "Left side.",
+                  "explain": "With \\(n=1\\), part (i) gives this.",
+                  "work": "\\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Raise both sides to the fourth power. \\(i^4=1\\).",
                   "work": "\\((2i\\sin\\theta)^4=16\\sin^4\\theta\\)"
                 },
                 {
-                  "explain": "Binomial expansion.",
+                  "explain": "Expand the other side with the coefficients 1, 4, 6, 4, 1 and alternating signs.",
                   "work": "\\(e^{4i\\theta}-4e^{2i\\theta}+6-4e^{-2i\\theta}+e^{-4i\\theta}\\)"
                 },
                 {
-                  "explain": "Pair terms.",
-                  "work": "\\(2\\cos4\\theta-8\\cos2\\theta+6\\ \\blacksquare\\)"
+                  "explain": "Group the matching powers.",
+                  "work": "\\((e^{4i\\theta}+e^{-4i\\theta})-4(e^{2i\\theta}+e^{-2i\\theta})+6\\)"
+                },
+                {
+                  "explain": "Use the given sum result.",
+                  "work": "\\(16\\sin^4\\theta=2\\cos4\\theta-8\\cos2\\theta+6\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -11569,15 +11613,23 @@
               "hint": "Divide by 16 before integrating.",
               "steps": [
                 {
-                  "explain": "Divide.",
-                  "work": "\\(\\sin^4\\theta=\\dfrac{1}{16}(2\\cos4\\theta-8\\cos2\\theta+6)\\)"
+                  "explain": "Divide the result of (ii) by 16.",
+                  "work": "\\(\\sin^4\\theta=\\dfrac18\\cos4\\theta-\\dfrac12\\cos2\\theta+\\dfrac38\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\dfrac{1}{16}\\left(\\dfrac{\\sin4\\theta}{2}-4\\sin2\\theta+6\\theta\\right)+C\\)"
+                  "explain": "Integrate the first term.",
+                  "work": "\\(\\int\\dfrac18\\cos4\\theta\\,d\\theta=\\dfrac{\\sin4\\theta}{32}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Integrate the second term.",
+                  "work": "\\(\\int\\dfrac12\\cos2\\theta\\,d\\theta=\\dfrac{\\sin2\\theta}{4}\\)"
+                },
+                {
+                  "explain": "Integrate the constant.",
+                  "work": "\\(\\int\\dfrac38\\,d\\theta=\\dfrac{3\\theta}{8}\\)"
+                },
+                {
+                  "explain": "Combine with the signs and add the constant.",
                   "work": "\\(\\dfrac{\\sin4\\theta}{32}-\\dfrac{\\sin2\\theta}{4}+\\dfrac{3\\theta}{8}+C\\)"
                 },
                 {

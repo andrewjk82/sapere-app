@@ -3654,12 +3654,20 @@
           "hint": "Find a value that is not a multiple of 4.",
           "steps": [
             {
-              "explain": "Evaluate.",
-              "work": "\\(8,\\ 26,\\ 80,\\ 728\\)"
+              "explain": "A counterexample is a positive integer for which the statement is false.",
+              "work": "\\(3^n-1\\ \\text{not divisible by}\\ 4\\)"
             },
             {
-              "explain": "Only 26 is not divisible by 4.",
-              "work": "\\(3^3-1=26\\)"
+              "explain": "Test \\(n=2\\) and \\(n=3\\).",
+              "work": "\\(3^2-1=8,\\quad3^3-1=26\\)"
+            },
+            {
+              "explain": "Check divisibility.",
+              "work": "\\(8=4\\times2,\\quad26=4\\times6+2\\)"
+            },
+            {
+              "explain": "Even powers give multiples of 4, so \\(n=3\\) is the counterexample among the options.",
+              "work": "\\(3^3-1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3697,12 +3705,16 @@
           "hint": "The negation of “if P then Q” keeps P.",
           "steps": [
             {
-              "explain": "Rule.",
+              "explain": "The statement has the form \\(P\\Rightarrow Q\\).",
+              "work": "\\(P:\\ n\\ \\text{is a positive integer},\\quad Q:\\ 3^n-1\\ \\text{is divisible by}\\ 4\\)"
+            },
+            {
+              "explain": "It is false only when \\(P\\) happens and \\(Q\\) does not.",
               "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\)"
             },
             {
-              "explain": "So P is true and Q is false.",
-              "work": "\\(\\text{C}\\)"
+              "explain": "Write that in words.",
+              "work": "\\(n\\ \\text{is a positive integer BUT}\\ 3^n-1\\ \\text{is NOT divisible by}\\ 4\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6386,20 +6398,28 @@
           "hint": "Write \\(a=2m\\).",
           "steps": [
             {
-              "explain": "Let",
+              "explain": "An even number is twice an integer.",
               "work": "\\(a=2m\\)"
             },
             {
               "explain": "Substitute.",
-              "work": "\\(4m^2+4m=4m(m+1)\\)"
+              "work": "\\(a^2+2a=4m^2+4m\\)"
             },
             {
-              "explain": "One of two consecutive integers is even.",
+              "explain": "Factorise.",
+              "work": "\\(4m(m+1)\\)"
+            },
+            {
+              "explain": "\\(m\\) and \\(m+1\\) are consecutive, so one of them is even.",
               "work": "\\(m(m+1)=2k\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(a^2+2a=8k\\ \\blacksquare\\)"
+              "explain": "Therefore",
+              "work": "\\(a^2+2a=4\\times2k=8k\\)"
+            },
+            {
+              "explain": "So it is divisible by 8.",
+              "work": "\\(8\\mid a^2+2a\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6428,23 +6448,31 @@
           "hint": "Assume it is a fraction in lowest terms.",
           "steps": [
             {
-              "explain": "Assume",
-              "work": "\\(\\sqrt5=\\dfrac{p}{q},\\ \\gcd(p,q)=1\\)"
+              "explain": "Assume the opposite: \\(\\sqrt5\\) is rational, written in lowest terms.",
+              "work": "\\(\\sqrt5=\\dfrac pq,\\quad\\gcd(p,q)=1\\)"
             },
             {
-              "explain": "Square.",
+              "explain": "Square and rearrange.",
               "work": "\\(p^2=5q^2\\)"
             },
             {
-              "explain": "5 is prime and divides \\(p^2\\).",
+              "explain": "So 5 divides \\(p^2\\). Since 5 is prime, it divides \\(p\\).",
               "work": "\\(p=5m\\)"
             },
             {
-              "explain": "Then",
+              "explain": "Substitute back.",
+              "work": "\\(25m^2=5q^2\\)"
+            },
+            {
+              "explain": "Simplify.",
               "work": "\\(q^2=5m^2\\)"
             },
             {
-              "explain": "So 5 divides \\(q\\) too: contradiction.",
+              "explain": "So 5 also divides \\(q\\).",
+              "work": "\\(5\\mid q\\)"
+            },
+            {
+              "explain": "Then \\(p\\) and \\(q\\) share the factor 5, contradicting lowest terms. So the assumption is false.",
               "work": "\\(\\sqrt5\\notin\\mathbb{Q}\\ \\blacksquare\\)"
             }
           ],
@@ -9663,20 +9691,24 @@
           "hint": "Assume \\(n\\) is even.",
           "steps": [
             {
-              "explain": "Contrapositive.",
+              "explain": "The contrapositive is equivalent to the statement and easier to prove.",
               "work": "\\(n\\ \\text{even}\\Rightarrow n^2-2n\\ \\text{even}\\)"
             },
             {
-              "explain": "Let",
+              "explain": "Let \\(n\\) be even.",
               "work": "\\(n=2m\\)"
             },
             {
               "explain": "Substitute.",
-              "work": "\\(4m^2-4m=2(2m^2-2m)\\)"
+              "work": "\\(n^2-2n=4m^2-4m\\)"
             },
             {
-              "explain": "Even, so the original statement is true.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Take out a factor of 2.",
+              "work": "\\(2(2m^2-2m)\\)"
+            },
+            {
+              "explain": "This is even, so the contrapositive is true and therefore so is the original statement.",
+              "work": "\\(n^2-2n\\ \\text{odd}\\Rightarrow n\\ \\text{odd}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15382,11 +15414,15 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "Square.",
+                  "explain": "A square of a real number is never negative.",
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
                   "explain": "Expand.",
+                  "work": "\\(a^2-2ab+b^2\\ge0\\)"
+                },
+                {
+                  "explain": "Add \\(2ab\\) to both sides.",
                   "work": "\\(a^2+b^2\\ge2ab\\ \\blacksquare\\)"
                 }
               ],
@@ -15416,16 +15452,24 @@
               "hint": "Expand the brackets.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\(2+\\dfrac{a}{b}+\\dfrac{b}{a}\\)"
+                  "explain": "Expand the left side.",
+                  "work": "\\(1+\\dfrac ab+\\dfrac ba+1=2+\\dfrac ab+\\dfrac ba\\)"
                 },
                 {
-                  "explain": "Divide (i) by \\(ab>0\\).",
-                  "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\)"
+                  "explain": "Take the inequality from (i).",
+                  "work": "\\(a^2+b^2\\ge2ab\\)"
+                },
+                {
+                  "explain": "Divide by \\(ab\\), which is positive, so the sign stays.",
+                  "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\)"
+                },
+                {
+                  "explain": "Add 2 to both sides.",
+                  "work": "\\(2+\\dfrac ab+\\dfrac ba\\ge4\\)"
                 },
                 {
                   "explain": "So",
-                  "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\ \\blacksquare\\)"
+                  "work": "\\((a+b)\\left(\\dfrac1a+\\dfrac1b\\right)\\ge4\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15454,15 +15498,23 @@
               "hint": "Choose \\(a\\) and \\(b\\) so that \\(a+b=1\\).",
               "steps": [
                 {
-                  "explain": "Let",
-                  "work": "\\(a=\\sin^2\\theta,\\ b=\\cos^2\\theta\\)"
+                  "explain": "Choose \\(a\\) and \\(b\\) so that their reciprocals are the two terms.",
+                  "work": "\\(a=\\sin^2\\theta,\\quad b=\\cos^2\\theta\\)"
                 },
                 {
-                  "explain": "Then \\(a+b=1\\).",
-                  "work": "\\(\\dfrac{1}{\\sin^2\\theta}+\\dfrac{1}{\\cos^2\\theta}\\ge4\\)"
+                  "explain": "Both are positive wherever the expression is defined.",
+                  "work": "\\(\\sin\\theta\\ne0,\\ \\cos\\theta\\ne0\\)"
                 },
                 {
-                  "explain": "So (where both are defined)",
+                  "explain": "Their sum is 1.",
+                  "work": "\\(a+b=1\\)"
+                },
+                {
+                  "explain": "Put these into (ii).",
+                  "work": "\\(1\\times\\left(\\dfrac{1}{\\sin^2\\theta}+\\dfrac{1}{\\cos^2\\theta}\\right)\\ge4\\)"
+                },
+                {
+                  "explain": "Write with reciprocal ratios.",
                   "work": "\\(\\mathrm{cosec}^2\\theta+\\sec^2\\theta\\ge4\\ \\blacksquare\\)"
                 }
               ],
@@ -20785,24 +20837,36 @@
           "hint": "Compare what is added with what the right side gains.",
           "steps": [
             {
-              "explain": "\\(n=1\\).",
-              "work": "\\(1\\ge\\dfrac{3}{2}-\\dfrac{1}{2}=1\\)"
+              "explain": "Check \\(n=1\\).",
+              "work": "\\(\\text{LHS}=1,\\quad\\text{RHS}=\\dfrac32-\\dfrac12=1,\\quad1\\ge1\\)"
             },
             {
-              "explain": "Assume for \\(n=k\\).",
-              "work": "\\(S_k\\ge\\dfrac{3}{2}-\\dfrac{1}{k+1}\\)"
+              "explain": "Assume the statement for \\(n=k\\).",
+              "work": "\\(S_k\\ge\\dfrac32-\\dfrac{1}{k+1}\\)"
             },
             {
-              "explain": "Add the next term.",
-              "work": "\\(S_{k+1}\\ge\\dfrac{3}{2}-\\dfrac{1}{k+1}+\\dfrac{1}{(k+1)^2}\\)"
+              "explain": "We must show this for \\(n=k+1\\).",
+              "work": "\\(S_{k+1}\\ge\\dfrac32-\\dfrac{1}{k+2}\\)"
             },
             {
-              "explain": "Since \\(k+1<k+2\\).",
-              "work": "\\(\\dfrac{1}{(k+1)^2}\\ge\\dfrac{1}{(k+1)(k+2)}=\\dfrac{1}{k+1}-\\dfrac{1}{k+2}\\)"
+              "explain": "Add the next term to both sides of the assumption.",
+              "work": "\\(S_{k+1}\\ge\\dfrac32-\\dfrac{1}{k+1}+\\dfrac{1}{(k+1)^2}\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(S_{k+1}\\ge\\dfrac{3}{2}-\\dfrac{1}{k+2}\\ \\blacksquare\\)"
+              "explain": "Since \\(k+1<k+2\\), making one factor larger makes the fraction smaller.",
+              "work": "\\(\\dfrac{1}{(k+1)^2}\\ge\\dfrac{1}{(k+1)(k+2)}\\)"
+            },
+            {
+              "explain": "Split the smaller fraction.",
+              "work": "\\(\\dfrac{1}{(k+1)(k+2)}=\\dfrac{1}{k+1}-\\dfrac{1}{k+2}\\)"
+            },
+            {
+              "explain": "Substitute; the two terms in \\(k+1\\) cancel.",
+              "work": "\\(S_{k+1}\\ge\\dfrac32-\\dfrac{1}{k+2}\\)"
+            },
+            {
+              "explain": "So it is true for \\(k+1\\), and by induction for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
