@@ -5109,12 +5109,20 @@
           "hint": "Let \\(u=x-4\\) and solve \\(u^3=-8\\).",
           "steps": [
             {
-              "explain": "Simplify.",
+              "explain": "Set the polynomial to zero and let \\(u=x-4\\).",
+              "work": "\\(2u^3+16=0\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(u^3=-8\\)"
             },
             {
-              "explain": "Cube roots.",
-              "work": "\\(u=-2,\\ 1\\pm i\\sqrt3\\)"
+              "explain": "One cube root is real.",
+              "work": "\\(u=-2\\)"
+            },
+            {
+              "explain": "The others are turned by \\(120^\\circ\\).",
+              "work": "\\(u=1\\pm i\\sqrt3\\)"
             },
             {
               "explain": "Add 4.",

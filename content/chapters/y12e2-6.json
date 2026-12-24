@@ -6897,16 +6897,20 @@
           "hint": "Check for odd functions and signs.",
           "steps": [
             {
-              "explain": "A and D have odd integrands.",
-              "work": "\\(\\text{both}=0\\)"
+              "explain": "An odd integrand over a symmetric interval gives zero.",
+              "work": "\\(\\text{A and D give }0\\)"
             },
             {
-              "explain": "C: \\(2^{-x}-1<0\\).",
-              "work": "\\(\\text{negative}\\)"
+              "explain": "In C the integrand is negative on the interval.",
+              "work": "\\(2^{-x}-1<0\\)"
             },
             {
-              "explain": "B: \\(\\ln(x^2+1)\\ge0\\).",
-              "work": "\\(\\text{positive}\\)"
+              "explain": "In B the integrand is never negative.",
+              "work": "\\(\\ln(x^2+1)\\ge0\\)"
+            },
+            {
+              "explain": "So B is the largest.",
+              "work": "\\(\\int_{-1}^1\\ln(x^2+1)\\,dx>0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6944,12 +6948,20 @@
           "hint": "Let \\(u=x^4\\).",
           "steps": [
             {
-              "explain": "\\(du=4x^3dx\\).",
+              "explain": "Let \\(u=x^4\\).",
+              "work": "\\(du=4x^3\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
               "work": "\\(\\dfrac14\\int\\dfrac{du}{u^2+3}\\)"
             },
             {
-              "explain": "Standard form.",
-              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\dfrac{x^4}{\\sqrt3}+C\\)"
+              "explain": "Standard form with \\(a=\\sqrt3\\).",
+              "work": "\\(\\dfrac14\\times\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^4}{\\sqrt3}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6987,16 +6999,28 @@
           "hint": "Let \\(u=4x^2+9\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(x\\,dx=\\dfrac{du}{8},\\ x^2=\\dfrac{u-9}{4},\\ u:9\\to36\\)"
+              "explain": "Let \\(u=4x^2+9\\).",
+              "work": "\\(du=8x\\,dx,\\quad x^2=\\dfrac{u-9}{4}\\)"
+            },
+            {
+              "explain": "Change limits.",
+              "work": "\\(0\\to9,\\quad\\dfrac{3\\sqrt3}{2}\\to36\\)"
             },
             {
               "explain": "Rewrite.",
               "work": "\\(\\dfrac{1}{32}\\int_9^{36}\\left(u^{-\\frac12}-9u^{-\\frac32}\\right)du\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(\\dfrac{1}{32}\\left[2\\sqrt u+\\dfrac{18}{\\sqrt u}\\right]_9^{36}=\\dfrac{3}{32}\\)"
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{32}\\left[2\\sqrt u+\\dfrac{18}{\\sqrt u}\\right]_9^{36}\\)"
+            },
+            {
+              "explain": "At 36 and at 9.",
+              "work": "\\(15-12=3\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\dfrac{3}{32}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -12039,11 +12063,15 @@
               "hint": "Rewrite the numerator.",
               "steps": [
                 {
-                  "explain": "Numerator.",
+                  "explain": "Rewrite the top using the bottom.",
                   "work": "\\(2+x^2=6-(4-x^2)\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide each part.",
+                  "work": "\\(f(x)=\\dfrac{6}{4-x^2}-1\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(f(x)=-1+\\dfrac{6}{4-x^2}\\ \\blacksquare\\)"
                 }
               ],
@@ -12073,15 +12101,23 @@
               "hint": "Use partial fractions.",
               "steps": [
                 {
-                  "explain": "Even function.",
-                  "work": "\\(2\\int_0^1\\left(-1+\\dfrac{3}{2(2-x)}+\\dfrac{3}{2(2+x)}\\right)dx\\)"
+                  "explain": "\\(f\\) is positive on the interval and even.",
+                  "work": "\\(A=2\\int_0^1f(x)\\,dx\\)"
+                },
+                {
+                  "explain": "Partial fractions.",
+                  "work": "\\(\\dfrac{6}{4-x^2}=\\dfrac{3}{2(2-x)}+\\dfrac{3}{2(2+x)}\\)"
                 },
                 {
                   "explain": "Integrate.",
                   "work": "\\(2\\left[-x+\\dfrac32\\ln\\dfrac{2+x}{2-x}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Substitute.",
+                  "work": "\\(2\\left(-1+\\dfrac32\\ln3\\right)\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(3\\ln3-2\\)"
                 },
                 {
@@ -18295,11 +18331,19 @@
           "hint": "Integrate by parts with \\(dv=dx\\).",
           "steps": [
             {
-              "explain": "Parts.",
-              "work": "\\(u=(\\ln x)^2,\\ du=\\dfrac{2\\ln x}{x}dx,\\ v=x\\)"
+              "explain": "Use parts with this choice.",
+              "work": "\\(u=(\\ln x)^2,\\quad dv=dx\\)"
             },
             {
-              "explain": "So",
+              "explain": "Then",
+              "work": "\\(du=\\dfrac{2\\ln x}{x}\\,dx,\\quad v=x\\)"
+            },
+            {
+              "explain": "Apply.",
+              "work": "\\(x(\\ln x)^2-\\int x\\cdot\\dfrac{2\\ln x}{x}\\,dx\\)"
+            },
+            {
+              "explain": "Simplify.",
               "work": "\\(x(\\ln x)^2-2\\int\\ln x\\,dx\\)"
             },
             {
@@ -18338,15 +18382,23 @@
           "hint": "Let \\(w=\\sqrt{x+1}\\), then use parts.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(x=w^2-1,\\ dx=2w\\,dw\\)"
+              "explain": "Let \\(w=\\sqrt{x+1}\\).",
+              "work": "\\(x=w^2-1,\\quad dx=2w\\,dw\\)"
             },
             {
-              "explain": "Parts on \\(2we^{2w}\\).",
+              "explain": "Rewrite.",
+              "work": "\\(\\int2we^{2w}\\,dw\\)"
+            },
+            {
+              "explain": "Use parts.",
               "work": "\\(we^{2w}-\\int e^{2w}\\,dw\\)"
             },
             {
-              "explain": "Result.",
+              "explain": "Integrate.",
+              "work": "\\(we^{2w}-\\dfrac12e^{2w}+C\\)"
+            },
+            {
+              "explain": "Replace \\(w\\).",
               "work": "\\(\\left(\\sqrt{x+1}-\\dfrac12\\right)e^{2\\sqrt{x+1}}+C\\)"
             },
             {
@@ -20516,11 +20568,19 @@
           "hint": "\\(\\cos^2x=1-\\sin^2x\\).",
           "steps": [
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int(1-\\sin^2x)\\cos x\\,dx\\)"
+              "explain": "Keep one cosine.",
+              "work": "\\(\\cos^3x=(1-\\sin^2x)\\cos x\\)"
             },
             {
-              "explain": "\\(u=\\sin x\\).",
+              "explain": "Let \\(u=\\sin x\\).",
+              "work": "\\(du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(u-\\dfrac{u^3}{3}+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
               "work": "\\(\\sin x-\\dfrac13\\sin^3x+C\\)"
             },
             {
@@ -27651,12 +27711,20 @@
               "hint": "Integrate by parts.",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_n=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1-\\dfrac{1}{n+1}\\int_0^1\\dfrac{x^{n+1}}{1+x^2}dx\\)"
+                  "explain": "Use parts.",
+                  "work": "\\(u=\\tan^{-1}x,\\quad v=\\dfrac{x^{n+1}}{n+1}\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_n=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1-\\dfrac{1}{n+1}\\int_0^1\\dfrac{x^{n+1}}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "The bracket.",
+                  "work": "\\(\\dfrac{\\pi}{4(n+1)}\\)"
                 },
                 {
                   "explain": "Multiply by \\(n+1\\).",
-                  "work": "\\(\\blacksquare\\)"
+                  "work": "\\((n+1)I_n=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x^{n+1}}{1+x^2}\\,dx\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27685,8 +27753,16 @@
               "hint": "Put \\(n=0\\).",
               "steps": [
                 {
-                  "explain": "\\(n=0\\).",
-                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x}{1+x^2}dx=\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
+                  "explain": "Put \\(n=0\\) in (i).",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "The integral is half a log.",
+                  "work": "\\(\\dfrac12\\ln2\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27724,8 +27800,16 @@
               "hint": "Use (i) twice.",
               "steps": [
                 {
-                  "explain": "Add.",
-                  "work": "\\(\\dfrac{\\pi}{2}-\\int_0^1\\dfrac{x^{n+1}(1+x^2)}{1+x^2}dx\\)"
+                  "explain": "Write (i) for \\(n+2\\).",
+                  "work": "\\((n+3)I_{n+2}=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x^{n+3}}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "Add (i) for \\(n\\).",
+                  "work": "\\(\\dfrac{\\pi}{2}-\\int_0^1\\dfrac{x^{n+1}(1+x^2)}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "Cancel and integrate.",
+                  "work": "\\(\\int_0^1x^{n+1}\\,dx=\\dfrac{1}{n+2}\\)"
                 },
                 {
                   "explain": "So",
@@ -27758,12 +27842,20 @@
               "hint": "Use \\(n=0\\), then \\(n=2\\).",
               "steps": [
                 {
-                  "explain": "\\(n=0\\).",
+                  "explain": "Use (iii) with \\(n=0\\).",
                   "work": "\\(3I_2=\\dfrac{\\pi}{2}-\\dfrac12-I_0\\)"
                 },
                 {
-                  "explain": "\\(n=2\\).",
-                  "work": "\\(5I_4=\\dfrac{\\pi}{2}-\\dfrac14-3I_2=\\dfrac14+I_0\\)"
+                  "explain": "Use (iii) with \\(n=2\\).",
+                  "work": "\\(5I_4=\\dfrac{\\pi}{2}-\\dfrac14-3I_2\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(5I_4=\\dfrac14+I_0\\)"
+                },
+                {
+                  "explain": "Put in \\(I_0\\).",
+                  "work": "\\(5I_4=\\dfrac{\\pi+1-2\\ln2}{4}\\)"
                 },
                 {
                   "explain": "So",

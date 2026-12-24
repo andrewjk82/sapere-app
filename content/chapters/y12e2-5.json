@@ -2104,7 +2104,15 @@
           "hint": "Replace \\(\\cos x\\) and \\(dx\\).",
           "steps": [
             {
-              "explain": "Substitute.",
+              "explain": "Use the \\(t\\) formulas.",
+              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "The denominator becomes this.",
+              "work": "\\(4+5\\cos x=\\dfrac{9-t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\int\\dfrac{2\\,dt}{9-t^2}\\)"
             },
             {
@@ -2114,6 +2122,10 @@
             {
               "explain": "Integrate.",
               "work": "\\(\\dfrac13\\ln\\left|\\dfrac{3+t}{3-t}\\right|+C\\)"
+            },
+            {
+              "explain": "Replace \\(t\\).",
+              "work": "\\(\\dfrac13\\ln\\left|\\dfrac{3+\\tan\\dfrac x2}{3-\\tan\\dfrac x2}\\right|+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",

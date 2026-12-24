@@ -4229,12 +4229,16 @@
               "hint": "Differentiate half of \\(v^2\\).",
               "steps": [
                 {
-                  "explain": "Half.",
+                  "explain": "Take half of \\(v^2\\).",
                   "work": "\\(\\dfrac12v^2=-x^4+7x^2-12\\)"
                 },
                 {
-                  "explain": "Differentiate.",
-                  "work": "\\(a=-4x^3+14x=-4x\\left(x^2-\\dfrac72\\right)\\ \\blacksquare\\)"
+                  "explain": "Differentiate with respect to \\(x\\).",
+                  "work": "\\(a=-4x^3+14x\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(a=-4x\\left(x^2-\\dfrac72\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -4263,11 +4267,15 @@
               "hint": "Look at the acceleration at the start.",
               "steps": [
                 {
-                  "explain": "At \\(x=2\\).",
-                  "work": "\\(a=-8\\left(4-\\dfrac72\\right)=-4<0\\)"
+                  "explain": "At the start \\(x=2\\) and \\(v=0\\).",
+                  "work": "\\(v=0\\)"
                 },
                 {
-                  "explain": "From rest with negative acceleration it moves in the negative direction.",
+                  "explain": "Find the acceleration there.",
+                  "work": "\\(a=-8\\left(4-\\dfrac72\\right)=-4\\)"
+                },
+                {
+                  "explain": "It is negative, so from rest the particle moves in the negative direction.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -4297,11 +4305,15 @@
               "hint": "Factorise \\(v^2\\).",
               "steps": [
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise \\(v^2\\).",
                   "work": "\\(v^2=-2(x^2-3)(x^2-4)\\)"
                 },
                 {
-                  "explain": "Moving left from 2, the next zero is",
+                  "explain": "Rest occurs when this is zero.",
+                  "work": "\\(x^2=3\\ \\text{or}\\ 4\\)"
+                },
+                {
+                  "explain": "Moving left from 2, the next such point is this.",
                   "work": "\\(x=\\sqrt3\\)"
                 },
                 {
@@ -8177,8 +8189,12 @@
               "hint": "12:30 pm is halfway between low and high tide.",
               "steps": [
                 {
-                  "explain": "Halfway in time means the centre.",
-                  "work": "\\(10\\ \\text{m}\\)"
+                  "explain": "Low tide is 9 am and high tide 4 pm, 7 hours apart.",
+                  "work": "\\(12{:}30\\ \\text{pm is }3.5\\ \\text{h after low tide}\\)"
+                },
+                {
+                  "explain": "Halfway in time the water is at the centre.",
+                  "work": "\\(\\dfrac{8+12}{2}=10\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8216,8 +8232,8 @@
               "hint": "Half the range.",
               "steps": [
                 {
-                  "explain": "Half.",
-                  "work": "\\(\\dfrac{12-8}{2}=2\\)"
+                  "explain": "The amplitude is half the range.",
+                  "work": "\\(\\dfrac{12-8}{2}=2\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8255,12 +8271,16 @@
               "hint": "Find centre, amplitude and period.",
               "steps": [
                 {
-                  "explain": "Low to high takes 7 h, so the period is 14 h.",
-                  "work": "\\(n=\\dfrac{2\\pi}{14}=\\dfrac{\\pi}{7}\\)"
+                  "explain": "Centre and amplitude.",
+                  "work": "\\(10,\\quad2\\)"
                 },
                 {
-                  "explain": "Starts at the minimum.",
-                  "work": "\\(y=10-2\\cos\\dfrac{\\pi t}{7}\\ \\blacksquare\\)"
+                  "explain": "Low to high is half a period.",
+                  "work": "\\(T=14,\\quad n=\\dfrac{\\pi}{7}\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\) the depth is a minimum, so use minus cosine.",
+                  "work": "\\(y=10-2\\cos\\left(\\dfrac{\\pi}{7}t\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -8289,12 +8309,24 @@
               "hint": "Solve \\(y\\ge9\\), then allow one hour.",
               "steps": [
                 {
-                  "explain": "Solve.",
-                  "work": "\\(\\cos\\dfrac{\\pi t}{7}\\le\\dfrac12\\Rightarrow\\dfrac73\\le t\\le\\dfrac{35}{3}\\)"
+                  "explain": "Require at least 9 m.",
+                  "work": "\\(10-2\\cos\\dfrac{\\pi t}{7}\\ge9\\)"
                 },
                 {
-                  "explain": "Clock times.",
+                  "explain": "So",
+                  "work": "\\(\\cos\\dfrac{\\pi t}{7}\\le\\dfrac12\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\dfrac73\\le t\\le\\dfrac{35}{3}\\)"
+                },
+                {
+                  "explain": "In clock time from 9 am.",
                   "work": "\\(11{:}20\\ \\text{am to}\\ 8{:}40\\ \\text{pm}\\)"
+                },
+                {
+                  "explain": "The ship needs one hour, so it must enter no later than this.",
+                  "work": "\\(7{:}40\\ \\text{pm}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14175,8 +14207,16 @@
           "hint": "Use \\(v^2=n^2(a^2-x^2)\\).",
           "steps": [
             {
+              "explain": "Use the speed formula.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)"
+            },
+            {
               "explain": "Substitute.",
-              "work": "\\(16=n^2(9-1),\\ n=\\sqrt2\\)"
+              "work": "\\(16=n^2(9-1)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(n=\\sqrt2\\)"
             },
             {
               "explain": "Period.",
@@ -14224,8 +14264,12 @@
               "hint": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
               "steps": [
                 {
+                  "explain": "Take half of \\(v^2\\).",
+                  "work": "\\(\\dfrac12v^2=4-x-\\dfrac12x^2\\)"
+                },
+                {
                   "explain": "Differentiate.",
-                  "work": "\\(a=\\dfrac{d}{dx}\\left(4-x-\\dfrac12x^2\\right)=-1-x\\)"
+                  "work": "\\(a=-1-x\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14263,12 +14307,20 @@
               "hint": "Find where \\(v=0\\).",
               "steps": [
                 {
-                  "explain": "\\(v=0\\).",
+                  "explain": "Rest occurs when \\(v^2=0\\).",
+                  "work": "\\(x^2+2x-8=0\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(x=-4,\\ 2\\)"
                 },
                 {
-                  "explain": "Centre and amplitude.",
-                  "work": "\\(-1,\\ 3\\)"
+                  "explain": "Centre is the midpoint.",
+                  "work": "\\(-1\\)"
+                },
+                {
+                  "explain": "Amplitude is half the distance.",
+                  "work": "\\(3\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14306,8 +14358,16 @@
               "hint": "Speed is greatest at the centre.",
               "steps": [
                 {
-                  "explain": "At \\(x=-1\\).",
-                  "work": "\\(v^2=9,\\ |v|=3\\)"
+                  "explain": "Maximum speed is at the centre.",
+                  "work": "\\(x=-1\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(v^2=8+2-1=9\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(|v|=3\\ \\mathrm{m\\,s^{-1}}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

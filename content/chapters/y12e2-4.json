@@ -5173,11 +5173,15 @@
           "hint": "Look at the arrow directions.",
           "steps": [
             {
-              "explain": "Opposite sides are equal in length and the arrows point opposite ways.",
-              "work": "\\(\\underset{\\sim}{c}=-\\underset{\\sim}{a}\\)",
+              "explain": "In a parallelogram opposite sides are equal and parallel.",
+              "work": "\\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{c}|\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"75.0\" x2=\"222.8\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"230.0,75.0 221.0,78.6 221.0,71.4\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"75.0\" x2=\"257.9\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"262.0,28.0 259.9,37.5 254.0,33.4\" fill=\"#1e293b\"/><line x1=\"262.0\" y1=\"28.0\" x2=\"79.2\" y2=\"28.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"72.0,28.0 81.0,24.4 81.0,31.6\" fill=\"#dc2626\"/><line x1=\"72.0\" y1=\"28.0\" x2=\"44.1\" y2=\"69.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,75.0 42.1,65.5 48.0,69.6\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"75.0\" x2=\"222.8\" y2=\"75.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"230.0,75.0 221.0,78.6 221.0,71.4\" fill=\"#2563eb\"/><text x=\"135.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"135.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"259.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"259.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"167.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"167.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"42.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"42.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
               }
+            },
+            {
+              "explain": "Following the arrows round, they point opposite ways.",
+              "work": "\\(\\underset{\\sim}{c}=-\\underset{\\sim}{a}\\)"
             },
             {
               "explain": "So",
@@ -5219,8 +5223,12 @@
           "hint": "Divide by the magnitude.",
           "steps": [
             {
-              "explain": "Magnitude.",
+              "explain": "Find the length.",
               "work": "\\(\\sqrt{36+9+1}=\\sqrt{46}\\)"
+            },
+            {
+              "explain": "Divide the vector by it.",
+              "work": "\\(\\dfrac{1}{\\sqrt{46}}\\begin{pmatrix}6\\cr 3\\cr -1\\end{pmatrix}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -5262,14 +5270,22 @@
           "steps": [
             {
               "explain": "\\(F\\) is equidistant from \\(O,D,E\\), so it is above the centroid.",
-              "work": "\\(\\left(\\dfrac12,\\dfrac{\\sqrt3}{6}\\right)\\)"
+              "work": "\\(x=\\dfrac12,\\quad y=\\dfrac{\\sqrt3}{6}\\)"
             },
             {
-              "explain": "\\(OF=1\\).",
-              "work": "\\(z^2=1-\\dfrac14-\\dfrac1{12}=\\dfrac23,\\ z=\\dfrac{\\sqrt6}{3}\\)"
+              "explain": "Use the edge length \\(OF=1\\).",
+              "work": "\\(z^2=1-\\dfrac14-\\dfrac{1}{12}\\)"
             },
             {
-              "explain": "Midpoint of \\(FO\\).",
+              "explain": "So",
+              "work": "\\(z=\\dfrac{\\sqrt6}{3}\\)"
+            },
+            {
+              "explain": "Then",
+              "work": "\\(F=\\left(\\dfrac12,\\dfrac{\\sqrt3}{6},\\dfrac{\\sqrt6}{3}\\right)\\)"
+            },
+            {
+              "explain": "Halve for the midpoint of \\(FO\\).",
               "work": "\\(M=\\left(\\dfrac14,\\dfrac{\\sqrt3}{12},\\dfrac{\\sqrt6}{6}\\right)\\ \\blacksquare\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"75.0\" x2=\"200.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,12.0 203.2,20.0 196.8,20.0\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"279.3\" y2=\"115.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,118.0 276.4,117.2 279.3,111.5\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"135.0\" x2=\"50.6\" y2=\"159.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"45.0,163.0 50.4,156.3 53.5,161.9\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"135.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"200.0\" y2=\"75.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"178.5\" cy=\"57.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"211.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"89.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"226.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"186.5\" y=\"48.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"212.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"285.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"32.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
@@ -9809,7 +9825,11 @@
           "hint": "Dot the direction vectors.",
           "steps": [
             {
-              "explain": "Dot product.",
+              "explain": "Take the direction vectors.",
+              "work": "\\((-2,1,-4),\\quad(p,2,2)\\)"
+            },
+            {
+              "explain": "Perpendicular means zero dot product.",
               "work": "\\(-2p+2-8=0\\)"
             },
             {
@@ -14789,12 +14809,24 @@
           "hint": "Complete the square three times.",
           "steps": [
             {
-              "explain": "Complete the squares.",
-              "work": "\\(\\left(x-\\dfrac12\\right)^2+(y+1)^2+\\left(z+\\dfrac32\\right)^2=\\dfrac92\\)"
+              "explain": "Group the terms.",
+              "work": "\\((x^2-x)+(y^2+2y)+(z^2+3z)=1\\)"
             },
             {
-              "explain": "Read off.",
-              "work": "\\(r=\\dfrac{3}{\\sqrt2}\\)"
+              "explain": "Complete each square.",
+              "work": "\\(\\left(x-\\dfrac12\\right)^2+(y+1)^2+\\left(z+\\dfrac32\\right)^2=1+\\dfrac14+1+\\dfrac94\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\dfrac92\\)"
+            },
+            {
+              "explain": "Read the centre.",
+              "work": "\\(\\left(\\dfrac12,-1,-\\dfrac32\\right)\\)"
+            },
+            {
+              "explain": "Radius.",
+              "work": "\\(\\dfrac{3}{\\sqrt2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21473,12 +21505,16 @@
           "hint": "The dot product is 0.",
           "steps": [
             {
-              "explain": "Dot product.",
+              "explain": "Perpendicular means zero dot product.",
               "work": "\\(m^2+4m-12=0\\)"
             },
             {
               "explain": "Factorise.",
               "work": "\\((m+6)(m-2)=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(m=-6\\ \\text{or}\\ m=2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21516,15 +21552,19 @@
           "hint": "Square the length and expand.",
           "steps": [
             {
-              "explain": "Expand.",
-              "work": "\\(4|a|^2-12\\,a\\cdot b+9|b|^2\\)"
+              "explain": "Expand the squared length.",
+              "work": "\\(|2\\underset{\\sim}{a}-3\\underset{\\sim}{b}|^2=4|a|^2-12\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+9|b|^2\\)"
             },
             {
               "explain": "Substitute.",
-              "work": "\\(36-48+36=24\\)"
+              "work": "\\(4(9)-12(4)+9(4)\\)"
             },
             {
-              "explain": "Root.",
+              "explain": "Evaluate.",
+              "work": "\\(24\\)"
+            },
+            {
+              "explain": "Take the root.",
               "work": "\\(2\\sqrt6\\)"
             },
             {
@@ -21569,8 +21609,12 @@
               "hint": "End minus start.",
               "steps": [
                 {
+                  "explain": "A vector is end minus start.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
+                },
+                {
                   "explain": "Subtract.",
-                  "work": "\\(\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
+                  "work": "\\(-2\\underset{\\sim}{i}+\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21608,8 +21652,12 @@
               "hint": "Use the dot product.",
               "steps": [
                 {
-                  "explain": "Dot product and lengths.",
-                  "work": "\\(-2+2+4=4,\\ |OA|=|AB|=3\\)"
+                  "explain": "Dot product.",
+                  "work": "\\((1,2,2)\\cdot(-2,1,2)=-2+2+4=4\\)"
+                },
+                {
+                  "explain": "Lengths.",
+                  "work": "\\(|OA|=3,\\quad|AB|=3\\)"
                 },
                 {
                   "explain": "So",
@@ -21642,12 +21690,20 @@
               "hint": "Find \\(\\sin\\theta\\).",
               "steps": [
                 {
-                  "explain": "Sine.",
+                  "explain": "The angle between \\(OA\\) and \\(AB\\) has the same sine as the triangle angle at \\(A\\).",
+                  "work": "\\(\\sin^2\\theta=1-\\dfrac{16}{81}\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(\\sin\\theta=\\dfrac{\\sqrt{65}}{9}\\)"
                 },
                 {
-                  "explain": "Area.",
-                  "work": "\\(\\dfrac12\\times3\\times3\\times\\dfrac{\\sqrt{65}}{9}=\\dfrac{\\sqrt{65}}{2}\\)"
+                  "explain": "Area formula.",
+                  "work": "\\(\\dfrac12\\times3\\times3\\times\\sin\\theta\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{\\sqrt{65}}{2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
