@@ -5326,6 +5326,99 @@
             "\\(2\\pi-4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{25-x^2}}\\,dx\\)?",
+          "hint": "Let \\(u=25-x^2\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=25-x^2,\\quad x\\,dx=-\\dfrac{1}{2}du\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(-\\dfrac{1}{2}\\int u^{-\\frac{1}{2}}du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac{1}{2}\\cdot2u^{\\frac{1}{2}}+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
+              "work": "\\(-\\sqrt{25-x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The factor from \\(du\\) or from integrating the power is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "Substitute the inside."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\sqrt{25-x^2}+C\\)",
+            "\\(-\\dfrac{1}{2}\\sqrt{25-x^2}+C\\)",
+            "\\(-\\sqrt{25-x^2}+C\\)",
+            "\\(\\dfrac{1}{2}\\sqrt{25-x^2}+C\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "caringbah2021-ext2-q12c",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Show that \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}e^{(1+\\sin x)}\\cos x\\,dx=e(e-1)\\)",
+          "hint": "Substitute for the exponent.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=1+\\sin x,\\ du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0\\Rightarrow u=1,\\ x=\\dfrac{\\pi}{2}\\Rightarrow u=2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int_1^2e^u\\,du=e^2-e\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(=e(e-1)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "With \\(u=1+\\sin x\\) the integral is \\([e^u]_1^2=e^2-e\\).",
+          "manual": true
         }
       ]
     },
@@ -8414,6 +8507,117 @@
             "\\(2\\ln5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question uses partial fractions.",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find real numbers \\(A\\), \\(B\\) and \\(C\\) such that \\(\\dfrac{x^2}{4x^2-9}=A+\\dfrac{B}{2x-3}+\\dfrac{C}{2x+3}\\)",
+              "hint": "Multiply through and compare.",
+              "steps": [
+                {
+                  "explain": "Multiply by the denominator.",
+                  "work": "\\(x^2=A(4x^2-9)+B(2x+3)+C(2x-3)\\)"
+                },
+                {
+                  "explain": "Coefficient of \\(x^2\\).",
+                  "work": "\\(A=\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Put \\(x=\\dfrac32\\).",
+                  "work": "\\(\\dfrac{9}{4}=6B\\Rightarrow B=\\dfrac{3}{8}\\)"
+                },
+                {
+                  "explain": "Put \\(x=-\\dfrac32\\).",
+                  "work": "\\(\\dfrac{9}{4}=-6C\\Rightarrow C=-\\dfrac{3}{8}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A substitution or sign is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "real numbers",
+                  "note": "Compare and substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=\\dfrac{1}{4},\\ B=\\dfrac{3}{8},\\ C=-\\dfrac{3}{8}\\)",
+                "\\(A=\\dfrac{1}{4},\\ B=\\dfrac{9}{4},\\ C=-\\dfrac{9}{4}\\)",
+                "\\(A=\\dfrac{1}{4},\\ B=-\\dfrac{3}{8},\\ C=\\dfrac{3}{8}\\)",
+                "\\(A=1,\\ B=\\dfrac{3}{2},\\ C=-\\dfrac{3}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find \\(\\displaystyle\\int\\dfrac{x^2}{4x^2-9}\\,dx\\)",
+              "hint": "Each logarithm needs a factor of one half.",
+              "steps": [
+                {
+                  "explain": "Integrate term by term.",
+                  "work": "\\(\\dfrac{x}{4}+\\dfrac{3}{8}\\cdot\\dfrac{1}{2}\\ln|2x-3|-\\dfrac{3}{8}\\cdot\\dfrac{1}{2}\\ln|2x+3|+C\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{x}{4}+\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The half from the inner derivative was lost."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{x}{4}+\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|+C\\)",
+                "\\(\\dfrac{x}{4}+\\dfrac{3}{8}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|+C\\)",
+                "\\(\\dfrac{x}{4}-\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|+C\\)",
+                "\\(\\dfrac{x}{4}+\\dfrac{3}{16}\\ln\\left|4x^2-9\\right|+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10442,6 +10646,49 @@
             "\\(\\sin^{-1}\\dfrac{x-1}{2}+C\\)",
             "\\(\\dfrac{1}{2}\\sin^{-1}\\dfrac{x+1}{2}+C\\)",
             "\\(\\ln\\left(x+1+\\sqrt{3-2x-x^2}\\right)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "By completing the square, find \\(\\displaystyle\\int\\dfrac{1}{x^2-6x+10}\\,dx\\)",
+          "hint": "Write the denominator as a square plus a number.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(x^2-6x+10=(x-3)^2+1\\)"
+            },
+            {
+              "explain": "Inverse tan form.",
+              "work": "\\(\\int\\dfrac{dx}{(x-3)^2+1}=\\tan^{-1}(x-3)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Wrong shift or wrong form."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "Inverse tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}(x-3)+C\\)",
+            "\\(\\tan^{-1}(x+3)+C\\)",
+            "\\(\\dfrac{1}{3}\\tan^{-1}\\dfrac{x-3}{3}+C\\)",
+            "\\(\\ln(x^2-6x+10)+C\\)"
           ],
           "answer": 0
         }
@@ -12985,6 +13232,61 @@
             "\\(\\left(x+\\dfrac{2x^3}{3}\\right)e^{x^2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions is equal to \\(\\displaystyle\\int2e^x\\cos x\\,dx\\)?",
+          "hint": "Parts twice, or differentiate the options.",
+          "steps": [
+            {
+              "explain": "Name it.",
+              "work": "\\(I=\\int2e^x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Parts.",
+              "work": "\\(I=2e^x\\sin x-\\int2e^x\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Parts again.",
+              "work": "\\(\\int2e^x\\sin x\\,dx=-2e^x\\cos x+I\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(I=2e^x\\sin x+2e^x\\cos x-I\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(I=e^x(\\sin x+\\cos x)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiating them does not give \\(2e^x\\cos x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "The integral reappears."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2e^x(\\sin x+\\cos x)+C\\)",
+            "\\(-e^x(\\sin x+\\cos x)+C\\)",
+            "\\(2e^x(\\sin x+\\cos x)+C\\)",
+            "\\(e^x(\\sin x+\\cos x)+C\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -19255,6 +19557,154 @@
             "school": "Barker College",
             "grade": "12",
             "number": "16b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2021-ext2-q10",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "A recurrence relation is defined below: \\(I_n=\\displaystyle\\int_0^1\\dfrac{1}{(1+x^2)^n}\\,dx\\), \\(n=1,2,3,\\ldots\\) and \\(I_{n+1}=\\dfrac{2n-1}{2n}I_n+\\dfrac{1}{n\\times2^{n+1}}\\), \\(n=1,2,3,\\ldots\\) The exact value of \\(\\displaystyle\\int_0^1\\dfrac{1}{(1+x^2)^4}\\,dx\\) is? (A) \\(\\dfrac{15\\pi+33}{192}\\) (B) \\(\\dfrac{3\\pi+8}{32}\\) (C) \\(\\dfrac{5}{8}\\) (D) \\(\\dfrac{11}{32}\\)",
+          "hint": "Start with \\(I_1\\) and apply the relation three times.",
+          "steps": [
+            {
+              "explain": "First integral.",
+              "work": "\\(I_1=\\left[\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(I_2=\\dfrac{1}{2}I_1+\\dfrac{1}{4}=\\dfrac{\\pi}{8}+\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "\\(n=2\\).",
+              "work": "\\(I_3=\\dfrac{3}{4}I_2+\\dfrac{1}{16}=\\dfrac{3\\pi}{32}+\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "\\(n=3\\).",
+              "work": "\\(I_4=\\dfrac{5}{6}I_3+\\dfrac{1}{48}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(I_4=\\dfrac{5\\pi}{64}+\\dfrac{11}{48}=\\dfrac{15\\pi+44}{192}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "recurrence relation",
+              "note": "Step up from \\(I_1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "answer": "\\(I_4=\\dfrac{15\\pi+44}{192}\\). None of the options is exactly right; A is intended but has a misprint (33 should be 44).",
+          "manual": true
+        },
+        {
+          "id": "caringbah2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about a reduction formula.",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q15bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Let \\(I_n=\\displaystyle\\int x^ne^x\\,dx\\). Show that \\(I_n=x^ne^x-nI_{n-1}\\) for \\(n=1,2,3,\\ldots\\)",
+              "hint": "Integrate by parts once.",
+              "steps": [
+                {
+                  "explain": "Choose.",
+                  "work": "\\(u=x^n,\\ dv=e^x\\,dx\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_n=x^ne^x-\\int nx^{n-1}e^x\\,dx\\)"
+                },
+                {
+                  "explain": "Recognise.",
+                  "work": "\\(I_n=x^ne^x-nI_{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "Parts with \\(u=x^n\\), \\(dv=e^x\\,dx\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2021-ext2-q15bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence or otherwise, find the exact value of \\(\\displaystyle\\int_0^2x^2e^x\\,dx\\)",
+              "hint": "Go down from \\(n=2\\).",
+              "steps": [
+                {
+                  "explain": "Apply twice.",
+                  "work": "\\(I_2=x^2e^x-2(xe^x-e^x)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=e^x(x^2-2x+2)\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(2e^2-2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The lower limit or a sign is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Include the lower limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2e^2-2\\)",
+                "\\(2e^2+2\\)",
+                "\\(4e^2-2\\)",
+                "\\(10e^2-2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "15b",
             "origin": "teacher"
           }
         }

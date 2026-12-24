@@ -3124,6 +3124,53 @@
             "Today is Friday and I do not have a maths exam."
           ],
           "answer": 3
+        },
+        {
+          "id": "caringbah2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the negation of the statement: \\(n>1\\) or \\(n<-1\\)?",
+          "hint": "Negating “or” gives “and”.",
+          "steps": [
+            {
+              "explain": "De Morgan.",
+              "work": "\\(\\neg(P\\ \\text{or}\\ Q)=\\neg P\\ \\text{and}\\ \\neg Q\\)"
+            },
+            {
+              "explain": "Negate each inequality.",
+              "work": "\\(\\neg(n>1):\\ n\\le1,\\qquad\\neg(n<-1):\\ n\\ge-1\\)"
+            },
+            {
+              "explain": "Join with and.",
+              "work": "\\(n\\le1\\ \\text{and}\\ n\\ge-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They keep “or” or use strict inequalities."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "“or” becomes “and”."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(n<1\\) or \\(n>-1\\)",
+            "\\(n<1\\) and \\(n>-1\\)",
+            "\\(n\\le1\\) or \\(n\\ge-1\\)",
+            "\\(n\\le1\\) and \\(n\\ge-1\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -7354,6 +7401,102 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-ext2-q15d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\((x-2)^2\\) is an odd integer, prove by contrapositive that \\(x\\) is even.",
+          "hint": "Test a small value of \\(x\\) first.",
+          "steps": [
+            {
+              "explain": "Test the printed statement.",
+              "work": "\\(x=3:\\ (3-2)^2=1,\\ \\text{odd, but}\\ x\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "So the intended statement uses \\((x-1)^2\\). Contrapositive: if \\(x\\) is odd then \\((x-1)^2\\) is even.",
+              "work": "\\(x=2k+1\\)"
+            },
+            {
+              "explain": "Compute.",
+              "work": "\\((x-1)^2=(2k)^2=4k^2=2(2k^2)\\)"
+            },
+            {
+              "explain": "It is even, so the original is true.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by contrapositive",
+              "note": "Negate and swap."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "15d",
+            "origin": "teacher"
+          },
+          "answer": "As printed the statement is false (\\(x=3\\) gives \\((x-2)^2=1\\), odd). It should read \\((x-1)^2\\): if \\(x=2k+1\\) then \\((x-1)^2=4k^2\\) is even, so by contraposition the result holds.",
+          "manual": true
+        },
+        {
+          "id": "caringbah2021-ext2-q16c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Consider the equation \\(x^3-3x-1=0\\). Let \\(x=\\dfrac{p}{q}\\) where \\(p\\) and \\(q\\) are integers having no common divisors other than \\(\\pm1\\). Suppose that \\(x\\) is a root of the equation \\(ax^3-3x+b=0\\), where \\(a\\) and \\(b\\) are integers. Explain why \\(p\\) divides \\(b\\) and why \\(q\\) divides \\(a\\) and deduce that \\(x^3-3x-1=0\\) does not have a rational root.",
+          "hint": "Multiply through by \\(q^3\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(a\\dfrac{p^3}{q^3}-3\\dfrac{p}{q}+b=0\\)"
+            },
+            {
+              "explain": "Multiply by \\(q^3\\).",
+              "work": "\\(ap^3-3pq^2+bq^3=0\\)"
+            },
+            {
+              "explain": "\\(p\\) divides the first two terms, so it divides \\(bq^3\\). \\(p\\) and \\(q\\) share no factor.",
+              "work": "\\(p\\mid b\\)"
+            },
+            {
+              "explain": "Similarly \\(q\\) divides the last two terms, so",
+              "work": "\\(q\\mid ap^3\\Rightarrow q\\mid a\\)"
+            },
+            {
+              "explain": "Here \\(a=1\\), \\(b=-1\\).",
+              "work": "\\(x=\\pm1\\)"
+            },
+            {
+              "explain": "Test both.",
+              "work": "\\(1-3-1=-3,\\quad-1+3-1=1\\)"
+            },
+            {
+              "explain": "Neither is zero, so there is no rational root.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why",
+              "note": "Divisibility argument."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          },
+          "answer": "\\(ap^3-3pq^2+bq^3=0\\) gives \\(p\\mid b\\) and \\(q\\mid a\\). For \\(a=1,b=-1\\): \\(x=\\pm1\\), neither is a root.",
+          "manual": true
         }
       ]
     },
@@ -11590,6 +11733,103 @@
           },
           "answer": "\\(\\text{LHS}-\\text{RHS}=\\dfrac{(a-b)^2}{ab(a+b)}\\ge0\\).",
           "manual": true
+        },
+        {
+          "id": "caringbah2021-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about an inequality for non-negative numbers.",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q11bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Suppose that \\(a\\) and \\(b\\) are real non-negative numbers. Prove that \\(a+b>2\\sqrt{ab}\\).",
+              "hint": "Consider the square of a difference.",
+              "steps": [
+                {
+                  "explain": "A square is never negative.",
+                  "work": "\\((\\sqrt a-\\sqrt b)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(a-2\\sqrt{ab}+b\\ge0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(a+b\\ge2\\sqrt{ab}\\ \\blacksquare\\)"
+                },
+                {
+                  "explain": "Note on the printed sign.",
+                  "work": "Equality holds when \\(a=b\\), so strict inequality needs \\(a\\ne b\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "non-negative",
+                  "note": "Square roots exist."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(a+b-2\\sqrt{ab}=(\\sqrt a-\\sqrt b)^2\\ge0\\), so \\(a+b\\ge2\\sqrt{ab}\\). The printed \\(>\\) fails when \\(a=b\\); it should be \\(\\ge\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2021-ext2-q11bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence prove that \\((a+b)(a+c)(b+c)\\ge8abc\\), where \\(c\\) is also a real non-negative number.",
+              "hint": "Use part (i) three times.",
+              "steps": [
+                {
+                  "explain": "Three inequalities.",
+                  "work": "\\(a+b\\ge2\\sqrt{ab},\\ a+c\\ge2\\sqrt{ac},\\ b+c\\ge2\\sqrt{bc}\\)"
+                },
+                {
+                  "explain": "All sides are non-negative, so multiply.",
+                  "work": "\\((a+b)(a+c)(b+c)\\ge8\\sqrt{a^2b^2c^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=8abc\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence prove",
+                  "note": "Multiply three copies."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "answer": "Multiply \\(a+b\\ge2\\sqrt{ab}\\), \\(a+c\\ge2\\sqrt{ac}\\), \\(b+c\\ge2\\sqrt{bc}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17037,6 +17277,65 @@
             "number": "13e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find all real \\(x\\) such that \\(|x-2|>\\sqrt x\\).",
+          "hint": "Both sides are non-negative where defined, so you may square.",
+          "steps": [
+            {
+              "explain": "The root needs",
+              "work": "\\(x\\ge0\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\((x-2)^2>x\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(x^2-5x+4>0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-1)(x-4)>0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x<1\\ \\text{or}\\ x>4\\)"
+            },
+            {
+              "explain": "Combine with \\(x\\ge0\\).",
+              "work": "\\(0\\le x<1\\ \\text{or}\\ x>4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The domain was ignored."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "all real \\(x\\)",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0\\le x<1\\) or \\(x>4\\)",
+            "\\(x<1\\) or \\(x>4\\)",
+            "\\(1<x<4\\)",
+            "\\(x>4\\) only"
+          ],
+          "answer": 0
         }
       ]
     },

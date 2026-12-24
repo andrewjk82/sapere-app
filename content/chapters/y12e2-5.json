@@ -1533,6 +1533,65 @@
             "\\(-\\displaystyle\\int\\dfrac{dt}{3t^2-2t-3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q14a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use the substitution \\(t=\\tan x\\) to evaluate the following correct to 3 significant figures: \\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\dfrac{1}{3\\sin^2x+5\\cos^2x}\\,dx\\)",
+          "hint": "Divide top and bottom by \\(\\cos^2x\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(t=\\tan x,\\quad dt=\\sec^2x\\,dx\\)"
+            },
+            {
+              "explain": "Divide top and bottom by \\(\\cos^2x\\).",
+              "work": "\\(\\dfrac{\\sec^2x}{3\\tan^2x+5}\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{4}\\to t=1\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_0^1\\dfrac{dt}{3t^2+5}\\)"
+            },
+            {
+              "explain": "Inverse tan.",
+              "work": "\\(\\dfrac{1}{\\sqrt{15}}\\left[\\tan^{-1}\\left(\\sqrt{\\dfrac{3}{5}}\\,t\\right)\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(=\\dfrac{0.6591}{3.873}=0.1702\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.235 uses \\(\\sqrt{\\dfrac{5}{3}}\\) inside the inverse tan."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "3 significant figures",
+              "note": "Use radians."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.170\\)",
+            "\\(0.235\\)",
+            "\\(0.659\\)",
+            "\\(0.203\\)"
+          ],
+          "answer": 0
         }
       ]
     },

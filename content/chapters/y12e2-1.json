@@ -4251,6 +4251,57 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-ext2-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the square root of \\(z=-5+12i\\).",
+          "hint": "Let \\((a+ib)^2=-5+12i\\).",
+          "steps": [
+            {
+              "explain": "Compare parts.",
+              "work": "\\(a^2-b^2=-5,\\quad2ab=12\\)"
+            },
+            {
+              "explain": "Substitute \\(a=\\dfrac{6}{b}\\).",
+              "work": "\\(b^4-5b^2-36=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((b^2-9)(b^2+4)=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(b=\\pm3,\\ a=\\pm2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Squaring them gives a different number."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "square root",
+              "note": "Two answers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pm(2+3i)\\)",
+            "\\(\\pm(3+2i)\\)",
+            "\\(\\pm(2-3i)\\)",
+            "\\(\\pm(3-2i)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9149,6 +9200,377 @@
             "\\(-\\dfrac{1}{2}+\\dfrac{\\sqrt3}{2}i\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the modulus and argument of \\(-1-i\\)?",
+          "hint": "Which quadrant is the point in?",
+          "steps": [
+            {
+              "explain": "Modulus.",
+              "work": "\\(\\sqrt{(-1)^2+(-1)^2}=\\sqrt2\\)"
+            },
+            {
+              "explain": "The point \\((-1,-1)\\) is in the third quadrant.",
+              "work": "\\(\\arg=-\\left(\\pi-\\dfrac{\\pi}{4}\\right)=-\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The quadrant or the square root is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "modulus and argument",
+              "note": "Check the quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "Modulus \\(\\sqrt2\\) and argument \\(-\\dfrac{\\pi}{4}\\)",
+            "Modulus \\(\\sqrt2\\) and argument \\(-\\dfrac{3\\pi}{4}\\)",
+            "Modulus 2 and argument \\(-\\dfrac{\\pi}{4}\\)",
+            "Modulus 2 and argument \\(-\\dfrac{3\\pi}{4}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "caringbah2021-ext2-q11c",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(z_1=\\cos\\theta_1+i\\sin\\theta_1\\) and \\(z_2=\\cos\\theta_2+i\\sin\\theta_2\\) where \\(\\theta_1\\) and \\(\\theta_2\\) are real.",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q11ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\dfrac{1}{z_1}=\\cos\\theta_1-i\\sin\\theta_1\\)",
+              "hint": "Multiply top and bottom by the conjugate.",
+              "steps": [
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\dfrac{1}{z_1}=\\dfrac{\\cos\\theta_1-i\\sin\\theta_1}{\\cos^2\\theta_1+\\sin^2\\theta_1}\\)"
+                },
+                {
+                  "explain": "The denominator is 1.",
+                  "work": "\\(=\\cos\\theta_1-i\\sin\\theta_1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Conjugate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "answer": "Multiply by the conjugate; the denominator is \\(\\cos^2\\theta_1+\\sin^2\\theta_1=1\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2021-ext2-q11cii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Show that \\(z_1z_2=\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\)",
+              "hint": "Expand the brackets.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\cos\\theta_1\\cos\\theta_2-\\sin\\theta_1\\sin\\theta_2+i(\\sin\\theta_1\\cos\\theta_2+\\cos\\theta_1\\sin\\theta_2)\\)"
+                },
+                {
+                  "explain": "Compound angles.",
+                  "work": "\\(=\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compound angle formulae."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "answer": "Expand and use the compound angle formulae.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2021-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Given \\(z=\\sqrt2+4i\\) and \\(w=2+bi\\), where \\(b\\in\\mathbb{R}\\), is such that \\(\\arg w=\\dfrac{1}{4}\\pi\\).",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q14ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(b=2\\)",
+              "hint": "Use the tangent of the argument.",
+              "steps": [
+                {
+                  "explain": "Argument.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{4}=\\dfrac{b}{2}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(b=2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Tangent of the argument."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan\\dfrac{\\pi}{4}=\\dfrac b2=1\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2021-ext2-q14cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Calculate \\(|zw|\\)",
+              "hint": "Moduli multiply.",
+              "steps": [
+                {
+                  "explain": "Moduli.",
+                  "work": "\\(|z|=\\sqrt{18},\\quad|w|=\\sqrt8\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\sqrt{144}=12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Moduli were added or not rooted."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Calculate",
+                  "note": "\\(|zw|=|z||w|\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(12\\)",
+                "\\(36\\)",
+                "\\(5\\sqrt2\\)",
+                "\\(4\\sqrt{13}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q14ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the value of \\(n\\) for which \\(16|z^n|=81|w^n|\\)",
+              "hint": "Use \\(|z^n|=|z|^n\\).",
+              "steps": [
+                {
+                  "explain": "Ratio.",
+                  "work": "\\(\\left(\\dfrac{|z|}{|w|}\\right)^n=\\dfrac{81}{16}\\)"
+                },
+                {
+                  "explain": "The ratio of moduli.",
+                  "work": "\\(\\dfrac{3\\sqrt2}{2\\sqrt2}=\\dfrac{3}{2}\\)"
+                },
+                {
+                  "explain": "Compare powers.",
+                  "work": "\\(\\left(\\dfrac{3}{2}\\right)^n=\\left(\\dfrac{3}{2}\\right)^4\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(n=4\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The square roots were handled wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of \\(n\\)",
+                  "note": "Same base."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4\\)",
+                "\\(2\\)",
+                "\\(8\\)",
+                "\\(\\dfrac{81}{16}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2021-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Suppose that \\(z=\\dfrac{1}{2}e^{i\\theta}\\) where \\(\\theta\\) is real.",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q16ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(|z|\\)",
+              "hint": "What is the modulus of \\(e^{i\\theta}\\)?",
+              "steps": [
+                {
+                  "explain": "Since \\(|e^{i\\theta}|=1\\),",
+                  "work": "\\(|z|=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The factor outside is the modulus."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "\\(|re^{i\\theta}|=r\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{1}{4}\\)",
+                "\\(1\\)",
+                "\\(2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q16aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Show that the imaginary part of the geometric series \\(1+z+z^2+\\cdots=\\dfrac{1}{1-z}\\) can be expressed as \\(\\dfrac{2\\sin\\theta}{5-4\\cos\\theta}\\).",
+              "hint": "Multiply by the conjugate of the denominator.",
+              "steps": [
+                {
+                  "explain": "Write.",
+                  "work": "\\(\\dfrac{1}{1-z}=\\dfrac{2}{2-\\cos\\theta-i\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "Multiply by the conjugate.",
+                  "work": "\\(=\\dfrac{2(2-\\cos\\theta+i\\sin\\theta)}{(2-\\cos\\theta)^2+\\sin^2\\theta}\\)"
+                },
+                {
+                  "explain": "Simplify the bottom.",
+                  "work": "\\(=5-4\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Imaginary part.",
+                  "work": "\\(\\dfrac{2\\sin\\theta}{5-4\\cos\\theta}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "imaginary part",
+                  "note": "Real denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "Multiply by the conjugate: \\(\\dfrac{1}{1-z}=\\dfrac{2(2-\\cos\\theta)+2i\\sin\\theta}{5-4\\cos\\theta}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11842,6 +12264,104 @@
             "\\(\\dfrac{1}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "On an Argand diagram mark the points \\(P\\), \\(Q\\) representing the complex numbers \\(z_1=4+i\\) and \\(z_2=1+4i\\) respectively.",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show how to construct the point \\(R\\) representing \\(z_1+z_2\\).",
+              "hint": "Adding complex numbers is adding vectors.",
+              "steps": [
+                {
+                  "explain": "Plot \\(P\\) and \\(Q\\).",
+                  "work": "\\(P(4,1),\\ Q(1,4)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"230.0\" x2=\"273.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"280.0,230.0 272.0,233.2 272.0,226.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"12.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,6.0 43.2,14.0 36.8,14.0\" fill=\"#1e293b\"/><text x=\"294.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"-2.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"80.0\" y1=\"227.0\" x2=\"80.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"37.0\" y1=\"190.0\" x2=\"43.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"120.0\" y1=\"227.0\" x2=\"120.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"150.0\" x2=\"43.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"160.0\" y1=\"227.0\" x2=\"160.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"37.0\" y1=\"110.0\" x2=\"43.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"200.0\" y1=\"227.0\" x2=\"200.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"70.0\" x2=\"43.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"240.0\" y1=\"227.0\" x2=\"240.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"37.0\" y1=\"30.0\" x2=\"43.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"40.0\" y1=\"230.0\" x2=\"193.8\" y2=\"191.6\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"200.0,190.0 193.0,195.0 191.5,188.8\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"78.4\" y2=\"76.2\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"80.0,70.0 81.2,78.5 75.0,77.0\" fill=\"#2563eb\"/><text x=\"212.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Draw lines through \\(P\\) parallel to \\(OQ\\) and through \\(Q\\) parallel to \\(OP\\). They meet at \\(R\\).",
+                  "work": "\\(z_1+z_2=5+5i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"230.0\" x2=\"273.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"280.0,230.0 272.0,233.2 272.0,226.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"12.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,6.0 43.2,14.0 36.8,14.0\" fill=\"#1e293b\"/><text x=\"294.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"-2.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"80.0\" y1=\"227.0\" x2=\"80.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"37.0\" y1=\"190.0\" x2=\"43.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"120.0\" y1=\"227.0\" x2=\"120.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"150.0\" x2=\"43.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"160.0\" y1=\"227.0\" x2=\"160.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"37.0\" y1=\"110.0\" x2=\"43.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"200.0\" y1=\"227.0\" x2=\"200.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"70.0\" x2=\"43.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"240.0\" y1=\"227.0\" x2=\"240.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"37.0\" y1=\"30.0\" x2=\"43.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"40.0\" y1=\"230.0\" x2=\"193.8\" y2=\"191.6\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"200.0,190.0 193.0,195.0 191.5,188.8\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"78.4\" y2=\"76.2\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"80.0,70.0 81.2,78.5 75.0,77.0\" fill=\"#2563eb\"/><text x=\"212.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><line x1=\"200.0\" y1=\"190.0\" x2=\"240.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"240.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"235.5\" y2=\"34.5\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,30.0 236.6,37.9 232.1,33.4\" fill=\"#dc2626\"/><text x=\"252.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "construct",
+                  "note": "Parallelogram rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "Complete the parallelogram \\(OPRQ\\); \\(R\\) represents \\(5+5i\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2021-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) What type of quadrilateral is \\(OPQR\\) where \\(O\\) is the origin? Explain.",
+              "hint": "Compare the lengths of two adjacent sides.",
+              "steps": [
+                {
+                  "explain": "It is a parallelogram by construction.",
+                  "work": "\\(OR=OP+OQ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"230.0\" x2=\"273.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"280.0,230.0 272.0,233.2 272.0,226.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"12.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,6.0 43.2,14.0 36.8,14.0\" fill=\"#1e293b\"/><text x=\"294.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"-2.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"80.0\" y1=\"227.0\" x2=\"80.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"37.0\" y1=\"190.0\" x2=\"43.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"120.0\" y1=\"227.0\" x2=\"120.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"150.0\" x2=\"43.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"160.0\" y1=\"227.0\" x2=\"160.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"37.0\" y1=\"110.0\" x2=\"43.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"200.0\" y1=\"227.0\" x2=\"200.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"70.0\" x2=\"43.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"240.0\" y1=\"227.0\" x2=\"240.0\" y2=\"233.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"37.0\" y1=\"30.0\" x2=\"43.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"40.0\" y1=\"230.0\" x2=\"193.8\" y2=\"191.6\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"200.0,190.0 193.0,195.0 191.5,188.8\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"78.4\" y2=\"76.2\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"80.0,70.0 81.2,78.5 75.0,77.0\" fill=\"#2563eb\"/><text x=\"212.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><line x1=\"200.0\" y1=\"190.0\" x2=\"240.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"240.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"235.5\" y2=\"34.5\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,30.0 236.6,37.9 232.1,33.4\" fill=\"#dc2626\"/><text x=\"252.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Adjacent sides are equal.",
+                  "work": "\\(|OP|=|OQ|=\\sqrt{17}\\)"
+                },
+                {
+                  "explain": "So it is a rhombus.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Give the reason."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "The parallelogram \\(OPRQ\\) is a rhombus, since \\(|OP|=|OQ|=\\sqrt{17}\\). (As lettered, the order should be \\(OPRQ\\).)",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16990,6 +17510,53 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the Argand diagram the locus of points representing the complex number \\(z\\) such that \\(|z-1+i|=9\\) is a circle. What are the centre and radius of this circle?",
+          "hint": "Write it as \\(|z-c|=r\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the inside as \\(z\\) minus one number.",
+              "work": "\\(|z-(1-i)|=9\\)"
+            },
+            {
+              "explain": "The centre is that number.",
+              "work": "\\(1-i\\leftrightarrow(1,-1)\\)"
+            },
+            {
+              "explain": "The radius is the right side. It is not squared.",
+              "work": "\\(r=9\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Radius 3 takes a square root that is not needed; \\((-1,1)\\) has the wrong signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "centre and radius",
+              "note": "\\(|z-c|=r\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "Centre \\((1,-1)\\) and radius 3",
+            "Centre \\((-1,1)\\) and radius 3",
+            "Centre \\((-1,1)\\) and radius 9",
+            "Centre \\((1,-1)\\) and radius 9"
+          ],
+          "answer": 3
         }
       ]
     },

@@ -3064,6 +3064,203 @@
             "\\(-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "caringbah2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The points \\(A\\) and \\(B\\) have position vectors of \\(\\underset{\\sim}{a}=\\overrightarrow{OA}\\) and \\(\\underset{\\sim}{b}=\\overrightarrow{OB}\\). Point \\(C\\) is the midpoint of \\(AB\\). Which expression is \\(\\overrightarrow{OC}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\)?",
+          "hint": "Go from \\(O\\) to \\(A\\), then halfway to \\(B\\).",
+          "steps": [
+            {
+              "explain": "Start at \\(O\\) and go to \\(A\\), then to the midpoint.",
+              "work": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\dfrac{1}{2}\\overrightarrow{AB}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"68.7\" y2=\"26.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.0,20.0 71.5,28.5 65.2,27.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"253.8\" y2=\"101.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"260.0,100.0 253.1,105.2 251.4,99.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"20.0\" x2=\"260.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"160.0\" y2=\"64.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"165.0,60.0 160.8,67.5 156.8,62.5\" fill=\"#2563eb\"/><circle cx=\"165.0\" cy=\"60.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"28.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"62.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"274.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"174.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"40.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"170.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(AB\\).",
+              "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Substitute and collect.",
+              "work": "\\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})=\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\) is \\(\\overrightarrow{AC}\\), not \\(\\overrightarrow{OC}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Average of position vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)",
+            "\\(\\dfrac{1}{2}(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+            "\\(\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q8",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A vector of magnitude \\(\\sqrt{736}\\) and with direction opposite to \\(2\\underset{\\sim}{i}-4\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\) is: (A) \\(12\\underset{\\sim}{i}-24\\underset{\\sim}{j}+24\\underset{\\sim}{k}\\) (B) \\(4\\underset{\\sim}{i}-8\\underset{\\sim}{j}+8\\underset{\\sim}{k}\\) (C) \\(-12\\underset{\\sim}{i}+24\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\) (D) \\(-6\\underset{\\sim}{i}+12\\underset{\\sim}{j}-12\\underset{\\sim}{k}\\)",
+          "hint": "Check both conditions, direction and length, for each option.",
+          "steps": [
+            {
+              "explain": "Opposite direction means a negative multiple.",
+              "work": "\\(\\underset{\\sim}{v}=-t(2,-4,4),\\quad t>0\\)"
+            },
+            {
+              "explain": "Length of the given vector.",
+              "work": "\\(\\sqrt{4+16+16}=6\\)"
+            },
+            {
+              "explain": "Required multiple.",
+              "work": "\\(6t=\\sqrt{736}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\underset{\\sim}{v}=\\dfrac{\\sqrt{736}}{3}(-1,2,-2)\\)"
+            },
+            {
+              "explain": "Test D.",
+              "work": "\\(|(-6,12,-12)|=18\\)"
+            },
+            {
+              "explain": "Test C.",
+              "work": "\\((-12,24,-4)\\ \\text{is not a multiple of}\\ (2,-4,4)\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "opposite to",
+              "note": "Negative multiple."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "answer": "None of A–D is correct as printed. The vector is \\(\\dfrac{\\sqrt{736}}{3}(-\\underset{\\sim}{i}+2\\underset{\\sim}{j}-2\\underset{\\sim}{k})\\). Only D has the opposite direction, but its magnitude is \\(\\sqrt{324}=18\\). C has magnitude \\(\\sqrt{736}\\) but is not parallel.",
+          "manual": true
+        },
+        {
+          "id": "caringbah2021-ext2-q11d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The point \\(P\\) has position vector \\(\\overrightarrow{OP}=-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k}\\) relative to an origin \\(O\\). Find a unit vector parallel to \\(\\overrightarrow{OP}\\).",
+          "hint": "Divide by the length.",
+          "steps": [
+            {
+              "explain": "Length.",
+              "work": "\\(\\sqrt{4+9+25}=\\sqrt{38}\\)"
+            },
+            {
+              "explain": "Divide the vector by it.",
+              "work": "\\(\\dfrac{1}{\\sqrt{38}}(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k})\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The length was not found correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Length 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{38}}(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k})\\)",
+            "\\(\\dfrac{1}{38}(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k})\\)",
+            "\\(\\dfrac{1}{\\sqrt{10}}(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k})\\)",
+            "\\(\\dfrac{1}{4}(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k})\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "caringbah2021-ext2-q13d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The point \\(P\\) has position vector \\(\\overrightarrow{OP}=3\\underset{\\sim}{i}+2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\), point \\(Q\\) has position vector \\(\\overrightarrow{OQ}=-4\\underset{\\sim}{i}+\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\) and point \\(R\\) has position vector \\(\\overrightarrow{OR}=3\\underset{\\sim}{i}+4\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\) relative to an origin \\(O\\). The point \\(S\\) is such that \\(PQRS\\) is a parallelogram. Find the position vector of point \\(S\\).",
+          "hint": "In \\(PQRS\\), \\(\\overrightarrow{PS}=\\overrightarrow{QR}\\).",
+          "steps": [
+            {
+              "explain": "Opposite sides.",
+              "work": "\\(\\overrightarrow{PS}=\\overrightarrow{QR}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,130.0 120.0,30.0 300.0,55.0 220.0,155.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"40.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"120.0\" cy=\"30.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"300.0\" cy=\"55.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"220.0\" cy=\"155.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "So",
+              "work": "\\(S=P+R-Q\\)"
+            },
+            {
+              "explain": "Components.",
+              "work": "\\((3+3+4,\\ 2+4-1,\\ 3-3-4)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\((10,5,-4)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The vertices were used in the wrong order."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Vertex order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(10\\underset{\\sim}{i}+5\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\)",
+            "\\(-4\\underset{\\sim}{i}+3\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)",
+            "\\(-4\\underset{\\sim}{i}-\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)",
+            "\\(2\\underset{\\sim}{i}+7\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5429,6 +5626,203 @@
             "school": "Barker College",
             "grade": "12",
             "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2021-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The point \\(A\\) has position vector \\(2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-\\underset{\\sim}{k}\\) and point \\(B\\) has position vector \\(3\\underset{\\sim}{i}+4\\underset{\\sim}{j}+\\underset{\\sim}{k}\\), relative to the origin. The line \\(\\ell_1\\) passes through the points \\(A\\) and \\(B\\).",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the vector \\(\\overrightarrow{AB}\\).",
+              "hint": "\\(B\\) minus \\(A\\).",
+              "steps": [
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\overrightarrow{AB}=(3-2,4-6,1+1)=(1,-2,2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Wrong order or addition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector",
+                  "note": "B − A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{i}-2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)",
+                "\\(-\\underset{\\sim}{i}+2\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)",
+                "\\(5\\underset{\\sim}{i}+10\\underset{\\sim}{j}\\)",
+                "\\(\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q12dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find a vector equation for the line \\(\\ell_1\\).",
+              "hint": "A point plus a direction.",
+              "steps": [
+                {
+                  "explain": "Use \\(A\\) and \\(AB\\).",
+                  "work": "\\(\\underset{\\sim}{r}=(2,6,-1)+\\lambda(1,-2,2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Point and direction are mixed up."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector equation",
+                  "note": "Point plus direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{r}=(2,6,-1)+\\lambda(1,-2,2)\\)",
+                "\\(\\underset{\\sim}{r}=(1,-2,2)+\\lambda(2,6,-1)\\)",
+                "\\(\\underset{\\sim}{r}=(2,6,-1)+\\lambda(3,4,1)\\)",
+                "\\(\\underset{\\sim}{r}=(3,4,1)+\\lambda(5,10,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q12diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) A second line \\(\\ell_2\\) passes through the origin and is parallel to the vector \\(\\underset{\\sim}{i}+\\underset{\\sim}{k}\\). Find the acute angle, (in radians), between \\(\\ell_1\\) and \\(\\ell_2\\).",
+              "hint": "Use the direction vectors.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\((1,-2,2)\\cdot(1,0,1)=3\\)"
+                },
+                {
+                  "explain": "Lengths.",
+                  "work": "\\(3\\ \\text{and}\\ \\sqrt2\\)"
+                },
+                {
+                  "explain": "Cosine.",
+                  "work": "\\(\\cos\\theta=\\dfrac{3}{3\\sqrt2}=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A length or the dot product is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acute angle",
+                  "note": "Directions only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "12diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{6}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q12div",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Line \\(\\ell_1\\) meets line \\(\\ell_2\\) at the point \\(C\\). What is position vector of point \\(C\\) ?",
+              "hint": "Equate components; use the \\(j\\) component first.",
+              "steps": [
+                {
+                  "explain": "The \\(j\\) components.",
+                  "work": "\\(6-2\\lambda=0\\Rightarrow\\lambda=3\\)"
+                },
+                {
+                  "explain": "The \\(i\\) components.",
+                  "work": "\\(2+3=\\mu=5\\)"
+                },
+                {
+                  "explain": "Check \\(k\\).",
+                  "work": "\\(-1+6=5\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(C=5\\underset{\\sim}{i}+5\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The parameter is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "meets",
+                  "note": "Common point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "12div",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\underset{\\sim}{i}+5\\underset{\\sim}{k}\\)",
+                "\\(3\\underset{\\sim}{i}+3\\underset{\\sim}{k}\\)",
+                "\\(-\\underset{\\sim}{i}-\\underset{\\sim}{k}\\)",
+                "\\(5\\underset{\\sim}{i}+5\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "12d",
             "origin": "teacher"
           }
         }
@@ -13724,6 +14118,143 @@
             "\\(-\\dfrac{14}{169}(3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+12\\underset{\\sim}{k})\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "caringbah2021-ext2-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Two vectors \\(\\overrightarrow{OA}\\) and \\(\\overrightarrow{OB}\\) are given by \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\). \\(\\underset{\\sim}{u}=\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\), \\(\\underset{\\sim}{v}=-\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)",
+          "parts": [
+            {
+              "id": "caringbah2021-ext2-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\underset{\\sim}{v}-\\underset{\\sim}{u}\\)",
+              "hint": "Subtract matching components.",
+              "steps": [
+                {
+                  "explain": "Components.",
+                  "work": "\\((-1-1,\\ 1-2,\\ 1+1)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(-2\\underset{\\sim}{i}-\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Wrong order or addition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "\\(v-u\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-2\\underset{\\sim}{i}-\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)",
+                "\\(2\\underset{\\sim}{i}+\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)",
+                "\\(3\\underset{\\sim}{j}\\)",
+                "\\(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q11aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find \\(4\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}\\)",
+              "hint": "Dot product, then times 4.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\((1)(-1)+(2)(1)+(-1)(1)=0\\)"
+                },
+                {
+                  "explain": "Times 4.",
+                  "work": "\\(4\\times0=0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A sign error in one product."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Add the products."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\)",
+                "\\(8\\)",
+                "\\(-4\\)",
+                "\\(16\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2021-ext2-q11aiii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(iii) Interpret the result in part (ii) geometrically.",
+              "hint": "What does a zero dot product mean?",
+              "steps": [
+                {
+                  "explain": "The vectors are not zero but their dot product is.",
+                  "work": "\\(\\cos\\theta=0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\theta=90^\\circ,\\ \\underset{\\sim}{u}\\perp\\underset{\\sim}{v}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "geometrically",
+                  "note": "Right angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "11aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) are perpendicular, so \\(\\angle AOB=90^\\circ\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Caringbah High School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },
