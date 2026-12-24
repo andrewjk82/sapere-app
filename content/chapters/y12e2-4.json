@@ -5097,6 +5097,104 @@
           },
           "answer": "\\(F=\\left(\\dfrac12,\\dfrac{\\sqrt3}{6},\\dfrac{\\sqrt6}{3}\\right)\\).",
           "manual": true
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "In \\(\\triangle ABC\\) below, \\(D\\) is the point on \\(AC\\) such that \\(AD:DC=2:1\\). \\(E\\) is the point on \\(BC\\) such that \\(BE:EC=1:2\\). When \\(DE\\) is extended, it meets the extension of \\(AB\\) at \\(F\\). Let \\(\\overrightarrow{AB}=\\underset{\\sim}{b}\\) and \\(\\overrightarrow{AC}=\\underset{\\sim}{c}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"150.0\" x2=\"257.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"265.0,150.0 256.0,153.6 256.0,146.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"111.7\" y2=\"51.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"115.0,45.0 114.0,54.6 107.6,51.3\" fill=\"#1e293b\"/><line x1=\"115.0\" y1=\"45.0\" x2=\"265.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"96.7\" y1=\"80.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"150.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"96.7\" cy=\"80.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"215.0\" cy=\"115.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"51.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"265.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"115.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"84.7\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"221.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"345.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"163.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"163.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"74.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"74.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q12ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(\\overrightarrow{DE}=\\dfrac23\\underset{\\sim}{b}-\\dfrac13\\underset{\\sim}{c}\\).",
+              "hint": "Subtract \\(AD\\) from \\(AE\\).",
+              "steps": [
+                {
+                  "explain": "Points.",
+                  "work": "\\(AD=\\dfrac23c,\\quad AE=b+\\dfrac13(c-b)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 265.0,150.0 115.0,45.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"257.8\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"265.0,150.0 256.0,153.6 256.0,146.4\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"111.7\" y2=\"51.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"115.0,45.0 114.0,54.6 107.6,51.3\" fill=\"#16a34a\"/><line x1=\"115.0\" y1=\"45.0\" x2=\"265.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"96.7\" y1=\"80.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"150.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"96.7\" cy=\"80.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"215.0\" cy=\"115.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"51.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"265.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"115.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"84.7\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"221.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"345.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"163.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"163.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"74.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"74.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(DE=\\dfrac23b-\\dfrac13c\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "AE − AD."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{AE}=\\dfrac23\\underset{\\sim}{b}+\\dfrac13\\underset{\\sim}{c}\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q12cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Show that \\(AF:BF=4:1\\). [*Hint*: You may assume that \\(\\overrightarrow{DF}\\) is a scalar multiple of \\(\\overrightarrow{DE}\\), and \\(\\overrightarrow{AF}\\) is a scalar multiple of \\(\\overrightarrow{AB}\\)]",
+              "hint": "Write \\(DF\\) two ways.",
+              "steps": [
+                {
+                  "explain": "\\(AF=kb\\), \\(DF=m\\,DE\\).",
+                  "work": "\\(kb-\\dfrac23c=m\\left(\\dfrac23b-\\dfrac13c\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 265.0,150.0 115.0,45.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"257.8\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"265.0,150.0 256.0,153.6 256.0,146.4\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"111.7\" y2=\"51.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"115.0,45.0 114.0,54.6 107.6,51.3\" fill=\"#16a34a\"/><line x1=\"115.0\" y1=\"45.0\" x2=\"265.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"96.7\" y1=\"80.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"150.0\" x2=\"333.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"96.7\" cy=\"80.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"215.0\" cy=\"115.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"51.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"265.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"115.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"84.7\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"221.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"345.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"163.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"163.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"74.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"74.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(m=2,\\ k=\\dfrac43\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(AF:BF=\\dfrac43:\\dfrac13=4:1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "scalar multiple",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(AF=\\dfrac43b\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9008,6 +9106,100 @@
             "\\(-5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The points \\(A(1,-2,3)\\) and \\(B(-5,4,-1)\\) lie on the line \\(\\ell_1\\).",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q12ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that a vector equation of \\(\\ell_1\\) is \\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr -2\\cr 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-3\\cr 3\\cr -2\\end{pmatrix}\\), where \\(\\lambda\\in\\mathbb{R}\\).",
+              "hint": "Find \\(\\overrightarrow{AB}\\).",
+              "steps": [
+                {
+                  "explain": "Direction.",
+                  "work": "\\((-6,6,-4)=2(-3,3,-2)\\)"
+                },
+                {
+                  "explain": "Through \\(A\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Parallel direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{AB}=2(-3,3,-2)\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Consider a line \\(\\ell_2\\) with parametric equations \\(x=1-\\mu\\), \\(y=2+3\\mu\\), \\(z=-1+\\mu\\) where \\(\\mu\\in\\mathbb{R}\\). Assuming \\(\\ell_2\\) is neither parallel nor perpendicular to \\(\\ell_1\\), determine whether \\(\\ell_1\\) and \\(\\ell_2\\) intersect or are skew.",
+              "hint": "Solve two equations and test the third.",
+              "steps": [
+                {
+                  "explain": "From \\(x\\) and \\(y\\).",
+                  "work": "\\(\\mu=3\\lambda,\\ \\lambda=-\\dfrac23,\\ \\mu=-2\\)"
+                },
+                {
+                  "explain": "Test \\(z\\).",
+                  "work": "\\(\\dfrac{13}{3}\\ne-3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "All three must agree."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "determine",
+                  "note": "Test third equation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "They are skew",
+                "They intersect at \\((3,-4,-3)\\)",
+                "They intersect at \\(\\left(3,-4,\\dfrac{13}{3}\\right)\\)",
+                "They intersect at \\((1,-2,3)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13778,6 +13970,173 @@
             "Centre \\((1,-2,-3)\\), radius 1"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q12b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A sphere \\(S_1\\) with centre \\(C(-3,-5,10)\\) passes through the point with coordinates \\(A(3,-3,6)\\).",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q12bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that the vector equation of \\(S_1\\) is \\(\\left|\\underset{\\sim}{u}-\\begin{pmatrix}-3\\cr -5\\cr 10\\end{pmatrix}\\right|=2\\sqrt{14}\\)",
+              "hint": "Radius is \\(CA\\).",
+              "steps": [
+                {
+                  "explain": "Radius.",
+                  "work": "\\(\\sqrt{36+4+16}=2\\sqrt{14}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Radius = CA."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(|CA|=\\sqrt{56}\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q12bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Write down the Cartesian equation of \\(S_1\\).",
+              "hint": "Square the radius.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(r^2=56\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Signs are opposite to the centre."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Cartesian",
+                  "note": "r² = 56."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x+3)^2+(y+5)^2+(z-10)^2=56\\)",
+                "\\((x-3)^2+(y-5)^2+(z+10)^2=56\\)",
+                "\\((x+3)^2+(y+5)^2+(z-10)^2=2\\sqrt{14}\\)",
+                "\\((x+3)^2+(y+5)^2+(z-10)^2=28\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q12biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) The vector equation of another sphere \\(S_2\\) is \\(\\left|\\underset{\\sim}{r}-\\begin{pmatrix}-9\\cr 4\\cr 7\\end{pmatrix}\\right|=\\sqrt{14}\\). Prove that the two spheres \\(S_1\\) and \\(S_2\\) touch each other at a single point.",
+              "hint": "Compare with the sum of radii.",
+              "steps": [
+                {
+                  "explain": "Distance.",
+                  "work": "\\(\\sqrt{36+81+9}=3\\sqrt{14}\\)"
+                },
+                {
+                  "explain": "Equal to \\(2\\sqrt{14}+\\sqrt{14}\\), so they touch externally.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "touch",
+                  "note": "Sum of radii."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "answer": "Distance between centres \\(=3\\sqrt{14}\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q12biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) The vector equation of the line \\(m\\) is given as \\(\\underset{\\sim}{v}=\\begin{pmatrix}-6\\cr -3\\cr 11\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\cr 1\\cr 1\\end{pmatrix}\\) where \\(\\lambda\\in\\mathbb{R}\\). Find the value(s) of \\(\\lambda\\) if the line \\(m\\) intersects the sphere \\(S_1\\) twice.",
+              "hint": "Substitute the line into the sphere.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\((2\\lambda-3)^2+(\\lambda+2)^2+(\\lambda+1)^2=56\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\lambda^2-\\lambda-7=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\lambda=\\dfrac{1\\pm\\sqrt{29}}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check signs in the formula."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "twice",
+                  "note": "Quadratic in λ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\lambda=\\dfrac{1\\pm\\sqrt{29}}{2}\\)",
+                "\\(\\lambda=\\dfrac{-1\\pm\\sqrt{29}}{2}\\)",
+                "\\(\\lambda=1\\pm\\sqrt{29}\\)",
+                "\\(\\lambda=\\dfrac{1\\pm\\sqrt{5}}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20335,6 +20694,49 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The vector \\(\\underset{\\sim}{v}\\) is given by \\(\\underset{\\sim}{v}=\\dfrac12\\begin{pmatrix}\\sqrt2\\cr -1\\cr 1\\end{pmatrix}\\). Which of the following is the correct description of \\(\\underset{\\sim}{v}\\)?",
+          "hint": "\\(\\underset{\\sim}{v}\\) is a unit vector.",
+          "steps": [
+            {
+              "explain": "\\(|v|=1\\), so the components are the direction cosines.",
+              "work": "\\(\\cos\\alpha=\\dfrac{\\sqrt2}{2},\\ \\cos\\beta=-\\dfrac12,\\ \\cos\\gamma=\\dfrac12\\)"
+            },
+            {
+              "explain": "Angles.",
+              "work": "\\(45°,\\ 120°,\\ 60°\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A negative cosine gives an obtuse angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct",
+              "note": "Direction cosines."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{v}\\) makes an angle of \\(135°\\) with the positive \\(x\\)-axis and \\(150°\\) with the positive \\(y\\)-axis.",
+            "\\(\\underset{\\sim}{v}\\) makes an angle of \\(45°\\) with the positive \\(x\\)-axis and \\(150°\\) with the positive \\(y\\)-axis.",
+            "\\(\\underset{\\sim}{v}\\) makes an angle of \\(45°\\) with the positive \\(x\\)-axis and \\(120°\\) with the positive \\(y\\)-axis.",
+            "\\(\\underset{\\sim}{v}\\) makes an angle of \\(120°\\) with the positive \\(y\\)-axis and \\(30°\\) with the positive \\(z\\)-axis."
+          ],
+          "answer": 2
         }
       ]
     },

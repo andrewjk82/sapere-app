@@ -48,6 +48,7 @@ export const PAPERS = [
   ['kinross2023-ext2', 'Kinross Wolaroi School', 2023, 12, 'Trial', E2],
   ['knox2022-ext2', 'Knox Grammar School', 2022, 12, 'Trial', E2],
   ['manly2021-ext2', 'Manly Selective Campus', 2021, 12, 'Trial', E2],
+  ['normanhurstboys2021-ext2', 'Normanhurst Boys High School', 2021, 12, 'Trial', E2],
   ['abbotsleigh2021-ext2', 'Abbotsleigh', 2021, 12, 'Trial', E2],
   ['abbotsleigh2021-adv', 'Abbotsleigh', 2021, 12, 'Trial', A],
   ['abbotsleigh2025-ext2', 'Abbotsleigh', 2025, 12, 'Trial', E2],

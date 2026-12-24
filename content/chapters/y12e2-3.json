@@ -4947,6 +4947,53 @@
             "\\(x=2,\\ -1\\pm i\\sqrt3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "It is given that \\(z=1+i\\) is a root of the equation \\(z^3+pz^2+qz+6=0\\), where \\(p\\) and \\(q\\) are real. Find the value of \\(p\\) and \\(q\\).",
+          "hint": "\\(1-i\\) is also a root.",
+          "steps": [
+            {
+              "explain": "Third root from the product.",
+              "work": "\\(2r=-6,\\ r=-3\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(-p=2-3\\Rightarrow p=1\\)"
+            },
+            {
+              "explain": "Pairs.",
+              "work": "\\(q=2-6=-4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The sum of roots is \\(-p\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "root",
+              "note": "Conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=1\\), \\(q=-4\\)",
+            "\\(p=-1\\), \\(q=-4\\)",
+            "\\(p=1\\), \\(q=4\\)",
+            "\\(p=5\\), \\(q=8\\)"
+          ],
+          "answer": 0
         }
       ]
     },

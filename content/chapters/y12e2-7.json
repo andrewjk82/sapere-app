@@ -4270,6 +4270,157 @@
             "number": "12f",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle of mass \\(m\\) is moving in a straight line with the following force acting on it: \\(F=\\dfrac{m}{x^3}(6-10x)\\). Which of the following is an expression for its velocity in any position \\(x\\), if the particle starts from rest at \\(x=1\\)?",
+          "hint": "Use \\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
+          "steps": [
+            {
+              "explain": "Integrate the acceleration.",
+              "work": "\\(\\dfrac12v^2=-\\dfrac{3}{x^2}+\\dfrac{10}{x}+c\\)"
+            },
+            {
+              "explain": "\\(v=0\\) at \\(x=1\\).",
+              "work": "\\(c=-7\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(v^2=\\dfrac{2}{x^2}(-3+10x-7x^2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Divide the force by \\(m\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "velocity",
+              "note": "v²/2 form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=\\pm\\dfrac1x\\sqrt{-3+10x-7x^2}\\)",
+            "\\(v=\\pm\\sqrt2\\,x\\sqrt{-3+10x-7x^2}\\)",
+            "\\(v=\\pm\\dfrac{\\sqrt2}{x}\\sqrt{-3+10x-7x^2}\\)",
+            "\\(v=\\pm\\dfrac{\\sqrt2}{x}\\sqrt{-3+10x+7x^2}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A block of mass 5 kg is to be moved along a rough horizontal surface by a force of magnitude \\(F\\) newtons, inclined at an angle of \\(\\theta\\) to the direction of motion, where \\(0\\le\\theta\\le\\dfrac{\\pi}{2}\\). There is a frictional force of magnitude \\(R\\) newtons, which is proportional to the normal reaction force of magnitude \\(N\\) newtons exerted on the block by the surface, such that \\(R=0.2N\\). Take \\(g=10\\) \\(\\mathrm{m\\,s^{-2}}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 180\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"165.0\" x2=\"320.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"140.0,105.0 200.0,105.0 200.0,165.0 140.0,165.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"275.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"240.3\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"245.0,48.0 241.9,57.2 236.4,52.5\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"170.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"45.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.6,47.0 166.4,47.0\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"110.0\" y1=\"135.0\" x2=\"79.2\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,135.0 81.0,131.4 81.0,138.6\" fill=\"#1e293b\"/><polyline points=\"210.0,135.0 209.9,132.9 209.8,130.8 209.5,128.7 209.1,126.7 208.6,124.6 208.0,122.6 207.3,120.7 206.5,118.7 205.6,116.8 204.6,115.0 203.5,113.2 202.4,111.5 201.1,109.8 199.7,108.2 198.3,106.7 196.8,105.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"255.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"60.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"78.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q16ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that when the block is about to move, \\(F=\\dfrac{50}{5\\cos\\theta+\\sin\\theta}\\) newtons",
+              "hint": "Resolve both directions.",
+              "steps": [
+                {
+                  "explain": "Vertical.",
+                  "work": "\\(N=50-F\\sin\\theta\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 180\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"165.0\" x2=\"320.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"140.0,105.0 200.0,105.0 200.0,165.0 140.0,165.0\" fill=\"#e0e7ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"275.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"240.3\" y2=\"53.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"245.0,48.0 241.9,57.2 236.4,52.5\" fill=\"#dc2626\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"170.0\" y2=\"45.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"45.2\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.6,47.0 166.4,47.0\" fill=\"#2563eb\"/><line x1=\"170.0\" y1=\"135.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"110.0\" y1=\"135.0\" x2=\"79.2\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,135.0 81.0,131.4 81.0,138.6\" fill=\"#16a34a\"/><polyline points=\"210.0,135.0 209.9,132.9 209.8,130.8 209.5,128.7 209.1,126.7 208.6,124.6 208.0,122.6 207.3,120.7 206.5,118.7 205.6,116.8 204.6,115.0 203.5,113.2 202.4,111.5 201.1,109.8 199.7,108.2 198.3,106.7 196.8,105.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"255.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"60.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"78.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"300.0\" y1=\"45.0\" x2=\"300.0\" y2=\"92.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,100.0 296.4,91.0 303.6,91.0\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 N</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Horizontal.",
+                  "work": "\\(F\\cos\\theta=0.2N\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(F=\\dfrac{50}{5\\cos\\theta+\\sin\\theta}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "about to move",
+                  "note": "Resolve."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(F\\cos\\theta=0.2(50-F\\sin\\theta)\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q16aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Calculate the minimum value of \\(F\\) needed to overcome the frictional resistance between the block and the surface.",
+              "hint": "Maximise the denominator.",
+              "steps": [
+                {
+                  "explain": "Maximum of \\(5\\cos\\theta+\\sin\\theta\\).",
+                  "work": "\\(\\sqrt{26}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(F_{\\min}=\\dfrac{50}{\\sqrt{26}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The maximum occurs at \\(\\tan\\theta=\\dfrac15\\), inside the range."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{50}{\\sqrt{26}}\\) N",
+                "\\(10\\) N",
+                "\\(\\dfrac{50}{6}\\) N",
+                "\\(50\\) N"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7918,6 +8069,168 @@
           "meta": {
             "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
             "school": "Manly",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A particle is undergoing simple harmonic motion about a fixed point \\(O\\). At time \\(t\\) seconds it has displacement \\(x\\) metres from \\(O\\) given by \\(x=a\\cos nt\\) for some constants \\(a>0\\) and \\(n>0\\). The period of the motion is \\(T\\) seconds. What is the time taken by the particle to move from its starting position to a point half-way towards \\(O\\)?",
+          "hint": "Solve \\(\\cos nt=\\dfrac12\\).",
+          "steps": [
+            {
+              "explain": "Half-way.",
+              "work": "\\(nt=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "With \\(n=\\dfrac{2\\pi}{T}\\).",
+              "work": "\\(t=\\dfrac T6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Half the distance is not half the quarter period."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "half-way",
+              "note": "cos = ½."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{T}{12}\\)",
+            "\\(\\dfrac{T}{9}\\)",
+            "\\(\\dfrac{T}{8}\\)",
+            "\\(\\dfrac{T}{6}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving in simple harmonic motion with period \\(T\\) about a centre \\(O\\). Its displacement at any time \\(t\\) is given by \\(x=a\\sin(nt)\\), where \\(a\\) is the amplitude.",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that the velocity of the particle is \\(\\dot x=\\dfrac{2a\\pi}{T}\\cos\\left(\\dfrac{2\\pi}{T}t\\right)\\)",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Differentiate with \\(n=\\dfrac{2\\pi}{T}\\).",
+                  "work": "\\(\\dot x=an\\cos nt\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "velocity",
+                  "note": "\\(n=\\dfrac{2\\pi}{T}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(n=\\dfrac{2\\pi}{T}\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q15bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) The point \\(P\\) lies \\(D\\) units on the positive side of \\(O\\). Let \\(V\\) be the velocity of the particle when it first passes through \\(P\\). Show that the first time the particle is at \\(P\\) after passing through \\(O\\) is \\(\\dfrac{T}{2\\pi}\\tan^{-1}\\left(\\dfrac{2\\pi D}{VT}\\right)\\)",
+              "hint": "Divide the two equations.",
+              "steps": [
+                {
+                  "explain": "At \\(P\\).",
+                  "work": "\\(D=a\\sin nt,\\ V=an\\cos nt\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\tan nt=\\dfrac{2\\pi D}{VT}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{T}{2\\pi}\\tan^{-1}\\dfrac{2\\pi D}{VT}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first time",
+                  "note": "Divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan nt=\\dfrac{nD}{V}\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q15biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) If the second time the particle is at \\(P\\) after passing through \\(O\\) is \\(t=t_2\\), show that \\(\\tan\\left(\\dfrac{2\\pi}{T}t_2\\right)=-\\dfrac{2\\pi D}{VT}\\)",
+              "hint": "Use symmetry.",
+              "steps": [
+                {
+                  "explain": "Second solution.",
+                  "work": "\\(nt_2=\\pi-nt_1\\)"
+                },
+                {
+                  "explain": "Tangent.",
+                  "work": "\\(\\tan nt_2=-\\tan nt_1=-\\dfrac{2\\pi D}{VT}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "second time",
+                  "note": "\\(\\pi-\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(nt_2=\\pi-nt_1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
             "grade": "12",
             "number": "15b",
             "origin": "teacher"
@@ -22871,6 +23184,104 @@
             "school": "Knox",
             "grade": "12",
             "number": "16c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A projectile is launched from the origin with a velocity vector \\(\\underset{\\sim}{\\dot r}=\\begin{pmatrix}u_0\\cr v_0\\end{pmatrix}\\). It is subject to gravity and there is air resistance, which acts in the opposite direction to the instantaneous direction of motion. The magnitude of the air resistance is \\(mkv\\), where \\(v\\) is the velocity of the projectile at any time \\(t\\), and \\(m\\) is the mass of the projectile.",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q16bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Show that the position vector of the projectile is given by \\(\\underset{\\sim}{r}=\\begin{pmatrix}\\dfrac{u_0}{k}\\left(1-e^{-kt}\\right)\\cr \\left(\\dfrac{g}{k^2}+\\dfrac{v_0}{k}\\right)\\left(1-e^{-kt}\\right)-\\dfrac{g}{k}t\\end{pmatrix}\\)",
+              "hint": "Treat components separately.",
+              "steps": [
+                {
+                  "explain": "Horizontal.",
+                  "work": "\\(\\dot x=u_0e^{-kt},\\ x=\\dfrac{u_0}{k}(1-e^{-kt})\\)"
+                },
+                {
+                  "explain": "Vertical velocity.",
+                  "work": "\\(\\dot y=\\left(v_0+\\dfrac{g}{k}\\right)e^{-kt}-\\dfrac{g}{k}\\)"
+                },
+                {
+                  "explain": "Integrate with \\(y(0)=0\\).",
+                  "work": "\\(y=\\left(\\dfrac{g}{k^2}+\\dfrac{v_0}{k}\\right)(1-e^{-kt})-\\dfrac{g}{k}t\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "position vector",
+                  "note": "Components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "Solve \\(\\ddot x=-k\\dot x\\) and \\(\\ddot y=-g-k\\dot y\\), then integrate.",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q16bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, find the Cartesian equation of the path of the projectile.",
+              "hint": "Make \\(t\\) the subject from \\(x\\).",
+              "steps": [
+                {
+                  "explain": "From \\(x\\).",
+                  "work": "\\(1-e^{-kt}=\\dfrac{kx}{u_0},\\ t=-\\dfrac1k\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(y=\\dfrac{x}{u_0}\\left(v_0+\\dfrac{g}{k}\\right)+\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Two minus signs make the log term positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Cartesian equation",
+                  "note": "Eliminate t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=\\dfrac{x}{u_0}\\left(v_0+\\dfrac{g}{k}\\right)+\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)",
+                "\\(y=\\dfrac{x}{u_0}\\left(v_0+\\dfrac{g}{k}\\right)-\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)",
+                "\\(y=\\dfrac{x}{u_0}\\left(v_0-\\dfrac{g}{k}\\right)+\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)",
+                "\\(y=\\dfrac{x}{u_0}\\left(v_0+\\dfrac{g}{k}\\right)+\\dfrac{g}{k}\\ln\\left(1-\\dfrac{kx}{u_0}\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "16b",
             "origin": "teacher"
           }
         }

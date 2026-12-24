@@ -6885,6 +6885,88 @@
             "\\(\\dfrac{9}{32}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(x=\\pi-y\\), which of the following will the definite integral \\(\\displaystyle\\int_0^{\\pi}x\\sin x\\,dx\\) simplify to?",
+          "hint": "Add the two forms of the integral.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(I=\\int_0^{\\pi}(\\pi-y)\\sin y\\,dy=\\pi\\int_0^{\\pi}\\sin x\\,dx-I\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^{\\pi}\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Solve for \\(I\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Reflection."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0\\)",
+            "\\(\\displaystyle\\int_0^{\\pi}\\sin x\\,dx\\)",
+            "\\(\\dfrac{\\pi}{2}\\displaystyle\\int_0^{\\pi}\\sin x\\,dx\\)",
+            "\\(\\dfrac{\\pi^2}{4}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of these inequalities is **FALSE**? (Do NOT attempt to evaluate the integrals)",
+          "hint": "Compare the integrands.",
+          "steps": [
+            {
+              "explain": "On \\(\\left(0,\\dfrac{\\pi}{4}\\right)\\), \\(0<\\tan x<1\\).",
+              "work": "\\(\\tan^3x<\\tan^2x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "So D has the inequality reversed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "FALSE",
+              "note": "Higher power is smaller."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_1^2\\dfrac{1}{1+x}\\,dx<\\int_1^2\\dfrac1x\\,dx\\)",
+            "\\(\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{\\sin x}{x}\\,dx<\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac1x\\,dx\\)",
+            "\\(\\displaystyle\\int_1^2e^{-x^2}\\,dx<\\int_0^1e^{-x^2}\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^2x\\,dx<\\int_0^{\\frac{\\pi}{4}}\\tan^3x\\,dx\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -11304,6 +11386,49 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{4x+3}{(x^2+1)(x+2)}\\,dx\\)",
+          "hint": "Use \\(\\dfrac{A}{x+2}+\\dfrac{Bx+C}{x^2+1}\\).",
+          "steps": [
+            {
+              "explain": "Coefficients.",
+              "work": "\\(A=-1,\\ B=1,\\ C=2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\ln|x+2|+\\dfrac12\\ln(x^2+1)+2\\tan^{-1}x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{x}{x^2+1}\\) gives a half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Partial fractions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\ln|x+2|+\\dfrac12\\ln(x^2+1)+2\\tan^{-1}x+C\\)",
+            "\\(\\ln|x+2|-\\dfrac12\\ln(x^2+1)+2\\tan^{-1}x+C\\)",
+            "\\(-\\ln|x+2|+\\ln(x^2+1)+2\\tan^{-1}x+C\\)",
+            "\\(-\\ln|x+2|+\\dfrac12\\ln(x^2+1)+\\tan^{-1}x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17249,6 +17374,109 @@
             "\\(\\left(2\\sqrt{x+1}-1\\right)e^{2\\sqrt{x+1}}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Related integrals.",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q14ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) By using a suitable substitution, or otherwise, evaluate \\(\\displaystyle\\int_0^{\\frac{\\sqrt3}{2}}\\dfrac{x^3}{\\sqrt{1-x^2}}\\,dx\\)",
+              "hint": "Let \\(u=1-x^2\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac12\\int_{\\frac14}^1\\left(u^{-\\frac12}-u^{\\frac12}\\right)du\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{5}{24}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Change the limits."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "evaluate",
+                  "note": "\\(u=1-x^2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5}{24}\\)",
+                "\\(\\dfrac{11}{24}\\)",
+                "\\(\\dfrac{5}{8}\\)",
+                "\\(\\dfrac{7}{24}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q14cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence using integration by parts, or otherwise, evaluate \\(\\displaystyle\\int_0^{\\frac{\\sqrt3}{2}}3x^2\\cos^{-1}x\\,dx\\)",
+              "hint": "\\(u=\\cos^{-1}x\\).",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(\\left[x^3\\cos^{-1}x\\right]_0^{\\frac{\\sqrt3}{2}}+\\int_0^{\\frac{\\sqrt3}{2}}\\dfrac{x^3}{\\sqrt{1-x^2}}dx\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{3\\sqrt3}{8}\\times\\dfrac{\\pi}{6}+\\dfrac{5}{24}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The derivative of \\(\\cos^{-1}x\\) is negative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sqrt3\\,\\pi}{16}+\\dfrac{5}{24}\\)",
+                "\\(\\dfrac{\\sqrt3\\,\\pi}{16}-\\dfrac{5}{24}\\)",
+                "\\(\\dfrac{\\sqrt3\\,\\pi}{8}+\\dfrac{5}{24}\\)",
+                "\\(\\dfrac{\\sqrt3\\,\\pi}{16}+\\dfrac{5}{8}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19170,6 +19398,96 @@
             "\\(\\cos x-\\dfrac13\\cos^3x+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Powers of \\(\\sec\\theta\\).",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Given \\(n\\in\\mathbb{Z}^+\\), show that \\(\\sec^{2n}\\theta=\\displaystyle\\sum_{k=0}^{n}\\dbinom nk\\tan^{2k}\\theta\\)",
+              "hint": "Use the binomial theorem.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\((1+\\tan^2\\theta)^n\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Binomial."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sec^2\\theta=1+\\tan^2\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find \\(\\displaystyle\\int\\sec^8\\theta\\,d\\theta\\) [*Hint:* Write \\(\\sec^8\\theta\\) as \\(\\sec^6\\theta\\sec^2\\theta\\)]",
+              "hint": "Let \\(u=\\tan\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\int(1+3u^2+3u^4+u^6)\\,du\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(u+u^3+\\dfrac35u^5+\\dfrac17u^7+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Divide by the new powers."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "\\(u=\\tan\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\tan\\theta+\\tan^3\\theta+\\dfrac35\\tan^5\\theta+\\dfrac17\\tan^7\\theta+C\\)",
+                "\\(\\tan\\theta+3\\tan^3\\theta+3\\tan^5\\theta+\\tan^7\\theta+C\\)",
+                "\\(\\tan\\theta+\\tan^3\\theta+\\dfrac15\\tan^5\\theta+\\dfrac17\\tan^7\\theta+C\\)",
+                "\\(\\dfrac19\\sec^9\\theta+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -26102,6 +26420,138 @@
           "meta": {
             "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
             "school": "Manly",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurstboys2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Integrals involving \\(\\ln(1+x)\\).",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-ext2-q15ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\displaystyle\\int\\ln(1+x)\\,dx\\)",
+              "hint": "Integrate by parts.",
+              "steps": [
+                {
+                  "explain": "Parts with \\(v=1+x\\).",
+                  "work": "\\((1+x)\\ln(1+x)-\\int1\\,dx\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Choosing \\(v=1+x\\) cancels the fraction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((1+x)\\ln(1+x)-x+C\\)",
+                "\\(x\\ln(1+x)-x+C\\)",
+                "\\(\\dfrac{1}{1+x}+C\\)",
+                "\\((1+x)\\ln(1+x)+x+C\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Let \\(I_n=\\displaystyle\\int_0^1x^n\\ln(1+x)\\,dx\\) where \\(n=0,1,2\\ldots\\). Show that \\((n+1)I_n=2\\ln2-\\dfrac{1}{n+1}-nI_{n-1}\\) where \\(n=1,2\\ldots\\).",
+              "hint": "Use (i).",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(I_n=\\left[x^n((1+x)\\ln(1+x)-x)\\right]_0^1-n\\int_0^1x^{n-1}((1+x)\\ln(1+x)-x)\\,dx\\)"
+                },
+                {
+                  "explain": "Split.",
+                  "work": "\\(I_n=2\\ln2-1-n(I_{n-1}+I_n)+\\dfrac{n}{n+1}\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\((n+1)I_n=2\\ln2-\\dfrac{1}{n+1}-nI_{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Reduction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "Parts with \\(dv=\\ln(1+x)\\,dx\\) and \\(v=(1+x)\\ln(1+x)-x\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurstboys2021-ext2-q15aiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence show that \\((n+1)I_n=1-\\dfrac12+\\dfrac13-\\dfrac14+\\cdots-\\dfrac{1}{n+1}\\) when \\(n\\) is odd.",
+              "hint": "Substitute repeatedly.",
+              "steps": [
+                {
+                  "explain": "Apply twice.",
+                  "work": "\\((n+1)I_n=(n-1)I_{n-2}+\\dfrac1n-\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "\\(n=1\\).",
+                  "work": "\\(2I_1=1-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Build up over odd \\(n\\).",
+                  "work": "\\(1-\\dfrac12+\\cdots+\\dfrac1n-\\dfrac{1}{n+1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Two steps at a time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "answer": "Apply (ii) repeatedly down to \\(I_0=2\\ln2-1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Normanhurst Boys",
             "grade": "12",
             "number": "15a",
             "origin": "teacher"
