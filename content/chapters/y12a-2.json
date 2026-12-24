@@ -20450,6 +20450,49 @@
             "18"
           ],
           "answer": 2
+        },
+        {
+          "id": "sydneyboys2022-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A certain function \\(f(x)\\) has the following properties: \\(f(0)=-1\\) and \\(\\displaystyle\\lim_{x\\to\\infty}f(x)=-3\\). Which of the following is possible for all values of \\(x\\)?",
+          "hint": "The curve goes from −1 down towards −3 and levels off.",
+          "steps": [
+            {
+              "explain": "The value falls from −1 towards −3, so the function decreases.",
+              "work": "\\(f'(x)<0\\)"
+            },
+            {
+              "explain": "To level off at −3, the slope must get less steep, so it bends upwards.",
+              "work": "\\(f''(x)>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "An increasing function cannot fall, and a concave down decreasing function cannot level off."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "possible for all values",
+              "note": "Think about the shape."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f''(x)<0\\) and \\(f'(x)>0\\)",
+            "\\(f''(x)<0\\) and \\(f'(x)<0\\)",
+            "\\(f''(x)>0\\) and \\(f'(x)>0\\)",
+            "\\(f''(x)>0\\) and \\(f'(x)<0\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -40419,6 +40462,70 @@
             "number": "32",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q39",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The diagram below shows a rectangle \\(PQRS\\), formed according to the following conditions: It is bounded by the lines \\(x=6\\) and \\(y=12\\). \\(P\\) lies on the curve \\(y=\\dfrac{8}{x}\\) for \\(x\\in[1,4]\\). \\(R\\) is the point \\((6,12)\\). Let the area of \\(PQRS\\) be \\(A\\) square units. Find the greatest and least possible values of \\(A\\) and the corresponding values of \\(x\\) for which they occur.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 295\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><defs><pattern id=\"h\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(-45)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"3\"/></pattern></defs><rect x=\"108.0\" y=\"54\" width=\"144.0\" height=\"151.2\" fill=\"url(#h)\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"47.2\" y1=\"270.0\" x2=\"287.2\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"293.6,270.0 285.6,273.2 285.6,266.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"288.0\" x2=\"60.0\" y2=\"31.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,25.2 63.2,33.2 56.8,33.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"54.0\" x2=\"108.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"252.0\" y1=\"205.2\" x2=\"252.0\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"79.8,37.7 81.3,53.9 82.8,68.0 84.3,80.4 85.8,91.3 87.3,101.1 88.8,109.8 90.3,117.7 91.7,124.8 93.2,131.3 94.7,137.3 96.2,142.7 97.7,147.8 99.2,152.4 100.7,156.7 102.2,160.7 103.6,164.4 105.1,167.9 106.6,171.2 108.1,174.2 109.6,177.1 111.1,179.8 112.6,182.4 114.1,184.8 115.6,187.1 117.0,189.2 118.5,191.3 120.0,193.2 121.5,195.1 123.0,196.8 124.5,198.5 126.0,200.1 127.5,201.7 128.9,203.2 130.4,204.6 131.9,205.9 133.4,207.2 134.9,208.5 136.4,209.7 137.9,210.8 139.4,211.9 140.8,213.0 142.3,214.0 143.8,215.0 145.3,216.0 146.8,216.9 148.3,217.8 149.8,218.7 151.3,219.5 152.8,220.3 154.2,221.1 155.7,221.9 157.2,222.6 158.7,223.3 160.2,224.0 161.7,224.7 163.2,225.3 164.7,226.0 166.1,226.6 167.6,227.2 169.1,227.8 170.6,228.3 172.1,228.9 173.6,229.4 175.1,230.0 176.6,230.5 178.0,231.0 179.5,231.5 181.0,231.9 182.5,232.4 184.0,232.8 185.5,233.3 187.0,233.7 188.5,234.1 190.0,234.5 191.4,234.9 192.9,235.3 194.4,235.7 195.9,236.1 197.4,236.5 198.9,236.8 200.4,237.2 201.9,237.5 203.3,237.9 204.8,238.2 206.3,238.5 207.8,238.8 209.3,239.1 210.8,239.4 212.3,239.7 213.8,240.0 215.2,240.3 216.7,240.6 218.2,240.9 219.7,241.1 221.2,241.4 222.7,241.7 224.2,241.9 225.7,242.2 227.2,242.4 228.6,242.7 230.1,242.9 231.6,243.1 233.1,243.4 234.6,243.6 236.1,243.8 237.6,244.0 239.1,244.3 240.5,244.5 242.0,244.7 243.5,244.9 245.0,245.1 246.5,245.3 248.0,245.5 249.5,245.7 251.0,245.9 252.4,246.1 253.9,246.2 255.4,246.4 256.9,246.6 258.4,246.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"84.3\" y1=\"80.4\" x2=\"80.5\" y2=\"44.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"79.8,37.7 83.9,45.4 77.5,46.0\" fill=\"#1e293b\"/><line x1=\"253.9\" y1=\"246.2\" x2=\"252.0\" y2=\"246.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.4,246.8 250.1,249.0 250.8,242.6\" fill=\"#1e293b\"/><circle cx=\"92.0\" cy=\"126.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"44.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 8)</text><line x1=\"60.0\" y1=\"116.0\" x2=\"88.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><circle cx=\"188.0\" cy=\"234.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"156.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 2)</text><line x1=\"172.0\" y1=\"254.0\" x2=\"184.0\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><text x=\"98.0\" y=\"211.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"108.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"264.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"264.0\" y=\"209.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"46.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"252.0\" y=\"287.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"301.6\" y=\"274.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "Write the area in terms of x and check the end points.",
+          "steps": [
+            {
+              "explain": "Sides of the rectangle.",
+              "work": "\\((6-x)\\ \\text{and}\\ \\left(12-\\dfrac{8}{x}\\right)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 295\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><defs><pattern id=\"h\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(-45)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"3\"/></pattern></defs><rect x=\"124.0\" y=\"54\" width=\"128.0\" height=\"144.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"47.2\" y1=\"270.0\" x2=\"287.2\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"293.6,270.0 285.6,273.2 285.6,266.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"288.0\" x2=\"60.0\" y2=\"31.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,25.2 63.2,33.2 56.8,33.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"54.0\" x2=\"124.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"252.0\" y1=\"198.0\" x2=\"252.0\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"79.8,37.7 81.3,53.9 82.8,68.0 84.3,80.4 85.8,91.3 87.3,101.1 88.8,109.8 90.3,117.7 91.7,124.8 93.2,131.3 94.7,137.3 96.2,142.7 97.7,147.8 99.2,152.4 100.7,156.7 102.2,160.7 103.6,164.4 105.1,167.9 106.6,171.2 108.1,174.2 109.6,177.1 111.1,179.8 112.6,182.4 114.1,184.8 115.6,187.1 117.0,189.2 118.5,191.3 120.0,193.2 121.5,195.1 123.0,196.8 124.5,198.5 126.0,200.1 127.5,201.7 128.9,203.2 130.4,204.6 131.9,205.9 133.4,207.2 134.9,208.5 136.4,209.7 137.9,210.8 139.4,211.9 140.8,213.0 142.3,214.0 143.8,215.0 145.3,216.0 146.8,216.9 148.3,217.8 149.8,218.7 151.3,219.5 152.8,220.3 154.2,221.1 155.7,221.9 157.2,222.6 158.7,223.3 160.2,224.0 161.7,224.7 163.2,225.3 164.7,226.0 166.1,226.6 167.6,227.2 169.1,227.8 170.6,228.3 172.1,228.9 173.6,229.4 175.1,230.0 176.6,230.5 178.0,231.0 179.5,231.5 181.0,231.9 182.5,232.4 184.0,232.8 185.5,233.3 187.0,233.7 188.5,234.1 190.0,234.5 191.4,234.9 192.9,235.3 194.4,235.7 195.9,236.1 197.4,236.5 198.9,236.8 200.4,237.2 201.9,237.5 203.3,237.9 204.8,238.2 206.3,238.5 207.8,238.8 209.3,239.1 210.8,239.4 212.3,239.7 213.8,240.0 215.2,240.3 216.7,240.6 218.2,240.9 219.7,241.1 221.2,241.4 222.7,241.7 224.2,241.9 225.7,242.2 227.2,242.4 228.6,242.7 230.1,242.9 231.6,243.1 233.1,243.4 234.6,243.6 236.1,243.8 237.6,244.0 239.1,244.3 240.5,244.5 242.0,244.7 243.5,244.9 245.0,245.1 246.5,245.3 248.0,245.5 249.5,245.7 251.0,245.9 252.4,246.1 253.9,246.2 255.4,246.4 256.9,246.6 258.4,246.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"84.3\" y1=\"80.4\" x2=\"80.5\" y2=\"44.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"79.8,37.7 83.9,45.4 77.5,46.0\" fill=\"#1e293b\"/><line x1=\"253.9\" y1=\"246.2\" x2=\"252.0\" y2=\"246.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.4,246.8 250.1,249.0 250.8,242.6\" fill=\"#1e293b\"/><circle cx=\"92.0\" cy=\"126.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"44.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 8)</text><line x1=\"60.0\" y1=\"116.0\" x2=\"88.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><circle cx=\"188.0\" cy=\"234.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"156.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 2)</text><line x1=\"172.0\" y1=\"254.0\" x2=\"184.0\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"124.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"264.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"264.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"46.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"252.0\" y=\"287.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"301.6\" y=\"274.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Area.",
+              "work": "\\(A=80-12x-\\dfrac{48}{x}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 295\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><defs><pattern id=\"h\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(-45)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"3\"/></pattern></defs><rect x=\"124.0\" y=\"54\" width=\"128.0\" height=\"144.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"47.2\" y1=\"270.0\" x2=\"287.2\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"293.6,270.0 285.6,273.2 285.6,266.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"288.0\" x2=\"60.0\" y2=\"31.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,25.2 63.2,33.2 56.8,33.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"54.0\" x2=\"124.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"252.0\" y1=\"198.0\" x2=\"252.0\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"79.8,37.7 81.3,53.9 82.8,68.0 84.3,80.4 85.8,91.3 87.3,101.1 88.8,109.8 90.3,117.7 91.7,124.8 93.2,131.3 94.7,137.3 96.2,142.7 97.7,147.8 99.2,152.4 100.7,156.7 102.2,160.7 103.6,164.4 105.1,167.9 106.6,171.2 108.1,174.2 109.6,177.1 111.1,179.8 112.6,182.4 114.1,184.8 115.6,187.1 117.0,189.2 118.5,191.3 120.0,193.2 121.5,195.1 123.0,196.8 124.5,198.5 126.0,200.1 127.5,201.7 128.9,203.2 130.4,204.6 131.9,205.9 133.4,207.2 134.9,208.5 136.4,209.7 137.9,210.8 139.4,211.9 140.8,213.0 142.3,214.0 143.8,215.0 145.3,216.0 146.8,216.9 148.3,217.8 149.8,218.7 151.3,219.5 152.8,220.3 154.2,221.1 155.7,221.9 157.2,222.6 158.7,223.3 160.2,224.0 161.7,224.7 163.2,225.3 164.7,226.0 166.1,226.6 167.6,227.2 169.1,227.8 170.6,228.3 172.1,228.9 173.6,229.4 175.1,230.0 176.6,230.5 178.0,231.0 179.5,231.5 181.0,231.9 182.5,232.4 184.0,232.8 185.5,233.3 187.0,233.7 188.5,234.1 190.0,234.5 191.4,234.9 192.9,235.3 194.4,235.7 195.9,236.1 197.4,236.5 198.9,236.8 200.4,237.2 201.9,237.5 203.3,237.9 204.8,238.2 206.3,238.5 207.8,238.8 209.3,239.1 210.8,239.4 212.3,239.7 213.8,240.0 215.2,240.3 216.7,240.6 218.2,240.9 219.7,241.1 221.2,241.4 222.7,241.7 224.2,241.9 225.7,242.2 227.2,242.4 228.6,242.7 230.1,242.9 231.6,243.1 233.1,243.4 234.6,243.6 236.1,243.8 237.6,244.0 239.1,244.3 240.5,244.5 242.0,244.7 243.5,244.9 245.0,245.1 246.5,245.3 248.0,245.5 249.5,245.7 251.0,245.9 252.4,246.1 253.9,246.2 255.4,246.4 256.9,246.6 258.4,246.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"84.3\" y1=\"80.4\" x2=\"80.5\" y2=\"44.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"79.8,37.7 83.9,45.4 77.5,46.0\" fill=\"#1e293b\"/><line x1=\"253.9\" y1=\"246.2\" x2=\"252.0\" y2=\"246.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.4,246.8 250.1,249.0 250.8,242.6\" fill=\"#1e293b\"/><circle cx=\"92.0\" cy=\"126.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"44.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 8)</text><line x1=\"60.0\" y1=\"116.0\" x2=\"88.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><circle cx=\"188.0\" cy=\"234.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"156.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 2)</text><line x1=\"172.0\" y1=\"254.0\" x2=\"184.0\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"124.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"264.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"264.0\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"46.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"252.0\" y=\"287.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"301.6\" y=\"274.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Differentiate and set to zero.",
+              "work": "\\(-12+\\dfrac{48}{x^2}=0\\Rightarrow x=2\\)"
+            },
+            {
+              "explain": "Value there.",
+              "work": "\\(A(2)=32\\)"
+            },
+            {
+              "explain": "End points.",
+              "work": "\\(A(1)=20,\\ A(4)=20\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They miss an end point or swap greatest and least."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greatest and least",
+              "note": "Include end points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "39",
+            "origin": "teacher"
+          },
+          "options": [
+            "Greatest 32 at \\(x=2\\); least 20 at \\(x=1\\) and \\(x=4\\)",
+            "Greatest 32 at \\(x=2\\); least 20 at \\(x=1\\) only",
+            "Greatest 20 at \\(x=1\\); least 32 at \\(x=2\\)",
+            "Greatest 56 at \\(x=4\\); least 20 at \\(x=1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -47584,6 +47691,53 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q14",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find a primitive of \\(\\sqrt{x}\\).",
+          "hint": "Write the root as a power.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\sqrt{x}=x^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Add one to the power and divide by the new power.",
+              "work": "\\(x^{\\frac{3}{2}}\\div\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{2}{3}x\\sqrt{x}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They differentiate or keep the wrong power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Power rule in reverse."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{3}x\\sqrt{x}\\)",
+            "\\(\\dfrac{3}{2}x\\sqrt{x}\\)",
+            "\\(\\dfrac{1}{2\\sqrt{x}}\\)",
+            "\\(\\dfrac{2}{3}\\sqrt{x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

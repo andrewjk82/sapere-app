@@ -19468,6 +19468,53 @@
             "\\(2\\ln\\dfrac{4}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is \\(\\displaystyle\\int\\dfrac{2x}{2x-1}\\,dx\\)?",
+          "hint": "Rewrite the top so that it contains the bottom.",
+          "steps": [
+            {
+              "explain": "Split the numerator.",
+              "work": "\\(2x=(2x-1)+1\\)"
+            },
+            {
+              "explain": "Divide each part by the bottom.",
+              "work": "\\(\\dfrac{2x}{2x-1}=1+\\dfrac{1}{2x-1}\\)"
+            },
+            {
+              "explain": "Integrate. The inside has derivative 2, so divide by 2.",
+              "work": "\\(x+\\dfrac{1}{2}\\ln|2x-1|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They forget the constant term or the factor of one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following",
+              "note": "Divide first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+\\dfrac{1}{2}\\ln|2x-1|+C\\)",
+            "\\(x+\\ln|2x-1|+C\\)",
+            "\\(\\ln|2x-1|+C\\)",
+            "\\(\\dfrac{1}{2}\\ln|2x-1|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

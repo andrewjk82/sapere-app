@@ -4017,6 +4017,146 @@
             "number": "15",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Two events \\(A\\) and \\(B\\) are such that \\(P(A)=p\\), \\(P(B)=2p\\), \\(P(A\\cup B)=0.42\\), and \\(P(A\\cap B)=0.03\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-adv-q20a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that \\(p=0.15\\)",
+              "hint": "Use the addition rule.",
+              "steps": [
+                {
+                  "explain": "Write the rule.",
+                  "work": "\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(0.42=p+2p-0.03\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(p=0.15\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Addition rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "answer": "\\(0.42=p+2p-0.03\\), so \\(3p=0.45\\) and \\(p=0.15\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-adv-q20b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) By use of a Venn diagram, or otherwise, show that \\(P(A\\cup\\tilde{B})=0.73\\), where \\(\\tilde{B}\\) is the complement of \\(B\\).",
+              "hint": "Fill the four regions of a Venn diagram.",
+              "steps": [
+                {
+                  "explain": "Fill the regions.",
+                  "work": "\\(A\\text{ only}=0.12,\\ B\\text{ only}=0.27,\\ \\text{neither}=0.58\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"105\" r=\"65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"205\" cy=\"105\" r=\"65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"103.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><text x=\"168.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.03</text><text x=\"235.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.27</text><text x=\"40.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.58</text></svg>"
+                  }
+                },
+                {
+                  "explain": "A or not B is everything except B only (shaded).",
+                  "work": "\\(1-0.27\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"190\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"105\" r=\"65\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"205\" cy=\"105\" r=\"65\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M167.5 51.9 A65 65 0 0 1 167.5 158.1 A65 65 0 0 1 167.5 51.9 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"103.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><text x=\"168.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.03</text><text x=\"235.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.27</text><text x=\"40.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.58</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So it is 0.73.",
+                  "work": "\\(P(A\\cup\\tilde{B})=0.73\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "complement",
+                  "note": "Outside B."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(\\tilde{B})+P(A\\cap B)=0.7+0.03=0.73\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-adv-q20c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(c) Show that \\(P(A\\cap\\tilde{B})=0.12\\) and hence determine, with reasoning, whether the events \\(A\\) and \\(\\tilde{B}\\) are independent.",
+              "hint": "Compare with the product of the two probabilities.",
+              "steps": [
+                {
+                  "explain": "A but not B.",
+                  "work": "\\(0.15-0.03=0.12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"190\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"105\" r=\"65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"205\" cy=\"105\" r=\"65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"252.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"103.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><text x=\"168.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.03</text><text x=\"235.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.27</text><text x=\"40.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.58</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply the separate probabilities.",
+                  "work": "\\(0.15\\times0.7=0.105\\)"
+                },
+                {
+                  "explain": "They differ.",
+                  "work": "\\(\\text{not independent}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "independent",
+                  "note": "Check \\(P(A\\cap\\tilde{B})=P(A)P(\\tilde{B})\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "answer": "\\(0.15-0.03=0.12\\), but \\(0.15\\times0.7=0.105\\ne0.12\\), so not independent.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9589,6 +9729,63 @@
             "number": "18",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The figure shows three towns \\(X\\), \\(Y\\) and \\(Z\\). There are three roads out of town \\(X\\) and two roads out of town \\(Y\\). Mr Kent and Mr Wayne leave town \\(X\\) and town \\(Y\\) respectively at the same time. If they select their ways randomly, what is the probability that they will meet on their way?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90 40 C120 5 190 25 235 70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M90 40 C190 20 120 130 195 118 C215 110 225 85 235 70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M90 40 C150 60 70 100 70 125 C68 145 80 150 90 160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"90.0\" cy=\"40.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"235.0\" cy=\"70.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"90.0\" cy=\"160.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"78.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"248.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"102.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z</text></svg>"
+          },
+          "hint": "They only meet if both use the same road between X and Y.",
+          "steps": [
+            {
+              "explain": "Two of the three roads from X lead to Y (red). Mr Wayne has two roads, both to X.",
+              "work": "\\(\\text{2 shared roads}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90 40 C120 5 190 25 235 70\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M90 40 C190 20 120 130 195 118 C215 110 225 85 235 70\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M90 40 C150 60 70 100 70 125 C68 145 80 150 90 160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"90.0\" cy=\"40.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"235.0\" cy=\"70.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"90.0\" cy=\"160.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"78.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"248.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"102.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z</text></svg>"
+              }
+            },
+            {
+              "explain": "Count the equally likely pairs of choices.",
+              "work": "\\(3\\times2=6\\)"
+            },
+            {
+              "explain": "Pairs where they are on the same road.",
+              "work": "\\(2\\)"
+            },
+            {
+              "explain": "Probability.",
+              "work": "\\(\\dfrac{2}{6}=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They count only one shared road or ignore the road to Z."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "meet on their way",
+              "note": "Same road."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{2}{3}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -13187,6 +13384,178 @@
             "\\(\\dfrac{100}{243}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In an online game there are various ‘power-ups’ that players can discover while progressing through the game. The power-ups come in two sizes, major and minor, and they all belong to one of two categories, either combat or survival. It is known that 85% of the power-ups in the game are minor and the rest are major. Of the major power-ups it is known that 60 % are combat power-ups, while of the minor power-ups it is known that 30 % are combat power-ups.",
+          "parts": [
+            {
+              "id": "sydneyboys2022-adv-q31a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Using the given information, complete the tree diagram below. Which gives the three missing probabilities (minor survival, major combat, major survival)?",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"55.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minor</text><text x=\"116.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">major</text><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.30</text><text x=\"180.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">____</text><text x=\"246.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">____</text><text x=\"180.0\" y=\"181.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">____</text><text x=\"246.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text></svg>"
+              },
+              "hint": "Branches from one point add to 1.",
+              "steps": [
+                {
+                  "explain": "Minor survival.",
+                  "work": "\\(1-0.30=0.70\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"55.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minor</text><text x=\"116.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">major</text><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.30</text><text x=\"180.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.70</text><text x=\"246.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.60</text><text x=\"180.0\" y=\"181.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.40</text><text x=\"246.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Major combat is given.",
+                  "work": "\\(0.60\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"55.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minor</text><text x=\"116.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">major</text><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.30</text><text x=\"180.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.70</text><text x=\"246.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.60</text><text x=\"180.0\" y=\"181.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.40</text><text x=\"246.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Major survival.",
+                  "work": "\\(1-0.60=0.40\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"55.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minor</text><text x=\"116.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">major</text><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.30</text><text x=\"180.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.70</text><text x=\"246.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.60</text><text x=\"180.0\" y=\"181.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.40</text><text x=\"246.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They swap the branches."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "complete the tree diagram",
+                  "note": "Each pair adds to 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.70, 0.60, 0.40",
+                "0.60, 0.70, 0.40",
+                "0.70, 0.40, 0.60",
+                "0.15, 0.60, 0.40"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-adv-q31bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Power-ups that are discovered in the game occur at random. (i) Find the probability that when a power-up is discovered it will be a combat power-up.",
+              "hint": "Add the two paths that end in combat.",
+              "steps": [
+                {
+                  "explain": "Minor then combat.",
+                  "work": "\\(0.85\\times0.30=0.255\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"55.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minor</text><text x=\"116.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">major</text><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.30</text><text x=\"180.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.70</text><text x=\"246.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.60</text><text x=\"180.0\" y=\"181.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.40</text><text x=\"246.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Major then combat.",
+                  "work": "\\(0.15\\times0.60=0.09\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.85</text><text x=\"55.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.15</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">minor</text><text x=\"116.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">major</text><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"55.0\" x2=\"215.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"28.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.30</text><text x=\"180.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.70</text><text x=\"246.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"148.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.60</text><text x=\"180.0\" y=\"181.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.40</text><text x=\"246.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">combat</text><text x=\"248.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">survival</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(0.345\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They add the branch values or count one path."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "combat",
+                  "note": "Two paths."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "31bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.345",
+                "0.450",
+                "0.900",
+                "0.255"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-adv-q31bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Given that a power-up is a combat power-up, find the probability that it is a major power-up",
+              "hint": "Divide the major combat path by all combat.",
+              "steps": [
+                {
+                  "explain": "Use conditional probability.",
+                  "work": "\\(\\dfrac{0.09}{0.345}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{6}{23}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They give the reverse condition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Given",
+                  "note": "Conditional probability."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "31bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{6}{23}\\)",
+                "\\(\\dfrac{3}{5}\\)",
+                "\\(\\dfrac{9}{100}\\)",
+                "\\(\\dfrac{17}{23}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },

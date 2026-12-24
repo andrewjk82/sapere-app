@@ -20069,6 +20069,100 @@
           },
           "answer": "\\(\\dfrac{d}{dx}e^{\\tan x}=\\sec^2x\\,e^{\\tan x}\\). Substituting the limits as the question intends gives \\(3\\left(1-e^{\\sqrt3}\\right)\\). Note: \\(\\tan x\\) is undefined at \\(x=\\dfrac{\\pi}{2}\\), inside the interval, so strictly this integral does not converge.",
           "manual": true
+        },
+        {
+          "id": "sydneyboys2022-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is a primitive of \\(xe^{x^2}\\)?",
+          "hint": "Differentiate the exponential and compare.",
+          "steps": [
+            {
+              "explain": "The derivative of the exponential brings down the derivative of the power.",
+              "work": "\\(\\dfrac{d}{dx}e^{x^2}=2xe^{x^2}\\)"
+            },
+            {
+              "explain": "We only need x times the exponential, so halve.",
+              "work": "\\(\\int xe^{x^2}dx=\\dfrac{1}{2}e^{x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Their derivatives do not give the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^{x^2}\\)",
+            "\\(xe^{x^2}\\)",
+            "\\(2e^{x^2}\\)",
+            "\\(\\dfrac{1}{2}e^{x^2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneyboys2022-adv-q36",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^1\\dfrac{3}{2^{2t}}\\,dt\\)",
+          "hint": "Write the power with base 4.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(3\\int_0^1 4^{-t}\\,dt\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(3\\left[-\\dfrac{4^{-t}}{\\ln4}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{3}{\\ln4}\\left(1-\\dfrac{1}{4}\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{9}{4\\ln4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They forget the logarithm or place it on top."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Base 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "36",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{9}{4\\ln4}\\)",
+            "\\(\\dfrac{9}{4}\\)",
+            "\\(\\dfrac{3}{4\\ln4}\\)",
+            "\\(\\dfrac{9\\ln4}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

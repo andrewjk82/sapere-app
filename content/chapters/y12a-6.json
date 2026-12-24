@@ -8431,6 +8431,49 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(f(x)=2+5\\cos\\left(3x+\\dfrac{\\pi}{6}\\right)\\), what is the range of \\(f\\)?",
+          "hint": "Cosine stays between −1 and 1.",
+          "steps": [
+            {
+              "explain": "The cosine part takes values from −1 to 1.",
+              "work": "\\(-5\\le5\\cos\\left(3x+\\dfrac{\\pi}{6}\\right)\\le5\\)"
+            },
+            {
+              "explain": "Add 2.",
+              "work": "\\(-3\\le y\\le7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They forget the shift or use the wrong amplitude."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Amplitude and vertical shift."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-5\\le y\\le5\\)",
+            "\\(-3\\le y\\le7\\)",
+            "\\(3\\le y\\le7\\)",
+            "\\(-1\\le y\\le5\\)"
+          ],
+          "answer": 1
         }
       ]
     },

@@ -24784,6 +24784,117 @@
             "origin": "teacher",
             "part": "b(iii)"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The parabola \\(y=ax^2+bx+c\\) has a vertex at (3, 1) and passes through (0, 0).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-adv-q18a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the other \\(x\\)-intercept.",
+              "hint": "A parabola is symmetric about its vertex.",
+              "steps": [
+                {
+                  "explain": "The axis of symmetry goes through the vertex.",
+                  "work": "\\(x=3\\)"
+                },
+                {
+                  "explain": "One intercept is 0, which is 3 left of the axis. The other is 3 right.",
+                  "work": "\\(x=6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the vertex or reflect the wrong way."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "other \\(x\\)-intercept",
+                  "note": "Use symmetry."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "(6, 0)",
+                "(3, 0)",
+                "(1, 0)",
+                "(−3, 0)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find \\(a\\), \\(b\\) and \\(c\\)",
+              "hint": "Write the parabola with its two intercepts, then use the vertex.",
+              "steps": [
+                {
+                  "explain": "Use the two intercepts.",
+                  "work": "\\(y=ax(x-6)\\)"
+                },
+                {
+                  "explain": "The vertex lies on the curve.",
+                  "work": "\\(1=a\\times3\\times(-3)\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(a=-\\dfrac{1}{9}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(y=-\\dfrac{1}{9}x^2+\\dfrac{2}{3}x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They have the wrong sign or do not reach the vertex height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Use the intercept form."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=-\\dfrac{1}{9},\\ b=\\dfrac{2}{3},\\ c=0\\)",
+                "\\(a=\\dfrac{1}{9},\\ b=-\\dfrac{2}{3},\\ c=0\\)",
+                "\\(a=-\\dfrac{1}{3},\\ b=2,\\ c=0\\)",
+                "\\(a=-1,\\ b=6,\\ c=0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -31264,6 +31375,148 @@
             "\\(-4\\le x\\le4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q29",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Relative to a suitable set of coordinate axes, the diagram shows the line \\(2x-y+5=0\\) intersecting the circle \\(x^2+y^2-6x-2y-30=0\\) at the points \\(P\\) and \\(Q\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 150\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"72\" cy=\"78\" r=\"43.9089968002003\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15.9\" y1=\"122.3\" x2=\"109.0\" y2=\"7.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"98.7\" y=\"37.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"30.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"34.0\" cy=\"100.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"85.7\" cy=\"36.3\" r=\"2.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "sydneyboys2022-adv-q29a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) If the coordinates of \\(P\\) are \\((-3,-1)\\), find the coordinates of \\(Q\\).",
+              "hint": "Solve the line and the circle together.",
+              "steps": [
+                {
+                  "explain": "Make y the subject.",
+                  "work": "\\(y=2x+5\\)"
+                },
+                {
+                  "explain": "Substitute into the circle.",
+                  "work": "\\(x^2+(2x+5)^2-6x-2(2x+5)-30=0\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(5x^2+10x-15=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(5(x+3)(x-1)=0\\)"
+                },
+                {
+                  "explain": "Take the other root.",
+                  "work": "\\(x=1,\\ y=7\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 150\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"72\" cy=\"78\" r=\"43.9089968002003\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"15.9\" y1=\"122.3\" x2=\"109.0\" y2=\"7.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"98.7\" y=\"37.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"30.0\" y=\"117.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"34.0\" cy=\"100.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"85.7\" cy=\"36.3\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"85.7\" cy=\"36.3\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"121.7\" y=\"52.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 7)</text><text x=\"78.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They swap the values or solve the wrong line."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "coordinates of \\(Q\\)",
+                  "note": "The other root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "options": [
+                "(1, 7)",
+                "(7, 1)",
+                "(2, 9)",
+                "(−1, 3)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-adv-q29b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) The diagram below shows the circle from (a) and a second congruent circle, which also passes through \\(P\\) and \\(Q\\). By considering the properties of rhombi, or otherwise, find the equation of the second circle.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"128.6238907247717\" cy=\"89.34864790049468\" r=\"57.46303159423457\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"71.37610927522829\" cy=\"52.65135209950532\" r=\"57.46303159423457\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"133.4\" x2=\"145.0\" y2=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"110.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"125.0\" cy=\"32.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"73.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>"
+              },
+              "hint": "The two centres and P and Q form a rhombus.",
+              "steps": [
+                {
+                  "explain": "Complete the square for the first circle.",
+                  "work": "\\((x-3)^2+(y-1)^2=40\\)"
+                },
+                {
+                  "explain": "Equal radii make a rhombus (yellow), so its diagonals bisect each other.",
+                  "work": "\\(M=\\left(\\dfrac{-3+1}{2},\\ \\dfrac{-1+7}{2}\\right)=(-1,\\ 3)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"75.0,110.0 128.6,89.3 125.0,32.0 71.4,52.7\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"128.6238907247717\" cy=\"89.34864790049468\" r=\"57.46303159423457\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"71.37610927522829\" cy=\"52.65135209950532\" r=\"57.46303159423457\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"133.4\" x2=\"145.0\" y2=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"110.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"125.0\" cy=\"32.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"73.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"128.6\" cy=\"89.3\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"71.4\" cy=\"52.7\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"132.6\" y=\"105.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 1)</text><text x=\"67.4\" y=\"43.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−5, 5)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "M is also midway between the centres.",
+                  "work": "\\(\\left(\\dfrac{3+x}{2},\\ \\dfrac{1+y}{2}\\right)=(-1,\\ 3)\\)"
+                },
+                {
+                  "explain": "Solve for the second centre.",
+                  "work": "\\((-5,\\ 5)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"75.0,110.0 128.6,89.3 125.0,32.0 71.4,52.7\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"128.6238907247717\" cy=\"89.34864790049468\" r=\"57.46303159423457\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"71.37610927522829\" cy=\"52.65135209950532\" r=\"57.46303159423457\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"133.4\" x2=\"145.0\" y2=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"75.0\" cy=\"110.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"125.0\" cy=\"32.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"73.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"128.6\" cy=\"89.3\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"71.4\" cy=\"52.7\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"132.6\" y=\"105.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 1)</text><text x=\"67.4\" y=\"43.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−5, 5)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Same radius.",
+                  "work": "\\((x+5)^2+(y-5)^2=40\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the midpoint as centre or swap signs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "congruent",
+                  "note": "Same radius."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x+5)^2+(y-5)^2=40\\)",
+                "\\((x-5)^2+(y+5)^2=40\\)",
+                "\\((x+5)^2+(y-5)^2=30\\)",
+                "\\((x+1)^2+(y-3)^2=40\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -33117,6 +33370,60 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q25",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "By drawing two appropriate graphs determine how many roots there are of the equation \\(e^x+2x-3=0\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"293.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,170.0 292.0,173.2 292.0,166.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"250.0\" x2=\"110.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,15.0 113.2,23.0 106.8,23.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"110.0\" y=\"11.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "Split the equation into an exponential and a line.",
+          "steps": [
+            {
+              "explain": "Rearrange.",
+              "work": "\\(e^x=3-2x\\)"
+            },
+            {
+              "explain": "Draw the exponential (red).",
+              "work": "\\(y=e^x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"293.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,170.0 292.0,173.2 292.0,166.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"250.0\" x2=\"110.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,15.0 113.2,23.0 106.8,23.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"110.0\" y=\"11.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"15.0,165.5 16.7,165.4 18.4,165.2 20.1,165.0 21.8,164.9 23.5,164.7 25.2,164.5 26.9,164.3 28.6,164.1 30.3,163.9 32.0,163.7 33.7,163.5 35.4,163.3 37.1,163.0 38.8,162.8 40.5,162.5 42.2,162.3 43.9,162.0 45.6,161.7 47.3,161.4 49.0,161.1 50.7,160.8 52.4,160.5 54.1,160.2 55.8,159.9 57.5,159.5 59.2,159.1 60.9,158.8 62.6,158.4 64.3,158.0 66.0,157.6 67.7,157.1 69.4,156.7 71.1,156.2 72.8,155.7 74.5,155.3 76.2,154.7 77.9,154.2 79.6,153.7 81.3,153.1 83.0,152.5 84.7,151.9 86.4,151.3 88.1,150.6 89.8,150.0 91.5,149.3 93.2,148.6 94.9,147.8 96.6,147.1 98.3,146.3 100.0,145.4 101.7,144.6 103.4,143.7 105.1,142.8 106.8,141.9 108.5,140.9 110.2,139.9 111.9,138.8 113.6,137.8 115.3,136.6 117.0,135.5 118.7,134.3 120.4,133.1 122.1,131.8 123.8,130.5 125.5,129.1 127.2,127.7 128.9,126.2 130.6,124.7 132.3,123.1 134.0,121.5 135.7,119.8 137.4,118.1 139.1,116.3 140.8,114.5 142.5,112.5 144.2,110.5 145.9,108.5 147.6,106.4 149.3,104.2 151.0,101.9 152.7,99.5 154.4,97.1 156.1,94.6 157.8,92.0 159.5,89.3 161.2,86.5 162.9,83.6 164.6,80.6 166.3,77.5 168.0,74.3 169.7,71.0 171.4,67.6 173.1,64.0 174.8,60.4 176.5,56.6 178.2,52.6 179.9,48.6 181.6,44.4 183.3,40.0 185.0,35.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"26.0\" x2=\"230.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"172.5\" y=\"44.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = eˣ</text><text x=\"225.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3 − 2x</text><circle cx=\"139.7\" cy=\"115.7\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"98.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"185.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text></svg>"
+              }
+            },
+            {
+              "explain": "Draw the line (blue).",
+              "work": "\\(y=3-2x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"293.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,170.0 292.0,173.2 292.0,166.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"250.0\" x2=\"110.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,15.0 113.2,23.0 106.8,23.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"110.0\" y=\"11.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"15.0,165.5 16.7,165.4 18.4,165.2 20.1,165.0 21.8,164.9 23.5,164.7 25.2,164.5 26.9,164.3 28.6,164.1 30.3,163.9 32.0,163.7 33.7,163.5 35.4,163.3 37.1,163.0 38.8,162.8 40.5,162.5 42.2,162.3 43.9,162.0 45.6,161.7 47.3,161.4 49.0,161.1 50.7,160.8 52.4,160.5 54.1,160.2 55.8,159.9 57.5,159.5 59.2,159.1 60.9,158.8 62.6,158.4 64.3,158.0 66.0,157.6 67.7,157.1 69.4,156.7 71.1,156.2 72.8,155.7 74.5,155.3 76.2,154.7 77.9,154.2 79.6,153.7 81.3,153.1 83.0,152.5 84.7,151.9 86.4,151.3 88.1,150.6 89.8,150.0 91.5,149.3 93.2,148.6 94.9,147.8 96.6,147.1 98.3,146.3 100.0,145.4 101.7,144.6 103.4,143.7 105.1,142.8 106.8,141.9 108.5,140.9 110.2,139.9 111.9,138.8 113.6,137.8 115.3,136.6 117.0,135.5 118.7,134.3 120.4,133.1 122.1,131.8 123.8,130.5 125.5,129.1 127.2,127.7 128.9,126.2 130.6,124.7 132.3,123.1 134.0,121.5 135.7,119.8 137.4,118.1 139.1,116.3 140.8,114.5 142.5,112.5 144.2,110.5 145.9,108.5 147.6,106.4 149.3,104.2 151.0,101.9 152.7,99.5 154.4,97.1 156.1,94.6 157.8,92.0 159.5,89.3 161.2,86.5 162.9,83.6 164.6,80.6 166.3,77.5 168.0,74.3 169.7,71.0 171.4,67.6 173.1,64.0 174.8,60.4 176.5,56.6 178.2,52.6 179.9,48.6 181.6,44.4 183.3,40.0 185.0,35.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"26.0\" x2=\"230.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"172.5\" y=\"44.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = eˣ</text><text x=\"225.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3 − 2x</text><circle cx=\"139.7\" cy=\"115.7\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"98.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"185.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text></svg>"
+              }
+            },
+            {
+              "explain": "They cross once (green).",
+              "work": "\\(\\text{one root}\\ \\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"293.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,170.0 292.0,173.2 292.0,166.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"250.0\" x2=\"110.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,15.0 113.2,23.0 106.8,23.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"110.0\" y=\"11.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"15.0,165.5 16.7,165.4 18.4,165.2 20.1,165.0 21.8,164.9 23.5,164.7 25.2,164.5 26.9,164.3 28.6,164.1 30.3,163.9 32.0,163.7 33.7,163.5 35.4,163.3 37.1,163.0 38.8,162.8 40.5,162.5 42.2,162.3 43.9,162.0 45.6,161.7 47.3,161.4 49.0,161.1 50.7,160.8 52.4,160.5 54.1,160.2 55.8,159.9 57.5,159.5 59.2,159.1 60.9,158.8 62.6,158.4 64.3,158.0 66.0,157.6 67.7,157.1 69.4,156.7 71.1,156.2 72.8,155.7 74.5,155.3 76.2,154.7 77.9,154.2 79.6,153.7 81.3,153.1 83.0,152.5 84.7,151.9 86.4,151.3 88.1,150.6 89.8,150.0 91.5,149.3 93.2,148.6 94.9,147.8 96.6,147.1 98.3,146.3 100.0,145.4 101.7,144.6 103.4,143.7 105.1,142.8 106.8,141.9 108.5,140.9 110.2,139.9 111.9,138.8 113.6,137.8 115.3,136.6 117.0,135.5 118.7,134.3 120.4,133.1 122.1,131.8 123.8,130.5 125.5,129.1 127.2,127.7 128.9,126.2 130.6,124.7 132.3,123.1 134.0,121.5 135.7,119.8 137.4,118.1 139.1,116.3 140.8,114.5 142.5,112.5 144.2,110.5 145.9,108.5 147.6,106.4 149.3,104.2 151.0,101.9 152.7,99.5 154.4,97.1 156.1,94.6 157.8,92.0 159.5,89.3 161.2,86.5 162.9,83.6 164.6,80.6 166.3,77.5 168.0,74.3 169.7,71.0 171.4,67.6 173.1,64.0 174.8,60.4 176.5,56.6 178.2,52.6 179.9,48.6 181.6,44.4 183.3,40.0 185.0,35.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"26.0\" x2=\"230.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"172.5\" y=\"44.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = eˣ</text><text x=\"225.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3 − 2x</text><circle cx=\"139.7\" cy=\"115.7\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"98.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"185.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two appropriate graphs",
+              "note": "One on each side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "answer": "Graphs \\(y=e^x\\) and \\(y=3-2x\\) cross once, so there is one root.",
+          "manual": true
         }
       ]
     },
@@ -36964,6 +37271,53 @@
             "number": "23",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The time taken for an orchard to be harvested varies inversely to the number of people picking fruit. If the orchard can be harvested by 35 people in 6 days, how many people would be needed to harvest the orchard in 5 days?",
+          "hint": "With inverse variation, people times days stays the same.",
+          "steps": [
+            {
+              "explain": "Multiply people by days to get the total work.",
+              "work": "\\(35\\times6=210\\)"
+            },
+            {
+              "explain": "For 5 days, the same work must be shared.",
+              "work": "\\(n\\times5=210\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=42\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not keep the product constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "inversely",
+              "note": "Product is constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "42",
+            "45",
+            "48",
+            "51"
+          ],
+          "answer": 0
         }
       ]
     }

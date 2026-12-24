@@ -11255,6 +11255,164 @@
             "\\(\\dfrac{4}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(2^x=\\dfrac{1}{16}\\).",
+          "hint": "Write the right side as a power of 2.",
+          "steps": [
+            {
+              "explain": "Write 16 as a power of 2.",
+              "work": "\\(\\dfrac{1}{16}=2^{-4}\\)"
+            },
+            {
+              "explain": "Equate the powers.",
+              "work": "\\(x=-4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose the negative sign or take a reciprocal of the power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Same base."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-4\\)",
+            "\\(x=4\\)",
+            "\\(x=\\dfrac{1}{4}\\)",
+            "\\(x=-\\dfrac{1}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q32",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Astronomers classify the brightness of stars according to a scale of magnitudes. The difference in magnitude between two stars is defined by the formula \\(m_1-m_2=2.5\\log_{10}\\left(\\dfrac{b_2}{b_1}\\right)\\), where \\(m_1\\) and \\(m_2\\) are the magnitudes of the two stars, and \\(b_1\\) and \\(b_2\\) are the corresponding apparent brightnesses measured in watts per metre squared. The magnitude of a star is a unitless measure, and its value can be positive or negative. The star Sirius has a magnitude of \\(-1.4\\) and an apparent brightness of \\(1.04\\times10^{-7}\\) W/m².",
+          "parts": [
+            {
+              "id": "sydneyboys2022-adv-q32a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) The star Acrux has an apparent brightness of \\(1.42\\times10^{-8}\\) W/m². Calculate the magnitude of Acrux, correct to two decimal places.",
+              "hint": "Put Acrux as star 1 and Sirius as star 2.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(m_1-(-1.4)=2.5\\log_{10}\\dfrac{1.04\\times10^{-7}}{1.42\\times10^{-8}}\\)"
+                },
+                {
+                  "explain": "Evaluate the right side.",
+                  "work": "\\(m_1+1.4\\approx2.16\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(m_1\\approx0.76\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They swap the stars or forget the Sirius magnitude."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "magnitude of Acrux",
+                  "note": "Label the stars."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.76",
+                "−3.56",
+                "2.16",
+                "−0.76"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-adv-q32b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) The Sun has a magnitude of \\(-26.7\\). Calculate the apparent brightness of the Sun, correct to three significant figures.",
+              "hint": "Solve for the brightness using the power of 10.",
+              "steps": [
+                {
+                  "explain": "Substitute, with the Sun as star 1.",
+                  "work": "\\(-26.7+1.4=2.5\\log_{10}\\dfrac{1.04\\times10^{-7}}{b_1}\\)"
+                },
+                {
+                  "explain": "Divide by 2.5.",
+                  "work": "\\(\\log_{10}\\dfrac{1.04\\times10^{-7}}{b_1}=-10.12\\)"
+                },
+                {
+                  "explain": "Write as a power.",
+                  "work": "\\(b_1=1.04\\times10^{-7}\\times10^{10.12}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(b_1\\approx1370\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the wrong sign on the power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "three significant figures",
+                  "note": "Round last."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1370 W/m²",
+                "137 W/m²",
+                "\\(7.89\\times10^{-18}\\) W/m²",
+                "2.63 W/m²"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          }
         }
       ]
     },

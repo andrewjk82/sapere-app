@@ -6641,6 +6641,49 @@
             "50070"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A sequence is defined by the recurrence relation \\(u_{n+1}=0.3u_n+6\\) with \\(u_{10}=10\\). What is the value of \\(u_{12}\\)?",
+          "hint": "Apply the rule twice.",
+          "steps": [
+            {
+              "explain": "Find the eleventh term.",
+              "work": "\\(u_{11}=0.3\\times10+6=9\\)"
+            },
+            {
+              "explain": "Find the twelfth term.",
+              "work": "\\(u_{12}=0.3\\times9+6=8.7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They apply the rule once or the wrong number of times."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "recurrence relation",
+              "note": "One term at a time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "6.6",
+            "7.8",
+            "8.7",
+            "9.6"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -36005,6 +36048,57 @@
             "number": "18",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate the sum of the arithmetic series \\(32+36+40+\\ldots+144\\).",
+          "hint": "Find the number of terms first.",
+          "steps": [
+            {
+              "explain": "First term and difference.",
+              "work": "\\(a=32,\\ d=4\\)"
+            },
+            {
+              "explain": "Use the last term.",
+              "work": "\\(144=32+4(n-1)\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=29\\)"
+            },
+            {
+              "explain": "Use the sum formula.",
+              "work": "\\(S=\\dfrac{29}{2}(32+144)=2552\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They use 28 or 30 terms or forget to halve."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "arithmetic series",
+              "note": "Count the terms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "2552",
+            "2464",
+            "2640",
+            "5104"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -45160,6 +45254,53 @@
             "school": "Ravenswood",
             "number": "14"
           }
+        },
+        {
+          "id": "sydneyboys2022-adv-q35",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The spiral below is formed by connecting semi-circles of increasing radii. The lengths of each spiral form a geometric sequence, with the length of the first and second spirals being \\(\\dfrac{\\pi}{2}\\) cm and \\(\\pi\\) cm respectively. Show that the sum of the first \\(n\\) spirals is \\(\\dfrac{\\pi(2^n-1)}{2}\\) cm, where \\(n\\in\\mathbb{Z}^+\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"110.0\" x2=\"328.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"335.0,110.0 327.0,113.2 327.0,106.8\" fill=\"#1e293b\"/><line x1=\"26.0\" y1=\"107.0\" x2=\"26.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"35.0\" y1=\"107.0\" x2=\"35.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"107.0\" x2=\"44.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"53.0\" y1=\"107.0\" x2=\"53.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"107.0\" x2=\"62.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"107.0\" x2=\"71.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"107.0\" x2=\"80.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"89.0\" y1=\"107.0\" x2=\"89.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"107.0\" x2=\"98.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"107.0\" y1=\"107.0\" x2=\"107.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"107.0\" x2=\"116.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"107.0\" x2=\"125.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"107.0\" x2=\"134.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"143.0\" y1=\"107.0\" x2=\"143.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"107.0\" x2=\"152.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"161.0\" y1=\"107.0\" x2=\"161.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"107.0\" x2=\"170.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"179.0\" y1=\"107.0\" x2=\"179.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"107.0\" x2=\"188.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"107.0\" x2=\"197.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"107.0\" x2=\"206.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"107.0\" x2=\"215.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"107.0\" x2=\"224.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"233.0\" y1=\"107.0\" x2=\"233.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"242.0\" y1=\"107.0\" x2=\"242.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"107.0\" x2=\"251.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"107.0\" x2=\"260.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.0\" y1=\"107.0\" x2=\"269.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"107.0\" x2=\"278.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"287.0\" y1=\"107.0\" x2=\"287.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"107.0\" x2=\"296.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"107.0\" x2=\"305.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"314.0\" y1=\"107.0\" x2=\"314.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><polyline points=\"170.0,110.0 170.0,110.4 170.1,110.7 170.1,111.1 170.2,111.4 170.3,111.7 170.5,112.0 170.7,112.4 170.9,112.6 171.1,112.9 171.3,113.2 171.6,113.4 171.9,113.6 172.1,113.8 172.5,114.0 172.8,114.2 173.1,114.3 173.4,114.4 173.8,114.4 174.1,114.5 174.5,114.5 174.9,114.5 175.2,114.4 175.6,114.4 175.9,114.3 176.2,114.2 176.5,114.0 176.9,113.8 177.1,113.6 177.4,113.4 177.7,113.2 177.9,112.9 178.1,112.6 178.3,112.4 178.5,112.0 178.7,111.7 178.8,111.4 178.9,111.1 178.9,110.7 179.0,110.4 179.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"179.0,110.0 179.0,109.3 178.9,108.6 178.8,107.9 178.6,107.2 178.3,106.6 178.0,105.9 177.7,105.3 177.3,104.7 176.8,104.2 176.4,103.6 175.8,103.2 175.3,102.7 174.7,102.3 174.1,102.0 173.4,101.7 172.8,101.4 172.1,101.2 171.4,101.1 170.7,101.0 170.0,101.0 169.3,101.0 168.6,101.1 167.9,101.2 167.2,101.4 166.6,101.7 165.9,102.0 165.3,102.3 164.7,102.7 164.2,103.2 163.6,103.6 163.2,104.2 162.7,104.7 162.3,105.3 162.0,105.9 161.7,106.6 161.4,107.2 161.2,107.9 161.1,108.6 161.0,109.3 161.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"161.0,110.0 161.1,111.4 161.2,112.8 161.5,114.2 161.9,115.6 162.4,116.9 163.0,118.2 163.7,119.4 164.4,120.6 165.3,121.7 166.3,122.7 167.3,123.7 168.4,124.6 169.6,125.3 170.8,126.0 172.1,126.6 173.4,127.1 174.8,127.5 176.2,127.8 177.6,127.9 179.0,128.0 180.4,127.9 181.8,127.8 183.2,127.5 184.6,127.1 185.9,126.6 187.2,126.0 188.4,125.3 189.6,124.6 190.7,123.7 191.7,122.7 192.7,121.7 193.6,120.6 194.3,119.4 195.0,118.2 195.6,116.9 196.1,115.6 196.5,114.2 196.8,112.8 196.9,111.4 197.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"197.0,110.0 196.9,107.2 196.6,104.4 196.0,101.6 195.2,98.9 194.3,96.2 193.1,93.7 191.7,91.2 190.1,88.8 188.4,86.6 186.5,84.5 184.4,82.6 182.2,80.9 179.8,79.3 177.3,77.9 174.8,76.7 172.1,75.8 169.4,75.0 166.6,74.4 163.8,74.1 161.0,74.0 158.2,74.1 155.4,74.4 152.6,75.0 149.9,75.8 147.2,76.7 144.7,77.9 142.2,79.3 139.8,80.9 137.6,82.6 135.5,84.5 133.6,86.6 131.9,88.8 130.3,91.2 128.9,93.7 127.7,96.2 126.8,98.9 126.0,101.6 125.4,104.4 125.1,107.2 125.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"125.0,110.0 125.2,104.4 125.9,98.7 127.0,93.2 128.5,87.8 130.5,82.4 132.8,77.3 135.6,72.4 138.8,67.7 142.3,63.2 146.1,59.1 150.2,55.3 154.7,51.8 159.4,48.6 164.3,45.8 169.4,43.5 174.8,41.5 180.2,40.0 185.7,38.9 191.4,38.2 197.0,38.0 202.6,38.2 208.3,38.9 213.8,40.0 219.2,41.5 224.6,43.5 229.7,45.8 234.6,48.6 239.3,51.8 243.8,55.3 247.9,59.1 251.7,63.2 255.2,67.7 258.4,72.4 261.2,77.3 263.5,82.4 265.5,87.8 267.0,93.2 268.1,98.7 268.8,104.4 269.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"269.0,110.0 269.0,113.2 268.9,116.4 268.8,119.5 268.6,122.7 268.4,125.8 268.2,128.9 267.9,132.0 267.5,135.0 267.1,138.0 266.7,141.0 266.2,143.9 265.7,146.8 265.2,149.6 264.6,152.3 263.9,155.0 263.3,157.6 262.6,160.1 261.8,162.6 261.0,165.0 260.2,167.3 259.4,169.5 258.5,171.6 257.6,173.6 256.6,175.5 255.7,177.3 254.7,179.1 253.7,180.7 252.6,182.2 251.6,183.6 250.5,184.8 249.4,186.0 248.3,187.0 247.1,188.0 246.0,188.8 244.9,189.4 243.7,190.0 242.5,190.4 241.4,190.8 240.2,190.9 239.0,191.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"242.5\" y1=\"190.4\" x2=\"246.1\" y2=\"189.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"239.0,191.0 247.3,186.0 248.5,193.1\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "Find the first term and ratio.",
+          "steps": [
+            {
+              "explain": "First term and ratio.",
+              "work": "\\(a=\\dfrac{\\pi}{2},\\ r=\\pi\\div\\dfrac{\\pi}{2}=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"110.0\" x2=\"328.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"335.0,110.0 327.0,113.2 327.0,106.8\" fill=\"#1e293b\"/><line x1=\"26.0\" y1=\"107.0\" x2=\"26.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"35.0\" y1=\"107.0\" x2=\"35.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"107.0\" x2=\"44.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"53.0\" y1=\"107.0\" x2=\"53.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"107.0\" x2=\"62.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"107.0\" x2=\"71.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"107.0\" x2=\"80.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"89.0\" y1=\"107.0\" x2=\"89.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"107.0\" x2=\"98.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"107.0\" y1=\"107.0\" x2=\"107.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"107.0\" x2=\"116.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"107.0\" x2=\"125.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"107.0\" x2=\"134.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"143.0\" y1=\"107.0\" x2=\"143.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"107.0\" x2=\"152.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"161.0\" y1=\"107.0\" x2=\"161.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"107.0\" x2=\"170.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"179.0\" y1=\"107.0\" x2=\"179.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"107.0\" x2=\"188.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"107.0\" x2=\"197.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"107.0\" x2=\"206.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"107.0\" x2=\"215.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"107.0\" x2=\"224.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"233.0\" y1=\"107.0\" x2=\"233.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"242.0\" y1=\"107.0\" x2=\"242.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"107.0\" x2=\"251.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"107.0\" x2=\"260.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.0\" y1=\"107.0\" x2=\"269.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"107.0\" x2=\"278.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"287.0\" y1=\"107.0\" x2=\"287.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"107.0\" x2=\"296.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"107.0\" x2=\"305.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"314.0\" y1=\"107.0\" x2=\"314.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><polyline points=\"170.0,110.0 170.0,110.4 170.1,110.7 170.1,111.1 170.2,111.4 170.3,111.7 170.5,112.0 170.7,112.4 170.9,112.6 171.1,112.9 171.3,113.2 171.6,113.4 171.9,113.6 172.1,113.8 172.5,114.0 172.8,114.2 173.1,114.3 173.4,114.4 173.8,114.4 174.1,114.5 174.5,114.5 174.9,114.5 175.2,114.4 175.6,114.4 175.9,114.3 176.2,114.2 176.5,114.0 176.9,113.8 177.1,113.6 177.4,113.4 177.7,113.2 177.9,112.9 178.1,112.6 178.3,112.4 178.5,112.0 178.7,111.7 178.8,111.4 178.9,111.1 178.9,110.7 179.0,110.4 179.0,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"179.0,110.0 179.0,109.3 178.9,108.6 178.8,107.9 178.6,107.2 178.3,106.6 178.0,105.9 177.7,105.3 177.3,104.7 176.8,104.2 176.4,103.6 175.8,103.2 175.3,102.7 174.7,102.3 174.1,102.0 173.4,101.7 172.8,101.4 172.1,101.2 171.4,101.1 170.7,101.0 170.0,101.0 169.3,101.0 168.6,101.1 167.9,101.2 167.2,101.4 166.6,101.7 165.9,102.0 165.3,102.3 164.7,102.7 164.2,103.2 163.6,103.6 163.2,104.2 162.7,104.7 162.3,105.3 162.0,105.9 161.7,106.6 161.4,107.2 161.2,107.9 161.1,108.6 161.0,109.3 161.0,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"161.0,110.0 161.1,111.4 161.2,112.8 161.5,114.2 161.9,115.6 162.4,116.9 163.0,118.2 163.7,119.4 164.4,120.6 165.3,121.7 166.3,122.7 167.3,123.7 168.4,124.6 169.6,125.3 170.8,126.0 172.1,126.6 173.4,127.1 174.8,127.5 176.2,127.8 177.6,127.9 179.0,128.0 180.4,127.9 181.8,127.8 183.2,127.5 184.6,127.1 185.9,126.6 187.2,126.0 188.4,125.3 189.6,124.6 190.7,123.7 191.7,122.7 192.7,121.7 193.6,120.6 194.3,119.4 195.0,118.2 195.6,116.9 196.1,115.6 196.5,114.2 196.8,112.8 196.9,111.4 197.0,110.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"197.0,110.0 196.9,107.2 196.6,104.4 196.0,101.6 195.2,98.9 194.3,96.2 193.1,93.7 191.7,91.2 190.1,88.8 188.4,86.6 186.5,84.5 184.4,82.6 182.2,80.9 179.8,79.3 177.3,77.9 174.8,76.7 172.1,75.8 169.4,75.0 166.6,74.4 163.8,74.1 161.0,74.0 158.2,74.1 155.4,74.4 152.6,75.0 149.9,75.8 147.2,76.7 144.7,77.9 142.2,79.3 139.8,80.9 137.6,82.6 135.5,84.5 133.6,86.6 131.9,88.8 130.3,91.2 128.9,93.7 127.7,96.2 126.8,98.9 126.0,101.6 125.4,104.4 125.1,107.2 125.0,110.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"125.0,110.0 125.2,104.4 125.9,98.7 127.0,93.2 128.5,87.8 130.5,82.4 132.8,77.3 135.6,72.4 138.8,67.7 142.3,63.2 146.1,59.1 150.2,55.3 154.7,51.8 159.4,48.6 164.3,45.8 169.4,43.5 174.8,41.5 180.2,40.0 185.7,38.9 191.4,38.2 197.0,38.0 202.6,38.2 208.3,38.9 213.8,40.0 219.2,41.5 224.6,43.5 229.7,45.8 234.6,48.6 239.3,51.8 243.8,55.3 247.9,59.1 251.7,63.2 255.2,67.7 258.4,72.4 261.2,77.3 263.5,82.4 265.5,87.8 267.0,93.2 268.1,98.7 268.8,104.4 269.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"269.0,110.0 269.0,113.2 268.9,116.4 268.8,119.5 268.6,122.7 268.4,125.8 268.2,128.9 267.9,132.0 267.5,135.0 267.1,138.0 266.7,141.0 266.2,143.9 265.7,146.8 265.2,149.6 264.6,152.3 263.9,155.0 263.3,157.6 262.6,160.1 261.8,162.6 261.0,165.0 260.2,167.3 259.4,169.5 258.5,171.6 257.6,173.6 256.6,175.5 255.7,177.3 254.7,179.1 253.7,180.7 252.6,182.2 251.6,183.6 250.5,184.8 249.4,186.0 248.3,187.0 247.1,188.0 246.0,188.8 244.9,189.4 243.7,190.0 242.5,190.4 241.4,190.8 240.2,190.9 239.0,191.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"242.5\" y1=\"190.4\" x2=\"246.1\" y2=\"189.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"239.0,191.0 247.3,186.0 248.5,193.1\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Sum formula for a geometric series.",
+              "work": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"110.0\" x2=\"328.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"335.0,110.0 327.0,113.2 327.0,106.8\" fill=\"#1e293b\"/><line x1=\"26.0\" y1=\"107.0\" x2=\"26.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"35.0\" y1=\"107.0\" x2=\"35.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"107.0\" x2=\"44.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"53.0\" y1=\"107.0\" x2=\"53.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"107.0\" x2=\"62.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"107.0\" x2=\"71.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"107.0\" x2=\"80.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"89.0\" y1=\"107.0\" x2=\"89.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"107.0\" x2=\"98.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"107.0\" y1=\"107.0\" x2=\"107.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"107.0\" x2=\"116.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"107.0\" x2=\"125.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"107.0\" x2=\"134.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"143.0\" y1=\"107.0\" x2=\"143.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"107.0\" x2=\"152.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"161.0\" y1=\"107.0\" x2=\"161.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"107.0\" x2=\"170.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"179.0\" y1=\"107.0\" x2=\"179.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"107.0\" x2=\"188.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"107.0\" x2=\"197.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"107.0\" x2=\"206.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"107.0\" x2=\"215.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"224.0\" y1=\"107.0\" x2=\"224.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"233.0\" y1=\"107.0\" x2=\"233.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"242.0\" y1=\"107.0\" x2=\"242.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"107.0\" x2=\"251.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"107.0\" x2=\"260.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"269.0\" y1=\"107.0\" x2=\"269.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"107.0\" x2=\"278.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"287.0\" y1=\"107.0\" x2=\"287.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"296.0\" y1=\"107.0\" x2=\"296.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"107.0\" x2=\"305.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"314.0\" y1=\"107.0\" x2=\"314.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><polyline points=\"170.0,110.0 170.0,110.4 170.1,110.7 170.1,111.1 170.2,111.4 170.3,111.7 170.5,112.0 170.7,112.4 170.9,112.6 171.1,112.9 171.3,113.2 171.6,113.4 171.9,113.6 172.1,113.8 172.5,114.0 172.8,114.2 173.1,114.3 173.4,114.4 173.8,114.4 174.1,114.5 174.5,114.5 174.9,114.5 175.2,114.4 175.6,114.4 175.9,114.3 176.2,114.2 176.5,114.0 176.9,113.8 177.1,113.6 177.4,113.4 177.7,113.2 177.9,112.9 178.1,112.6 178.3,112.4 178.5,112.0 178.7,111.7 178.8,111.4 178.9,111.1 178.9,110.7 179.0,110.4 179.0,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"179.0,110.0 179.0,109.3 178.9,108.6 178.8,107.9 178.6,107.2 178.3,106.6 178.0,105.9 177.7,105.3 177.3,104.7 176.8,104.2 176.4,103.6 175.8,103.2 175.3,102.7 174.7,102.3 174.1,102.0 173.4,101.7 172.8,101.4 172.1,101.2 171.4,101.1 170.7,101.0 170.0,101.0 169.3,101.0 168.6,101.1 167.9,101.2 167.2,101.4 166.6,101.7 165.9,102.0 165.3,102.3 164.7,102.7 164.2,103.2 163.6,103.6 163.2,104.2 162.7,104.7 162.3,105.3 162.0,105.9 161.7,106.6 161.4,107.2 161.2,107.9 161.1,108.6 161.0,109.3 161.0,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"161.0,110.0 161.1,111.4 161.2,112.8 161.5,114.2 161.9,115.6 162.4,116.9 163.0,118.2 163.7,119.4 164.4,120.6 165.3,121.7 166.3,122.7 167.3,123.7 168.4,124.6 169.6,125.3 170.8,126.0 172.1,126.6 173.4,127.1 174.8,127.5 176.2,127.8 177.6,127.9 179.0,128.0 180.4,127.9 181.8,127.8 183.2,127.5 184.6,127.1 185.9,126.6 187.2,126.0 188.4,125.3 189.6,124.6 190.7,123.7 191.7,122.7 192.7,121.7 193.6,120.6 194.3,119.4 195.0,118.2 195.6,116.9 196.1,115.6 196.5,114.2 196.8,112.8 196.9,111.4 197.0,110.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"197.0,110.0 196.9,107.2 196.6,104.4 196.0,101.6 195.2,98.9 194.3,96.2 193.1,93.7 191.7,91.2 190.1,88.8 188.4,86.6 186.5,84.5 184.4,82.6 182.2,80.9 179.8,79.3 177.3,77.9 174.8,76.7 172.1,75.8 169.4,75.0 166.6,74.4 163.8,74.1 161.0,74.0 158.2,74.1 155.4,74.4 152.6,75.0 149.9,75.8 147.2,76.7 144.7,77.9 142.2,79.3 139.8,80.9 137.6,82.6 135.5,84.5 133.6,86.6 131.9,88.8 130.3,91.2 128.9,93.7 127.7,96.2 126.8,98.9 126.0,101.6 125.4,104.4 125.1,107.2 125.0,110.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"125.0,110.0 125.2,104.4 125.9,98.7 127.0,93.2 128.5,87.8 130.5,82.4 132.8,77.3 135.6,72.4 138.8,67.7 142.3,63.2 146.1,59.1 150.2,55.3 154.7,51.8 159.4,48.6 164.3,45.8 169.4,43.5 174.8,41.5 180.2,40.0 185.7,38.9 191.4,38.2 197.0,38.0 202.6,38.2 208.3,38.9 213.8,40.0 219.2,41.5 224.6,43.5 229.7,45.8 234.6,48.6 239.3,51.8 243.8,55.3 247.9,59.1 251.7,63.2 255.2,67.7 258.4,72.4 261.2,77.3 263.5,82.4 265.5,87.8 267.0,93.2 268.1,98.7 268.8,104.4 269.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"269.0,110.0 269.0,113.2 268.9,116.4 268.8,119.5 268.6,122.7 268.4,125.8 268.2,128.9 267.9,132.0 267.5,135.0 267.1,138.0 266.7,141.0 266.2,143.9 265.7,146.8 265.2,149.6 264.6,152.3 263.9,155.0 263.3,157.6 262.6,160.1 261.8,162.6 261.0,165.0 260.2,167.3 259.4,169.5 258.5,171.6 257.6,173.6 256.6,175.5 255.7,177.3 254.7,179.1 253.7,180.7 252.6,182.2 251.6,183.6 250.5,184.8 249.4,186.0 248.3,187.0 247.1,188.0 246.0,188.8 244.9,189.4 243.7,190.0 242.5,190.4 241.4,190.8 240.2,190.9 239.0,191.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"242.5\" y1=\"190.4\" x2=\"246.1\" y2=\"189.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"239.0,191.0 247.3,186.0 248.5,193.1\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(S_n=\\dfrac{\\pi(2^n-1)}{2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Geometric series."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "35",
+            "origin": "teacher"
+          },
+          "answer": "\\(a=\\dfrac{\\pi}{2}\\), \\(r=2\\), so \\(S_n=\\dfrac{\\pi}{2}\\cdot\\dfrac{2^n-1}{2-1}\\).",
+          "manual": true
         }
       ]
     },

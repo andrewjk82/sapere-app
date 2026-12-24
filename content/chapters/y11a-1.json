@@ -18168,6 +18168,53 @@
             "\\((2x-w-y)^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise \\(x^3+27\\).",
+          "hint": "It is a sum of two cubes.",
+          "steps": [
+            {
+              "explain": "Write 27 as a cube.",
+              "work": "\\(x^3+3^3\\)"
+            },
+            {
+              "explain": "Use the sum of cubes rule.",
+              "work": "\\(a^3+b^3=(a+b)(a^2-ab+b^2)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\((x+3)(x^2-3x+9)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They have a wrong sign or cube the whole bracket."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Sum of cubes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((x+3)(x^2-3x+9)\\)",
+            "\\((x+3)(x^2+3x+9)\\)",
+            "\\((x-3)(x^2+3x+9)\\)",
+            "\\((x+3)^3\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -23019,6 +23066,53 @@
             "\\(\\dfrac{x-5}{x-25}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sydneyboys2022-adv-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\dfrac{x}{2}-\\dfrac{x-1}{3}\\).",
+          "hint": "Use the common denominator 6 and keep the bracket.",
+          "steps": [
+            {
+              "explain": "Make both denominators 6.",
+              "work": "\\(\\dfrac{3x}{6}-\\dfrac{2(x-1)}{6}\\)"
+            },
+            {
+              "explain": "Expand, watching the minus sign.",
+              "work": "\\(\\dfrac{3x-2x+2}{6}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{x+2}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose the sign when expanding or add instead of subtracting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Watch the minus sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x+2}{6}\\)",
+            "\\(\\dfrac{x-2}{6}\\)",
+            "\\(x-1\\)",
+            "\\(\\dfrac{5x-2}{6}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
