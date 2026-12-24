@@ -13948,6 +13948,104 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Mr P is creating a website. Every weekend, apart from the first, he adds the same number of pages to his website. After four weekends he has added 25 pages and after eleven weekends he has added 74 pages.",
+          "parts": [
+            {
+              "id": "penrith2022-adv-q27a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the total number amount of pages, \\(P\\), added after the \\(n\\)th weekend can be modelled by the recurrence relation \\(P_n=P_{n-1}+7\\), where \\(n=2,3,4\\ldots\\)",
+              "hint": "Compare the two totals.",
+              "steps": [
+                {
+                  "explain": "Extra pages between weekend four and eleven.",
+                  "work": "\\(74-25=49\\)"
+                },
+                {
+                  "explain": "Over seven weekends.",
+                  "work": "\\(\\dfrac{49}{7}=7\\)"
+                },
+                {
+                  "explain": "So each total is the previous plus seven.",
+                  "work": "\\(P_n=P_{n-1}+7\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Find the difference."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "answer": "Seven weekends add \\(74-25=49\\) pages, so 7 per weekend.",
+              "manual": true
+            },
+            {
+              "id": "penrith2022-adv-q27b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Given that on the first weekend he only added 4 pages, use the recurrence relation to find the total number of pages Mr P has added after the third weekend.",
+              "hint": "Apply the rule twice.",
+              "steps": [
+                {
+                  "explain": "Second weekend.",
+                  "work": "\\(P_2=4+7=11\\)"
+                },
+                {
+                  "explain": "Third weekend.",
+                  "work": "\\(P_3=11+7=18\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "25 is after four weekends."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "third weekend",
+                  "note": "Apply twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "18",
+                "11",
+                "25",
+                "21"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -35236,6 +35334,57 @@
             "6000"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-adv-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Ms A and Mrs N are employed as doctors. They both start on the same annual salary. However, Ms A negotiated an annual salary increase of \\(\\$5\\,000\\), while Mrs N negotiated an annual salary increase of 7%. Find their starting annual salary given that after 16 years they have both made the same amount of money in total.",
+          "hint": "One salary is arithmetic, the other geometric.",
+          "steps": [
+            {
+              "explain": "Total with a fixed increase.",
+              "work": "\\(S=\\dfrac{16}{2}(2a+15\\times5000)=16a+600000\\)"
+            },
+            {
+              "explain": "Total with a percentage increase.",
+              "work": "\\(S=\\dfrac{a(1.07^{16}-1)}{0.07}\\approx27.888a\\)"
+            },
+            {
+              "explain": "Set equal.",
+              "work": "\\(16a+600000=27.888a\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=\\dfrac{600000}{11.888}\\approx50470.84\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong number of terms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in total",
+              "note": "Sum the series."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\$50\\,470\\).84",
+            "\\(\\$45\\,000\\).00",
+            "\\(\\$53\\,763\\).44",
+            "\\(\\$37\\,500\\).00"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -51912,6 +52061,53 @@
             "\\(\\cos x\\)",
             "\\(\\text{cosec}\\,x\\)",
             "\\(\\tan x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2022-adv-q15",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the limiting sum of the following geometric series? \\(-324+108-36+12\\ldots\\)",
+          "hint": "Find the common ratio first.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(r=\\dfrac{108}{-324}=-\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Limiting sum.",
+              "work": "\\(\\dfrac{a}{1-r}=\\dfrac{-324}{\\dfrac{4}{3}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(-243\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong sign of the ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(\\dfrac{a}{1-r}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "−243",
+            "−486",
+            "243",
+            "−162"
           ],
           "answer": 0
         }

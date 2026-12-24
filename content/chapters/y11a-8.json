@@ -10945,6 +10945,61 @@
             "\\(x=e\\) or \\(x=e^{-3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-adv-q16",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve \\(2\\log_2x-\\log_2(x+6)=3\\).",
+          "hint": "Combine the logs, then change to index form.",
+          "steps": [
+            {
+              "explain": "Power law and subtraction law.",
+              "work": "\\(\\log_2\\dfrac{x^2}{x+6}=3\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(\\dfrac{x^2}{x+6}=8\\)"
+            },
+            {
+              "explain": "Quadratic.",
+              "work": "\\(x^2-8x-48=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-12)(x+4)=0\\)"
+            },
+            {
+              "explain": "A log needs a positive argument.",
+              "work": "\\(x=12\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Negative four is not allowed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=12\\)",
+            "\\(x=12\\) or \\(x=-4\\)",
+            "\\(x=4\\)",
+            "\\(x=6\\)"
+          ],
+          "answer": 0
         }
       ]
     },

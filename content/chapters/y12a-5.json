@@ -21446,6 +21446,112 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Use the logarithm result in the parts below.",
+          "parts": [
+            {
+              "id": "penrith2022-adv-q30a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the derivative of \\(2x\\log_5x\\) is \\(2\\log_5x+\\dfrac{2x}{x\\ln5}\\)",
+              "hint": "Use the product rule.",
+              "steps": [
+                {
+                  "explain": "Product rule.",
+                  "work": "\\(2\\log_5x+2x\\cdot\\dfrac{d}{dx}\\log_5x\\)"
+                },
+                {
+                  "explain": "Derivative of the log.",
+                  "work": "\\(\\dfrac{1}{x\\ln5}\\)"
+                },
+                {
+                  "explain": "Result.",
+                  "work": "\\(2\\log_5x+\\dfrac{2x}{x\\ln5}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "answer": "Product rule with \\(\\dfrac{d}{dx}\\log_5x=\\dfrac{1}{x\\ln5}\\).",
+              "manual": true
+            },
+            {
+              "id": "penrith2022-adv-q30b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Hence, find \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\log_5x+\\dfrac{1}{\\ln5}\\,dx\\).",
+              "hint": "The integrand is half of the derivative in (a).",
+              "steps": [
+                {
+                  "explain": "Half of part (a).",
+                  "work": "\\(\\dfrac{d}{dx}(x\\log_5x)=\\log_5x+\\dfrac{1}{\\ln5}\\)"
+                },
+                {
+                  "explain": "So the primitive is.",
+                  "work": "\\(x\\log_5x\\)"
+                },
+                {
+                  "explain": "At the lower end the value tends to zero.",
+                  "work": "\\(x\\log_5x\\to0\\ \\text{as}\\ x\\to0\\)"
+                },
+                {
+                  "explain": "Upper end.",
+                  "work": "\\(\\dfrac{\\pi}{2}\\log_5\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second forgets the half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{2}\\log_5\\dfrac{\\pi}{2}\\)",
+                "\\(\\pi\\log_5\\dfrac{\\pi}{2}\\)",
+                "\\(\\dfrac{\\pi}{2}\\ln\\dfrac{\\pi}{2}\\)",
+                "\\(\\log_5\\dfrac{\\pi}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -17376,6 +17376,152 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q32",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "If Mr F wakes up late, the probability that he exercises is \\(\\dfrac{1}{3}\\) , and if he wakes up on time the probability that he exercises is \\(\\dfrac{4}{5}\\).",
+          "parts": [
+            {
+              "id": "penrith2022-adv-q32a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) In a particular week, Mr F wakes up on time on Thursday morning and late on Friday morning. Find the probability that Mr F exercised on at least one of these days.",
+              "hint": "Use the chance of no exercise at all.",
+              "steps": [
+                {
+                  "explain": "Misses on both days.",
+                  "work": "\\(\\dfrac{1}{5}\\times\\dfrac{2}{3}=\\dfrac{2}{15}\\)"
+                },
+                {
+                  "explain": "Complement.",
+                  "work": "\\(1-\\dfrac{2}{15}=\\dfrac{13}{15}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Four fifteenths is both days."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{13}{15}\\)",
+                "\\(\\dfrac{4}{15}\\)",
+                "\\(\\dfrac{17}{15}\\)",
+                "\\(\\dfrac{2}{15}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-adv-q32bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) The probability that Mr F wakes up on time on a Monday is \\(\\dfrac{1}{4}\\). (i) Find the probability that Mr F exercises on any given Monday.",
+              "hint": "Add both ways of exercising.",
+              "steps": [
+                {
+                  "explain": "On time and exercises.",
+                  "work": "\\(\\dfrac{1}{4}\\times\\dfrac{4}{5}=\\dfrac{1}{5}\\)"
+                },
+                {
+                  "explain": "Late and exercises.",
+                  "work": "\\(\\dfrac{3}{4}\\times\\dfrac{1}{3}=\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{9}{20}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are only one branch."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "any given Monday",
+                  "note": "Two branches."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "32bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{9}{20}\\)",
+                "\\(\\dfrac{1}{5}\\)",
+                "\\(\\dfrac{1}{4}\\)",
+                "\\(\\dfrac{17}{30}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-adv-q32bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, find the probability that Mr F woke up on time on a Monday, given that he exercised that day.",
+              "hint": "Divide by the answer to (i).",
+              "steps": [
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{1}{5}\\div\\dfrac{9}{20}=\\dfrac{4}{9}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The third is the chance he was late."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "given that",
+                  "note": "Conditional."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "32bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{9}\\)",
+                "\\(\\dfrac{1}{5}\\)",
+                "\\(\\dfrac{5}{9}\\)",
+                "\\(\\dfrac{4}{5}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          }
         }
       ]
     }

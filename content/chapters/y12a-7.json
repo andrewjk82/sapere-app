@@ -10688,6 +10688,61 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q28",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Dr K pours 500 mL of liquid fertiliser into a previously empty bucket. She then fills the bucket with water at a rate of \\(\\dfrac{dV}{dt}\\) litres per minute, where \\(\\dfrac{dV}{dt}=\\dfrac{5}{t+1}\\) and \\(t\\) is time in minutes. Find the time, to the nearest second, at which there is 10 L of liquid in the bucket.",
+          "hint": "Integrate and include the starting volume.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(V=5\\ln(t+1)+c\\)"
+            },
+            {
+              "explain": "Start with half a litre.",
+              "work": "\\(c=0.5\\)"
+            },
+            {
+              "explain": "Set the volume to ten.",
+              "work": "\\(5\\ln(t+1)=9.5\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(t=e^{1.9}-1\\approx5.686\\)"
+            },
+            {
+              "explain": "Change the decimal part into seconds.",
+              "work": "\\(0.686\\times60\\approx41\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets the initial fertiliser."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "previously empty",
+              "note": "Initial volume is 0.5 L."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          },
+          "options": [
+            "5 minutes 41 seconds",
+            "6 minutes 23 seconds",
+            "5 minutes 29 seconds",
+            "5 minutes 69 seconds"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14756,6 +14811,52 @@
             "number": "18",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q23",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Currently, there is a mouse plague in Western NSW. The population of mice can be found using the formula \\(N=10(e^{kt})\\), where \\(N\\) is the number of mice and \\(t\\) is the time in months. The plague started with 10 mice and increased to 100 mice after 3 months. By first finding the value of \\(k\\), show that the exact rate of increase after 12 months is \\(\\dfrac{10\\ln10}{3}\\left(e^{\\ln10000}\\right)\\) mice/month.",
+          "hint": "Find k from the data.",
+          "steps": [
+            {
+              "explain": "Substitute 100 at three months.",
+              "work": "\\(100=10e^{3k}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(k=\\dfrac{\\ln10}{3}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(N'=10ke^{kt}\\)"
+            },
+            {
+              "explain": "At 12 months.",
+              "work": "\\(12k=4\\ln10=\\ln10000\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(N'=\\dfrac{10\\ln10}{3}e^{\\ln10000}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first finding",
+              "note": "k before rate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "answer": "\\(k=\\dfrac{\\ln10}{3}\\), \\(N'=10ke^{kt}\\) and \\(12k=4\\ln10=\\ln10000\\).",
+          "manual": true
         }
       ]
     }

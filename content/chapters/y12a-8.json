@@ -18086,6 +18086,53 @@
             "number": "20",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "An investment of \\(\\$7\\,000\\) gains 3% per annum for 20 years, with interest calculated monthly. Which expression gives the value of the investment after 20 years?",
+          "hint": "Change both the rate and the time into months.",
+          "steps": [
+            {
+              "explain": "Monthly rate.",
+              "work": "\\(\\dfrac{0.03}{12}\\)"
+            },
+            {
+              "explain": "Number of months.",
+              "work": "\\(20\\times12=240\\)"
+            },
+            {
+              "explain": "Compound interest.",
+              "work": "\\(7000\\left(1+\\dfrac{0.03}{12}\\right)^{240}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first compounds yearly and the last is simple interest only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "calculated monthly",
+              "note": "Divide the rate, multiply the time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(7000\\,(1+0.03)^{20}\\)",
+            "\\(7000\\left(1+\\dfrac{0.03}{12}\\right)^{240}\\)",
+            "\\(7000\\left(1+(0.03\\times12)\\right)^{\\frac{20}{12}}\\)",
+            "\\(7000\\times0.03\\times20\\)"
+          ],
+          "answer": 1
         }
       ]
     },

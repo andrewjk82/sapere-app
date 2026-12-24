@@ -6420,6 +6420,57 @@
           },
           "answer": "\\(f'(x)=\\lim_{h\\to0}(-2x-h)=-2x\\)",
           "manual": true
+        },
+        {
+          "id": "penrith2022-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the tangent to the curve \\(y=x^3-4x^2\\) at the point \\((2,-8)\\).",
+          "hint": "Gradient from the derivative, then point-gradient form.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=3x^2-8x\\)"
+            },
+            {
+              "explain": "Gradient at \\(x=2\\).",
+              "work": "\\(12-16=-4\\)"
+            },
+            {
+              "explain": "Point-gradient form.",
+              "work": "\\(y+8=-4(x-2)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=-4x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second has the wrong sign of gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Derivative then line."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-4x\\)",
+            "\\(y=4x-16\\)",
+            "\\(y=-4x-16\\)",
+            "\\(y=-8x+8\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8144,6 +8195,57 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(\\dfrac{x^3+2}{x-1}\\).",
+          "hint": "Use the quotient rule.",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(u=x^3+2,\\ v=x-1\\)"
+            },
+            {
+              "explain": "Derivatives.",
+              "work": "\\(u'=3x^2,\\ v'=1\\)"
+            },
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{3x^2(x-1)-(x^3+2)}{(x-1)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{2x^3-3x^2-2}{(x-1)^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The sign of the constant matters."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2x^3-3x^2-2}{(x-1)^2}\\)",
+            "\\(3x^2\\)",
+            "\\(\\dfrac{4x^3-3x^2+2}{(x-1)^2}\\)",
+            "\\(\\dfrac{2x^3-3x^2+2}{(x-1)^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

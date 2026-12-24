@@ -9796,6 +9796,120 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Mr T played a table tennis match. The number of points, \\(X\\), that he scores in each set is a random variable with probability distribution given by:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 322 72\" width=\"100%\" height=\"auto\" style=\"max-width:322px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"90\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"51.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X = x</text><rect x=\"96\" y=\"6\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"123.5\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><rect x=\"151\" y=\"6\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"178.5\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"206\" y=\"6\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"233.5\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><rect x=\"261\" y=\"6\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"288.5\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><rect x=\"6\" y=\"36\" width=\"90\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"51.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(x)</text><rect x=\"96\" y=\"36\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"123.5\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text><rect x=\"151\" y=\"36\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"178.5\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><rect x=\"206\" y=\"36\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"233.5\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><rect x=\"261\" y=\"36\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"288.5\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "penrith2022-adv-q18a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Evaluate \\(a\\) and \\(b\\) given that Mr T has an expected score of 10.4 per set.",
+              "hint": "Write two equations.",
+              "steps": [
+                {
+                  "explain": "Probabilities add to one.",
+                  "work": "\\(a+b=0.7\\)"
+                },
+                {
+                  "explain": "Expected value.",
+                  "work": "\\(1.8+10a+11b+1.2=10.4\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(10a+11b=7.4\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(b=0.4,\\ a=0.3\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Swapping them gives a different expected value."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected score",
+                  "note": "Two equations."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=0.3,\\ b=0.4\\)",
+                "\\(a=0.4,\\ b=0.3\\)",
+                "\\(a=0.35,\\ b=0.35\\)",
+                "\\(a=0.2,\\ b=0.5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-adv-q18b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Calculate the variance of \\(X\\).",
+              "hint": "Mean of the squares minus the square of the mean.",
+              "steps": [
+                {
+                  "explain": "Mean of squares.",
+                  "work": "\\(16.2+30+48.4+14.4=109\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(109-10.4^2=0.84\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "0.92 is the standard deviation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "variance",
+                  "note": "\\(E(X^2)-\\mu^2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.84",
+                "109",
+                "0.92",
+                "1.20"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },
