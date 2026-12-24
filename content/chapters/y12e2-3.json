@@ -4110,6 +4110,99 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-ext2-q13d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\alpha\\) and \\(\\beta\\) given that \\(z^3+6z-4\\sqrt2i=(z-\\alpha)^2(z-\\beta)\\)",
+          "hint": "A double root also solves \\(P'(z)=0\\).",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(3z^2+6=0\\Rightarrow z=\\pm\\sqrt2i\\)"
+            },
+            {
+              "explain": "Test.",
+              "work": "\\(P(\\sqrt2i)=-2\\sqrt2i+6\\sqrt2i-4\\sqrt2i=0\\)"
+            },
+            {
+              "explain": "Sum of roots is 0.",
+              "work": "\\(2\\alpha+\\beta=0\\Rightarrow\\beta=-2\\sqrt2i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(-\\sqrt2i\\) does not satisfy \\(P(z)=0\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "(z-\\alpha)^2",
+              "note": "Double root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\alpha=\\sqrt2i\\), \\(\\beta=-2\\sqrt2i\\)",
+            "\\(\\alpha=-\\sqrt2i\\), \\(\\beta=2\\sqrt2i\\)",
+            "\\(\\alpha=2\\sqrt2i\\), \\(\\beta=-\\sqrt2i\\)",
+            "\\(\\alpha=\\sqrt2\\), \\(\\beta=-2\\sqrt2\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsby2022-ext2-q16a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "If \\(P(x)=3x^4-11x^3+14x^2-11x+3\\), show that \\(P(x)=x^2\\left\\{3\\left(x+\\dfrac{1}{x}\\right)^2-11\\left(x+\\dfrac{1}{x}\\right)+8\\right\\}\\) and hence solve \\(P(x)=0\\) over \\(C\\) and factorise \\(P(x)\\) over \\(R\\).",
+          "hint": "Let \\(u=x+\\dfrac{1}{x}\\).",
+          "steps": [
+            {
+              "explain": "Divide by \\(x^2\\).",
+              "work": "\\(3\\left(x^2+\\dfrac{1}{x^2}\\right)-11\\left(x+\\dfrac{1}{x}\\right)+14\\)"
+            },
+            {
+              "explain": "Use \\(x^2+\\dfrac{1}{x^2}=u^2-2\\).",
+              "work": "\\(3u^2-11u+8=(u-1)(3u-8)\\)"
+            },
+            {
+              "explain": "\\(u=1\\).",
+              "work": "\\(x^2-x+1=0\\Rightarrow x=\\dfrac{1\\pm\\sqrt3i}{2}\\)"
+            },
+            {
+              "explain": "\\(u=\\dfrac{8}{3}\\).",
+              "work": "\\(3x^2-8x+3=0\\Rightarrow x=\\dfrac{4\\pm\\sqrt7}{3}\\)"
+            },
+            {
+              "explain": "Over \\(R\\).",
+              "work": "\\(P(x)=(x^2-x+1)(3x^2-8x+3)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence",
+              "note": "Quadratic in u."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "answer": "\\(x=\\dfrac{1\\pm\\sqrt3i}2\\), \\(\\dfrac{4\\pm\\sqrt7}3\\); \\(P(x)=(x^2-x+1)(3x^2-8x+3)\\).",
+          "manual": true
         }
       ]
     },
@@ -10673,6 +10766,235 @@
             "school": "Girraween",
             "grade": "12",
             "number": "11e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2022-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "De Moivre and \\(\\cos5\\theta\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-ext2-q11di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) By applying de Moivre’s theorem and by expanding \\((\\cos\\theta+i\\sin\\theta)^5\\), show \\(\\cos5\\theta=16\\cos^5\\theta-20\\cos^3\\theta+5\\cos\\theta\\) as a polynomial in \\(\\cos\\theta\\).",
+              "hint": "Expand and keep the real part.",
+              "steps": [
+                {
+                  "explain": "Real part, with \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\).",
+                  "work": "\\(c^5-10c^3s^2+5cs^4\\)"
+                },
+                {
+                  "explain": "Replace \\(s^2\\).",
+                  "work": "\\(c^5-10c^3(1-c^2)+5c(1-c^2)^2\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(16c^5-20c^3+5c\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "polynomial",
+                  "note": "Real parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "answer": "Take real parts and use \\(\\sin^2\\theta=1-\\cos^2\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q11dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Solve the equation \\(\\cos5\\theta=-1\\) for \\(0\\le\\theta\\le2\\pi\\). Hence show that \\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=\\dfrac{1}{2}\\) and find the value of \\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}\\).",
+              "hint": "Turn the equation into a polynomial in \\(\\cos\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(5\\theta=\\pi,3\\pi,5\\pi,7\\pi,9\\pi\\)"
+                },
+                {
+                  "explain": "Polynomial with \\(c=\\cos\\theta\\).",
+                  "work": "\\(16c^5-20c^3+5c+1=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((c+1)(4c^2-2c-1)^2=0\\)"
+                },
+                {
+                  "explain": "\\(\\cos\\dfrac{\\pi}{5}\\) and \\(\\cos\\dfrac{3\\pi}{5}\\) are the roots of \\(4c^2-2c-1=0\\).",
+                  "work": "\\(\\text{sum}=\\dfrac{1}{2},\\ \\text{product}=-\\dfrac{1}{4}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Sum and product of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\theta=\\dfrac\\pi5,\\dfrac{3\\pi}5,\\pi,\\dfrac{7\\pi}5,\\dfrac{9\\pi}5\\); sum \\(\\dfrac12\\), product \\(-\\dfrac14\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2022-ext2-q15d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(z=e^{i\\theta}\\) where \\(z\\ne0\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-ext2-q15di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\) for positive integers \\(n\\ge1\\).",
+              "hint": "Use De Moivre.",
+              "steps": [
+                {
+                  "explain": "Powers.",
+                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta,\\ z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(2i\\sin n\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "De Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "15di",
+                "origin": "teacher"
+              },
+              "answer": "\\(e^{in\\theta}-e^{-in\\theta}\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q15dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Expand \\(\\left(z-\\dfrac{1}{z}\\right)^5\\) and show that \\(\\sin^5\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\).",
+              "hint": "Pair terms from the two ends.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
+                },
+                {
+                  "explain": "Pair.",
+                  "work": "\\(2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Left side.",
+                  "work": "\\((2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Expand",
+                  "note": "Binomial theorem."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "15dii",
+                "origin": "teacher"
+              },
+              "answer": "Compare \\(32i\\sin^5\\theta\\) with the paired terms.",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q15diii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Find \\(\\displaystyle\\int\\sin^5\\theta\\,d\\theta\\).",
+              "hint": "Integrate the result of (ii).",
+              "steps": [
+                {
+                  "explain": "Integrate each term.",
+                  "work": "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Sine integrates to minus cosine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Use (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "15diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+C\\)",
+                "\\(\\dfrac{1}{16}\\left(\\dfrac{\\cos5\\theta}{5}-\\dfrac{5\\cos3\\theta}{3}+10\\cos\\theta\\right)+C\\)",
+                "\\(\\dfrac{1}{16}\\left(-5\\cos5\\theta+15\\cos3\\theta-10\\cos\\theta\\right)+C\\)",
+                "\\(\\dfrac{\\sin^6\\theta}{6}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "15d",
             "origin": "teacher"
           }
         }

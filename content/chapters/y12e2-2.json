@@ -3850,6 +3850,130 @@
           },
           "answer": "If both exceed \\(\\sqrt c\\) then \\(ab>c\\).",
           "manual": true
+        },
+        {
+          "id": "hornsby2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "It is stated “If anyone has tested positive for COVID 19, then they are to isolate for 7 days”. The converse of that statement is:",
+          "hint": "Swap the two parts.",
+          "steps": [
+            {
+              "explain": "Converse of \\(P\\Rightarrow Q\\).",
+              "work": "\\(Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "So swap the two parts.",
+              "work": "\\(\\text{C}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is the inverse, B the contrapositive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "converse",
+              "note": "Swap only."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "If anyone has not tested positive for COVID 19, then they are not to isolate for 7 days.",
+            "If anyone has not isolated for 7 days, then they are not tested positive for COVID 19.",
+            "If anyone has isolated for 7 days, then they are tested positive for COVID 19.",
+            "If anyone has isolated for 7 days, if and only if they are tested positive for COVID 19."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "hornsby2022-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statement: '\\(\\exists x\\in R\\), \\(\\ln x=1\\) and \\(x>2\\).' Which of the following is the negation of the statement?",
+          "hint": "Change the quantifier, then use De Morgan.",
+          "steps": [
+            {
+              "explain": "\\(\\exists\\) becomes \\(\\forall\\).",
+              "work": "\\(\\forall x\\)"
+            },
+            {
+              "explain": "“and” becomes “or”.",
+              "work": "\\(\\ln x\\ne1\\ \\text{or}\\ x\\le2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "All three changes are needed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "De Morgan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\exists x\\in R\\), \\(\\ln x\\ne1\\) or \\(x\\le2\\).",
+            "\\(\\exists x\\in R\\), \\(\\ln x\\ne1\\) and \\(x\\le2\\).",
+            "\\(\\forall x\\in R\\), \\(\\ln x\\ne1\\) or \\(x\\le2\\).",
+            "\\(\\forall x\\in R\\), \\(\\ln x\\ne1\\) and \\(x\\le2\\)."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "hornsby2022-ext2-q16c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Disprove this statement. “There exists \\(a\\in N\\) such that \\(a^2+9a+20\\) is a prime number.”",
+          "hint": "Factorise.",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\((a+4)(a+5)\\)"
+            },
+            {
+              "explain": "For \\(a\\in N\\) both factors are at least 4.",
+              "work": "\\(\\text{composite for every }a\\)"
+            },
+            {
+              "explain": "So no such \\(a\\) exists.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Disprove",
+              "note": "Show it fails for all a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          },
+          "answer": "\\(a^2+9a+20=(a+4)(a+5)\\), a product of two integers greater than 1.",
+          "manual": true
         }
       ]
     },
@@ -5928,6 +6052,48 @@
             "origin": "teacher"
           },
           "answer": "\\(\\sqrt5=\\dfrac pq\\) in lowest terms forces 5 to divide both \\(p\\) and \\(q\\).",
+          "manual": true
+        },
+        {
+          "id": "hornsby2022-ext2-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by contradiction that \\(\\log_57\\) is irrational.",
+          "hint": "Assume it is a fraction.",
+          "steps": [
+            {
+              "explain": "Assume",
+              "work": "\\(\\log_57=\\dfrac{p}{q},\\ p,q\\in\\mathbb{Z}^+\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(5^{\\frac{p}{q}}=7\\Rightarrow5^p=7^q\\)"
+            },
+            {
+              "explain": "The left has only the prime 5, the right only 7.",
+              "work": "\\(\\text{impossible}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\log_57\\notin\\mathbb{Q}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Unique factorisation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\log_57=\\dfrac pq\\) gives \\(7^q=5^p\\), impossible.",
           "manual": true
         }
       ]
@@ -13823,6 +13989,163 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Inequalities.",
+          "parts": [
+            {
+              "id": "hornsby2022-ext2-q14di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Let \\(x\\) and \\(y\\) be real numbers such that \\(x\\ge0\\) and \\(y\\ge0\\). Prove that \\(\\dfrac{x^2+y^2}{2}\\ge xy\\).",
+              "hint": "Start from a square.",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\((x-y)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\dfrac{x^2+y^2}{2}\\ge xy\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Squares are non-negative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "\\((x-y)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q14dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Suppose that \\(a\\), \\(b\\) and \\(c\\) are real numbers, prove that \\(a^4+b^4+c^4\\ge a^2b^2+a^2c^2+b^2c^2\\).",
+              "hint": "Use (i) with \\(x=a^2\\), \\(y=b^2\\).",
+              "steps": [
+                {
+                  "explain": "Three uses of (i).",
+                  "work": "\\(\\dfrac{a^4+b^4}{2}\\ge a^2b^2,\\ \\dfrac{b^4+c^4}{2}\\ge b^2c^2,\\ \\dfrac{a^4+c^4}{2}\\ge a^2c^2\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(a^4+b^4+c^4\\ge a^2b^2+b^2c^2+a^2c^2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Add in pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "Apply (i) to the squares in pairs and add.",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q14diii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Show that \\(a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\).",
+              "hint": "Pair the products.",
+              "steps": [
+                {
+                  "explain": "For any real \\(x,y\\).",
+                  "work": "\\(x^2+y^2\\ge2xy\\)"
+                },
+                {
+                  "explain": "Use \\(x=ab,y=ac\\) and the other two pairs.",
+                  "work": "\\(a^2b^2+a^2c^2\\ge2a^2bc\\)"
+                },
+                {
+                  "explain": "Add all three and halve.",
+                  "work": "\\(a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Same idea again."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "14diii",
+                "origin": "teacher"
+              },
+              "answer": "Use (i) with \\(x=ab\\), \\(y=ac\\) and so on.",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q14div",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(iv) Deduce that if \\(a+b+c=d\\), then \\(a^4+b^4+c^4\\ge abcd\\).",
+              "hint": "Factor \\(abc\\).",
+              "steps": [
+                {
+                  "explain": "Chain (ii) and (iii).",
+                  "work": "\\(a^4+b^4+c^4\\ge a^2bc+b^2ac+c^2ab\\)"
+                },
+                {
+                  "explain": "Factor.",
+                  "work": "\\(abc(a+b+c)=abcd\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "14div",
+                "origin": "teacher"
+              },
+              "answer": "\\(a^2bc+b^2ac+c^2ab=abc(a+b+c)=abcd\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18207,6 +18530,48 @@
           },
           "answer": "The step adds \\(3(k+1)(k+2)\\), a multiple of 6.",
           "manual": true
+        },
+        {
+          "id": "hornsby2022-ext2-q12e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the principle of mathematical induction to prove that: \\(3^n>1+2n\\) where \\(n\\) is an integer, \\(n>1\\)",
+          "hint": "Start at \\(n=2\\).",
+          "steps": [
+            {
+              "explain": "\\(n=2\\).",
+              "work": "\\(9>5\\)"
+            },
+            {
+              "explain": "Assume",
+              "work": "\\(3^k>1+2k\\)"
+            },
+            {
+              "explain": "Multiply by 3.",
+              "work": "\\(3^{k+1}>3+6k\\)"
+            },
+            {
+              "explain": "Compare.",
+              "work": "\\(3+6k=(3+2k)+4k>1+2(k+1)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Base case is 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "answer": "Base \\(n=2\\): \\(9>5\\). Then \\(3^{k+1}>3+6k>1+2(k+1)\\).",
+          "manual": true
         }
       ]
     },
@@ -20235,6 +20600,99 @@
           },
           "answer": "\\(f(x)=x-1-\\ln x\\) has minimum \\(f(1)=0\\).",
           "manual": true
+        },
+        {
+          "id": "hornsby2022-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "An inequality and its integral.",
+          "parts": [
+            {
+              "id": "hornsby2022-ext2-q15ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) If \\(x\\ge0\\), show that \\(\\dfrac{x}{x^2+4}\\le\\dfrac{1}{4}\\).",
+              "hint": "Cross-multiply.",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\((x-2)^2\\ge0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(4x\\le x^2+4\\)"
+                },
+                {
+                  "explain": "Divide by the positive \\(4(x^2+4)\\).",
+                  "work": "\\(\\dfrac{x}{x^2+4}\\le\\dfrac{1}{4}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Perfect square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "\\((x-2)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) By integrating both sides of this inequality in part (i) with respect to \\(x\\) between the limits \\(x=0\\) and \\(x=\\alpha\\), show that \\(e^{\\frac{1}{2}\\alpha}\\ge\\dfrac{1}{4}\\alpha^2+1\\) for \\(\\alpha\\ge0\\).",
+              "hint": "The left side gives a logarithm.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{1}{2}\\ln(x^2+4)\\right]_0^\\alpha\\le\\dfrac{\\alpha}{4}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\ln\\dfrac{\\alpha^2+4}{4}\\le\\dfrac{\\alpha}{2}\\)"
+                },
+                {
+                  "explain": "Exponentiate.",
+                  "work": "\\(e^{\\frac{\\alpha}{2}}\\ge\\dfrac{\\alpha^2}{4}+1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "integrating",
+                  "note": "ln, then exponentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac12\\ln\\dfrac{\\alpha^2+4}{4}\\le\\dfrac\\alpha4\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
