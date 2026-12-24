@@ -6372,6 +6372,53 @@
             "\\(\\dfrac{\\pi}{108}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-ext2-q11c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x^2+1}{x^4+x^2+1}\\,dx\\)",
+          "hint": "Divide top and bottom by \\(x^2\\) and let \\(u=x-\\dfrac1x\\).",
+          "steps": [
+            {
+              "explain": "Divide.",
+              "work": "\\(\\int\\dfrac{1+\\dfrac{1}{x^2}}{x^2+1+\\dfrac{1}{x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "\\(u=x-\\dfrac1x\\).",
+              "work": "\\(\\int\\dfrac{du}{u^2+3}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x^2-1}{\\sqrt3\\,x}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(u^2+3=x^2+1+\\dfrac{1}{x^2}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "u = x − 1/x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^2-1}{\\sqrt3\\,x}\\right)+C\\)",
+            "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^2+1}{\\sqrt3\\,x}\\right)+C\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{x^2-1}{x}\\right)+C\\)",
+            "\\(\\dfrac12\\ln(x^4+x^2+1)+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10440,6 +10487,109 @@
             "\\(\\ln|1-x^2|+7\\ln|1+x|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Partial fractions.",
+          "parts": [
+            {
+              "id": "killara2021-ext2-q12ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find real numbers \\(A,B\\) and \\(C\\) such that \\(\\dfrac{9}{(2x-1)(x+1)^2}=\\dfrac{A}{2x-1}+\\dfrac{B}{x+1}+\\dfrac{C}{(x+1)^2}\\)",
+              "hint": "Substitute \\(x=\\dfrac12\\) and \\(x=-1\\).",
+              "steps": [
+                {
+                  "explain": "Identity.",
+                  "work": "\\(9=A(x+1)^2+B(2x-1)(x+1)+C(2x-1)\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(A=4,\\ C=-3,\\ B=-2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(B\\) comes from the \\(x^2\\) coefficient."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find real numbers",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=4\\), \\(B=-2\\), \\(C=-3\\)",
+                "\\(A=4\\), \\(B=2\\), \\(C=-3\\)",
+                "\\(A=2\\), \\(B=-1\\), \\(C=-3\\)",
+                "\\(A=4\\), \\(B=-2\\), \\(C=3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, evaluate \\(\\displaystyle\\int_1^2\\dfrac{9}{(2x-1)(x+1)^2}\\,dx\\)",
+              "hint": "\\(\\displaystyle\\int\\dfrac{4}{2x-1}\\,dx=2\\ln|2x-1|\\).",
+              "steps": [
+                {
+                  "explain": "Antiderivative.",
+                  "work": "\\(2\\ln|2x-1|-2\\ln|x+1|+\\dfrac{3}{x+1}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(1-\\left(\\dfrac32-2\\ln2\\right)=2\\ln2-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Watch the signs at the lower limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Three terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\ln2-\\dfrac12\\)",
+                "\\(2\\ln2+\\dfrac12\\)",
+                "\\(4\\ln2-\\dfrac12\\)",
+                "\\(2\\ln3-\\dfrac12\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12953,6 +13103,49 @@
             "\\(\\sin^{-1}\\dfrac{x+1}{2}+C\\)",
             "\\(\\dfrac12\\sin^{-1}\\dfrac{x-1}{2}+C\\)",
             "\\(\\sin^{-1}\\dfrac{x-1}{4}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2021-ext2-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{3+4x-4x^2}}\\)",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(4-(2x-1)^2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\sin^{-1}\\dfrac{2x-1}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The one half comes from the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\sin^{-1}\\dfrac{2x-1}{2}+C\\)",
+            "\\(\\sin^{-1}\\dfrac{2x-1}{2}+C\\)",
+            "\\(\\dfrac12\\sin^{-1}(2x-1)+C\\)",
+            "\\(\\dfrac14\\sin^{-1}\\dfrac{2x-1}{2}+C\\)"
           ],
           "answer": 0
         }
@@ -16070,6 +16263,53 @@
             "\\(-2x\\cos x+\\displaystyle\\int x^2\\cos x\\,dx\\)",
             "\\(-x^2\\cos x+\\displaystyle\\int 2x\\cos x\\,dx\\)",
             "\\(-2x\\cos x-\\displaystyle\\int x^2\\cos x\\,dx\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "killara2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f(y)=e^y\\), \\(g(y)=y\\); \\(y\\ge0\\) and \\(F(t)=\\displaystyle\\int_0^tf(t-y)g(y)\\,dy\\), then",
+          "hint": "Take \\(e^t\\) outside and integrate \\(ye^{-y}\\) by parts.",
+          "steps": [
+            {
+              "explain": "Factor.",
+              "work": "\\(F=e^t\\int_0^t y\\,e^{-y}\\,dy\\)"
+            },
+            {
+              "explain": "By parts.",
+              "work": "\\(\\int_0^t y\\,e^{-y}\\,dy=1-(1+t)e^{-t}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(F=e^t-(1+t)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Do not forget the factor \\(e^t\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "then",
+              "note": "Factor out \\(e^t\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(F(t)=te^{-t}\\)",
+            "\\(F(t)=1-e^{-t}(1+t)\\)",
+            "\\(F(t)=e^t-(1+t)\\)",
+            "\\(F(t)=te^{t}\\)"
           ],
           "answer": 2
         }
@@ -24431,6 +24671,104 @@
             "school": "James Ruse",
             "grade": "12",
             "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2021-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Reduction formula.",
+          "parts": [
+            {
+              "id": "killara2021-ext2-q13bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) \\(I_n=\\displaystyle\\int x^ne^{ax}\\,dx\\), where \\(a\\) is a constant. Prove that \\(I_n=\\dfrac{x^ne^{ax}}{a}-\\dfrac na I_{n-1}\\).",
+              "hint": "Differentiate \\(x^n\\).",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(I_n=x^n\\dfrac{e^{ax}}{a}-\\int nx^{n-1}\\dfrac{e^{ax}}{a}\\,dx\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I_n=\\dfrac{x^ne^{ax}}{a}-\\dfrac{n}{a}\\,I_{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "By parts with \\(u=x^n\\), \\(v'=e^{ax}\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, find the value of \\(\\displaystyle\\int_0^1x^3e^{2x}\\,dx\\)",
+              "hint": "Start from \\(I_0\\).",
+              "steps": [
+                {
+                  "explain": "\\(I_0\\).",
+                  "work": "\\(\\dfrac{e^2-1}{2}\\)"
+                },
+                {
+                  "explain": "Climb.",
+                  "work": "\\(I_1=\\dfrac{e^2+1}{4},\\ I_2=\\dfrac{e^2-1}{4}\\)"
+                },
+                {
+                  "explain": "\\(I_3\\).",
+                  "work": "\\(\\dfrac{e^2}{2}-\\dfrac32I_2=\\dfrac{e^2+3}{8}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Keep the lower limit terms."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Reduce."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{e^2+3}{8}\\)",
+                "\\(\\dfrac{e^2-3}{8}\\)",
+                "\\(\\dfrac{e^2+3}{4}\\)",
+                "\\(\\dfrac{e^2}{8}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "13b",
             "origin": "teacher"
           }
         }

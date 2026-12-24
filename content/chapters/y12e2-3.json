@@ -4619,6 +4619,53 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(2-3i\\) is a zero of the polynomial \\(z^3+pz+q\\) where \\(p\\) and \\(q\\) are real, find the values of \\(p\\) and \\(q\\).",
+          "hint": "The conjugate is also a zero, and the zeros add to 0.",
+          "steps": [
+            {
+              "explain": "Zeros.",
+              "work": "\\(2-3i,\\ 2+3i,\\ -4\\)"
+            },
+            {
+              "explain": "Pairs.",
+              "work": "\\(p=13+(-4)(4)=-3\\)"
+            },
+            {
+              "explain": "Product.",
+              "work": "\\(q=-(13)(-4)=52\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(q\\) is minus the product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "zero",
+              "note": "Conjugate root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=-3\\), \\(q=52\\)",
+            "\\(p=-3\\), \\(q=-52\\)",
+            "\\(p=3\\), \\(q=52\\)",
+            "\\(p=13\\), \\(q=-4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11413,6 +11460,49 @@
             "number": "15d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The period of the function \\(f(x)=|\\sin x|+|\\cos x|\\) is:",
+          "hint": "Shift by \\(\\dfrac{\\pi}{2}\\) and see what happens.",
+          "steps": [
+            {
+              "explain": "Shift.",
+              "work": "\\(\\left|\\sin\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\cos x|,\\ \\left|\\cos\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\sin x|\\)"
+            },
+            {
+              "explain": "The two terms swap, so \\(f\\) repeats.",
+              "work": "\\(T=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\pi\\) is a period but not the smallest."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "period",
+              "note": "Terms swap."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\pi\\)",
+            "\\(\\dfrac{3\\pi}{2}\\)",
+            "\\(2\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },

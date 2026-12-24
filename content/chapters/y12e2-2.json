@@ -4141,6 +4141,49 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Which of the following statements is a negation of the following statement? \\(x\\in\\mathbb{R}\\iff|x|\\ge0\\)",
+          "hint": "An “if and only if” fails when one of the two implications fails.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\((p\\Rightarrow q)\\wedge(q\\Rightarrow p)\\)"
+            },
+            {
+              "explain": "Negate.",
+              "work": "\\((p\\wedge\\neg q)\\ \\text{or}\\ (q\\wedge\\neg p)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The two cases are joined by “or”."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "Or of two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\{x\\in\\mathbb{R}^+\\text{ and }|x|>0\\}\\) and \\(\\{|x|>0\\text{ and }x\\in\\mathbb{R}\\}\\)",
+            "\\(\\{x\\in\\mathbb{R}\\text{ and }|x|\\ngtr0\\}\\) and \\(\\{|x|\\ge0\\text{ and }x\\notin\\mathbb{R}\\}\\)",
+            "\\(\\{x\\in\\mathbb{R}\\text{ and }|x|\\ngeq0\\}\\) or \\(\\{|x|\\ge0\\text{ and }x\\notin\\mathbb{R}\\}\\)",
+            "\\(\\{x\\in\\mathbb{R}^+\\text{ and }|x|\\ngtr0\\}\\) and \\(\\{|x|<0\\text{ and }x\\notin\\mathbb{R}\\}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -6388,6 +6431,44 @@
             "origin": "teacher"
           },
           "answer": "\\(\\log_25=\\dfrac pq\\) gives \\(2^p=5^q\\): even equals odd.",
+          "manual": true
+        },
+        {
+          "id": "killara2021-ext2-q16a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that if a real number \\(c\\) satisfies a polynomial equation of the form \\(r_3x^3+r_2x^2+r_1x+r_0=0\\), where, \\(r_0,r_1,r_2\\) and \\(r_3\\) are rational numbers, then \\(c\\) satisfies an equation of the form \\(n_3x^3+n_2x^2+n_1x+n_0=0\\), where \\(n_0,n_1,n_2\\) and \\(n_3\\) are integers.",
+          "hint": "Write each \\(r_i\\) as a fraction.",
+          "steps": [
+            {
+              "explain": "Write",
+              "work": "\\(r_i=\\dfrac{p_i}{q_i},\\ q_i\\ne0\\)"
+            },
+            {
+              "explain": "Let",
+              "work": "\\(M=q_0q_1q_2q_3\\)"
+            },
+            {
+              "explain": "Each \\(n_i=Mr_i\\) is an integer.",
+              "work": "\\(n_3c^3+n_2c^2+n_1c+n_0=M\\times0=0\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Clear denominators."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "answer": "Multiply by the product of the denominators.",
           "manual": true
         }
       ]
@@ -9367,6 +9448,134 @@
             "school": "James Ruse",
             "grade": "12",
             "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2021-ext2-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the propositions \\(p\\): \\(2^n-1\\) is prime, \\(q\\): \\(n\\) is prime, \\(n\\in\\mathbb{Z}^+\\).",
+          "parts": [
+            {
+              "id": "killara2021-ext2-q12bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Give an indirect proof by contrapositive of the following proposition: If \\(2^n-1\\) is prime then \\(n\\) is prime",
+              "hint": "Suppose \\(n\\) is not prime.",
+              "steps": [
+                {
+                  "explain": "Contrapositive: if \\(n\\) is not prime, \\(2^n-1\\) is not prime. \\(n=1\\):",
+                  "work": "\\(2^1-1=1\\)"
+                },
+                {
+                  "explain": "\\(n=ab\\) with \\(a,b\\ge2\\).",
+                  "work": "\\(2^{ab}-1=(2^a-1)(2^{a(b-1)}+\\cdots+2^a+1)\\)"
+                },
+                {
+                  "explain": "Both factors exceed 1.",
+                  "work": "\\(2^n-1\\ \\text{composite}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "answer": "If \\(n=ab\\) then \\(2^a-1\\) divides \\(2^n-1\\); \\(n=1\\) gives 1, not prime.",
+              "manual": true
+            },
+            {
+              "id": "killara2021-ext2-q12bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Write down the converse of the proposition in (i)",
+              "hint": "Swap the two parts.",
+              "steps": [
+                {
+                  "explain": "Swap.",
+                  "work": "\\(q\\Rightarrow p\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "No negation in a converse."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "converse",
+                  "note": "Swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "If \\(n\\) is prime then \\(2^n-1\\) is prime",
+                "If \\(n\\) is not prime then \\(2^n-1\\) is not prime",
+                "If \\(2^n-1\\) is not prime then \\(n\\) is not prime",
+                "If \\(2^n-1\\) is prime then \\(n\\) is not prime"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-ext2-q12biii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(iii) Is the converse of the proposition in (i) true? If yes, give a proof. If no, give reasons.",
+              "hint": "Test small primes.",
+              "steps": [
+                {
+                  "explain": "\\(n=11\\) is prime.",
+                  "work": "\\(2^{11}-1=2047=23\\times89\\)"
+                },
+                {
+                  "explain": "So the converse is false.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "converse",
+                  "note": "Counterexample."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "answer": "No: \\(n=11\\) gives \\(2047=23\\times89\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "12b",
             "origin": "teacher"
           }
         }
@@ -14994,6 +15203,134 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If \\(a,b\\) and \\(c\\) are real numbers such that \\(a^2+b^2+c^2=1\\), then \\(ab+bc+ca\\) lies in the interval",
+          "hint": "Expand \\((a+b+c)^2\\), then \\((a-b)^2+(b-c)^2+(c-a)^2\\).",
+          "steps": [
+            {
+              "explain": "Lower bound.",
+              "work": "\\((a+b+c)^2=1+2S\\ge0\\Rightarrow S\\ge-\\dfrac12\\)"
+            },
+            {
+              "explain": "Upper bound.",
+              "work": "\\(2(1-S)\\ge0\\Rightarrow S\\le1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Both squares are non-negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "interval",
+              "note": "Two squares."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left[-\\dfrac12,1\\right]\\)",
+            "\\(\\left[\\dfrac12,2\\right]\\)",
+            "\\(\\left[-1,\\dfrac12\\right]\\)",
+            "\\([-1,2]\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A bound for the sum of reciprocal squares.",
+          "parts": [
+            {
+              "id": "killara2021-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Prove for every positive integer \\(k\\), \\(\\dfrac{1}{k^2}<\\dfrac{1}{k-\\dfrac12}-\\dfrac{1}{k+\\dfrac12}\\)",
+              "hint": "Combine the right side.",
+              "steps": [
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\mathrm{RHS}=\\dfrac{1}{k^2-\\dfrac14}\\)"
+                },
+                {
+                  "explain": "Smaller positive denominator, larger fraction.",
+                  "work": "\\(k^2-\\dfrac14<k^2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Common denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "RHS \\(=\\dfrac{1}{k^2-\\dfrac14}\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, deduce that if \\(n\\) is a positive integer, then \\(\\displaystyle\\sum_{k=1}^n\\dfrac{1}{k^2}<2\\)",
+              "hint": "Add the inequalities.",
+              "steps": [
+                {
+                  "explain": "Add for \\(k=1\\) to \\(n\\).",
+                  "work": "\\(\\sum\\dfrac1{k^2}<\\dfrac{1}{\\dfrac12}-\\dfrac{1}{n+\\dfrac12}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(<2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "deduce",
+                  "note": "Telescoping."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Killara",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "The sum telescopes to \\(2-\\dfrac{1}{n+\\dfrac12}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19642,6 +19979,95 @@
             "origin": "teacher"
           },
           "answer": "A new vertex adds \\(k-2\\) diagonals plus the old side that becomes a diagonal: \\(k-1\\).",
+          "manual": true
+        },
+        {
+          "id": "killara2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Grin could correctly write the value of \\(\\dbinom{15}{0}+3\\dbinom{15}{1}+5\\dbinom{15}{2}+\\cdots+(2n+1)\\dbinom{15}{n}+\\cdots+31\\dbinom{15}{15}\\). What did he write down?",
+          "hint": "Write the sum again in reverse order and add.",
+          "steps": [
+            {
+              "explain": "Reverse, using \\(\\dbinom{15}{n}=\\dbinom{15}{15-n}\\), and add.",
+              "work": "\\(2I=32\\sum\\dbinom{15}{n}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(I=16\\times2^{15}=2^{19}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The coefficients pair to 32."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Reverse and add."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2^{15}\\)",
+            "\\(2^{16}\\)",
+            "\\(2^{19}\\)",
+            "\\(2^{31}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "killara2021-ext2-q13a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Using principle of mathematical induction, prove that \\(\\forall n>5\\), \\(n\\in\\mathbb{N}\\), \\(n!<\\left(\\dfrac n2\\right)^n\\)",
+          "hint": "Start at \\(n=6\\).",
+          "steps": [
+            {
+              "explain": "\\(n=6\\).",
+              "work": "\\(720<729\\)"
+            },
+            {
+              "explain": "Assume",
+              "work": "\\(k!<\\left(\\dfrac k2\\right)^k\\)"
+            },
+            {
+              "explain": "Multiply by \\(k+1\\).",
+              "work": "\\((k+1)!<(k+1)\\left(\\dfrac k2\\right)^k\\)"
+            },
+            {
+              "explain": "Since \\(\\left(1+\\dfrac1k\\right)^k\\ge2\\),",
+              "work": "\\(2k^k\\le(k+1)^k\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\((k+1)!<\\left(\\dfrac{k+1}{2}\\right)^{k+1}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Binomial bound."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Killara",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\left(1+\\dfrac1k\\right)^k\\ge2\\) gives the step.",
           "manual": true
         }
       ]
