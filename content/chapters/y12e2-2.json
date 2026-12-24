@@ -3171,6 +3171,139 @@
             "\\(n\\le1\\) and \\(n\\ge-1\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "bhhs2022-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the converse of the following statement? “If a point is in the first quadrant, then its coordinates are positive”.",
+          "hint": "The converse swaps the two parts.",
+          "steps": [
+            {
+              "explain": "Name the parts.",
+              "work": "\\(P\\Rightarrow Q\\)"
+            },
+            {
+              "explain": "The converse is",
+              "work": "\\(Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the inverse and D is the contrapositive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "converse",
+              "note": "Swap, do not negate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "If a point is not in the first quadrant, then its coordinates are positive.",
+            "If a point is not in the first quadrant, then its coordinates are not positive.",
+            "If the coordinates of a point are positive, then the point is in the first quadrant.",
+            "If the coordinates of a point are not positive, then the point is not in the first quadrant."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "bhhs2022-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statement: “If my computer is not working, then I cannot finish my homework”. What is the negation of the above statement?",
+          "hint": "The negation of \\(P\\Rightarrow Q\\) is \\(P\\) and not \\(Q\\).",
+          "steps": [
+            {
+              "explain": "Rule.",
+              "work": "\\(\\neg(P\\Rightarrow Q)=P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "\\(P\\) is “not working”, not \\(Q\\) is “can finish”.",
+              "work": "\\(P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They change \\(P\\) or keep \\(Q\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "Keep P, deny Q."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "My computer is working, and I can finish my homework.",
+            "My computer is working, but I cannot finish my homework.",
+            "My computer is not working, and I can finish my homework.",
+            "My computer is not working, but I cannot finish my homework."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "bhhs2022-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following statements is false?",
+          "hint": "Watch the order of the quantifiers.",
+          "steps": [
+            {
+              "explain": "A is true: squares are non-negative.",
+              "work": "\\(x^2\\ge0\\)"
+            },
+            {
+              "explain": "B is true: choose \\(m\\) after \\(n\\).",
+              "work": "\\(m=n+5\\)"
+            },
+            {
+              "explain": "C is true: take \\(a=1\\).",
+              "work": "\\(1\\cdot x=x\\)"
+            },
+            {
+              "explain": "D needs one \\(m\\) for every \\(n\\).",
+              "work": "\\(\\text{impossible}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "false",
+              "note": "Order of quantifiers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\forall x\\in\\mathbb{R},x^2\\ge0\\)",
+            "\\(\\forall n\\in\\mathbb{Z},\\exists m\\in\\mathbb{Z},m=n+5\\)",
+            "\\(\\exists a\\in\\mathbb{R},\\forall x\\in\\mathbb{R},ax=x\\)",
+            "\\(\\exists m\\in\\mathbb{Z},\\forall n\\in\\mathbb{Z},m=n+5\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -7497,6 +7630,112 @@
           },
           "answer": "\\(ap^3-3pq^2+bq^3=0\\) gives \\(p\\mid b\\) and \\(q\\mid a\\). For \\(a=1,b=-1\\): \\(x=\\pm1\\), neither is a root.",
           "manual": true
+        },
+        {
+          "id": "bhhs2022-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the following proposition: “Suppose \\(x,y\\in\\mathbb{R}\\). If \\(y^3+yx^2\\le x^3+xy^2\\), then \\(y\\le x\\).”",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) State the contrapositive of this proposition.",
+              "hint": "Negate both parts and swap.",
+              "steps": [
+                {
+                  "explain": "Rule.",
+                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+                },
+                {
+                  "explain": "Negate.",
+                  "work": "\\(y>x\\Rightarrow y^3+yx^2>x^3+xy^2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "These are the converse or inverse."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Negate and swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "If \\(y>x\\), then \\(y^3+yx^2>x^3+xy^2\\).",
+                "If \\(y\\le x\\), then \\(y^3+yx^2\\le x^3+xy^2\\).",
+                "If \\(y^3+yx^2>x^3+xy^2\\), then \\(y>x\\).",
+                "If \\(y<x\\), then \\(y^3+yx^2<x^3+xy^2\\)."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-ext2-q12dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence prove the above proposition is true.",
+              "hint": "Factorise the difference.",
+              "steps": [
+                {
+                  "explain": "Assume \\(y>x\\).",
+                  "work": "\\(y-x>0\\)"
+                },
+                {
+                  "explain": "Difference.",
+                  "work": "\\((y^3-x^3)-xy(y-x)\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((y-x)(x^2+xy+y^2-xy)=(y-x)(x^2+y^2)\\)"
+                },
+                {
+                  "explain": "\\(x,y\\) are not both zero since \\(y>x\\).",
+                  "work": "\\(x^2+y^2>0\\)"
+                },
+                {
+                  "explain": "So the contrapositive is true, hence the proposition.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence prove",
+                  "note": "Prove the contrapositive."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "LHS \\(-\\) RHS \\(=(y-x)(x^2+y^2)>0\\) when \\(y>x\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11830,6 +12069,94 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-ext2-q16b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Let \\(\\underset{\\sim}{m}\\) and \\(\\underset{\\sim}{n}\\) be two vectors such that \\(\\underset{\\sim}{m}=a\\underset{\\sim}{i}+b\\underset{\\sim}{j}+c\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{n}=\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k}\\). If \\(a+b+c=9\\), prove \\(a^2+b^2+c^2\\ge27\\), where \\(a,b,c\\in\\mathbb{R}\\).",
+          "hint": "Compare \\(m\\cdot n\\) with the lengths.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}=a+b+c=9\\)"
+            },
+            {
+              "explain": "Since \\(|\\cos\\theta|\\le1\\),",
+              "work": "\\((\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n})^2\\le|\\underset{\\sim}{m}|^2|\\underset{\\sim}{n}|^2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(81\\le3(a^2+b^2+c^2)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(a^2+b^2+c^2\\ge27\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove",
+              "note": "Dot product inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "answer": "\\((\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n})^2\\le|\\underset{\\sim}{m}|^2|\\underset{\\sim}{n}|^2\\) gives \\(81\\le3(a^2+b^2+c^2)\\).",
+          "manual": true
+        },
+        {
+          "id": "bhhs2022-ext2-q16c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "If \\(a,b,c>0\\), prove that \\(\\dfrac{a}{b+c}+\\dfrac{b}{a+c}+\\dfrac{c}{a+b}\\ge\\dfrac{3}{2}\\).",
+          "hint": "Add 1 to each fraction.",
+          "steps": [
+            {
+              "explain": "Add 1 to each term.",
+              "work": "\\(\\text{LHS}+3=(a+b+c)\\left(\\dfrac{1}{b+c}+\\dfrac{1}{a+c}+\\dfrac{1}{a+b}\\right)\\)"
+            },
+            {
+              "explain": "Let \\(X=b+c\\), \\(Y=a+c\\), \\(Z=a+b\\).",
+              "work": "\\(a+b+c=\\dfrac{X+Y+Z}{2}\\)"
+            },
+            {
+              "explain": "By AM-GM twice,",
+              "work": "\\((X+Y+Z)\\left(\\dfrac{1}{X}+\\dfrac{1}{Y}+\\dfrac{1}{Z}\\right)\\ge9\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\text{LHS}+3\\ge\\dfrac{9}{2}\\)"
+            },
+            {
+              "explain": "Subtract 3.",
+              "work": "\\(\\text{LHS}\\ge\\dfrac{3}{2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove",
+              "note": "Common total on top."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          },
+          "answer": "Add 3, then use \\((X+Y+Z)\\left(\\dfrac1X+\\dfrac1Y+\\dfrac1Z\\right)\\ge9\\) with \\(X=b+c\\).",
+          "manual": true
         }
       ]
     },
@@ -17336,6 +17663,281 @@
             "\\(x>4\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q13d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the geometric series \\(S_{2n}=1-h+h^2-\\cdots+h^{2n}\\), where \\(0<h<1\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q13di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(S_{2n-1}<\\dfrac{1}{1+h}<S_{2n}\\).",
+              "hint": "Sum the series.",
+              "steps": [
+                {
+                  "explain": "Ratio \\(-h\\). Even number of terms.",
+                  "work": "\\(S_{2n-1}=\\dfrac{1-h^{2n}}{1+h}\\)"
+                },
+                {
+                  "explain": "Odd number of terms.",
+                  "work": "\\(S_{2n}=\\dfrac{1+h^{2n+1}}{1+h}\\)"
+                },
+                {
+                  "explain": "Since \\(h>0\\),",
+                  "work": "\\(S_{2n-1}<\\dfrac{1}{1+h}<S_{2n}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "\\(S_{2n-1}=\\dfrac{1-h^{2n}}{1+h}\\), \\(S_{2n}=\\dfrac{1+h^{2n+1}}{1+h}\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q13dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Integrate the previous result between \\(h=0\\) and \\(h=x\\), where \\(0<x<1\\), and hence write down a polynomial inequality for \\(\\log_e(1+x)\\).",
+              "hint": "Integrate term by term.",
+              "steps": [
+                {
+                  "explain": "Lower side.",
+                  "work": "\\(\\int_0^xS_{2n-1}dh=x-\\dfrac{x^2}{2}+\\cdots-\\dfrac{x^{2n}}{2n}\\)"
+                },
+                {
+                  "explain": "Middle.",
+                  "work": "\\(\\int_0^x\\dfrac{dh}{1+h}=\\ln(1+x)\\)"
+                },
+                {
+                  "explain": "Upper side.",
+                  "work": "\\(x-\\dfrac{x^2}{2}+\\cdots+\\dfrac{x^{2n+1}}{2n+1}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Integrate",
+                  "note": "Order is preserved."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(x-\\dfrac{x^2}{2}+\\cdots-\\dfrac{x^{2n}}{2n}<\\ln(1+x)<x-\\dfrac{x^2}{2}+\\cdots+\\dfrac{x^{2n+1}}{2n+1}\\)",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q13diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Use \\(n=3\\) to estimate the value of \\(\\log_e\\dfrac{5}{4}\\) to 4 significant figures. Show full working.",
+              "hint": "Take \\(x=\\dfrac14\\).",
+              "steps": [
+                {
+                  "explain": "Lower bound with \\(x=0.25\\).",
+                  "work": "\\(0.25-0.03125+0.005208-0.000977+0.000195-0.000041=0.223136\\)"
+                },
+                {
+                  "explain": "Upper bound adds \\(\\dfrac{x^7}{7}\\).",
+                  "work": "\\(0.223136+0.000009=0.223145\\)"
+                },
+                {
+                  "explain": "Both agree to 4 significant figures.",
+                  "work": "\\(\\ln\\dfrac{5}{4}\\approx0.2231\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Stopping early gives the other values."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "4 significant figures",
+                  "note": "Use both bounds."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.2231\\)",
+                "\\(0.2232\\)",
+                "\\(0.2229\\)",
+                "\\(0.2240\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bhhs2022-ext2-q16d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "This question is about the function \\(y=x^k+(c-x)^k\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q16di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) If \\(y=x^k+(c-x)^k\\), where \\(c>0,k>0,k\\ne1\\), show that \\(y\\) has a single stationary point between \\(x=0\\) and \\(x=c\\).",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Derivative.",
+                  "work": "\\(y'=k\\left[x^{k-1}-(c-x)^{k-1}\\right]\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(x^{k-1}=(c-x)^{k-1}\\)"
+                },
+                {
+                  "explain": "Since \\(k\\ne1\\) and both bases are positive,",
+                  "work": "\\(x=c-x\\Rightarrow x=\\dfrac{c}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "One solution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "16di",
+                "origin": "teacher"
+              },
+              "answer": "\\(y'=0\\) only at \\(x=\\dfrac c2\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q16dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that the stationary point is a maximum if \\(k<1\\) and a minimum if \\(k>1\\).",
+              "hint": "Second derivative.",
+              "steps": [
+                {
+                  "explain": "Differentiate again.",
+                  "work": "\\(y''=k(k-1)\\left[x^{k-2}+(c-x)^{k-2}\\right]\\)"
+                },
+                {
+                  "explain": "The bracket is positive, so the sign is that of \\(k-1\\).",
+                  "work": "\\(k<1:\\ \\text{max},\\quad k>1:\\ \\text{min}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum",
+                  "note": "Sign of the second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "16dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(y''=k(k-1)[x^{k-2}+(c-x)^{k-2}]\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q16diii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence show that if \\(a>0,b>0,a\\ne b\\), then \\(\\dfrac{a^k+b^k}{2}<\\left(\\dfrac{a+b}{2}\\right)^k\\) if \\(0<k<1\\) and \\(\\dfrac{a^k+b^k}{2}>\\left(\\dfrac{a+b}{2}\\right)^k\\) if \\(k>1\\).",
+              "hint": "Choose \\(c=a+b\\).",
+              "steps": [
+                {
+                  "explain": "Let \\(c=a+b\\), \\(x=a\\).",
+                  "work": "\\(y(a)=a^k+b^k\\)"
+                },
+                {
+                  "explain": "At the stationary point.",
+                  "work": "\\(y\\left(\\dfrac{c}{2}\\right)=2\\left(\\dfrac{a+b}{2}\\right)^k\\)"
+                },
+                {
+                  "explain": "\\(a\\ne b\\) so \\(a\\ne\\dfrac c2\\). For \\(0<k<1\\) it is the only maximum.",
+                  "work": "\\(a^k+b^k<2\\left(\\dfrac{a+b}{2}\\right)^k\\)"
+                },
+                {
+                  "explain": "For \\(k>1\\) it is the only minimum.",
+                  "work": "\\(a^k+b^k>2\\left(\\dfrac{a+b}{2}\\right)^k\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Choose c = a + b."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "16diii",
+                "origin": "teacher"
+              },
+              "answer": "Take \\(c=a+b\\) and compare \\(y(a)\\) with \\(y\\left(\\dfrac c2\\right)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "16d",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -3458,6 +3458,57 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-ext2-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the Cartesian equation of the line \\(\\underset{\\sim}{r}=3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+\\lambda(2\\underset{\\sim}{i}+\\underset{\\sim}{j})\\).",
+          "hint": "Eliminate \\(\\lambda\\).",
+          "steps": [
+            {
+              "explain": "Components.",
+              "work": "\\(x=3+2\\lambda,\\quad y=-4+\\lambda\\)"
+            },
+            {
+              "explain": "Solve for \\(\\lambda\\).",
+              "work": "\\(\\lambda=y+4\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(x=2y+11\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(y=\\dfrac{x-11}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not pass through \\((3,-4)\\) with gradient \\(\\dfrac12\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Cartesian equation",
+              "note": "Eliminate the parameter."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\dfrac{x-11}{2}\\)",
+            "\\(y=\\dfrac{x+5}{2}\\)",
+            "\\(y=2x-10\\)",
+            "\\(y=\\dfrac{x-3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7513,6 +7564,65 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-ext2-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find a unit vector that is perpendicular to both \\(\\begin{bmatrix}3\\cr-2\\cr1\\end{bmatrix}\\) and \\(\\begin{bmatrix}1\\cr4\\cr-1\\end{bmatrix}\\).",
+          "hint": "Two dot products equal zero.",
+          "steps": [
+            {
+              "explain": "Let the vector be \\((x,y,z)\\).",
+              "work": "\\(3x-2y+z=0,\\quad x+4y-z=0\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(4x+2y=0\\Rightarrow y=-2x\\)"
+            },
+            {
+              "explain": "Then",
+              "work": "\\(z=x+4y=-7x\\)"
+            },
+            {
+              "explain": "Take \\(x=-1\\).",
+              "work": "\\((-1,2,7)\\)"
+            },
+            {
+              "explain": "Length.",
+              "work": "\\(\\sqrt{54}=3\\sqrt6\\)"
+            },
+            {
+              "explain": "Unit vector.",
+              "work": "\\(\\dfrac{1}{3\\sqrt6}(-1,2,7)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Check both dot products and the length."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Divide by the length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3\\sqrt6}\\begin{bmatrix}-1\\cr2\\cr7\\end{bmatrix}\\)",
+            "\\(\\dfrac{1}{3\\sqrt6}\\begin{bmatrix}1\\cr2\\cr7\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}-1\\cr2\\cr7\\end{bmatrix}\\)",
+            "\\(\\dfrac{1}{\\sqrt{54}}\\begin{bmatrix}-1\\cr-2\\cr7\\end{bmatrix}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9635,6 +9745,152 @@
             "\\(\\underset{\\sim}{r}=(4\\underset{\\sim}{i}+3\\underset{\\sim}{j})+\\lambda(-3\\underset{\\sim}{i}+4\\underset{\\sim}{j})\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the length of the vector \\(-2\\underset{\\sim}{i}-3\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\)?",
+          "hint": "Square, add, square root.",
+          "steps": [
+            {
+              "explain": "Square each component.",
+              "work": "\\(4+9+36=49\\)"
+            },
+            {
+              "explain": "Square root.",
+              "work": "\\(\\sqrt{49}=7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "1 adds the components, 11 adds their sizes, 49 forgets the root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "length",
+              "note": "Magnitude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(7\\)",
+            "\\(11\\)",
+            "\\(49\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "bhhs2022-ext2-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider two points \\(P(-1,3,1)\\) and \\(Q(2,4,5)\\) in three-dimensional space.",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the midpoint of \\(PQ\\).",
+              "hint": "Average the coordinates.",
+              "steps": [
+                {
+                  "explain": "Average.",
+                  "work": "\\(\\left(\\dfrac{1}{2},\\dfrac{7}{2},3\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "These add or subtract without halving."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "midpoint",
+                  "note": "Average."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac{1}{2},\\dfrac{7}{2},3\\right)\\)",
+                "\\(\\left(\\dfrac{3}{2},\\dfrac{1}{2},2\\right)\\)",
+                "\\((1,7,6)\\)",
+                "\\((3,1,4)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-ext2-q12bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) If \\(P\\) and \\(Q\\) are the endpoints of the diameter of a sphere, find a vector equation of the sphere.",
+              "hint": "Centre is the midpoint; radius is half the diameter.",
+              "steps": [
+                {
+                  "explain": "Diameter.",
+                  "work": "\\(|PQ|=\\sqrt{9+1+16}=\\sqrt{26}\\)"
+                },
+                {
+                  "explain": "Radius.",
+                  "work": "\\(\\dfrac{\\sqrt{26}}{2}\\)"
+                },
+                {
+                  "explain": "Equation.",
+                  "work": "\\(|\\underset{\\sim}{r}-\\underset{\\sim}{c}|=\\dfrac{\\sqrt{26}}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Radius or sign of the centre is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "diameter",
+                  "note": "Halve the length."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left|\\underset{\\sim}{r}-\\left(\\dfrac{1}{2}\\underset{\\sim}{i}+\\dfrac{7}{2}\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\right|=\\dfrac{\\sqrt{26}}{2}\\)",
+                "\\(\\left|\\underset{\\sim}{r}-\\left(\\dfrac{1}{2}\\underset{\\sim}{i}+\\dfrac{7}{2}\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\right|=\\sqrt{26}\\)",
+                "\\(\\left|\\underset{\\sim}{r}+\\left(\\dfrac{1}{2}\\underset{\\sim}{i}+\\dfrac{7}{2}\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\right|=\\dfrac{\\sqrt{26}}{2}\\)",
+                "\\(\\left|\\underset{\\sim}{r}-\\left(\\dfrac{1}{2}\\underset{\\sim}{i}+\\dfrac{7}{2}\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\right|=\\dfrac{13}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14775,6 +15031,148 @@
             "\\(-\\dfrac{3}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the angle, to the nearest degrees, between the vectors \\(\\underset{\\sim}{i}+2\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\) and \\(-2\\underset{\\sim}{i}-4\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\)?",
+          "hint": "Is one vector a multiple of the other?",
+          "steps": [
+            {
+              "explain": "Compare.",
+              "work": "\\((-2,-4,6)=-2(1,2,-3)\\)"
+            },
+            {
+              "explain": "Negative multiple: opposite directions.",
+              "work": "\\(\\theta=180^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0 would need a positive multiple."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle",
+              "note": "Look for a multiple first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0\\)",
+            "\\(119\\)",
+            "\\(136\\)",
+            "\\(180\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "bhhs2022-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{a}=\\begin{bmatrix}-1\\cr-2\\cr4\\end{bmatrix}\\) and \\(\\underset{\\sim}{b}=\\begin{bmatrix}3\\cr-1\\cr2\\end{bmatrix}\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\).",
+              "hint": "Multiply matching components.",
+              "steps": [
+                {
+                  "explain": "Compute.",
+                  "work": "\\(-3+2+8=7\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(7\\)",
+                "\\(13\\)",
+                "\\(3\\)",
+                "\\(-7\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the vector projection of \\(\\underset{\\sim}{a}\\) onto \\(\\underset{\\sim}{b}\\).",
+              "hint": "Divide by \\(|b|^2\\).",
+              "steps": [
+                {
+                  "explain": "Length squared.",
+                  "work": "\\(|b|^2=14\\)"
+                },
+                {
+                  "explain": "Projection.",
+                  "work": "\\(\\dfrac{7}{14}\\,\\underset{\\sim}{b}=\\dfrac{1}{2}\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Wrong vector or divisor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector projection",
+                  "note": "Parallel to b."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{2}\\begin{bmatrix}3\\cr-1\\cr2\\end{bmatrix}\\)",
+                "\\(\\dfrac{1}{3}\\begin{bmatrix}-1\\cr-2\\cr4\\end{bmatrix}\\)",
+                "\\(7\\begin{bmatrix}3\\cr-1\\cr2\\end{bmatrix}\\)",
+                "\\(\\dfrac{1}{3}\\begin{bmatrix}3\\cr-1\\cr2\\end{bmatrix}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18372,6 +18770,108 @@
             "school": "Cranbrook School",
             "grade": "12",
             "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bhhs2022-ext2-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Varignon’s theorem states that the midpoints of any quadrilateral join to form a parallelogram. Let \\(ABCD\\) be a quadrilateral and \\(EFGH\\) be the quadrilateral obtained by joining the midpoints of the edges of \\(ABCD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"300.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"250.0\" x2=\"30.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"30.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"200.0\" x2=\"50.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"90.0\" x2=\"185.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"165.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"310.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"17.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"185.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"314.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"161.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"37.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q13ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(\\overrightarrow{HE}=\\dfrac{1}{2}\\overrightarrow{DB}\\).",
+              "hint": "Go from \\(H\\) to \\(E\\) through \\(A\\).",
+              "steps": [
+                {
+                  "explain": "Path through \\(A\\).",
+                  "work": "\\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"300.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"250.0\" x2=\"30.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"30.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"200.0\" x2=\"50.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"90.0\" x2=\"185.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"165.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"310.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"17.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"185.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"314.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"161.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"37.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Midpoints.",
+                  "work": "\\(\\overrightarrow{HA}=\\dfrac{1}{2}\\overrightarrow{DA},\\ \\overrightarrow{AE}=\\dfrac{1}{2}\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\overrightarrow{HE}=\\dfrac{1}{2}\\overrightarrow{DB}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use midpoints."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{HE}=\\dfrac12\\overrightarrow{DA}+\\dfrac12\\overrightarrow{AB}=\\dfrac12\\overrightarrow{DB}\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q13aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Hence prove Varignon’s theorem, i.e. show that \\(EFGH\\) is a parallelogram.",
+              "hint": "Repeat (i) on the other side.",
+              "steps": [
+                {
+                  "explain": "Similarly through \\(C\\).",
+                  "work": "\\(\\overrightarrow{GF}=\\dfrac{1}{2}\\overrightarrow{DC}+\\dfrac{1}{2}\\overrightarrow{CB}=\\dfrac{1}{2}\\overrightarrow{DB}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"300.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"250.0\" x2=\"30.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"30.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"200.0\" x2=\"50.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"90.0\" x2=\"185.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"165.0\" y2=\"200.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"310.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"17.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"185.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"314.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"161.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"37.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\overrightarrow{HE}=\\overrightarrow{GF}\\)"
+                },
+                {
+                  "explain": "One pair of sides is equal and parallel.",
+                  "work": "\\(EFGH\\ \\text{is a parallelogram}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence prove",
+                  "note": "Opposite sides equal and parallel."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{GF}=\\dfrac12\\overrightarrow{DB}=\\overrightarrow{HE}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "13a",
             "origin": "teacher"
           }
         }

@@ -3433,6 +3433,104 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(P(z)=z^8-\\dfrac{5}{2}z^4+1\\). The complex number \\(w\\) is a root of \\(P(z)=0\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q14ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(iw\\) and \\(\\dfrac{1}{w}\\) are also roots of \\(P(z)=0\\).",
+              "hint": "Substitute into \\(P\\).",
+              "steps": [
+                {
+                  "explain": "Since \\(i^4=1\\),",
+                  "work": "\\(P(iw)=w^8-\\dfrac{5}{2}w^4+1=0\\)"
+                },
+                {
+                  "explain": "For the reciprocal,",
+                  "work": "\\(P\\left(\\dfrac{1}{w}\\right)=\\dfrac{1-\\frac{5}{2}w^4+w^8}{w^8}=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(iw)=P(w)=0\\) and \\(P\\left(\\dfrac1w\\right)=\\dfrac{P(w)}{w^8}=0\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q14aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, find all roots of \\(P(z)=0\\).",
+              "hint": "Let \\(u=z^4\\).",
+              "steps": [
+                {
+                  "explain": "Quadratic.",
+                  "work": "\\(u^2-\\dfrac{5}{2}u+1=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(u=2\\ \\text{or}\\ \\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Fourth roots, using \\(iw\\).",
+                  "work": "\\(\\pm2^{\\frac{1}{4}},\\pm2^{\\frac{1}{4}}i,\\pm2^{-\\frac{1}{4}},\\pm2^{-\\frac{1}{4}}i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "There must be eight roots, each a fourth root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "all roots",
+                  "note": "Eight roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pm2^{\\frac{1}{4}},\\ \\pm2^{\\frac{1}{4}}i,\\ \\pm2^{-\\frac{1}{4}},\\ \\pm2^{-\\frac{1}{4}}i\\)",
+                "\\(\\pm2,\\ \\pm2i,\\ \\pm\\dfrac{1}{2},\\ \\pm\\dfrac{1}{2}i\\)",
+                "\\(\\pm2^{\\frac{1}{4}},\\ \\pm2^{-\\frac{1}{4}}\\)",
+                "\\(\\pm\\sqrt2,\\ \\pm\\sqrt2\\,i,\\ \\pm\\dfrac{1}{\\sqrt2},\\ \\pm\\dfrac{1}{\\sqrt2}i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14420,6 +14518,113 @@
             "school": "Cranbrook School",
             "grade": "12",
             "number": "16a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bhhs2022-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(1,\\omega,\\omega^2\\) be the cube roots of 1 and \\(\\omega\\ne1\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) State the values of \\(\\omega^3\\) and \\(1+\\omega+\\omega^2\\).",
+              "hint": "\\(\\omega\\) is a root of \\(z^3-1=0\\).",
+              "steps": [
+                {
+                  "explain": "Root of unity.",
+                  "work": "\\(\\omega^3=1\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((\\omega-1)(\\omega^2+\\omega+1)=0\\)"
+                },
+                {
+                  "explain": "\\(\\omega\\ne1\\).",
+                  "work": "\\(1+\\omega+\\omega^2=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "State",
+                  "note": "Standard results."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\omega^3=1\\) and \\(1+\\omega+\\omega^2=0\\)",
+                "\\(\\omega^3=0\\) and \\(1+\\omega+\\omega^2=1\\)",
+                "\\(\\omega^3=1\\) and \\(1+\\omega+\\omega^2=1\\)",
+                "\\(\\omega^3=-1\\) and \\(1+\\omega+\\omega^2=0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence evaluate \\((1-\\omega)(1-\\omega^2)(1-\\omega^4)(1-\\omega^5)(1-\\omega^7)(1-\\omega^8)\\).",
+              "hint": "Reduce the powers using \\(\\omega^3=1\\).",
+              "steps": [
+                {
+                  "explain": "Reduce.",
+                  "work": "\\(\\omega^4=\\omega,\\ \\omega^5=\\omega^2,\\ \\omega^7=\\omega,\\ \\omega^8=\\omega^2\\)"
+                },
+                {
+                  "explain": "One pair.",
+                  "work": "\\((1-\\omega)(1-\\omega^2)=1-\\omega-\\omega^2+1=3\\)"
+                },
+                {
+                  "explain": "Three pairs.",
+                  "work": "\\(3^3=27\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Count the pairs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence evaluate",
+                  "note": "Group in pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(27\\)",
+                "\\(9\\)",
+                "\\(3\\)",
+                "\\(-27\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "13b",
             "origin": "teacher"
           }
         }

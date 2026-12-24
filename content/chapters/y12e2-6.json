@@ -8791,6 +8791,113 @@
             "\\(2\\ln5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about partial fractions.",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q11di",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the real numbers \\(a\\) and \\(b\\), such that \\(\\dfrac{5x^2-3x+13}{(x-1)(x^2+4)}\\equiv\\dfrac{a}{x-1}+\\dfrac{bx-1}{x^2+4}\\).",
+              "hint": "Put \\(x=1\\).",
+              "steps": [
+                {
+                  "explain": "Multiply through.",
+                  "work": "\\(5x^2-3x+13=a(x^2+4)+(bx-1)(x-1)\\)"
+                },
+                {
+                  "explain": "\\(x=1\\).",
+                  "work": "\\(15=5a\\Rightarrow a=3\\)"
+                },
+                {
+                  "explain": "\\(x^2\\) terms.",
+                  "work": "\\(5=a+b\\Rightarrow b=2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They fail the identity at some \\(x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Substitute x = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=3,\\ b=2\\)",
+                "\\(a=2,\\ b=3\\)",
+                "\\(a=3,\\ b=-2\\)",
+                "\\(a=5,\\ b=0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bhhs2022-ext2-q11dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, find \\(\\displaystyle\\int\\dfrac{5x^2-3x+13}{(x-1)(x^2+4)}\\,dx\\).",
+              "hint": "Split the second fraction.",
+              "steps": [
+                {
+                  "explain": "Split.",
+                  "work": "\\(\\dfrac{3}{x-1}+\\dfrac{2x}{x^2+4}-\\dfrac{1}{x^2+4}\\)"
+                },
+                {
+                  "explain": "Integrate each.",
+                  "work": "\\(3\\ln|x-1|+\\ln(x^2+4)-\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check the factor \\(\\dfrac12\\) and the sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Three standard integrals."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\ln|x-1|+\\ln(x^2+4)-\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+C\\)",
+                "\\(3\\ln|x-1|+2\\ln(x^2+4)-\\tan^{-1}\\dfrac{x}{2}+C\\)",
+                "\\(3\\ln|x-1|+\\ln(x^2+4)-\\tan^{-1}\\dfrac{x}{2}+C\\)",
+                "\\(3\\ln|x-1|+\\ln(x^2+4)+\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10862,6 +10969,49 @@
             "\\(\\tan^{-1}(x+3)+C\\)",
             "\\(\\dfrac{1}{3}\\tan^{-1}\\dfrac{x-3}{3}+C\\)",
             "\\(\\ln(x^2-6x+10)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{-x^2+6x-5}}\\,dx\\)?",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(-x^2+6x-5=4-(x-3)^2\\)"
+            },
+            {
+              "explain": "Standard integral.",
+              "work": "\\(\\sin^{-1}\\dfrac{x-3}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\cos^{-1}\\) has the opposite sign; the log forms need a different sign pattern."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}\\left(\\dfrac{x-3}{2}\\right)+C\\)",
+            "\\(\\cos^{-1}\\left(\\dfrac{x-3}{2}\\right)+C\\)",
+            "\\(\\ln\\left|x-3+\\sqrt{(x-3)^2+4}\\right|+C\\)",
+            "\\(\\ln\\left|x-3+\\sqrt{(x-3)^2-4}\\right|+C\\)"
           ],
           "answer": 0
         }
@@ -13558,6 +13708,53 @@
             "\\(\\left(x+\\dfrac{2x^3}{3}\\right)e^{x^2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use integration by parts to find \\(\\displaystyle\\int x^3\\log_ex\\,dx\\).",
+          "hint": "Differentiate the logarithm.",
+          "steps": [
+            {
+              "explain": "Choose.",
+              "work": "\\(u=\\ln x,\\ dv=x^3dx\\)"
+            },
+            {
+              "explain": "Parts.",
+              "work": "\\(\\dfrac{x^4}{4}\\ln x-\\int\\dfrac{x^3}{4}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{x^4}{4}\\ln x-\\dfrac{x^4}{16}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Sign or coefficient errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by parts",
+              "note": "u = ln x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x^4}{4}\\log_ex-\\dfrac{x^4}{16}+C\\)",
+            "\\(\\dfrac{x^4}{4}\\log_ex+\\dfrac{x^4}{16}+C\\)",
+            "\\(\\dfrac{x^4}{4}\\log_ex-\\dfrac{x^4}{4}+C\\)",
+            "\\(3x^2\\log_ex+x^2+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14852,6 +15049,61 @@
             "\\(\\dfrac{1}{8}\\sin^{-1}x+\\dfrac{1}{8}x\\sqrt{1-x^2}\\,(1-2x^2)+C\\)",
             "\\(\\dfrac{1}{4}\\sin^{-1}x-\\dfrac{1}{4}x\\sqrt{1-x^2}\\,(1-2x^2)+C\\)",
             "\\(-\\dfrac{1}{3}(1-x^2)^{\\frac{3}{2}}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q16a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{\\sqrt{25x^2-4}}{x}\\,dx\\).",
+          "hint": "Let \\(x=\\dfrac25\\sec\\theta\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(x=\\dfrac{2}{5}\\sec\\theta,\\ \\dfrac{dx}{x}=\\tan\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "The root.",
+              "work": "\\(\\sqrt{25x^2-4}=2\\tan\\theta\\)"
+            },
+            {
+              "explain": "Integral.",
+              "work": "\\(\\int2\\tan^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use \\(\\tan^2\\theta=\\sec^2\\theta-1\\).",
+              "work": "\\(2\\tan\\theta-2\\theta+C\\)"
+            },
+            {
+              "explain": "Back to \\(x\\).",
+              "work": "\\(\\sqrt{25x^2-4}-2\\sec^{-1}\\dfrac{5x}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Check the sign and the inverse function."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Secant substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt{25x^2-4}-2\\sec^{-1}\\dfrac{5x}{2}+C\\)",
+            "\\(\\sqrt{25x^2-4}+2\\sec^{-1}\\dfrac{5x}{2}+C\\)",
+            "\\(\\dfrac{1}{2}\\sqrt{25x^2-4}-\\sec^{-1}\\dfrac{5x}{2}+C\\)",
+            "\\(\\sqrt{25x^2-4}-2\\sin^{-1}\\dfrac{5x}{2}+C\\)"
           ],
           "answer": 0
         }
@@ -20138,6 +20390,175 @@
             "number": "16b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2022-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "For \\(n=0,1,2,\\ldots\\), let \\(I_n=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^n\\theta\\,d\\theta\\).",
+          "parts": [
+            {
+              "id": "bhhs2022-ext2-q15ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(I_1=\\dfrac{1}{2}\\ln2\\).",
+              "hint": "Write \\(\\tan\\theta\\) as a fraction.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(I_1=\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}=\\dfrac{1}{2}\\ln2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Log integral."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(I_1=[-\\ln\\cos\\theta]_0^{\\frac{\\pi}{4}}\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that for \\(n\\ge2\\), \\(I_n+I_{n-2}=\\dfrac{1}{n-1}\\).",
+              "hint": "Factor out \\(\\tan^{n-2}\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Add.",
+                  "work": "\\(I_n+I_{n-2}=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta\\sec^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{\\tan^{n-1}\\theta}{n-1}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use \\(\\sec^2\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan^{n-2}\\theta(1+\\tan^2\\theta)=\\tan^{n-2}\\theta\\sec^2\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q15aiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) For \\(n\\ge2\\), explain why \\(I_n<I_{n-2}\\), and deduce that \\(\\dfrac{1}{2(n+1)}<I_n<\\dfrac{1}{2(n-1)}\\).",
+              "hint": "Compare powers of a number below 1.",
+              "steps": [
+                {
+                  "explain": "On \\(0<\\theta<\\dfrac\\pi4\\), \\(0<\\tan\\theta<1\\).",
+                  "work": "\\(\\tan^n\\theta<\\tan^{n-2}\\theta\\Rightarrow I_n<I_{n-2}\\)"
+                },
+                {
+                  "explain": "Upper bound.",
+                  "work": "\\(2I_n<I_n+I_{n-2}=\\dfrac{1}{n-1}\\)"
+                },
+                {
+                  "explain": "Lower bound.",
+                  "work": "\\(2I_n>I_n+I_{n+2}=\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{1}{2(n+1)}<I_n<\\dfrac{1}{2(n-1)}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "deduce",
+                  "note": "Use (ii) twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(0<\\tan\\theta<1\\) gives \\(I_{n+2}<I_n<I_{n-2}\\); use (ii) twice.",
+              "manual": true
+            },
+            {
+              "id": "bhhs2022-ext2-q15aiv",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iv) By using the recurrence relation of part (ii), find \\(I_5\\) and deduce that \\(\\dfrac{2}{3}<\\ln2<\\dfrac{3}{4}\\).",
+              "hint": "Step from \\(I_1\\) to \\(I_5\\).",
+              "steps": [
+                {
+                  "explain": "\\(I_3\\).",
+                  "work": "\\(I_3=\\dfrac{1}{2}-I_1\\)"
+                },
+                {
+                  "explain": "\\(I_5\\).",
+                  "work": "\\(I_5=\\dfrac{1}{4}-I_3=\\dfrac{1}{2}\\ln2-\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Bounds from (iii) with \\(n=5\\).",
+                  "work": "\\(\\dfrac{1}{12}<\\dfrac{1}{2}\\ln2-\\dfrac{1}{4}<\\dfrac{1}{8}\\)"
+                },
+                {
+                  "explain": "Add \\(\\dfrac14\\) and double.",
+                  "work": "\\(\\dfrac{2}{3}<\\ln2<\\dfrac{3}{4}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find",
+                  "note": "Recurrence then bounds."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "15aiv",
+                "origin": "teacher"
+              },
+              "answer": "\\(I_5=\\dfrac12\\ln2-\\dfrac14\\), and \\(\\dfrac1{12}<I_5<\\dfrac18\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22528,6 +22949,49 @@
             "\\(a=\\dfrac{1}{3}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "bhhs2022-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\cot x\\,dx\\)?",
+          "hint": "Write \\(\\cot x\\) as a fraction.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int\\dfrac{\\cos x}{\\sin x}\\,dx\\)"
+            },
+            {
+              "explain": "The top is the derivative of the bottom.",
+              "work": "\\(\\ln|\\sin x|+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiating them does not give \\(\\cot x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Log of the denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln|\\sin x|+c\\)",
+            "\\(\\dfrac{\\cot^2x}{2}+c\\)",
+            "\\(\\mathrm{cosec}^2x+c\\)",
+            "\\(\\ln|\\mathrm{cosec}\\,x|+\\cot x+c\\)"
+          ],
+          "answer": 0
         }
       ]
     },

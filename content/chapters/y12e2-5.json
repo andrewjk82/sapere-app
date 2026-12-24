@@ -1647,6 +1647,61 @@
             "\\(2\\ln2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bhhs2022-ext2-q11e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac{x}{2}\\), or otherwise, calculate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\sin x+4\\cos x}\\).",
+          "hint": "The denominator becomes a perfect square.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "Denominator times \\(1+t^2\\).",
+              "work": "\\(5+5t^2+6t+4-4t^2=(t+3)^2\\)"
+            },
+            {
+              "explain": "Integral.",
+              "work": "\\(\\int_0^1\\dfrac{2\\,dt}{(t+3)^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\dfrac{2}{t+3}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(-\\dfrac{1}{2}+\\dfrac{2}{3}=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A factor of 2 or a limit was lost."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "New limits 0 and 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2022 Year 12 Trial HSC Mathematics Extension 2",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
