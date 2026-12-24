@@ -4780,15 +4780,23 @@
           "hint": "The conjugate is also a zero, and the zeros add to 0.",
           "steps": [
             {
-              "explain": "Zeros.",
-              "work": "\\(2-3i,\\ 2+3i,\\ -4\\)"
+              "explain": "Real coefficients mean the conjugate is also a zero.",
+              "work": "\\(2\\pm3i\\)"
             },
             {
-              "explain": "Pairs.",
+              "explain": "The three zeros add to 0 since there is no \\(z^2\\) term.",
+              "work": "\\(r=-4\\)"
+            },
+            {
+              "explain": "Product of the pair.",
+              "work": "\\((2-3i)(2+3i)=13\\)"
+            },
+            {
+              "explain": "\\(p\\) is the sum of products in pairs.",
               "work": "\\(p=13+(-4)(4)=-3\\)"
             },
             {
-              "explain": "Product.",
+              "explain": "\\(q\\) is minus the product of the zeros.",
               "work": "\\(q=-(13)(-4)=52\\)"
             },
             {
@@ -12076,11 +12084,23 @@
           "hint": "Shift by \\(\\dfrac{\\pi}{2}\\) and see what happens.",
           "steps": [
             {
-              "explain": "Shift.",
-              "work": "\\(\\left|\\sin\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\cos x|,\\ \\left|\\cos\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\sin x|\\)"
+              "explain": "Shift by a quarter turn.",
+              "work": "\\(x\\to x+\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "The two terms swap, so \\(f\\) repeats.",
+              "explain": "The sine term becomes this.",
+              "work": "\\(\\left|\\sin\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\cos x|\\)"
+            },
+            {
+              "explain": "The cosine term becomes this.",
+              "work": "\\(\\left|\\cos\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\sin x|\\)"
+            },
+            {
+              "explain": "The two terms swap, so the value repeats.",
+              "work": "\\(f\\left(x+\\dfrac{\\pi}{2}\\right)=f(x)\\)"
+            },
+            {
+              "explain": "No smaller shift works, so",
               "work": "\\(T=\\dfrac{\\pi}{2}\\)"
             },
             {

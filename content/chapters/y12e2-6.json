@@ -6469,16 +6469,24 @@
           "hint": "Divide top and bottom by \\(x^2\\) and let \\(u=x-\\dfrac1x\\).",
           "steps": [
             {
-              "explain": "Divide.",
-              "work": "\\(\\int\\dfrac{1+\\dfrac{1}{x^2}}{x^2+1+\\dfrac{1}{x^2}}\\,dx\\)"
+              "explain": "Divide top and bottom by \\(x^2\\).",
+              "work": "\\(\\dfrac{1+\\dfrac{1}{x^2}}{x^2+1+\\dfrac{1}{x^2}}\\)"
             },
             {
-              "explain": "\\(u=x-\\dfrac1x\\).",
-              "work": "\\(\\int\\dfrac{du}{u^2+3}\\)"
+              "explain": "Let \\(u=x-\\dfrac1x\\).",
+              "work": "\\(du=\\left(1+\\dfrac{1}{x^2}\\right)dx\\)"
+            },
+            {
+              "explain": "Rewrite the denominator.",
+              "work": "\\(x^2+\\dfrac{1}{x^2}+1=u^2+3\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x^2-1}{\\sqrt3\\,x}+C\\)"
+              "work": "\\(\\int\\dfrac{du}{u^2+3}=\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^2-1}{\\sqrt3\\,x}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11678,12 +11686,24 @@
               "hint": "Substitute \\(x=\\dfrac12\\) and \\(x=-1\\).",
               "steps": [
                 {
-                  "explain": "Identity.",
+                  "explain": "Multiply out the denominators.",
                   "work": "\\(9=A(x+1)^2+B(2x-1)(x+1)+C(2x-1)\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(A=4,\\ C=-3,\\ B=-2\\)"
+                  "explain": "Put \\(x=\\dfrac12\\).",
+                  "work": "\\(9=\\dfrac94A\\ \\Rightarrow\\ A=4\\)"
+                },
+                {
+                  "explain": "Put \\(x=-1\\).",
+                  "work": "\\(9=-3C\\ \\Rightarrow\\ C=-3\\)"
+                },
+                {
+                  "explain": "Compare \\(x^2\\).",
+                  "work": "\\(A+2B=0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(B=-2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11721,12 +11741,24 @@
               "hint": "\\(\\displaystyle\\int\\dfrac{4}{2x-1}\\,dx=2\\ln|2x-1|\\).",
               "steps": [
                 {
-                  "explain": "Antiderivative.",
-                  "work": "\\(2\\ln|2x-1|-2\\ln|x+1|+\\dfrac{3}{x+1}\\)"
+                  "explain": "Use (i).",
+                  "work": "\\(\\int_1^2\\left(\\dfrac{4}{2x-1}-\\dfrac{2}{x+1}-\\dfrac{3}{(x+1)^2}\\right)dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(1-\\left(\\dfrac32-2\\ln2\\right)=2\\ln2-\\dfrac12\\)"
+                  "explain": "Integrate.",
+                  "work": "\\(2\\ln(2x-1)-2\\ln(x+1)+\\dfrac{3}{x+1}\\)"
+                },
+                {
+                  "explain": "At \\(x=2\\).",
+                  "work": "\\(2\\ln3-2\\ln3+1=1\\)"
+                },
+                {
+                  "explain": "At \\(x=1\\).",
+                  "work": "\\(-2\\ln2+\\dfrac32\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(2\\ln2-\\dfrac12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14740,7 +14772,15 @@
           "steps": [
             {
               "explain": "Complete the square.",
-              "work": "\\(4-(2x-1)^2\\)"
+              "work": "\\(3+4x-4x^2=4-(2x-1)^2\\)"
+            },
+            {
+              "explain": "Let \\(u=2x-1\\).",
+              "work": "\\(du=2\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac12\\int\\dfrac{du}{\\sqrt{4-u^2}}\\)"
             },
             {
               "explain": "Integrate.",
@@ -18053,16 +18093,24 @@
           "hint": "Take \\(e^t\\) outside and integrate \\(ye^{-y}\\) by parts.",
           "steps": [
             {
-              "explain": "Factor.",
-              "work": "\\(F=e^t\\int_0^t y\\,e^{-y}\\,dy\\)"
+              "explain": "Write out the integral.",
+              "work": "\\(F(t)=\\int_0^te^{t-y}y\\,dy\\)"
             },
             {
-              "explain": "By parts.",
-              "work": "\\(\\int_0^t y\\,e^{-y}\\,dy=1-(1+t)e^{-t}\\)"
+              "explain": "Take \\(e^t\\) outside.",
+              "work": "\\(e^t\\int_0^{t}y\\,e^{-y}\\,dy\\)"
+            },
+            {
+              "explain": "Use parts.",
+              "work": "\\(\\int ye^{-y}\\,dy=-ye^{-y}-e^{-y}\\)"
+            },
+            {
+              "explain": "Evaluate from 0 to \\(t\\).",
+              "work": "\\(1-(1+t)e^{-t}\\)"
             },
             {
               "explain": "Multiply.",
-              "work": "\\(F=e^t-(1+t)\\)"
+              "work": "\\(F(t)=e^t-(1+t)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -27255,12 +27303,20 @@
               "hint": "Differentiate \\(x^n\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_n=x^n\\dfrac{e^{ax}}{a}-\\int nx^{n-1}\\dfrac{e^{ax}}{a}\\,dx\\)"
+                  "explain": "Use parts.",
+                  "work": "\\(u=x^n,\\quad v'=e^{ax}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(I_n=\\dfrac{x^ne^{ax}}{a}-\\dfrac{n}{a}\\,I_{n-1}\\ \\blacksquare\\)"
+                  "explain": "Then",
+                  "work": "\\(u'=nx^{n-1},\\quad v=\\dfrac{e^{ax}}{a}\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_n=\\dfrac{x^ne^{ax}}{a}-\\int nx^{n-1}\\dfrac{e^{ax}}{a}\\,dx\\)"
+                },
+                {
+                  "explain": "Recognise \\(I_{n-1}\\).",
+                  "work": "\\(I_n=\\dfrac{x^ne^{ax}}{a}-\\dfrac na I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27289,16 +27345,24 @@
               "hint": "Start from \\(I_0\\).",
               "steps": [
                 {
-                  "explain": "\\(I_0\\).",
-                  "work": "\\(\\dfrac{e^2-1}{2}\\)"
+                  "explain": "With \\(a=2\\) over 0 to 1.",
+                  "work": "\\(I_n=\\dfrac{e^2}{2}-\\dfrac n2I_{n-1}\\)"
                 },
                 {
-                  "explain": "Climb.",
-                  "work": "\\(I_1=\\dfrac{e^2+1}{4},\\ I_2=\\dfrac{e^2-1}{4}\\)"
+                  "explain": "Start.",
+                  "work": "\\(I_0=\\dfrac{e^2-1}{2}\\)"
                 },
                 {
-                  "explain": "\\(I_3\\).",
-                  "work": "\\(\\dfrac{e^2}{2}-\\dfrac32I_2=\\dfrac{e^2+3}{8}\\)"
+                  "explain": "\\(n=1\\).",
+                  "work": "\\(I_1=\\dfrac{e^2+1}{4}\\)"
+                },
+                {
+                  "explain": "\\(n=2\\).",
+                  "work": "\\(I_2=\\dfrac{e^2-1}{4}\\)"
+                },
+                {
+                  "explain": "\\(n=3\\).",
+                  "work": "\\(I_3=\\dfrac{e^2}{2}-\\dfrac32I_2=\\dfrac{e^2+3}{8}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

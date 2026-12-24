@@ -4292,8 +4292,20 @@
               "hint": "Multiply by the conjugate.",
               "steps": [
                 {
-                  "explain": "Realise.",
-                  "work": "\\(\\dfrac1z=\\dfrac{1+i}{2}\\)"
+                  "explain": "Make the denominator real by using the conjugate.",
+                  "work": "\\(\\dfrac1z=\\dfrac{1}{1-i}\\times\\dfrac{1+i}{1+i}\\)"
+                },
+                {
+                  "explain": "Simplify the denominator.",
+                  "work": "\\((1-i)(1+i)=2\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac1z=\\dfrac12+\\dfrac12i\\)"
+                },
+                {
+                  "explain": "Read the imaginary part.",
+                  "work": "\\(\\mathrm{Im}\\left(\\dfrac1z\\right)=\\dfrac12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4331,12 +4343,20 @@
               "hint": "Square first.",
               "steps": [
                 {
-                  "explain": "Square.",
-                  "work": "\\((1-i)^2=-2i\\)"
+                  "explain": "Square first, which is simple.",
+                  "work": "\\((1-i)^2=1-2i+i^2=-2i\\)"
                 },
                 {
-                  "explain": "Fifth power.",
-                  "work": "\\((-2i)^5=-32i\\)"
+                  "explain": "Raise this to the fifth power.",
+                  "work": "\\(z^{10}=(-2i)^5\\)"
+                },
+                {
+                  "explain": "Separate.",
+                  "work": "\\((-2)^5i^5\\)"
+                },
+                {
+                  "explain": "Use \\(i^5=i\\).",
+                  "work": "\\(-32i\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4374,15 +4394,23 @@
               "hint": "Find the right side, then solve \\((a+bi)^2\\).",
               "steps": [
                 {
-                  "explain": "Right side.",
-                  "work": "\\(3(1+i)+i=3+4i\\)"
+                  "explain": "Find the right-hand side.",
+                  "work": "\\(3\\overline z+i=3(1+i)+i=3+4i\\)"
                 },
                 {
-                  "explain": "Match.",
-                  "work": "\\(a^2-b^2=3,\\ ab=2\\)"
+                  "explain": "Let \\(\\omega=a+ib\\) and square.",
+                  "work": "\\(a^2-b^2+2abi=3+4i\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Equate parts.",
+                  "work": "\\(a^2-b^2=3,\\quad ab=2\\)"
+                },
+                {
+                  "explain": "Solve by inspection.",
+                  "work": "\\(a=2,\\ b=1\\)"
+                },
+                {
+                  "explain": "Both signs work.",
                   "work": "\\(\\omega=\\pm(2+i)\\)"
                 },
                 {
@@ -4432,15 +4460,27 @@
           "hint": "Use \\(\\overline u=\\dfrac1u\\).",
           "steps": [
             {
-              "explain": "Conjugate.",
+              "explain": "A complex number has zero real part when \\(\\overline\\omega=-\\omega\\).",
+              "work": "\\(\\overline\\omega=\\dfrac{\\overline u-\\overline v}{1+\\overline u\\,\\overline v}\\)"
+            },
+            {
+              "explain": "Since \\(|u|=1\\), the conjugate is the reciprocal.",
+              "work": "\\(\\overline u=\\dfrac1u,\\quad\\overline v=\\dfrac1v\\)"
+            },
+            {
+              "explain": "Substitute.",
               "work": "\\(\\overline\\omega=\\dfrac{\\dfrac1u-\\dfrac1v}{1+\\dfrac{1}{uv}}\\)"
             },
             {
-              "explain": "Multiply by \\(uv\\).",
-              "work": "\\(\\overline\\omega=\\dfrac{v-u}{uv+1}=-\\omega\\)"
+              "explain": "Multiply top and bottom by \\(uv\\).",
+              "work": "\\(\\overline\\omega=\\dfrac{v-u}{uv+1}\\)"
             },
             {
-              "explain": "So",
+              "explain": "This is the negative of \\(\\omega\\).",
+              "work": "\\(\\overline\\omega=-\\omega\\)"
+            },
+            {
+              "explain": "So the real part is zero.",
               "work": "\\(\\mathrm{Re}(\\omega)=\\dfrac{\\omega+\\overline\\omega}{2}=0\\ \\blacksquare\\)"
             }
           ],
@@ -4470,16 +4510,32 @@
           "hint": "Compare \\(|1-\\overline uv|^2\\) with \\(|u-v|^2\\).",
           "steps": [
             {
-              "explain": "Check the printed form with \\(u=0.5\\), \\(v=0.2\\): left \\(\\dfrac{0.3}{1.1}\\), right \\(\\dfrac{0.3}{0.9}\\). It fails, so use \\(\\xi=\\dfrac{u-v}{1-\\overline uv}\\). Let \\(a=|u|\\), \\(b=|v|\\).",
+              "explain": "Test the printed form with \\(u=0.5\\), \\(v=0.2\\).",
+              "work": "\\(\\dfrac{0.3}{1.1}<\\dfrac{0.3}{0.9}\\)"
+            },
+            {
+              "explain": "It fails, so use the intended denominator. Let \\(a=|u|\\), \\(b=|v|\\).",
+              "work": "\\(\\xi=\\dfrac{u-v}{1-\\overline uv}\\)"
+            },
+            {
+              "explain": "Expand both moduli and subtract.",
               "work": "\\(|1-\\overline uv|^2-|u-v|^2=(1-a^2)(1-b^2)\\)"
             },
             {
-              "explain": "So",
+              "explain": "Divide by the first modulus.",
               "work": "\\(|\\xi|^2=1-\\dfrac{(1-a^2)(1-b^2)}{|1-\\overline uv|^2}\\)"
             },
             {
-              "explain": "Since \\(|1-\\overline uv|\\ge1-ab>0\\),",
-              "work": "\\(|\\xi|^2\\ge1-\\dfrac{(1-a^2)(1-b^2)}{(1-ab)^2}=\\dfrac{(a-b)^2}{(1-ab)^2}\\)"
+              "explain": "By the triangle inequality.",
+              "work": "\\(|1-\\overline uv|\\ge1-ab>0\\)"
+            },
+            {
+              "explain": "So replacing it gives a lower bound.",
+              "work": "\\(|\\xi|^2\\ge1-\\dfrac{(1-a^2)(1-b^2)}{(1-ab)^2}\\)"
+            },
+            {
+              "explain": "The right side simplifies.",
+              "work": "\\(\\dfrac{(a-b)^2}{(1-ab)^2}\\)"
             },
             {
               "explain": "Take square roots.",
@@ -14215,12 +14271,20 @@
           "hint": "Subtract the arguments.",
           "steps": [
             {
-              "explain": "Arguments.",
-              "work": "\\(\\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{6}\\)"
+              "explain": "Find the argument of \\(z_1\\).",
+              "work": "\\(\\arg z_1=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Quotient.",
+              "explain": "Find the argument of \\(z_2\\).",
+              "work": "\\(\\arg z_2=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Subtract for the quotient.",
               "work": "\\(\\dfrac{\\pi}{4}-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{12}\\)"
+            },
+            {
+              "explain": "This angle is between 0 and \\(\\dfrac{\\pi}{2}\\), so the first quadrant.",
+              "work": "\\(\\text{I}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14258,11 +14322,19 @@
           "hint": "Add \\(2\\pi k\\) to the argument before taking the root.",
           "steps": [
             {
-              "explain": "Polar form.",
-              "work": "\\(z^n=\\sqrt2\\,e^{i\\left(\\frac{\\pi}{4}+2\\pi k\\right)}\\)"
+              "explain": "Write \\(1+i\\) with all its arguments.",
+              "work": "\\(1+i=\\sqrt2\\,e^{i\\left(\\frac{\\pi}{4}+2\\pi k\\right)}\\)"
             },
             {
-              "explain": "Take the \\(n\\)th root.",
+              "explain": "Take the \\(n\\)th root of the modulus.",
+              "work": "\\((\\sqrt2)^{\\frac1n}=2^{\\frac{1}{2n}}\\)"
+            },
+            {
+              "explain": "Divide the argument by \\(n\\).",
+              "work": "\\(\\dfrac{\\pi}{4n}+\\dfrac{2\\pi k}{n}\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(z=2^{\\frac{1}{2n}}e^{i\\left(\\frac{\\pi}{4n}+\\frac{2\\pi k}{n}\\right)},\\ k\\in\\mathbb{Z}\\)"
             },
             {
@@ -18988,16 +19060,28 @@
               "hint": "Expand with \\(|a-b|^2=2-2\\mathrm{Re}(a\\overline b)\\).",
               "steps": [
                 {
-                  "explain": "Each term.",
+                  "explain": "For unit moduli each square is this.",
                   "work": "\\(|z_a-z_b|^2=2-2\\,\\mathrm{Re}(z_a\\overline{z_b})\\)"
                 },
                 {
-                  "explain": "Add and group.",
+                  "explain": "Add the four.",
+                  "work": "\\(S=8-2\\,\\mathrm{Re}(z_1\\overline{z_2}+z_2\\overline{z_3}+z_3\\overline{z_4}+z_4\\overline{z_1})\\)"
+                },
+                {
+                  "explain": "Group by factorising.",
                   "work": "\\(S=8-2\\,\\mathrm{Re}\\left[(z_1+z_3)\\overline{(z_2+z_4)}\\right]\\)"
                 },
                 {
-                  "explain": "\\(z_2+z_4=-(z_1+z_3)\\).",
-                  "work": "\\(S=8+2|z_1+z_3|^2\\ge8\\ \\blacksquare\\)"
+                  "explain": "Use the zero sum.",
+                  "work": "\\(z_2+z_4=-(z_1+z_3)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(S=8+2|z_1+z_3|^2\\)"
+                },
+                {
+                  "explain": "A square is not negative.",
+                  "work": "\\(S\\ge8\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19026,16 +19110,24 @@
               "hint": "Compare with 8.",
               "steps": [
                 {
-                  "explain": "Right side.",
-                  "work": "\\(2\\times4=8\\)"
+                  "explain": "Every modulus is 1, so the right side is this.",
+                  "work": "\\(2(1+1+1+1)=8\\)"
                 },
                 {
-                  "explain": "So equality holds iff",
+                  "explain": "From (i) the left side is this.",
+                  "work": "\\(8+2|z_1+z_3|^2\\)"
+                },
+                {
+                  "explain": "Equality holds exactly when the extra term is zero.",
                   "work": "\\(|z_1+z_3|=0\\)"
                 },
                 {
-                  "explain": "and then",
-                  "work": "\\(z_2+z_4=-(z_1+z_3)=0\\ \\blacksquare\\)"
+                  "explain": "That means",
+                  "work": "\\(z_1+z_3=0\\)"
+                },
+                {
+                  "explain": "And from the zero sum.",
+                  "work": "\\(z_2+z_4=0\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19064,15 +19156,27 @@
               "hint": "Where are opposite points?",
               "steps": [
                 {
-                  "explain": "\\(C=-A\\) and \\(D=-B\\): two diameters.",
-                  "work": "\\(ABCD\\ \\text{inscribed in the unit circle}\\)",
+                  "explain": "\\(z_3=-z_1\\) means \\(C\\) is opposite \\(A\\), so \\(AC\\) is a diameter.",
+                  "work": "\\(C=-A\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"130.0\" x2=\"244.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"250.0,130.0 243.0,132.8 243.0,127.2\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"245.0\" x2=\"130.0\" y2=\"20.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"130.0,15.0 132.8,22.0 127.2,22.0\" fill=\"#1e293b\"/><circle cx=\"130\" cy=\"130\" r=\"95\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><polygon points=\"207.8,75.5 75.5,52.2 52.2,184.5 184.5,207.8\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"207.8\" y1=\"75.5\" x2=\"52.2\" y2=\"184.5\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"75.5\" y1=\"52.2\" x2=\"184.5\" y2=\"207.8\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"207.8\" cy=\"75.5\" r=\"4\" fill=\"#1e293b\"/><text x=\"227.5\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A (z₁)</text><circle cx=\"75.5\" cy=\"52.2\" r=\"4\" fill=\"#1e293b\"/><text x=\"61.7\" y=\"39.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (z₂)</text><circle cx=\"52.2\" cy=\"184.5\" r=\"4\" fill=\"#1e293b\"/><text x=\"32.5\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C (z₃)</text><circle cx=\"184.5\" cy=\"207.8\" r=\"4\" fill=\"#1e293b\"/><text x=\"198.3\" y=\"228.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D (z₄)</text></svg>"
                   }
                 },
                 {
-                  "explain": "Equal diagonals that bisect each other.",
-                  "work": "\\(ABCD\\ \\text{is a rectangle},\\ AB^2+BC^2=AC^2=4\\)"
+                  "explain": "Similarly \\(BD\\) is a diameter.",
+                  "work": "\\(D=-B\\)"
+                },
+                {
+                  "explain": "Plot four points on the unit circle in order.",
+                  "work": "\\(A,B,C,D\\)"
+                },
+                {
+                  "explain": "Two diameters are equal and bisect each other, so \\(ABCD\\) is a rectangle.",
+                  "work": "\\(AB^2+BC^2=AC^2=4\\)"
+                },
+                {
+                  "explain": "So the sum of the four squared sides is this.",
+                  "work": "\\(8\\)"
                 }
               ],
               "keyPoints": [
@@ -26115,16 +26219,24 @@
           "hint": "Put \\(z=2+\\mathrm{cis}\\,\\theta\\).",
           "steps": [
             {
-              "explain": "Condition.",
-              "work": "\\(|1+\\mathrm{cis}\\,\\theta|^2\\le1\\Rightarrow\\cos\\theta\\le-\\dfrac12\\)"
+              "explain": "Points on \\(|z-2|=1\\) can be written this way.",
+              "work": "\\(z=2+\\mathrm{cis}\\,\\theta\\)"
             },
             {
-              "explain": "Modulus.",
+              "explain": "Apply the other condition.",
+              "work": "\\(|1+\\mathrm{cis}\\,\\theta|^2=2+2\\cos\\theta\\le1\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\cos\\theta\\le-\\dfrac12\\)"
+            },
+            {
+              "explain": "Find \\(|z|^2\\).",
               "work": "\\(|z|^2=5+4\\cos\\theta\\)"
             },
             {
-              "explain": "Maximum.",
-              "work": "\\(5-2=3\\)"
+              "explain": "The largest allowed cosine is \\(-\\dfrac12\\).",
+              "work": "\\(5+4\\left(-\\dfrac12\\right)=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",

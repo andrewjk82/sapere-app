@@ -4242,12 +4242,24 @@
           "hint": "An “if and only if” fails when one of the two implications fails.",
           "steps": [
             {
-              "explain": "Split.",
+              "explain": "An 'if and only if' is two implications.",
               "work": "\\((p\\Rightarrow q)\\wedge(q\\Rightarrow p)\\)"
             },
             {
-              "explain": "Negate.",
+              "explain": "Name them.",
+              "work": "\\(p:\\ x\\in\\mathbb{R},\\quad q:\\ |x|\\ge0\\)"
+            },
+            {
+              "explain": "The negation of an 'and' is an 'or'.",
+              "work": "\\(\\neg(p\\Rightarrow q)\\ \\text{or}\\ \\neg(q\\Rightarrow p)\\)"
+            },
+            {
+              "explain": "The negation of an implication keeps the first and denies the second.",
               "work": "\\((p\\wedge\\neg q)\\ \\text{or}\\ (q\\wedge\\neg p)\\)"
+            },
+            {
+              "explain": "In words.",
+              "work": "\\(\\{x\\in\\mathbb{R}\\ \\text{and}\\ |x|\\ngeq0\\}\\ \\text{or}\\ \\{|x|\\ge0\\ \\text{and}\\ x\\notin\\mathbb{R}\\}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6771,16 +6783,24 @@
           "hint": "Write each \\(r_i\\) as a fraction.",
           "steps": [
             {
-              "explain": "Write",
-              "work": "\\(r_i=\\dfrac{p_i}{q_i},\\ q_i\\ne0\\)"
+              "explain": "Write each rational coefficient as a fraction of integers.",
+              "work": "\\(r_i=\\dfrac{p_i}{q_i},\\quad q_i\\ne0\\)"
             },
             {
-              "explain": "Let",
+              "explain": "Let \\(M\\) be the product of denominators.",
               "work": "\\(M=q_0q_1q_2q_3\\)"
             },
             {
-              "explain": "Each \\(n_i=Mr_i\\) is an integer.",
-              "work": "\\(n_3c^3+n_2c^2+n_1c+n_0=M\\times0=0\\ \\blacksquare\\)"
+              "explain": "Define new coefficients.",
+              "work": "\\(n_i=Mr_i\\)"
+            },
+            {
+              "explain": "Each is an integer since \\(q_i\\) divides \\(M\\).",
+              "work": "\\(n_i\\in\\mathbb{Z}\\)"
+            },
+            {
+              "explain": "Multiply the equation satisfied by \\(c\\) by \\(M\\).",
+              "work": "\\(n_3c^3+n_2c^2+n_1c+n_0=0\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10169,16 +10189,28 @@
               "hint": "Suppose \\(n\\) is not prime.",
               "steps": [
                 {
-                  "explain": "Contrapositive: if \\(n\\) is not prime, \\(2^n-1\\) is not prime. \\(n=1\\):",
-                  "work": "\\(2^1-1=1\\)"
+                  "explain": "The contrapositive is: if \\(n\\) is not prime, then \\(2^n-1\\) is not prime.",
+                  "work": "\\(\\neg q\\Rightarrow\\neg p\\)"
                 },
                 {
-                  "explain": "\\(n=ab\\) with \\(a,b\\ge2\\).",
-                  "work": "\\(2^{ab}-1=(2^a-1)(2^{a(b-1)}+\\cdots+2^a+1)\\)"
+                  "explain": "If \\(n=1\\).",
+                  "work": "\\(2^1-1=1,\\ \\text{not prime}\\)"
                 },
                 {
-                  "explain": "Both factors exceed 1.",
-                  "work": "\\(2^n-1\\ \\text{composite}\\ \\blacksquare\\)"
+                  "explain": "Otherwise \\(n\\) is composite.",
+                  "work": "\\(n=ab,\\quad a,b\\ge2\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(2^{ab}-1=(2^a-1)\\left(2^{a(b-1)}+\\cdots+2^a+1\\right)\\)"
+                },
+                {
+                  "explain": "Both factors are bigger than 1.",
+                  "work": "\\(2^a-1\\ge3\\)"
+                },
+                {
+                  "explain": "So \\(2^n-1\\) is composite, proving the statement.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -10207,8 +10239,12 @@
               "hint": "Swap the two parts.",
               "steps": [
                 {
-                  "explain": "Swap.",
+                  "explain": "The converse swaps the two parts.",
                   "work": "\\(q\\Rightarrow p\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\text{If }n\\text{ is prime, then }2^n-1\\text{ is prime.}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10246,12 +10282,20 @@
               "hint": "Test small primes.",
               "steps": [
                 {
-                  "explain": "\\(n=11\\) is prime.",
-                  "work": "\\(2^{11}-1=2047=23\\times89\\)"
+                  "explain": "Look for a prime \\(n\\) that fails.",
+                  "work": "\\(n=11\\)"
                 },
                 {
-                  "explain": "So the converse is false.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Evaluate.",
+                  "work": "\\(2^{11}-1=2047\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(2047=23\\times89\\)"
+                },
+                {
+                  "explain": "So a prime \\(n\\) gives a composite number.",
+                  "work": "\\(\\text{converse false}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -16460,12 +16504,28 @@
           "hint": "Expand \\((a+b+c)^2\\), then \\((a-b)^2+(b-c)^2+(c-a)^2\\).",
           "steps": [
             {
-              "explain": "Lower bound.",
-              "work": "\\((a+b+c)^2=1+2S\\ge0\\Rightarrow S\\ge-\\dfrac12\\)"
+              "explain": "Let \\(S=ab+bc+ca\\). Square the sum.",
+              "work": "\\((a+b+c)^2=1+2S\\)"
             },
             {
-              "explain": "Upper bound.",
-              "work": "\\(2(1-S)\\ge0\\Rightarrow S\\le1\\)"
+              "explain": "A square is not negative.",
+              "work": "\\(1+2S\\ge0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(S\\ge-\\dfrac12\\)"
+            },
+            {
+              "explain": "For the upper bound use squared differences.",
+              "work": "\\((a-b)^2+(b-c)^2+(c-a)^2=2(1-S)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(S\\le1\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\left[-\\dfrac12,1\\right]\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16509,12 +16569,20 @@
               "hint": "Combine the right side.",
               "steps": [
                 {
-                  "explain": "Combine.",
-                  "work": "\\(\\mathrm{RHS}=\\dfrac{1}{k^2-\\dfrac14}\\)"
+                  "explain": "Combine the right side over one denominator.",
+                  "work": "\\(\\dfrac{\\left(k+\\dfrac12\\right)-\\left(k-\\dfrac12\\right)}{\\left(k-\\dfrac12\\right)\\left(k+\\dfrac12\\right)}\\)"
                 },
                 {
-                  "explain": "Smaller positive denominator, larger fraction.",
-                  "work": "\\(k^2-\\dfrac14<k^2\\ \\blacksquare\\)"
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{1}{k^2-\\dfrac14}\\)"
+                },
+                {
+                  "explain": "This positive denominator is smaller than \\(k^2\\).",
+                  "work": "\\(0<k^2-\\dfrac14<k^2\\)"
+                },
+                {
+                  "explain": "So the fraction is larger.",
+                  "work": "\\(\\dfrac{1}{k^2}<\\dfrac{1}{k^2-\\dfrac14}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -16543,12 +16611,20 @@
               "hint": "Add the inequalities.",
               "steps": [
                 {
-                  "explain": "Add for \\(k=1\\) to \\(n\\).",
-                  "work": "\\(\\sum\\dfrac1{k^2}<\\dfrac{1}{\\dfrac12}-\\dfrac{1}{n+\\dfrac12}\\)"
+                  "explain": "Add the inequality of (i) for \\(k=1\\) to \\(n\\).",
+                  "work": "\\(\\sum_{k=1}^n\\dfrac{1}{k^2}<\\sum_{k=1}^n\\left(\\dfrac{1}{k-\\dfrac12}-\\dfrac{1}{k+\\dfrac12}\\right)\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(<2\\ \\blacksquare\\)"
+                  "explain": "The middle terms cancel in pairs.",
+                  "work": "\\(\\dfrac{1}{\\dfrac12}-\\dfrac{1}{n+\\dfrac12}\\)"
+                },
+                {
+                  "explain": "This equals",
+                  "work": "\\(2-\\dfrac{1}{n+\\dfrac12}\\)"
+                },
+                {
+                  "explain": "So the sum is less than 2.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -21692,11 +21768,23 @@
           "hint": "Write the sum again in reverse order and add.",
           "steps": [
             {
-              "explain": "Reverse, using \\(\\dbinom{15}{n}=\\dbinom{15}{15-n}\\), and add.",
-              "work": "\\(2I=32\\sum\\dbinom{15}{n}\\)"
+              "explain": "Write the sum.",
+              "work": "\\(I=\\sum_{n=0}^{15}(2n+1)\\dbinom{15}{n}\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Write it backwards using symmetry.",
+              "work": "\\(I=\\sum_{n=0}^{15}(31-2n)\\dbinom{15}{n}\\)"
+            },
+            {
+              "explain": "Add the two forms.",
+              "work": "\\(2I=32\\sum_{n=0}^{15}\\dbinom{15}{n}\\)"
+            },
+            {
+              "explain": "Use the row sum.",
+              "work": "\\(\\sum\\dbinom{15}{n}=2^{15}\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(I=16\\times2^{15}=2^{19}\\)"
             },
             {
@@ -21735,11 +21823,11 @@
           "hint": "Start at \\(n=6\\).",
           "steps": [
             {
-              "explain": "\\(n=6\\).",
-              "work": "\\(720<729\\)"
+              "explain": "Check \\(n=6\\).",
+              "work": "\\(720<3^6=729\\)"
             },
             {
-              "explain": "Assume",
+              "explain": "Assume it for \\(n=k\\).",
               "work": "\\(k!<\\left(\\dfrac k2\\right)^k\\)"
             },
             {
@@ -21747,11 +21835,19 @@
               "work": "\\((k+1)!<(k+1)\\left(\\dfrac k2\\right)^k\\)"
             },
             {
-              "explain": "Since \\(\\left(1+\\dfrac1k\\right)^k\\ge2\\),",
-              "work": "\\(2k^k\\le(k+1)^k\\)"
+              "explain": "The binomial expansion gives this.",
+              "work": "\\(\\left(1+\\dfrac1k\\right)^k\\ge2\\)"
             },
             {
               "explain": "So",
+              "work": "\\(2k^k\\le(k+1)^k\\)"
+            },
+            {
+              "explain": "Use it.",
+              "work": "\\((k+1)\\dfrac{k^k}{2^k}\\le\\dfrac{(k+1)^{k+1}}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "So it holds for \\(k+1\\).",
               "work": "\\((k+1)!<\\left(\\dfrac{k+1}{2}\\right)^{k+1}\\ \\blacksquare\\)"
             }
           ],
