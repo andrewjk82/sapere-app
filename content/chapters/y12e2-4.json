@@ -4928,8 +4928,12 @@
           "hint": "Square each component and add.",
           "steps": [
             {
-              "explain": "Magnitude.",
-              "work": "\\(\\sqrt{1+9+25}=\\sqrt{35}\\)"
+              "explain": "The magnitude is the square root of the sum of squares.",
+              "work": "\\(\\sqrt{1^2+(-3)^2+5^2}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\sqrt{35}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4967,8 +4971,12 @@
           "hint": "Divide by the magnitude.",
           "steps": [
             {
-              "explain": "Magnitude.",
+              "explain": "Find the magnitude.",
               "work": "\\(\\sqrt{4+36+9}=7\\)"
+            },
+            {
+              "explain": "A unit vector is the vector divided by its length.",
+              "work": "\\(\\dfrac17\\left(2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9503,11 +9511,23 @@
               "hint": "Equate components.",
               "steps": [
                 {
-                  "explain": "\\(\\lambda=1-\\mu\\) in the first equation.",
-                  "work": "\\(\\mu=-2,\\ \\lambda=3\\)"
+                  "explain": "Equate the components.",
+                  "work": "\\(-9+2\\lambda=3+3\\mu,\\quad\\lambda=1-\\mu\\)"
                 },
                 {
-                  "explain": "Check third: \\(10-3=17-10\\).",
+                  "explain": "Substitute into the first.",
+                  "work": "\\(-9+2-2\\mu=3+3\\mu\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\mu=-2,\\quad\\lambda=3\\)"
+                },
+                {
+                  "explain": "Check the third component.",
+                  "work": "\\(10-3=7=17-10\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(P=(-3,3,7)\\)"
                 },
                 {
@@ -9546,8 +9566,16 @@
               "hint": "Dot the direction vectors.",
               "steps": [
                 {
+                  "explain": "Take the direction vectors.",
+                  "work": "\\((2,1,-1),\\quad(3,-1,5)\\)"
+                },
+                {
                   "explain": "Dot product.",
-                  "work": "\\(6-1-5=0\\ \\blacksquare\\)"
+                  "work": "\\(6-1-5\\)"
+                },
+                {
+                  "explain": "It is zero, so the lines are perpendicular.",
+                  "work": "\\(0\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9576,8 +9604,20 @@
               "hint": "\\(AP\\) is perpendicular to \\(L_2\\), so \\(P\\) is the midpoint of \\(AB\\).",
               "steps": [
                 {
-                  "explain": "Reflect.",
-                  "work": "\\(B=2P-A=(-11,-1,11)\\)"
+                  "explain": "\\(AP\\) lies along \\(L_1\\), which is perpendicular to \\(L_2\\), so the reflection is through \\(P\\).",
+                  "work": "\\(P=\\dfrac{A+B}{2}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(B=2P-A\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\((-6,6,14)-(5,7,3)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\((-11,-1,11)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21291,12 +21331,20 @@
           "hint": "Use the dot product.",
           "steps": [
             {
-              "explain": "Dot product and lengths.",
-              "work": "\\(a\\cdot b=6,\\ |a|=\\sqrt6,\\ |b|=\\sqrt8\\)"
+              "explain": "Find the dot product.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=4+0+2=6\\)"
             },
             {
-              "explain": "Angle.",
-              "work": "\\(\\cos\\theta=\\dfrac{6}{\\sqrt{48}}=\\dfrac{\\sqrt3}{2},\\ \\theta=\\dfrac{\\pi}{6}\\)"
+              "explain": "Find the lengths.",
+              "work": "\\(\\sqrt6,\\quad\\sqrt8\\)"
+            },
+            {
+              "explain": "Use the angle formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{6}{\\sqrt{48}}=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\theta=\\dfrac{\\pi}{6}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

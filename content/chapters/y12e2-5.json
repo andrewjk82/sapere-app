@@ -1990,16 +1990,24 @@
           "hint": "Replace \\(\\sin x\\) and \\(dx\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\ dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "Use the \\(t\\) formulas.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "The denominator becomes this.",
+              "work": "\\(1+\\sin x=\\dfrac{(1+t)^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "So the integral is",
               "work": "\\(\\int\\dfrac{2\\,dt}{(1+t)^2}\\)"
             },
             {
               "explain": "Integrate.",
               "work": "\\(-\\dfrac{2}{1+t}+C\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(-\\dfrac{2}{1+\\tan\\dfrac x2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",

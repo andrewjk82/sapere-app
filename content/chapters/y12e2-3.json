@@ -4835,12 +4835,24 @@
           "hint": "Use the conjugate and the sum of roots.",
           "steps": [
             {
-              "explain": "Roots.",
-              "work": "\\(2\\pm i,\\ -4\\)"
+              "explain": "Real coefficients give the conjugate root.",
+              "work": "\\(2\\pm i\\)"
             },
             {
-              "explain": "Pairs and product.",
-              "work": "\\(p=5-16=-11,\\ q=-(5)(-4)=20\\)"
+              "explain": "No \\(z^2\\) term, so the roots add to 0.",
+              "work": "\\(r=-4\\)"
+            },
+            {
+              "explain": "Product of the pair.",
+              "work": "\\((2-i)(2+i)=5\\)"
+            },
+            {
+              "explain": "Sum of products in pairs.",
+              "work": "\\(p=5+(-4)(4)=-11\\)"
+            },
+            {
+              "explain": "Product of roots is \\(-q\\).",
+              "work": "\\(q=-(5)(-4)=20\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4878,19 +4890,31 @@
           "hint": "Real coefficients force conjugate vertices.",
           "steps": [
             {
-              "explain": "\\(1-2i\\) is a vertex, so the side is 4. The others are \\(-3\\pm2i\\).",
-              "work": "\\(1\\pm2i,\\ -3\\pm2i\\)",
+              "explain": "Real coefficients: \\(1-2i\\) is also a vertex, so one side is 4.",
+              "work": "\\(1\\pm2i\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"39.0\" y1=\"120.0\" x2=\"298.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"305.0,120.0 297.0,123.2 297.0,116.8\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"225.0\" x2=\"200.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,15.0 203.2,23.0 196.8,23.0\" fill=\"#1e293b\"/><text x=\"319.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"200.0\" y=\"7.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polygon points=\"235.0,50.0 95.0,50.0 95.0,190.0 235.0,190.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"235.0\" cy=\"50.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"257.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + 2i</text><circle cx=\"95.0\" cy=\"50.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"79.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3 + 2i</text><circle cx=\"95.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"79.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3 − 2i</text><circle cx=\"235.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"257.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − 2i</text></svg>"
               }
             },
             {
-              "explain": "Sum of roots.",
-              "work": "\\(-a=-4\\Rightarrow a=4\\)"
+              "explain": "The square has one vertex in each quadrant, so the others are 4 to the left.",
+              "work": "\\(-3\\pm2i\\)"
             },
             {
-              "explain": "Product.",
-              "work": "\\(d=5\\times13=65\\)"
+              "explain": "Sum of the roots.",
+              "work": "\\(-4=-a\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(a=4\\)"
+            },
+            {
+              "explain": "The product of each conjugate pair.",
+              "work": "\\(5,\\quad13\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(d=65\\)"
             },
             {
               "explain": "Why are the other options wrong?",

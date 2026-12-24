@@ -10335,12 +10335,24 @@
           "hint": "A contrapositive has the same truth value as the statement. Test the converse with a constant term.",
           "steps": [
             {
-              "explain": "The statement is true: odd powers differentiate to even powers.",
+              "explain": "If \\(P\\) is odd, it has only odd powers, so the derivative has only even powers.",
+              "work": "\\(P'(x)\\ \\text{even}\\)"
+            },
+            {
+              "explain": "So the statement is true, and so is its contrapositive.",
               "work": "\\(\\text{contrapositive true}\\)"
             },
             {
-              "explain": "Converse fails for \\(P=x^3+1\\).",
-              "work": "\\(P'=3x^2\\ \\text{even},\\ P\\ \\text{not odd}\\)"
+              "explain": "Now test the converse with a counterexample.",
+              "work": "\\(P=x^3+1\\)"
+            },
+            {
+              "explain": "Its derivative is even.",
+              "work": "\\(P'=3x^2\\)"
+            },
+            {
+              "explain": "But \\(P\\) is not odd, so the converse is false.",
+              "work": "\\(P(-x)\\ne-P(x)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10384,11 +10396,19 @@
               "hint": "Sum the series.",
               "steps": [
                 {
-                  "explain": "Geometric series.",
-                  "work": "\\(1+2^p+\\cdots+2^{(q-1)p}=\\dfrac{2^{pq}-1}{2^p-1}\\)"
+                  "explain": "The terms form a geometric series with first term 1 and ratio \\(2^p\\).",
+                  "work": "\\(r=2^p,\\quad q\\ \\text{terms}\\)"
                 },
                 {
-                  "explain": "Multiply.",
+                  "explain": "Sum it.",
+                  "work": "\\(\\dfrac{(2^p)^q-1}{2^p-1}\\)"
+                },
+                {
+                  "explain": "Simplify the power.",
+                  "work": "\\(\\dfrac{2^{pq}-1}{2^p-1}\\)"
+                },
+                {
+                  "explain": "Multiply by \\(2^p-1\\).",
                   "work": "\\(2^{pq}-1\\ \\blacksquare\\)"
                 }
               ],
@@ -10418,15 +10438,23 @@
               "hint": "Start with \\(n\\) not prime.",
               "steps": [
                 {
-                  "explain": "\\(n=1\\) gives 1, not prime. Otherwise \\(n=pq\\) with \\(p,q>1\\).",
+                  "explain": "The contrapositive is: if \\(n\\) is not prime, then \\(2^n-1\\) is not prime.",
+                  "work": "\\(\\neg(\\text{prime }n)\\Rightarrow\\neg(\\text{prime }2^n-1)\\)"
+                },
+                {
+                  "explain": "\\(n=1\\) gives 1, which is not prime.",
+                  "work": "\\(2^1-1=1\\)"
+                },
+                {
+                  "explain": "Otherwise \\(n\\) is composite.",
+                  "work": "\\(n=pq,\\quad p,q>1\\)"
+                },
+                {
+                  "explain": "Use (i).",
                   "work": "\\(2^n-1=(2^p-1)(1+2^p+\\cdots+2^{(q-1)p})\\)"
                 },
                 {
-                  "explain": "Both factors exceed 1.",
-                  "work": "\\(2^n-1\\ \\text{is not prime}\\)"
-                },
-                {
-                  "explain": "The contrapositive holds.",
+                  "explain": "Both factors are bigger than 1, so it is composite.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -16670,11 +16698,23 @@
               "hint": "Replace the bases by \\(c\\).",
               "steps": [
                 {
-                  "explain": "Positive indices.",
-                  "work": "\\(a^{a-b}>c^{a-b},\\ b^{b-c}>c^{b-c}\\)"
+                  "explain": "Since \\(a>c\\) and \\(a-b>0\\).",
+                  "work": "\\(a^{a-b}>c^{a-b}\\)"
                 },
                 {
-                  "explain": "Multiply.",
+                  "explain": "Since \\(b>c\\) and \\(b-c>0\\).",
+                  "work": "\\(b^{b-c}>c^{b-c}\\)"
+                },
+                {
+                  "explain": "All sides are positive, so multiply.",
+                  "work": "\\(a^{a-b}b^{b-c}>c^{a-b}c^{b-c}\\)"
+                },
+                {
+                  "explain": "Add the indices.",
+                  "work": "\\(c^{a-c}\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(a^{a-b}b^{b-c}>c^{a-c}\\ \\blacksquare\\)"
                 }
               ],
@@ -16704,8 +16744,20 @@
               "hint": "Multiply both sides.",
               "steps": [
                 {
-                  "explain": "Multiply (i) by \\(a^bb^cc^c>0\\).",
-                  "work": "\\(a^ab^bc^c>a^bb^cc^{a}\\ \\blacksquare\\)"
+                  "explain": "Multiply (i) by the positive quantity \\(a^bb^cc^c\\).",
+                  "work": "\\(a^{a-b}b^{b-c}\\times a^bb^cc^c>c^{a-c}\\times a^bb^cc^c\\)"
+                },
+                {
+                  "explain": "Simplify the left.",
+                  "work": "\\(a^ab^bc^c\\)"
+                },
+                {
+                  "explain": "Simplify the right.",
+                  "work": "\\(a^bb^cc^a\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(a^ab^bc^c>a^bb^cc^a\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24491,16 +24543,28 @@
           "hint": "Differentiate the difference.",
           "steps": [
             {
-              "explain": "Let",
+              "explain": "Consider the difference.",
               "work": "\\(f(x)=\\ln(1+x)-\\dfrac{2x}{x+2}\\)"
             },
             {
               "explain": "Differentiate.",
-              "work": "\\(f'=\\dfrac{1}{1+x}-\\dfrac{4}{(x+2)^2}=\\dfrac{x^2}{(1+x)(x+2)^2}>0\\)"
+              "work": "\\(f'(x)=\\dfrac{1}{1+x}-\\dfrac{4}{(x+2)^2}\\)"
             },
             {
-              "explain": "\\(f(0)=0\\) and \\(f\\) increases.",
-              "work": "\\(f(x)>0\\ \\blacksquare\\)"
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{x^2}{(1+x)(x+2)^2}\\)"
+            },
+            {
+              "explain": "This is positive for \\(x>0\\), so \\(f\\) increases.",
+              "work": "\\(f'(x)>0\\)"
+            },
+            {
+              "explain": "At the start.",
+              "work": "\\(f(0)=0\\)"
+            },
+            {
+              "explain": "So \\(f(x)>0\\).",
+              "work": "\\(\\ln(1+x)>\\dfrac{2x}{x+2}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [

@@ -6524,12 +6524,20 @@
           "hint": "Let \\(u=x^2+1\\).",
           "steps": [
             {
-              "explain": "Substitute \\(du=2x\\,dx\\).",
+              "explain": "Let \\(u=x^2+1\\).",
+              "work": "\\(du=2x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
               "work": "\\(\\dfrac12\\int u^{-\\frac13}\\,du\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(\\dfrac12\\times\\dfrac32u^{\\frac23}=\\dfrac34u^{\\frac23}\\)"
+              "work": "\\(\\dfrac12\\times\\dfrac32u^{\\frac23}+C\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac34\\sqrt[3]{(x^2+1)^2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6568,14 +6576,22 @@
           "steps": [
             {
               "explain": "Substitute.",
-              "work": "\\(dx=2\\tan\\theta\\sec^2\\theta\\,d\\theta\\)"
+              "work": "\\(x=\\tan^2\\theta,\\quad dx=2\\tan\\theta\\sec^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Change limits.",
+              "work": "\\(0\\to0,\\quad1\\to\\dfrac{\\pi}{4}\\)"
             },
             {
               "explain": "Simplify.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\tan\\theta\\cdot2\\tan\\theta\\sec^2\\theta}{\\sec^6\\theta}\\,d\\theta\\)"
+            },
+            {
+              "explain": "In sines and cosines.",
               "work": "\\(2\\int_0^{\\frac{\\pi}{4}}\\sin^2\\theta\\cos^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Double angles.",
+              "explain": "Use double angles.",
               "work": "\\(\\dfrac14\\int_0^{\\frac{\\pi}{4}}(1-\\cos4\\theta)\\,d\\theta\\)"
             },
             {
@@ -6618,16 +6634,20 @@
           "hint": "Write \\(2x-1=\\dfrac23(3x+2)-\\dfrac73\\).",
           "steps": [
             {
-              "explain": "Split.",
-              "work": "\\(\\int_3^5\\left(\\dfrac23-\\dfrac{7}{3(3x+2)}\\right)dx\\)"
+              "explain": "The degrees are equal, so divide.",
+              "work": "\\(\\dfrac{2x-1}{3x+2}=\\dfrac23-\\dfrac{7}{3(3x+2)}\\)"
             },
             {
               "explain": "Integrate.",
               "work": "\\(\\left[\\dfrac{2x}{3}-\\dfrac79\\ln(3x+2)\\right]_3^5\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(\\dfrac43-\\dfrac79\\ln\\dfrac{17}{11}\\approx0.99\\)"
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac43-\\dfrac79\\ln\\dfrac{17}{11}\\)"
+            },
+            {
+              "explain": "Evaluate to two places.",
+              "work": "\\(\\approx0.99\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11813,12 +11833,24 @@
               "hint": "Clear denominators and compare coefficients.",
               "steps": [
                 {
-                  "explain": "Identity.",
+                  "explain": "Multiply by \\(x^2(x^2+1)\\).",
                   "work": "\\(5x^3-3x^2+2x-1=Ax(x^2+1)+B(x^2+1)+(Cx+D)x^2\\)"
                 },
                 {
-                  "explain": "Compare.",
-                  "work": "\\(B=-1,\\ A=2,\\ C=3,\\ D=-2\\)"
+                  "explain": "Constant term.",
+                  "work": "\\(B=-1\\)"
+                },
+                {
+                  "explain": "Coefficient of \\(x\\).",
+                  "work": "\\(A=2\\)"
+                },
+                {
+                  "explain": "Coefficient of \\(x^3\\).",
+                  "work": "\\(A+C=5\\ \\Rightarrow\\ C=3\\)"
+                },
+                {
+                  "explain": "Coefficient of \\(x^2\\).",
+                  "work": "\\(B+D=-3\\ \\Rightarrow\\ D=-2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11856,11 +11888,23 @@
               "hint": "Split the last fraction.",
               "steps": [
                 {
-                  "explain": "Terms.",
-                  "work": "\\(\\dfrac2x-\\dfrac{1}{x^2}+\\dfrac{3x}{x^2+1}-\\dfrac{2}{x^2+1}\\)"
+                  "explain": "Use (i).",
+                  "work": "\\(\\int\\left(\\dfrac2x-\\dfrac{1}{x^2}+\\dfrac{3x}{x^2+1}-\\dfrac{2}{x^2+1}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "First two terms.",
+                  "work": "\\(2\\ln|x|+\\dfrac1x\\)"
+                },
+                {
+                  "explain": "Third term.",
+                  "work": "\\(\\dfrac32\\ln(x^2+1)\\)"
+                },
+                {
+                  "explain": "Fourth term.",
+                  "work": "\\(-2\\tan^{-1}x\\)"
+                },
+                {
+                  "explain": "Combine.",
                   "work": "\\(2\\ln|x|+\\dfrac1x+\\dfrac32\\ln(x^2+1)-2\\tan^{-1}x+C\\)"
                 },
                 {
@@ -14826,7 +14870,11 @@
               "work": "\\(\\left(x-\\dfrac{\\sqrt3}{2}\\right)^2+\\dfrac14\\)"
             },
             {
-              "explain": "Use \\(a=\\dfrac12\\).",
+              "explain": "Match the inverse tangent form.",
+              "work": "\\(a=\\dfrac12\\)"
+            },
+            {
+              "explain": "Apply \\(\\dfrac1a\\tan^{-1}\\dfrac ua\\).",
               "work": "\\(2\\tan^{-1}(2x-\\sqrt3)+C\\)"
             },
             {
@@ -14866,11 +14914,23 @@
           "steps": [
             {
               "explain": "Complete the square.",
-              "work": "\\((3x+1)^2+4\\)"
+              "work": "\\(9x^2+6x+5=(3x+1)^2+4\\)"
+            },
+            {
+              "explain": "Let \\(u=3x+1\\).",
+              "work": "\\(du=3\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac13\\int\\dfrac{du}{u^2+4}\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(\\dfrac13\\times\\dfrac12\\tan^{-1}\\dfrac{3x+1}{2}+C\\)"
+              "work": "\\(\\dfrac13\\times\\dfrac12\\tan^{-1}\\dfrac u2+C\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\dfrac16\\tan^{-1}\\dfrac{3x+1}{2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -18148,16 +18208,24 @@
           "hint": "Integrate by parts twice.",
           "steps": [
             {
-              "explain": "First.",
-              "work": "\\(\\left[-x^2\\cos x\\right]_0^{\\pi}+\\int_0^{\\pi}2x\\cos x\\,dx\\)"
+              "explain": "Use parts with \\(u=x^2\\).",
+              "work": "\\(\\left[-x^2\\cos x\\right]_0^{\\pi}+2\\int_0^{\\pi}x\\cos x\\,dx\\)"
             },
             {
-              "explain": "Second.",
-              "work": "\\(\\left[2x\\sin x\\right]_0^{\\pi}-\\int_0^{\\pi}2\\sin x\\,dx=-4\\)"
+              "explain": "The bracket.",
+              "work": "\\(\\pi^2\\)"
             },
             {
-              "explain": "Total.",
-              "work": "\\(\\pi^2-4\\)"
+              "explain": "Use parts again.",
+              "work": "\\(\\int_0^{\\pi}x\\cos x\\,dx=\\left[x\\sin x\\right]_0^{\\pi}-\\int_0^{\\pi}\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(0-2=-2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\pi^2+2(-2)=\\pi^2-4\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -20310,11 +20378,19 @@
           "hint": "Is the integrand odd or even?",
           "steps": [
             {
-              "explain": "Let \\(g(x)=f(x)-f(-x)\\).",
-              "work": "\\(g(-x)=-g(x)\\)"
+              "explain": "Name the integrand.",
+              "work": "\\(g(x)=f(x)-f(-x)\\)"
             },
             {
-              "explain": "Odd over a symmetric interval.",
+              "explain": "Test its symmetry.",
+              "work": "\\(g(-x)=f(-x)-f(x)=-g(x)\\)"
+            },
+            {
+              "explain": "So \\(g\\) is odd.",
+              "work": "\\(g\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "An odd function over a symmetric interval integrates to zero.",
               "work": "\\(0\\)"
             },
             {
