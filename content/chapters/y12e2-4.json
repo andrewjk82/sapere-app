@@ -8184,11 +8184,23 @@
               "hint": "Find the direction from \\(A\\) to \\(B\\).",
               "steps": [
                 {
-                  "explain": "Direction.",
-                  "work": "\\(\\overrightarrow{AB}=(4-3,\\ 1+1,\\ 5-2)=(1,2,3)\\)"
+                  "explain": "A vector equation of a line needs a point on it and a direction.",
+                  "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
                 },
                 {
-                  "explain": "Point plus parameter times direction.",
+                  "explain": "The line is parallel to \\(AB\\), so use \\(\\overrightarrow{AB}\\) as the direction: end point minus start point.",
+                  "work": "\\(\\overrightarrow{AB}=(4-3,\\ 1-(-1),\\ 5-2)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\overrightarrow{AB}=(1,2,3)\\)"
+                },
+                {
+                  "explain": "The point on the line is given.",
+                  "work": "\\(\\underset{\\sim}{a}=(2,9,13)\\)"
+                },
+                {
+                  "explain": "Put the point and direction into the formula.",
                   "work": "\\(\\underset{\\sim}{r}=(2,9,13)+\\lambda(1,2,3)\\)"
                 },
                 {
@@ -8227,24 +8239,32 @@
               "hint": "Equate the two lines and use the two components without \\(a\\) first.",
               "steps": [
                 {
-                  "explain": "Equate components.",
-                  "work": "\\(2+\\lambda=a-\\mu,\\ \\ 9+2\\lambda=7+2\\mu,\\ \\ 13+3\\lambda=-2-3\\mu\\)"
+                  "explain": "The lines intersect if one value of \\(\\lambda\\) and one value of \\(\\mu\\) give the same point.",
+                  "work": "\\((2+\\lambda,\\ 9+2\\lambda,\\ 13+3\\lambda)=(a-\\mu,\\ 7+2\\mu,\\ -2-3\\mu)\\)"
                 },
                 {
-                  "explain": "From the second.",
-                  "work": "\\(\\lambda-\\mu=-1\\)"
+                  "explain": "Equate the second components; they do not contain \\(a\\).",
+                  "work": "\\(9+2\\lambda=7+2\\mu\\ \\Rightarrow\\ \\lambda-\\mu=-1\\)"
                 },
                 {
-                  "explain": "From the third.",
-                  "work": "\\(\\lambda+\\mu=-5\\)"
+                  "explain": "Equate the third components; they also do not contain \\(a\\).",
+                  "work": "\\(13+3\\lambda=-2-3\\mu\\ \\Rightarrow\\ \\lambda+\\mu=-5\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(\\lambda=-3,\\ \\mu=-2\\)"
+                  "explain": "Add the two equations to remove \\(\\mu\\).",
+                  "work": "\\(2\\lambda=-6\\ \\Rightarrow\\ \\lambda=-3\\)"
                 },
                 {
-                  "explain": "Put into the first.",
-                  "work": "\\(2-3=a+2\\Rightarrow a=-3\\)"
+                  "explain": "Substitute back.",
+                  "work": "\\(-3+\\mu=-5\\ \\Rightarrow\\ \\mu=-2\\)"
+                },
+                {
+                  "explain": "Now use the first components, which contain \\(a\\).",
+                  "work": "\\(2+\\lambda=a-\\mu\\)"
+                },
+                {
+                  "explain": "Substitute the two values.",
+                  "work": "\\(-1=a+2\\ \\Rightarrow\\ a=-3\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20008,12 +20028,20 @@
               "hint": "End point minus start point.",
               "steps": [
                 {
-                  "explain": "Subtract \\(\\overrightarrow{OQ}\\) from \\(\\overrightarrow{OP}\\).",
-                  "work": "\\(\\overrightarrow{QP}=(2+1,\\ 1-0,\\ 0-2)=(3,1,-2)\\)"
+                  "explain": "The vector from \\(Q\\) to \\(P\\) is the end position minus the start position.",
+                  "work": "\\(\\overrightarrow{QP}=\\overrightarrow{OP}-\\overrightarrow{OQ}\\)"
                 },
                 {
-                  "explain": "Subtract \\(\\overrightarrow{OQ}\\) from \\(\\overrightarrow{OR}\\).",
-                  "work": "\\(\\overrightarrow{QR}=(1+1,\\ 1-0,\\ 3-2)=(2,1,1)\\)"
+                  "explain": "Subtract component by component. \\(\\overrightarrow{OP}=(2,1,0)\\) and \\(\\overrightarrow{OQ}=(-1,0,2)\\).",
+                  "work": "\\((2-(-1),\\ 1-0,\\ 0-2)=(3,1,-2)\\)"
+                },
+                {
+                  "explain": "Do the same from \\(Q\\) to \\(R\\).",
+                  "work": "\\(\\overrightarrow{QR}=\\overrightarrow{OR}-\\overrightarrow{OQ}\\)"
+                },
+                {
+                  "explain": "Subtract, with \\(\\overrightarrow{OR}=(1,1,3)\\).",
+                  "work": "\\((1-(-1),\\ 1-0,\\ 3-2)=(2,1,1)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20051,16 +20079,20 @@
               "hint": "Divide the dot product by the squared length of the vector you project onto.",
               "steps": [
                 {
-                  "explain": "Dot product.",
-                  "work": "\\(\\overrightarrow{QP}\\cdot\\overrightarrow{QR}=6+1-2=5\\)"
+                  "explain": "The projection of \\(\\underset{\\sim}{u}\\) on \\(\\underset{\\sim}{v}\\) is a vector along \\(\\underset{\\sim}{v}\\).",
+                  "work": "\\(\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{v}|^2}\\,\\underset{\\sim}{v}\\)"
                 },
                 {
-                  "explain": "Squared length of \\(\\overrightarrow{QR}\\).",
-                  "work": "\\(|\\overrightarrow{QR}|^2=4+1+1=6\\)"
+                  "explain": "Here \\(\\underset{\\sim}{u}=\\overrightarrow{QP}\\) and \\(\\underset{\\sim}{v}=\\overrightarrow{QR}\\). Find the dot product.",
+                  "work": "\\(3\\times2+1\\times1+(-2)\\times1=5\\)"
                 },
                 {
-                  "explain": "Projection.",
-                  "work": "\\(\\dfrac{5}{6}(2,1,1)\\)"
+                  "explain": "Find the squared length of \\(\\overrightarrow{QR}\\).",
+                  "work": "\\(2^2+1^2+1^2=6\\)"
+                },
+                {
+                  "explain": "Substitute into the formula.",
+                  "work": "\\(\\dfrac56\\left(2\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20109,20 +20141,32 @@
           "hint": "What sign does the dot product have for an obtuse angle?",
           "steps": [
             {
-              "explain": "Obtuse means a negative dot product.",
+              "explain": "The dot product links to the angle, and cosine is negative for an obtuse angle.",
               "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}<0\\)"
             },
             {
-              "explain": "Multiply matching parts.",
+              "explain": "Multiply matching components and add.",
+              "work": "\\((2x^2)(7)+(4x)(-2)+(1)(x)<0\\)"
+            },
+            {
+              "explain": "Simplify each product.",
               "work": "\\(14x^2-8x+x<0\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Collect like terms and factorise.",
               "work": "\\(7x(2x-1)<0\\)"
             },
             {
-              "explain": "A parabola opening upwards is negative between its zeros.",
-              "work": "\\(0<x<\\dfrac{1}{2}\\)"
+              "explain": "Find where the left side is zero.",
+              "work": "\\(x=0\\ \\text{or}\\ x=\\dfrac12\\)"
+            },
+            {
+              "explain": "The parabola opens upwards, so it is negative between the zeros.",
+              "work": "\\(0<x<\\dfrac12\\)"
+            },
+            {
+              "explain": "The vectors could also be opposite (angle \\(180^\\circ\\)), but that needs the components to be in one negative ratio, which cannot happen for \\(x\\) in this range.",
+              "work": "\\(\\dfrac{2x^2}{7}>0\\ \\text{so the ratio is never negative}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

@@ -3559,16 +3559,28 @@
               "hint": "Take the conjugate first.",
               "steps": [
                 {
-                  "explain": "The conjugate changes the sign of the imaginary part.",
+                  "explain": "The bar means conjugate: keep the real part and change the sign of the imaginary part.",
                   "work": "\\(\\overline{1-2i}=1+2i\\)"
                 },
                 {
-                  "explain": "Expand the product.",
-                  "work": "\\((1+3i)(1+2i)=1+2i+3i+6i^2\\)"
+                  "explain": "Now the product to work out is this.",
+                  "work": "\\((1+3i)(1+2i)\\)"
                 },
                 {
-                  "explain": "Use \\(i^2=-1\\).",
-                  "work": "\\(=1+5i-6=-5+5i\\)"
+                  "explain": "Expand by multiplying every term in the first bracket by every term in the second.",
+                  "work": "\\(1\\times1+1\\times2i+3i\\times1+3i\\times2i\\)"
+                },
+                {
+                  "explain": "Simplify each product.",
+                  "work": "\\(1+2i+3i+6i^2\\)"
+                },
+                {
+                  "explain": "Replace \\(i^2\\) with \\(-1\\).",
+                  "work": "\\(1+5i-6\\)"
+                },
+                {
+                  "explain": "Collect the real parts and keep the imaginary part.",
+                  "work": "\\(-5+5i\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -3606,15 +3618,23 @@
               "hint": "Multiply top and bottom by the conjugate of the denominator.",
               "steps": [
                 {
-                  "explain": "Multiply by \\(1+2i\\) over \\(1+2i\\).",
-                  "work": "\\(z=\\dfrac{(1+3i)(1+2i)}{(1-2i)(1+2i)}\\)"
+                  "explain": "We cannot read off real and imaginary parts while \\(i\\) is in the denominator. Multiply top and bottom by the conjugate of the bottom.",
+                  "work": "\\(z=\\dfrac{1+3i}{1-2i}\\times\\dfrac{1+2i}{1+2i}\\)"
                 },
                 {
-                  "explain": "Top from (i), bottom is \\(1+4\\).",
+                  "explain": "The numerator is exactly the product found in part (i).",
+                  "work": "\\((1+3i)(1+2i)=-5+5i\\)"
+                },
+                {
+                  "explain": "The denominator is a number times its conjugate, which is real.",
+                  "work": "\\((1-2i)(1+2i)=1-4i^2=1+4=5\\)"
+                },
+                {
+                  "explain": "Put the two together.",
                   "work": "\\(z=\\dfrac{-5+5i}{5}\\)"
                 },
                 {
-                  "explain": "Divide each term.",
+                  "explain": "Divide each term by 5 to get the form \\(a+ib\\).",
                   "work": "\\(z=-1+i\\)"
                 },
                 {
@@ -12786,15 +12806,23 @@
               "hint": "Factorise \\(w^3-1\\).",
               "steps": [
                 {
-                  "explain": "By definition.",
+                  "explain": "\\(w\\) is a cube root of unity, so it satisfies this equation.",
+                  "work": "\\(w^3=1\\)"
+                },
+                {
+                  "explain": "Bring everything to one side.",
                   "work": "\\(w^3-1=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise as a difference of cubes.",
                   "work": "\\((w-1)(w^2+w+1)=0\\)"
                 },
                 {
-                  "explain": "\\(w\\) is non-real, so \\(w\\ne1\\).",
+                  "explain": "A product is zero only if one of the factors is zero.",
+                  "work": "\\(w-1=0\\ \\text{or}\\ w^2+w+1=0\\)"
+                },
+                {
+                  "explain": "\\(w\\) is non-real, so it cannot be 1. The second factor must be zero.",
                   "work": "\\(1+w+w^2=0\\ \\blacksquare\\)"
                 }
               ],
@@ -12824,15 +12852,23 @@
               "hint": "Use (i) to replace \\(1+w\\).",
               "steps": [
                 {
-                  "explain": "From (i).",
+                  "explain": "Start from the result of part (i).",
+                  "work": "\\(1+w+w^2=0\\)"
+                },
+                {
+                  "explain": "Make \\(1+w\\) the subject.",
                   "work": "\\(1+w=-w^2\\)"
                 },
                 {
-                  "explain": "Cube.",
-                  "work": "\\((1+w)^3=-w^6\\)"
+                  "explain": "Cube both sides.",
+                  "work": "\\((1+w)^3=(-w^2)^3\\)"
                 },
                 {
-                  "explain": "\\(w^3=1\\).",
+                  "explain": "A negative number cubed stays negative, and the indices multiply.",
+                  "work": "\\((-w^2)^3=-w^6\\)"
+                },
+                {
+                  "explain": "Use \\(w^3=1\\).",
                   "work": "\\(-w^6=-(w^3)^2=-1\\ \\blacksquare\\)"
                 }
               ],
@@ -12862,24 +12898,32 @@
               "hint": "Expand \\((1+w)^{3n}\\) and look at the real part.",
               "steps": [
                 {
-                  "explain": "From (ii).",
+                  "explain": "Part (ii) says \\((1+w)^3=-1\\). Raise both sides to the power \\(n\\).",
                   "work": "\\((1+w)^{3n}=(-1)^n\\)"
                 },
                 {
-                  "explain": "Binomial theorem.",
-                  "work": "\\((1+w)^{3n}=\\sum_{k=0}^{3n}{}^{3n}C_k\\,w^k\\)"
+                  "explain": "Expand the left side with the binomial theorem.",
+                  "work": "\\((1+w)^{3n}={}^{3n}C_0+{}^{3n}C_1w+{}^{3n}C_2w^2+\\cdots+{}^{3n}C_{3n}w^{3n}\\)"
                 },
                 {
-                  "explain": "Powers of \\(w\\) repeat every 3.",
-                  "work": "\\(w^{3m}=1,\\ w^{3m+1}=w,\\ w^{3m+2}=w^2\\)"
+                  "explain": "Because \\(w^3=1\\), the powers of \\(w\\) repeat in a cycle of three.",
+                  "work": "\\(w^{3m}=1,\\quad w^{3m+1}=w,\\quad w^{3m+2}=w^2\\)"
                 },
                 {
-                  "explain": "Both \\(w\\) and \\(w^2\\) have real part \\(-\\dfrac12\\).",
-                  "work": "\\(w,\\,w^2=-\\dfrac{1}{2}\\pm\\dfrac{\\sqrt3}{2}i\\)"
+                  "explain": "The two non-real cube roots are these.",
+                  "work": "\\(w,\\,w^2=-\\dfrac12\\pm\\dfrac{\\sqrt3}{2}i\\)"
                 },
                 {
-                  "explain": "The right side is real, so take real parts of both sides.",
-                  "work": "\\({}^{3n}C_0-\\dfrac{1}{2}({}^{3n}C_1+{}^{3n}C_2)+{}^{3n}C_3-\\cdots+{}^{3n}C_{3n}=(-1)^n\\ \\blacksquare\\)"
+                  "explain": "So the real part of each term is its coefficient times 1 or times \\(-\\dfrac12\\).",
+                  "work": "\\(\\mathrm{Re}(1)=1,\\quad\\mathrm{Re}(w)=\\mathrm{Re}(w^2)=-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Take the real part of the left side. Coefficients with index a multiple of 3 keep their value; the others are multiplied by \\(-\\dfrac12\\).",
+                  "work": "\\({}^{3n}C_0-\\dfrac12\\left({}^{3n}C_1+{}^{3n}C_2\\right)+{}^{3n}C_3-\\cdots+{}^{3n}C_{3n}\\)"
+                },
+                {
+                  "explain": "The right side \\((-1)^n\\) is already real, so the two real parts are equal.",
+                  "work": "\\({}^{3n}C_0-\\dfrac12\\left({}^{3n}C_1+{}^{3n}C_2\\right)+\\cdots+{}^{3n}C_{3n}=(-1)^n\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [

@@ -775,28 +775,36 @@
           "hint": "Write the top in terms of \\(x-3\\).",
           "steps": [
             {
-              "explain": "Rewrite the top.",
+              "explain": "The bottom has \\(x-3\\), so write the top using \\(x-3\\) too.",
               "work": "\\(2x-9=2(x-3)-3\\)"
             },
             {
-              "explain": "Split the fraction.",
-              "work": "\\(\\int_4^7\\left((x-3)^{-\\frac{1}{2}}-\\dfrac{3}{2}(x-3)^{-\\frac{3}{2}}\\right)dx\\)"
+              "explain": "Also write the whole denominator as one power.",
+              "work": "\\(2(x-3)\\sqrt{x-3}=2(x-3)^{\\frac32}\\)"
             },
             {
-              "explain": "Integrate each power.",
+              "explain": "Split the fraction into two terms.",
+              "work": "\\(\\dfrac{2(x-3)}{2(x-3)^{\\frac32}}-\\dfrac{3}{2(x-3)^{\\frac32}}\\)"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "\\((x-3)^{-\\frac12}-\\dfrac32(x-3)^{-\\frac32}\\)"
+            },
+            {
+              "explain": "Integrate: add 1 to each power and divide by the new power.",
               "work": "\\(\\left[2\\sqrt{x-3}+\\dfrac{3}{\\sqrt{x-3}}\\right]_4^7\\)"
             },
             {
-              "explain": "Upper limit: \\(x-3=4\\).",
-              "work": "\\(4+\\dfrac{3}{2}=\\dfrac{11}{2}\\)"
+              "explain": "Upper limit, where \\(x-3=4\\).",
+              "work": "\\(2\\times2+\\dfrac32=\\dfrac{11}{2}\\)"
             },
             {
-              "explain": "Lower limit: \\(x-3=1\\).",
-              "work": "\\(2+3=5\\)"
+              "explain": "Lower limit, where \\(x-3=1\\).",
+              "work": "\\(2\\times1+3=5\\)"
             },
             {
-              "explain": "Subtract.",
-              "work": "\\(\\dfrac{11}{2}-5=\\dfrac{1}{2}\\)"
+              "explain": "Subtract lower from upper.",
+              "work": "\\(\\dfrac{11}{2}-5=\\dfrac12\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10964,20 +10972,32 @@
               "hint": "Clear the denominators, then choose easy values of \\(x\\).",
               "steps": [
                 {
-                  "explain": "Multiply through.",
+                  "explain": "Multiply both sides by the whole denominator to clear the fractions.",
                   "work": "\\(2x+3=A(x^2+3)+(Bx+C)(x-2)\\)"
                 },
                 {
-                  "explain": "Put \\(x=2\\).",
-                  "work": "\\(7=7A\\Rightarrow A=1\\)"
+                  "explain": "Choose \\(x=2\\), which removes the \\(B\\) and \\(C\\) term.",
+                  "work": "\\(2(2)+3=A(4+3)\\)"
                 },
                 {
-                  "explain": "Compare \\(x^2\\) terms.",
-                  "work": "\\(0=A+B\\Rightarrow B=-1\\)"
+                  "explain": "Solve for \\(A\\).",
+                  "work": "\\(7=7A\\ \\Rightarrow\\ A=1\\)"
                 },
                 {
-                  "explain": "Compare constants.",
-                  "work": "\\(3=3A-2C\\Rightarrow C=0\\)"
+                  "explain": "Expand the right side and collect powers of \\(x\\).",
+                  "work": "\\((A+B)x^2+(C-2B)x+(3A-2C)\\)"
+                },
+                {
+                  "explain": "There is no \\(x^2\\) term on the left.",
+                  "work": "\\(A+B=0\\ \\Rightarrow\\ B=-1\\)"
+                },
+                {
+                  "explain": "Compare the constants.",
+                  "work": "\\(3A-2C=3\\ \\Rightarrow\\ C=0\\)"
+                },
+                {
+                  "explain": "Check with the coefficient of \\(x\\).",
+                  "work": "\\(C-2B=0+2=2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11015,16 +11035,24 @@
               "hint": "Use your fractions from (i).",
               "steps": [
                 {
-                  "explain": "Rewrite.",
-                  "work": "\\(\\int\\left(\\dfrac{1}{x-2}-\\dfrac{x}{x^2+3}\\right)dx\\)"
+                  "explain": "Use the values from part (i) to split the integrand.",
+                  "work": "\\(\\dfrac{2x+3}{(x-2)(x^2+3)}=\\dfrac{1}{x-2}-\\dfrac{x}{x^2+3}\\)"
                 },
                 {
-                  "explain": "The second top is half the derivative of the bottom.",
-                  "work": "\\(\\int\\dfrac{x}{x^2+3}dx=\\dfrac{1}{2}\\ln(x^2+3)\\)"
+                  "explain": "The first term is a standard log integral.",
+                  "work": "\\(\\int\\dfrac{dx}{x-2}=\\ln|x-2|\\)"
                 },
                 {
-                  "explain": "Combine.",
-                  "work": "\\(\\ln|x-2|-\\dfrac{1}{2}\\ln(x^2+3)+C\\)"
+                  "explain": "For the second, the derivative of the bottom is \\(2x\\), so make the top \\(2x\\) and compensate with \\(\\dfrac12\\).",
+                  "work": "\\(\\int\\dfrac{x}{x^2+3}\\,dx=\\dfrac12\\int\\dfrac{2x}{x^2+3}\\,dx\\)"
+                },
+                {
+                  "explain": "This is a log integral. The bottom is always positive, so no modulus is needed.",
+                  "work": "\\(\\dfrac12\\ln(x^2+3)\\)"
+                },
+                {
+                  "explain": "Subtract and add the constant.",
+                  "work": "\\(\\ln|x-2|-\\dfrac12\\ln(x^2+3)+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26035,24 +26063,36 @@
               "hint": "Integrate by parts with \\(v'=1\\).",
               "steps": [
                 {
-                  "explain": "Parts with \\(u=(x^2-1)^n\\), \\(v'=1\\).",
-                  "work": "\\(I_n=\\left[x(x^2-1)^n\\right]_0^1-2n\\int_0^1x^2(x^2-1)^{n-1}dx\\)"
+                  "explain": "Use integration by parts with these choices.",
+                  "work": "\\(u=(x^2-1)^n,\\quad dv=dx\\)"
                 },
                 {
-                  "explain": "The bracket is zero at both ends.",
-                  "work": "\\(I_n=-2n\\int_0^1x^2(x^2-1)^{n-1}dx\\)"
+                  "explain": "Differentiate and integrate.",
+                  "work": "\\(du=2nx(x^2-1)^{n-1}dx,\\quad v=x\\)"
                 },
                 {
-                  "explain": "Write \\(x^2=(x^2-1)+1\\).",
-                  "work": "\\(I_n=-2n\\int_0^1\\left[(x^2-1)^n+(x^2-1)^{n-1}\\right]dx\\)"
+                  "explain": "Apply the formula.",
+                  "work": "\\(I_n=\\left[x(x^2-1)^n\\right]_0^1-2n\\int_0^1x^2(x^2-1)^{n-1}\\,dx\\)"
                 },
                 {
-                  "explain": "In terms of \\(I\\).",
+                  "explain": "The bracket is zero at \\(x=1\\) and at \\(x=0\\), for \\(n\\ge1\\).",
+                  "work": "\\(I_n=-2n\\int_0^1x^2(x^2-1)^{n-1}\\,dx\\)"
+                },
+                {
+                  "explain": "Rewrite \\(x^2\\) so that the bracket appears.",
+                  "work": "\\(x^2=(x^2-1)+1\\)"
+                },
+                {
+                  "explain": "Split into two integrals.",
+                  "work": "\\(I_n=-2n\\int_0^1(x^2-1)^n\\,dx-2n\\int_0^1(x^2-1)^{n-1}\\,dx\\)"
+                },
+                {
+                  "explain": "Name the integrals.",
                   "work": "\\(I_n=-2nI_n-2nI_{n-1}\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(I_n=\\dfrac{-2n}{2n+1}I_{n-1}\\ \\blacksquare\\)"
+                  "explain": "Collect \\(I_n\\) on the left and divide.",
+                  "work": "\\((2n+1)I_n=-2nI_{n-1}\\ \\Rightarrow\\ I_n=\\dfrac{-2n}{2n+1}I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26081,23 +26121,31 @@
               "hint": "Apply the formula again and again.",
               "steps": [
                 {
-                  "explain": "Start value.",
-                  "work": "\\(I_0=\\int_0^11\\,dx=1\\)"
+                  "explain": "Find the starting value.",
+                  "work": "\\(I_0=\\int_0^1 1\\,dx=1\\)"
                 },
                 {
-                  "explain": "Apply (i) \\(n\\) times.",
-                  "work": "\\(I_n=\\dfrac{-2n}{2n+1}\\cdot\\dfrac{-2(n-1)}{2n-1}\\cdots\\dfrac{-2}{3}\\cdot I_0\\)"
+                  "explain": "Apply part (i) repeatedly until \\(I_0\\) is reached.",
+                  "work": "\\(I_n=\\dfrac{-2n}{2n+1}\\times\\dfrac{-2(n-1)}{2n-1}\\times\\cdots\\times\\dfrac{-2}{3}\\times I_0\\)"
                 },
                 {
-                  "explain": "Collect the top.",
-                  "work": "\\(I_n=\\dfrac{(-1)^n2^n\\,n!}{(2n+1)(2n-1)\\cdots5\\cdot3}\\)"
+                  "explain": "There are \\(n\\) factors, each with a minus sign and a 2.",
+                  "work": "\\(I_n=\\dfrac{(-1)^n2^n\\,n!}{(2n+1)(2n-1)\\cdots5\\times3}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by \\(2n(2n-2)\\cdots4\\cdot2=2^nn!\\).",
-                  "work": "\\(I_n=\\dfrac{(-1)^n2^n\\,n!\\cdot2^n\\,n!}{(2n+1)!}\\)"
+                  "explain": "The bottom has only odd numbers. Multiply top and bottom by the even numbers to build a factorial.",
+                  "work": "\\(2n(2n-2)\\cdots4\\times2=2^n\\,n!\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "The top becomes this.",
+                  "work": "\\((-1)^n2^n\\,n!\\times2^n\\,n!=(-1)^n2^{2n}(n!)^2\\)"
+                },
+                {
+                  "explain": "The bottom becomes every integer from 1 to \\(2n+1\\).",
+                  "work": "\\((2n+1)!\\)"
+                },
+                {
+                  "explain": "So the formula is proved.",
                   "work": "\\(I_n=\\dfrac{(-1)^n2^{2n}(n!)^2}{(2n+1)!}\\ \\blacksquare\\)"
                 }
               ],
