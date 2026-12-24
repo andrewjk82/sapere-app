@@ -7606,6 +7606,49 @@
             "\\(f(x)=(x-1)^2\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "manly2021-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The equation of the tangent to the curve \\(y=f(x)\\) at the point \\((2,7)\\) is \\(y=5x-3\\). What is the equation of the tangent to the curve \\(y=f(x+2)+1\\) at the point \\((0,8)\\)?",
+          "hint": "Translate the tangent with the curve.",
+          "steps": [
+            {
+              "explain": "Shift left 2 and up 1.",
+              "work": "\\(y=5(x+2)-3+1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=5x+8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others shift the wrong way or change the gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equation of the tangent",
+              "note": "Same gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=5x-12\\)",
+            "\\(y=3x-4\\)",
+            "\\(y=5x+8\\)",
+            "\\(y=5x-13\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -30030,6 +30073,53 @@
           },
           "answer": "Asymptote \\(y=1\\); \\((0,1)\\); maximum \\((-3,2)\\); minimum and \\(x\\)-intercept \\((3,0)\\).",
           "manual": true
+        },
+        {
+          "id": "manly2021-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\sqrt x\\) undergoes the following sequence of transformations: translation 3 units right; dilation horizontally by a factor of \\(\\dfrac{1}{2}\\); translation 1 unit down; dilation vertically by a factor of 4. Find the equation of the resulting graph.",
+          "hint": "Apply each step in order.",
+          "steps": [
+            {
+              "explain": "Right 3.",
+              "work": "\\(\\sqrt{x-3}\\)"
+            },
+            {
+              "explain": "Horizontal dilation.",
+              "work": "\\(\\sqrt{2x-3}\\)"
+            },
+            {
+              "explain": "Down 1, then times 4.",
+              "work": "\\(4(\\sqrt{2x-3}-1)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The vertical dilation also multiplies the shift."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sequence",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=4\\sqrt{2x-3}-4\\)",
+            "\\(y=4\\sqrt{2x-3}-1\\)",
+            "\\(y=4\\sqrt{2x-6}-4\\)",
+            "\\(y=4\\sqrt{\\dfrac{x}{2}-3}-4\\)"
+          ],
+          "answer": 0
         }
       ]
     },

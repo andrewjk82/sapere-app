@@ -16666,6 +16666,107 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Events A and B are non-mutually exclusive, with \\(P(A)=0.35\\), \\(P(B)=0.55\\), and \\(P\\left(\\overline{A\\cup B}\\right)=0.2\\).",
+          "parts": [
+            {
+              "id": "manly2021-adv-q24a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Draw a Venn diagram to represent the probabilities of events A and B, and find \\(P(A\\cap B)\\). The diagram should show the correct probability of each region.",
+              "hint": "Find the union first.",
+              "steps": [
+                {
+                  "explain": "Union.",
+                  "work": "\\(1-0.2=0.8\\)"
+                },
+                {
+                  "explain": "Overlap.",
+                  "work": "\\(0.35+0.55-0.8=0.1\\)"
+                },
+                {
+                  "explain": "Diagram.",
+                  "work": "\\(0.25,\\ 0.1,\\ 0.45,\\ 0.2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"160\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"125\" cy=\"90\" r=\"62\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"90\" r=\"62\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"75.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"245.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"100.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.25</text><text x=\"160.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><text x=\"222.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.45</text><text x=\"285.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.2</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "each region",
+                  "note": "Four regions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "NBSC Manly Campus",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(A\\cap B)=0.1\\); regions \\(0.25\\), \\(0.1\\), \\(0.45\\) and \\(0.2\\) outside.",
+              "manual": true
+            },
+            {
+              "id": "manly2021-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Determine \\(P(B|A)\\), and determine if events A and B are independent. Explain your reasoning.",
+              "hint": "Compare with the probability of B.",
+              "steps": [
+                {
+                  "explain": "Conditional.",
+                  "work": "\\(\\dfrac{0.1}{0.35}=\\dfrac{2}{7}\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(\\dfrac{2}{7}\\ne0.55\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The last option conditions on \\(B\\) instead."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "independent",
+                  "note": "Is \\(P(B|A)=P(B)\\)?"
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "NBSC Manly Campus",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{7}\\); not independent",
+                "\\(\\dfrac{2}{7}\\); independent",
+                "\\(0.55\\); independent",
+                "\\(\\dfrac{2}{11}\\); not independent"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     }

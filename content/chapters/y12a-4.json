@@ -24885,6 +24885,49 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the derivative of \\(y=3^{2x+1}\\)?",
+          "hint": "Chain rule with an exponential base 3.",
+          "steps": [
+            {
+              "explain": "Rule.",
+              "work": "\\(\\dfrac{d}{dx}a^{f(x)}=f'(x)\\ln a\\cdot a^{f(x)}\\)"
+            },
+            {
+              "explain": "Apply.",
+              "work": "\\(2\\ln3\\cdot3^{2x+1}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others drop the 2 or the logarithm."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Keep both factors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y'=2\\ln3\\cdot3^{2x+1}\\)",
+            "\\(y'=\\ln3\\cdot3^{2x+1}\\)",
+            "\\(y'=2\\cdot3^{2x+1}\\)",
+            "\\(y'=(2x+1)\\cdot3^{2x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

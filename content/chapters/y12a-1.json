@@ -13806,6 +13806,49 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Boxes are stacked in layers where each layer contains one box less than the layer below. There are six boxes in the top layer, seven boxes in the next layer, and so on. There are \\(n\\) layers altogether. Which of the following is the correct expression for the number of boxes in the bottom layer?",
+          "hint": "An arithmetic sequence with difference 1.",
+          "steps": [
+            {
+              "explain": "First term and difference.",
+              "work": "\\(a=6,\\ d=1\\)"
+            },
+            {
+              "explain": "Term number n.",
+              "work": "\\(T_n=6+(n-1)=n+5\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others fail for one layer."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "bottom layer",
+              "note": "The n-th term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(6n-1\\)",
+            "\\(6n-2\\)",
+            "\\(n+5\\)",
+            "\\(n+6\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -20541,6 +20584,53 @@
             "number": "21",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is a term of the geometric series \\(3x-6x^2+12x^3-\\ldots\\)?",
+          "hint": "Find the general term.",
+          "steps": [
+            {
+              "explain": "Ratio.",
+              "work": "\\(r=-2x\\)"
+            },
+            {
+              "explain": "General term.",
+              "work": "\\(T_n=3x(-2x)^{n-1}\\)"
+            },
+            {
+              "explain": "Take \\(n=11\\).",
+              "work": "\\(3x(-2x)^{10}=3072x^{11}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The sign and power must match the same n."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "a term",
+              "note": "Check sign and power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3072x^{10}\\)",
+            "\\(-3072x^{10}\\)",
+            "\\(3072x^{11}\\)",
+            "\\(-3072x^{11}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -34648,6 +34738,96 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate the arithmetic series \\(3+8+13+18+\\ldots+308\\)",
+          "hint": "First find the number of terms.",
+          "steps": [
+            {
+              "explain": "Number of terms.",
+              "work": "\\(308=3+5(n-1)\\Rightarrow n=62\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(\\dfrac{62}{2}(3+308)=9641\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others miscount the terms or forget to halve."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "arithmetic series",
+              "note": "Count the terms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "9641",
+            "9486",
+            "19282",
+            "9330"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The sum of the third term and the fifth term of an arithmetic sequence is 38. The sum of the first twenty terms is 900. Find the first term and the common difference of the sequence.",
+          "hint": "Write two equations in a and d.",
+          "steps": [
+            {
+              "explain": "Terms.",
+              "work": "\\(2a+6d=38\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(10(2a+19d)=900\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(13d=52\\Rightarrow d=4,\\ a=7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others fail one of the two conditions."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first term",
+              "note": "Two equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=7\\), \\(d=4\\)",
+            "\\(a=4\\), \\(d=7\\)",
+            "\\(a=11\\), \\(d=3\\)",
+            "\\(a=19\\), \\(d=4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -50945,6 +51125,49 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-adv-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the range of values of \\(x\\) for which the geometric series \\(1+\\left(1-\\dfrac{x}{2}\\right)+\\left(1-\\dfrac{x}{2}\\right)^2+\\left(1-\\dfrac{x}{2}\\right)^3+\\ldots\\) has a limiting sum.",
+          "hint": "The ratio must be between −1 and 1.",
+          "steps": [
+            {
+              "explain": "Condition.",
+              "work": "\\(-1<1-\\dfrac{x}{2}<1\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(0<x<4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The end points do not converge."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(|r|<1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "NBSC Manly Campus 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "NBSC Manly Campus",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0<x<4\\)",
+            "\\(-2<x<2\\)",
+            "\\(0\\le x\\le4\\)",
+            "\\(x>0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
