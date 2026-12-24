@@ -12245,6 +12245,177 @@
             "number": "38",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-adv-q37",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle moves in a straight line. Its velocity \\(v\\) m/s at time \\(t\\) seconds is given by \\(v=2-\\dfrac{4}{t+1}\\)",
+          "parts": [
+            {
+              "id": "sth2021-adv-q37a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that the particle is at rest when \\(t=1\\)",
+              "hint": "Substitute.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(v=2-\\dfrac{4}{2}=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "\\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "37a",
+                "origin": "teacher"
+              },
+              "answer": "\\(v(1)=2-2=0\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2021-adv-q37b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) The particle’s initial displacement is 1 m. Find its displacement when at rest (3 decimal points)",
+              "hint": "Integrate and use the start value.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=2t-4\\ln(t+1)+c\\)"
+                },
+                {
+                  "explain": "Start.",
+                  "work": "\\(c=1\\)"
+                },
+                {
+                  "explain": "At 1.",
+                  "work": "\\(3-4\\ln2\\approx0.227\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial displacement",
+                  "note": "Gives c."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "37b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.227 m",
+                "−0.773 m",
+                "0.773 m",
+                "1.227 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q37c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) Find the expression for the accelaration of the particle at time \\(t\\)",
+              "hint": "Differentiate v.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=4(t+1)^{-2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They lose the sign or keep the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "accelaration",
+                  "note": "Derivative of v."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "37c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{(t+1)^2}\\)",
+                "\\(-\\dfrac{4}{(t+1)^2}\\)",
+                "\\(\\dfrac{4}{t+1}\\)",
+                "\\(2-\\dfrac{4}{(t+1)^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q37d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Explain why the displacement of the particle is always positive",
+              "hint": "Find the smallest value of x.",
+              "steps": [
+                {
+                  "explain": "Only one stationary point.",
+                  "work": "\\(t=1\\)"
+                },
+                {
+                  "explain": "It is a minimum.",
+                  "work": "\\(a=\\dfrac{4}{(t+1)^2}>0\\)"
+                },
+                {
+                  "explain": "The smallest value is positive.",
+                  "work": "\\(x\\ge0.227>0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "always positive",
+                  "note": "Check the minimum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "37d",
+                "origin": "teacher"
+              },
+              "answer": "The only stationary point of \\(x\\) is at \\(t=1\\) and it is a minimum (\\(a>0\\)), where \\(x\\approx0.227>0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "37",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17049,6 +17220,298 @@
             "310 per year"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-adv-q29",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The temperature of a freshly served bowl of phở bò from Tan Viet Noodle House is given by the following equation: \\(T=22+60e^{-0.1t}\\) Where \\(T\\) is the temperature in degrees Celsius And \\(t\\) is the time in minutes.",
+          "parts": [
+            {
+              "id": "sth2021-adv-q29a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) To the nearest degree, what is the temperature of the phở after 1 minute ?",
+              "hint": "Substitute \\(t=1\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(22+60e^{-0.1}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\approx76^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "82 is the start value."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "1 minute",
+                  "note": "\\(t=1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "options": [
+                "76°",
+                "82°",
+                "54°",
+                "60°"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q29b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) How long will it take for the temperature of the phở to drop to \\(62^\\circ\\)",
+              "hint": "Isolate the exponential, then take logs.",
+              "steps": [
+                {
+                  "explain": "Set T.",
+                  "work": "\\(62=22+60e^{-0.1t}\\)"
+                },
+                {
+                  "explain": "Isolate.",
+                  "work": "\\(e^{-0.1t}=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(t=10\\ln1.5\\approx4.05\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They do not subtract 22 first."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "drop to",
+                  "note": "Solve for t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.05 minutes",
+                "40.5 minutes",
+                "2.23 minutes",
+                "5.11 minutes"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2021-adv-q35",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A tank initially holds 8100 litres of Water. The water drains from the bottom of the tank. A mathematical model predicts that the volume, \\(V\\) litres, of water that will remain in the tank after \\(t\\) minutes is given by \\(V=8100\\left(1-\\dfrac{t}{90}\\right)^2\\)",
+          "parts": [
+            {
+              "id": "sth2021-adv-q35a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) How long does the tank take to drain fully?",
+              "hint": "Set V to zero.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(1-\\dfrac{t}{90}=0\\Rightarrow t=90\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the volume."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "drain fully",
+                  "note": "\\(V=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "35a",
+                "origin": "teacher"
+              },
+              "options": [
+                "90 minutes",
+                "45 minutes",
+                "180 minutes",
+                "8100 minutes"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q35b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) What volume does the model predict will remain after 20 minutes ?",
+              "hint": "Substitute 20.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(8100\\left(\\dfrac{7}{9}\\right)^2=4900\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget to square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "20 minutes",
+                  "note": "\\(t=20\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "35b",
+                "origin": "teacher"
+              },
+              "options": [
+                "4900 L",
+                "6300 L",
+                "1800 L",
+                "3200 L"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q35c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) At what rate does the model predict that the water will be draining from the tank after 30 minutes ?",
+              "hint": "Differentiate with the chain rule.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dV}{dt}=-180\\left(1-\\dfrac{t}{90}\\right)\\)"
+                },
+                {
+                  "explain": "At 30.",
+                  "work": "\\(-120\\)"
+                },
+                {
+                  "explain": "Draining rate.",
+                  "work": "\\(120\\ \\text{litres per minute}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the start rate or the volume."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "Derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "35c",
+                "origin": "teacher"
+              },
+              "options": [
+                "120 L/min",
+                "180 L/min",
+                "60 L/min",
+                "3600 L/min"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q35d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(d) At what time does the model predict that the water will drain from the tank at its fastest rate ?",
+              "hint": "Look at the size of the rate over time.",
+              "steps": [
+                {
+                  "explain": "Size of the rate.",
+                  "work": "\\(180\\left(1-\\dfrac{t}{90}\\right)\\)"
+                },
+                {
+                  "explain": "It is largest at the start.",
+                  "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "At 90 the rate is zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "fastest",
+                  "note": "Largest size."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "35d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=0\\) minutes",
+                "\\(t=45\\) minutes",
+                "\\(t=90\\) minutes",
+                "\\(t=30\\) minutes"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "35",
+            "origin": "teacher"
+          }
         }
       ]
     }

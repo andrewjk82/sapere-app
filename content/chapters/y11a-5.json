@@ -7953,6 +7953,49 @@
           },
           "answer": "Reflect in the \\(x\\)-axis then shift up 1: passes through \\((0,1),(2,1),(3,1)\\), minimum about \\((0.8,-1.1)\\), maximum about \\((2.5,1.6)\\).",
           "manual": true
+        },
+        {
+          "id": "sth2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The function \\(f(x)=\\dfrac{1}{x}\\) is translated 3 units up and 2 units right to produce \\(y=g(x)\\). Which of the following is the equation of the translated function \\(g(x)\\) ?",
+          "hint": "Right means subtract inside; up means add outside.",
+          "steps": [
+            {
+              "explain": "Move right 2.",
+              "work": "\\(\\dfrac{1}{x-2}\\)"
+            },
+            {
+              "explain": "Move up 3.",
+              "work": "\\(g(x)=\\dfrac{1}{x-2}+3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They move left or down."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "translated",
+              "note": "Inside and outside."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(g(x)=\\dfrac{1}{x+2}-3\\)",
+            "\\(g(x)=\\dfrac{1}{x+2}+3\\)",
+            "\\(g(x)=\\dfrac{1}{x-2}+3\\)",
+            "\\(g(x)=\\dfrac{1}{x-2}-3\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -21622,6 +21665,49 @@
             "\\(x=\\dfrac{1}{3}\\) or \\(x=-3\\)",
             "\\(x=\\dfrac{1}{3}\\) only",
             "\\(x=-\\dfrac{1}{3}\\) or \\(x=3\\)",
+            "\\(x=3\\) or \\(x=-3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-adv-q20",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(|4x-2|=10\\)",
+          "hint": "Two cases.",
+          "steps": [
+            {
+              "explain": "Positive case.",
+              "work": "\\(4x-2=10\\Rightarrow x=3\\)"
+            },
+            {
+              "explain": "Negative case.",
+              "work": "\\(4x-2=-10\\Rightarrow x=-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They miss a case."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Both signs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=3\\) or \\(x=-2\\)",
+            "\\(x=3\\) only",
+            "\\(x=2\\) or \\(x=-3\\)",
             "\\(x=3\\) or \\(x=-3\\)"
           ],
           "answer": 0

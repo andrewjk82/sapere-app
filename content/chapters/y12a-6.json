@@ -8474,6 +8474,156 @@
             "\\(-1\\le y\\le5\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2021-adv-q39",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Between 8 am and 8 pm on July 18, 2021, the height of the tide in Sydney harbour was given by \\(h(t)=1+0.4\\sin\\left(\\dfrac{\\pi}{6}t\\right)\\) for \\(0\\le t<12\\) Where \\(h\\) is the height of the tide in metres, and \\(t\\) is in hours with \\(t=0\\) at 8 am",
+          "parts": [
+            {
+              "id": "sth2021-adv-q39a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) What is the period of \\(h(t)\\)",
+              "hint": "Divide \\(2\\pi\\) by the coefficient of \\(t\\).",
+              "steps": [
+                {
+                  "explain": "Period.",
+                  "work": "\\(2\\pi\\div\\dfrac{\\pi}{6}=12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use half or double."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "period",
+                  "note": "\\(\\dfrac{2\\pi}{b}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "39a",
+                "origin": "teacher"
+              },
+              "options": [
+                "12 hours",
+                "6 hours",
+                "24 hours",
+                "\\(\\pi\\) hours"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q39b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) What was the height \\(h(t)\\) at low tide, and at what time did this low tide occur",
+              "hint": "Low tide is when sine is −1.",
+              "steps": [
+                {
+                  "explain": "Height.",
+                  "work": "\\(1-0.4=0.6\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\dfrac{\\pi t}{6}=\\dfrac{3\\pi}{2}\\Rightarrow t=9\\)"
+                },
+                {
+                  "explain": "Clock time.",
+                  "work": "\\(8\\text{ am}+9\\text{ h}=5\\text{ pm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "11 am is high tide."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "low tide",
+                  "note": "Sine −1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "39b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.6 m at 5 pm",
+                "0.6 m at 11 am",
+                "1.4 m at 11 am",
+                "0.4 m at 5 pm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q39c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) A cruise ship is only able to enter the harbour if the tide is at least 1.2 m. Find all the times between 8 am and 8 pm on July 18 2021 that the cruise ship was able to enter the harbour",
+              "hint": "Solve sine equals one half.",
+              "steps": [
+                {
+                  "explain": "Inequality.",
+                  "work": "\\(\\sin\\dfrac{\\pi t}{6}\\ge\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(1\\le t\\le5\\)"
+                },
+                {
+                  "explain": "Clock times.",
+                  "work": "\\(9\\text{ am to }1\\text{ pm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use only one solution."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least 1.2 m",
+                  "note": "Inequality."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "39c",
+                "origin": "teacher"
+              },
+              "options": [
+                "From 9 am to 1 pm",
+                "From 8 am to 10 am",
+                "From 1 pm to 5 pm",
+                "From 9 am to 11 am"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "39",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17875,6 +18025,49 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(3+\\tan8x\\)",
+          "hint": "Chain rule on tan.",
+          "steps": [
+            {
+              "explain": "The constant gives 0.",
+              "work": "\\(0\\)"
+            },
+            {
+              "explain": "Tangent gives secant squared, times 8.",
+              "work": "\\(8\\sec^28x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They drop the factor or keep the constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8\\sec^28x\\)",
+            "\\(\\sec^28x\\)",
+            "\\(3+8\\sec^28x\\)",
+            "\\(\\dfrac{1}{8}\\sec^28x\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -29267,6 +29460,49 @@
             "\\(y=2\\sin2x+x+\\pi\\)",
             "\\(y=4\\sin2x+x-\\pi\\)",
             "\\(y=2\\sin2x+x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-adv-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "find \\(\\displaystyle\\int(1+\\tan^2x)\\,dx\\)",
+          "hint": "Use a Pythagorean identity.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(1+\\tan^2x=\\sec^2x\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\tan x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They integrate term by term wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Identity first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan x+C\\)",
+            "\\(x+\\dfrac{\\tan^3x}{3}+C\\)",
+            "\\(\\sec x+C\\)",
+            "\\(\\sec^2x+C\\)"
           ],
           "answer": 0
         }

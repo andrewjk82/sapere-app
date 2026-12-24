@@ -4157,6 +4157,108 @@
             "number": "20",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "AstraZeneca and Pfizer are currently the two Covid-19 Vaccines available in Australia. 50 unvaccinated Newtown residents were asked about their willingness to be vaccinated by either vaccine over the next 3 months. 26 residents said they were willing to be vaccinated by the Pfizer vaccine. 22 residents said they were willing to be vaccinated by the AstraZeneca vaccine. 12 residents said they were NOT willing to be vaccinated.",
+          "parts": [
+            {
+              "id": "sth2021-adv-q18a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) A random resident from the group was selected. By using a Venn diagram or otherwise, find the probability that they were willing to be vaccinated by either vaccine",
+              "hint": "Find the overlap, then decide which regions count.",
+              "steps": [
+                {
+                  "explain": "People willing for at least one vaccine.",
+                  "work": "\\(50-12=38\\)"
+                },
+                {
+                  "explain": "Overlap.",
+                  "work": "\\(26+22-38=10\\)"
+                },
+                {
+                  "explain": "Venn regions.",
+                  "work": "\\(\\text{Pfizer only }16,\\ \\text{both }10,\\ \\text{AZ only }12,\\ \\text{neither }12\\)"
+                },
+                {
+                  "explain": "Willing for one or the other.",
+                  "work": "\\(\\dfrac{38}{50}=\\dfrac{19}{25}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Venn diagram",
+                  "note": "Overlap first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "answer": "At least one vaccine: \\(\\dfrac{50-12}{50}=\\dfrac{19}{25}\\). (The school solution reads ‘either’ as both vaccines: \\(\\dfrac{10}{50}=\\dfrac{1}{5}\\).)",
+              "manual": true
+            },
+            {
+              "id": "sth2021-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Two residents were selected (without replacement). What is the probability that at least one of them was willing to be vaccinated ?",
+              "hint": "Use one minus the chance that neither is willing.",
+              "steps": [
+                {
+                  "explain": "Neither willing.",
+                  "work": "\\(\\dfrac{12}{50}\\times\\dfrac{11}{49}\\)"
+                },
+                {
+                  "explain": "Subtract from 1.",
+                  "work": "\\(1-\\dfrac{66}{1225}=\\dfrac{1159}{1225}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They replace the first person or give the complement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "without replacement",
+                  "note": "Second draw has 49."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1159}{1225}\\)",
+                "\\(\\dfrac{66}{1225}\\)",
+                "\\(\\dfrac{589}{625}\\)",
+                "\\(\\dfrac{19}{25}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19040,6 +19142,49 @@
             "\\(\\dfrac{121}{174}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sth2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For events \\(A\\) and \\(B\\) over a sample space \\(P(A\\cap B)=0.2\\) and \\(P(A|B)=0.25\\). What is \\(P(B)\\) ?",
+          "hint": "Use the conditional probability formula.",
+          "steps": [
+            {
+              "explain": "Formula.",
+              "work": "\\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(P(B)=\\dfrac{0.2}{0.25}=0.8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They add or multiply instead."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "P(A|B)",
+              "note": "Divide."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.45",
+            "0.05",
+            "0.75",
+            "0.8"
+          ],
+          "answer": 3
         }
       ]
     }

@@ -11460,6 +11460,49 @@
             "\\(x=a^4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equal to \\(\\dfrac{\\log_416}{\\log_42}\\) ?",
+          "hint": "Write 16 as a power of 2.",
+          "steps": [
+            {
+              "explain": "Use the power law.",
+              "work": "\\(\\log_416=4\\log_42\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{4\\log_42}{\\log_42}=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They divide the numbers inside the logs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Do not divide inside."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8\\)",
+            "\\(\\log_48\\)",
+            "\\(\\log_412\\)",
+            "\\(4\\)"
+          ],
+          "answer": 3
         }
       ]
     },

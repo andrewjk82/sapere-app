@@ -10330,6 +10330,156 @@
             "\\(2e^{x^2+x+1}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-adv-q15b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate and fully simplify where possible: \\(e^{x^2-1}\\)",
+          "hint": "Chain rule.",
+          "steps": [
+            {
+              "explain": "Derivative of the exponent.",
+              "work": "\\(2x\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(2xe^{x^2-1}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They forget the inside derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2xe^{x^2-1}\\)",
+            "\\(e^{x^2-1}\\)",
+            "\\((x^2-1)e^{x^2-2}\\)",
+            "\\(2xe^{2x}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "sth2021-adv-q27a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Differentiate \\(y=xe^{2x}\\)",
+              "hint": "Product rule.",
+              "steps": [
+                {
+                  "explain": "Product rule.",
+                  "work": "\\(e^{2x}+x\\cdot2e^{2x}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((1+2x)e^{2x}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They drop a term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((1+2x)e^{2x}\\)",
+                "\\(2xe^{2x}\\)",
+                "\\(2e^{2x}\\)",
+                "\\((1+x)e^{2x}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence find the exact value of \\(\\displaystyle\\int_0^2e^{2x}(3+6x)\\,dx\\)",
+              "hint": "The integrand is 3 times the derivative in (a).",
+              "steps": [
+                {
+                  "explain": "Rewrite.",
+                  "work": "\\(3\\int_0^2(1+2x)e^{2x}dx\\)"
+                },
+                {
+                  "explain": "Use part (a).",
+                  "work": "\\(3\\left[xe^{2x}\\right]_0^2\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(6e^4\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget the factor 3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Reverse part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(6e^4\\)",
+                "\\(2e^4\\)",
+                "\\(6e^4-3\\)",
+                "\\(3e^4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },

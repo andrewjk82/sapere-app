@@ -4420,6 +4420,49 @@
             "marks": 1,
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the gradient of the line \\(3x+4y+5=0\\)",
+          "hint": "Make y the subject.",
+          "steps": [
+            {
+              "explain": "Rearrange.",
+              "work": "\\(4y=-3x-5\\)"
+            },
+            {
+              "explain": "Divide by 4.",
+              "work": "\\(y=-\\dfrac{3}{4}x-\\dfrac{5}{4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They have the wrong sign or the fraction upside down."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient",
+              "note": "y = mx + b."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(-\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{4}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
