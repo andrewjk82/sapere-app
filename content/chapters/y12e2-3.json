@@ -3531,6 +3531,157 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2023-ext2-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(2+i\\) is a zero of \\(P(x)=x^3-x^2-7x+15\\), find the other zeroes.",
+          "hint": "Real coefficients give a conjugate zero.",
+          "steps": [
+            {
+              "explain": "Conjugate.",
+              "work": "\\(2-i\\)"
+            },
+            {
+              "explain": "Sum of zeros is 1.",
+              "work": "\\(4+\\gamma=1\\Rightarrow\\gamma=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Check \\(P(-3)=0\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "other zeroes",
+              "note": "Conjugate pair."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Higher School Certificate Trial Examination Mathematics Extension 2",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2-i\\) and \\(-3\\)",
+            "\\(2-i\\) and \\(3\\)",
+            "\\(-2+i\\) and \\(5\\)",
+            "\\(2-i\\) and \\(-5\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "abbotsleigh2023-ext2-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The equation \\(x^3-x^2-5x=3-y^2\\) implicitly defines the curve shown below. The line \\(y=\\sqrt{24}\\) intersects this curve as shown. It can be shown that the equation \\(x^3-x^2-5x+21=0\\) will determine the intersection between the line \\(y=\\sqrt{24}\\) and the implicitly defined curve.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.6\" y1=\"150.0\" x2=\"293.2\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"299.6,150.0 291.6,153.2 291.6,146.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"233.6\" x2=\"150.0\" y2=\"38.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,32.2 153.2,40.2 146.8,40.2\" fill=\"#1e293b\"/><text x=\"313.6\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"150.0\" y=\"24.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"43.5,250.3 45.9,246.5 48.2,242.7 50.6,239.0 52.9,235.3 55.3,231.7 57.6,228.0 59.9,224.5 62.3,220.9 64.6,217.4 67.0,213.9 69.3,210.5 71.6,207.1 74.0,203.7 76.3,200.4 78.7,197.1 81.0,193.8 83.4,190.6 85.7,187.4 88.0,184.3 90.4,181.2 92.7,178.1 95.1,175.1 97.4,172.1 99.8,169.2 102.1,166.3 104.4,163.5 106.8,160.6 109.1,157.9 111.5,155.2 113.8,152.5 116.2,149.8 118.5,147.2 120.8,144.7 123.2,142.2 125.5,139.7 127.9,137.3 130.2,135.0 132.5,132.7 134.9,130.4 137.2,128.2 139.6,126.0 141.9,123.9 144.3,121.9 146.6,119.9 148.9,117.9 151.3,116.1 153.6,114.2 156.0,112.5 158.3,110.8 160.7,109.1 163.0,107.5 165.3,106.0 167.7,104.5 170.0,103.1 172.4,101.8 174.7,100.5 177.0,99.3 179.4,98.2 181.7,97.2 184.1,96.2 186.4,95.3 188.8,94.5 191.1,93.8 193.4,93.2 195.8,92.7 198.1,92.2 200.5,91.9 202.8,91.6 205.2,91.5 207.5,91.5 209.8,91.6 212.2,91.8 214.5,92.2 216.9,92.7 219.2,93.4 221.6,94.2 223.9,95.2 226.2,96.4 228.6,97.8 230.9,99.4 233.3,101.4 235.6,103.6 237.9,106.2 240.3,109.2 242.6,112.9 245.0,117.2 247.3,122.8 249.7,130.4 252.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"43.5,49.7 45.9,53.5 48.2,57.3 50.6,61.0 52.9,64.7 55.3,68.3 57.6,72.0 59.9,75.5 62.3,79.1 64.6,82.6 67.0,86.1 69.3,89.5 71.6,92.9 74.0,96.3 76.3,99.6 78.7,102.9 81.0,106.2 83.4,109.4 85.7,112.6 88.0,115.7 90.4,118.8 92.7,121.9 95.1,124.9 97.4,127.9 99.8,130.8 102.1,133.7 104.4,136.5 106.8,139.4 109.1,142.1 111.5,144.8 113.8,147.5 116.2,150.2 118.5,152.8 120.8,155.3 123.2,157.8 125.5,160.3 127.9,162.7 130.2,165.0 132.5,167.3 134.9,169.6 137.2,171.8 139.6,174.0 141.9,176.1 144.3,178.1 146.6,180.1 148.9,182.1 151.3,183.9 153.6,185.8 156.0,187.5 158.3,189.2 160.7,190.9 163.0,192.5 165.3,194.0 167.7,195.5 170.0,196.9 172.4,198.2 174.7,199.5 177.0,200.7 179.4,201.8 181.7,202.8 184.1,203.8 186.4,204.7 188.8,205.5 191.1,206.2 193.4,206.8 195.8,207.3 198.1,207.8 200.5,208.1 202.8,208.4 205.2,208.5 207.5,208.5 209.8,208.4 212.2,208.2 214.5,207.8 216.9,207.3 219.2,206.6 221.6,205.8 223.9,204.8 226.2,203.6 228.6,202.2 230.9,200.6 233.3,198.6 235.6,196.4 237.9,193.8 240.3,190.8 242.6,187.1 245.0,182.8 247.3,177.2 249.7,169.6 252.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"56.9\" x2=\"266.0\" y2=\"56.9\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"272.4,56.9 264.4,60.1 264.4,53.7\" fill=\"#16a34a\"/><line x1=\"150.0\" y1=\"56.9\" x2=\"34.0\" y2=\"56.9\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"27.6,56.9 35.6,53.7 35.6,60.1\" fill=\"#16a34a\"/><text x=\"304.4\" y=\"60.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = √24</text><text x=\"70.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x³ − x² − 5x = 3 − y²</text><text x=\"310.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "abbotsleigh2023-ext2-q12bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Explain, with reference to the graph above, why we know that there is only one real and two complex solutions to this cubic equation.",
+              "hint": "Count the intersections.",
+              "steps": [
+                {
+                  "explain": "A cubic has three roots.",
+                  "work": "\\(\\text{three roots in }\\mathbb{C}\\)"
+                },
+                {
+                  "explain": "The line meets the curve at only one point.",
+                  "work": "\\(\\text{one real root}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.6\" y1=\"150.0\" x2=\"293.2\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"299.6,150.0 291.6,153.2 291.6,146.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"233.6\" x2=\"150.0\" y2=\"38.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,32.2 153.2,40.2 146.8,40.2\" fill=\"#1e293b\"/><text x=\"313.6\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"150.0\" y=\"24.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"43.5,250.3 45.9,246.5 48.2,242.7 50.6,239.0 52.9,235.3 55.3,231.7 57.6,228.0 59.9,224.5 62.3,220.9 64.6,217.4 67.0,213.9 69.3,210.5 71.6,207.1 74.0,203.7 76.3,200.4 78.7,197.1 81.0,193.8 83.4,190.6 85.7,187.4 88.0,184.3 90.4,181.2 92.7,178.1 95.1,175.1 97.4,172.1 99.8,169.2 102.1,166.3 104.4,163.5 106.8,160.6 109.1,157.9 111.5,155.2 113.8,152.5 116.2,149.8 118.5,147.2 120.8,144.7 123.2,142.2 125.5,139.7 127.9,137.3 130.2,135.0 132.5,132.7 134.9,130.4 137.2,128.2 139.6,126.0 141.9,123.9 144.3,121.9 146.6,119.9 148.9,117.9 151.3,116.1 153.6,114.2 156.0,112.5 158.3,110.8 160.7,109.1 163.0,107.5 165.3,106.0 167.7,104.5 170.0,103.1 172.4,101.8 174.7,100.5 177.0,99.3 179.4,98.2 181.7,97.2 184.1,96.2 186.4,95.3 188.8,94.5 191.1,93.8 193.4,93.2 195.8,92.7 198.1,92.2 200.5,91.9 202.8,91.6 205.2,91.5 207.5,91.5 209.8,91.6 212.2,91.8 214.5,92.2 216.9,92.7 219.2,93.4 221.6,94.2 223.9,95.2 226.2,96.4 228.6,97.8 230.9,99.4 233.3,101.4 235.6,103.6 237.9,106.2 240.3,109.2 242.6,112.9 245.0,117.2 247.3,122.8 249.7,130.4 252.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"43.5,49.7 45.9,53.5 48.2,57.3 50.6,61.0 52.9,64.7 55.3,68.3 57.6,72.0 59.9,75.5 62.3,79.1 64.6,82.6 67.0,86.1 69.3,89.5 71.6,92.9 74.0,96.3 76.3,99.6 78.7,102.9 81.0,106.2 83.4,109.4 85.7,112.6 88.0,115.7 90.4,118.8 92.7,121.9 95.1,124.9 97.4,127.9 99.8,130.8 102.1,133.7 104.4,136.5 106.8,139.4 109.1,142.1 111.5,144.8 113.8,147.5 116.2,150.2 118.5,152.8 120.8,155.3 123.2,157.8 125.5,160.3 127.9,162.7 130.2,165.0 132.5,167.3 134.9,169.6 137.2,171.8 139.6,174.0 141.9,176.1 144.3,178.1 146.6,180.1 148.9,182.1 151.3,183.9 153.6,185.8 156.0,187.5 158.3,189.2 160.7,190.9 163.0,192.5 165.3,194.0 167.7,195.5 170.0,196.9 172.4,198.2 174.7,199.5 177.0,200.7 179.4,201.8 181.7,202.8 184.1,203.8 186.4,204.7 188.8,205.5 191.1,206.2 193.4,206.8 195.8,207.3 198.1,207.8 200.5,208.1 202.8,208.4 205.2,208.5 207.5,208.5 209.8,208.4 212.2,208.2 214.5,207.8 216.9,207.3 219.2,206.6 221.6,205.8 223.9,204.8 226.2,203.6 228.6,202.2 230.9,200.6 233.3,198.6 235.6,196.4 237.9,193.8 240.3,190.8 242.6,187.1 245.0,182.8 247.3,177.2 249.7,169.6 252.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"56.9\" x2=\"266.0\" y2=\"56.9\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"272.4,56.9 264.4,60.1 264.4,53.7\" fill=\"#16a34a\"/><line x1=\"150.0\" y1=\"56.9\" x2=\"34.0\" y2=\"56.9\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"27.6,56.9 35.6,53.7 35.6,60.1\" fill=\"#16a34a\"/><text x=\"304.4\" y=\"60.9\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = √24</text><text x=\"70.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x³ − x² − 5x = 3 − y²</text><text x=\"310.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><circle cx=\"48.0\" cy=\"56.9\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"44.0\" y=\"46.9\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = −3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Coefficients are real, so the other two are a conjugate pair.",
+                  "work": "\\(\\text{two complex roots}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Intersections are real roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Higher School Certificate Trial Examination Mathematics Extension 2",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "answer": "The line cuts the curve once, so one real root; a cubic has three roots, so the other two are non-real conjugates.",
+              "manual": true
+            },
+            {
+              "id": "abbotsleigh2023-ext2-q12bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Determine the two exact complex solutions to the equation \\(x^3-x^2-5x+21=0\\).",
+              "hint": "Find the real root first.",
+              "steps": [
+                {
+                  "explain": "\\(x=-3\\) works.",
+                  "work": "\\(-27-9+15+21=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((x+3)(x^2-4x+7)=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=2\\pm\\sqrt3\\,i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Quadratic formula errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "complex solutions",
+                  "note": "Divide by the linear factor."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Higher School Certificate Trial Examination Mathematics Extension 2",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\pm\\sqrt3\\,i\\)",
+                "\\(-2\\pm\\sqrt3\\,i\\)",
+                "\\(2\\pm\\sqrt{11}\\,i\\)",
+                "\\(4\\pm2\\sqrt3\\,i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2023 Higher School Certificate Trial Examination Mathematics Extension 2",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },
