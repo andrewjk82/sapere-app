@@ -20939,6 +20939,147 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2023-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Han Solo made a profit of \\(\\$20\\,000\\) in its first year of trading with her free-range egg farm. A model for future trading predicts that the yearly profit will increase by 8% each year, so that the yearly profits will form a geometric sequence. According to the model,",
+          "parts": [
+            {
+              "id": "pymble2023-adv-q27a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) show that the profit for Year 3 will be \\(\\$23\\,328\\).",
+              "hint": "Multiply by 1.08 twice.",
+              "steps": [
+                {
+                  "explain": "Third term.",
+                  "work": "\\(T_3=20000(1.08)^2=23328\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Year 3",
+                  "note": "\\(ar^2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "answer": "\\(20000\\times1.08^2=23328\\)",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) find the first year when the yearly profit will exceed \\(\\$65\\,000\\).",
+              "hint": "Solve an inequality with logs.",
+              "steps": [
+                {
+                  "explain": "Inequality.",
+                  "work": "\\(20000(1.08)^{n-1}>65000\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(1.08^{n-1}>3.25\\)"
+                },
+                {
+                  "explain": "Logs.",
+                  "work": "\\(n-1>15.31\\)"
+                },
+                {
+                  "explain": "Next whole number.",
+                  "work": "\\(n=17\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Year 16 is still below."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exceed",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Year 17",
+                "Year 16",
+                "Year 18",
+                "Year 15"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q27c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) find the total profit for the first 20 years of trading, giving your answer to the nearest \\(\\$1000\\).",
+              "hint": "Use the sum of a geometric series.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_{20}=\\dfrac{20000(1.08^{20}-1)}{0.08}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\approx915000\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong number of terms or no growth."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total profit",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "27c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$915\\,000\\)",
+                "\\(\\$845\\,000\\)",
+                "\\(\\$932\\,000\\)",
+                "\\(\\$400\\,000\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },

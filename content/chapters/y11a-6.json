@@ -23262,6 +23262,52 @@
           },
           "answer": "\\(\\dfrac{\\sin^2\\theta+\\cos^2\\theta}{\\cos\\theta}=\\sec\\theta\\)",
           "manual": true
+        },
+        {
+          "id": "pymble2023-adv-q24",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Prove that \\(\\dfrac{\\sec x\\tan x+\\sec^2x}{(\\tan x+\\sec x)^2+1}=\\dfrac{1}{2}\\).",
+          "hint": "Factorise the top; expand the bottom.",
+          "steps": [
+            {
+              "explain": "Factorise the numerator.",
+              "work": "\\(\\sec x(\\tan x+\\sec x)\\)"
+            },
+            {
+              "explain": "Expand the denominator.",
+              "work": "\\(\\tan^2x+2\\tan x\\sec x+\\sec^2x+1\\)"
+            },
+            {
+              "explain": "Use the identity.",
+              "work": "\\(\\tan^2x+1=\\sec^2x\\)"
+            },
+            {
+              "explain": "So the denominator is.",
+              "work": "\\(2\\sec x(\\sec x+\\tan x)\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{1}{2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Left side to right side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "answer": "Numerator \\(\\sec x(\\tan x+\\sec x)\\), denominator \\(2\\sec x(\\tan x+\\sec x)\\).",
+          "manual": true
         }
       ]
     },

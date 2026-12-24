@@ -18133,6 +18133,53 @@
             "\\(7000\\times0.03\\times20\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "pymble2023-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Nidhi owns equipment that is used for 10 hours per day for all 365 days of the year. The value of the equipment is depreciated by Nidhi using the unit cost method. The value of the equipment \\(E_n\\), in dollars, after \\(n\\) years can be modelled by the recurrence relation \\(E_0=100000,\\ E_{n+1}=E_n-5475\\). By what value is the equipment depreciated?",
+          "hint": "Turn the yearly loss into a loss per hour of use.",
+          "steps": [
+            {
+              "explain": "Hours used each year.",
+              "work": "\\(10\\times365=3650\\)"
+            },
+            {
+              "explain": "Loss each year.",
+              "work": "\\(5475\\)"
+            },
+            {
+              "explain": "Per hour.",
+              "work": "\\(\\dfrac{5475}{3650}=1.50\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Dividing by days gives fifteen dollars per day."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit cost",
+              "note": "Per unit of use."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\$1\\).50 per hour",
+            "\\(\\$10\\) per hour",
+            "\\(\\$15\\) per hour",
+            "\\(\\$1\\).50 per day"
+          ],
+          "answer": 0
         }
       ]
     },

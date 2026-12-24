@@ -6632,6 +6632,162 @@
             "number": "28",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2023-adv-q30",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The velocity of a particle moving along the \\(x\\)-axis is given by \\(V=10-10e^{-2t}\\) where \\(t\\) is the time in minutes and \\(x\\) is the displacement in metres.",
+          "parts": [
+            {
+              "id": "pymble2023-adv-q30a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that the particle is initially at rest.",
+              "hint": "Put t equal to zero.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(10-10e^0=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "answer": "\\(V(0)=10-10=0\\)",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-adv-q30b",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(b) Show that the acceleration of the particle is always positive.",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(a=20e^{-2t}\\)"
+                },
+                {
+                  "explain": "An exponential is positive.",
+                  "work": "\\(a>0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "Derivative of velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "answer": "\\(a=20e^{-2t}>0\\)",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-adv-q30c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(c) Explain why the particle is moving in a positive direction for all \\(t>0\\).",
+              "hint": "Look at the sign of V.",
+              "steps": [
+                {
+                  "explain": "The exponential is less than one.",
+                  "work": "\\(e^{-2t}<1\\)"
+                },
+                {
+                  "explain": "So velocity is positive.",
+                  "work": "\\(V=10(1-e^{-2t})>0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "positive direction",
+                  "note": "Sign of velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "answer": "\\(e^{-2t}<1\\) for \\(t>0\\), so \\(V>0\\).",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-adv-q30d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Sketch the graph of the particle’s velocity as a function of time.",
+              "hint": "Find the start and the limit.",
+              "steps": [
+                {
+                  "explain": "Start.",
+                  "work": "\\((0,0)\\)"
+                },
+                {
+                  "explain": "Limit.",
+                  "work": "\\(V\\to10\\)"
+                },
+                {
+                  "explain": "Sketch.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 240\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"180.0\" x2=\"354.4\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"360.0,180.0 353.0,182.8 353.0,177.2\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"235.0\" x2=\"120.0\" y2=\"20.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"120.0,15.0 122.8,22.0 117.2,22.0\" fill=\"#1e293b\"/><text x=\"372.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"106.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"106.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"120.0\" y1=\"50.0\" x2=\"349.5\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"104.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><polyline points=\"120.0,180.0 120.8,177.7 121.5,175.4 122.3,173.2 123.1,171.0 123.8,168.8 124.6,166.7 125.4,164.6 126.1,162.6 126.9,160.6 127.7,158.6 128.4,156.6 129.2,154.7 129.9,152.9 130.7,151.0 131.5,149.2 132.2,147.5 133.0,145.7 133.8,144.0 134.5,142.3 135.3,140.7 136.1,139.1 136.8,137.5 137.6,135.9 138.4,134.4 139.1,132.9 139.9,131.4 140.7,130.0 141.4,128.5 142.2,127.1 142.9,125.8 143.7,124.4 144.5,123.1 145.2,121.8 146.0,120.5 146.8,119.2 147.5,118.0 148.3,116.8 149.1,115.6 149.8,114.4 150.6,113.3 151.4,112.1 152.1,111.0 152.9,110.0 153.7,108.9 154.4,107.8 155.2,106.8 156.0,105.8 156.7,104.8 157.5,103.8 158.2,102.9 159.0,101.9 159.8,101.0 160.5,100.1 161.3,99.2 162.1,98.3 162.8,97.4 163.6,96.6 164.4,95.8 165.1,94.9 165.9,94.1 166.7,93.4 167.4,92.6 168.2,91.8 169.0,91.1 169.7,90.3 170.5,89.6 171.3,88.9 172.0,88.2 172.8,87.5 173.6,86.9 174.3,86.2 175.1,85.6 175.8,84.9 176.6,84.3 177.4,83.7 178.1,83.1 178.9,82.5 179.7,81.9 180.4,81.4 181.2,80.8 182.0,80.3 182.7,79.7 183.5,79.2 184.3,78.7 185.0,78.1 185.8,77.6 186.6,77.2 187.3,76.7 188.1,76.2 188.9,75.7 189.6,75.3 190.4,74.8 191.1,74.4 191.9,73.9 192.7,73.5 193.4,73.1 194.2,72.7 195.0,72.3 195.7,71.9 196.5,71.5 197.3,71.1 198.0,70.7 198.8,70.4 199.6,70.0 200.3,69.6 201.1,69.3 201.9,68.9 202.6,68.6 203.4,68.3 204.2,67.9 204.9,67.6 205.7,67.3 206.4,67.0 207.2,66.7 208.0,66.4 208.7,66.1 209.5,65.8 210.3,65.5 211.0,65.3 211.8,65.0 212.6,64.7 213.3,64.5 214.1,64.2 214.9,64.0 215.6,63.7 216.4,63.5 217.2,63.2 217.9,63.0 218.7,62.8 219.4,62.5 220.2,62.3 221.0,62.1 221.7,61.9 222.5,61.7 223.3,61.4 224.0,61.2 224.8,61.0 225.6,60.8 226.3,60.6 227.1,60.5 227.9,60.3 228.6,60.1 229.4,59.9 230.2,59.7 230.9,59.6 231.7,59.4 232.5,59.2 233.2,59.1 234.0,58.9 234.8,58.7 235.5,58.6 236.3,58.4 237.0,58.3 237.8,58.1 238.6,58.0 239.3,57.8 240.1,57.7 240.9,57.6 241.6,57.4 242.4,57.3 243.2,57.2 243.9,57.0 244.7,56.9 245.5,56.8 246.2,56.7 247.0,56.6 247.8,56.4 248.5,56.3 249.3,56.2 250.1,56.1 250.8,56.0 251.6,55.9 252.3,55.8 253.1,55.7 253.9,55.6 254.6,55.5 255.4,55.4 256.2,55.3 256.9,55.2 257.7,55.1 258.5,55.0 259.2,54.9 260.0,54.8 260.8,54.7 261.5,54.7 262.3,54.6 263.1,54.5 263.8,54.4 264.6,54.3 265.4,54.3 266.1,54.2 266.9,54.1 267.6,54.0 268.4,54.0 269.2,53.9 269.9,53.8 270.7,53.7 271.5,53.7 272.2,53.6 273.0,53.6 273.8,53.5 274.5,53.4 275.3,53.4 276.1,53.3 276.8,53.2 277.6,53.2 278.4,53.1 279.1,53.1 279.9,53.0 280.6,53.0 281.4,52.9 282.2,52.9 282.9,52.8 283.7,52.8 284.5,52.7 285.2,52.7 286.0,52.6 286.8,52.6 287.5,52.5 288.3,52.5 289.1,52.4 289.8,52.4 290.6,52.3 291.4,52.3 292.1,52.3 292.9,52.2 293.7,52.2 294.4,52.1 295.2,52.1 295.9,52.1 296.7,52.0 297.5,52.0 298.2,52.0 299.0,51.9 299.8,51.9 300.5,51.9 301.3,51.8 302.1,51.8 302.8,51.8 303.6,51.7 304.4,51.7 305.1,51.7 305.9,51.6 306.7,51.6 307.4,51.6 308.2,51.6 309.0,51.5 309.7,51.5 310.5,51.5 311.2,51.4 312.0,51.4 312.8,51.4 313.5,51.4 314.3,51.3 315.1,51.3 315.8,51.3 316.6,51.3 317.4,51.3 318.1,51.2 318.9,51.2 319.7,51.2 320.4,51.2 321.2,51.1 322.0,51.1 322.7,51.1 323.5,51.1 324.3,51.1 325.0,51.0 325.8,51.0 326.6,51.0 327.3,51.0 328.1,51.0 328.8,51.0 329.6,50.9 330.4,50.9 331.1,50.9 331.9,50.9 332.7,50.9 333.4,50.9 334.2,50.8 335.0,50.8 335.7,50.8 336.5,50.8 337.3,50.8 338.0,50.8 338.8,50.8 339.6,50.7 340.3,50.7 341.1,50.7 341.9,50.7 342.6,50.7 343.4,50.7 344.1,50.7 344.9,50.7 345.7,50.6 346.4,50.6 347.2,50.6 348.0,50.6 348.7,50.6 349.5,50.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Asymptote."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "30d",
+                "origin": "teacher"
+              },
+              "answer": "Starts at the origin, increases and approaches the asymptote \\(V=10\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10741,6 +10897,67 @@
             "6 minutes 23 seconds",
             "5 minutes 29 seconds",
             "5 minutes 69 seconds"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle \\(P\\) moves along a straight line such that its acceleration with respect to time is given by \\(a=-2t+3\\), where \\(a\\) is the acceleration of the particle at time \\(t\\) seconds for \\(t\\ge0\\). The particle is at rest when \\(t=1\\) and \\(t=2\\). Which of the following graphs best represents the displacement of the particle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 385\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"90.0\" y1=\"30.0\" x2=\"90.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"175.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"135.0\" y1=\"30.0\" x2=\"135.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"175.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"30.0\" x2=\"180.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"175.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"45.0\" y1=\"101.5\" x2=\"198.0\" y2=\"101.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"105.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"45.0\" y1=\"41.9\" x2=\"198.0\" y2=\"41.9\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"45.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"45.0\" y1=\"161.1\" x2=\"202.2\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"207.0,161.1 201.0,163.5 201.0,158.7\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"170.0\" x2=\"45.0\" y2=\"31.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"45.0,27.0 47.4,33.0 42.6,33.0\" fill=\"#1e293b\"/><text x=\"213.8\" y=\"165.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"55.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"16.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(A)</text><polyline points=\"45.0,41.9 45.5,43.2 46.0,44.5 46.5,45.8 47.0,47.0 47.5,48.2 48.0,49.4 48.5,50.6 49.0,51.7 49.5,52.9 50.0,54.0 50.4,55.1 50.9,56.1 51.4,57.2 51.9,58.2 52.4,59.2 52.9,60.2 53.4,61.2 53.9,62.2 54.4,63.1 54.9,64.0 55.4,64.9 55.9,65.8 56.4,66.7 56.9,67.5 57.4,68.3 57.9,69.1 58.4,69.9 58.9,70.7 59.4,71.5 59.9,72.2 60.3,72.9 60.8,73.6 61.3,74.3 61.8,75.0 62.3,75.7 62.8,76.3 63.3,76.9 63.8,77.6 64.3,78.2 64.8,78.7 65.3,79.3 65.8,79.8 66.3,80.4 66.8,80.9 67.3,81.4 67.8,81.9 68.3,82.4 68.8,82.8 69.3,83.3 69.8,83.7 70.2,84.1 70.7,84.5 71.2,84.9 71.7,85.3 72.2,85.7 72.7,86.0 73.2,86.4 73.7,86.7 74.2,87.0 74.7,87.3 75.2,87.6 75.7,87.9 76.2,88.2 76.7,88.4 77.2,88.7 77.7,88.9 78.2,89.1 78.7,89.4 79.2,89.6 79.7,89.7 80.1,89.9 80.6,90.1 81.1,90.3 81.6,90.4 82.1,90.5 82.6,90.7 83.1,90.8 83.6,90.9 84.1,91.0 84.6,91.1 85.1,91.2 85.6,91.3 86.1,91.3 86.6,91.4 87.1,91.4 87.6,91.5 88.1,91.5 88.6,91.5 89.1,91.5 89.5,91.6 90.0,91.6 90.5,91.6 91.0,91.5 91.5,91.5 92.0,91.5 92.5,91.5 93.0,91.4 93.5,91.4 94.0,91.3 94.5,91.3 95.0,91.2 95.5,91.2 96.0,91.1 96.5,91.0 97.0,90.9 97.5,90.8 98.0,90.7 98.5,90.6 99.0,90.5 99.4,90.4 99.9,90.3 100.4,90.2 100.9,90.1 101.4,90.0 101.9,89.8 102.4,89.7 102.9,89.6 103.4,89.4 103.9,89.3 104.4,89.2 104.9,89.0 105.4,88.9 105.9,88.7 106.4,88.6 106.9,88.4 107.4,88.3 107.9,88.1 108.4,88.0 108.9,87.8 109.3,87.6 109.8,87.5 110.3,87.3 110.8,87.1 111.3,87.0 111.8,86.8 112.3,86.7 112.8,86.5 113.3,86.3 113.8,86.2 114.3,86.0 114.8,85.8 115.3,85.7 115.8,85.5 116.3,85.4 116.8,85.2 117.3,85.0 117.8,84.9 118.3,84.7 118.8,84.6 119.2,84.4 119.7,84.3 120.2,84.1 120.7,84.0 121.2,83.9 121.7,83.7 122.2,83.6 122.7,83.4 123.2,83.3 123.7,83.2 124.2,83.1 124.7,83.0 125.2,82.8 125.7,82.7 126.2,82.6 126.7,82.5 127.2,82.4 127.7,82.3 128.2,82.2 128.7,82.2 129.2,82.1 129.6,82.0 130.1,82.0 130.6,81.9 131.1,81.8 131.6,81.8 132.1,81.7 132.6,81.7 133.1,81.7 133.6,81.7 134.1,81.6 134.6,81.6 135.1,81.6 135.6,81.6 136.1,81.6 136.6,81.7 137.1,81.7 137.6,81.7 138.1,81.8 138.6,81.8 139.1,81.9 139.5,82.0 140.0,82.0 140.5,82.1 141.0,82.2 141.5,82.3 142.0,82.4 142.5,82.6 143.0,82.7 143.5,82.8 144.0,83.0 144.5,83.1 145.0,83.3 145.5,83.5 146.0,83.7 146.5,83.9 147.0,84.1 147.5,84.3 148.0,84.6 148.5,84.8 148.9,85.1 149.4,85.4 149.9,85.6 150.4,85.9 150.9,86.2 151.4,86.6 151.9,86.9 152.4,87.2 152.9,87.6 153.4,88.0 153.9,88.4 154.4,88.8 154.9,89.2 155.4,89.6 155.9,90.0 156.4,90.5 156.9,90.9 157.4,91.4 157.9,91.9 158.4,92.4 158.8,93.0 159.3,93.5 159.8,94.0 160.3,94.6 160.8,95.2 161.3,95.8 161.8,96.4 162.3,97.0 162.8,97.7 163.3,98.4 163.8,99.0 164.3,99.7 164.8,100.4 165.3,101.2 165.8,101.9 166.3,102.7 166.8,103.5 167.3,104.3 167.8,105.1 168.3,105.9 168.8,106.8 169.2,107.6 169.7,108.5 170.2,109.4 170.7,110.4 171.2,111.3 171.7,112.3 172.2,113.2 172.7,114.2 173.2,115.3 173.7,116.3 174.2,117.4 174.7,118.4 175.2,119.5 175.7,120.6 176.2,121.8 176.7,122.9 177.2,124.1 177.7,125.3 178.2,126.5 178.7,127.8 179.1,129.0 179.6,130.3 180.1,131.6 180.6,133.0 181.1,134.3 181.6,135.7 182.1,137.1 182.6,138.5 183.1,139.9 183.6,141.4 184.1,142.9 184.6,144.4 185.1,145.9 185.6,147.5 186.1,149.0 186.6,150.6 187.1,152.3 187.6,153.9 188.1,155.6 188.6,157.3 189.0,159.0 189.5,160.7 190.0,162.5 190.5,164.3 191.0,166.1 191.5,168.0 192.0,169.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"30.0\" x2=\"320.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"65.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"365.0\" y1=\"30.0\" x2=\"365.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"365.0\" y=\"65.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"410.0\" y1=\"30.0\" x2=\"410.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"65.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"275.0\" y1=\"105.4\" x2=\"428.0\" y2=\"105.4\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"263.0\" y=\"109.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"275.0\" y1=\"159.2\" x2=\"428.0\" y2=\"159.2\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"263.0\" y=\"163.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"275.0\" y1=\"51.5\" x2=\"432.2\" y2=\"51.5\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"437.0,51.5 431.0,53.9 431.0,49.1\" fill=\"#1e293b\"/><line x1=\"275.0\" y1=\"170.0\" x2=\"275.0\" y2=\"32.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"275.0,27.3 277.4,33.3 272.6,33.3\" fill=\"#1e293b\"/><text x=\"443.8\" y=\"55.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"285.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"246.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(B)</text><polyline points=\"275.0,159.2 275.5,158.1 276.0,156.9 276.5,155.8 277.0,154.6 277.5,153.5 278.0,152.5 278.5,151.4 279.0,150.4 279.5,149.3 279.9,148.3 280.4,147.4 280.9,146.4 281.4,145.4 281.9,144.5 282.4,143.6 282.9,142.7 283.4,141.8 283.9,140.9 284.4,140.1 284.9,139.3 285.4,138.4 285.9,137.6 286.4,136.9 286.9,136.1 287.4,135.4 287.9,134.6 288.4,133.9 288.9,133.2 289.4,132.5 289.9,131.8 290.3,131.2 290.8,130.5 291.3,129.9 291.8,129.3 292.3,128.7 292.8,128.1 293.3,127.6 293.8,127.0 294.3,126.5 294.8,126.0 295.3,125.4 295.8,124.9 296.3,124.5 296.8,124.0 297.3,123.5 297.8,123.1 298.3,122.7 298.8,122.2 299.3,121.8 299.8,121.4 300.2,121.1 300.7,120.7 301.2,120.3 301.7,120.0 302.2,119.7 302.7,119.3 303.2,119.0 303.7,118.7 304.2,118.5 304.7,118.2 305.2,117.9 305.7,117.7 306.2,117.4 306.7,117.2 307.2,117.0 307.7,116.7 308.2,116.5 308.7,116.4 309.2,116.2 309.6,116.0 310.1,115.8 310.6,115.7 311.1,115.5 311.6,115.4 312.1,115.3 312.6,115.2 313.1,115.1 313.6,115.0 314.1,114.9 314.6,114.8 315.1,114.7 315.6,114.6 316.1,114.6 316.6,114.5 317.1,114.5 317.6,114.4 318.1,114.4 318.6,114.4 319.1,114.4 319.6,114.4 320.0,114.4 320.5,114.4 321.0,114.4 321.5,114.4 322.0,114.4 322.5,114.4 323.0,114.5 323.5,114.5 324.0,114.6 324.5,114.6 325.0,114.7 325.5,114.7 326.0,114.8 326.5,114.9 327.0,114.9 327.5,115.0 328.0,115.1 328.5,115.2 329.0,115.3 329.4,115.4 329.9,115.5 330.4,115.6 330.9,115.7 331.4,115.8 331.9,115.9 332.4,116.0 332.9,116.2 333.4,116.3 333.9,116.4 334.4,116.5 334.9,116.7 335.4,116.8 335.9,116.9 336.4,117.1 336.9,117.2 337.4,117.3 337.9,117.5 338.4,117.6 338.9,117.8 339.4,117.9 339.8,118.1 340.3,118.2 340.8,118.3 341.3,118.5 341.8,118.6 342.3,118.8 342.8,118.9 343.3,119.1 343.8,119.2 344.3,119.4 344.8,119.5 345.3,119.7 345.8,119.8 346.3,120.0 346.8,120.1 347.3,120.3 347.8,120.4 348.3,120.5 348.8,120.7 349.2,120.8 349.7,120.9 350.2,121.1 350.7,121.2 351.2,121.3 351.7,121.5 352.2,121.6 352.7,121.7 353.2,121.8 353.7,121.9 354.2,122.0 354.7,122.1 355.2,122.2 355.7,122.3 356.2,122.4 356.7,122.5 357.2,122.6 357.7,122.7 358.2,122.8 358.7,122.8 359.1,122.9 359.6,123.0 360.1,123.0 360.6,123.1 361.1,123.1 361.6,123.2 362.1,123.2 362.6,123.3 363.1,123.3 363.6,123.3 364.1,123.3 364.6,123.3 365.1,123.3 365.6,123.3 366.1,123.3 366.6,123.3 367.1,123.3 367.6,123.2 368.1,123.2 368.6,123.2 369.1,123.1 369.5,123.0 370.0,123.0 370.5,122.9 371.0,122.8 371.5,122.7 372.0,122.6 372.5,122.5 373.0,122.4 373.5,122.3 374.0,122.1 374.5,122.0 375.0,121.8 375.5,121.6 376.0,121.5 376.5,121.3 377.0,121.1 377.5,120.9 378.0,120.7 378.5,120.4 378.9,120.2 379.4,120.0 379.9,119.7 380.4,119.4 380.9,119.2 381.4,118.9 381.9,118.6 382.4,118.3 382.9,117.9 383.4,117.6 383.9,117.3 384.4,116.9 384.9,116.5 385.4,116.1 385.9,115.7 386.4,115.3 386.9,114.9 387.4,114.5 387.9,114.0 388.4,113.6 388.9,113.1 389.3,112.6 389.8,112.1 390.3,111.6 390.8,111.1 391.3,110.5 391.8,110.0 392.3,109.4 392.8,108.8 393.3,108.2 393.8,107.6 394.3,107.0 394.8,106.3 395.3,105.7 395.8,105.0 396.3,104.3 396.8,103.6 397.3,102.9 397.8,102.1 398.3,101.4 398.8,100.6 399.2,99.8 399.7,99.0 400.2,98.2 400.7,97.4 401.2,96.5 401.7,95.7 402.2,94.8 402.7,93.9 403.2,92.9 403.7,92.0 404.2,91.0 404.7,90.1 405.2,89.1 405.7,88.1 406.2,87.0 406.7,86.0 407.2,84.9 407.7,83.8 408.2,82.7 408.6,81.6 409.1,80.5 409.6,79.3 410.1,78.1 410.6,76.9 411.1,75.7 411.6,74.5 412.1,73.2 412.6,71.9 413.1,70.6 413.6,69.3 414.1,68.0 414.6,66.6 415.1,65.2 415.6,63.8 416.1,62.4 416.6,61.0 417.1,59.5 417.6,58.0 418.1,56.5 418.6,55.0 419.0,53.4 419.5,51.8 420.0,50.2 420.5,48.6 421.0,47.0 421.5,45.3 422.0,43.6 422.5,41.9 423.0,40.2 423.5,38.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"220.0\" x2=\"90.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"135.0\" y1=\"220.0\" x2=\"135.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"220.0\" x2=\"180.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"45.0\" y1=\"297.2\" x2=\"198.0\" y2=\"297.2\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"301.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"45.0\" y1=\"345.5\" x2=\"198.0\" y2=\"345.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"349.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"45.0\" y1=\"249.0\" x2=\"202.2\" y2=\"249.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"207.0,249.0 201.0,251.4 201.0,246.6\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"360.0\" x2=\"45.0\" y2=\"222.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"45.0,217.6 47.4,223.6 42.6,223.6\" fill=\"#1e293b\"/><text x=\"213.8\" y=\"253.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"55.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"16.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C)</text><polyline points=\"45.0,345.5 45.5,343.9 46.0,342.4 46.5,340.8 47.0,339.2 47.5,337.7 48.0,336.2 48.5,334.7 49.0,333.1 49.5,331.7 50.0,330.2 50.4,328.7 50.9,327.2 51.4,325.8 51.9,324.4 52.4,322.9 52.9,321.5 53.4,320.1 53.9,318.7 54.4,317.4 54.9,316.0 55.4,314.6 55.9,313.3 56.4,312.0 56.9,310.6 57.4,309.3 57.9,308.0 58.4,306.8 58.9,305.5 59.4,304.2 59.9,303.0 60.3,301.7 60.8,300.5 61.3,299.3 61.8,298.1 62.3,296.9 62.8,295.7 63.3,294.6 63.8,293.4 64.3,292.3 64.8,291.1 65.3,290.0 65.8,288.9 66.3,287.8 66.8,286.7 67.3,285.7 67.8,284.6 68.3,283.5 68.8,282.5 69.3,281.5 69.8,280.5 70.2,279.5 70.7,278.5 71.2,277.5 71.7,276.5 72.2,275.6 72.7,274.6 73.2,273.7 73.7,272.8 74.2,271.9 74.7,271.0 75.2,270.1 75.7,269.2 76.2,268.3 76.7,267.5 77.2,266.6 77.7,265.8 78.2,265.0 78.7,264.2 79.2,263.4 79.7,262.6 80.1,261.9 80.6,261.1 81.1,260.3 81.6,259.6 82.1,258.9 82.6,258.2 83.1,257.5 83.6,256.8 84.1,256.1 84.6,255.5 85.1,254.8 85.6,254.2 86.1,253.5 86.6,252.9 87.1,252.3 87.6,251.7 88.1,251.1 88.6,250.6 89.1,250.0 89.5,249.5 90.0,248.9 90.5,248.4 91.0,247.9 91.5,247.4 92.0,246.9 92.5,246.4 93.0,245.9 93.5,245.5 94.0,245.1 94.5,244.6 95.0,244.2 95.5,243.8 96.0,243.4 96.5,243.0 97.0,242.6 97.5,242.3 98.0,241.9 98.5,241.6 99.0,241.3 99.4,241.0 99.9,240.7 100.4,240.4 100.9,240.1 101.4,239.8 101.9,239.6 102.4,239.3 102.9,239.1 103.4,238.9 103.9,238.7 104.4,238.5 104.9,238.3 105.4,238.1 105.9,237.9 106.4,237.8 106.9,237.7 107.4,237.5 107.9,237.4 108.4,237.3 108.9,237.2 109.3,237.1 109.8,237.1 110.3,237.0 110.8,237.0 111.3,236.9 111.8,236.9 112.3,236.9 112.8,236.9 113.3,236.9 113.8,236.9 114.3,237.0 114.8,237.0 115.3,237.1 115.8,237.2 116.3,237.2 116.8,237.3 117.3,237.4 117.8,237.6 118.3,237.7 118.8,237.8 119.2,238.0 119.7,238.1 120.2,238.3 120.7,238.5 121.2,238.7 121.7,238.9 122.2,239.1 122.7,239.4 123.2,239.6 123.7,239.9 124.2,240.2 124.7,240.4 125.2,240.7 125.7,241.0 126.2,241.4 126.7,241.7 127.2,242.0 127.7,242.4 128.2,242.7 128.7,243.1 129.2,243.5 129.6,243.9 130.1,244.3 130.6,244.7 131.1,245.2 131.6,245.6 132.1,246.1 132.6,246.5 133.1,247.0 133.6,247.5 134.1,248.0 134.6,248.5 135.1,249.1 135.6,249.6 136.1,250.2 136.6,250.7 137.1,251.3 137.6,251.9 138.1,252.5 138.6,253.1 139.1,253.7 139.5,254.3 140.0,255.0 140.5,255.6 141.0,256.3 141.5,257.0 142.0,257.7 142.5,258.4 143.0,259.1 143.5,259.8 144.0,260.6 144.5,261.3 145.0,262.1 145.5,262.8 146.0,263.6 146.5,264.4 147.0,265.2 147.5,266.0 148.0,266.9 148.5,267.7 148.9,268.6 149.4,269.4 149.9,270.3 150.4,271.2 150.9,272.1 151.4,273.0 151.9,273.9 152.4,274.9 152.9,275.8 153.4,276.8 153.9,277.8 154.4,278.7 154.9,279.7 155.4,280.7 155.9,281.8 156.4,282.8 156.9,283.8 157.4,284.9 157.9,285.9 158.4,287.0 158.8,288.1 159.3,289.2 159.8,290.3 160.3,291.4 160.8,292.6 161.3,293.7 161.8,294.9 162.3,296.1 162.8,297.2 163.3,298.4 163.8,299.6 164.3,300.9 164.8,302.1 165.3,303.3 165.8,304.6 166.3,305.8 166.8,307.1 167.3,308.4 167.8,309.7 168.3,311.0 168.8,312.3 169.2,313.7 169.7,315.0 170.2,316.4 170.7,317.7 171.2,319.1 171.7,320.5 172.2,321.9 172.7,323.3 173.2,324.7 173.7,326.2 174.2,327.6 174.7,329.1 175.2,330.6 175.7,332.1 176.2,333.6 176.7,335.1 177.2,336.6 177.7,338.1 178.2,339.7 178.7,341.2 179.1,342.8 179.6,344.4 180.1,346.0 180.6,347.6 181.1,349.2 181.6,350.8 182.1,352.4 182.6,354.1 183.1,355.7 183.6,357.4 184.1,359.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"220.0\" x2=\"320.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"365.0\" y1=\"220.0\" x2=\"365.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"365.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"410.0\" y1=\"220.0\" x2=\"410.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"275.0\" y1=\"290.0\" x2=\"432.2\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"437.0,290.0 431.0,292.4 431.0,287.6\" fill=\"#1e293b\"/><line x1=\"275.0\" y1=\"360.0\" x2=\"275.0\" y2=\"223.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"275.0,218.2 277.4,224.2 272.6,224.2\" fill=\"#1e293b\"/><text x=\"443.8\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"285.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"246.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(D)</text><polyline points=\"275.0,234.0 275.5,234.4 276.0,234.9 276.5,235.3 277.0,235.8 277.5,236.2 278.0,236.7 278.5,237.1 279.0,237.5 279.5,238.0 279.9,238.4 280.4,238.9 280.9,239.3 281.4,239.8 281.9,240.2 282.4,240.6 282.9,241.1 283.4,241.5 283.9,242.0 284.4,242.4 284.9,242.9 285.4,243.3 285.9,243.7 286.4,244.2 286.9,244.6 287.4,245.1 287.9,245.5 288.4,246.0 288.9,246.4 289.4,246.8 289.9,247.3 290.3,247.7 290.8,248.2 291.3,248.6 291.8,249.1 292.3,249.5 292.8,249.9 293.3,250.4 293.8,250.8 294.3,251.3 294.8,251.7 295.3,252.2 295.8,252.6 296.3,253.0 296.8,253.5 297.3,253.9 297.8,254.4 298.3,254.8 298.8,255.3 299.3,255.7 299.8,256.1 300.2,256.6 300.7,257.0 301.2,257.5 301.7,257.9 302.2,258.4 302.7,258.8 303.2,259.2 303.7,259.7 304.2,260.1 304.7,260.6 305.2,261.0 305.7,261.5 306.2,261.9 306.7,262.3 307.2,262.8 307.7,263.2 308.2,263.7 308.7,264.1 309.2,264.5 309.6,265.0 310.1,265.4 310.6,265.9 311.1,266.3 311.6,266.8 312.1,267.2 312.6,267.6 313.1,268.1 313.6,268.5 314.1,269.0 314.6,269.4 315.1,269.9 315.6,270.3 316.1,270.7 316.6,271.2 317.1,271.6 317.6,272.1 318.1,272.5 318.6,273.0 319.1,273.4 319.6,273.8 320.0,274.3 320.5,274.7 321.0,275.2 321.5,275.6 322.0,276.1 322.5,276.5 323.0,276.9 323.5,277.4 324.0,277.8 324.5,278.3 325.0,278.7 325.5,279.2 326.0,279.6 326.5,280.0 327.0,280.5 327.5,280.9 328.0,281.4 328.5,281.8 329.0,282.3 329.4,282.7 329.9,283.1 330.4,283.6 330.9,284.0 331.4,284.5 331.9,284.9 332.4,285.4 332.9,285.8 333.4,286.2 333.9,286.7 334.4,287.1 334.9,287.6 335.4,288.0 335.9,288.5 336.4,288.9 336.9,289.3 337.4,289.8 337.9,290.2 338.4,290.7 338.9,291.1 339.4,291.6 339.8,292.0 340.3,292.4 340.8,292.9 341.3,293.3 341.8,293.8 342.3,294.2 342.8,294.7 343.3,295.1 343.8,295.5 344.3,296.0 344.8,296.4 345.3,296.9 345.8,297.3 346.3,297.8 346.8,298.2 347.3,298.6 347.8,299.1 348.3,299.5 348.8,300.0 349.2,300.4 349.7,300.9 350.2,301.3 350.7,301.7 351.2,302.2 351.7,302.6 352.2,303.1 352.7,303.5 353.2,304.0 353.7,304.4 354.2,304.8 354.7,305.3 355.2,305.7 355.7,306.2 356.2,306.6 356.7,307.1 357.2,307.5 357.7,307.9 358.2,308.4 358.7,308.8 359.1,309.3 359.6,309.7 360.1,310.2 360.6,310.6 361.1,311.0 361.6,311.5 362.1,311.9 362.6,312.4 363.1,312.8 363.6,313.3 364.1,313.7 364.6,314.1 365.1,314.6 365.6,315.0 366.1,315.5 366.6,315.9 367.1,316.4 367.6,316.8 368.1,317.2 368.6,317.7 369.1,318.1 369.5,318.6 370.0,319.0 370.5,319.5 371.0,319.9 371.5,320.3 372.0,320.8 372.5,321.2 373.0,321.7 373.5,322.1 374.0,322.5 374.5,323.0 375.0,323.4 375.5,323.9 376.0,324.3 376.5,324.8 377.0,325.2 377.5,325.6 378.0,326.1 378.5,326.5 378.9,327.0 379.4,327.4 379.9,327.9 380.4,328.3 380.9,328.7 381.4,329.2 381.9,329.6 382.4,330.1 382.9,330.5 383.4,331.0 383.9,331.4 384.4,331.8 384.9,332.3 385.4,332.7 385.9,333.2 386.4,333.6 386.9,334.1 387.4,334.5 387.9,334.9 388.4,335.4 388.9,335.8 389.3,336.3 389.8,336.7 390.3,337.2 390.8,337.6 391.3,338.0 391.8,338.5 392.3,338.9 392.8,339.4 393.3,339.8 393.8,340.3 394.3,340.7 394.8,341.1 395.3,341.6 395.8,342.0 396.3,342.5 396.8,342.9 397.3,343.4 397.8,343.8 398.3,344.2 398.8,344.7 399.2,345.1 399.7,345.6 400.2,346.0 400.7,346.5 401.2,346.9 401.7,347.3 402.2,347.8 402.7,348.2 403.2,348.7 403.7,349.1 404.2,349.6 404.7,350.0 405.2,350.4 405.7,350.9 406.2,351.3 406.7,351.8 407.2,352.2 407.7,352.7 408.2,353.1 408.6,353.5 409.1,354.0 409.6,354.4 410.1,354.9 410.6,355.3 411.1,355.8 411.6,356.2 412.1,356.6 412.6,357.1 413.1,357.5 413.6,358.0 414.1,358.4 414.6,358.9 415.1,359.3 415.6,359.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Find the velocity and its sign.",
+          "steps": [
+            {
+              "explain": "Integrate the acceleration.",
+              "work": "\\(v=-t^2+3t+C\\)"
+            },
+            {
+              "explain": "At rest when \\(t=1\\).",
+              "work": "\\(C=-2\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(v=-(t-1)(t-2)\\)"
+            },
+            {
+              "explain": "Sign of v: negative, then positive, then negative.",
+              "work": "\\(\\text{down, up, down}\\)"
+            },
+            {
+              "explain": "Only graph A does this (green).",
+              "work": "\\(\\text{A}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 385\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"90.0\" y1=\"30.0\" x2=\"90.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"175.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"135.0\" y1=\"30.0\" x2=\"135.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"175.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"30.0\" x2=\"180.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"175.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"45.0\" y1=\"101.5\" x2=\"198.0\" y2=\"101.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"105.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"45.0\" y1=\"41.9\" x2=\"198.0\" y2=\"41.9\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"45.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"45.0\" y1=\"161.1\" x2=\"202.2\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"207.0,161.1 201.0,163.5 201.0,158.7\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"170.0\" x2=\"45.0\" y2=\"31.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"45.0,27.0 47.4,33.0 42.6,33.0\" fill=\"#1e293b\"/><text x=\"213.8\" y=\"165.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"55.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"16.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(A)</text><polyline points=\"45.0,41.9 45.5,43.2 46.0,44.5 46.5,45.8 47.0,47.0 47.5,48.2 48.0,49.4 48.5,50.6 49.0,51.7 49.5,52.9 50.0,54.0 50.4,55.1 50.9,56.1 51.4,57.2 51.9,58.2 52.4,59.2 52.9,60.2 53.4,61.2 53.9,62.2 54.4,63.1 54.9,64.0 55.4,64.9 55.9,65.8 56.4,66.7 56.9,67.5 57.4,68.3 57.9,69.1 58.4,69.9 58.9,70.7 59.4,71.5 59.9,72.2 60.3,72.9 60.8,73.6 61.3,74.3 61.8,75.0 62.3,75.7 62.8,76.3 63.3,76.9 63.8,77.6 64.3,78.2 64.8,78.7 65.3,79.3 65.8,79.8 66.3,80.4 66.8,80.9 67.3,81.4 67.8,81.9 68.3,82.4 68.8,82.8 69.3,83.3 69.8,83.7 70.2,84.1 70.7,84.5 71.2,84.9 71.7,85.3 72.2,85.7 72.7,86.0 73.2,86.4 73.7,86.7 74.2,87.0 74.7,87.3 75.2,87.6 75.7,87.9 76.2,88.2 76.7,88.4 77.2,88.7 77.7,88.9 78.2,89.1 78.7,89.4 79.2,89.6 79.7,89.7 80.1,89.9 80.6,90.1 81.1,90.3 81.6,90.4 82.1,90.5 82.6,90.7 83.1,90.8 83.6,90.9 84.1,91.0 84.6,91.1 85.1,91.2 85.6,91.3 86.1,91.3 86.6,91.4 87.1,91.4 87.6,91.5 88.1,91.5 88.6,91.5 89.1,91.5 89.5,91.6 90.0,91.6 90.5,91.6 91.0,91.5 91.5,91.5 92.0,91.5 92.5,91.5 93.0,91.4 93.5,91.4 94.0,91.3 94.5,91.3 95.0,91.2 95.5,91.2 96.0,91.1 96.5,91.0 97.0,90.9 97.5,90.8 98.0,90.7 98.5,90.6 99.0,90.5 99.4,90.4 99.9,90.3 100.4,90.2 100.9,90.1 101.4,90.0 101.9,89.8 102.4,89.7 102.9,89.6 103.4,89.4 103.9,89.3 104.4,89.2 104.9,89.0 105.4,88.9 105.9,88.7 106.4,88.6 106.9,88.4 107.4,88.3 107.9,88.1 108.4,88.0 108.9,87.8 109.3,87.6 109.8,87.5 110.3,87.3 110.8,87.1 111.3,87.0 111.8,86.8 112.3,86.7 112.8,86.5 113.3,86.3 113.8,86.2 114.3,86.0 114.8,85.8 115.3,85.7 115.8,85.5 116.3,85.4 116.8,85.2 117.3,85.0 117.8,84.9 118.3,84.7 118.8,84.6 119.2,84.4 119.7,84.3 120.2,84.1 120.7,84.0 121.2,83.9 121.7,83.7 122.2,83.6 122.7,83.4 123.2,83.3 123.7,83.2 124.2,83.1 124.7,83.0 125.2,82.8 125.7,82.7 126.2,82.6 126.7,82.5 127.2,82.4 127.7,82.3 128.2,82.2 128.7,82.2 129.2,82.1 129.6,82.0 130.1,82.0 130.6,81.9 131.1,81.8 131.6,81.8 132.1,81.7 132.6,81.7 133.1,81.7 133.6,81.7 134.1,81.6 134.6,81.6 135.1,81.6 135.6,81.6 136.1,81.6 136.6,81.7 137.1,81.7 137.6,81.7 138.1,81.8 138.6,81.8 139.1,81.9 139.5,82.0 140.0,82.0 140.5,82.1 141.0,82.2 141.5,82.3 142.0,82.4 142.5,82.6 143.0,82.7 143.5,82.8 144.0,83.0 144.5,83.1 145.0,83.3 145.5,83.5 146.0,83.7 146.5,83.9 147.0,84.1 147.5,84.3 148.0,84.6 148.5,84.8 148.9,85.1 149.4,85.4 149.9,85.6 150.4,85.9 150.9,86.2 151.4,86.6 151.9,86.9 152.4,87.2 152.9,87.6 153.4,88.0 153.9,88.4 154.4,88.8 154.9,89.2 155.4,89.6 155.9,90.0 156.4,90.5 156.9,90.9 157.4,91.4 157.9,91.9 158.4,92.4 158.8,93.0 159.3,93.5 159.8,94.0 160.3,94.6 160.8,95.2 161.3,95.8 161.8,96.4 162.3,97.0 162.8,97.7 163.3,98.4 163.8,99.0 164.3,99.7 164.8,100.4 165.3,101.2 165.8,101.9 166.3,102.7 166.8,103.5 167.3,104.3 167.8,105.1 168.3,105.9 168.8,106.8 169.2,107.6 169.7,108.5 170.2,109.4 170.7,110.4 171.2,111.3 171.7,112.3 172.2,113.2 172.7,114.2 173.2,115.3 173.7,116.3 174.2,117.4 174.7,118.4 175.2,119.5 175.7,120.6 176.2,121.8 176.7,122.9 177.2,124.1 177.7,125.3 178.2,126.5 178.7,127.8 179.1,129.0 179.6,130.3 180.1,131.6 180.6,133.0 181.1,134.3 181.6,135.7 182.1,137.1 182.6,138.5 183.1,139.9 183.6,141.4 184.1,142.9 184.6,144.4 185.1,145.9 185.6,147.5 186.1,149.0 186.6,150.6 187.1,152.3 187.6,153.9 188.1,155.6 188.6,157.3 189.0,159.0 189.5,160.7 190.0,162.5 190.5,164.3 191.0,166.1 191.5,168.0 192.0,169.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"6\" width=\"222\" height=\"182\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"320.0\" y1=\"30.0\" x2=\"320.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"65.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"365.0\" y1=\"30.0\" x2=\"365.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"365.0\" y=\"65.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"410.0\" y1=\"30.0\" x2=\"410.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"65.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"275.0\" y1=\"105.4\" x2=\"428.0\" y2=\"105.4\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"263.0\" y=\"109.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"275.0\" y1=\"159.2\" x2=\"428.0\" y2=\"159.2\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"263.0\" y=\"163.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"275.0\" y1=\"51.5\" x2=\"432.2\" y2=\"51.5\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"437.0,51.5 431.0,53.9 431.0,49.1\" fill=\"#1e293b\"/><line x1=\"275.0\" y1=\"170.0\" x2=\"275.0\" y2=\"32.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"275.0,27.3 277.4,33.3 272.6,33.3\" fill=\"#1e293b\"/><text x=\"443.8\" y=\"55.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"285.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"246.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(B)</text><polyline points=\"275.0,159.2 275.5,158.1 276.0,156.9 276.5,155.8 277.0,154.6 277.5,153.5 278.0,152.5 278.5,151.4 279.0,150.4 279.5,149.3 279.9,148.3 280.4,147.4 280.9,146.4 281.4,145.4 281.9,144.5 282.4,143.6 282.9,142.7 283.4,141.8 283.9,140.9 284.4,140.1 284.9,139.3 285.4,138.4 285.9,137.6 286.4,136.9 286.9,136.1 287.4,135.4 287.9,134.6 288.4,133.9 288.9,133.2 289.4,132.5 289.9,131.8 290.3,131.2 290.8,130.5 291.3,129.9 291.8,129.3 292.3,128.7 292.8,128.1 293.3,127.6 293.8,127.0 294.3,126.5 294.8,126.0 295.3,125.4 295.8,124.9 296.3,124.5 296.8,124.0 297.3,123.5 297.8,123.1 298.3,122.7 298.8,122.2 299.3,121.8 299.8,121.4 300.2,121.1 300.7,120.7 301.2,120.3 301.7,120.0 302.2,119.7 302.7,119.3 303.2,119.0 303.7,118.7 304.2,118.5 304.7,118.2 305.2,117.9 305.7,117.7 306.2,117.4 306.7,117.2 307.2,117.0 307.7,116.7 308.2,116.5 308.7,116.4 309.2,116.2 309.6,116.0 310.1,115.8 310.6,115.7 311.1,115.5 311.6,115.4 312.1,115.3 312.6,115.2 313.1,115.1 313.6,115.0 314.1,114.9 314.6,114.8 315.1,114.7 315.6,114.6 316.1,114.6 316.6,114.5 317.1,114.5 317.6,114.4 318.1,114.4 318.6,114.4 319.1,114.4 319.6,114.4 320.0,114.4 320.5,114.4 321.0,114.4 321.5,114.4 322.0,114.4 322.5,114.4 323.0,114.5 323.5,114.5 324.0,114.6 324.5,114.6 325.0,114.7 325.5,114.7 326.0,114.8 326.5,114.9 327.0,114.9 327.5,115.0 328.0,115.1 328.5,115.2 329.0,115.3 329.4,115.4 329.9,115.5 330.4,115.6 330.9,115.7 331.4,115.8 331.9,115.9 332.4,116.0 332.9,116.2 333.4,116.3 333.9,116.4 334.4,116.5 334.9,116.7 335.4,116.8 335.9,116.9 336.4,117.1 336.9,117.2 337.4,117.3 337.9,117.5 338.4,117.6 338.9,117.8 339.4,117.9 339.8,118.1 340.3,118.2 340.8,118.3 341.3,118.5 341.8,118.6 342.3,118.8 342.8,118.9 343.3,119.1 343.8,119.2 344.3,119.4 344.8,119.5 345.3,119.7 345.8,119.8 346.3,120.0 346.8,120.1 347.3,120.3 347.8,120.4 348.3,120.5 348.8,120.7 349.2,120.8 349.7,120.9 350.2,121.1 350.7,121.2 351.2,121.3 351.7,121.5 352.2,121.6 352.7,121.7 353.2,121.8 353.7,121.9 354.2,122.0 354.7,122.1 355.2,122.2 355.7,122.3 356.2,122.4 356.7,122.5 357.2,122.6 357.7,122.7 358.2,122.8 358.7,122.8 359.1,122.9 359.6,123.0 360.1,123.0 360.6,123.1 361.1,123.1 361.6,123.2 362.1,123.2 362.6,123.3 363.1,123.3 363.6,123.3 364.1,123.3 364.6,123.3 365.1,123.3 365.6,123.3 366.1,123.3 366.6,123.3 367.1,123.3 367.6,123.2 368.1,123.2 368.6,123.2 369.1,123.1 369.5,123.0 370.0,123.0 370.5,122.9 371.0,122.8 371.5,122.7 372.0,122.6 372.5,122.5 373.0,122.4 373.5,122.3 374.0,122.1 374.5,122.0 375.0,121.8 375.5,121.6 376.0,121.5 376.5,121.3 377.0,121.1 377.5,120.9 378.0,120.7 378.5,120.4 378.9,120.2 379.4,120.0 379.9,119.7 380.4,119.4 380.9,119.2 381.4,118.9 381.9,118.6 382.4,118.3 382.9,117.9 383.4,117.6 383.9,117.3 384.4,116.9 384.9,116.5 385.4,116.1 385.9,115.7 386.4,115.3 386.9,114.9 387.4,114.5 387.9,114.0 388.4,113.6 388.9,113.1 389.3,112.6 389.8,112.1 390.3,111.6 390.8,111.1 391.3,110.5 391.8,110.0 392.3,109.4 392.8,108.8 393.3,108.2 393.8,107.6 394.3,107.0 394.8,106.3 395.3,105.7 395.8,105.0 396.3,104.3 396.8,103.6 397.3,102.9 397.8,102.1 398.3,101.4 398.8,100.6 399.2,99.8 399.7,99.0 400.2,98.2 400.7,97.4 401.2,96.5 401.7,95.7 402.2,94.8 402.7,93.9 403.2,92.9 403.7,92.0 404.2,91.0 404.7,90.1 405.2,89.1 405.7,88.1 406.2,87.0 406.7,86.0 407.2,84.9 407.7,83.8 408.2,82.7 408.6,81.6 409.1,80.5 409.6,79.3 410.1,78.1 410.6,76.9 411.1,75.7 411.6,74.5 412.1,73.2 412.6,71.9 413.1,70.6 413.6,69.3 414.1,68.0 414.6,66.6 415.1,65.2 415.6,63.8 416.1,62.4 416.6,61.0 417.1,59.5 417.6,58.0 418.1,56.5 418.6,55.0 419.0,53.4 419.5,51.8 420.0,50.2 420.5,48.6 421.0,47.0 421.5,45.3 422.0,43.6 422.5,41.9 423.0,40.2 423.5,38.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"220.0\" x2=\"90.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"135.0\" y1=\"220.0\" x2=\"135.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"220.0\" x2=\"180.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"45.0\" y1=\"297.2\" x2=\"198.0\" y2=\"297.2\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"301.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"45.0\" y1=\"345.5\" x2=\"198.0\" y2=\"345.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"349.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"45.0\" y1=\"249.0\" x2=\"202.2\" y2=\"249.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"207.0,249.0 201.0,251.4 201.0,246.6\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"360.0\" x2=\"45.0\" y2=\"222.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"45.0,217.6 47.4,223.6 42.6,223.6\" fill=\"#1e293b\"/><text x=\"213.8\" y=\"253.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"55.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"16.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C)</text><polyline points=\"45.0,345.5 45.5,343.9 46.0,342.4 46.5,340.8 47.0,339.2 47.5,337.7 48.0,336.2 48.5,334.7 49.0,333.1 49.5,331.7 50.0,330.2 50.4,328.7 50.9,327.2 51.4,325.8 51.9,324.4 52.4,322.9 52.9,321.5 53.4,320.1 53.9,318.7 54.4,317.4 54.9,316.0 55.4,314.6 55.9,313.3 56.4,312.0 56.9,310.6 57.4,309.3 57.9,308.0 58.4,306.8 58.9,305.5 59.4,304.2 59.9,303.0 60.3,301.7 60.8,300.5 61.3,299.3 61.8,298.1 62.3,296.9 62.8,295.7 63.3,294.6 63.8,293.4 64.3,292.3 64.8,291.1 65.3,290.0 65.8,288.9 66.3,287.8 66.8,286.7 67.3,285.7 67.8,284.6 68.3,283.5 68.8,282.5 69.3,281.5 69.8,280.5 70.2,279.5 70.7,278.5 71.2,277.5 71.7,276.5 72.2,275.6 72.7,274.6 73.2,273.7 73.7,272.8 74.2,271.9 74.7,271.0 75.2,270.1 75.7,269.2 76.2,268.3 76.7,267.5 77.2,266.6 77.7,265.8 78.2,265.0 78.7,264.2 79.2,263.4 79.7,262.6 80.1,261.9 80.6,261.1 81.1,260.3 81.6,259.6 82.1,258.9 82.6,258.2 83.1,257.5 83.6,256.8 84.1,256.1 84.6,255.5 85.1,254.8 85.6,254.2 86.1,253.5 86.6,252.9 87.1,252.3 87.6,251.7 88.1,251.1 88.6,250.6 89.1,250.0 89.5,249.5 90.0,248.9 90.5,248.4 91.0,247.9 91.5,247.4 92.0,246.9 92.5,246.4 93.0,245.9 93.5,245.5 94.0,245.1 94.5,244.6 95.0,244.2 95.5,243.8 96.0,243.4 96.5,243.0 97.0,242.6 97.5,242.3 98.0,241.9 98.5,241.6 99.0,241.3 99.4,241.0 99.9,240.7 100.4,240.4 100.9,240.1 101.4,239.8 101.9,239.6 102.4,239.3 102.9,239.1 103.4,238.9 103.9,238.7 104.4,238.5 104.9,238.3 105.4,238.1 105.9,237.9 106.4,237.8 106.9,237.7 107.4,237.5 107.9,237.4 108.4,237.3 108.9,237.2 109.3,237.1 109.8,237.1 110.3,237.0 110.8,237.0 111.3,236.9 111.8,236.9 112.3,236.9 112.8,236.9 113.3,236.9 113.8,236.9 114.3,237.0 114.8,237.0 115.3,237.1 115.8,237.2 116.3,237.2 116.8,237.3 117.3,237.4 117.8,237.6 118.3,237.7 118.8,237.8 119.2,238.0 119.7,238.1 120.2,238.3 120.7,238.5 121.2,238.7 121.7,238.9 122.2,239.1 122.7,239.4 123.2,239.6 123.7,239.9 124.2,240.2 124.7,240.4 125.2,240.7 125.7,241.0 126.2,241.4 126.7,241.7 127.2,242.0 127.7,242.4 128.2,242.7 128.7,243.1 129.2,243.5 129.6,243.9 130.1,244.3 130.6,244.7 131.1,245.2 131.6,245.6 132.1,246.1 132.6,246.5 133.1,247.0 133.6,247.5 134.1,248.0 134.6,248.5 135.1,249.1 135.6,249.6 136.1,250.2 136.6,250.7 137.1,251.3 137.6,251.9 138.1,252.5 138.6,253.1 139.1,253.7 139.5,254.3 140.0,255.0 140.5,255.6 141.0,256.3 141.5,257.0 142.0,257.7 142.5,258.4 143.0,259.1 143.5,259.8 144.0,260.6 144.5,261.3 145.0,262.1 145.5,262.8 146.0,263.6 146.5,264.4 147.0,265.2 147.5,266.0 148.0,266.9 148.5,267.7 148.9,268.6 149.4,269.4 149.9,270.3 150.4,271.2 150.9,272.1 151.4,273.0 151.9,273.9 152.4,274.9 152.9,275.8 153.4,276.8 153.9,277.8 154.4,278.7 154.9,279.7 155.4,280.7 155.9,281.8 156.4,282.8 156.9,283.8 157.4,284.9 157.9,285.9 158.4,287.0 158.8,288.1 159.3,289.2 159.8,290.3 160.3,291.4 160.8,292.6 161.3,293.7 161.8,294.9 162.3,296.1 162.8,297.2 163.3,298.4 163.8,299.6 164.3,300.9 164.8,302.1 165.3,303.3 165.8,304.6 166.3,305.8 166.8,307.1 167.3,308.4 167.8,309.7 168.3,311.0 168.8,312.3 169.2,313.7 169.7,315.0 170.2,316.4 170.7,317.7 171.2,319.1 171.7,320.5 172.2,321.9 172.7,323.3 173.2,324.7 173.7,326.2 174.2,327.6 174.7,329.1 175.2,330.6 175.7,332.1 176.2,333.6 176.7,335.1 177.2,336.6 177.7,338.1 178.2,339.7 178.7,341.2 179.1,342.8 179.6,344.4 180.1,346.0 180.6,347.6 181.1,349.2 181.6,350.8 182.1,352.4 182.6,354.1 183.1,355.7 183.6,357.4 184.1,359.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"220.0\" x2=\"320.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"365.0\" y1=\"220.0\" x2=\"365.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"365.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"410.0\" y1=\"220.0\" x2=\"410.0\" y2=\"360.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"275.0\" y1=\"290.0\" x2=\"432.2\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"437.0,290.0 431.0,292.4 431.0,287.6\" fill=\"#1e293b\"/><line x1=\"275.0\" y1=\"360.0\" x2=\"275.0\" y2=\"223.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"275.0,218.2 277.4,224.2 272.6,224.2\" fill=\"#1e293b\"/><text x=\"443.8\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"285.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"246.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(D)</text><polyline points=\"275.0,234.0 275.5,234.4 276.0,234.9 276.5,235.3 277.0,235.8 277.5,236.2 278.0,236.7 278.5,237.1 279.0,237.5 279.5,238.0 279.9,238.4 280.4,238.9 280.9,239.3 281.4,239.8 281.9,240.2 282.4,240.6 282.9,241.1 283.4,241.5 283.9,242.0 284.4,242.4 284.9,242.9 285.4,243.3 285.9,243.7 286.4,244.2 286.9,244.6 287.4,245.1 287.9,245.5 288.4,246.0 288.9,246.4 289.4,246.8 289.9,247.3 290.3,247.7 290.8,248.2 291.3,248.6 291.8,249.1 292.3,249.5 292.8,249.9 293.3,250.4 293.8,250.8 294.3,251.3 294.8,251.7 295.3,252.2 295.8,252.6 296.3,253.0 296.8,253.5 297.3,253.9 297.8,254.4 298.3,254.8 298.8,255.3 299.3,255.7 299.8,256.1 300.2,256.6 300.7,257.0 301.2,257.5 301.7,257.9 302.2,258.4 302.7,258.8 303.2,259.2 303.7,259.7 304.2,260.1 304.7,260.6 305.2,261.0 305.7,261.5 306.2,261.9 306.7,262.3 307.2,262.8 307.7,263.2 308.2,263.7 308.7,264.1 309.2,264.5 309.6,265.0 310.1,265.4 310.6,265.9 311.1,266.3 311.6,266.8 312.1,267.2 312.6,267.6 313.1,268.1 313.6,268.5 314.1,269.0 314.6,269.4 315.1,269.9 315.6,270.3 316.1,270.7 316.6,271.2 317.1,271.6 317.6,272.1 318.1,272.5 318.6,273.0 319.1,273.4 319.6,273.8 320.0,274.3 320.5,274.7 321.0,275.2 321.5,275.6 322.0,276.1 322.5,276.5 323.0,276.9 323.5,277.4 324.0,277.8 324.5,278.3 325.0,278.7 325.5,279.2 326.0,279.6 326.5,280.0 327.0,280.5 327.5,280.9 328.0,281.4 328.5,281.8 329.0,282.3 329.4,282.7 329.9,283.1 330.4,283.6 330.9,284.0 331.4,284.5 331.9,284.9 332.4,285.4 332.9,285.8 333.4,286.2 333.9,286.7 334.4,287.1 334.9,287.6 335.4,288.0 335.9,288.5 336.4,288.9 336.9,289.3 337.4,289.8 337.9,290.2 338.4,290.7 338.9,291.1 339.4,291.6 339.8,292.0 340.3,292.4 340.8,292.9 341.3,293.3 341.8,293.8 342.3,294.2 342.8,294.7 343.3,295.1 343.8,295.5 344.3,296.0 344.8,296.4 345.3,296.9 345.8,297.3 346.3,297.8 346.8,298.2 347.3,298.6 347.8,299.1 348.3,299.5 348.8,300.0 349.2,300.4 349.7,300.9 350.2,301.3 350.7,301.7 351.2,302.2 351.7,302.6 352.2,303.1 352.7,303.5 353.2,304.0 353.7,304.4 354.2,304.8 354.7,305.3 355.2,305.7 355.7,306.2 356.2,306.6 356.7,307.1 357.2,307.5 357.7,307.9 358.2,308.4 358.7,308.8 359.1,309.3 359.6,309.7 360.1,310.2 360.6,310.6 361.1,311.0 361.6,311.5 362.1,311.9 362.6,312.4 363.1,312.8 363.6,313.3 364.1,313.7 364.6,314.1 365.1,314.6 365.6,315.0 366.1,315.5 366.6,315.9 367.1,316.4 367.6,316.8 368.1,317.2 368.6,317.7 369.1,318.1 369.5,318.6 370.0,319.0 370.5,319.5 371.0,319.9 371.5,320.3 372.0,320.8 372.5,321.2 373.0,321.7 373.5,322.1 374.0,322.5 374.5,323.0 375.0,323.4 375.5,323.9 376.0,324.3 376.5,324.8 377.0,325.2 377.5,325.6 378.0,326.1 378.5,326.5 378.9,327.0 379.4,327.4 379.9,327.9 380.4,328.3 380.9,328.7 381.4,329.2 381.9,329.6 382.4,330.1 382.9,330.5 383.4,331.0 383.9,331.4 384.4,331.8 384.9,332.3 385.4,332.7 385.9,333.2 386.4,333.6 386.9,334.1 387.4,334.5 387.9,334.9 388.4,335.4 388.9,335.8 389.3,336.3 389.8,336.7 390.3,337.2 390.8,337.6 391.3,338.0 391.8,338.5 392.3,338.9 392.8,339.4 393.3,339.8 393.8,340.3 394.3,340.7 394.8,341.1 395.3,341.6 395.8,342.0 396.3,342.5 396.8,342.9 397.3,343.4 397.8,343.8 398.3,344.2 398.8,344.7 399.2,345.1 399.7,345.6 400.2,346.0 400.7,346.5 401.2,346.9 401.7,347.3 402.2,347.8 402.7,348.2 403.2,348.7 403.7,349.1 404.2,349.6 404.7,350.0 405.2,350.4 405.7,350.9 406.2,351.3 406.7,351.8 407.2,352.2 407.7,352.7 408.2,353.1 408.6,353.5 409.1,354.0 409.6,354.4 410.1,354.9 410.6,355.3 411.1,355.8 411.6,356.2 412.1,356.6 412.6,357.1 413.1,357.5 413.6,358.0 414.1,358.4 414.6,358.9 415.1,359.3 415.6,359.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "B goes up first, C has one turning point and D never turns."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at rest",
+              "note": "Sign of velocity gives slope."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
           ],
           "answer": 0
         }
@@ -14857,6 +15074,147 @@
           },
           "answer": "\\(k=\\dfrac{\\ln10}{3}\\), \\(N'=10ke^{kt}\\) and \\(12k=4\\ln10=\\ln10000\\).",
           "manual": true
+        },
+        {
+          "id": "pymble2023-adv-q22",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The owners of a nature reserve decided to increase the area of the reserve covered by trees. Tree planting started on 1st January 2005. The area of the nature reserve covered by trees, \\(A\\) km\\(^2\\), is modelled by the equation \\(A=80-45e^{ct}\\) where \\(c\\) is a constant and \\(t\\) is the number of years after 1st January 2005.",
+          "parts": [
+            {
+              "id": "pymble2023-adv-q22a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Using the model, find the area of the nature reserve that was covered by trees just before tree planting started.",
+              "hint": "Put t equal to zero.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(80-45=35\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "80 is the long-term limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "just before",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "35 km²",
+                "80 km²",
+                "45 km²",
+                "125 km²"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) On 1st January 2019 an area of 60 km² of the nature reserve was covered by trees. Use this information to find a complete equation for the model, giving your value of \\(c\\) to 3 significant figures.",
+              "hint": "Find the number of years first.",
+              "steps": [
+                {
+                  "explain": "Years after 2005.",
+                  "work": "\\(t=14\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(60=80-45e^{14c}\\)"
+                },
+                {
+                  "explain": "Isolate.",
+                  "work": "\\(e^{14c}=\\dfrac{4}{9}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(c=\\dfrac{1}{14}\\ln\\dfrac{4}{9}\\approx-0.0579\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A positive value would make the area fall."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "3 significant figures",
+                  "note": "Use logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=80-45e^{-0.0579t}\\)",
+                "\\(A=80-45e^{0.0579t}\\)",
+                "\\(A=80-45e^{-0.579t}\\)",
+                "\\(A=80-45e^{-0.0405t}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q22c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(c) On 1st January 2020, the owners of the nature reserve announced a long term plan to have 100 km² of the nature reserve covered by trees. State a reason why the model is not appropriate for this plan.",
+              "hint": "Think about the long term.",
+              "steps": [
+                {
+                  "explain": "The exponential term dies away.",
+                  "work": "\\(e^{-0.0579t}\\to0\\)"
+                },
+                {
+                  "explain": "The limit.",
+                  "work": "\\(A\\to80<100\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "long term plan",
+                  "note": "Find the limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "answer": "As \\(t\\to\\infty\\), \\(A\\to80\\), so the model never reaches 100 km\\(^2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     }

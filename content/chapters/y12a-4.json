@@ -25306,6 +25306,49 @@
             "−1.958"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\dfrac{d}{dx}(7^x)\\)?",
+          "hint": "Write the base as a power of e.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(7^x=e^{x\\ln7}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\ln7\\times e^{x\\ln7}=7^x\\ln7\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others look like derivatives of logs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression for",
+              "note": "Exponential with any base."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{7x\\log_e7}\\)",
+            "\\(\\dfrac{1}{x\\log_e7}\\)",
+            "\\(\\dfrac{\\log_e7}{7}\\)",
+            "\\(7^x\\times\\log_e7\\)"
+          ],
+          "answer": 3
         }
       ]
     },

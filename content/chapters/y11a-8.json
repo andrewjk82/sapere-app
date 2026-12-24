@@ -5305,6 +5305,53 @@
             "12"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\dfrac{2^n-2^{n-1}}{2^{n+1}+2^n}\\)?",
+          "hint": "Take out the smallest common power of two.",
+          "steps": [
+            {
+              "explain": "Factorise the top.",
+              "work": "\\(2^{n-1}(2-1)=2^{n-1}\\)"
+            },
+            {
+              "explain": "Factorise the bottom.",
+              "work": "\\(2^{n}(2+1)=3\\times2^n\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\dfrac{2^{n-1}}{3\\times2^n}=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The result must be positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Factorise first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{4}\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -10998,6 +11045,61 @@
             "\\(x=12\\) or \\(x=-4\\)",
             "\\(x=4\\)",
             "\\(x=6\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\log_3(12y+5)-\\log_3(1-3y)=2\\)",
+          "hint": "Combine the logs into one.",
+          "steps": [
+            {
+              "explain": "Subtraction law.",
+              "work": "\\(\\log_3\\dfrac{12y+5}{1-3y}=2\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(\\dfrac{12y+5}{1-3y}=9\\)"
+            },
+            {
+              "explain": "Multiply out.",
+              "work": "\\(12y+5=9-27y\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(39y=4\\Rightarrow y=\\dfrac{4}{39}\\)"
+            },
+            {
+              "explain": "Check both arguments are positive.",
+              "work": "\\(\\checkmark\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others make sign or algebra slips."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\dfrac{4}{39}\\)",
+            "\\(y=\\dfrac{4}{15}\\)",
+            "\\(y=-\\dfrac{3}{39}\\)",
+            "\\(y=\\dfrac{14}{9}\\)"
           ],
           "answer": 0
         }

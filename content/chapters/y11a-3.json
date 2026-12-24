@@ -18688,6 +18688,53 @@
             "\\((-\\infty,5)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the domain of the function \\(f(x)=\\ln(x-1)+\\sqrt{2-x}\\)?",
+          "hint": "Both parts must exist at the same time.",
+          "steps": [
+            {
+              "explain": "Log needs a positive input.",
+              "work": "\\(x>1\\)"
+            },
+            {
+              "explain": "Square root needs zero or more.",
+              "work": "\\(x\\le2\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\((1,2]\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The log excludes 1 and the root includes 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Intersect both conditions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\in(1,2)\\)",
+            "\\(x\\in(1,2]\\)",
+            "\\(x\\in[1,2)\\)",
+            "\\(x\\in[1,2]\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -30791,6 +30838,160 @@
             "Radius \\(=\\sqrt{17}\\) , Centre \\((0,4)\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "pymble2023-adv-q15",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The circle \\(C\\) has equation \\(x^2+y^2-10x+4y+11=0\\)",
+          "parts": [
+            {
+              "id": "pymble2023-adv-q15ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find (i) the coordinates of the centre of \\(C\\).",
+              "hint": "Complete both squares.",
+              "steps": [
+                {
+                  "explain": "Complete the squares.",
+                  "work": "\\((x-5)^2+(y+2)^2=18\\)"
+                },
+                {
+                  "explain": "Read the centre.",
+                  "work": "\\((5,-2)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The signs are reversed inside the brackets."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "centre of",
+                  "note": "Complete the square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "(5, −2)",
+                "(−5, 2)",
+                "(10, −4)",
+                "(5, 2)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q15aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) the exact radius of \\(C\\), giving your answer as a simplified surd.",
+              "hint": "The right side is the radius squared.",
+              "steps": [
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\sqrt{18}=3\\sqrt2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "18 is the radius squared."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplified surd",
+                  "note": "Square root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\sqrt2\\)",
+                "\\(18\\)",
+                "\\(2\\sqrt3\\)",
+                "\\(\\sqrt{11}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q15b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) The line \\(l\\) has equation \\(y=3x+k\\) where \\(k\\) is a constant. Given that \\(l\\) is a tangent to \\(C\\), find the possible values of \\(k\\), giving your answers as simplified surds.",
+              "hint": "A tangent meets the circle exactly once.",
+              "steps": [
+                {
+                  "explain": "Substitute the line into the circle.",
+                  "work": "\\((x-5)^2+(3x+k+2)^2=18\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(10x^2+(6k+2)x+k^2+4k+11=0\\)"
+                },
+                {
+                  "explain": "One solution means zero discriminant.",
+                  "work": "\\((6k+2)^2-40(k^2+4k+11)=0\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(k^2+34k+109=0\\)"
+                },
+                {
+                  "explain": "Quadratic formula.",
+                  "work": "\\(k=-17\\pm6\\sqrt5\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others have sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "tangent",
+                  "note": "Discriminant is zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(k=-17\\pm6\\sqrt5\\)",
+                "\\(k=17\\pm6\\sqrt5\\)",
+                "\\(k=-17\\pm3\\sqrt5\\)",
+                "\\(k=-13\\pm6\\sqrt5\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -7359,6 +7359,44 @@
             "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{7\\pi}{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q19",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A student’s attempt to solve the question “Solve, for \\(-90^\\circ<x<90^\\circ\\), the equation \\(3\\tan x-5\\sin x=0\\)” is set out below. \\(3\\tan x-5\\sin x=0\\), \\(3\\dfrac{\\sin x}{\\cos x}-5\\sin x=0\\), \\(3\\sin x-5\\sin x\\cos x=0\\), \\(3-5\\cos x=0\\), \\(\\cos x=\\dfrac{3}{5}\\), \\(x=53.1^\\circ\\). Identify two errors or omissions made by this student, giving a brief explanation of each.",
+          "hint": "Check each line and the domain.",
+          "steps": [
+            {
+              "explain": "Dividing by sine removes a solution.",
+              "work": "\\(\\sin x=0\\Rightarrow x=0^\\circ\\)"
+            },
+            {
+              "explain": "Cosine is even, so there is a negative angle.",
+              "work": "\\(x=-53.1^\\circ\\)"
+            },
+            {
+              "explain": "Full solution set.",
+              "work": "\\(x=-53.1^\\circ,\\ 0^\\circ,\\ 53.1^\\circ\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two errors",
+              "note": "Factorise; check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "answer": "1. Dividing by \\(\\sin x\\) lost the solution \\(x=0^\\circ\\). 2. Only the positive angle was given; \\(x=-53.1^\\circ\\) is also in the domain.",
+          "manual": true
         }
       ]
     },
@@ -12711,6 +12749,212 @@
             "school": "North Sydney Girls High School",
             "grade": "12",
             "number": "24",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2023-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A sector with perimeter 28 cm contains an angle of 1.5 radians at the centre of a circle with radius \\(r\\) cm. What is the value of \\(r\\)?",
+          "hint": "Perimeter is two radii plus the arc.",
+          "steps": [
+            {
+              "explain": "Arc length.",
+              "work": "\\(l=1.5r\\)"
+            },
+            {
+              "explain": "Perimeter.",
+              "work": "\\(2r+1.5r=28\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(r=8\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Leaving out a radius gives the other values."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Include both radii."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "pymble2023-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The shape \\(OABCDEFO\\) shown is a design for a logo. In the design \\(OAB\\) is a sector of a circle centre \\(O\\) and radius \\(r\\), sector \\(OFE\\) is congruent to sector \\(OAB\\), \\(ODC\\) is a sector of a circle centre \\(O\\) and radius \\(2r\\), and \\(AOF\\) is a straight line. Given that the size of angle \\(COD\\) is \\(\\theta\\) radians,",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 215\" width=\"100%\" height=\"auto\" style=\"max-width:385px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"144.9,130.1 143.5,131.2 142.1,132.3 140.8,133.4 139.5,134.5 138.3,135.7 137.0,136.9 135.8,138.2 134.6,139.4 133.5,140.7 132.3,142.0 131.2,143.4 130.2,144.8 129.2,146.2 128.2,147.6 127.2,149.0 126.3,150.5 125.4,152.0 124.5,153.5 123.7,155.0 122.9,156.5 122.1,158.1 121.4,159.7 120.7,161.3 120.1,162.9 119.5,164.5 118.9,166.1 118.4,167.8 117.9,169.5 117.4,171.1 117.0,172.8 116.6,174.5 116.3,176.2 116.0,177.9 115.7,179.6 115.5,181.3 115.3,183.1 115.2,184.8 115.1,186.5 115.0,188.3 115.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"265.0,190.0 265.0,188.3 264.9,186.5 264.8,184.8 264.7,183.1 264.5,181.3 264.3,179.6 264.0,177.9 263.7,176.2 263.4,174.5 263.0,172.8 262.6,171.1 262.1,169.5 261.6,167.8 261.1,166.1 260.5,164.5 259.9,162.9 259.3,161.3 258.6,159.7 257.9,158.1 257.1,156.5 256.3,155.0 255.5,153.5 254.6,152.0 253.7,150.5 252.8,149.0 251.8,147.6 250.8,146.2 249.8,144.8 248.8,143.4 247.7,142.0 246.5,140.7 245.4,139.4 244.2,138.2 243.0,136.9 241.7,135.7 240.5,134.5 239.2,133.4 237.9,132.3 236.5,131.2 235.1,130.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"280.3,70.2 276.4,67.4 272.4,64.6 268.3,62.0 264.1,59.6 259.8,57.3 255.5,55.1 251.1,53.0 246.7,51.1 242.2,49.4 237.6,47.8 233.0,46.3 228.3,45.0 223.6,43.8 218.9,42.8 214.1,42.0 209.3,41.2 204.5,40.7 199.7,40.3 194.8,40.1 190.0,40.0 185.2,40.1 180.3,40.3 175.5,40.7 170.7,41.2 165.9,42.0 161.1,42.8 156.4,43.8 151.7,45.0 147.0,46.3 142.4,47.8 137.8,49.4 133.3,51.1 128.9,53.0 124.5,55.1 120.2,57.3 115.9,59.6 111.7,62.0 107.6,64.6 103.6,67.4 99.7,70.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"235.1\" y1=\"130.1\" x2=\"280.3\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"235.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"144.9\" y1=\"130.1\" x2=\"99.7\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"144.9\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"115.0\" y1=\"190.0\" x2=\"265.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"208.1,166.0 207.0,165.3 205.9,164.6 204.8,163.9 203.7,163.3 202.5,162.7 201.3,162.2 200.1,161.8 198.9,161.4 197.7,161.0 196.4,160.7 195.1,160.4 193.9,160.2 192.6,160.1 191.3,160.0 190.0,160.0 188.7,160.0 187.4,160.1 186.1,160.2 184.9,160.4 183.6,160.7 182.3,161.0 181.1,161.4 179.9,161.8 178.7,162.2 177.5,162.7 176.3,163.3 175.2,163.9 174.1,164.6 173.0,165.3 171.9,166.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"87.7\" y=\"74.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"292.3\" y=\"74.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"130.9\" y=\"132.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"249.1\" y=\"130.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"103.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"277.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"190.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"230.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"112.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2r</text><text x=\"268.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2r</text><text x=\"330.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "pymble2023-adv-q16a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) write down, in terms of \\(\\theta\\), the size of angle \\(AOB\\).",
+              "hint": "The angles on the straight line add to pi.",
+              "steps": [
+                {
+                  "explain": "Two equal angles plus theta make a straight angle.",
+                  "work": "\\(2\\angle AOB+\\theta=\\pi\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\dfrac{\\pi-\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "A straight line is pi, not two pi."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Straight line."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi-\\theta}{2}\\)",
+                "\\(\\pi-\\theta\\)",
+                "\\(\\dfrac{2\\pi-\\theta}{2}\\)",
+                "\\(\\dfrac{\\theta}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q16b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) show that the area of the logo is \\(\\dfrac{1}{2}r^2(3\\theta+\\pi)\\).",
+              "hint": "Add three sectors.",
+              "steps": [
+                {
+                  "explain": "Two small sectors (green).",
+                  "work": "\\(2\\times\\dfrac{1}{2}r^2\\left(\\dfrac{\\pi-\\theta}{2}\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 215\" width=\"100%\" height=\"auto\" style=\"max-width:385px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"190.0,190.0 144.9,130.1 143.5,131.2 142.1,132.3 140.8,133.4 139.5,134.5 138.3,135.7 137.0,136.9 135.8,138.2 134.6,139.4 133.5,140.7 132.3,142.0 131.2,143.4 130.2,144.8 129.2,146.2 128.2,147.6 127.2,149.0 126.3,150.5 125.4,152.0 124.5,153.5 123.7,155.0 122.9,156.5 122.1,158.1 121.4,159.7 120.7,161.3 120.1,162.9 119.5,164.5 118.9,166.1 118.4,167.8 117.9,169.5 117.4,171.1 117.0,172.8 116.6,174.5 116.3,176.2 116.0,177.9 115.7,179.6 115.5,181.3 115.3,183.1 115.2,184.8 115.1,186.5 115.0,188.3 115.0,190.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"190.0,190.0 265.0,190.0 265.0,188.3 264.9,186.5 264.8,184.8 264.7,183.1 264.5,181.3 264.3,179.6 264.0,177.9 263.7,176.2 263.4,174.5 263.0,172.8 262.6,171.1 262.1,169.5 261.6,167.8 261.1,166.1 260.5,164.5 259.9,162.9 259.3,161.3 258.6,159.7 257.9,158.1 257.1,156.5 256.3,155.0 255.5,153.5 254.6,152.0 253.7,150.5 252.8,149.0 251.8,147.6 250.8,146.2 249.8,144.8 248.8,143.4 247.7,142.0 246.5,140.7 245.4,139.4 244.2,138.2 243.0,136.9 241.7,135.7 240.5,134.5 239.2,133.4 237.9,132.3 236.5,131.2 235.1,130.1\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"190.0,190.0 280.3,70.2 276.4,67.4 272.4,64.6 268.3,62.0 264.1,59.6 259.8,57.3 255.5,55.1 251.1,53.0 246.7,51.1 242.2,49.4 237.6,47.8 233.0,46.3 228.3,45.0 223.6,43.8 218.9,42.8 214.1,42.0 209.3,41.2 204.5,40.7 199.7,40.3 194.8,40.1 190.0,40.0 185.2,40.1 180.3,40.3 175.5,40.7 170.7,41.2 165.9,42.0 161.1,42.8 156.4,43.8 151.7,45.0 147.0,46.3 142.4,47.8 137.8,49.4 133.3,51.1 128.9,53.0 124.5,55.1 120.2,57.3 115.9,59.6 111.7,62.0 107.6,64.6 103.6,67.4 99.7,70.2\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"144.9,130.1 143.5,131.2 142.1,132.3 140.8,133.4 139.5,134.5 138.3,135.7 137.0,136.9 135.8,138.2 134.6,139.4 133.5,140.7 132.3,142.0 131.2,143.4 130.2,144.8 129.2,146.2 128.2,147.6 127.2,149.0 126.3,150.5 125.4,152.0 124.5,153.5 123.7,155.0 122.9,156.5 122.1,158.1 121.4,159.7 120.7,161.3 120.1,162.9 119.5,164.5 118.9,166.1 118.4,167.8 117.9,169.5 117.4,171.1 117.0,172.8 116.6,174.5 116.3,176.2 116.0,177.9 115.7,179.6 115.5,181.3 115.3,183.1 115.2,184.8 115.1,186.5 115.0,188.3 115.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"265.0,190.0 265.0,188.3 264.9,186.5 264.8,184.8 264.7,183.1 264.5,181.3 264.3,179.6 264.0,177.9 263.7,176.2 263.4,174.5 263.0,172.8 262.6,171.1 262.1,169.5 261.6,167.8 261.1,166.1 260.5,164.5 259.9,162.9 259.3,161.3 258.6,159.7 257.9,158.1 257.1,156.5 256.3,155.0 255.5,153.5 254.6,152.0 253.7,150.5 252.8,149.0 251.8,147.6 250.8,146.2 249.8,144.8 248.8,143.4 247.7,142.0 246.5,140.7 245.4,139.4 244.2,138.2 243.0,136.9 241.7,135.7 240.5,134.5 239.2,133.4 237.9,132.3 236.5,131.2 235.1,130.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"280.3,70.2 276.4,67.4 272.4,64.6 268.3,62.0 264.1,59.6 259.8,57.3 255.5,55.1 251.1,53.0 246.7,51.1 242.2,49.4 237.6,47.8 233.0,46.3 228.3,45.0 223.6,43.8 218.9,42.8 214.1,42.0 209.3,41.2 204.5,40.7 199.7,40.3 194.8,40.1 190.0,40.0 185.2,40.1 180.3,40.3 175.5,40.7 170.7,41.2 165.9,42.0 161.1,42.8 156.4,43.8 151.7,45.0 147.0,46.3 142.4,47.8 137.8,49.4 133.3,51.1 128.9,53.0 124.5,55.1 120.2,57.3 115.9,59.6 111.7,62.0 107.6,64.6 103.6,67.4 99.7,70.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"235.1\" y1=\"130.1\" x2=\"280.3\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"235.1\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"144.9\" y1=\"130.1\" x2=\"99.7\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"144.9\" y2=\"130.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"115.0\" y1=\"190.0\" x2=\"265.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"208.1,166.0 207.0,165.3 205.9,164.6 204.8,163.9 203.7,163.3 202.5,162.7 201.3,162.2 200.1,161.8 198.9,161.4 197.7,161.0 196.4,160.7 195.1,160.4 193.9,160.2 192.6,160.1 191.3,160.0 190.0,160.0 188.7,160.0 187.4,160.1 186.1,160.2 184.9,160.4 183.6,160.7 182.3,161.0 181.1,161.4 179.9,161.8 178.7,162.2 177.5,162.7 176.3,163.3 175.2,163.9 174.1,164.6 173.0,165.3 171.9,166.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"87.7\" y=\"74.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"292.3\" y=\"74.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"130.9\" y=\"132.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"249.1\" y=\"130.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"103.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"277.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"190.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"230.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"112.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2r</text><text x=\"268.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2r</text><text x=\"330.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Large sector (blue).",
+                  "work": "\\(\\dfrac{1}{2}(2r)^2\\theta=2r^2\\theta\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{1}{2}r^2(\\pi-\\theta+4\\theta)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "area of the logo",
+                  "note": "Sum of sectors."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "answer": "\\(2\\times\\dfrac{1}{2}r^2\\cdot\\dfrac{\\pi-\\theta}{2}+\\dfrac{1}{2}(2r)^2\\theta=\\dfrac{1}{2}r^2(3\\theta+\\pi)\\)",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-adv-q16c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) find the perimeter of the logo, giving your answer in simplest form in terms of \\(r\\), \\(\\theta\\) and \\(\\pi\\).",
+              "hint": "Walk round the outside edge only.",
+              "steps": [
+                {
+                  "explain": "Straight base.",
+                  "work": "\\(2r\\)"
+                },
+                {
+                  "explain": "Two straight pieces from B to C and from E to D.",
+                  "work": "\\(2r\\)"
+                },
+                {
+                  "explain": "Two small arcs.",
+                  "work": "\\(r(\\pi-\\theta)\\)"
+                },
+                {
+                  "explain": "Large arc.",
+                  "work": "\\(2r\\theta\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(r(4+\\pi+\\theta)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Dashed lines are not part of the edge."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perimeter",
+                  "note": "Outside edges only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "16c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(r(4+\\pi+\\theta)\\)",
+                "\\(r(2+\\pi+\\theta)\\)",
+                "\\(r(4+\\pi+2\\theta)\\)",
+                "\\(r(6+\\pi+\\theta)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "16",
             "origin": "teacher"
           }
         }

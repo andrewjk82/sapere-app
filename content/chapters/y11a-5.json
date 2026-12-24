@@ -21141,6 +21141,114 @@
             "\\(a=-1.5,\\ b=6\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q29",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Figure 3 shows a sketch of the graph with equation \\(y=|2x-3k|\\) where \\(k\\) is a positive constant.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"150.0\" x2=\"331.9\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"337.5,150.0 330.5,152.8 330.5,147.2\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"172.8\" x2=\"90.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"90.0,13.2 92.8,20.2 87.2,20.2\" fill=\"#1e293b\"/><line x1=\"202.5\" y1=\"150.0\" x2=\"93.0\" y2=\"39.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"88.5,34.5 96.4,37.9 91.8,42.4\" fill=\"#1e293b\"/><line x1=\"202.5\" y1=\"150.0\" x2=\"312.0\" y2=\"39.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"316.5,34.5 313.2,42.4 308.6,37.9\" fill=\"#1e293b\"/><text x=\"78.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"348.8\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "pymble2023-adv-q29a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Sketch the graph with equation \\(y=h(x)\\) where \\(h(x)=k-|2x-3k|\\) stating the coordinates of the maximum point and the coordinates of any points where the graph cuts the coordinate axes.",
+              "hint": "Flip the V, then lift it.",
+              "steps": [
+                {
+                  "explain": "Vertex.",
+                  "work": "\\(\\left(\\dfrac{3k}{2},k\\right)\\)"
+                },
+                {
+                  "explain": "y-intercept.",
+                  "work": "\\(k-3k=-2k\\)"
+                },
+                {
+                  "explain": "x-intercepts.",
+                  "work": "\\(|2x-3k|=k\\Rightarrow x=k,\\ 2k\\)"
+                },
+                {
+                  "explain": "Sketch.",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 200\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"80.0\" x2=\"354.4\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"360.0,80.0 353.0,82.8 353.0,77.2\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"192.5\" x2=\"90.0\" y2=\"18.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"90.0,12.5 92.8,19.5 87.2,19.5\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"170.0\" x2=\"202.5\" y2=\"35.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"202.5\" y1=\"35.0\" x2=\"330.0\" y2=\"188.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"202.5\" cy=\"35.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"165.0\" cy=\"80.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"240.0\" cy=\"80.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"90.0\" cy=\"170.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"202.5\" y=\"23.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3k/2, k)</text><text x=\"159.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"250.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2k</text><text x=\"70.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2k</text><text x=\"371.2\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum point",
+                  "note": "Reflect and shift."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "Maximum \\(\\left(\\dfrac{3k}{2},k\\right)\\); axes cuts \\((0,-2k)\\), \\((k,0)\\), \\((2k,0)\\).",
+              "manual": true
+            },
+            {
+              "id": "pymble2023-adv-q29b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Find, in terms of \\(k\\), the coordinates of the minimum point of the graph with equation \\(y=3-5h\\left(\\dfrac{1}{2}x\\right)\\)",
+              "hint": "Map the maximum point.",
+              "steps": [
+                {
+                  "explain": "Halving x inside stretches by 2.",
+                  "work": "\\(x=2\\times\\dfrac{3k}{2}=3k\\)"
+                },
+                {
+                  "explain": "New height.",
+                  "work": "\\(y=3-5k\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The maximum becomes a minimum at double the x value."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum point",
+                  "note": "Follow the key point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((3k,\\ 3-5k)\\)",
+                "\\(\\left(\\dfrac{3k}{4},\\ 3-5k\\right)\\)",
+                "\\((3k,\\ 3+5k)\\)",
+                "\\(\\left(\\dfrac{3k}{2},\\ 3-5k\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -30842,6 +30950,53 @@
             "Reflect in the x-axis, dilate vertically by a factor of 3, then translate left 12 units"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The function \\(y=\\log_{10}x\\) is transformed to \\(y=3\\log_{10}[2(x+5)]-4\\) using only four steps. Which of the following is not one of the correct steps to transform \\(y=\\log_{10}x\\) to the new graph?",
+          "hint": "Check the dilation inside the bracket carefully.",
+          "steps": [
+            {
+              "explain": "Outside: stretch by 3 and move down 4.",
+              "work": "\\(3\\log(\\ldots)-4\\)"
+            },
+            {
+              "explain": "Inside: add 5 moves left.",
+              "work": "\\(x+5\\)"
+            },
+            {
+              "explain": "Multiplying x by 2 squashes.",
+              "work": "\\(\\text{factor }\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other three are correct steps."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "not one of",
+              "note": "Inside changes act in reverse."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "Translate down by 4 units",
+            "Translate to the left by 5 units",
+            "Vertical dilation by a factor of 3",
+            "Horizontal dilation by a factor of 2"
+          ],
+          "answer": 3
         }
       ]
     },

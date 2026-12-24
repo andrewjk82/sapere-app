@@ -21552,6 +21552,113 @@
             "number": "30",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2023-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Use the derivative in part (a) to help with part (b).",
+          "parts": [
+            {
+              "id": "pymble2023-adv-q31a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Differentiate \\(3+\\sin2x\\)",
+              "hint": "Chain rule.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(2\\cos2x\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The constant has derivative zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos2x\\)",
+                "\\(\\cos2x\\)",
+                "\\(-2\\cos2x\\)",
+                "\\(3+2\\cos2x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2023-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence, or otherwise, find \\(\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\dfrac{\\cos2x}{3+\\sin2x}\\,dx\\).",
+              "hint": "The top is half the derivative of the bottom.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{1}{2}\\ln(3+\\sin2x)\\)"
+                },
+                {
+                  "explain": "Upper limit.",
+                  "work": "\\(\\sin\\pi=0\\Rightarrow\\dfrac{1}{2}\\ln3\\)"
+                },
+                {
+                  "explain": "Lower limit.",
+                  "work": "\\(\\sin\\dfrac{\\pi}{2}=1\\Rightarrow\\dfrac{1}{2}\\ln4\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{3}{4}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The answer is negative because the integrand is negative there."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Log integral."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{2}\\ln\\dfrac{3}{4}\\)",
+                "\\(\\ln\\dfrac{3}{4}\\)",
+                "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{3}\\)",
+                "\\(2\\ln\\dfrac{3}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },

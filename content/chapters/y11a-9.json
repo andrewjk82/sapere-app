@@ -8246,6 +8246,57 @@
             "\\(\\dfrac{2x^3-3x^2+2}{(x-1)^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2023-adv-q32",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Given that \\(y=\\dfrac{x-4}{2+\\sqrt{x}}\\), \\(x>0\\) find the value of \\(A\\) such that \\(\\dfrac{dy}{dx}=\\dfrac{1}{A\\sqrt{x}}\\).",
+          "hint": "Factorise the top as a difference of squares.",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\(x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(y=\\sqrt{x}-2\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{1}{2\\sqrt{x}}\\)"
+            },
+            {
+              "explain": "Compare.",
+              "work": "\\(A=2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "4 comes from a quotient rule slip."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "such that",
+              "note": "Simplify first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          },
+          "options": [
+            "2",
+            "4",
+            "1",
+            "−2"
+          ],
+          "answer": 0
         }
       ]
     },
