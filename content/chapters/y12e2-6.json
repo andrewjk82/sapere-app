@@ -6300,20 +6300,28 @@
           "hint": "Change the limits.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(dx=-2\\cos\\theta\\sin\\theta\\,d\\theta\\)"
+              "explain": "Substitute and differentiate.",
+              "work": "\\(x=\\cos^2\\theta,\\quad dx=-2\\cos\\theta\\sin\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(0\\to\\dfrac{\\pi}{2},\\ \\dfrac{1}{2}\\to\\dfrac{\\pi}{4}\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow\\theta=\\dfrac{\\pi}{2},\\quad x=\\dfrac12\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(2\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\cos^2\\theta\\,d\\theta\\)"
+              "explain": "Simplify the root.",
+              "work": "\\(\\sqrt{\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Double angle.",
-              "work": "\\(\\left[\\theta+\\dfrac{\\sin2\\theta}{2}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\)"
+              "explain": "Multiply and swap the limits.",
+              "work": "\\(\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}2\\cos^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use the double angle.",
+              "work": "\\(\\left[\\theta+\\dfrac{\\sin2\\theta}{2}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\dfrac12\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11407,16 +11415,28 @@
           "hint": "Factorise the bottom first.",
           "steps": [
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the quadratic.",
+              "work": "\\(x^2-2x-3=(x-3)(x+1)\\)"
+            },
+            {
+              "explain": "So the denominator has a repeated factor.",
               "work": "\\((x+1)^2(x-3)\\)"
             },
             {
-              "explain": "Identity.",
+              "explain": "Set up the identity.",
               "work": "\\(3x+7=A(x+1)(x-3)+B(x-3)+C(x+1)^2\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(B=-1,\\ C=1,\\ A=-1\\)"
+              "explain": "Put \\(x=-1\\).",
+              "work": "\\(4=-4B\\ \\Rightarrow\\ B=-1\\)"
+            },
+            {
+              "explain": "Put \\(x=3\\).",
+              "work": "\\(16=16C\\ \\Rightarrow\\ C=1\\)"
+            },
+            {
+              "explain": "Compare \\(x^2\\).",
+              "work": "\\(A+C=0\\ \\Rightarrow\\ A=-1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14428,11 +14448,19 @@
           "hint": "Let \\(u=\\sqrt3x\\).",
           "steps": [
             {
-              "explain": "Substitute.",
+              "explain": "Let \\(u=\\sqrt3x\\).",
+              "work": "\\(du=\\sqrt3\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
               "work": "\\(-\\dfrac{1}{\\sqrt3}\\int\\dfrac{du}{\\sqrt{1-u^2}}\\)"
             },
             {
-              "explain": "Inverse cosine absorbs the minus.",
+              "explain": "The derivative of inverse cosine carries the minus sign.",
+              "work": "\\(\\dfrac{d}{du}\\cos^{-1}u=-\\dfrac{1}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\dfrac{1}{\\sqrt3}\\cos^{-1}\\sqrt3x+c\\)"
             },
             {
@@ -14471,11 +14499,15 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square.",
-              "work": "\\(6-(x-1)^2\\)"
+              "explain": "Complete the square under the root.",
+              "work": "\\(5+2x-x^2=6-(x-1)^2\\)"
             },
             {
-              "explain": "Standard form.",
+              "explain": "Match the standard form.",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}},\\quad u=x-1,\\ a=\\sqrt6\\)"
+            },
+            {
+              "explain": "Use the inverse sine result.",
               "work": "\\(\\sin^{-1}\\left(\\dfrac{x-1}{\\sqrt6}\\right)+C\\)"
             },
             {
@@ -14514,12 +14546,24 @@
           "hint": "Write the top as \\(x^2+4-5\\).",
           "steps": [
             {
-              "explain": "Split.",
-              "work": "\\(\\int\\left(1-\\dfrac{5}{x^2+4}\\right)dx\\)"
+              "explain": "The degrees are equal, so divide first.",
+              "work": "\\(\\dfrac{x^2-1}{x^2+4}=\\dfrac{(x^2+4)-5}{x^2+4}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(x-\\dfrac{5}{2}\\tan^{-1}\\dfrac{x}{2}+C\\)"
+              "explain": "Simplify.",
+              "work": "\\(1-\\dfrac{5}{x^2+4}\\)"
+            },
+            {
+              "explain": "Integrate the 1.",
+              "work": "\\(x\\)"
+            },
+            {
+              "explain": "Integrate the fraction with \\(a=2\\).",
+              "work": "\\(\\int\\dfrac{5}{x^2+4}\\,dx=\\dfrac52\\tan^{-1}\\dfrac x2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(x-\\dfrac52\\tan^{-1}\\dfrac x2+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17851,15 +17895,23 @@
           "hint": "Integrate by parts twice.",
           "steps": [
             {
-              "explain": "First.",
+              "explain": "Use parts with \\(u=\\sin x\\).",
               "work": "\\(I=e^x\\sin x-\\int e^x\\cos x\\,dx\\)"
             },
             {
-              "explain": "Second.",
+              "explain": "Use parts again with \\(u=\\cos x\\).",
+              "work": "\\(\\int e^x\\cos x\\,dx=e^x\\cos x+\\int e^x\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Substitute; the original integral returns.",
               "work": "\\(I=e^x\\sin x-e^x\\cos x-I\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Add \\(I\\).",
+              "work": "\\(2I=e^x(\\sin x-\\cos x)\\)"
+            },
+            {
+              "explain": "Halve.",
               "work": "\\(I=\\dfrac{e^x}{2}(\\sin x-\\cos x)+C\\)"
             },
             {
@@ -19977,15 +20029,27 @@
           "hint": "Keep one \\(\\cos x\\) for \\(du\\).",
           "steps": [
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int(1-\\sin^2x)\\sin^2x\\cos x\\,dx\\)"
+              "explain": "Keep one cosine for the substitution.",
+              "work": "\\(\\cos^3x=(1-\\sin^2x)\\cos x\\)"
             },
             {
               "explain": "Let \\(u=\\sin x\\).",
+              "work": "\\(du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int(1-u^2)u^2\\,du\\)"
+            },
+            {
+              "explain": "Expand.",
               "work": "\\(\\int(u^2-u^4)\\,du\\)"
             },
             {
               "explain": "Integrate.",
+              "work": "\\(\\dfrac{u^3}{3}-\\dfrac{u^5}{5}+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
               "work": "\\(\\dfrac{\\sin^3x}{3}-\\dfrac{\\sin^5x}{5}+C\\)"
             },
             {
@@ -26620,11 +26684,23 @@
               "hint": "Integrate by parts with \\(v'=1\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_n=\\left[x(1-x^2)^{\\frac{n}{2}}\\right]_0^1+n\\int_0^1x^2(1-x^2)^{\\frac{n}{2}-1}dx\\)"
+                  "explain": "Use parts with \\(dv=dx\\).",
+                  "work": "\\(u=(1-x^2)^{\\frac n2},\\quad v=x\\)"
                 },
                 {
-                  "explain": "Write \\(x^2=1-(1-x^2)\\).",
+                  "explain": "Apply.",
+                  "work": "\\(I_n=\\left[x(1-x^2)^{\\frac n2}\\right]_0^1+n\\int_0^1x^2(1-x^2)^{\\frac n2-1}\\,dx\\)"
+                },
+                {
+                  "explain": "The bracket is zero.",
+                  "work": "\\(I_n=n\\int_0^1x^2(1-x^2)^{\\frac n2-1}\\,dx\\)"
+                },
+                {
+                  "explain": "Write \\(x^2\\) using the bracket.",
+                  "work": "\\(x^2=1-(1-x^2)\\)"
+                },
+                {
+                  "explain": "Split into two integrals.",
                   "work": "\\(I_n=nI_{n-2}-nI_n\\)"
                 },
                 {
@@ -26658,16 +26734,20 @@
               "hint": "Start at \\(I_1\\), a quarter circle.",
               "steps": [
                 {
-                  "explain": "\\(I_1\\).",
-                  "work": "\\(\\dfrac{\\pi}{4}\\)"
+                  "explain": "Find \\(I_1\\): it is the area of a quarter of the unit circle.",
+                  "work": "\\(I_1=\\int_0^1\\sqrt{1-x^2}\\,dx=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "\\(I_3\\).",
-                  "work": "\\(\\dfrac{3\\pi}{16}\\)"
+                  "explain": "Use the formula with \\(n=3\\).",
+                  "work": "\\(I_3=\\dfrac34I_1=\\dfrac{3\\pi}{16}\\)"
                 },
                 {
-                  "explain": "\\(I_5\\).",
-                  "work": "\\(\\dfrac{5}{6}\\times\\dfrac{3\\pi}{16}=\\dfrac{5\\pi}{32}\\)"
+                  "explain": "Then with \\(n=5\\).",
+                  "work": "\\(I_5=\\dfrac56I_3\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{5\\pi}{32}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

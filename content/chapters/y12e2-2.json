@@ -6588,23 +6588,27 @@
           "hint": "Assume it is a fraction in lowest terms.",
           "steps": [
             {
-              "explain": "Assume",
-              "work": "\\(\\sqrt7=\\dfrac{a}{b},\\ \\gcd(a,b)=1\\)"
+              "explain": "Assume the opposite: \\(\\sqrt7\\) is rational in lowest terms.",
+              "work": "\\(\\sqrt7=\\dfrac ab,\\quad\\gcd(a,b)=1\\)"
             },
             {
-              "explain": "Square.",
+              "explain": "Square and rearrange.",
               "work": "\\(a^2=7b^2\\)"
             },
             {
-              "explain": "So 7 divides \\(a\\).",
+              "explain": "7 is prime and divides \\(a^2\\), so it divides \\(a\\).",
               "work": "\\(a=7c\\)"
             },
             {
-              "explain": "Then",
-              "work": "\\(b^2=7c^2\\)"
+              "explain": "Substitute.",
+              "work": "\\(49c^2=7b^2\\ \\Rightarrow\\ b^2=7c^2\\)"
             },
             {
-              "explain": "7 divides \\(b\\) too: contradiction.",
+              "explain": "So 7 also divides \\(b\\).",
+              "work": "\\(7\\mid b\\)"
+            },
+            {
+              "explain": "This contradicts lowest terms, so the assumption is false.",
               "work": "\\(\\sqrt7\\notin\\mathbb{Q}\\ \\blacksquare\\)"
             }
           ],
@@ -9781,12 +9785,24 @@
           "hint": "Negate both parts and swap.",
           "steps": [
             {
-              "explain": "Contrapositive.",
+              "explain": "Name the parts.",
+              "work": "\\(P:\\ \\text{all walls are green},\\quad Q:\\ \\text{this is a green room}\\)"
+            },
+            {
+              "explain": "The contrapositive is this.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "The negation of “all walls are green” is “at least one wall is not green”.",
-              "work": "\\(\\text{D}\\)"
+              "explain": "Negate \\(Q\\).",
+              "work": "\\(\\text{this is not a green room}\\)"
+            },
+            {
+              "explain": "Negate \\(P\\): 'all' becomes 'at least one is not'.",
+              "work": "\\(\\text{at least one wall is not green}\\)"
+            },
+            {
+              "explain": "Put together.",
+              "work": "\\(\\text{If this is not a green room, then at least one wall is not green.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16046,11 +16062,15 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "Square.",
+                  "explain": "A square is not negative.",
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
                   "explain": "Expand.",
+                  "work": "\\(a^2-2ab+b^2\\ge0\\)"
+                },
+                {
+                  "explain": "Add \\(2ab\\).",
                   "work": "\\(a^2+b^2\\ge2ab\\ \\blacksquare\\)"
                 }
               ],
@@ -16080,16 +16100,24 @@
               "hint": "Apply (i) with square roots.",
               "steps": [
                 {
-                  "explain": "Use (i) with square roots.",
-                  "work": "\\(p+2\\ge2\\sqrt{2p},\\ q+2\\ge2\\sqrt{2q},\\ p+q\\ge2\\sqrt{pq}\\)"
+                  "explain": "In (i) put \\(a=\\sqrt p\\), \\(b=\\sqrt2\\).",
+                  "work": "\\(p+2\\ge2\\sqrt{2p}\\)"
                 },
                 {
-                  "explain": "All positive, so multiply.",
-                  "work": "\\(\\ge8\\sqrt{4p^2q^2}\\)"
+                  "explain": "Similarly for \\(q\\).",
+                  "work": "\\(q+2\\ge2\\sqrt{2q}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\((p+2)(q+2)(p+q)\\ge16pq\\ \\blacksquare\\)"
+                  "explain": "And with \\(\\sqrt p\\), \\(\\sqrt q\\).",
+                  "work": "\\(p+q\\ge2\\sqrt{pq}\\)"
+                },
+                {
+                  "explain": "All sides are positive, so multiply the three.",
+                  "work": "\\((p+2)(q+2)(p+q)\\ge8\\sqrt{4p^2q^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(8\\times2pq=16pq\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -21277,20 +21305,32 @@
           "hint": "Use the recursion in the step.",
           "steps": [
             {
-              "explain": "\\(n=1\\).",
-              "work": "\\(u_1=11=3(4)-1\\)"
+              "explain": "Check \\(n=1\\) using the recursion.",
+              "work": "\\(u_1=2(5)+1=11\\)"
             },
             {
-              "explain": "Assume",
+              "explain": "The formula gives the same.",
+              "work": "\\(3(2^2)-1=11\\)"
+            },
+            {
+              "explain": "Assume it for \\(n=k\\).",
               "work": "\\(u_k=3(2^{k+1})-1\\)"
             },
             {
-              "explain": "Next term.",
+              "explain": "Use the recursion for the next term.",
               "work": "\\(u_{k+1}=2u_k+1\\)"
             },
             {
               "explain": "Substitute.",
-              "work": "\\(3(2^{k+2})-1\\ \\blacksquare\\)"
+              "work": "\\(2\\left(3(2^{k+1})-1\\right)+1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(3(2^{k+2})-1\\)"
+            },
+            {
+              "explain": "This is the formula for \\(k+1\\), so by induction it holds.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -21319,20 +21359,32 @@
           "hint": "Induction from \\(n=0\\).",
           "steps": [
             {
-              "explain": "\\(n=0\\).",
+              "explain": "Check \\(n=0\\).",
               "work": "\\(9-2=7\\)"
             },
             {
-              "explain": "Assume",
+              "explain": "Assume it for \\(n=k\\).",
               "work": "\\(9^{k+1}-2^{k+1}=7m\\)"
             },
             {
-              "explain": "Next.",
-              "work": "\\(9\\cdot9^{k+1}-2\\cdot2^{k+1}=9(7m+2^{k+1})-2\\cdot2^{k+1}\\)"
+              "explain": "Rearrange to use it.",
+              "work": "\\(9^{k+1}=7m+2^{k+1}\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(63m+7\\cdot2^{k+1}=7(9m+2^{k+1})\\ \\blacksquare\\)"
+              "explain": "Write the next case.",
+              "work": "\\(9^{k+2}-2^{k+2}=9\\times9^{k+1}-2\\times2^{k+1}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(9(7m+2^{k+1})-2\\times2^{k+1}\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(63m+7\\times2^{k+1}\\)"
+            },
+            {
+              "explain": "Factor out 7.",
+              "work": "\\(7(9m+2^{k+1})\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [

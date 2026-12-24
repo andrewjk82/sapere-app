@@ -3817,16 +3817,24 @@
           "hint": "Check \\(v\\) and \\(a=v\\dfrac{dv}{dx}\\) at \\(x=2\\).",
           "steps": [
             {
-              "explain": "At \\(x=2\\): A gives \\(v=8\\).",
-              "work": "\\(\\text{not A}\\)"
+              "explain": "Test each option against \\(v=2\\) and \\(a=4\\) at \\(x=2\\).",
+              "work": "\\(a=v\\dfrac{dv}{dx}\\)"
             },
             {
-              "explain": "C: \\(v=2\\) and",
-              "work": "\\(a=v\\dfrac{dv}{dx}=2\\times2\\cos0=4\\)"
+              "explain": "Take \\(v=2\\sin(x-2)+2\\) at \\(x=2\\).",
+              "work": "\\(v=2\\sin0+2=2\\)"
             },
             {
-              "explain": "B gives \\(a=8\\) and D gives \\(a=8\\).",
-              "work": "\\(\\text{C}\\)"
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{dv}{dx}=2\\cos(x-2)\\)"
+            },
+            {
+              "explain": "Find the acceleration.",
+              "work": "\\(a=2\\times2\\cos0=4\\)"
+            },
+            {
+              "explain": "Both conditions hold; the other options fail one of them.",
+              "work": "\\(v=2\\sin(x-2)+2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7682,6 +7690,10 @@
           "hint": "Use \\(v^2=n^2(a^2-x^2)\\).",
           "steps": [
             {
+              "explain": "Use the velocity formula for simple harmonic motion.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)"
+            },
+            {
               "explain": "Substitute.",
               "work": "\\(16=n^2(36-9)\\)"
             },
@@ -7690,8 +7702,12 @@
               "work": "\\(n=\\dfrac{4}{3\\sqrt3}\\)"
             },
             {
-              "explain": "Period.",
-              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{3\\sqrt3\\pi}{2}\\)"
+              "explain": "Use the period formula.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(T=\\dfrac{3\\sqrt3\\pi}{2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -13650,12 +13666,20 @@
               "hint": "Differentiate twice.",
               "steps": [
                 {
-                  "explain": "Velocity.",
+                  "explain": "Differentiate the displacement.",
                   "work": "\\(\\dot x=-\\sqrt2\\sin\\left(t-\\dfrac{\\pi}{4}\\right)\\)"
                 },
                 {
-                  "explain": "Acceleration.",
-                  "work": "\\(\\ddot x=-\\sqrt2\\cos\\left(t-\\dfrac{\\pi}{4}\\right)=-(x-1)\\ \\blacksquare\\)"
+                  "explain": "Differentiate again.",
+                  "work": "\\(\\ddot x=-\\sqrt2\\cos\\left(t-\\dfrac{\\pi}{4}\\right)\\)"
+                },
+                {
+                  "explain": "From the displacement formula.",
+                  "work": "\\(x-1=\\sqrt2\\cos\\left(t-\\dfrac{\\pi}{4}\\right)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\ddot x=-(x-1)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -13684,12 +13708,20 @@
               "hint": "Put \\(x=0\\).",
               "steps": [
                 {
-                  "explain": "Equation.",
+                  "explain": "Passing through \\(O\\) means zero displacement.",
+                  "work": "\\(1+\\sqrt2\\cos\\left(t-\\dfrac{\\pi}{4}\\right)=0\\)"
+                },
+                {
+                  "explain": "Isolate the cosine.",
                   "work": "\\(\\cos\\left(t-\\dfrac{\\pi}{4}\\right)=-\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "First positive solution.",
-                  "work": "\\(t-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4},\\ t=\\pi\\)"
+                  "explain": "The first angle with this cosine for \\(t>0\\) is this.",
+                  "work": "\\(t-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(t=\\pi\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13727,11 +13759,19 @@
               "hint": "Distance travelled over the period.",
               "steps": [
                 {
-                  "explain": "Distance is four amplitudes.",
+                  "explain": "In one oscillation the particle travels four amplitudes.",
                   "work": "\\(4\\sqrt2\\)"
                 },
                 {
-                  "explain": "Divide by \\(2\\pi\\).",
+                  "explain": "The period is this.",
+                  "work": "\\(T=2\\pi\\)"
+                },
+                {
+                  "explain": "Average speed is distance over time.",
+                  "work": "\\(\\dfrac{4\\sqrt2}{2\\pi}\\)"
+                },
+                {
+                  "explain": "Simplify.",
                   "work": "\\(\\dfrac{2\\sqrt2}{\\pi}\\)"
                 },
                 {
@@ -20956,12 +20996,12 @@
               "hint": "Add the forces.",
               "steps": [
                 {
-                  "explain": "Forces, down positive.",
+                  "explain": "Take down as positive. Gravity acts down and resistance acts up.",
                   "work": "\\(ma=10m-kv^2\\)"
                 },
                 {
                   "explain": "Divide by \\(m\\).",
-                  "work": "\\(a=10-\\dfrac{k}{m}v^2\\)"
+                  "work": "\\(a=10-\\dfrac km v^2\\)"
                 }
               ],
               "keyPoints": [
@@ -20990,19 +21030,27 @@
               "hint": "Separate and use partial fractions.",
               "steps": [
                 {
-                  "explain": "Equation.",
+                  "explain": "Substitute the ratio and use \\(a=\\dfrac{dv}{dt}\\).",
                   "work": "\\(\\dfrac{dv}{dt}=\\dfrac{400-v^2}{40}\\)"
                 },
                 {
-                  "explain": "Partial fractions.",
-                  "work": "\\(\\int_0^v\\left(\\dfrac{1}{20-v}+\\dfrac{1}{20+v}\\right)dv=t\\)"
+                  "explain": "Separate.",
+                  "work": "\\(dt=\\dfrac{40\\,dv}{400-v^2}\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\ln\\dfrac{20+v}{20-v}=t\\)"
+                  "explain": "Split into partial fractions.",
+                  "work": "\\(\\dfrac{40}{400-v^2}=\\dfrac{1}{20-v}+\\dfrac{1}{20+v}\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Integrate from rest.",
+                  "work": "\\(t=\\ln\\dfrac{20+v}{20-v}\\)"
+                },
+                {
+                  "explain": "Remove the log.",
+                  "work": "\\(e^t(20-v)=20+v\\)"
+                },
+                {
+                  "explain": "Make \\(v\\) the subject.",
                   "work": "\\(v=\\dfrac{20(e^t-1)}{e^t+1}\\ \\blacksquare\\)"
                 }
               ],
@@ -21032,16 +21080,24 @@
               "hint": "Separate \\(x\\) and \\(v\\).",
               "steps": [
                 {
-                  "explain": "Separate.",
-                  "work": "\\(\\int_0^x dx=\\int_0^v\\dfrac{40v}{400-v^2}\\,dv\\)"
+                  "explain": "Write the acceleration in terms of \\(x\\).",
+                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{400-v^2}{40}\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Separate.",
+                  "work": "\\(dx=\\dfrac{40v\\,dv}{400-v^2}\\)"
+                },
+                {
+                  "explain": "Integrate from \\(x=0\\), \\(v=0\\).",
+                  "work": "\\(x=-20\\left[\\ln(400-v^2)\\right]_0^v\\)"
+                },
+                {
+                  "explain": "Combine the logs.",
                   "work": "\\(x=-20\\ln\\dfrac{400-v^2}{400}\\)"
                 },
                 {
                   "explain": "So",
-                  "work": "\\(x=20\\ln\\dfrac{400}{400-v^2}\\ \\blacksquare\\)"
+                  "work": "\\(x=20\\ln\\left(\\dfrac{400}{400-v^2}\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -21070,12 +21126,20 @@
               "hint": "Find \\(v\\) at \\(t=3\\), then use (iii).",
               "steps": [
                 {
-                  "explain": "Speed.",
-                  "work": "\\(v=\\dfrac{20(e^3-1)}{e^3+1}\\approx18.10\\)"
+                  "explain": "Find the speed at \\(t=3\\) from (ii).",
+                  "work": "\\(v=\\dfrac{20(e^3-1)}{e^3+1}\\)"
                 },
                 {
-                  "explain": "Distance.",
-                  "work": "\\(x=20\\ln\\dfrac{400}{400-v^2}\\approx34.2\\)"
+                  "explain": "Evaluate.",
+                  "work": "\\(v\\approx18.10\\)"
+                },
+                {
+                  "explain": "Put this speed into (iii).",
+                  "work": "\\(x=20\\ln\\dfrac{400}{400-v^2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x\\approx34.2\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22991,12 +23055,16 @@
               "hint": "Integrate twice, taking sea level below the launch point as the origin.",
               "steps": [
                 {
-                  "explain": "Velocity.",
-                  "work": "\\((20-6t,\\ -6+10t,\\ 12-4t)\\)"
+                  "explain": "Integrate the acceleration once, using the initial velocity.",
+                  "work": "\\(\\underset{\\sim}{v}=(20-6t,\\ -6+10t,\\ 12-4t)\\)"
                 },
                 {
-                  "explain": "Position, starting at \\((0,0,40)\\).",
-                  "work": "\\((20t-3t^2,\\ 5t^2-6t,\\ 40+12t-2t^2)\\)"
+                  "explain": "The flare starts 40 m above sea level.",
+                  "work": "\\(\\underset{\\sim}{r}(0)=(0,0,40)\\)"
+                },
+                {
+                  "explain": "Integrate again.",
+                  "work": "\\(\\underset{\\sim}{r}=(20t-3t^2,\\ 5t^2-6t,\\ 40+12t-2t^2)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -23034,11 +23102,27 @@
               "hint": "Vertical velocity zero.",
               "steps": [
                 {
-                  "explain": "Time.",
-                  "work": "\\(12-4t=0,\\ t=3\\)"
+                  "explain": "At the highest point the vertical velocity is zero.",
+                  "work": "\\(12-4t=0\\)"
                 },
                 {
-                  "explain": "Point.",
+                  "explain": "Solve.",
+                  "work": "\\(t=3\\)"
+                },
+                {
+                  "explain": "East component.",
+                  "work": "\\(20(3)-3(9)=33\\)"
+                },
+                {
+                  "explain": "North component.",
+                  "work": "\\(5(9)-6(3)=27\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(40+36-18=58\\)"
+                },
+                {
+                  "explain": "So the point is",
                   "work": "\\((33,27,58)\\)"
                 },
                 {
@@ -23077,11 +23161,19 @@
               "hint": "Set the height to 0.",
               "steps": [
                 {
-                  "explain": "Equation.",
+                  "explain": "The flare reaches the ocean when the height is zero.",
+                  "work": "\\(40+12t-2t^2=0\\)"
+                },
+                {
+                  "explain": "Divide by \\(-2\\).",
                   "work": "\\(t^2-6t-20=0\\)"
                 },
                 {
-                  "explain": "Positive root.",
+                  "explain": "Use the formula.",
+                  "work": "\\(t=3\\pm\\sqrt{29}\\)"
+                },
+                {
+                  "explain": "Time is positive.",
                   "work": "\\(t=3+\\sqrt{29}\\approx8.39\\)"
                 },
                 {
@@ -23120,12 +23212,20 @@
               "hint": "Use both horizontal components.",
               "steps": [
                 {
-                  "explain": "Horizontal speed.",
-                  "work": "\\(\\sqrt{400+36}=\\sqrt{436}\\)"
+                  "explain": "Use the initial velocity.",
+                  "work": "\\((20,-6,12)\\)"
                 },
                 {
-                  "explain": "Angle.",
-                  "work": "\\(\\tan\\theta=\\dfrac{12}{\\sqrt{436}},\\ \\theta\\approx29.9^\\circ\\)"
+                  "explain": "The horizontal speed combines east and north.",
+                  "work": "\\(\\sqrt{20^2+6^2}=\\sqrt{436}\\)"
+                },
+                {
+                  "explain": "The vertical speed is 12.",
+                  "work": "\\(\\tan\\theta=\\dfrac{12}{\\sqrt{436}}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\theta\\approx29.9^\\circ\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
