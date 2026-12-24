@@ -4118,12 +4118,16 @@
           "hint": "Go from \\(B\\) along \\(AB\\) for half its length.",
           "steps": [
             {
-              "explain": "\\(\\overrightarrow{BC}\\) is half of \\(\\overrightarrow{AB}\\), same direction.",
-              "work": "\\(c-b=\\dfrac{1}{2}(b-a)\\)"
+              "explain": "\\(B\\) is between \\(A\\) and \\(C\\), so \\(\\overrightarrow{BC}\\) has the same direction as \\(\\overrightarrow{AB}\\) and half its length.",
+              "work": "\\(\\overrightarrow{BC}=\\dfrac12\\overrightarrow{AB}\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(c=\\dfrac{1}{2}(3b-a)\\)"
+              "explain": "Write with position vectors.",
+              "work": "\\(\\underset{\\sim}{c}-\\underset{\\sim}{b}=\\dfrac12(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+            },
+            {
+              "explain": "Add \\(\\underset{\\sim}{b}\\).",
+              "work": "\\(\\underset{\\sim}{c}=\\dfrac12(3\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8873,20 +8877,28 @@
               "hint": "Equate components.",
               "steps": [
                 {
-                  "explain": "Equate.",
-                  "work": "\\(3+2\\lambda=-1+\\mu,\\ 2-\\lambda=1+\\mu,\\ -1+\\lambda=-\\mu\\)"
+                  "explain": "At an intersection the components are equal for some \\(\\lambda,\\mu\\).",
+                  "work": "\\(3+2\\lambda=-1+\\mu,\\quad2-\\lambda=1+\\mu\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(\\lambda=-1,\\ \\mu=2\\)"
+                  "explain": "Solve these two equations together.",
+                  "work": "\\(\\lambda=-1,\\quad\\mu=2\\)"
                 },
                 {
-                  "explain": "All three hold; point.",
+                  "explain": "Check the third equation.",
+                  "work": "\\(-1+(-1)=-2=-\\mu\\)"
+                },
+                {
+                  "explain": "Substitute to find the point.",
                   "work": "\\((1,3,-2)\\)"
                 },
                 {
-                  "explain": "Directions.",
-                  "work": "\\((2,-1,1)\\cdot(1,1,-1)=0\\ \\blacksquare\\)"
+                  "explain": "Test the directions.",
+                  "work": "\\((2,-1,1)\\cdot(1,1,-1)=2-1-1\\)"
+                },
+                {
+                  "explain": "The dot product is zero, so the lines are perpendicular.",
+                  "work": "\\(0\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -8915,15 +8927,19 @@
               "hint": "Add the \\(y\\) and \\(z\\) rows.",
               "steps": [
                 {
-                  "explain": "The plane passes through \\((1,3,-2)\\) with both directions.",
-                  "work": "\\(r=(1,3,-2)+a(2,-1,1)+b(1,1,-1)\\)"
+                  "explain": "The plane passes through the intersection point and contains both directions.",
+                  "work": "\\((x,y,z)=(1,3,-2)+a(2,-1,1)+b(1,1,-1)\\ \\blacksquare\\)"
                 },
                 {
-                  "explain": "Components.",
-                  "work": "\\(y=3-a+b,\\ z=-2+a-b\\)"
+                  "explain": "Write \\(y\\).",
+                  "work": "\\(y=3-a+b\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Write \\(z\\).",
+                  "work": "\\(z=-2+a-b\\)"
+                },
+                {
+                  "explain": "Add, which removes \\(a\\) and \\(b\\).",
                   "work": "\\(y+z=1\\ \\blacksquare\\)"
                 }
               ],
@@ -8953,8 +8969,16 @@
               "hint": "Use the normal \\((0,1,1)\\).",
               "steps": [
                 {
-                  "explain": "Distance.",
-                  "work": "\\(\\dfrac{|0+0-1|}{\\sqrt{0+1+1}}=\\dfrac{1}{\\sqrt2}\\)"
+                  "explain": "Write the plane in general form.",
+                  "work": "\\(y+z-1=0\\)"
+                },
+                {
+                  "explain": "Use the distance from a point to a plane.",
+                  "work": "\\(d=\\dfrac{|0(0)+1(0)+1(0)-1|}{\\sqrt{0^2+1^2+1^2}}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(d=\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13784,12 +13808,24 @@
           "hint": "Complete the squares.",
           "steps": [
             {
-              "explain": "Complete the square.",
+              "explain": "Group the terms in each variable.",
+              "work": "\\((x^2-4x)+y^2+(z^2+10z)=-20\\)"
+            },
+            {
+              "explain": "Complete both squares.",
+              "work": "\\((x-2)^2+y^2+(z+5)^2=-20+4+25\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\((x-2)^2+y^2+(z+5)^2=9\\)"
             },
             {
-              "explain": "Centre \\((2,0,-5)\\), radius 3.",
-              "work": "\\(|r-c|=3\\)"
+              "explain": "Read the centre and radius.",
+              "work": "\\((2,0,-5),\\quad r=3\\)"
+            },
+            {
+              "explain": "Vector form.",
+              "work": "\\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}2\\cr0\\cr-5\\end{bmatrix}\\right|=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -13833,20 +13869,28 @@
               "hint": "Substitute the line into the sphere.",
               "steps": [
                 {
-                  "explain": "Substitute.",
+                  "explain": "Write the sphere equation.",
+                  "work": "\\((x-2)^2+(y+1)^2+z^2=29\\)"
+                },
+                {
+                  "explain": "Substitute the line.",
                   "work": "\\((\\lambda-1)^2+(\\lambda+1)^2+(2\\lambda+3)^2=29\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(6\\lambda^2+12\\lambda+11=29\\)"
                 },
                 {
                   "explain": "Simplify.",
                   "work": "\\(\\lambda^2+2\\lambda-3=0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\lambda=1,-3\\)"
+                  "explain": "Factorise.",
+                  "work": "\\((\\lambda+3)(\\lambda-1)=0\\)"
                 },
                 {
-                  "explain": "Points.",
-                  "work": "\\((2,1,5),\\ (-2,-3,-3)\\)"
+                  "explain": "Put each value into the line.",
+                  "work": "\\((2,1,5),\\quad(-2,-3,-3)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13884,20 +13928,28 @@
               "hint": "\\(CR\\) is perpendicular to the tangent.",
               "steps": [
                 {
-                  "explain": "Tangent is perpendicular to the radius.",
-                  "work": "\\(\\overrightarrow{CR}\\cdot(1,1,2)=0,\\ |CR|^2=29\\)"
+                  "explain": "A tangent is perpendicular to the radius at the point of contact, and \\(R\\) is on the sphere.",
+                  "work": "\\(\\overrightarrow{CR}\\cdot(1,1,2)=0,\\quad|\\overrightarrow{CR}|^2=29\\)"
                 },
                 {
-                  "explain": "Every point of this great circle works.",
+                  "explain": "These two conditions describe a whole great circle, so infinitely many points work.",
                   "work": "\\((x-2)+(y+1)+2z=0\\)"
                 },
                 {
-                  "explain": "The school answer takes the radius through the midpoint \\(M(0,-1,1)\\) of \\(PQ\\).",
-                  "work": "\\(\\overrightarrow{CM}=(-2,0,1)\\)"
+                  "explain": "The school answer picks the radius through the midpoint of \\(PQ\\).",
+                  "work": "\\(M=(0,-1,1)\\)"
                 },
                 {
-                  "explain": "Scale to length \\(\\sqrt{29}\\), both directions.",
-                  "work": "\\(R=\\left(2\\mp2\\sqrt{\\dfrac{29}{5}},-1,\\pm\\sqrt{\\dfrac{29}{5}}\\right)\\)"
+                  "explain": "Find that direction.",
+                  "work": "\\(\\overrightarrow{CM}=(-2,0,1),\\quad|\\overrightarrow{CM}|=\\sqrt5\\)"
+                },
+                {
+                  "explain": "Scale it to the radius.",
+                  "work": "\\(\\overrightarrow{CR}=\\pm\\sqrt{\\dfrac{29}{5}}\\,(-2,0,1)\\)"
+                },
+                {
+                  "explain": "Add \\(C\\).",
+                  "work": "\\(R=\\left(2\\mp2\\sqrt{\\dfrac{29}{5}},\\,-1,\\,\\pm\\sqrt{\\dfrac{29}{5}}\\right)\\)"
                 }
               ],
               "keyPoints": [
@@ -20434,15 +20486,23 @@
           "hint": "Use direction cosines.",
           "steps": [
             {
-              "explain": "Length.",
-              "work": "\\(|v|=\\sqrt{25+9+9}=\\sqrt{43}\\)"
+              "explain": "Find the length of the vector.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{25+9+9}=\\sqrt{43}\\)"
             },
             {
-              "explain": "Direction cosines.",
-              "work": "\\(\\cos\\alpha=\\dfrac{5}{\\sqrt{43}},\\ \\cos\\beta=\\dfrac{-3}{\\sqrt{43}},\\ \\cos\\gamma=\\dfrac{3}{\\sqrt{43}}\\)"
+              "explain": "The cosine of the angle with each axis is that component over the length.",
+              "work": "\\(\\cos\\alpha=\\dfrac{5}{\\sqrt{43}}\\)"
             },
             {
-              "explain": "Angles.",
+              "explain": "For \\(y\\).",
+              "work": "\\(\\cos\\beta=-\\dfrac{3}{\\sqrt{43}}\\)"
+            },
+            {
+              "explain": "For \\(z\\).",
+              "work": "\\(\\cos\\gamma=\\dfrac{3}{\\sqrt{43}}\\)"
+            },
+            {
+              "explain": "Take inverse cosines.",
               "work": "\\(40^\\circ19',\\ 117^\\circ14',\\ 62^\\circ46'\\)"
             },
             {
@@ -20481,16 +20541,28 @@
           "hint": "Square both sides.",
           "steps": [
             {
-              "explain": "Square both sides.",
-              "work": "\\(|a|^2+2a\\cdot b+|b|^2=|a|^2+2|a||b|+|b|^2\\)"
+              "explain": "Square both sides of the equality.",
+              "work": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}|^2=(|\\underset{\\sim}{a}|+|\\underset{\\sim}{b}|)^2\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(a\\cdot b=|a||b|,\\ \\cos\\theta=1\\)"
+              "explain": "Expand the left with dot products.",
+              "work": "\\(|a|^2+2\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|b|^2\\)"
             },
             {
-              "explain": "The vectors have the same direction, so \\(O\\), \\(A\\), \\(B\\) are collinear with \\(A\\), \\(B\\) on the same side of \\(O\\).",
+              "explain": "Compare with the right.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|a||b|\\)"
+            },
+            {
+              "explain": "So the cosine of the angle is 1.",
               "work": "\\(\\theta=0\\)"
+            },
+            {
+              "explain": "The vectors have the same direction: \\(O,A,B\\) are collinear with \\(A,B\\) on the same side of \\(O\\).",
+              "work": "\\(\\text{collinear (same direction)}\\)"
+            },
+            {
+              "explain": "Option C is the school key but also allows opposite directions, where equality fails.",
+              "work": "\\(\\theta=\\pi\\ \\text{fails}\\)"
             }
           ],
           "keyPoints": [

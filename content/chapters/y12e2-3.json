@@ -4183,16 +4183,28 @@
           "hint": "A double root also solves \\(P'(z)=0\\).",
           "steps": [
             {
-              "explain": "Derivative.",
-              "work": "\\(3z^2+6=0\\Rightarrow z=\\pm\\sqrt2i\\)"
+              "explain": "A double root is also a root of the derivative.",
+              "work": "\\(P'(z)=3z^2+6=0\\)"
             },
             {
-              "explain": "Test.",
-              "work": "\\(P(\\sqrt2i)=-2\\sqrt2i+6\\sqrt2i-4\\sqrt2i=0\\)"
+              "explain": "Solve.",
+              "work": "\\(z=\\pm\\sqrt2i\\)"
             },
             {
-              "explain": "Sum of roots is 0.",
-              "work": "\\(2\\alpha+\\beta=0\\Rightarrow\\beta=-2\\sqrt2i\\)"
+              "explain": "Test \\(z=\\sqrt2i\\).",
+              "work": "\\(-2\\sqrt2i+6\\sqrt2i-4\\sqrt2i=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\alpha=\\sqrt2i\\)"
+            },
+            {
+              "explain": "There is no \\(z^2\\) term, so the roots add to zero.",
+              "work": "\\(2\\alpha+\\beta=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\beta=-2\\sqrt2i\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4230,24 +4242,32 @@
           "hint": "Let \\(u=x+\\dfrac{1}{x}\\).",
           "steps": [
             {
-              "explain": "Divide by \\(x^2\\).",
-              "work": "\\(3\\left(x^2+\\dfrac{1}{x^2}\\right)-11\\left(x+\\dfrac{1}{x}\\right)+14\\)"
+              "explain": "Take out \\(x^2\\).",
+              "work": "\\(P(x)=x^2\\left\\{3\\left(x^2+\\dfrac{1}{x^2}\\right)-11\\left(x+\\dfrac1x\\right)+14\\right\\}\\)"
             },
             {
-              "explain": "Use \\(x^2+\\dfrac{1}{x^2}=u^2-2\\).",
-              "work": "\\(3u^2-11u+8=(u-1)(3u-8)\\)"
+              "explain": "Let \\(u=x+\\dfrac1x\\); then the squared terms are these.",
+              "work": "\\(x^2+\\dfrac{1}{x^2}=u^2-2\\)"
             },
             {
-              "explain": "\\(u=1\\).",
-              "work": "\\(x^2-x+1=0\\Rightarrow x=\\dfrac{1\\pm\\sqrt3i}{2}\\)"
+              "explain": "Substitute.",
+              "work": "\\(P(x)=x^2\\left(3u^2-11u+8\\right)\\ \\blacksquare\\)"
             },
             {
-              "explain": "\\(u=\\dfrac{8}{3}\\).",
-              "work": "\\(3x^2-8x+3=0\\Rightarrow x=\\dfrac{4\\pm\\sqrt7}{3}\\)"
+              "explain": "Factorise to solve.",
+              "work": "\\((u-1)(3u-8)=0\\)"
             },
             {
-              "explain": "Over \\(R\\).",
-              "work": "\\(P(x)=(x^2-x+1)(3x^2-8x+3)\\ \\blacksquare\\)"
+              "explain": "Case \\(u=1\\).",
+              "work": "\\(x^2-x+1=0\\ \\Rightarrow\\ x=\\dfrac{1\\pm\\sqrt3i}{2}\\)"
+            },
+            {
+              "explain": "Case \\(u=\\dfrac83\\).",
+              "work": "\\(3x^2-8x+3=0\\ \\Rightarrow\\ x=\\dfrac{4\\pm\\sqrt7}{3}\\)"
+            },
+            {
+              "explain": "Over the reals, the first quadratic cannot be split.",
+              "work": "\\(P(x)=(x^2-x+1)\\left(x-\\dfrac{4+\\sqrt7}{3}\\right)\\left(3x-4+\\sqrt7\\right)\\)"
             }
           ],
           "keyPoints": [
@@ -11717,12 +11737,24 @@
               "hint": "Expand and keep the real part.",
               "steps": [
                 {
-                  "explain": "Real part, with \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\).",
-                  "work": "\\(c^5-10c^3s^2+5cs^4\\)"
+                  "explain": "By De Moivre.",
+                  "work": "\\(\\cos5\\theta+i\\sin5\\theta=(c+is)^5\\)"
                 },
                 {
-                  "explain": "Replace \\(s^2\\).",
+                  "explain": "Write \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\) and expand.",
+                  "work": "\\(c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
+                },
+                {
+                  "explain": "Take real parts.",
+                  "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
+                },
+                {
+                  "explain": "Replace \\(s^2\\) with \\(1-c^2\\).",
                   "work": "\\(c^5-10c^3(1-c^2)+5c(1-c^2)^2\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(c^5-10c^3+10c^5+5c-10c^3+5c^5\\)"
                 },
                 {
                   "explain": "Collect.",
@@ -11755,11 +11787,15 @@
               "hint": "Turn the equation into a polynomial in \\(\\cos\\theta\\).",
               "steps": [
                 {
-                  "explain": "Solve.",
+                  "explain": "Cosine equals \\(-1\\) at odd multiples of \\(\\pi\\).",
                   "work": "\\(5\\theta=\\pi,3\\pi,5\\pi,7\\pi,9\\pi\\)"
                 },
                 {
-                  "explain": "Polynomial with \\(c=\\cos\\theta\\).",
+                  "explain": "Divide by 5.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{5},\\dfrac{3\\pi}{5},\\pi,\\dfrac{7\\pi}{5},\\dfrac{9\\pi}{5}\\)"
+                },
+                {
+                  "explain": "Using (i), with \\(c=\\cos\\theta\\).",
                   "work": "\\(16c^5-20c^3+5c+1=0\\)"
                 },
                 {
@@ -11767,8 +11803,16 @@
                   "work": "\\((c+1)(4c^2-2c-1)^2=0\\)"
                 },
                 {
-                  "explain": "\\(\\cos\\dfrac{\\pi}{5}\\) and \\(\\cos\\dfrac{3\\pi}{5}\\) are the roots of \\(4c^2-2c-1=0\\).",
-                  "work": "\\(\\text{sum}=\\dfrac{1}{2},\\ \\text{product}=-\\dfrac{1}{4}\\ \\blacksquare\\)"
+                  "explain": "\\(c=-1\\) is \\(\\theta=\\pi\\); the double roots are the other two cosines.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{5},\\ \\cos\\dfrac{3\\pi}{5}\\ \\text{solve}\\ 4c^2-2c-1=0\\)"
+                },
+                {
+                  "explain": "Sum of roots.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=\\dfrac12\\ \\blacksquare\\)"
+                },
+                {
+                  "explain": "Product of roots.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=-\\dfrac14\\)"
                 }
               ],
               "keyPoints": [
@@ -11814,12 +11858,16 @@
               "hint": "Use De Moivre.",
               "steps": [
                 {
-                  "explain": "Powers.",
-                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta,\\ z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+                  "explain": "By De Moivre.",
+                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "For the reciprocal the angle is negative.",
+                  "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
                 },
                 {
                   "explain": "Subtract.",
-                  "work": "\\(2i\\sin n\\theta\\ \\blacksquare\\)"
+                  "work": "\\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -11848,19 +11896,23 @@
               "hint": "Pair terms from the two ends.",
               "steps": [
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand with the coefficients 1, 5, 10, 10, 5, 1 and alternating signs.",
                   "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
                 },
                 {
-                  "explain": "Pair.",
+                  "explain": "Pair matching powers.",
+                  "work": "\\(\\left(z^5-\\dfrac{1}{z^5}\\right)-5\\left(z^3-\\dfrac{1}{z^3}\\right)+10\\left(z-\\dfrac1z\\right)\\)"
+                },
+                {
+                  "explain": "Use (i) on each pair.",
                   "work": "\\(2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
                 },
                 {
-                  "explain": "Left side.",
+                  "explain": "The left side by (i) is this.",
                   "work": "\\((2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by \\(32i\\).",
                   "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\ \\blacksquare\\)"
                 }
               ],
@@ -11890,7 +11942,23 @@
               "hint": "Integrate the result of (ii).",
               "steps": [
                 {
-                  "explain": "Integrate each term.",
+                  "explain": "Replace \\(\\sin^5\\theta\\) using (ii).",
+                  "work": "\\(\\dfrac{1}{16}\\int(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\,d\\theta\\)"
+                },
+                {
+                  "explain": "First term.",
+                  "work": "\\(\\int\\sin5\\theta\\,d\\theta=-\\dfrac{\\cos5\\theta}{5}\\)"
+                },
+                {
+                  "explain": "Second term.",
+                  "work": "\\(\\int-5\\sin3\\theta\\,d\\theta=\\dfrac{5\\cos3\\theta}{3}\\)"
+                },
+                {
+                  "explain": "Third term.",
+                  "work": "\\(\\int10\\sin\\theta\\,d\\theta=-10\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Combine.",
                   "work": "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+C\\)"
                 },
                 {

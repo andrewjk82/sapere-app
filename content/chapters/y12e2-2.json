@@ -3891,12 +3891,16 @@
           "hint": "Swap the two parts.",
           "steps": [
             {
-              "explain": "Converse of \\(P\\Rightarrow Q\\).",
+              "explain": "Name the parts of the statement.",
+              "work": "\\(P:\\ \\text{tested positive},\\quad Q:\\ \\text{isolate for 7 days}\\)"
+            },
+            {
+              "explain": "The converse of \\(P\\Rightarrow Q\\) is \\(Q\\Rightarrow P\\).",
               "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "So swap the two parts.",
-              "work": "\\(\\text{C}\\)"
+              "explain": "In words.",
+              "work": "\\(\\text{If anyone has isolated for 7 days, then they are tested positive for COVID 19.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3934,12 +3938,20 @@
           "hint": "Change the quantifier, then use De Morgan.",
           "steps": [
             {
-              "explain": "\\(\\exists\\) becomes \\(\\forall\\).",
-              "work": "\\(\\forall x\\)"
+              "explain": "Negating 'there exists' gives 'for all'.",
+              "work": "\\(\\neg\\exists x\\ \\to\\ \\forall x\\)"
             },
             {
-              "explain": "“and” becomes “or”.",
-              "work": "\\(\\ln x\\ne1\\ \\text{or}\\ x\\le2\\)"
+              "explain": "Negating 'and' gives 'or' with both parts negated.",
+              "work": "\\(\\neg(p\\wedge q)=\\neg p\\vee\\neg q\\)"
+            },
+            {
+              "explain": "Negate each part.",
+              "work": "\\(\\ln x\\ne1,\\quad x\\le2\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\forall x\\in R,\\ \\ln x\\ne1\\ \\text{or}\\ x\\le2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3977,12 +3989,20 @@
           "hint": "Factorise.",
           "steps": [
             {
-              "explain": "Factorise.",
-              "work": "\\((a+4)(a+5)\\)"
+              "explain": "To disprove an existence statement, show every case fails.",
+              "work": "\\(a\\in N\\)"
             },
             {
-              "explain": "For \\(a\\in N\\) both factors are at least 4.",
-              "work": "\\(\\text{composite for every }a\\)"
+              "explain": "Factorise the quadratic.",
+              "work": "\\(a^2+9a+20=(a+4)(a+5)\\)"
+            },
+            {
+              "explain": "Both factors are integers bigger than 1.",
+              "work": "\\(a+4\\ge4,\\quad a+5\\ge5\\)"
+            },
+            {
+              "explain": "A product of two such integers is composite.",
+              "work": "\\(\\text{not prime}\\)"
             },
             {
               "explain": "So no such \\(a\\) exists.",
@@ -6522,19 +6542,23 @@
           "hint": "Assume it is a fraction.",
           "steps": [
             {
-              "explain": "Assume",
-              "work": "\\(\\log_57=\\dfrac{p}{q},\\ p,q\\in\\mathbb{Z}^+\\)"
+              "explain": "Assume the opposite.",
+              "work": "\\(\\log_57=\\dfrac pq,\\quad p,q\\ \\text{positive integers}\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(5^{\\frac{p}{q}}=7\\Rightarrow5^p=7^q\\)"
+              "explain": "Write in index form.",
+              "work": "\\(5^{\\frac pq}=7\\)"
             },
             {
-              "explain": "The left has only the prime 5, the right only 7.",
-              "work": "\\(\\text{impossible}\\)"
+              "explain": "Raise both sides to the power \\(q\\).",
+              "work": "\\(5^p=7^q\\)"
             },
             {
-              "explain": "So",
+              "explain": "The left side has only the prime factor 5 and the right only 7.",
+              "work": "\\(\\text{contradicts unique factorisation}\\)"
+            },
+            {
+              "explain": "So the assumption is false.",
               "work": "\\(\\log_57\\notin\\mathbb{Q}\\ \\blacksquare\\)"
             }
           ],
@@ -15833,11 +15857,19 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "Square.",
+                  "explain": "A square is never negative.",
                   "work": "\\((x-y)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Expand.",
+                  "work": "\\(x^2-2xy+y^2\\ge0\\)"
+                },
+                {
+                  "explain": "Add \\(2xy\\).",
+                  "work": "\\(x^2+y^2\\ge2xy\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
                   "work": "\\(\\dfrac{x^2+y^2}{2}\\ge xy\\ \\blacksquare\\)"
                 }
               ],
@@ -15867,11 +15899,19 @@
               "hint": "Use (i) with \\(x=a^2\\), \\(y=b^2\\).",
               "steps": [
                 {
-                  "explain": "Three uses of (i).",
-                  "work": "\\(\\dfrac{a^4+b^4}{2}\\ge a^2b^2,\\ \\dfrac{b^4+c^4}{2}\\ge b^2c^2,\\ \\dfrac{a^4+c^4}{2}\\ge a^2c^2\\)"
+                  "explain": "Use (i) with \\(x=a^2\\), \\(y=b^2\\), which are not negative.",
+                  "work": "\\(\\dfrac{a^4+b^4}{2}\\ge a^2b^2\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Use it for the second pair.",
+                  "work": "\\(\\dfrac{b^4+c^4}{2}\\ge b^2c^2\\)"
+                },
+                {
+                  "explain": "And the third.",
+                  "work": "\\(\\dfrac{a^4+c^4}{2}\\ge a^2c^2\\)"
+                },
+                {
+                  "explain": "Add the three; each fourth power appears twice over 2.",
                   "work": "\\(a^4+b^4+c^4\\ge a^2b^2+b^2c^2+a^2c^2\\ \\blacksquare\\)"
                 }
               ],
@@ -15901,15 +15941,23 @@
               "hint": "Pair the products.",
               "steps": [
                 {
-                  "explain": "For any real \\(x,y\\).",
+                  "explain": "For any real numbers this holds.",
                   "work": "\\(x^2+y^2\\ge2xy\\)"
                 },
                 {
-                  "explain": "Use \\(x=ab,y=ac\\) and the other two pairs.",
+                  "explain": "Put \\(x=ab\\), \\(y=ac\\).",
                   "work": "\\(a^2b^2+a^2c^2\\ge2a^2bc\\)"
                 },
                 {
-                  "explain": "Add all three and halve.",
+                  "explain": "Put \\(x=ab\\), \\(y=bc\\).",
+                  "work": "\\(a^2b^2+b^2c^2\\ge2b^2ac\\)"
+                },
+                {
+                  "explain": "Put \\(x=ac\\), \\(y=bc\\).",
+                  "work": "\\(a^2c^2+b^2c^2\\ge2c^2ab\\)"
+                },
+                {
+                  "explain": "Add the three and halve.",
                   "work": "\\(a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\ \\blacksquare\\)"
                 }
               ],
@@ -15939,12 +15987,20 @@
               "hint": "Factor \\(abc\\).",
               "steps": [
                 {
-                  "explain": "Chain (ii) and (iii).",
+                  "explain": "Chain the results of (ii) and (iii).",
                   "work": "\\(a^4+b^4+c^4\\ge a^2bc+b^2ac+c^2ab\\)"
                 },
                 {
-                  "explain": "Factor.",
-                  "work": "\\(abc(a+b+c)=abcd\\ \\blacksquare\\)"
+                  "explain": "Take out the common factor.",
+                  "work": "\\(abc(a+b+c)\\)"
+                },
+                {
+                  "explain": "Use \\(a+b+c=d\\).",
+                  "work": "\\(abcd\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(a^4+b^4+c^4\\ge abcd\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -21171,20 +21227,28 @@
           "hint": "Start at \\(n=2\\).",
           "steps": [
             {
-              "explain": "\\(n=2\\).",
-              "work": "\\(9>5\\)"
+              "explain": "Check the first case \\(n=2\\).",
+              "work": "\\(3^2=9>1+4=5\\)"
             },
             {
-              "explain": "Assume",
+              "explain": "Assume it for \\(n=k\\).",
               "work": "\\(3^k>1+2k\\)"
             },
             {
-              "explain": "Multiply by 3.",
+              "explain": "Multiply both sides by 3.",
               "work": "\\(3^{k+1}>3+6k\\)"
             },
             {
-              "explain": "Compare.",
-              "work": "\\(3+6k=(3+2k)+4k>1+2(k+1)\\ \\blacksquare\\)"
+              "explain": "Split off the target.",
+              "work": "\\(3+6k=(3+2k)+4k\\)"
+            },
+            {
+              "explain": "Since \\(k>1\\), the extra is positive.",
+              "work": "\\(3+6k>1+2(k+1)\\)"
+            },
+            {
+              "explain": "So it holds for \\(k+1\\), and by induction for all \\(n>1\\).",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23775,16 +23839,16 @@
               "hint": "Cross-multiply.",
               "steps": [
                 {
-                  "explain": "Square.",
+                  "explain": "Start from a square.",
                   "work": "\\((x-2)^2\\ge0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(4x\\le x^2+4\\)"
+                  "explain": "Expand and rearrange.",
+                  "work": "\\(x^2+4\\ge4x\\)"
                 },
                 {
-                  "explain": "Divide by the positive \\(4(x^2+4)\\).",
-                  "work": "\\(\\dfrac{x}{x^2+4}\\le\\dfrac{1}{4}\\ \\blacksquare\\)"
+                  "explain": "Divide by \\(4(x^2+4)\\), which is positive.",
+                  "work": "\\(\\dfrac14\\ge\\dfrac{x}{x^2+4}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -23813,16 +23877,24 @@
               "hint": "The left side gives a logarithm.",
               "steps": [
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\left[\\dfrac{1}{2}\\ln(x^2+4)\\right]_0^\\alpha\\le\\dfrac{\\alpha}{4}\\)"
+                  "explain": "Integrate both sides from 0 to \\(\\alpha\\); the inequality is kept.",
+                  "work": "\\(\\int_0^\\alpha\\dfrac{x}{x^2+4}\\,dx\\le\\int_0^\\alpha\\dfrac14\\,dx\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(\\ln\\dfrac{\\alpha^2+4}{4}\\le\\dfrac{\\alpha}{2}\\)"
+                  "explain": "The left integral is half a log.",
+                  "work": "\\(\\dfrac12\\left[\\ln(x^2+4)\\right]_0^\\alpha\\)"
                 },
                 {
-                  "explain": "Exponentiate.",
-                  "work": "\\(e^{\\frac{\\alpha}{2}}\\ge\\dfrac{\\alpha^2}{4}+1\\ \\blacksquare\\)"
+                  "explain": "Evaluate both sides.",
+                  "work": "\\(\\dfrac12\\ln\\dfrac{\\alpha^2+4}{4}\\le\\dfrac{\\alpha}{4}\\)"
+                },
+                {
+                  "explain": "Multiply by 2.",
+                  "work": "\\(\\ln\\left(\\dfrac{\\alpha^2}{4}+1\\right)\\le\\dfrac{\\alpha}{2}\\)"
+                },
+                {
+                  "explain": "Take exponentials.",
+                  "work": "\\(e^{\\frac12\\alpha}\\ge\\dfrac14\\alpha^2+1\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
