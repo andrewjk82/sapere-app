@@ -2086,6 +2086,60 @@
             "\\(\\dfrac13\\ln\\left|\\dfrac{3-\\tan\\dfrac x2}{3+\\tan\\dfrac x2}\\right|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{d\\theta}{1+\\sec\\theta}=\\dfrac{\\pi}{12}+\\sqrt2-1-\\dfrac{1}{\\sqrt3}\\)",
+          "hint": "Write in terms of cosine.",
+          "steps": [
+            {
+              "explain": "Write secant in terms of cosine.",
+              "work": "\\(\\dfrac{1}{1+\\sec\\theta}=\\dfrac{\\cos\\theta}{\\cos\\theta+1}\\)"
+            },
+            {
+              "explain": "Separate a 1.",
+              "work": "\\(1-\\dfrac{1}{1+\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Use the double angle identity.",
+              "work": "\\(1+\\cos\\theta=2\\cos^2\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "So the integrand is now standard.",
+              "work": "\\(1-\\dfrac12\\sec^2\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "Integrate and keep the limits.",
+              "work": "\\(\\left[\\theta-\\tan\\dfrac{\\theta}{2}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Substitute, using the exact values of the two tangents.",
+              "work": "\\(\\left(\\dfrac{\\pi}{3}-\\dfrac{1}{\\sqrt3}\\right)-\\left(\\dfrac{\\pi}{4}-(\\sqrt2-1)\\right)\\)"
+            },
+            {
+              "explain": "Collect terms.",
+              "work": "\\(\\dfrac{\\pi}{12}+\\sqrt2-1-\\dfrac{1}{\\sqrt3}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Half angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{1}{1+\\sec\\theta}=1-\\dfrac12\\sec^2\\dfrac{\\theta}{2}\\).",
+          "manual": true
         }
       ]
     },

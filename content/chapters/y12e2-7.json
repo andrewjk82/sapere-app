@@ -4421,6 +4421,127 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A 10 kg object placed on a smooth horizontal table is subject to two horizontal forces of 12N and 5N in two perpendicular directions as shown. Calculate the acceleration of the object.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 315 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"110.0\" y1=\"20.0\" x2=\"300.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"20.0\" x2=\"200.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"175.0\" x2=\"10.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"10.0\" y1=\"175.0\" x2=\"110.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"108.0\" x2=\"194.2\" y2=\"54.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"200.0,50.0 194.8,58.2 190.6,52.4\" fill=\"#1e293b\"/><line x1=\"225.0\" y1=\"108.0\" x2=\"140.2\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"133.0,108.0 142.0,104.4 142.0,111.6\" fill=\"#1e293b\"/><polyline points=\"134.0,108.0 131.0,101.0 137.0,98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"108.0\" r=\"12\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10kg</text><text x=\"180.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12N</text><text x=\"190.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5N</text></svg>"
+          },
+          "hint": "Find the resultant force.",
+          "steps": [
+            {
+              "explain": "The two forces are at right angles, so the resultant is the hypotenuse of a right-angled triangle.",
+              "work": "\\(F^2=12^2+5^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 315 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"110.0\" y1=\"20.0\" x2=\"300.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"20.0\" x2=\"200.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"175.0\" x2=\"10.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"10.0\" y1=\"175.0\" x2=\"110.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"108.0\" x2=\"194.2\" y2=\"54.2\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,50.0 194.8,58.2 190.6,52.4\" fill=\"#dc2626\"/><line x1=\"225.0\" y1=\"108.0\" x2=\"140.2\" y2=\"108.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"133.0,108.0 142.0,104.4 142.0,111.6\" fill=\"#2563eb\"/><polyline points=\"134.0,108.0 131.0,101.0 137.0,98.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"108.0\" r=\"12\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10kg</text><text x=\"180.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12N</text><text x=\"190.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5N</text></svg>"
+              }
+            },
+            {
+              "explain": "Work out the resultant.",
+              "work": "\\(F=\\sqrt{144+25}=\\sqrt{169}=13\\ \\mathrm{N}\\)"
+            },
+            {
+              "explain": "Use Newton's second law with mass 10 kg.",
+              "work": "\\(F=ma\\ \\Rightarrow\\ 13=10a\\)"
+            },
+            {
+              "explain": "Solve for the acceleration.",
+              "work": "\\(a=1.3\\ \\mathrm{m\\,s^{-2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "13 N is the force, not the acceleration."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acceleration",
+              "note": "Pythagoras then F = ma."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1.7\\) \\(\\mathrm{m\\,s^{-2}}\\)",
+            "\\(13\\) \\(\\mathrm{m\\,s^{-2}}\\)",
+            "\\(1.3\\) \\(\\mathrm{m\\,s^{-2}}\\)",
+            "\\(0.7\\) \\(\\mathrm{m\\,s^{-2}}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q14d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "The diagram below show a system of particles, strings and pulleys. In the system, the pulleys are smooth and light, the strings are light and inextensible, the particles move vertically and the pulley labelled with P is fixed. The masses of the particles are as indicated on the diagrams. For the pulley system shown above, show that the acceleration, \\(a\\), of the particle of mass \\(M\\), measured in the downwards direction, is given by \\(a=\\dfrac{M-4\\mu}{M+4\\mu}g\\) where \\(\\mu=\\dfrac{m_1m_2}{m_1+m_2}\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"110\" cy=\"45\" r=\"35\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"75.0\" y1=\"45.0\" x2=\"75.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"45.0\" x2=\"145.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"118\" r=\"18\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P₁</text><line x1=\"127.0\" y1=\"118.0\" x2=\"127.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.0\" y1=\"118.0\" x2=\"163.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"61\" y=\"150\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"75.0\" y=\"163.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><rect x=\"113\" y=\"170\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"127.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><rect x=\"149\" y=\"200\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"163.0\" y=\"213.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text></svg>"
+          },
+          "hint": "Use relative acceleration on the lower pulley.",
+          "steps": [
+            {
+              "explain": "The pulley \\(P_1\\) has no mass, so the upper tension balances the two lower tensions.",
+              "work": "\\(T=2T_1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"110\" cy=\"45\" r=\"35\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"75.0\" y1=\"45.0\" x2=\"75.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"45.0\" x2=\"145.0\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"118\" r=\"18\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P₁</text><line x1=\"127.0\" y1=\"118.0\" x2=\"127.0\" y2=\"170.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.0\" y1=\"118.0\" x2=\"163.0\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"61\" y=\"150\" width=\"28\" height=\"24\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"75.0\" y=\"163.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><rect x=\"113\" y=\"170\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"127.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><rect x=\"149\" y=\"200\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"163.0\" y=\"213.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text><text x=\"62.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"158.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"115.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₁</text><text x=\"177.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₁</text><line x1=\"45.0\" y1=\"145.0\" x2=\"45.0\" y2=\"177.8\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"45.0,185.0 41.4,176.0 48.6,176.0\" fill=\"#16a34a\"/><text x=\"36.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(M\\) moves down with \\(a\\), so \\(P_1\\) moves up with \\(a\\). Let \\(m_1\\) move down at \\(b\\) relative to \\(P_1\\).",
+              "work": "\\(a_1=b-a,\\quad a_2=-b-a\\)"
+            },
+            {
+              "explain": "Newton's second law for \\(m_1\\), downwards positive.",
+              "work": "\\(m_1g-T_1=m_1(b-a)\\)"
+            },
+            {
+              "explain": "Newton's second law for \\(m_2\\).",
+              "work": "\\(m_2g-T_1=m_2(-b-a)\\)"
+            },
+            {
+              "explain": "Divide each by its mass and add, which removes \\(b\\).",
+              "work": "\\(2g-T_1\\left(\\dfrac{1}{m_1}+\\dfrac{1}{m_2}\\right)=-2a\\)"
+            },
+            {
+              "explain": "Use the definition of \\(\\mu\\).",
+              "work": "\\(T_1=2\\mu(g+a)\\)"
+            },
+            {
+              "explain": "Newton's second law for \\(M\\).",
+              "work": "\\(Mg-4\\mu(g+a)=Ma\\)"
+            },
+            {
+              "explain": "Make \\(a\\) the subject.",
+              "work": "\\(a=\\dfrac{M-4\\mu}{M+4\\mu}g\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acceleration",
+              "note": "Relative motion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "answer": "The upper tension is twice the lower tension, and \\(T_1=2\\mu(g+a)\\).",
+          "manual": true
         }
       ]
     },
@@ -21241,6 +21362,216 @@
             "school": "Knox",
             "grade": "12",
             "number": "15e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "In an aerobatics display, Jane and Karen jump from a great height and go through a period of free fall before opening their parachutes. While in free fall at speed \\(v\\), Jane experiences air resistance \\(kv\\) per unit mass but Karen, who spread-eagles, experience air resistance \\(\\left(kv+\\dfrac{2k^2v^2}{g}\\right)\\) per unit mass.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i). Show that Jane’s speed can never reach \\(\\dfrac{g}{k}\\)",
+              "hint": "Solve \\(\\dfrac{dv}{dt}=g-kv\\).",
+              "steps": [
+                {
+                  "explain": "Jane falls with gravity downwards and resistance upwards.",
+                  "work": "\\(\\dfrac{dv}{dt}=g-kv,\\quad v(0)=0\\)"
+                },
+                {
+                  "explain": "Separate the variables.",
+                  "work": "\\(t=\\int_0^v\\dfrac{du}{g-ku}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(t=-\\dfrac1k\\ln\\dfrac{g-kv}{g}\\)"
+                },
+                {
+                  "explain": "Make \\(v\\) the subject.",
+                  "work": "\\(v=\\dfrac{g}{k}\\left(1-e^{-kt}\\right)\\)"
+                },
+                {
+                  "explain": "The exponential is always positive.",
+                  "work": "\\(e^{-kt}>0\\ \\Rightarrow\\ v<\\dfrac{g}{k}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "never reach",
+                  "note": "Terminal speed."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(v=\\dfrac{g}{k}(1-e^{-kt})<\\dfrac{g}{k}\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q15aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii). Obtain the corresponding result for Karen",
+              "hint": "Factorise the right side.",
+              "steps": [
+                {
+                  "explain": "Write Karen's equation of motion.",
+                  "work": "\\(\\dfrac{dv}{dt}=g-kv-\\dfrac{2k^2v^2}{g}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(\\dfrac{dv}{dt}=\\dfrac{(g-2kv)(g+kv)}{g}\\)"
+                },
+                {
+                  "explain": "Split into partial fractions.",
+                  "work": "\\(\\dfrac{g}{(g-2kv)(g+kv)}=\\dfrac13\\left(\\dfrac{2}{g-2kv}+\\dfrac{1}{g+kv}\\right)\\)"
+                },
+                {
+                  "explain": "Integrate from \\(v=0\\).",
+                  "work": "\\(t=\\dfrac{1}{3k}\\ln\\dfrac{g+kv}{g-2kv}\\)"
+                },
+                {
+                  "explain": "Remove the log.",
+                  "work": "\\(e^{3kt}(g-2kv)=g+kv\\)"
+                },
+                {
+                  "explain": "Make \\(v\\) the subject.",
+                  "work": "\\(v=\\dfrac{g(e^{3kt}-1)}{k(2e^{3kt}+1)}\\)"
+                },
+                {
+                  "explain": "The fraction in \\(e^{3kt}\\) is always below one half.",
+                  "work": "\\(v<\\dfrac{g}{2k}\\ \\text{so Karen never reaches}\\ \\dfrac{g}{2k}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "corresponding",
+                  "note": "Partial fractions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "Karen’s speed can never reach \\(\\dfrac{g}{2k}\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q15aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii). Jane opens her parachute when her speed is \\(\\dfrac{g}{3k}\\). Show that she has been in free fall for time \\(\\dfrac1k\\ln\\dfrac32\\)",
+              "hint": "Use the result of (i).",
+              "steps": [
+                {
+                  "explain": "Use Jane's speed from part (i).",
+                  "work": "\\(\\dfrac{g}{3k}=\\dfrac{g}{k}\\left(1-e^{-kt}\\right)\\)"
+                },
+                {
+                  "explain": "Cancel \\(\\dfrac{g}{k}\\).",
+                  "work": "\\(1-e^{-kt}=\\dfrac13\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{-kt}=\\dfrac23\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(t=\\dfrac1k\\ln\\dfrac32\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(e^{-kt}=\\dfrac23\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q15aiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv). Karen also opens her parachute when her speed is \\(\\dfrac{g}{3k}\\). Find the time she has then been in free fall.",
+              "hint": "Use \\(t\\) in terms of \\(v\\).",
+              "steps": [
+                {
+                  "explain": "Use Karen's time formula from part (ii).",
+                  "work": "\\(t=\\dfrac{1}{3k}\\ln\\dfrac{g+kv}{g-2kv}\\)"
+                },
+                {
+                  "explain": "Substitute \\(kv=\\dfrac{g}{3}\\) in the top.",
+                  "work": "\\(g+\\dfrac g3=\\dfrac{4g}{3}\\)"
+                },
+                {
+                  "explain": "And in the bottom.",
+                  "work": "\\(g-\\dfrac{2g}{3}=\\dfrac g3\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(t=\\dfrac{1}{3k}\\ln4\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Partial fractions give the \\(\\dfrac13\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the time",
+                  "note": "Use (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "15aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{3k}\\ln4\\)",
+                "\\(\\dfrac1k\\ln4\\)",
+                "\\(\\dfrac{1}{3k}\\ln2\\)",
+                "\\(\\dfrac1k\\ln\\dfrac32\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "15a",
             "origin": "teacher"
           }
         }

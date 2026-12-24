@@ -7270,6 +7270,65 @@
             "\\(\\dfrac{3\\pi}{2}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(z^2-(1-4i)z-5+i=0\\) Give the answer in \\(a+ib\\) form where \\(a\\) and \\(b\\) are real",
+          "hint": "Use the formula; find \\(\\sqrt{5-12i}\\).",
+          "steps": [
+            {
+              "explain": "Use the quadratic formula with \\(a=1\\), \\(b=-(1-4i)\\), \\(c=-5+i\\).",
+              "work": "\\(z=\\dfrac{(1-4i)\\pm\\sqrt{(1-4i)^2-4(-5+i)}}{2}\\)"
+            },
+            {
+              "explain": "Simplify the discriminant.",
+              "work": "\\((1-8i-16)+20-4i=5-12i\\)"
+            },
+            {
+              "explain": "Find a square root: let \\((p+qi)^2=5-12i\\) and compare parts.",
+              "work": "\\(p^2-q^2=5,\\quad 2pq=-12\\)"
+            },
+            {
+              "explain": "Solve these.",
+              "work": "\\(p=3,\\ q=-2\\ \\Rightarrow\\ \\sqrt{5-12i}=\\pm(3-2i)\\)"
+            },
+            {
+              "explain": "Take the plus sign.",
+              "work": "\\(z=\\dfrac{1-4i+3-2i}{2}=2-3i\\)"
+            },
+            {
+              "explain": "Take the minus sign.",
+              "work": "\\(z=\\dfrac{1-4i-3+2i}{2}=-1-i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The roots add to \\(1-4i\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Complex square root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(z=2-3i\\) or \\(z=-1-i\\)",
+            "\\(z=2+3i\\) or \\(z=-1+i\\)",
+            "\\(z=3-2i\\) or \\(z=-2-2i\\)",
+            "\\(z=-2+3i\\) or \\(z=1+i\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14783,6 +14842,266 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A simplified form of \\(\\left(\\dfrac{\\cos2\\theta+i\\sin2\\theta}{\\cos\\theta-i\\sin\\theta}\\right)\\) is",
+          "hint": "Write both in cis form.",
+          "steps": [
+            {
+              "explain": "The numerator is already in cis form, so read off its argument.",
+              "work": "\\(\\cos2\\theta+i\\sin2\\theta=\\mathrm{cis}\\,2\\theta\\)"
+            },
+            {
+              "explain": "Rewrite the denominator in cis form. Cosine is even and sine is odd, so the minus sign goes inside the angle.",
+              "work": "\\(\\cos\\theta-i\\sin\\theta=\\cos(-\\theta)+i\\sin(-\\theta)=\\mathrm{cis}(-\\theta)\\)"
+            },
+            {
+              "explain": "To divide in cis form, subtract the arguments.",
+              "work": "\\(\\dfrac{\\mathrm{cis}\\,2\\theta}{\\mathrm{cis}(-\\theta)}=\\mathrm{cis}\\left(2\\theta-(-\\theta)\\right)=\\mathrm{cis}\\,3\\theta=\\cos3\\theta+i\\sin3\\theta\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The denominator has argument \\(-\\theta\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "simplified",
+              "note": "Subtract arguments."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos\\theta+i\\sin\\theta\\)",
+            "\\(\\cos3\\theta+i\\sin3\\theta\\)",
+            "\\(\\cos\\theta-i\\sin\\theta\\)",
+            "\\(\\cos3\\theta-i\\sin3\\theta\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the Argand diagram below. P and Q represent the complex numbers \\(z\\) and \\(\\omega\\) respectively. \\(\\angle POQ=\\dfrac{\\pi}{2}\\), \\(|z|=2\\) units and \\(|\\omega|=1\\) unit. Which of the following is correct?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 225\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"120.0\" x2=\"258.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"265.0,120.0 257.0,123.2 257.0,116.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"50.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 53.2,20.0 46.8,20.0\" fill=\"#1e293b\"/><text x=\"277.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"32.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"38.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"50.0\" y1=\"120.0\" x2=\"215.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"97.5\" y2=\"202.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"62.1,113.0 69.1,125.1 57.0,132.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"84.0,120.0 84.0,118.2 83.8,116.5 83.6,114.7 83.3,112.9 82.8,111.2 82.3,109.5 81.8,107.8 81.1,106.2 80.3,104.6 79.5,103.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"125.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"62.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"240.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(z)</text><text x=\"125.5\" y=\"206.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(ω)</text></svg>"
+          },
+          "hint": "Find the argument of \\(\\omega\\).",
+          "steps": [
+            {
+              "explain": "From the diagram, \\(OP\\) makes the angle \\(\\theta\\) with the real axis and has length 2.",
+              "work": "\\(z=2e^{i\\theta}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 225\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"120.0\" x2=\"258.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"265.0,120.0 257.0,123.2 257.0,116.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"50.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 53.2,20.0 46.8,20.0\" fill=\"#1e293b\"/><text x=\"277.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"32.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"38.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"50.0\" y1=\"120.0\" x2=\"215.0\" y2=\"25.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"97.5\" y2=\"202.3\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"62.1,113.0 69.1,125.1 57.0,132.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"84.0,120.0 84.0,118.2 83.8,116.5 83.6,114.7 83.3,112.9 82.8,111.2 82.3,109.5 81.8,107.8 81.1,106.2 80.3,104.6 79.5,103.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"125.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"62.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"240.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(z)</text><text x=\"125.5\" y=\"206.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(ω)</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(OQ\\) is \\(OP\\) turned clockwise through a right angle, so subtract \\(\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\arg\\omega=\\theta-\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "The modulus of \\(\\omega\\) is 1.",
+              "work": "\\(\\omega=e^{i\\left(\\theta-\\frac{\\pi}{2}\\right)}\\)"
+            },
+            {
+              "explain": "Take out a minus sign to match the form of the options.",
+              "work": "\\(\\omega=e^{-i\\left(\\frac{\\pi}{2}-\\theta\\right)}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(Q\\) is below the real axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct",
+              "note": "Rotate by 90°."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\omega=-e^{i\\left(\\frac{\\pi}{2}-\\theta\\right)}\\)",
+            "\\(\\omega=e^{-i\\left(\\frac{\\pi}{2}-\\theta\\right)}\\)",
+            "\\(\\omega=-e^{-i\\left(\\frac{\\pi}{2}-\\theta\\right)}\\)",
+            "\\(\\omega=e^{i\\left(\\frac{\\pi}{2}-\\theta\\right)}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q8",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Let \\(z=\\left(\\dfrac{1+i}{\\sqrt2}\\right)^i\\) and \\(\\omega=\\left(\\dfrac{1-i}{\\sqrt2}\\right)^i\\). Which of the following statement is true about the relationship between \\(z\\) and \\(\\omega\\)?",
+          "hint": "Write the bases as \\(e^{\\pm i\\frac{\\pi}{4}}\\).",
+          "steps": [
+            {
+              "explain": "Write each base in exponential form. Both have modulus 1.",
+              "work": "\\(\\dfrac{1+i}{\\sqrt2}=e^{i\\frac{\\pi}{4}},\\quad\\dfrac{1-i}{\\sqrt2}=e^{-i\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Raise the first to the power \\(i\\), using the principal value. Multiply the indices.",
+              "work": "\\(z=e^{i\\frac{\\pi}{4}\\times i}=e^{-\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Do the same for the second.",
+              "work": "\\(\\omega=e^{-i\\frac{\\pi}{4}\\times i}=e^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Both are positive real numbers, so they can be compared.",
+              "work": "\\(e^{-\\frac{\\pi}{4}}<1<e^{\\frac{\\pi}{4}}\\ \\Rightarrow\\ z<\\omega\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C fails here because \\(z\\) and \\(\\omega\\) are real numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "relationship",
+              "note": "i² = −1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(z<\\omega\\).",
+            "\\(z>\\omega\\).",
+            "complex numbers cannot be ordered. Therefore neither \\(z<\\omega\\) nor \\(z>\\omega\\) can be true.",
+            "\\(|z|=|\\omega|\\)."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "\\(P,Q,R\\) and \\(S\\) are real numbers.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that if \\(\\dfrac{P}{Q}=\\dfrac{R}{S}\\), then \\(\\dfrac{P}{Q}=\\dfrac{P+R}{Q+S}\\)",
+              "hint": "Name the common ratio.",
+              "steps": [
+                {
+                  "explain": "Let the common value of the two ratios be \\(t\\).",
+                  "work": "\\(\\dfrac{P}{Q}=\\dfrac{R}{S}=t\\)"
+                },
+                {
+                  "explain": "Write the numerators in terms of \\(t\\).",
+                  "work": "\\(P=tQ,\\quad R=tS\\)"
+                },
+                {
+                  "explain": "Add and factorise.",
+                  "work": "\\(P+R=t(Q+S)\\)"
+                },
+                {
+                  "explain": "Divide, given \\(Q+S\\ne0\\).",
+                  "work": "\\(\\dfrac{P+R}{Q+S}=t=\\dfrac{P}{Q}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Common ratio."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "Let both equal \\(t\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q15bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence if \\(\\dfrac{\\cos x+\\cos y+\\cos z}{\\cos(x+y+z)}=\\dfrac{\\sin x+\\sin y+\\sin z}{\\sin(x+y+z)}=T\\), then show that \\(T=\\cos(x+y)+\\cos(y+z)+\\cos(z+x)\\)",
+              "hint": "Add \\(i\\) times the sine fraction.",
+              "steps": [
+                {
+                  "explain": "Let \\(s=x+y+z\\). Clear both fractions.",
+                  "work": "\\(\\cos x+\\cos y+\\cos z=T\\cos s,\\quad\\sin x+\\sin y+\\sin z=T\\sin s\\)"
+                },
+                {
+                  "explain": "Add the first to \\(i\\) times the second.",
+                  "work": "\\(e^{ix}+e^{iy}+e^{iz}=Te^{is}\\)"
+                },
+                {
+                  "explain": "Divide by \\(e^{is}\\).",
+                  "work": "\\(e^{i(x-s)}+e^{i(y-s)}+e^{i(z-s)}=T\\)"
+                },
+                {
+                  "explain": "Simplify each exponent.",
+                  "work": "\\(e^{-i(y+z)}+e^{-i(z+x)}+e^{-i(x+y)}=T\\)"
+                },
+                {
+                  "explain": "\\(T\\) is real, so equate real parts. Cosine is even.",
+                  "work": "\\(T=\\cos(x+y)+\\cos(y+z)+\\cos(z+x)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Euler form."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(e^{ix}+e^{iy}+e^{iz}=Te^{is}\\) with \\(s=x+y+z\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18468,6 +18787,113 @@
             "\\(\\gamma=(1+i\\sqrt3)(\\alpha-\\beta)+\\alpha\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Complex numbers \\(p\\) and \\(q\\) are given by \\(p=\\dfrac{1+i}{1-i}\\) and \\(q=\\dfrac{\\sqrt2}{1-i}\\).",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q11ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "On an Argand diagram with origin \\(O\\), Sketch the points \\(P,Q\\) and \\(R\\) representing respectively \\(p,q\\) and \\(p+q\\) respectively.",
+              "hint": "Simplify \\(p\\) and \\(q\\).",
+              "steps": [
+                {
+                  "explain": "Simplify \\(p\\) by multiplying top and bottom by \\(1+i\\).",
+                  "work": "\\(p=\\dfrac{(1+i)^2}{2}=i\\)"
+                },
+                {
+                  "explain": "Simplify \\(q\\) the same way.",
+                  "work": "\\(q=\\dfrac{\\sqrt2(1+i)}{2}=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.0\" y1=\"220.0\" x2=\"229.6\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"236.0,220.0 228.0,223.2 228.0,216.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"247.5\" x2=\"60.0\" y2=\"28.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,22.0 63.2,30.0 56.8,30.0\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"60.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"60.0\" y1=\"220.0\" x2=\"60.0\" y2=\"117.2\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,110.0 63.6,119.0 56.4,119.0\" fill=\"#dc2626\"/><line x1=\"60.0\" y1=\"220.0\" x2=\"132.7\" y2=\"147.3\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"137.8,142.2 134.0,151.1 128.9,146.0\" fill=\"#2563eb\"/><text x=\"46.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"151.8\" y=\"146.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"48.0\" y=\"233.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add them.",
+                  "work": "\\(p+q=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\)"
+                },
+                {
+                  "explain": "Plot \\(P(0,1)\\) and \\(Q\\left(\\dfrac{1}{\\sqrt2},\\dfrac{1}{\\sqrt2}\\right)\\), then complete the parallelogram \\(OPRQ\\).",
+                  "work": "\\(\\overrightarrow{OR}=\\overrightarrow{OP}+\\overrightarrow{OQ}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.0\" y1=\"220.0\" x2=\"229.6\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"236.0,220.0 228.0,223.2 228.0,216.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"247.5\" x2=\"60.0\" y2=\"28.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,22.0 63.2,30.0 56.8,30.0\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"60.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"60.0\" y1=\"220.0\" x2=\"60.0\" y2=\"117.2\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,110.0 63.6,119.0 56.4,119.0\" fill=\"#dc2626\"/><line x1=\"60.0\" y1=\"220.0\" x2=\"132.7\" y2=\"147.3\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"137.8,142.2 134.0,151.1 128.9,146.0\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"137.8\" y2=\"32.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"137.8\" y1=\"142.2\" x2=\"137.8\" y2=\"32.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"220.0\" x2=\"135.0\" y2=\"38.9\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"137.8,32.2 137.7,41.9 131.0,39.2\" fill=\"#16a34a\"/><circle cx=\"137.8\" cy=\"32.2\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"151.8\" y=\"26.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"46.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"151.8\" y=\"146.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"48.0\" y=\"233.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Parallelogram rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(p=i\\), \\(q=\\mathrm{cis}\\dfrac{\\pi}{4}\\), and \\(R\\) completes the rhombus \\(OPRQ\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q11cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Hence varify that \\(\\arg\\left(\\dfrac{1+\\sqrt2+i}{1-i}\\right)=\\dfrac{3\\pi}{8}\\)",
+              "hint": "Split the fraction.",
+              "steps": [
+                {
+                  "explain": "Split the fraction into the two numbers above.",
+                  "work": "\\(\\dfrac{1+\\sqrt2+i}{1-i}=\\dfrac{1+i}{1-i}+\\dfrac{\\sqrt2}{1-i}=p+q\\)"
+                },
+                {
+                  "explain": "Both have modulus 1, so \\(OPRQ\\) is a rhombus.",
+                  "work": "\\(|p|=|q|=1\\)"
+                },
+                {
+                  "explain": "The arguments are as follows.",
+                  "work": "\\(\\arg p=\\dfrac{\\pi}{2},\\quad\\arg q=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "The diagonal of a rhombus bisects the angle at \\(O\\), so take the average.",
+                  "work": "\\(\\arg(p+q)=\\dfrac12\\left(\\dfrac{\\pi}{2}+\\dfrac{\\pi}{4}\\right)=\\dfrac{3\\pi}{8}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Rhombus."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "answer": "The number is \\(p+q\\), and the rhombus diagonal bisects the angle.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25378,6 +25804,245 @@
             "\\(\\arg(z-i)-\\arg(z-1)=-\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q4",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "\\(z\\) is a complex number such that \\(z=(1-a\\cos\\theta)+i(1-b\\sin\\theta)\\), where \\(a,b\\) and \\(\\theta\\) are all real. If the locus of \\(z\\) in an Argand diagram is the straight line \\(x+y=1\\), which of the following is true? (A) \\(a^2+b^2\\le1\\). (B) \\(a\\) and \\(b\\) are free to take any real values. (C) \\(a^2+b^2\\) must be equal to 1. (D) The values of \\(a\\) and \\(b\\) are not restricted and there is no relationship between \\(a\\) and \\(b\\).",
+          "hint": "Substitute into \\(x+y=1\\).",
+          "steps": [
+            {
+              "explain": "Read the real and imaginary parts of \\(z=x+iy\\).",
+              "work": "\\(x=1-a\\cos\\theta,\\quad y=1-b\\sin\\theta\\)"
+            },
+            {
+              "explain": "Every point must satisfy \\(x+y=1\\).",
+              "work": "\\((1-a\\cos\\theta)+(1-b\\sin\\theta)=1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(a\\cos\\theta+b\\sin\\theta=1\\)"
+            },
+            {
+              "explain": "The largest value the left side can ever take is \\(\\sqrt{a^2+b^2}\\), so it can equal 1 only when that is at least 1.",
+              "work": "\\(a\\cos\\theta+b\\sin\\theta\\le\\sqrt{a^2+b^2}\\ \\Rightarrow\\ a^2+b^2\\ge1\\)"
+            },
+            {
+              "explain": "Compare with the options. None states \\(a^2+b^2\\ge1\\): A has the inequality the wrong way round, so the paper's options contain a mistake.",
+              "work": "\\(a^2+b^2\\ge1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "locus",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "answer": "No option is correct: a point on \\(x+y=1\\) needs \\(a\\cos\\theta+b\\sin\\theta=1\\), which requires \\(a^2+b^2\\ge1\\). The school key gives A.",
+          "manual": true
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Complex numbers and regions.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q11bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) The complex number \\(z\\) and \\(\\omega\\) are such that \\(z=\\dfrac{3a-5i}{1+2i}\\) and \\(\\omega=1+13bi\\), where \\(a\\) and \\(b\\) are real. Given that \\(\\overline z=\\omega\\), find the exact values of \\(a\\) and \\(b\\).",
+              "hint": "Conjugate \\(z\\), then realise the denominator.",
+              "steps": [
+                {
+                  "explain": "Since \\(\\overline z=\\omega\\), first take the conjugate of \\(z\\).",
+                  "work": "\\(\\overline z=\\dfrac{3a+5i}{1-2i}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by \\(1+2i\\).",
+                  "work": "\\(\\overline z=\\dfrac{(3a+5i)(1+2i)}{5}\\)"
+                },
+                {
+                  "explain": "Expand the numerator.",
+                  "work": "\\(\\overline z=\\dfrac{(3a-10)+(6a+5)i}{5}\\)"
+                },
+                {
+                  "explain": "Equate real parts with \\(\\omega=1+13bi\\).",
+                  "work": "\\(3a-10=5\\ \\Rightarrow\\ a=5\\)"
+                },
+                {
+                  "explain": "Equate imaginary parts and use \\(a=5\\).",
+                  "work": "\\(35=65b\\ \\Rightarrow\\ b=\\dfrac{7}{13}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Conjugation changes both signs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact values",
+                  "note": "Equate parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=5\\), \\(b=\\dfrac{7}{13}\\)",
+                "\\(a=5\\), \\(b=-\\dfrac{7}{13}\\)",
+                "\\(a=-5\\), \\(b=\\dfrac{7}{13}\\)",
+                "\\(a=\\dfrac{7}{13}\\), \\(b=5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q11bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) On an Argand diagram, sketch the regions representing \\(z\\) where \\(\\mathrm{Re}(z+1)\\le2\\) and \\(|z-2i|\\le2\\).",
+              "hint": "Draw the circle and the vertical line.",
+              "steps": [
+                {
+                  "explain": "Write \\(z=x+iy\\) for the first condition.",
+                  "work": "\\(\\mathrm{Re}(z+1)=x+1\\le2\\ \\Rightarrow\\ x\\le1\\)"
+                },
+                {
+                  "explain": "So the first region is everything on or left of the vertical line.",
+                  "work": "\\(x=1\\)"
+                },
+                {
+                  "explain": "The second condition says the distance from \\(2i\\) is at most 2.",
+                  "work": "\\(x^2+(y-2)^2\\le4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 260\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"13.2\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"256.4,230.0 248.4,233.2 248.4,226.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"245.2\" x2=\"150.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,47.6 153.2,55.6 146.8,55.6\" fill=\"#1e293b\"/><text x=\"270.4\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"150.0\" y=\"39.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polyline points=\"226.0,154.0 225.8,148.7 225.3,143.4 224.3,138.2 223.1,133.1 221.4,128.0 219.4,123.1 217.1,118.3 214.5,113.7 211.5,109.3 208.2,105.1 204.7,101.2 200.9,97.5 196.8,94.1 192.5,91.0 188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8 192.5,217.0 196.8,213.9 200.9,210.5 204.7,206.8 208.2,202.9 211.5,198.7 214.5,194.3 217.1,189.7 219.4,184.9 221.4,180.0 223.1,174.9 224.3,169.8 225.3,164.6 225.8,159.3 226.0,154.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"241.4\" x2=\"188.0\" y2=\"55.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text><circle cx=\"150.0\" cy=\"154.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"132.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"138.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4i</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Draw the circle with centre \\((0,2)\\) and radius 2. It touches the real axis at the origin.",
+                  "work": "\\((0,0),\\ (0,4),\\ (-2,2)\\)"
+                },
+                {
+                  "explain": "Find where the line cuts the circle.",
+                  "work": "\\(1+(y-2)^2=4\\ \\Rightarrow\\ y=2\\pm\\sqrt3\\)"
+                },
+                {
+                  "explain": "Shade the part of the disc left of the line, with solid boundaries.",
+                  "work": "\\(x^2+(y-2)^2\\le4\\ \\text{and}\\ x\\le1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 260\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"13.2\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"256.4,230.0 248.4,233.2 248.4,226.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"245.2\" x2=\"150.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,47.6 153.2,55.6 146.8,55.6\" fill=\"#1e293b\"/><text x=\"270.4\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"150.0\" y=\"39.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polyline points=\"188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"0.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"226.0,154.0 225.8,148.7 225.3,143.4 224.3,138.2 223.1,133.1 221.4,128.0 219.4,123.1 217.1,118.3 214.5,113.7 211.5,109.3 208.2,105.1 204.7,101.2 200.9,97.5 196.8,94.1 192.5,91.0 188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8 192.5,217.0 196.8,213.9 200.9,210.5 204.7,206.8 208.2,202.9 211.5,198.7 214.5,194.3 217.1,189.7 219.4,184.9 221.4,180.0 223.1,174.9 224.3,169.8 225.3,164.6 225.8,159.3 226.0,154.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"241.4\" x2=\"188.0\" y2=\"55.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text><circle cx=\"150.0\" cy=\"154.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"132.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"138.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4i</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sketch",
+                  "note": "Line and disc."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "answer": "The part of the disc centre \\(2i\\), radius 2, on or left of the line \\(x=1\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q11biii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence find the greatest value of \\(|z+3|\\) and the complex number \\(z\\) when \\(|z+3|\\) is maximum.",
+              "hint": "Find the point of the region farthest from \\(-3\\).",
+              "steps": [
+                {
+                  "explain": "\\(|z+3|\\) is the distance from the point \\(-3\\) to \\(z\\).",
+                  "work": "\\(|z-(-3)|\\)"
+                },
+                {
+                  "explain": "In the whole disc the farthest point lies on the line from \\(-3\\) through the centre, beyond the centre.",
+                  "work": "\\((0,2)+\\dfrac{2}{\\sqrt{13}}(3,2)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 260\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"13.2\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"256.4,230.0 248.4,233.2 248.4,226.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"245.2\" x2=\"150.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,47.6 153.2,55.6 146.8,55.6\" fill=\"#1e293b\"/><text x=\"270.4\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"150.0\" y=\"39.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polyline points=\"188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"0.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"226.0,154.0 225.8,148.7 225.3,143.4 224.3,138.2 223.1,133.1 221.4,128.0 219.4,123.1 217.1,118.3 214.5,113.7 211.5,109.3 208.2,105.1 204.7,101.2 200.9,97.5 196.8,94.1 192.5,91.0 188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8 192.5,217.0 196.8,213.9 200.9,210.5 204.7,206.8 208.2,202.9 211.5,198.7 214.5,194.3 217.1,189.7 219.4,184.9 221.4,180.0 223.1,174.9 224.3,169.8 225.3,164.6 225.8,159.3 226.0,154.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"241.4\" x2=\"188.0\" y2=\"55.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text><circle cx=\"150.0\" cy=\"154.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"132.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"138.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4i</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check whether that point is in the region.",
+                  "work": "\\(x=\\dfrac{6}{\\sqrt{13}}>1\\ \\text{so it is not}\\)"
+                },
+                {
+                  "explain": "The distance therefore keeps growing round the circle towards that point, and is greatest at the upper corner on \\(x=1\\).",
+                  "work": "\\(z=1+(2+\\sqrt3)i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 260\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"13.2\" y1=\"230.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"256.4,230.0 248.4,233.2 248.4,226.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"245.2\" x2=\"150.0\" y2=\"54.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,47.6 153.2,55.6 146.8,55.6\" fill=\"#1e293b\"/><text x=\"270.4\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"150.0\" y=\"39.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polyline points=\"188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"0.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"226.0,154.0 225.8,148.7 225.3,143.4 224.3,138.2 223.1,133.1 221.4,128.0 219.4,123.1 217.1,118.3 214.5,113.7 211.5,109.3 208.2,105.1 204.7,101.2 200.9,97.5 196.8,94.1 192.5,91.0 188.0,88.2 183.3,85.7 178.5,83.5 173.5,81.7 168.4,80.3 163.2,79.2 157.9,78.4 152.7,78.0 147.3,78.0 142.1,78.4 136.8,79.2 131.6,80.3 126.5,81.7 121.5,83.5 116.7,85.7 112.0,88.2 107.5,91.0 103.2,94.1 99.1,97.5 95.3,101.2 91.8,105.1 88.5,109.3 85.5,113.7 82.9,118.3 80.6,123.1 78.6,128.0 76.9,133.1 75.7,138.2 74.7,143.4 74.2,148.7 74.0,154.0 74.2,159.3 74.7,164.6 75.7,169.8 76.9,174.9 78.6,180.0 80.6,184.9 82.9,189.7 85.5,194.3 88.5,198.7 91.8,202.9 95.3,206.8 99.1,210.5 103.2,213.9 107.5,217.0 112.0,219.8 116.7,222.3 121.5,224.5 126.5,226.3 131.6,227.7 136.8,228.8 142.1,229.6 147.3,230.0 152.7,230.0 157.9,229.6 163.2,228.8 168.4,227.7 173.5,226.3 178.5,224.5 183.3,222.3 188.0,219.8 192.5,217.0 196.8,213.9 200.9,210.5 204.7,206.8 208.2,202.9 211.5,198.7 214.5,194.3 217.1,189.7 219.4,184.9 221.4,180.0 223.1,174.9 224.3,169.8 225.3,164.6 225.8,159.3 226.0,154.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"241.4\" x2=\"188.0\" y2=\"55.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 1</text><circle cx=\"150.0\" cy=\"154.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"132.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"138.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4i</text><line x1=\"36.0\" y1=\"230.0\" x2=\"188.0\" y2=\"88.2\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"188.0\" cy=\"88.2\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"36.0\" cy=\"230.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"234.0\" y=\"90.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1+(2+√3)i</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the distance from \\((-3,0)\\).",
+                  "work": "\\(\\sqrt{4^2+(2+\\sqrt3)^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\sqrt{16+4+4\\sqrt3+3}=\\sqrt{23+4\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(1+4i\\) is not in the region: \\(|1+4i-2i|=\\sqrt5>2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "greatest value",
+                  "note": "Check the corner."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "11biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{23+4\\sqrt3}\\) at \\(z=1+(2+\\sqrt3)i\\)",
+                "\\(4\\sqrt2\\) at \\(z=1+4i\\)",
+                "\\(\\sqrt{13}+2\\) at \\(z=1+4i\\)",
+                "\\(\\sqrt{23-4\\sqrt3}\\) at \\(z=1+(2-\\sqrt3)i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     },

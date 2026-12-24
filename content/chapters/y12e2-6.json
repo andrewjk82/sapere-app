@@ -6967,6 +6967,470 @@
             "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^2x\\,dx<\\int_0^{\\frac{\\pi}{4}}\\tan^3x\\,dx\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using a suitable substitution, \\(\\displaystyle\\int_1^{\\sqrt3}\\dfrac{\\log(\\tan^{-1}x)}{1+x^2}\\,dx\\) can be expressed in terms of \\(u\\) as:",
+          "hint": "Let \\(u=\\tan^{-1}x\\).",
+          "steps": [
+            {
+              "explain": "The derivative of \\(\\tan^{-1}x\\) is in the integrand, so substitute it.",
+              "work": "\\(u=\\tan^{-1}x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=\\dfrac{dx}{1+x^2}\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(x=1\\Rightarrow u=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(x=\\sqrt3\\Rightarrow u=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral in \\(u\\).",
+              "work": "\\(\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\log u\\,du\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Change both limits."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expressed",
+              "note": "u = arctan x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\log u\\,du\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\log u\\,du\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\log u}{1+\\tan^2u}\\,du\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{6}}\\dfrac{\\log u}{1+\\tan^2u}\\,du\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A derivative and an integral.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\dfrac{d}{dx}\\left(\\dfrac{\\ln x}{x}\\right)\\)",
+              "hint": "Quotient rule.",
+              "steps": [
+                {
+                  "explain": "Use the quotient rule with \\(u=\\ln x\\) and \\(v=x\\).",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{u}{v}\\right)=\\dfrac{vu'-uv'}{v^2}\\)"
+                },
+                {
+                  "explain": "Differentiate each part.",
+                  "work": "\\(u'=\\dfrac1x,\\quad v'=1\\)"
+                },
+                {
+                  "explain": "Substitute and simplify.",
+                  "work": "\\(\\dfrac{x\\times\\dfrac1x-\\ln x}{x^2}=\\dfrac{1-\\ln x}{x^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The order in the numerator matters."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Quotient rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1-\\ln x}{x^2}\\)",
+                "\\(\\dfrac{\\ln x-1}{x^2}\\)",
+                "\\(\\dfrac{1}{x}\\)",
+                "\\(\\dfrac{1+\\ln x}{x^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find: \\(\\displaystyle\\int\\dfrac{1-\\ln x}{x\\ln x}\\,dx\\)",
+              "hint": "Write the integrand as \\(\\dfrac{u'}{u}\\) with \\(u=\\dfrac{\\ln x}{x}\\).",
+              "steps": [
+                {
+                  "explain": "Rewrite the integrand so that the derivative from part (i) appears.",
+                  "work": "\\(\\dfrac{1-\\ln x}{x\\ln x}=\\dfrac{1-\\ln x}{x^2}\\times\\dfrac{x}{\\ln x}\\)"
+                },
+                {
+                  "explain": "Let \\(w\\) be the function from part (i).",
+                  "work": "\\(w=\\dfrac{\\ln x}{x},\\quad dw=\\dfrac{1-\\ln x}{x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "The integral becomes a log integral.",
+                  "work": "\\(\\int\\dfrac{dw}{w}=\\ln|w|+C\\)"
+                },
+                {
+                  "explain": "Return to \\(x\\).",
+                  "work": "\\(\\ln\\left|\\dfrac{\\ln x}{x}\\right|+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "This is \\(\\dfrac{u'}{u}\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "u'/u."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ln\\left|\\dfrac{\\ln x}{x}\\right|+C\\)",
+                "\\(\\ln\\left|\\dfrac{x}{\\ln x}\\right|+C\\)",
+                "\\(\\dfrac{\\ln x}{x}+C\\)",
+                "\\(\\ln|\\ln x|+\\ln|x|+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q14b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(x=\\cos^2\\theta+4\\sin^2\\theta\\) to show that : \\(\\displaystyle\\int_1^4\\dfrac{x}{\\sqrt{(x-1)(4-x)}}\\,dx=\\dfrac{5\\pi}{2}\\)",
+          "hint": "Find \\(x-1\\) and \\(4-x\\).",
+          "steps": [
+            {
+              "explain": "Find \\(x-1\\) under the substitution.",
+              "work": "\\(x-1=\\cos^2\\theta+4\\sin^2\\theta-1=3\\sin^2\\theta\\)"
+            },
+            {
+              "explain": "Find \\(4-x\\).",
+              "work": "\\(4-x=4\\cos^2\\theta-\\cos^2\\theta=3\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(dx=(-2\\cos\\theta\\sin\\theta+8\\sin\\theta\\cos\\theta)\\,d\\theta=6\\sin\\theta\\cos\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=1\\Rightarrow\\theta=0,\\quad x=4\\Rightarrow\\theta=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "The square root is \\(3\\sin\\theta\\cos\\theta\\), so it cancels with \\(dx\\).",
+              "work": "\\(\\int_0^{\\frac{\\pi}{2}}2(\\cos^2\\theta+4\\sin^2\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "Write everything with \\(\\cos2\\theta\\).",
+              "work": "\\(\\int_0^{\\frac{\\pi}{2}}(5-3\\cos2\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[5\\theta-\\dfrac32\\sin2\\theta\\right]_0^{\\frac{\\pi}{2}}=\\dfrac{5\\pi}{2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Trig substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "answer": "The integral becomes \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}(2+6\\sin^2\\theta)\\,d\\theta\\).",
+          "manual": true
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q16a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(I=\\displaystyle\\int_0^a\\dfrac{f(x)}{f(x)+f(a-x)}\\,dx=\\int_0^a\\dfrac{f(a-x)}{f(x)+f(a-x)}\\,dx=\\dfrac12a\\), evaluate the integral \\(\\displaystyle\\int_0^1\\dfrac{\\ln(x+1)}{\\ln(2+x-x^2)}\\,dx\\)",
+          "hint": "Factorise \\(2+x-x^2\\).",
+          "steps": [
+            {
+              "explain": "Factorise the quadratic inside the second log.",
+              "work": "\\(2+x-x^2=(1+x)(2-x)\\)"
+            },
+            {
+              "explain": "Use the log law.",
+              "work": "\\(\\ln(2+x-x^2)=\\ln(1+x)+\\ln(2-x)\\)"
+            },
+            {
+              "explain": "Choose \\(f(x)=\\ln(1+x)\\) and \\(a=1\\).",
+              "work": "\\(f(a-x)=f(1-x)=\\ln(2-x)\\)"
+            },
+            {
+              "explain": "So the integral has exactly the given form.",
+              "work": "\\(I=\\int_0^1\\dfrac{f(x)}{f(x)+f(1-x)}\\,dx\\)"
+            },
+            {
+              "explain": "Use the given result.",
+              "work": "\\(I=\\dfrac12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(f(1-x)=\\ln(2-x)\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Use the symmetry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\)",
+            "\\(1\\)",
+            "\\(\\ln2\\)",
+            "\\(\\dfrac14\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q16b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use a suitable substitution to evaluate \\(\\displaystyle\\int_{0.5}^2\\dfrac{\\sin x}{x\\left[\\sin x+\\sin\\left(\\dfrac1x\\right)\\right]}\\,dx\\)",
+          "hint": "Let \\(x=\\dfrac1t\\).",
+          "steps": [
+            {
+              "explain": "The limits are reciprocals, so let \\(x=\\dfrac1t\\).",
+              "work": "\\(dx=-\\dfrac{dt}{t^2},\\quad\\dfrac{dx}{x}=-\\dfrac{dt}{t}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0.5\\Rightarrow t=2,\\quad x=2\\Rightarrow t=0.5\\)"
+            },
+            {
+              "explain": "Swap the limits to absorb the minus sign.",
+              "work": "\\(I=\\int_{0.5}^2\\dfrac{\\sin\\dfrac1t}{t\\left(\\sin\\dfrac1t+\\sin t\\right)}\\,dt\\)"
+            },
+            {
+              "explain": "Rename \\(t\\) as \\(x\\) and add to the original.",
+              "work": "\\(2I=\\int_{0.5}^2\\dfrac1x\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2I=\\ln2-\\ln0.5=\\ln4\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(I=\\ln2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Halve at the end."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "\\(x=\\dfrac{1}{t}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\ln4\\)",
+            "\\(\\dfrac12\\ln2\\)",
+            "\\(\\dfrac34\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q16d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A derivative and an integral.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q16di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Let \\(y=(x-a)^ne^{bx}\\sqrt{1+x^2}\\), where \\(n\\) and \\(a\\) are constants and \\(b\\) is a non-zero constant. Show that \\(\\dfrac{dy}{dx}=\\dfrac{(x-a)^{n-1}e^{bx}q(x)}{\\sqrt{1+x^2}}\\), where \\(q(x)\\) is a cubic polynomial.",
+              "hint": "Product rule, then a common factor.",
+              "steps": [
+                {
+                  "explain": "Differentiate each of the three factors in turn.",
+                  "work": "\\(y'=n(x-a)^{n-1}e^{bx}\\sqrt{1+x^2}+b(x-a)^ne^{bx}\\sqrt{1+x^2}+(x-a)^ne^{bx}\\dfrac{x}{\\sqrt{1+x^2}}\\)"
+                },
+                {
+                  "explain": "Take out the common factor.",
+                  "work": "\\(\\dfrac{(x-a)^{n-1}e^{bx}}{\\sqrt{1+x^2}}\\)"
+                },
+                {
+                  "explain": "What is left is \\(q(x)\\).",
+                  "work": "\\(q(x)=n(1+x^2)+b(x-a)(1+x^2)+x(x-a)\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(q(x)=n+nx^2+bx^3-abx^2+bx-ab+x^2-ax\\)"
+                },
+                {
+                  "explain": "Collect powers. Since \\(b\\ne0\\), this is a cubic.",
+                  "work": "\\(q(x)=bx^3+(n+1-ab)x^2+(b-a)x+n-ab\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cubic polynomial",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "16di",
+                "origin": "teacher"
+              },
+              "answer": "\\(q(x)=bx^3+(n+1-ab)x^2+(b-a)x+n-ab\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q16dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Hence determine \\(\\displaystyle\\int\\dfrac{(x-2)^6e^{4x}(4x^4+x^3-2)}{\\sqrt{1+x^2}}\\,dx\\)",
+              "hint": "Use \\(n=7\\) and \\(n=8\\) with \\(a=2\\), \\(b=4\\).",
+              "steps": [
+                {
+                  "explain": "The integrand matches \\(a=2\\) and \\(b=4\\). The power \\((x-2)^6\\) corresponds to \\(n=7\\).",
+                  "work": "\\(q_7(x)=4x^3+2x-1\\)"
+                },
+                {
+                  "explain": "We also need \\(n=8\\).",
+                  "work": "\\(q_8(x)=4x^3+x^2+2x\\)"
+                },
+                {
+                  "explain": "Write the given quartic using these two.",
+                  "work": "\\(4x^4+x^3-2=A\\,q_7(x)+B(x-2)q_8(x)\\)"
+                },
+                {
+                  "explain": "Compare coefficients.",
+                  "work": "\\(B=1,\\quad A=2\\)"
+                },
+                {
+                  "explain": "So the integral is a combination of the two results of part (i).",
+                  "work": "\\(2y_7+y_8\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((x-2)^7e^{4x}\\sqrt{1+x^2}\\,(2+x-2)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(x(x-2)^7e^{4x}\\sqrt{1+x^2}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(2+(x-2)=x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Combine two cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "16dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x(x-2)^7e^{4x}\\sqrt{1+x^2}+C\\)",
+                "\\((x-2)^7e^{4x}\\sqrt{1+x^2}+C\\)",
+                "\\(x(x-2)^6e^{4x}\\sqrt{1+x^2}+C\\)",
+                "\\((x+2)(x-2)^7e^{4x}\\sqrt{1+x^2}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "16d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11427,6 +11891,116 @@
             "\\(\\ln|x+2|-\\dfrac12\\ln(x^2+1)+2\\tan^{-1}x+C\\)",
             "\\(-\\ln|x+2|+\\ln(x^2+1)+2\\tan^{-1}x+C\\)",
             "\\(-\\ln|x+2|+\\dfrac12\\ln(x^2+1)+\\tan^{-1}x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following expressions is the partial fraction form of the algebraic fraction \\(\\dfrac{x-1}{(x-2)^2(x^2+3)}\\)? \\(P,Q,R\\) and \\(S\\) are constants,",
+          "hint": "Repeated linear factor and irreducible quadratic.",
+          "steps": [
+            {
+              "explain": "Look at the denominator factor by factor.",
+              "work": "\\((x-2)^2\\ \\text{is a repeated linear factor},\\quad x^2+3\\ \\text{cannot be factorised over the reals}\\)"
+            },
+            {
+              "explain": "A repeated linear factor needs one term for each power.",
+              "work": "\\(\\dfrac{P}{x-2}+\\dfrac{Q}{(x-2)^2}\\)"
+            },
+            {
+              "explain": "An irreducible quadratic needs a linear numerator.",
+              "work": "\\(\\dfrac{Rx+S}{x^2+3}\\)"
+            },
+            {
+              "explain": "Add all the terms. There are four constants, matching the degree 4 of the denominator.",
+              "work": "\\(\\dfrac{P}{x-2}+\\dfrac{Q}{(x-2)^2}+\\dfrac{Rx+S}{x^2+3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The number of constants equals the degree, 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "partial fraction",
+              "note": "Repeated factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{P}{(x-2)^2}+\\dfrac{Q}{x^2+3}\\)",
+            "\\(\\dfrac{P}{(x-2)^2}+\\dfrac{Qx+R}{x^2+3}\\)",
+            "\\(\\dfrac{P}{x-2}+\\dfrac{Q}{(x-2)^2}+\\dfrac{R}{x^2+3}\\)",
+            "\\(\\dfrac{P}{x-2}+\\dfrac{Q}{(x-2)^2}+\\dfrac{Rx+S}{x^2+3}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Decompose \\(\\dfrac{x^2}{4x^2-9}\\) into \\(A+\\dfrac{B}{2x-3}+\\dfrac{C}{2x+3}\\) where \\(A,B\\) and \\(C\\) are real and hence evaluate: \\(\\displaystyle\\int_0^1\\dfrac{x^2}{4x^2-9}\\,dx\\)",
+          "hint": "Divide first, then split.",
+          "steps": [
+            {
+              "explain": "The top and bottom have the same degree, so divide first.",
+              "work": "\\(\\dfrac{x^2}{4x^2-9}=\\dfrac14+\\dfrac{\\dfrac94}{4x^2-9}\\)"
+            },
+            {
+              "explain": "Split the remainder.",
+              "work": "\\(\\dfrac94=B(2x+3)+C(2x-3)\\)"
+            },
+            {
+              "explain": "Put \\(x=\\dfrac32\\).",
+              "work": "\\(\\dfrac94=6B\\ \\Rightarrow\\ B=\\dfrac38\\)"
+            },
+            {
+              "explain": "Put \\(x=-\\dfrac32\\).",
+              "work": "\\(\\dfrac94=-6C\\ \\Rightarrow\\ C=-\\dfrac38\\)"
+            },
+            {
+              "explain": "Integrate. Each log picks up a factor \\(\\dfrac12\\).",
+              "work": "\\(\\left[\\dfrac{x}{4}+\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits; \\(\\ln1=0\\) at \\(x=0\\).",
+              "work": "\\(\\dfrac14+\\dfrac{3}{16}\\ln\\dfrac15=\\dfrac14-\\dfrac{3}{16}\\ln5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Integrating \\(\\dfrac{1}{2x-3}\\) gives a half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Decompose",
+              "note": "Improper fraction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(A=\\dfrac14,B=\\dfrac38,C=-\\dfrac38\\); \\(\\dfrac14-\\dfrac{3}{16}\\ln5\\)",
+            "\\(A=\\dfrac14,B=\\dfrac38,C=-\\dfrac38\\); \\(\\dfrac14+\\dfrac{3}{16}\\ln5\\)",
+            "\\(A=\\dfrac14,B=\\dfrac94,C=-\\dfrac94\\); \\(\\dfrac14-\\dfrac98\\ln5\\)",
+            "\\(A=4,B=\\dfrac38,C=-\\dfrac38\\); \\(4-\\dfrac{3}{16}\\ln5\\)"
           ],
           "answer": 0
         }
@@ -17477,6 +18051,56 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Using integration by parts to show that: \\(\\displaystyle\\int_1^2\\tan^{-1}\\sqrt{x^2-1}\\,dx=\\dfrac{2\\pi}{3}-\\ln3\\)",
+          "hint": "\\(\\dfrac{d}{dx}\\tan^{-1}\\sqrt{x^2-1}=\\dfrac{1}{x\\sqrt{x^2-1}}\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=\\tan^{-1}\\sqrt{x^2-1}\\) and \\(dv=dx\\).",
+              "work": "\\(v=x\\)"
+            },
+            {
+              "explain": "Differentiate \\(u\\) with the chain rule.",
+              "work": "\\(\\dfrac{du}{dx}=\\dfrac{1}{1+(x^2-1)}\\times\\dfrac{x}{\\sqrt{x^2-1}}=\\dfrac{1}{x\\sqrt{x^2-1}}\\)"
+            },
+            {
+              "explain": "Apply integration by parts.",
+              "work": "\\(\\left[x\\tan^{-1}\\sqrt{x^2-1}\\right]_1^2-\\int_1^2\\dfrac{dx}{\\sqrt{x^2-1}}\\)"
+            },
+            {
+              "explain": "Evaluate the first term.",
+              "work": "\\(2\\tan^{-1}\\sqrt3-1\\times\\tan^{-1}0=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Use the standard log integral.",
+              "work": "\\(\\int_1^2\\dfrac{dx}{\\sqrt{x^2-1}}=\\left[\\ln\\left(x+\\sqrt{x^2-1}\\right)\\right]_1^2=\\ln(2+\\sqrt3)\\)"
+            },
+            {
+              "explain": "Subtract. The paper prints \\(\\ln3\\), which is a misprint.",
+              "work": "\\(\\dfrac{2\\pi}{3}-\\ln(2+\\sqrt3)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by parts",
+              "note": "Differentiate the arctan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "The printed right side is a misprint. The integral equals \\(\\dfrac{2\\pi}{3}-\\ln(2+\\sqrt3)\\).",
+          "manual": true
         }
       ]
     },
@@ -19488,6 +20112,69 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q12e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "\\(p,q\\) and \\(k\\) are real numbers. If \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin\\left(\\dfrac{p}{p+q}x\\right)\\cos\\left(\\dfrac{q}{p+q}x\\right)dx=k\\), Find the value of \\(k\\) in terms of \\(p\\) and \\(q\\).",
+          "hint": "Product to sum.",
+          "steps": [
+            {
+              "explain": "Use the product to sum rule.",
+              "work": "\\(\\sin A\\cos B=\\dfrac12\\left[\\sin(A+B)+\\sin(A-B)\\right]\\)"
+            },
+            {
+              "explain": "Here the two angles add to \\(x\\).",
+              "work": "\\(A+B=x,\\quad A-B=\\dfrac{p-q}{p+q}x\\)"
+            },
+            {
+              "explain": "Let \\(m=\\dfrac{p-q}{p+q}\\), with \\(p\\ne q\\), and integrate.",
+              "work": "\\(k=\\dfrac12\\left[-\\cos x-\\dfrac{\\cos mx}{m}\\right]_0^{\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit.",
+              "work": "\\(-\\dfrac1m\\cos\\dfrac{m\\pi}{2}\\)"
+            },
+            {
+              "explain": "Substitute the lower limit.",
+              "work": "\\(-1-\\dfrac1m\\)"
+            },
+            {
+              "explain": "Subtract the lower value from the upper value.",
+              "work": "\\(k=\\dfrac12+\\dfrac{1}{2m}\\left(1-\\cos\\dfrac{m\\pi}{2}\\right)\\)"
+            },
+            {
+              "explain": "Put \\(m\\) back. If \\(p=q\\), the second sine is zero and \\(k=\\dfrac12\\).",
+              "work": "\\(k=\\dfrac12+\\dfrac{p+q}{2(p-q)}\\left(1-\\cos\\dfrac{\\pi(p-q)}{2(p+q)}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "It is \\(\\sin\\times\\cos\\), so the sum uses two sines."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12+\\dfrac{p+q}{2(p-q)}\\left(1-\\cos\\dfrac{\\pi(p-q)}{2(p+q)}\\right)\\), \\(p\\ne q\\)",
+            "\\(\\dfrac{p+q}{2(p-q)}\\sin\\dfrac{\\pi(p-q)}{2(p+q)}-\\dfrac12\\), \\(p\\ne q\\)",
+            "\\(\\dfrac12-\\dfrac{p+q}{2(p-q)}\\left(1-\\cos\\dfrac{\\pi(p-q)}{2(p+q)}\\right)\\), \\(p\\ne q\\)",
+            "\\(\\dfrac12\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -26556,6 +27243,60 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q14c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "If \\(I_n=\\displaystyle\\int_0^1x^n(1+x^3)^7\\,dx\\), show that \\(I_n=\\dfrac{256}{n+22}-\\dfrac{n-2}{n+22}I_{n-3}\\)",
+          "hint": "Split \\(x^n=x^{n-2}x^2\\).",
+          "steps": [
+            {
+              "explain": "Split the power so that one part can be integrated.",
+              "work": "\\(I_n=\\int_0^1x^{n-2}\\times x^2(1+x^3)^7\\,dx\\)"
+            },
+            {
+              "explain": "Set up integration by parts.",
+              "work": "\\(u=x^{n-2},\\quad v=\\dfrac{(1+x^3)^8}{24}\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(I_n=\\left[\\dfrac{x^{n-2}(1+x^3)^8}{24}\\right]_0^1-\\dfrac{n-2}{24}\\int_0^1x^{n-3}(1+x^3)^8\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the bracket.",
+              "work": "\\(\\dfrac{2^8}{24}=\\dfrac{256}{24}\\)"
+            },
+            {
+              "explain": "Peel off one factor to create \\(I_{n-3}\\) and \\(I_n\\).",
+              "work": "\\(\\int_0^1x^{n-3}(1+x^3)^7(1+x^3)\\,dx=I_{n-3}+I_n\\)"
+            },
+            {
+              "explain": "Multiply by 24.",
+              "work": "\\(24I_n=256-(n-2)I_{n-3}-(n-2)I_n\\)"
+            },
+            {
+              "explain": "Make \\(I_n\\) the subject.",
+              "work": "\\(I_n=\\dfrac{256}{n+22}-\\dfrac{n-2}{n+22}I_{n-3}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Integration by parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "Parts with \\(dv=x^2(1+x^3)^7dx\\), \\(v=\\dfrac{(1+x^3)^8}{24}\\).",
+          "manual": true
         }
       ]
     },

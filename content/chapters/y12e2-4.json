@@ -5195,6 +5195,327 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The equations of the lines \\(l_1,l_2\\) and \\(l_3\\) are give by \\(l_1\\): \\(\\underset{\\sim}{r}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}+4\\underset{\\sim}{k}+\\lambda(2\\underset{\\sim}{i}-3\\underset{\\sim}{j}+5\\underset{\\sim}{k})\\), \\(l_2\\): \\(\\underset{\\sim}{r}=2\\underset{\\sim}{i}-5\\underset{\\sim}{j}+4\\underset{\\sim}{k}+\\mu(x\\underset{\\sim}{i}+y\\underset{\\sim}{j}+z\\underset{\\sim}{k})\\), \\(l_3\\): \\(\\underset{\\sim}{r}=-3\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}+\\nu\\left(\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\dfrac15\\underset{\\sim}{k}\\right)\\) where \\(\\lambda,\\mu\\) and \\(\\nu\\) are constants. The line \\(l_1\\) is \\(\\parallel\\) to \\(l_2\\) and \\(l_1\\) is \\(\\perp\\) to \\(l_3\\). I: \\(x=-4,y=6,z=10\\). II: \\(x=8,y=-12,z=20\\). III: \\(x=-4,y=6,z=-10\\). Which of the following is true?",
+          "hint": "Parallel means a scalar multiple of \\((2,-3,5)\\).",
+          "steps": [
+            {
+              "explain": "\\(l_2\\) is parallel to \\(l_1\\) exactly when its direction is a multiple of the direction of \\(l_1\\).",
+              "work": "\\((x,y,z)=k(2,-3,5)\\)"
+            },
+            {
+              "explain": "Test set I.",
+              "work": "\\((-4,6,10):\\ k=-2\\ \\text{gives}\\ z=-10\\ne10\\)"
+            },
+            {
+              "explain": "Test set II.",
+              "work": "\\((8,-12,20)=4(2,-3,5)\\)"
+            },
+            {
+              "explain": "Test set III.",
+              "work": "\\((-4,6,-10)=-2(2,-3,5)\\)"
+            },
+            {
+              "explain": "Check the other condition, \\(l_1\\perp l_3\\). It holds for every choice.",
+              "work": "\\((2,-3,5)\\cdot\\left(1,1,\\dfrac15\\right)=2-3+1=0\\)"
+            },
+            {
+              "explain": "So only II and III work.",
+              "work": "\\(\\text{II and III}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "In I the \\(z\\) sign is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "true",
+              "note": "Scalar multiple."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "I and II.",
+            "I and III",
+            "II and III.",
+            "I, II and III"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Points, lines and projections.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) The position vectors of the points A, B and C are \\(\\underset{\\sim}{i}+2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\), \\(4\\underset{\\sim}{i}+3\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\) and \\(10\\underset{\\sim}{i}+5\\underset{\\sim}{j}+9\\underset{\\sim}{k}\\) respectively. Show that A, B and C are collinear.",
+              "hint": "Compare \\(AB\\) and \\(AC\\).",
+              "steps": [
+                {
+                  "explain": "Find \\(\\overrightarrow{AB}\\) by subtracting position vectors.",
+                  "work": "\\(\\overrightarrow{AB}=(4,3,5)-(1,2,3)=(3,1,2)\\)"
+                },
+                {
+                  "explain": "Find \\(\\overrightarrow{AC}\\).",
+                  "work": "\\(\\overrightarrow{AC}=(10,5,9)-(1,2,3)=(9,3,6)\\)"
+                },
+                {
+                  "explain": "Compare them.",
+                  "work": "\\(\\overrightarrow{AC}=3\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "The vectors are parallel and share the point \\(A\\).",
+                  "work": "\\(A,\\ B,\\ C\\ \\text{are collinear}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "collinear",
+                  "note": "Scalar multiple."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{AC}=3\\overrightarrow{AB}\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q13aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the exact length of projection of \\(\\overrightarrow{OA}\\) on the line OB.",
+              "hint": "\\(\\dfrac{OA\\cdot OB}{|OB|}\\).",
+              "steps": [
+                {
+                  "explain": "The length of the projection of \\(\\overrightarrow{OA}\\) on \\(OB\\) is given by the dot product over the length of \\(OB\\).",
+                  "work": "\\(\\dfrac{|\\overrightarrow{OA}\\cdot\\overrightarrow{OB}|}{|\\overrightarrow{OB}|}\\)"
+                },
+                {
+                  "explain": "Compute the dot product.",
+                  "work": "\\((1,2,3)\\cdot(4,3,5)=4+6+15=25\\)"
+                },
+                {
+                  "explain": "Compute the length.",
+                  "work": "\\(|\\overrightarrow{OB}|=\\sqrt{16+9+25}=\\sqrt{50}=5\\sqrt2\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{25}{5\\sqrt2}=\\dfrac{5}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Divide by \\(|OB|\\), not \\(|OA|\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "projection",
+                  "note": "Dot over length."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5}{\\sqrt2}\\)",
+                "\\(\\dfrac{25}{\\sqrt{14}}\\)",
+                "\\(\\dfrac12\\)",
+                "\\(\\dfrac{25}{50}\\sqrt{14}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q13aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Relative to the origin O, points A and B have position vectors \\(\\begin{pmatrix}c\\cr 3\\cr d\\end{pmatrix}\\) and \\(\\begin{pmatrix}10\\cr 12\\cr 2\\end{pmatrix}\\) respectively, where c and d are constants. The straight line through A and B has the equation \\(\\underset{\\sim}{r}=\\begin{pmatrix}10\\cr 12\\cr 2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr 3\\cr 0\\end{pmatrix}\\) where \\(\\lambda\\) is a constant. Find the values of c and d.",
+              "hint": "Use the middle component for \\(\\lambda\\).",
+              "steps": [
+                {
+                  "explain": "\\(A\\) lies on the given line, so it matches the line for some \\(\\lambda\\).",
+                  "work": "\\(c=10+\\lambda,\\quad 3=12+3\\lambda,\\quad d=2+0\\lambda\\)"
+                },
+                {
+                  "explain": "The middle equation has only one unknown.",
+                  "work": "\\(3\\lambda=-9\\ \\Rightarrow\\ \\lambda=-3\\)"
+                },
+                {
+                  "explain": "Find \\(c\\).",
+                  "work": "\\(c=10-3=7\\)"
+                },
+                {
+                  "explain": "Find \\(d\\). The point \\(B\\) is the case \\(\\lambda=0\\).",
+                  "work": "\\(d=2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\lambda\\) is negative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "values",
+                  "note": "Find λ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "13aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(c=7\\), \\(d=2\\)",
+                "\\(c=13\\), \\(d=2\\)",
+                "\\(c=7\\), \\(d=0\\)",
+                "\\(c=1\\), \\(d=2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The cartesian equations of two lines are given by \\(y=m_1+c_1\\) and \\(y=m_2+c_2\\).",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q16ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) find the vector equations of the lines",
+              "hint": "A point and a direction.",
+              "steps": [
+                {
+                  "explain": "The paper omits \\(x\\): the intended lines are these.",
+                  "work": "\\(y=m_1x+c_1,\\quad y=m_2x+c_2\\)"
+                },
+                {
+                  "explain": "A point on the first line is its intercept, and a gradient \\(m_1\\) means 1 across and \\(m_1\\) up.",
+                  "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}0\\cr c_1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr m_1\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Do the same for the second line.",
+                  "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}0\\cr c_2\\end{pmatrix}+\\mu\\begin{pmatrix}1\\cr m_2\\end{pmatrix}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector equations",
+                  "note": "Point and direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "Taking the lines as \\(y=m_1x+c_1\\), \\(y=m_2x+c_2\\) (the paper omits \\(x\\)): \\(\\underset{\\sim}{r}=\\begin{pmatrix}0\\cr c_1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr m_1\\end{pmatrix}\\) and similarly for the second.",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q16cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence show that the acute angle of the intersection of the lines is given by \\(\\tan^{-1}\\left(\\dfrac{m_1-m_2}{1+m_1m_2}\\right)\\)",
+              "hint": "Dot product of the directions.",
+              "steps": [
+                {
+                  "explain": "The angle between the lines is the angle between their directions. The modulus gives the acute one.",
+                  "work": "\\(\\cos\\theta=\\dfrac{|1+m_1m_2|}{\\sqrt{(1+m_1^2)(1+m_2^2)}}\\)"
+                },
+                {
+                  "explain": "Find sine squared.",
+                  "work": "\\(\\sin^2\\theta=1-\\cos^2\\theta\\)"
+                },
+                {
+                  "explain": "Simplify the numerator.",
+                  "work": "\\((1+m_1^2)(1+m_2^2)-(1+m_1m_2)^2=(m_1-m_2)^2\\)"
+                },
+                {
+                  "explain": "Divide sine by cosine.",
+                  "work": "\\(\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|\\)"
+                },
+                {
+                  "explain": "Take the inverse tangent.",
+                  "work": "\\(\\theta=\\tan^{-1}\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acute angle",
+                  "note": "Direction vectors."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20737,6 +21058,196 @@
             "\\(\\underset{\\sim}{v}\\) makes an angle of \\(120°\\) with the positive \\(y\\)-axis and \\(30°\\) with the positive \\(z\\)-axis."
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a cube \\(OABCDEFG\\) in which the length of each side is 4 units. The unit vectors \\(\\underset{\\sim}{i},\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{k}\\) are parallel to \\(\\overrightarrow{OA},\\overrightarrow{OC}\\) and \\(\\overrightarrow{OD}\\) respectively. The mid-points of \\(OA\\) and \\(DG\\) are \\(P\\) and \\(Q\\) respectively and \\(R\\) is the centre of the square face \\(ABFE\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 275\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"125.0,250.0 88.0,53.0 258.0,138.0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"136.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"80.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"250.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"196.0\" x2=\"306.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"26.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"217.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,210.0 43.6,219.0 36.4,219.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"72.8\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,250.0 71.0,253.6 71.0,246.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"65.7\" y2=\"235.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,232.0 65.9,239.6 62.4,233.3\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"213.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"318.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"127.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"28.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"207.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"317.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"129.0\" y=\"17.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"125.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"84.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"270.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"27.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"64.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"78.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"83.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text><text x=\"168.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneyboys2021-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Express each of the vectors \\(\\overrightarrow{PR}\\), and \\(\\overrightarrow{PQ}\\) in terms of \\(\\underset{\\sim}{i},\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{k}\\).",
+              "hint": "Write coordinates of \\(P,Q,R\\).",
+              "steps": [
+                {
+                  "explain": "Put \\(O\\) at the origin with \\(x\\) along \\(OA\\), \\(y\\) along \\(OC\\) and \\(z\\) along \\(OD\\). \\(P\\) is halfway along \\(OA\\).",
+                  "work": "\\(P(2,0,0)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 275\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"125.0,250.0 88.0,53.0 258.0,138.0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"136.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"80.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"250.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"196.0\" x2=\"306.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"26.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"250.0\" x2=\"252.5\" y2=\"142.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"258.0,138.0 253.4,146.6 248.8,141.0\" fill=\"#dc2626\"/><line x1=\"125.0\" y1=\"250.0\" x2=\"89.3\" y2=\"60.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"88.0,53.0 93.2,61.2 86.1,62.5\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"217.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,210.0 43.6,219.0 36.4,219.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"72.8\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,250.0 71.0,253.6 71.0,246.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"65.7\" y2=\"235.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,232.0 65.9,239.6 62.4,233.3\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"213.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"318.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"127.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"28.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"207.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"317.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"129.0\" y=\"17.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"125.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"84.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"270.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"27.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"64.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"78.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"83.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text><text x=\"168.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text></svg>"
+                  }
+                },
+                {
+                  "explain": "\\(Q\\) is halfway between \\(D(0,0,4)\\) and \\(G(0,4,4)\\).",
+                  "work": "\\(Q(0,2,4)\\)"
+                },
+                {
+                  "explain": "\\(R\\) is the centre of the face \\(x=4\\).",
+                  "work": "\\(R(4,2,2)\\)"
+                },
+                {
+                  "explain": "Subtract \\(P\\) from \\(R\\).",
+                  "work": "\\(\\overrightarrow{PR}=2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Subtract \\(P\\) from \\(Q\\).",
+                  "work": "\\(\\overrightarrow{PQ}=-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(PQ\\) goes back along \\(\\underset{\\sim}{i}\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Coordinates."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{PR}=2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{PQ}=-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{PR}=2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{PQ}=2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{PR}=4\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{PQ}=2\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{PR}=2\\underset{\\sim}{i}+4\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\), \\(\\overrightarrow{PQ}=-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Use scalar product to find angle \\(QPR\\)",
+              "hint": "\\(\\cos=\\dfrac{a\\cdot b}{|a||b|}\\).",
+              "steps": [
+                {
+                  "explain": "The angle at \\(P\\) is between the two highlighted vectors.",
+                  "work": "\\(\\cos\\theta=\\dfrac{\\overrightarrow{PR}\\cdot\\overrightarrow{PQ}}{|\\overrightarrow{PR}||\\overrightarrow{PQ}|}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 275\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"125.0,250.0 88.0,53.0 258.0,138.0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"136.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"80.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"250.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"196.0\" x2=\"306.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"26.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"250.0\" x2=\"252.5\" y2=\"142.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"258.0,138.0 253.4,146.6 248.8,141.0\" fill=\"#dc2626\"/><line x1=\"125.0\" y1=\"250.0\" x2=\"89.3\" y2=\"60.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"88.0,53.0 93.2,61.2 86.1,62.5\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"217.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,210.0 43.6,219.0 36.4,219.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"72.8\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,250.0 71.0,253.6 71.0,246.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"65.7\" y2=\"235.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,232.0 65.9,239.6 62.4,233.3\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"213.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"318.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"127.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"28.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"207.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"317.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"129.0\" y=\"17.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"125.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"84.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"270.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"27.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"64.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"78.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"83.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text><text x=\"168.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\((2)(-2)+(2)(2)+(2)(4)=8\\)"
+                },
+                {
+                  "explain": "Lengths.",
+                  "work": "\\(|\\overrightarrow{PR}|=\\sqrt{12},\\quad|\\overrightarrow{PQ}|=\\sqrt{24}\\)"
+                },
+                {
+                  "explain": "Simplify the ratio.",
+                  "work": "\\(\\cos\\theta=\\dfrac{8}{\\sqrt{288}}=\\dfrac{\\sqrt2}{3}\\)"
+                },
+                {
+                  "explain": "Take the inverse cosine.",
+                  "work": "\\(\\theta\\approx61.9^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The dot product is positive, so the angle is acute."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "scalar product",
+                  "note": "Dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(61.9°\\)",
+                "\\(28.1°\\)",
+                "\\(118.1°\\)",
+                "\\(45°\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-ext2-q13biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the area of triangle \\(PQR\\) correct to 1 decimal place",
+              "hint": "Area is half the product of two sides times the sine.",
+              "steps": [
+                {
+                  "explain": "Use the two sides meeting at \\(P\\) and the angle between them.",
+                  "work": "\\(\\text{Area}=\\dfrac12|\\overrightarrow{PR}||\\overrightarrow{PQ}|\\sin\\theta\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 275\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"125.0,250.0 88.0,53.0 258.0,138.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"136.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"136.0\" y1=\"196.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"80.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"250.0\" x2=\"306.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"196.0\" x2=\"306.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"26.0\" x2=\"136.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"26.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"250.0\" x2=\"252.5\" y2=\"142.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"258.0,138.0 253.4,146.6 248.8,141.0\" fill=\"#dc2626\"/><line x1=\"125.0\" y1=\"250.0\" x2=\"89.3\" y2=\"60.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"88.0,53.0 93.2,61.2 86.1,62.5\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"217.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,210.0 43.6,219.0 36.4,219.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"72.8\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,250.0 71.0,253.6 71.0,246.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"65.7\" y2=\"235.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"72.0,232.0 65.9,239.6 62.4,233.3\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"213.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"318.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"127.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"28.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"207.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"317.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"129.0\" y=\"17.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"125.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"84.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"270.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"27.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"64.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><text x=\"78.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"83.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text><text x=\"168.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∕∕</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the exact sine from the cosine in part (ii).",
+                  "work": "\\(\\sin\\theta=\\sqrt{1-\\dfrac29}=\\dfrac{\\sqrt7}{3}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\text{Area}=\\dfrac12\\times\\sqrt{12}\\times\\sqrt{24}\\times\\dfrac{\\sqrt7}{3}\\)"
+                },
+                {
+                  "explain": "Simplify and round to 1 decimal place.",
+                  "work": "\\(2\\sqrt{14}\\approx7.5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Do not forget the half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "area",
+                  "note": "½ab sin C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "13biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(7.5\\)",
+                "\\(15.0\\)",
+                "\\(8.5\\)",
+                "\\(4.0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },

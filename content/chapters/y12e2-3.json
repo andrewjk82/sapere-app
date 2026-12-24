@@ -4994,6 +4994,65 @@
             "\\(p=5\\), \\(q=8\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The polynomial \\(P(z)\\) has the equation \\(P(z)=z^4-2z^3+\\alpha z+15\\), where \\(\\alpha\\) is real. Given that \\((2-i)\\) is a zero of \\(P(z)\\), which of the following expressions is \\(P(z)\\) as a product of two real quadratic factors?",
+          "hint": "The conjugate is also a zero.",
+          "steps": [
+            {
+              "explain": "The coefficients are real, so the conjugate of \\(2-i\\) is also a zero.",
+              "work": "\\(2-i\\ \\text{and}\\ 2+i\\)"
+            },
+            {
+              "explain": "Form the quadratic factor from the sum 4 and the product 5.",
+              "work": "\\(z^2-4z+5\\)"
+            },
+            {
+              "explain": "The other factor is monic with constant 3, because \\(5\\times3=15\\).",
+              "work": "\\(P(z)=(z^2-4z+5)(z^2+bz+3)\\)"
+            },
+            {
+              "explain": "Compare the coefficients of \\(z^3\\).",
+              "work": "\\(b-4=-2\\ \\Rightarrow\\ b=2\\)"
+            },
+            {
+              "explain": "Check the \\(z^2\\) coefficient, which must be zero.",
+              "work": "\\(3-4b+5=3-8+5=0\\)"
+            },
+            {
+              "explain": "Write the product.",
+              "work": "\\((z^2-4z+5)(z^2+2z+3)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The \\(z^2\\) coefficient must be 0."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "quadratic factors",
+              "note": "Conjugate pair."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((z^2+4z+5)(z^2+2z+3)\\)",
+            "\\((z^2-4z+5)(z^2+2z+3)\\)",
+            "\\((z^2+4z+5)(z^2-2z+3)\\)",
+            "\\((z^2-4z+5)(z^2-2z+3)\\)"
+          ],
+          "answer": 1
         }
       ]
     },

@@ -10413,6 +10413,103 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The contrapositive statement to \\\"If a function is even then its inverse is not even\\\" is:",
+          "hint": "Negate both parts and swap.",
+          "steps": [
+            {
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ \\text{the function is even},\\quad Q:\\ \\text{its inverse is not even}\\)"
+            },
+            {
+              "explain": "The contrapositive of an implication swaps the parts and negates both.",
+              "work": "\\((P\\Rightarrow Q)\\ \\text{becomes}\\ (\\neg Q\\Rightarrow\\neg P)\\)"
+            },
+            {
+              "explain": "Negate each part. Two negatives cancel.",
+              "work": "\\(\\neg Q:\\ \\text{the inverse is even},\\quad\\neg P:\\ \\text{the function is not even}\\)"
+            },
+            {
+              "explain": "Put them together.",
+              "work": "\\(\\text{If the inverse is even then the function is not even.}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The negation of “not even” is “even”."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap and negate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "If the inverse is not even then the function is even.",
+            "If the inverse is not even then the function is not even.",
+            "If the inverse is even then then the function is even.",
+            "If the inverse is even then the function is not even."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q13c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "\\\"If both \\(ab\\) and \\(a+b\\) are even then both \\(a\\) and \\(b\\) are even\\\". Prove this statement by proving its contrapositive.",
+          "hint": "Negate both sides.",
+          "steps": [
+            {
+              "explain": "The statement concerns integers. Write its contrapositive.",
+              "work": "\\(a\\ \\text{odd or}\\ b\\ \\text{odd}\\ \\Rightarrow\\ ab\\ \\text{odd or}\\ a+b\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "Case 1: both odd. Let \\(a=2m+1\\), \\(b=2n+1\\).",
+              "work": "\\(ab=4mn+2m+2n+1=2(2mn+m+n)+1\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "Case 2: \\(a\\) odd and \\(b\\) even. Let \\(a=2m+1\\), \\(b=2n\\).",
+              "work": "\\(a+b=2(m+n)+1\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "Case 3: \\(a\\) even and \\(b\\) odd is the same by symmetry.",
+              "work": "\\(a+b\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "The contrapositive is true in every case, so the original statement is true.",
+              "work": "\\(ab,\\ a+b\\ \\text{both even}\\Rightarrow a,\\ b\\ \\text{both even}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "answer": "If \\(a\\) or \\(b\\) is odd, then \\(ab\\) or \\(a+b\\) is odd.",
+          "manual": true
         }
       ]
     },
@@ -16463,6 +16560,56 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-ext2-q14a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Show that \\(\\dfrac{(x+k)^2}{x^2+x+1}\\le\\dfrac43(k^2-k+1)\\) for all real \\(x\\) and \\(k\\)",
+          "hint": "Multiply up; the denominator is positive.",
+          "steps": [
+            {
+              "explain": "Check the denominator is positive, so we may multiply by it.",
+              "work": "\\(x^2+x+1=\\left(x+\\dfrac12\\right)^2+\\dfrac34>0\\)"
+            },
+            {
+              "explain": "It is enough to show this difference is not negative.",
+              "work": "\\(4(k^2-k+1)(x^2+x+1)-3(x+k)^2\\ge0\\)"
+            },
+            {
+              "explain": "Coefficient of \\(x^2\\).",
+              "work": "\\(4k^2-4k+4-3=(2k-1)^2\\)"
+            },
+            {
+              "explain": "Coefficient of \\(x\\).",
+              "work": "\\(4k^2-4k+4-6k=2(2k-1)(k-2)\\)"
+            },
+            {
+              "explain": "Constant term.",
+              "work": "\\(4k^2-4k+4-3k^2=(k-2)^2\\)"
+            },
+            {
+              "explain": "The three terms form a perfect square.",
+              "work": "\\(\\left((2k-1)x+(k-2)\\right)^2\\ge0\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Perfect square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "\\(4(k^2-k+1)(x^2+x+1)-3(x+k)^2=\\left((2k-1)x+k-2\\right)^2\\).",
+          "manual": true
         }
       ]
     },
